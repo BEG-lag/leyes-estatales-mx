@@ -125,9 +125,9 @@ IX. En general, las contrataciones de los servicios de cualquier naturaleza cuya
 
 En caso de duda, corresponderá a la Contraloría del Estado y a su similar en los Municipios, a solicitud de los Sujetos de la Ley de que se trate, determinar si un servicio se ubica en la hipótesis de esta Fracción.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 4°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 El titular del Poder Ejecutivo del Estado desarrollará los procedimientos previstos en esta Ley por conducto de la Secretaría de Administración, respecto a las adquisiciones, arrendamientos de bienes y contratación de servicios de la Administración Pública Estatal Centralizada y llevará a cabo la contratación correspondiente. Lo anterior sin perjuicio de la intervención que corresponda a otras autoridades, de conformidad con las disposiciones legales y normativas aplicables.
 
@@ -141,17 +141,17 @@ Los Municipios y sus Entidades, así como las Entidades del Ejecutivo aplicarán
 
 La Secretaría de Administración o sus similares en los Municipios dentro del ámbito de su competencia, podrán brindar la asesoría técnica que les sea solicitada por las Entidades del Ejecutivo o del Municipio, según corresponda.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 5°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración y su similar en los Municipios, así como las Autoridades fiscalizadoras, en el ámbito de sus respectivas competencias, estarán facultados para interpretar esta Ley, previa opinión favorable de los Comités respectivos, cuando por el monto de la contratación corresponda su intervención; así como para emitir los lineamientos correspondientes.
 
 Los Sujetos de la Ley Contratantes dictarán las disposiciones administrativas que sean estrictamente necesarias para el adecuado cumplimiento de esta Ley. Las disposiciones de carácter general se publicarán en el Periódico Oficial del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2016*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2016*
 
 Será responsabilidad de los Entes requirentes obtener los servicios correspondientes para mantener adecuada y satisfactoriamente asegurados los bienes muebles e inmuebles con que cuenten o, se hayan asignado a las dependencias o entidades de la Administración Pública Estatal, en los términos previstos por la Ley de Bienes del Estado, tratándose de bienes muebles e inmuebles con que cuenten o se hayan asignado a las dependencias o entidades de la Administración Pública Municipal, se observarán las disposiciones que al efecto se expidan en el ámbito municipal.
 
@@ -173,9 +173,9 @@ Los Entes requirentes podrán, dentro de su presupuesto autorizado, bajo su resp
 
 Los actos, contratos y convenios que realicen o celebren los Sujetos de la Ley en contravención a lo dispuesto por esta Ley, serán nulos previa determinación de la autoridad competente.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 11.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración o su similar en los Municipios, mediante disposiciones de carácter general, determinarán, en su caso, los bienes, arrendamientos o servicios de uso generalizado que en forma consolidada, podrán requerir los Sujetos de la Ley con objeto de obtener las mejores condiciones en cuanto a calidad, precio y oportunidad, así como para fomentar la homologación y compatibilidad de los bienes y servicios a fin de simplificar las tareas de mantenimiento y servicio. Para tales efectos, la Secretaría de Administración o su similar en los Municipios, se limitarán a efectuar los procedimientos de contratación de las adquisiciones, arrendamientos y prestaciones de servicios solicitadas, siendo responsabilidad de los Sujetos de la Ley Contratantes que no formen parte de la administración pública centralizada del Estado o del Municipio, la preparación de los procesos, la suscripción, ejecución y cumplimiento del contrato de que se trate, la aplicación de penas convencionales y de las garantías correspondientes, así como la ejecución de las medidas conducentes en caso de incumplimiento. No obstante lo anterior, la Secretaría de Administración o su similar en los Municipios, podrán determinar cuándo uno o varios Sujetos de la Ley tendrán a su cargo las responsabilidades establecidas en el presente párrafo.
 
@@ -185,17 +185,17 @@ Lo previsto en los párrafos anteriores, es sin perjuicio de que los Sujetos de 
 
 En materia de seguros que se contraten a favor de las Dependencias del Ejecutivo o del Municipio, incluido el seguro de vida de los pensionados, la Secretaría de Administración o su similar en los Municipios, en su caso, implementarán procedimientos de contratación consolidada y celebrarán los contratos correspondientes. Las Entidades del Ejecutivo o del Municipio podrán solicitar su incorporación a las contrataciones que se realicen para las Dependencias, siempre y cuando no impliquen dualidad de beneficios para los servidores públicos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2018*
-
 ### TÍTULO SEGUNDO · DE LA SECRETARÍA DE ADMINISTRACIÓN Y EL COMITÉ
 
 *REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2018*
 
 #### CAPÍTULO PRIMERO · De las Atribuciones de la Secretaría de Administración
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2018*
 
 ###### Artículo 12.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración tendrá las atribuciones siguientes:
 
@@ -233,17 +233,17 @@ XVI. Coadyuvar con la Secretaría para determinar y ejecutar las sanciones a que
 
 XVII. Las demás que le otorguen esta Ley u otras disposiciones legales.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2018*
 
 Las facultades conferidas en el artículo que antecede, con excepción de la prevista en la fracción VIII, en lo conducente, se entienden conferidas a los similares de la Secretaría de Administración en los Municipios, y en las Entidades del Ejecutivo o del Municipio en el ámbito de sus competencias.
 
 #### CAPÍTULO SEGUNDO · De la Integración, Sesiones, y Atribuciones del Comité
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
 
 Los Sujetos de la Ley Contratantes deberán constituir sus comités respectivos atendiendo el principio de equidad y paridad de género entre mujeres y hombres, como órganos de consulta y estudio, respecto de las contrataciones de adquisiciones, arrendamientos y prestación de servicios cuyo monto corresponda al de licitación.
 
@@ -369,9 +369,9 @@ IV. Las demás que le confiera el Comité o la normatividad aplicable.
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración o su similar en los Municipios, tendrán a su cargo el Padrón Único de Proveedores de la Administración Pública Estatal o Municipal, según sea el caso, con el objeto de llevar el registro de las personas físicas o morales que deseen proveer, arrendar bienes, o prestar servicios a los Sujetos de la Ley.
 
@@ -403,9 +403,9 @@ VI. Presentar manifestación por escrito, bajo protesta de decir verdad, de no e
 
 VII. Proporcionar la información complementaria que solicite la Secretaría de Administración o su similar en los Municipios, en términos de la normatividad aplicable.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración o su similar en los Municipios, dentro de un término que no excederá de diez días hábiles contados a partir de la fecha de recepción de la solicitud, resolverá sobre la inscripción o modificación en el Padrón.
 
@@ -429,9 +429,9 @@ La falta de presentación de solicitud para obtener el refrendo o la negativa de
 
 El registro y el refrendo por actualización, se solicitarán en los formatos que expida la Secretaría de Administración o su similar en los Municipios.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración o su similar en los Municipios podrán suspender el registro en el Padrón hasta por el término de veinticuatro meses, cuando el Proveedor:
 
@@ -441,9 +441,9 @@ I. Se niegue a dar las facilidades necesarias para que la Secretaría de Adminis
 
 II. No sostenga su propuesta económica en determinada partida de un procedimiento de contratación, a menos que indemnice al Estado o Municipio por los daños y/o perjuicios ocasionados.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 La Secretaría de Administración podrá cancelar el registro de un Proveedor o negar el refrendo del mismo cuando:
 
@@ -477,9 +477,9 @@ En el supuesto de que se advierta la existencia de dichos trabajos y se comprueb
 
 Sólo se podrá contratar el arrendamiento de bienes muebles para el servicio de la Administración Pública Estatal o Municipal respectivamente, cuando no sea posible o conveniente su adquisición. Para tal efecto, los Entes requirentes, previamente al arrendamiento de bienes muebles, deberán realizar los estudios de factibilidad correspondientes.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2016*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2016*
 
 Para determinar la conveniencia de la adquisición de bienes muebles usados o reconstruidos, los Entes requirentes deberán realizar un estudio de costo beneficio, con el que se demuestre la conveniencia de su adquisición comparativamente con bienes nuevos; el citado estudio deberá efectuarse mediante avalúo conforme a las disposiciones aplicables, expedido dentro de los seis meses previos, cuando el bien tenga un valor superior a cien mil veces el valor diario de la Unidad de Medida y Actualización, el cual deberá integrarse al expediente de la contratación respectiva.
 
@@ -521,9 +521,9 @@ La programación de las adquisiciones de bienes muebles, arrendamientos de biene
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 35.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 Los Sujetos de la Ley que requieran el uso de edificios o locales adicionales para el desarrollo de sus actividades, procurarán utilizar los espacios propiedad de Gobierno Estatal o Municipal según corresponda, que se encuentren disponibles; de lo contrario solicitarán a la Secretaría de Administración o su similar en los Municipios o Entidades la formalización de un contrato de arrendamiento con los titulares legítimos de los inmuebles correspondientes, cuando el costo de dichos arrendamientos resulte financieramente más conveniente comparativamente con el costo de adquirir el inmueble, o que se requiera por tiempo definido y para un fin específico.
 
@@ -539,9 +539,9 @@ II. Revisar el inventario y catálogo de la propiedad patrimonial estatal o muni
 
 III. Asignar en su caso a las dependencias y entidades interesadas, los inmuebles disponibles.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
 
 La determinación del monto máximo que las Dependencias y Entidades del Ejecutivo pagarán por concepto de rentas cuando tengan el carácter de arrendatarias, corresponderá a la Secretaría por conducto de la Secretaría General de Gobierno, a través de la Dirección General del Instituto Catastral del Estado de Aguascalientes. En caso de que las Dependencias y Entidades pretendan continuar la ocupación de un inmueble arrendado, el aumento en el monto de la renta no podrá ser superior al índice inflacionario establecido por el Instituto Nacional de Estadística y Geografía correspondiente al periodo de vigencia fenecido.
 
@@ -577,9 +577,9 @@ Las contrataciones de adquisiciones, arrendamientos de bienes muebles o prestaci
 
 Las contrataciones de adquisiciones, arrendamientos de bienes muebles o prestación de servicios no podrán fraccionarse para simular y evadir los topes establecidos en esta Ley. Para el cálculo de dichos topes se tomará el precio de los bienes o servicios sin considerar el Impuesto al Valor Agregado.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 40.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 Tratándose de adquisiciones de madera, muebles y suministros de oficina de este material, deberán requerirse certificados otorgados por terceros, previamente registrados ante la Secretaría de Sustentabilidad, Medio Ambiente y Agua, que garanticen el manejo sustentable de los bosques de donde proviene la madera de dichas adquisiciones.
 
@@ -953,9 +953,9 @@ XIV. Cuando se trate de bienes o servicios adjudicados mediante licitación púb
 
 La dictaminación de la procedencia de la contratación y de que ésta se ubica en el supuesto contenido en la fracción V podrá hacerse de manera directa por el Titular del Ente requirente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2016*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2016*
 
 Las contrataciones con monto hasta por un límite de tres mil veces el valor diario de la Unidad de Medida y Actualización, se efectuarán a través del procedimiento de adjudicación directa por tabla comparativa y se adjudicarán de entre los Proveedores que ofrezcan las mejores condiciones económicas para el Estado.
 
@@ -1219,9 +1219,9 @@ El resultado de las comprobaciones se hará constar en un dictamen que será fir
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2016*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2016*
 
 Los Proveedores que infrinjan las disposiciones contenidas en esta Ley, serán sancionados por las Autoridades fiscalizadoras, con multa equivalente a la cantidad de cincuenta a trescientas veces el valor mensual de la Unidad de Medida y Actualización, en la fecha de infracción.
 
@@ -1277,9 +1277,9 @@ II. Transcurrido el término a que se refiere la fracción anterior, se resolver
 
 III. La resolución será debidamente fundada y motivada debiendo comunicarse por escrito al afectado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 88.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Las Autoridades fiscalizadoras aplicarán las sanciones que procedan a quienes infrinjan las disposiciones de este ordenamiento, conforme a lo dispuesto por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
@@ -1549,9 +1549,9 @@ En la conciliación las partes deberán procurar la realización de acciones que
 
 #### CAPÍTULO TERCERO · Del Recurso de Revisión y de la Competencia Judicial
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
-
 ###### Artículo 109.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ABRIL DE 2018*
 
 En contra de las resoluciones definitivas que dicten la Secretaría de Administración o su equivalente en los Municipios, las Autoridades fiscalizadoras y los Comités, se podrá interponer recurso de revisión en los términos y con los requisitos que establece la Ley de Procedimiento Administrativo del Estado de Aguascalientes, mismo que se tramitará y resolverá por la propia autoridad de la que se reclame el acto, conforme a lo dispuesto en la citada Ley.
 

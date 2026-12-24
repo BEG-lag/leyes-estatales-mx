@@ -169,9 +169,9 @@ Las obras públicas y los servicios relacionados con las mismas, que realicen la
 
 Será responsabilidad de las instituciones mantener adecuada y satisfactoriamente aseguradas las obras públicas a partir del momento de su recepción.
 
-*REFORMADO P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO P.O. 01 DE OCTUBRE DE 2018*
 
 El gasto de la obra pública y los servicios relacionados con las mismas se sujetarán, en su caso, a las disposiciones de, la Ley del Presupuesto de Egresos del Estado; la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí, y su Reglamento; así como a los presupuestos de egresos de los municipios y organismos autónomos; y demás disposiciones legales aplicables
 
@@ -209,9 +209,9 @@ Las instituciones deberán llevar un inventario de maquinaria y equipo de constr
 
 Cuando por las condiciones especiales de la obra pública y servicios relacionados con las mismas, se requiera la intervención de dos o más instituciones, quedará a cargo de cada una de ellas la responsabilidad sobre la ejecución de la parte de la obra y de los servicios relacionados con las mismas que le corresponda, sin perjuicio de la responsabilidad que, en razón de sus respectivas atribuciones, derive de la planeación y programación del conjunto.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 Las controversias que se susciten con motivo de la interpretación o aplicación de esta Ley, o de los contratos celebrados con base en ella, serán resueltas por el Tribunal Estatal de Justicia Administrativa, excepto cuando se trate de los poderes, Legislativo; y Judicial; así como de los organismos constitucionales autónomos; lo anterior, sin perjuicio de lo establecido en los tratados en que México sea parte, así como de las inconformidades que presenten los particulares en relación con los contratos antes referidos, en los términos del Título Sexto de esta Ley.
 
@@ -221,15 +221,15 @@ Serán nulos los actos, contratos y convenios que las instituciones realicen en 
 
 Para coordinar las acciones que en materia de obra pública y los servicios relacionados con las mismas, que realicen el Ejecutivo del Estado y los ayuntamientos, se constituirá el comité establecido para tal efecto, en los términos de esta Ley.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 En lo no previsto por esta Ley, serán aplicables, el Código Procesal Administrativo para el Estado de San Luis Potosí; el Código Civil, y el Código de Procedimientos Civiles para el Estado, siempre que, tratándose de éstos últimos, su aplicación no sea contraria a la naturaleza administrativa de los actos y resoluciones que en materia de obra pública y servicios relacionados con las mismas se dicten.
 
-*ADICIONADO P.O. 03 DE ENERO DE 2024*
-
 ###### ARTICULO 17 BIS.
+
+*ADICIONADO P.O. 03 DE ENERO DE 2024*
 
 Las dependencias, entidades y organismos que realicen obras públicas, podrán establecer convenios de vinculación con las instituciones de educación superior en el Estado, y con las empresas que desarrollen este tipo de obras, con la finalidad de promover el primer empleo en la ejecución de obras públicas; de acuerdo al área aplicable y a las condiciones de viabilidad, con el objetivo de apoyar su formación profesional.
 
@@ -377,9 +377,9 @@ En la obra pública y los servicios relacionados con las mismas, cuya ejecución
 
 La asignación presupuestal aprobada para cada contrato servirá de base para otorgar, en su caso, el porcentaje pactado por concepto de anticipos. En los ejercicios subsecuentes se atenderá a los costos que, en su momento, se encuentren vigentes. Para los efectos de este artículo, las instituciones observarán lo dispuesto en el artículo 50 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. La información sobre estos contratos se difundirá a través de CompraNet.
 
-*REFORMADO P.O. 01 DE AGOSTO DE 2017*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO P.O. 01 DE AGOSTO DE 2017*
 
 La planeación, programación, presupuestacion y el gasto de las obras y servicios relacionados con las mismas, se sujetará a las disposiciones específicas de, la Ley de Planeación del Estado y Municipios de San Luis Potosí; la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí; la Ley Para la Administración de las Aportaciones Transferidas al Estado y Municipios de San Luis Potosí; así como a lo previsto en la Ley de Presupuesto de Egresos del Estado de San Luis Potosí, y demás disposiciones aplicables.
 
@@ -441,9 +441,9 @@ Los licitantes sólo podrán presentar una proposición en cada procedimiento de
 
 A los actos del procedimiento de licitación pública e invitación a cuando menos tres contratistas, podrá asistir cualquier persona en calidad de observador, bajo la condición de registrar su asistencia y abstenerse de intervenir en cualquier forma en los mismos.
 
-*REFORMADO P.O. 25 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO P.O. 25 DE OCTUBRE DE 2016*
 
 Tomando en cuenta la opinión del órgano de control interno, las instituciones determinarán de acuerdo con lo dispuesto en el artículo 46 de esta Ley, el carácter estatal, nacional o internacional de los procedimientos de contratación, y los criterios para determinar el contenido nacional de los trabajos a contratar, en razón de las reservas, medida de transición u otros supuestos establecidos en los tratados, dando preferencia, siempre que por la magnitud del procedimiento se justifique, a los procedimientos de carácter estatal.
 
@@ -509,9 +509,9 @@ c) Cuando se estipule para las contrataciones financiadas con créditos externos
 
 En el caso de las licitaciones a que se refiere esta fracción, deberá negarse la participación a extranjeros cuando su país no conceda un trato recíproco a los licitantes, contratistas, bienes o servicios mexicanos.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 En las licitaciones públicas podrá requerirse la incorporación de materiales, maquinaria y equipo de instalación permanente nacional, por el porcentaje del valor de los trabajos que determine la convocante. Asimismo, deberá incorporarse por lo menos noventa por ciento de mano de obra nacional, sin perjuicio de lo dispuesto en los tratados internacionales.
 
@@ -595,9 +595,9 @@ XXXIV. Los demás requisitos generales que, por las características, complejida
 
 Para participar en la adjudicación o contratación de obras públicas o servicios relacionados con las mismas, no podrán establecerse requisitos que tengan por objeto y alcance limitar el proceso de competencia y libre concurrencia. En ningún caso se deberán establecer requisitos o condiciones imposibles de cumplir.
 
-*ADICIONADO P.O. 29 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 49 Bis.
+
+*ADICIONADO P.O. 29 DE OCTUBRE DE 2016*
 
 Las obras públicas que lleve a cabo el Estado podrán ser concesionadas cuando por la naturaleza de la inversión sean susceptibles de serlo, y existan condiciones para que el concesionario recupere su inversión dentro del plazo en el que se le otorgue la concesión.
 
@@ -621,9 +621,9 @@ El desarrollo, en particular, de cada una de las etapas de las convocatorias a q
 
 El Reglamento de esta Ley establecerá, en su caso, los demás aspectos necesarios respecto de las convocatorias a que se refiere este artículo.
 
-*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
 
 Previo a la publicación de la convocatoria a la licitación pública, cuyo presupuesto estimado de contratación sea superior a diez mil veces el valor mensual de la unidad de medida y actualización vigente, el proyecto de convocatoria deberá ser difundido a través de CompraNet, al menos durante diez días hábiles; lapso durante el cual se recibirán los comentarios pertinentes en la dirección electrónica que para tal fin se señale.
 
@@ -1203,9 +1203,9 @@ Las instituciones podrán incorporar las modalidades de contratación que tienda
 
 IV. Amortización programada, en cuyo caso el pago total acordado en el contrato de las obras públicas relacionadas con proyectos de infraestructura, se efectuará en función del presupuesto aprobado para cada proyecto.
 
-*REFORMADO P.O. 20 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO P.O. 20 DE JUNIO DE 2022*
 
 Los trabajos cuya ejecución comprenda más de un ejercicio fiscal, deberán formularse en un solo contrato, por el costo total y la vigencia que resulte necesaria para la ejecución de los trabajos, sujetos a la autorización presupuestaria en los términos de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí.
 
@@ -1733,9 +1733,9 @@ En el caso de la fracción I, el Comité de Obra deberá ser validado por la Jun
 
 La forma y términos en que las instituciones deberán remitir al órgano de control interno que les corresponda, la información relativa a los actos y contratos materia de esta Ley, serán establecidos de manera sistemática y coordinada por dichas instancias en el ámbito de su competencia.
 
-*ADICIONADO P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 171 Bis.
+
+*ADICIONADO P.O. 13 DE SEPTIEMBRE DE 2021*
 
 Por su parte, las instituciones que realicen obra pública por administración directa, deberán integrar el expediente técnico, en cada caso.
 
@@ -1785,15 +1785,15 @@ El Registro Estatal Único de Contratistas deberá ser permanente, y estar a dis
 
 El Registro Estatal Único de Contratistas tendrá únicamente efectos informativos respecto de la inscripción de contratistas, sin que dé lugar a efectos constitutivos de derechos u obligaciones.
 
-*REFORMADO P.O. 05 DE JULIO DE 2024*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO P.O. 05 DE JULIO DE 2024*
 
 Los órganos de control interno, y el Instituto de Fiscalización Superior del Estado de San Luis Potosí en el ámbito de sus atribuciones, en cualquier tiempo podrán verificar que las obras públicas se realicen conforme a lo establecido en esta Ley, o en otras disposiciones aplicables, así como a los programas y presupuestos autorizados. Asimismo, y en el ejercicio de sus atribuciones, podrán realizar las visitas e inspecciones que estimen pertinentes a las instituciones que realicen obra pública, e igualmente podrán solicitar de los servidores públicos y de los contratistas que participen en ellas, todos los datos e informes relacionados con los actos de que se trate.
 
-*REFORMADO P.O. 05 DE JULIO DE 2024*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO P.O. 05 DE JULIO DE 2024*
 
 Los órganos de control interno, y el Instituto de Fiscalización Superior del Estado de San Luis Potosí podrán verificar la calidad de los trabajos a través de los laboratorios, instituciones educativas y de investigación, o con las personas que determine en los términos que establece la Ley, y que podrán ser aquéllos con los que cuente la institución de que se trate, siempre y cuando éstos cuenten con la capacidad necesaria para practicarla.
 
@@ -1805,19 +1805,19 @@ El resultado de las comprobaciones se hará constar en un dictamen que será fir
 
 #### Capítulo Único
 
+###### ARTÍCULO 180.
+
 *REFORMADO P.O. 01 DE OCTUBRE DE 2018*
 
 *REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 180.
 
 Quienes infrinjan las disposiciones contenidas en esta Ley, serán sancionados por el órgano de control interno que corresponda, con multa de cincuenta hasta mil veces el valor mensual de la unidad de medida y actualización vigente.
 
+###### ARTÍCULO 181.
+
 *REFORMADO P.O. 01 DE OCTUBRE DE 2018*
 
 *REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 181.
 
 El funcionario público que, en abuso de sus atribuciones y en contravención a lo establecido en este Ordenamiento, viole el sobre cerrado, o divulgue información que le haya sido proporcionada por medio del sistema CompraNet, en el cual se presenten las proposiciones a que se refiere el artículo 44 de esta Ley, con el fin de conocer en forma privilegiada la información respectiva, antes de los plazos y términos que la misma señala, será destituido de su cargo y se hará acreedor a una multa de un mil a dos mil veces el valor diario de la unidad de medida y actualización vigente, sin perjuicio de las penas que le correspondan de conformidad con la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 
@@ -1871,9 +1871,9 @@ VI. Tratándose de reincidencia, se impondrá otra sanción o multa mayor dentro
 
 En la tramitación del procedimiento para imponer las sanciones a que se refiere este Título, los órganos de control interno deberán observar lo dispuesto por el Título Cuarto, y demás aplicables del Código Procesal Administrativo para el Estado de San Luis Potosí, aplicando, supletoriamente, tanto el Código Civil, y el Código de Procedimientos Civiles para el Estado.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 187.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 Los órganos de control interno aplicarán las sanciones que procedan a los servidores públicos que infrinjan las disposiciones de esta Ley, conforme a lo dispuesto por la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
@@ -2141,9 +2141,9 @@ VI. Ordenar la firma del contrato, cuando haya resultado fundada la inconformida
 
 En los casos de las fracciones I y II de este artículo, cuando se determine que la inconformidad se promovió con el propósito de retrasar o entorpecer la contratación, se sancionará al inconforme, previo procedimiento, con multa en términos del artículo 180 de la presente Ley. Para ese efecto, podrá tomarse en consideración la conducta de los licitantes en anteriores procedimientos de contratación o de inconformidad.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 218.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 La resolución que ponga fin a la inconformidad o, en su caso, a la intervención de oficio, podrá impugnarse por el inconforme o tercero interesado mediante el recurso de revisión previsto en el Código Procesal Administrativo para el Estado de San Luis Potosí, que deberá presentarse ante la autoridad que emitió el acto impugnado, y será resuelto por el superior jerárquico; salvo que el acto provenga del titular, en cuyo caso, será resuelto por él mismo.
 
@@ -2151,9 +2151,9 @@ Cuando las resoluciones definitivas sean dictadas por dependencias del Poder Eje
 
 En atención al principio de definitividad, el juicio contencioso administrativo es improcedente contra los actos dictados dentro de los procedimientos de licitación pública, o invitación a cuando menos tres personas, contra los cuales deberá interponerse previamente la inconformidad ante el órgano de control interno competente.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 219.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 En la instancia de inconformidad y en los incidentes, serán admisibles toda clase de pruebas, con excepción de la confesional. Para el desahogo y valoración, el órgano de control interno aplicará en lo que resulte conducente, lo dispuesto por el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -2177,9 +2177,9 @@ En el caso de acreditarse que la resolución no fue cumplimentada según las dir
 
 La resolución que ponga fin al incidente previsto en este artículo, podrá impugnarse por el inconforme o tercero interesado mediante el recurso de revisión o bien, optativamente, mediante el juicio de nulidad en los términos del Código Procesal Administrativo para el Estado de San Luis Potosí.
 
-*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 224.
+
+*REFORMADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 El cumplimiento de las resoluciones y acuerdos que dicte el órgano de control interno, son de orden público e interés social, por lo que para garantizar su efectivo cumplimiento, aplicará en lo conducente lo previsto en el Código Procesal Administrativo para el Estado de San Luis Potosí. Con independencia de lo anterior, el desacato de las convocantes a las resoluciones y acuerdos que emita el órgano de control interno en los procedimientos de inconformidad, será sancionado de acuerdo a lo previsto en la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 

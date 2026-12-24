@@ -25,9 +25,9 @@ La beneficencia privada representa la actividad de los particulares encaminada a
 
 Las Instituciones de Beneficencia son creadas por particulares, su finalidad se considera de utilidad pública, no lucrativa, y el Estado las reconoce como auxiliares de la asistencia social con capacidad para poseer un patrimonio propio, destinado a la realización de sus objetivos. Se entenderán por acciones no lucrativas y de utilidad pública, los actos ejecutados por las instituciones de beneficencia con fondos particulares, sin objeto de especulación, con un fin humanitario.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 3.
+
+*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
 
 Para los efectos de esta Ley, se entiende por beneficencia privada el conjunto de acciones realizadas por particulares tendientes a modificar y mejorar las circunstancias de carácter social que impidan al individuo su desarrollo integral, así como la protección física, mental y social de personas en estado de necesidad, desprotección o desventaja física, mental o económica propiciando su incorporación plena a la sociedad.
 
@@ -51,21 +51,21 @@ Las instituciones de beneficencia podrán integrar su patrimonio con los siguien
 
 7.- Los frutos o productos de los bienes inmuebles que se destinen a los fines de dicha institución.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 5.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Únicamente las Instituciones de Beneficencia Privada constituidas en los términos de la presente Ley, quedarán exceptuadas del pago de contribuciones.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 6.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada tendrá a su cargo la supervisión de las instituciones de beneficencia establecidas en la Entidad, incluyendo aquéllas personas físicas o morales que realicen actos de beneficencia privada contenidos en esta Ley y no se hubieren constituido de acuerdo a los términos de la misma.
 
-*ADICIONADO P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 6 Bis.
+
+*ADICIONADO P.O. 11 DE ABRIL DE 2008*
 
 Todo trámite que establezca la presente Ley será competencia, en primera y única instancia, de la Junta de Beneficencia Privada, con excepción de los trámites que se refieran ya sea a la constitución o a la disolución y liquidación de instituciones de beneficencia privada, en éstos únicos dos casos se resolverán en primera instancia ante la Junta y en segunda instancia ante Gobierno del Estado, por conducto de la Secretaría General de Gobierno.
 
@@ -75,9 +75,9 @@ En éstos últimos casos el Ejecutivo del Estado tendrá un término no mayor de
 
 DE BENEFICENCIA PRIVADA
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 7.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia privada pueden ser de dos clases:
 
@@ -87,21 +87,21 @@ B).- Fundaciones de Beneficencia Privada, identificadas por sus siglas FBP.
 
 Las instituciones, organizaciones, asociaciones, que operen bajo cualquier figura legal, en calidad de persona moral y cuyo objeto sea la beneficencia privada, pero que no estén constituidas conforme al procedimiento de esta Ley, no contarán con las prerrogativas que se entienden reservadas a las Asociaciones de Beneficencia Privada y a las Fundaciones de Beneficencia Privada.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 8.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las Asociaciones de Beneficencia Privada se constituyen por personas que aportan en común bienes, sin ánimo de lucro, con el propósito de crear un beneficio social y de acuerdo a las normas establecidas por el Código Civil y la presente Ley.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 9.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Se entiende por Fundación de Beneficencia Privada, el conjunto de bienes y derechos destinados en forma gratuita y permanente mediante disposición testamentaria o en vida, en términos de esta Ley, para la creación de una institución que destine estos bienes a la realización de actos que no persigan espíritu de lucro y con fines de beneficencia. Todo ello, sin perjuicio de que las entidades así establecidas puedan recibir donaciones, aportaciones y cualquier otro beneficio concreto, que particulares, personas morales u organismos públicos les concedan.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia privada podrán, previa autorización de la Junta:
 
@@ -159,15 +159,15 @@ H).- Las bases generales de la administración y los demás datos que los fundad
 
 I).- Proyecto de Estatutos que deberán regir la Asociación.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Si la Junta de Beneficencia Privada encontrare deficiencias, situaciones no previstas por los Estatutos, incompatibilidad con las bases constitutivas o con esta Ley, así lo hará saber a los interesados, dentro de los siguientes quince días hábiles a que fuera recibida la documentación, enviándoseles el proyecto de estatutos y haciéndoseles las observaciones pertinentes. En todo caso, los interesados gozarán de un plazo no mayor de treinta días hábiles para presentar a la Junta las observaciones o modificaciones que incorporen para ajustarse a las indicaciones formuladas.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Recibido el escrito de estatutos, así como en su caso, los datos complementarios, la Junta emitirá, dentro del término de quince días hábiles, el proyecto de resolución respectivo, remitiéndolo al Ejecutivo del Estado para que resuelva lo conducente.
 
@@ -253,15 +253,15 @@ La Junta de Beneficencia Privada representará a la fundación que pretenda cons
 
 Presentado el proyecto de estatutos, la Junta examinará si está de acuerdo con la voluntad del fundador expresada en el testamento y si en general reúne los requisitos establecidos por la Ley.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Cuando alguna persona incluya en su disposición testamentaria que todos o parte de sus bienes se destinen a la beneficencia privada, sin hacer designación a alguna institución en particular, la Junta, seleccionará la institución a la que se otorgarán dichos bienes, exponiendo las razones que motivaron su determinación, o bien dentro de las necesidades de la comunidad creará alguna, si es que para ello basten los bienes que dejare el testador, esta determinación será definitiva y deberá estar a lo previsto en los artículos 1195 y 1227 del Código Civil. Las instituciones designadas ocurrirán al juicio sucesorio.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 En relación con lo dispuesto en la parte final del artículo anterior o cuando el testador dejare bienes para la creación de una nueva fundación, la Junta procederá en la forma siguiente:
 
@@ -273,9 +273,9 @@ II.- Designará, de no haberlo hecho el testador, a un grupo de personas que for
 
 Se presentarán en el juicio sucesorio relativo para deducir los derechos que le correspondan las instituciones que por disposición testamentaria, hayan sido señalados como beneficiarios; en su defecto, lo hará en su nombre la citada Junta de Beneficencia Privada.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada está facultada para que, los instrumentos que por disposición testamentaria se hubieren otorgado para constituir una fundación, se ajusten en lo conducente, sin afectar el objetivo del testador y a fin de hacer posible la materialización de su voluntad.
 
@@ -287,9 +287,9 @@ Los herederos darán aviso a la Junta de los bienes objeto de la sucesión que s
 
 El albacea o ejecutor testamentario no podrá gravar, ni enajenar los bienes de la sucesión en que tenga interés la beneficencia, sin previa autorización de la Junta, la que sólo se dará, si se justifica que dicha operación es necesaria par consolidarla.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 Los Notarios deberán enviar a la Junta, en un término de ocho días hábiles a la fecha de la autorización de un instrumento que se otorgue en su protocolo, testimonio de la escritura respectiva, donde conste cualquier operación en la que intervenga alguna institución de beneficencia y vigilará que, en su caso, se inscriban tales actos en el Registro Público de la Propiedad y del Comercio”.
 
@@ -297,9 +297,9 @@ Los Notarios deberán enviar a la Junta, en un término de ocho días hábiles a
 
 Los Notarios al autorizar contratos donde intervenga alguna institución de beneficencia privada, lo comunicarán a la Junta.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los Notarios que autoricen algún testamento público abierto que contenga disposiciones para constituir una fundación de beneficencia privada, están obligados a dar aviso a la Junta de la existencia de esas disposiciones y remitirle copia simple de ellas dentro del término de ocho días hábiles, contados desde la fecha en que lo hayan autorizado definitivamente.
 
@@ -343,9 +343,9 @@ Son derechos de los fundadores:
 
 5).- Incluir en el acta fundacional lo que estimen conveniente, siempre y cuando no sea contrario a la Ley.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 43o.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 El conjunto de patronos de una institución se denomina Patronato. Corresponde al Patronato la representación legal y la administración de las instituciones de beneficencia privada.
 
@@ -395,17 +395,17 @@ Son causas de remoción de los patronos:
 
 7).- La ejecución de gastos o inversiones no previstas en su presupuesto, sin autorización previa de la Junta, siempre que de ello se derive grave perjuicio para la institución que representa.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Si un patrono se encuentra en alguna de las hipótesis previstas en el artículo anterior, la Junta, lo hará de su conocimiento para que exponga, dentro del término de cinco días hábiles, lo que a su derecho convenga, rinda las pruebas y los alegatos de su intención; la Junta emitirá la resolución que corresponda.
 
 Si se determina la remoción del cargo del patrono, se procederá a la sustitución en la forma que prevengan los estatutos o en su defecto según, lo previsto en la presente Ley.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los patronos, directores, administradores y encargados por cualquier título del funcionamiento de establecimientos de instituciones de beneficencia, tendrán los siguientes objetivos:
 
@@ -441,9 +441,9 @@ Los patronos, en el ejercicio de sus funciones, no se obligan individualmente, p
 
 Las instituciones de beneficencia en su administración deberán actuar conforme lo previsto en esta Ley y los estatutos que les dieron origen.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones reguladas por esta Ley, cuidarán de cumplir el objetivo para el que fueron constituidas y proveerán lo necesario para la atención, buen trato y mejor formación de las personas que estén a su cuidado.
 
@@ -451,41 +451,41 @@ Las instituciones reguladas por esta Ley, cuidarán de cumplir el objetivo para 
 
 En su administración las instituciones de beneficencia privada, observarán además de cuidar el cumplimiento de la disposición anterior; que sus recursos y sistemas administrativos se encaucen directamente a sus objetivos, evitando gastos administrativos u operativos que no sean estrictamente necesarios.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los patronos, directores o administradores de las instituciones de beneficencia privada, al ejecutar actos de dominio, deberán obtener la autorización previa de la Junta de Beneficencia Privada, respecto de la conveniencia en realizar tal operación.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia privada que tengan su domicilio legal fuera de la Entidad, pero con establecimientos dentro de la misma, se ajustarán por lo que corresponde a dichos establecimientos, a la organización y funcionamiento previsto por esta Ley.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 55.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia privada domiciliadas en la Entidad, que deseen cambiar su domicilio fuera del mismo, solicitarán autorización.
 
 La Junta de Beneficencia Privada resolverá lo conducente.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia privada, cuando por el transcurso del tiempo vengan a ser incompatibles con las nuevas necesidades sociales, o inútiles para remediarlas, subsistirán, adecuándose su objeto por otro que le sea análogo y adaptable a las nuevas necesidades. De igual forma, se aplicarán los bienes de una fundación o asociación, cuando lleguen a ser insuficientes para realizar el fin propuesto. En ambos casos, se respetarán las disposiciones relativas de los fundadores y se oirá a los patronos o representantes.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 En el supuesto de no poder substituirse el objeto de una institución de beneficencia privada por otro análogo, los bienes pasarán a la institución que designe la Junta.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las declaraciones a que se refieren los artículos anteriores, se harán por petición de la Junta de Beneficencia Privada mediante Decreto expedido por el Ejecutivo del Estado.
 
@@ -497,9 +497,9 @@ Las fundaciones y asociaciones sujetas a esta Ley, procurarán la capacitación 
 
 Antes del 1o. de diciembre los Patronatos informarán a la Junta sobre las actividades a realizar para el año siguiente, al igual que respecto a su presupuesto de ingresos y egresos.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 61.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta, con el objeto de apoyar a las instituciones, hará las observaciones que estime convenientes sobre los presupuestos presentados por éstas, a fin de que en un plazo de quince días hábiles realicen las adecuaciones conducentes; de resultar insuficiente el presupuesto respectivo procurará brindarles ayuda.
 
@@ -515,9 +515,9 @@ Todo gasto o inversión no previsto en el presupuesto, que tenga el carácter de
 
 En casos urgentes y necesarios los gastos extraordinarios de conservación o de reparación y los que demande el sostenimiento de los establecimientos, se efectuarán, comunicando a la Junta la modificación de la partida presupuestal correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE AGOSTO DE 2000*
 
 Las instituciones, con el propósito de dar a conocer los resultados de sus actividades, remitirán a la Junta de Beneficencia Privada anualmente antes del 30 de abril, un informe. El primer informe deberá contener:
 
@@ -557,9 +557,9 @@ Las instituciones de beneficencia privada llevarán registros contables, en los 
 
 Los registros contables y actas de consejo, así como los demás documentos que sean importantes para determinar la situación y las actividades de la institución, se conservarán por los Patronatos a disposición de la Junta en el domicilio de la institución, procurando mantenerlos en orden y al corriente.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones que esta Ley regula llevarán un libro de actas en el que asentarán los acuerdos de todas las juntas que celebre el Patronato, y en el cual deberá incluirse cualquier otro acto de importancia que se relacione con la institución, a fin de mantener actualizada su historia.
 
@@ -567,9 +567,9 @@ Las instituciones que esta Ley regula llevarán un libro de actas en el que asen
 
 LAS INSTITUCIONES PARA ALLEGARSE FONDOS
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 69.
+
+*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
 
 Los Patronatos de las instituciones de beneficencia privada, podrán, entre otras cosas, solicitar donativos y organizar colectas, rifas, tómbolas o loterías, y en general, toda clase de eventos o de diversiones, para incrementar su capital y destinar los productos que obtengan, a la ejecución de actos relativos a su objeto. En estos casos comunicarán previamente dicha circunstancia a la Junta de Beneficencia Privada.
 
@@ -585,9 +585,9 @@ Las instituciones de beneficencia, al realizar los actos a que se refiere el Art
 
 INSTITUCIONES DE BENEFICENCIA PRIVADA
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los Patronatos podrán modificar el objeto de las instituciones de beneficencia privada o proceder a disolverlas, en términos de lo dispuesto por el artículo 6 Bis de esta Ley.
 
@@ -595,17 +595,17 @@ Los Patronatos podrán modificar el objeto de las instituciones de beneficencia 
 
 Derogado (P.O. 11 DE ABRIL DE 2008)
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Cualquier resolución emitida con el carácter de definitiva, provenga de la Junta de Beneficencia Privada o del Ejecutivo Estatal, se hará del conocimiento de la Institución respectiva, otorgando un plazo de quince días hábiles para su cumplimiento de lo que informará dicha Institución.
 
 En todo caso, la Institución inconforme podrá solicitar la revocación de dicha resolución ante la Junta o ante el Ejecutivo del Estado por conducto de la Secretaría General de Gobierno, según corresponda, los que tendrán un plazo de diez días hábiles para dictaminar lo procedente; en el entendido de que la resolución que recaiga tendrá el carácter de definitiva.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 75.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia privada, podrán fusionarse o escindirse, previa aprobación de la Junta de Beneficencia.
 
@@ -619,9 +619,9 @@ Las instituciones que pretendan fusionarse, harán del conocimiento de la Junta 
 
 En caso que la fusión extinga alguna institución, se indicará el sistema a seguir para la liquidación de sus pasivos, cumplimiento de obligaciones y forma de no interrumpir o terminar de prestar los servicios vigentes en el momento de la fusión.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 78.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Una vez dictaminada por la Junta la documentación respectiva, emitirá su resolución dentro de los siguientes quince días hábiles, la cual se enviará al Ejecutivo del Estado para su publicación en el Periódico Oficial del Estado.
 
@@ -643,41 +643,41 @@ b).- La Secretaría de Desarrollo Social;
 
 c).- La Junta de Beneficencia Privada.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría de Desarrollo Social fomentará la solidaridad social y promoverá, entre las instituciones de beneficencia privada, su más estrecha coordinación.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría de Desarrollo Social brindará asesoría a las Instituciones de Beneficencia Privada que así lo soliciten, procurando una permanente relación entre ésta y su similar del sector público.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Los programas y políticas que el sector público presta en materia de asistencia social a través de la Secretaría de Desarrollo Social, por conducto de la Junta, serán comunicados y puestos a disposición de las Instituciones de Beneficencia Privada, así como los sistemas de capacitación de personal que para elevar los niveles de atención fueren susceptibles de implementarse.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría de Desarrollo Social servirá de conducto con las diversas autoridades para facilitar a las Instituciones de Beneficencia Privada el desarrollo de sus actividades.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 83 Bis.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada del Estado de Nuevo León, es un organismo ciudadano, de interés público y de carácter honorífico, auxiliar del Ejecutivo del Estado, cuyo objeto es fomentar y regular todo lo relacionado con las instituciones de beneficencia privada.
 
 El Ejecutivo del Estado, a través de la Secretaría de Finanzas y Tesorería General del Estado, asignará a la Junta de Beneficencia Privada el presupuesto anual que se autorice por el Congreso en la Ley de Egresos respectiva, para el cumplimiento de sus funciones.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 84.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada se integrará por cinco vocales, que serán designados por el Ejecutivo del Estado de las propuestas de candidatos que le presente la Junta en funciones, los cuales deberán de reunir los requisitos legales y haberse distinguido por su participación en actos de beneficencia privada.
 
@@ -687,9 +687,9 @@ Los vocales que integran la Junta contarán con voz y voto, y su participación 
 
 La Junta contará con un Presidente que será elegido por los vocales de entre sus miembros y durará en el cargo el tiempo que acuerden los mismos integrantes de la Junta.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 84 Bis.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
 
 Para ser vocal de la Junta, se deberán cumplir los siguientes requisitos:
 
@@ -707,9 +707,9 @@ V. Tener conocimiento y experiencia en el ámbito de la beneficencia social; y
 
 VI. No ser patrono o empleado de alguna institución de beneficencia privada al día de su nombramiento.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 85.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los integrantes de la Junta de Beneficencia Privada durarán en su encargo cinco años, pudiendo ser designados nuevamente al término del período correspondiente, cuantas veces se considere necesario para el adecuado cumplimiento de los fines de la Junta.
 
@@ -729,9 +729,9 @@ Sin perjuicio de lo señalado, podrá sustituirse a los vocales integrantes de l
 
 7\. El afectar con su actuar el interés de la beneficencia privada, en cuyo caso será removido en forma inmediata por el Ejecutivo.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 86.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada contará con un Secretario con voz pero sin voto, el cual no será considerado como miembro integrante de la Junta.
 
@@ -739,9 +739,9 @@ El Secretario de la Junta será designado por el Ejecutivo del Estado a propuest
 
 #### CAPITULO UNICO · DE LA JUNTA DE BENEFICENCIA PRIVADA
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 87.
+
+*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
 
 La Junta de Beneficencia Privada tendrá las siguientes atribuciones:
 
@@ -821,9 +821,9 @@ e) Que los establecimientos, equipo e instalaciones sean adecuados, seguros e hi
 
 f) Que se respete la dignidad y los derechos humanos de los beneficiarios, de acuerdo con las disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTÍCULO 87 Bis.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
 
 El Presidente de la Junta de Beneficencia Privada tendrá las siguientes funciones:
 
@@ -851,9 +851,9 @@ XI. Informar a los donantes o aportadores de recursos económicos o materiales, 
 
 XII. Las demás que le confiera esta Ley.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 87 Bis I.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
 
 El Secretario de la Junta tendrá las siguientes funciones:
 
@@ -875,9 +875,9 @@ VIII. Servir de enlace con las autoridades competentes del Ejecutivo Estatal par
 
 IX. Las demás que le confiera esta ley o la Junta.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 88.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta deberá celebrar sesiones ordinarias al menos una vez al mes, el día y hora que acuerde la misma y podrá celebrar sesiones extraordinarias cuando así lo determine su Presidente o dos de sus vocales. Las sesiones ordinarias y extraordinarias serán válidas con la asistencia de al menos tres de los integrantes de la Junta. Las resoluciones se tomarán por mayoría de los votos de los presentes, en caso de empate, el Presidente tendrá voto de calidad.
 
@@ -889,21 +889,21 @@ La Junta se reunirá, además, cada vez que sea requerida directamente para ello
 
 De todas las reuniones de la Junta, se levantará un acta en la que se asentarán los acuerdos que se tomen y que firmarán los que en ella participan, remitiendo copia de la misma a la Secretaría de Desarrollo Social.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 89.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Cuando el Presidente o dos vocales soliciten que se celebre una reunión extraordinaria fuera del calendario aprobado, deberán incluir en la convocatoria los asuntos que se pretenda tratar.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 90.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada a través de sus miembros o de terceros designados por ésta, realizará visitas periódicas a las instituciones para verificar el cumplimiento de sus objetivos, conocer su situación y atender sus necesidades.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 90 Bis.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2008*
 
 Para efectos del artículo anterior, la Junta designará visitadores, quienes deberán satisfacer los requisitos siguientes:
 
@@ -933,29 +933,29 @@ Las personas designadas por la Junta para practicar la visita, no podrán public
 
 Los visitadores entregarán a la Junta la memoria respectiva, haciendo las observaciones que estimen convenientes para la mejor marcha de la institución.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 93.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los patronos o funcionarios de las instituciones de beneficencia privada deberán dar facilidades a los visitadores de la Junta y ésta dará a conocer el resultado correspondiente al Ejecutivo del Estado.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 94.
+
+*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
 
 La Secretaría de la Contraloría General del Estado, intervendrá a solicitud de la Junta de Beneficencia Privada, como órgano auxiliar de ésta y podrá implementar sistemas y métodos para auxiliar en el buen funcionamiento y cumplimiento adecuado del objeto de las instituciones de Beneficencia Privada.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 95.
+
+*REFORMADO, P.O. 16 DE AGOSTO DE 2000*
 
 La Secretaría de la Contraloría General del Estado, en caso que la Junta de Beneficencia Privada lo solicite, verificará el inventario de los bienes afectos a las Instituciones de Beneficencia.
 
 ### TITULO QUINTO · DE LA EXTINCION DE LAS INSTITUCIONES
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 96.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las Instituciones por solicitud de sus representantes, de la Junta de Beneficencia Privada o de oficio por el Ejecutivo del Estado, mediante declaratoria de éste, podrán extinguirse. La extinción procederá cuando se actualice algunos de los siguientes supuestos:
 
@@ -973,9 +973,9 @@ V. Por agotarse los bienes destinados a su objeto.
 
 Derogado.(P.O. 11 DE ABRIL DE 2008)
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 98.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La declaratoria de extinción que de una institución de beneficencia privada haga el Ejecutivo del Estado, la privará de su carácter de auxiliar del Estado para el fin de utilidad pública que se le reconoció y sólo, podrá en lo sucesivo, ejercitar los derechos y cumplir con las obligaciones indispensables para su liquidación.
 
@@ -987,9 +987,9 @@ Una vez hecha la declaratoria de extinción, se procederá a liquidar la institu
 
 INSTITUCIONES DE BENEFICENCIA PRIVADA
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 100.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las instituciones de beneficencia que pretendan disolverse, deberán presentar la solicitud correspondiente ante la Junta de Beneficencia Privada.
 
@@ -997,9 +997,9 @@ Las instituciones de beneficencia que pretendan disolverse, deberán presentar l
 
 La solicitud de disolución que el patronato de la institución remita a la Junta, incluirá el programa para concluir los negocios que la institución tuviere pendientes al momento de la disolución y el destino que habrá de darse a los bienes restantes, una vez practicada la liquidación y concluidos todos los asuntos que la institución tuviere pendientes.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 102.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Si la Junta de Beneficencia Privada resuelve la disolución de la institución, en la misma se designará uno o más liquidadores, que podrán o no ser miembros del Patronato, ajustándose para dicha determinación a los términos previstos en los estatutos.
 
@@ -1011,9 +1011,9 @@ El acuerdo que no provea de conformidad una solicitud para declarar disuelta una
 
 El patronato de la institución protocolizará ante notario público la resolución que declare la disolución, así como el nombramiento de los liquidadores y enviará a la Junta, la Escritura Pública una vez registrada.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 105.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Cuando se disuelva y liquide una institución de Beneficencia Privada, los fondos de ésta servirán para cubrir los pasivos. Si hubiere remanente, la Junta de Beneficencia, a propuesta del Patronato, elegirá a cuál o cuáles instituciones le será entregado el mismo o si procede el crear una nueva institución, de preferencia entre las que tengan un objeto análogo a la extinguida.
 
@@ -1047,9 +1047,9 @@ Los liquidadores tendrán las siguientes facultades:
 
 6).- Obtener del Registro Público la cancelación de la inscripción de la institución una vez concluida la liquidación.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 108.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La Junta de Beneficencia Privada, por causa grave, podrá remover a los liquidadores nombrados y extender nuevos nombramientos, los que se inscribirán en el Registro Público de la Propiedad y del Comercio.
 
@@ -1065,15 +1065,15 @@ Los notarios públicos no autorizarán ningún documento donde se proceda a la l
 
 ### TITULO SEXTO · RESPONSABILIDADES Y RECONOCIMIENTOS
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 111.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los titulares, patronos, representantes, administradores, directores y empleados de las instituciones de Beneficencia y las demás autoridades, órganos y particulares vinculados con las mismas, serán responsables por los actos que realicen en contravención a lo dispuesto por esta Ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 16 DE AGOSTO DE 2000*
-
 ###### ARTICULO 112.
+
+*REFORMADO PRIMER PARRAFO, P.O. 16 DE AGOSTO DE 2000*
 
 Son infracciones para los efectos de la presente Ley, las siguientes:
 
@@ -1091,9 +1091,9 @@ IV.- El autorizar, los notarios, sin aviso previo, ni aprobación de la Junta, a
 
 V.- No rendir los jueces, a la Junta, los informes previstos por esta Ley o no cumplir con las obligaciones que este ordenamiento fija dentro del trámite de los juicios sucesorios que a la Beneficencia Privada interesan.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 113.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Las sanciones que resulten con motivo de infracciones a la presente Ley, serán impuestas por el Ejecutivo del Estado, por conducto de la Secretaría de Finanzas y Tesorería General del Estado y comprenderán:
 
@@ -1111,9 +1111,9 @@ IV.- Suspensión de la institución de beneficencia,
 
 V.- Clausura o extinción de la institución de beneficencia.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 114.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 La violación a lo dispuesto por la fracción I del artículo 112 se sancionará con una multa de quinientas a seiscientas cuotas, que se hará efectiva a los responsables, para no afectar los fondos de la institución y además, si resultare socialmente conveniente, se procederá a su liquidación en los términos del artículo 99.
 
@@ -1121,15 +1121,15 @@ La violación a lo dispuesto por la fracción I del artículo 112 se sancionará
 
 Los casos de infracción a que se refiere la fracción II del Artículo 112o. se sancionarán con amonestación o apercibimiento; sin perjuicio de poder aplicar la multa que se estime conveniente o alguna de las sanciones preceptuadas por el Artículo 119o.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 Los casos de contravención a la fracción III del artículo 112 se sancionarán con amonestación en el primer caso, y si hay reincidencia se le aplicará una multa de quinientas a tres mil cuotas, a los responsables para no afectar los fondos de la institución, más los daños y perjuicios que se hubieren ocasionado; independientemente de las sanciones que pudieran corresponderle conforme a otro ordenamiento legal; y en caso grave se procederá a la clausura o extinción de la institución respectiva.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2008*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2008*
 
 El desacato por los Notarios a que alude el supuesto previsto por la fracción IV del artículo 112 se sancionará por el Ejecutivo del Estado, con una multa de mil a tres mil cuotas, al momento de cometerse la infracción y en caso de reincidencia con suspensión en el desempeño de sus funciones, hasta por el término de seis mes, por conducto de la autoridad competente.
 
@@ -1137,9 +1137,9 @@ El desacato por los Notarios a que alude el supuesto previsto por la fracción I
 
 La infracción por los jueces a la fracción V del Artículo 112o., se sancionará por conducto de la autoridad competente, con suspensión en el desempeño de su cargo por el término de un mes y en caso de reincidencia con destitución definitiva.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 118 Bis.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Para los efectos de los artículos anteriores, se entenderá por cuota, el valor diario de la Unidad de Medida y Actualización.
 

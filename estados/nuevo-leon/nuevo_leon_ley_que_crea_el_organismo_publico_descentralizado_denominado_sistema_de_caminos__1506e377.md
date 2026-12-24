@@ -221,9 +221,9 @@ X.- Nombrar, suspender y remover, en su caso, a los trabajadores que presten sus
 
 XI.- Las demás que le confiera esta Ley, el reglamento interior del Organismo y el Consejo de Administración.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Para llevar a cabo las labores de vigilancia de la operación del Organismo, habrá un Comisario designado por el Ejecutivo Estatal a propuesta de la Contraloría y Transparencia Gubernamental en los términos de la Ley Orgánica de la Administración Pública y de las demás disposiciones aplicables.
 

@@ -33,9 +33,9 @@ LEY DE PROTECCIÓN CONTRA LA EXPOSICIÓN AL HUMO DEL TABACO DEL ESTADO DE AGUASC
 
 La presente Ley es de orden público, interés social y de observancia general en todo el Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 2°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 La presente Ley tiene por objeto, además de proteger los derechos de los no fumadores, a vivir y convivir en espacios cien por ciento libres de humo de tabaco y emisiones, lo siguiente:
 
@@ -165,9 +165,9 @@ XXVI. Vapor: A las emisiones que se desprenden del encendido, inhalación y exha
 
 Todo dispositivo electrónico que contenga tabaco o nicotina, o bien que emita vapor, estará sujeto a la misma normatividad establecida por la presente Ley.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Salvo disposición expresa, son supletorias del presente ordenamiento las disposiciones de la Ley General, Ley General de Salud, la Ley de Salud, la Ley del Procedimiento Administrativo del Estado de Aguascalientes, y los códigos y legislaciones municipales aplicables.
 
@@ -175,9 +175,9 @@ Salvo disposición expresa, son supletorias del presente ordenamiento las dispos
 
 En caso de duda sobre el alcance en la aplicación de alguna de las disposiciones establecidas por esta Ley, prevalecerá aquella interpretación más favorable a la protección de la salud de acuerdo con los objetivos generales y específicos de esta Ley
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JULIO DE 2024*
-
 #### CAPÍTULO SEGUNDO · LOS ESPACIOS 100% LIBRES DE HUMO DE TABACO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JULIO DE 2024*
 
 ###### Artículo 7°.
 
@@ -279,23 +279,23 @@ VI. En caso de incumplimiento a las disposiciones contenidas en esta Ley, por un
 
 La señalética a la que se refiere la Fracción I de este Artículo, deberá cumplir con las leyendas establecidas en la Ley General y será complementada por la autoridad sanitaria federal y la responsable en el estado de Aguascalientes.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Para asegurar el derecho a la protección de la salud de las personas, de conformidad con la Ley y demás disposiciones jurídicas aplicables, será obligación de la persona propietaria, administradora o responsable de un espacio cien por ciento libre de humo de tabaco y emisiones, cuando una persona esté fumando, consumiendo o tenga encendido cualquier producto de tabaco o de nicotina en dicho lugar, en primera instancia, solicitarle que inmediatamente deje de fumar y apague su cigarro o cualquier otro producto de tabaco o de nicotina que haya encendido; de no hacer caso a la indicación, exigirle se retire del espacio cien por ciento libre de humo de tabaco y emisiones, y se traslade a la zona exclusivamente para fumar ubicada en espacio al aire libre; si opone resistencia buscar la asistencia de la autoridad correspondiente o solicitar el apoyo de la policía, a efecto de que ponga a disposición al infractor ante el Juez Municipal competente.
 
 La responsabilidad de los propietarios, poseedores o administradores, a que se refiere el presente artículo terminará en el momento en que den aviso a la autoridad correspondiente, para lo cual deberá contar con la clave de reporte que para tal efecto debe emitir la autoridad.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 Corresponde al ISSEA la vigilancia del cumplimiento de esta ley y demás disposiciones legales aplicables; mediante visitas de verificación sanitaria o informes de verificación de acuerdo con lo establecido en el Título Décimo Quinto de la Ley de Salud y sus reglamentos.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 Corresponde al ISSEA la aplicación de medidas de seguridad consistentes en la suspensión de trabajos o servicios, el aseguramiento de productos para proteger la salud de la población, independientemente de las sanciones que correspondan.
 
@@ -309,21 +309,21 @@ Los integrantes de las Asociaciones de Padres de Familia deberán coadyuvar en l
 
 #### CAPÍTULO CUARTO · LAS AUTORIDADES COMPETENTES Y SUS ATRIBUCIONES
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 El ISSEA, será la responsable de la difusión, atención, aplicación, cumplimiento y sanción de la presente Ley. En caso de crear programas articulados con otras Dependencias, Institutos, Asociaciones Civiles, Organismos o Poderes Públicos, el Instituto tendrá la autoridad de coordinar los programas.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 El ISSEA obtendrá un poder amplio para dictar las medidas administrativas necesarias para el cumplimiento de los objetivos de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2020*
 
 El ISSEA ejercerá las atribuciones y acciones de regulación, control y fomento sanitarios que correspondan en el ámbito de su competencia y tendrá las siguientes facultades:
 
@@ -339,9 +339,9 @@ V. Informar a los Órganos Interno (sic) de Control de las Dependencias e Instit
 
 VI. Vigilar la publicidad sobre el objeto de la presente Ley le competa y demás disposiciones jurídicas aplicables. (Sic)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2020*
 
 El ISSEA, y a través de la Dirección del Área de Salud Mental y Adicciones, ejercerá las siguientes facultades:
 
@@ -497,9 +497,9 @@ Las acciones implementadas se realizarán con absoluto respeto a los derechos hu
 
 #### CAPÍTULO SÉPTIMO · LA PARTICIPACIÓN Y DENUNCIA CIUDADANA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2020*
 
 El ISSEA, promoverá la participación ciudadana en la presente materia de prevención del tabaquismo y el control de los productos del tabaco, mediante las siguientes acciones:
 
@@ -531,15 +531,15 @@ X. Coordinación con los Ayuntamientos.
 
 Toda persona podrá presentar ante la autoridad competente una denuncia en caso de que observe el incumplimiento de las obligaciones establecidas en esta Ley, su reglamento y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 La autoridad competente salvaguardará la identidad e integridad de la persona denunciante. Queda prohibido para toda autoridad, empresa, organización, asociación, entidad o persona, tomar represalia o discriminar a quien haya realizado reporte, denuncia o suministre información que fundamente el incumplimiento a la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 El ISSEA promoverá e involucrará la participación de la Sociedad Civil en la difusión de la denuncia para el cumplimiento integral de la presente Ley, para lo cual deberá:
 
@@ -547,9 +547,9 @@ I. Realizar talleres de capacitación sobre la nocividad del consumo y la exposi
 
 II. Informar sobre las diferentes estrategias de control de tabaco.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 El ISSEA instalará una línea telefónica con acceso gratuito, y una aplicación electrónica amigable para que los ciudadanos puedan:
 
@@ -559,9 +559,9 @@ II. Efectuar denuncias, quejas, sugerencias, de los Espacios 100% Libres de Humo
 
 #### CAPÍTULO OCTAVO · LAS INFRACCIONES, SANCIONES Y SU PROCEDIMIENTO ADMINISTRATIVO
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 Constituyen infracciones a los efectos de esta Ley, toda acción u omisión en su cumplimiento, así como quien permita, fomente o tolere que alguna de estas conductas, sean desarrolladas por cualquier persona. El ISSEA verificará el cumplimiento de esta Ley.
 
@@ -615,9 +615,9 @@ En caso de reincidencia se aplicará el doble de la sanción económica impuesta
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa equivalente de diez hasta diez mil veces el valor diario de la UMA vigente.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 La recaudación de las sanciones económicas derivadas de la violación a la presente ley, será destinada de manera etiquetada al Programa Contra el Tabaquismo y relacionados al consumo y exposición al humo de tabaco, implementado por el ISSEA.
 

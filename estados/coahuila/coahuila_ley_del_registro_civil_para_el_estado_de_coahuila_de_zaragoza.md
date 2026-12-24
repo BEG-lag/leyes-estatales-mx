@@ -236,9 +236,9 @@ VIII. El octavo, actas de terminación de los pactos civiles de solidaridad.
 
 Toda acta deberá inscribirse en el número de ejemplares que correspondan al registro y en ellos, deberán constar las firmas autógrafas o electrónicas de la o el Oficial y de quienes comparecen, cuando así corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2019*
 
 Las actas del Registro Civil sólo se inscribirán en las formas siguientes: nacimiento, reconocimiento de hijos e hijas, matrimonio, defunción, divorcio, registro de pacto civil de solidaridad y terminación del mismo, inscripción de las sentencias ejecutoriadas que declaren la ausencia, la declaración especial de ausencia, la presunción de muerte, la tutela, las que declaren la necesidad de asistencia y representación para administrar bienes
 
@@ -582,17 +582,17 @@ Cuando de una exhumación se desprenda que la causa de la muerte es distinta a l
 
 DE MUERTE O LA NECESIDAD DE ASISTENCIA O REPRESENTACIÓN PARA ADMINISTRAR BIENES
 
-*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2019*
 
 Las y los Oficiales, así como la Dirección, al recibir de la autoridad judicial copia certificada de la ejecutoria que declare la necesidad de asistencia o representación para administrar bienes o la que declare la ausencia, la que decrete la declaración especial de ausencia o la presunción de muerte, en los términos de la Ley para la Familia, tendrán la obligación de levantar el acta en el formato de inscripción que corresponda insertando en el mismo la parte resolutiva de la sentencia judicial que se comunica, efectuando además, la anotación marginal respectiva en el acta de nacimiento a que pertenezca, previo pago de los derechos correspondientes.
 
 También deberá requerir de las o los interesados la Clave Única de Registro de Población de la persona a que se refiera la inscripción.
 
-*REFORMADO, P.O.18 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO, P.O.18 DE OCTUBRE DE 2019*
 
 Cuando cese la necesidad de asistencia o representación para administrar bienes o se presente la persona declarada ausente o con declaración especial de ausencia o cuya muerte se presumía, la autoridad que corresponda, dará aviso a la Oficialía y a la Dirección, para que se cancele el acta relativa y la anotación que se hubiere hecho en el acta de nacimiento respectiva.
 
@@ -1124,9 +1124,9 @@ III. Pago de derechos correspondientes.
 
 La Dirección dentro de los tres días hábiles siguientes a la presentación de la solicitud, y una vez verificada la extemporaneidad del registro en los archivos y base de datos, procederá a extender la constancia respectiva.
 
-*REFORMADO, P.O.22 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O.22 DE NOVIEMBRE DE 2019*
 
 La Dirección del Registro Civil será la única entidad facultada para expedir las constancias de concubinato, o en su caso de cesación, a las personas interesadas, lo anterior sin ningún tipo de discriminación, especialmente por género u orientación sexual, verificando que previamente se cumpla lo que dispone el artículo 248 y demás disposiciones relacionadas con el concubinato, contenidas en la Ley para la Familia de Coahuila de Zaragoza.
 

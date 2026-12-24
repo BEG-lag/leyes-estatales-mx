@@ -25,9 +25,9 @@ El Patronato de la Feria Nacional de San Marcos es un organismo público, descen
 
 Para todos los efectos legales, el Patronato tiene personalidad jurídica, patrimonio propio y domicilio en la ciudad de Aguascalientes.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2023*
 
 Es objeto del Patronato la organización, fomento y comercialización de la Feria Nacional de San Marcos; y a lo largo del año toda clase de ferias, eventos y espectáculos en el Estado de Aguascalientes.
 
@@ -57,9 +57,9 @@ Dichos bienes, así como los actos y contratos que celebre el propio Patronato e
 
 El Patronato se considerará de acreditada solvencia y no estará obligado a constituir depósitos ni fianzas legales.
 
-*REFORMADO, P.O. 3 DE ENERO DE 1999*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 3 DE ENERO DE 1999*
 
 Lo que el Patronato recaude con motivo de la Feria Nacional de San Marcos por los conceptos establecidos en esta Ley, se aplicará a cubrir sus propios gastos y el resto se entregará como donativo en la proporción del 85% para el DIF Estatal y 15% para el DIF del Municipio de Aguascalientes.
 
@@ -71,9 +71,9 @@ Los bienes inmuebles que llegue a adquirir el Patronato de la Feria Nacional de 
 
 De su Integración
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2023*
-
 ###### ARTICULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2023*
 
 El Patronato de la Feria Nacional de San Marcos se compondrá de un Presidente, un Secretario, un Tesorero, y seis vocales.
 
@@ -183,9 +183,9 @@ XIII.- Proponer el nombramiento del personal técnico y administrativo necesario
 
 XIV.- Establecer los sistemas de control necesarios para alcanzar las metas y objetivos propuestos, siempre y cuando se encuentren apegados a la legislación correspondiente.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2023*
 
 El Secretario y el Tesorero del Patronato, participarán con voz y voto en las sesiones del Patronato, tendrán las facultades y obligaciones que señale el Reglamento Interior del propio Patronato.
 
@@ -203,9 +203,9 @@ El Municipio de Aguascalientes otorgará al Patronato un descuento del 15% en el
 
 El órgano de vigilancia del Patronato estará integrado por un Comisario Público propietario y un suplente, designados por la Contraloría General del Gobierno del Estado.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2023*
 
 El Comisario Público evaluará el desempeño general y por funciones del Patronato; realizará estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente, prestaciones e inversión; y en general, solicitará la información y efectuará los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que la Contraloría del Estado le asigne específicamente conforme a la Ley; así mismo participará en las sesiones del Patronato con voz.
 
@@ -219,9 +219,9 @@ Las dependencias del Gobierno del Estado y del Municipio de Aguascalientes, debe
 
 #### CAPITULO V · Del Régimen Laboral
 
-*REFORMADO, P.O. 3 DE ENERO DE 1999*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 3 DE ENERO DE 1999*
 
 El personal del Patronato de la Feria Nacional de San Marcos se regirá por las disposiciones del Estatuto de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios y Organismos Descentralizados.
 

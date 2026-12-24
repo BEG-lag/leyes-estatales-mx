@@ -19,9 +19,9 @@ congress_last_reform: '2026-11-17'
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 05 DE MARZO DE 2019*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO, P.O. 05 DE MARZO DE 2019*
 
 Esta Ley es de orden público, interés social y de observancia en el territorio del Estado; tiene por objeto, propiciar la prevención, mitigación de gases de efecto invernadero y adaptación de y al cambio climático, mediante la expedición del programa estatal en la materia.
 
@@ -117,9 +117,9 @@ VII. Transversalidad: enfoque de coordinación, cooperación y articulación en 
 
 Para la atención y prevención de los efectos del cambio climático, el Ejecutivo del Estado, por conducto de la Secretaría, coordinará las acciones de las dependencias y entidades de la administración pública estatal.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
 
 La Secretaría diseñará, formulará e instrumentará las políticas estatales para la prevención y mitigación de emisiones de gases de efecto invernadero; la adaptación a los efectos del cambio climático; y la promoción del desarrollo de programas y estrategias estatales de acción climática, en concordancia con la política nacional.
 
@@ -129,15 +129,15 @@ La Secretaría diseñará, formulará e instrumentará las políticas estatales 
 
 La prevención es el medio más eficaz para evitar los daños al ambiente y busca preservar el equilibrio ecológico ante los efectos del cambio climático; por ello, la Comisión fomentará entre las dependencias y entidades de la administración pública estatal, la adopción de medidas de prevención control y combate a los efectos del cambio climático, así como una visión transversal respecto a la implementación de estrategias y medidas de atención a dicho fenómeno.
 
-*ADICIONADO, P.O. 05 DE MARZO DE 2019*
-
 ###### ARTÍCULO 7° BIS.
+
+*ADICIONADO, P.O. 05 DE MARZO DE 2019*
 
 El Programa de Ciencia, Tecnología e Innovación del Estado a que se refiere el artículo 4° fracción V, de la Ley Orgánica del Consejo Potosino de Ciencia y Tecnología del Estado de San Luis Potosí, deberá considerar en sus proyectos temas relacionados a la prevención del cambio climático.
 
-*ADICIONADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 7 TER.
+
+*ADICIONADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 La política estatal de cambio climático promoverá la incorporación de soluciones basadas en la naturaleza como criterio orientador en las acciones de mitigación y adaptación, en coordinación con los instrumentos de planeación, las autoridades competentes y los distintos órdenes de gobierno, en el ámbito de sus respectivas atribuciones.
 
@@ -737,17 +737,17 @@ Cuando de las visitas de inspección realizadas a las personas físicas o morale
 
 #### Capítulo III · De las Sanciones
 
+###### ARTÍCULO 63.
+
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2016*
 
 *REFORMADO, P.O. 14 DE SEPTIEMBRE DE 2017*
 
-###### ARTÍCULO 63.
-
 En caso de que las personas físicas o morales responsables de las fuentes emisoras sujetas a reporte, no entreguen la información, datos o documentos requeridos en el plazo señalado, la Secretaría podrá imponer una multa de quinientas a tres mil Unidades de Medida y Actualización, sin menoscabo del cumplimiento inmediato de dicha obligación.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2016*
 
 En los casos de encontrarse falsedad en la información proporcionada, así como incumplimiento de los plazos y términos para su entrega, la Secretaría aplicará una multa de tres mil y hasta diez mil días de la unidad de medida y actualización.
 
@@ -767,9 +767,9 @@ En caso de la presunta comisión de delitos, se dará parte al Ministerio Públi
 
 #### Capítulo IV · Del Recurso Administrativo
 
-*REFORMADO, P.O. 05 DE MARZO DE 2019*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO, P.O. 05 DE MARZO DE 2019*
 
 Las resoluciones dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, sus reglamentos, normas ambientales estatales relativas al cambio climático y disposiciones que de ella emanen, podrán ser impugnadas mediante el recurso de revisión, conforme a las disposiciones del Código Procesal Administrativo para el Estado de San Luis Potosí.
 

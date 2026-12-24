@@ -428,9 +428,9 @@ VI. Los recursos que se obtengan por la comercialización de sus obras literaria
 
 VII. Los demás bienes, derechos y aprovechamientos que fijen las leyes y reglamentos o que provengan de otros fondos o aportaciones.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 La Comisión tendrá una Junta de Gobierno, que será la máxima autoridad del organismo y estará integrada por:
 
@@ -452,15 +452,15 @@ Las personas señaladas en las fracciones III, IV, V, VI y VII del presente art�
 
 Las personas integrantes de la Junta de Gobierno desempeñarán sus actividades de manera honorífica y tendrán voz y voto en las sesiones de la misma. Por cada persona integrante de este órgano colegiado se podrá nombrar una persona suplente con nivel jerárquico de subsecretaría o equivalente, a excepción de quien designe la persona titular del Poder Ejecutivo.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 Para el cumplimiento de sus funciones, la Comisión tendrá una Directora o un Director General, quien se designará por la persona titular del Poder Ejecutivo Estatal, debiendo recaer dicho nombramiento en una persona con perfil académico afín al ramo forestal, ambiental o agronómico, tener cuando menos cinco años de experiencia en las actividades forestales y reunir los demás requisitos previstos por el Reglamento de la presente Ley.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 La Directora o el Director General tendrá la representación legal de la Comisión en el cumplimiento de su objeto. Adscribirá las unidades administrativas de la misma, administrará sus bienes, expedirá sus manuales, tramitará ante las Dependencias competentes el ejercicio del presupuesto aprobado, delegará facultades en el ámbito de su competencia y tendrá las demás atribuciones que le confieran el Reglamento y demás disposiciones legales.
 
@@ -496,9 +496,9 @@ V. Aplicar y operar las demás disposiciones o programas que formulen el Gobiern
 
 Cuando un área de protección forestal se encuentre integrada por varios Municipios, el Gobierno del Estado y los Municipios involucrados deberán coordinarse entre sí, para establecer las líneas de acción tendientes a prevenir todo tipo de deterioros o daños que puedan causarse. También, deberá existir un convenio de colaboración que establezca la forma en la que habrán de coordinarse para prevenir y combatir los incendios, las plagas, la tala clandestina y el comercio ilegal de productos forestales tanto maderables como no maderables.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado por sí misma y por conducto de la Dirección General de la Comisión, podrá celebrar con el Gobierno Federal y los Municipios, así como con los sectores social y privado, instrumentos de coordinación y concertación de acciones para la prevención, conservación, restauración y mejoramiento del sector forestal.
 
@@ -746,9 +746,9 @@ Será obligatoria la inscripción en el Padrón Forestal del Estado de los centr
 
 La Comisión recabará entre las personas físicas y morales vinculadas al sector forestal del Estado, los datos, estadística y otros elementos complementarios a los que obren en los archivos de las Dependencias y Entidades para integrarlos al Padrón Forestal del Estado.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 La Comisión, por conducto de su Dirección General, con base en el Padrón Forestal del Estado, podrá expedir y revalidar certificados de inscripción, autorizaciones y revalidaciones de libros de registro de centros de almacenamiento y transformación de materias primas forestales, que de acuerdo a la presente Ley y su Reglamento se tengan que realizar, así como de constancias de datos que tengan en sus archivos, previa solicitud por escrito de los interesados y del pago de cuotas de recuperación de gastos, de conformidad con lo que se establezca en el Reglamento de la presente Ley.
 
@@ -808,9 +808,9 @@ El aprovechamiento de arbustos y poda de árboles para la obtención de leña pa
 
 Las autorizaciones para el aprovechamiento de los recursos forestales tendrán una vigencia correspondiente al ciclo de corta, pudiéndose refrendar cuantas veces sea necesario para lograr los objetivos del programa de manejo respectivo y hasta el término de la vigencia del mismo.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 Las personas titulares de los aprovechamientos forestales estarán obligadas a:
 
@@ -936,9 +936,9 @@ De conformidad con lo anterior, serán sancionados aquellos titulares de autoriz
 
 ##### SECCIÓN PRIMERA · DEL APROVECHAMIENTO DE LOS RECURSOS FORESTALES MADERABLES
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 En términos de lo dispuesto por el artículo 73 de la presente Ley, para el aprovechamiento de recursos forestales maderables en terrenos forestales o preferentemente forestales, se requerirá la opinión técnica de la Comisión, en su carácter de Presidencia Suplente del Consejo Estatal Forestal.
 
@@ -984,9 +984,9 @@ Una vez presentado el programa de manejo forestal, la Comisión iniciará el pro
 
 Para la autorización a que se refiere este artículo, la Comisión deberá evaluar la factibilidad de las obras o actividades propuestas en el programa sobre recursos forestales sujetos a aprovechamiento, así como en los ecosistemas forestales de que se trate, considerando el conjunto de elementos que los conforman y no únicamente los recursos sujetos a aprovechamiento.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 La Comisión, en su carácter de Presidencia Suplente del Consejo Estatal Forestal, deberá resolver las solicitudes de opinión técnica relativas a los aprovechamientos de recursos forestales, dentro de los diez días hábiles siguientes a la fecha de presentación de la solicitud.
 
@@ -1010,9 +1010,9 @@ V. Exista falsedad en la información proporcionada por los promoventes, respect
 
 VI. Cuando se presenten conflictos agrarios, de límites y de sobreposición de predios, en cuyo caso, la negativa solo aplicará a las áreas en conflicto.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 En el caso que la Comisión no hubiere emitido resolución en los plazos previstos en la presente Ley, deberá informar a la persona solicitante la situación por la cual no se resuelve su solicitud, sin menoscabo de la responsabilidad en la que pueda incurrir la persona servidora pública en los términos de la Ley General de Responsabilidades Administrativas.
 
@@ -1518,9 +1518,9 @@ Los pueblos y comunidades indígenas que se asienten o sean propietarios de terr
 
 #### CAPÍTULO II · DEL CONSEJO ESTATAL FORESTAL
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 El Consejo Estatal Forestal es el organismo de consulta y asesoría en materia forestal auxiliar de la Comisión. Dicho Consejo participará en la elaboración de programas y recomendaciones para la toma de decisiones en la política forestal estatal y regional, se conformará de acuerdo con lo siguiente:
 
@@ -1558,9 +1558,9 @@ Los Comités Técnicos y los Comités Especializados fungirán como órganos col
 
 El Consejo canalizará, a través de dichos Comités, los asuntos que le sean sometidos a consulta para su análisis, emisión de opinión técnica fundada y formulación de propuestas.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 La incorporación de los diferentes sectores forestales del Consejo, será mediante convocatoria que emita quien ejerza la Presidencia. En dicha convocatoria se establecerán las bases y los plazos para la integración de las personas representantes de cada sector.
 
@@ -1582,9 +1582,9 @@ El Gobierno del Estado, en coordinación con los Municipios y con la colaboraci�
 
 #### CAPÍTULO II · DE LA DENUNCIA CIUDADANA
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2026*
 
 Toda persona deberá denunciar ante el Municipio, la Comisión Estatal o las autoridades competentes en materia forestal, cualquier hecho, acto u omisión que atente contra el equilibrio ecológico o los ecosistemas forestales; que cause daños a los recursos forestales; o que contravenga las disposiciones legales aplicables en la materia, incluyendo aquellas relativas a los bienes y servicios ambientales asociados.
 

@@ -19,9 +19,9 @@ congress_last_reform: '2024-09-18'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 La presente ley es de orden público y de observancia general, tiene por objeto establecer las bases, requisitos y procedimientos para la autorización, contratación, registro, control, manejo y transparencia de la deuda pública a cargo del Gobierno del Estado, sus Gobiernos municipales y sus organismos paraestatales y paramunicipales, respectivamente; así como sentar las bases, requisitos, procedimientos y mecanismos para garantizar, avalar y pagar la misma.
 
@@ -41,9 +41,9 @@ III. Las entidades paraestatales, y
 
 IV. Las entidades paramunicipales.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 El Gobierno del Estado y los Gobiernos Municipales, podrán contratar Obligaciones a corto plazo sin autorización del Congreso, siempre y cuando se cumplan las siguientes condiciones:
 
@@ -59,17 +59,17 @@ Para dar cumplimiento a la contratación de las Obligaciones a corto plazo bajó
 
 La Secretaria será la única dependencia del Gobierno del Estado, facultada para autorizar la contratación de obligaciones de pasivos a corto plazo a las dependencias y entidades de la administración pública, a excepción de la contratada por los municipios.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Los recursos derivados de las Obligaciones a corto plazo deberán ser destinados exclusivamente a cubrir necesidades de corto plazo, entendiendo dichas necesidades como insuficiencias de liquidez de carácter temporal.
 
 El Estado y los Municipios presentarán en los informes periódicos a que se refiere la Ley General de Contabilidad Gubernamental y en su respectiva cuenta pública, la información detallada de las Obligaciones a corto plazo contraídas en los términos de la presente, incluyendo por lo menos importe, tasas, plazo, comisiones y cualquier costo relacionado. Adicionalmente, deberá incluir la tasa efectiva de las Obligaciones a corto plazo a que hace referencia el artículo 20-A, fracción IV, calculada conforme a la metodología que para tal efecto emita la Secretaría de Hacienda y Crédito Público.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Para efectos de esta ley, se entenderá por:
 
@@ -147,9 +147,9 @@ XXXVI. Techo de Financiamiento Neto: el límite de Financiamiento Neto anual que
 
 XXXVII. Títulos de Deuda Pública: Los valores tales como bonos, certificados u obligaciones bursátiles, así como certificados de participación ordinaria, pagarés u otros títulos o valores afines, que los sujetos de esta ley emitan en serie o en masa y que estén destinados a circular en colocación privada en el mercado de valores.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 A falta de disposición expresa en esta Ley, se aplicará supletoriamente la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, y el Código Financiero para el Estado de Tlaxcala y sus Municipios.
 
@@ -163,9 +163,9 @@ La desviación de los recursos procedentes de financiamiento constitutivos de de
 
 #### CAPÍTULO II · PRINCIPIOS RECTORES EN MATERIA DE DEUDA PÚBLICA
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 La contratación de deuda pública será efectuada con estricto apego a los siguientes principios:
 
@@ -201,9 +201,9 @@ Lo dispuesto en esta Ley no será aplicable a la contratación de Financiamiento
 
 #### CAPÍTULO III · DE LAS FACULTADES DE LAS AUTORIDADES EN MATERIA DE DEUDA PÚBLICA
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Corresponde al Congreso:
 
@@ -241,9 +241,9 @@ IV. Ejercer las facultades de vigilancia y transparencia que tiene conferidas en
 
 V. Las demás que le confiere la Constitución y otras disposiciones legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Competen (sic) Gobierno del Estado, las atribuciones siguientes:
 
@@ -265,9 +265,9 @@ IV. Presentar ante el Congreso, las solicitudes de autorización de endeudamient
 
 V. Las demás que le confiere esta ley y otras disposiciones legales relacionadas con la materia.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Competen a la Secretaría, las atribuciones, siguientes:
 
@@ -295,9 +295,9 @@ XI. El Secretario de Planeación y Finanzas será el responsable de confirmar qu
 
 XII. Las demás que le confiere esta ley y otras disposiciones legales en la materia.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Competen a los Gobiernos municipales, las atribuciones siguientes:
 
@@ -331,9 +331,9 @@ X. El Tesorero Municipal será el responsable de confirmar que los Financiamient
 
 XI. Las demás facultades que les confieren esta ley, así como otras disposiciones legales en la materia.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Competen a las entidades públicas a que se refieren las fracciones III y IV del artículo 2 de esta ley, las atribuciones siguientes:
 
@@ -351,13 +351,13 @@ Cuando un Ayuntamiento se coordine o asocie con otro, o con el Estado para la pr
 
 ### TÍTULO II · DEL PROCEDIMIENTO PARA CONTRATAR FINANCIAMIENTO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO I · DE LA CALIFICACIÓN DE FINANCIAMIENTOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 El Gobierno del Estado podrá contratar a instituciones calificadoras de valores, a efecto de que emitan su opinión respecto de su calidad crediticia, de las emisiones de valores que realicen y de la estructura y mecanismo de pago de los créditos en particular que celebren, y para que realicen, en su caso, la revisión periódica de dicha calificación.
 
@@ -391,9 +391,9 @@ La Entidad pública, en cualquier caso, deberá elaborar un documento que incluy
 
 Una vez celebrados los instrumentos jurídicos relativos, a más tardar 10 días posteriores a la inscripción en el Registro, la Entidad Pública deberá publicar en su página oficial de Internet dichos instrumentos. Asimismo, la Entidad Pública presentará en los informes trimestrales a que se refiere la Ley General de Contabilidad Gubernamental y en su respectiva cuenta pública, la información detallada de cada Financiamiento u Obligación contraída en los términos de esta Ley, incluyendo como mínimo, el importe, tasa, plazo, comisiones y demás accesorios pactados.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 19-A.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 La Secretaría de Hacienda y Crédito Público evaluará a las Entidades Públicas que tengan contratados Financiamientos y Obligaciones inscritos en el Registro Público Único a cargo de esta, de acuerdo a su nivel de endeudamiento.
 
@@ -403,9 +403,9 @@ La evaluación de los Entidades Públicas establecida en el presente artículo s
 
 #### CAPÍTULO II · DE LA CONTRATACIÓN DE DEUDA
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 La celebración de financiamientos, se sujetará a los montos y condiciones de endeudamiento aprobados por el Congreso.
 
@@ -437,9 +437,9 @@ II. Que no rebase los porcentajes establecidos en el artículo 101 de la Constit
 
 Cuando la autorización del Congreso se otorgue en términos de lo dispuesto en la fracción IV del artículo 10 de esta ley, los municipios quedarán exceptuados de lo previsto en el segundo párrafo del presente artículo.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 20-A.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 En el caso de que la Entidad Pública solicite Financiamiento por un monto mayor o igual a cuarenta millones de Unidades de Inversión o su equivalente, o el Municipio o cualquiera de Entidades Paraestatales, soliciten Financiamientos por un monto mayor a diez millones de Unidades de Inversión o su equivalente y, en ambos casos, a un plazo de pago superior a un año, deberán cumplir con lo siguiente:
 
@@ -455,9 +455,9 @@ V. Si una sola oferta no cubre el monto a contratar, se considerarán en orden p
 
 En caso de fraccionar la contratación del monto de Financiamiento autorizado por parte del Congreso, se deberá considerar en todo momento el monto total autorizado por parte del Congreso para los supuestos señalados en el párrafo anterior.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 20-B.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Con excepción de los Financiamientos que se contraten mediante el mercado bursátil, cuando la autorización del Financiamiento exceda de cien millones de Unidades de Inversión, dicho proceso de contratación se realizará mediante licitación pública, en los términos siguientes:
 
@@ -475,9 +475,9 @@ Apartado B. Si la Comisión de Finanzas y Fiscalización dictamina que la solici
 
 En caso de que no se autorice a la o las entidades públicas contratar un financiamiento, éstas no podrán volver a proponer el mismo proyecto durante el ejercicio fiscal en que se haya presentado.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 El Gobierno del Estado, por conducto de la Secretaría, o el Ayuntamiento, por conducto del Presidente Municipal, de acuerdo al ámbito de su competencia, concertará y formalizará los financiamientos del Estado o del municipio, de las entidades paraestatales y paramunicipales.
 
@@ -489,15 +489,15 @@ El Gobierno del Estado, por conducto de la Secretaría, o el Ayuntamiento, por c
 
 Los sujetos de esta ley podrán emitir títulos de deuda pública, previa autorización expresa del Congreso para cada caso, su pago se podrá efectuar con las participaciones que en ingresos federales les correspondan u otro tipo de ingresos o garantías, en las mejores condiciones que otorgue el mercado financiero.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 24-A.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 En la contratación de Obligaciones que se deriven de arrendamientos financieros o de esquemas de Asociaciones Público-Privadas, en lo conducente, las Entidades Públicas se sujetarán a lo previsto en el artículo 20-A. Asimismo, las propuestas presentadas deberán ajustarse a la naturaleza y particularidades de la Obligación a contratar, siendo obligatorio hacer público todos los conceptos que representen un costo para la Entidad Pública. En todo caso, la contratación se deberá realizar con quien presente mejores condiciones de mercado de acuerdo con el tipo de Obligación a contratar y conforme a la legislación aplicable.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 24-B.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Tratándose de la contratación de Financiamientos u Obligaciones a través del mercado bursátil, la Entidad Pública deberá fundamentar en el propio documento de colocación, las razones por las cuales el mercado bursátil es una opción más adecuada que el bancario. Bajo la opción bursátil se exceptúa del cumplimiento a que hace referencia el artículo 20-A de esta Ley, no obstante, deberá precisar todos los costos derivados de la emisión y colocación de valores a cargo de la Entidad Pública.
 
@@ -507,9 +507,9 @@ Las Entidades Públicas deberán entregar al Congreso una copia de los documento
 
 #### CAPÍTULO III · DE LAS GARANTÍAS Y AVALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Los sujetos de esta ley podrán afectar como garantía de pago de los financiamientos, sus impuestos, derechos, aprovechamientos, productos, cuotas, participaciones u otros ingresos de los que puedan disponer de conformidad con la legislación aplicable, sin perjuicio de la responsabilidad de atender sus demás obligaciones:
 
@@ -553,9 +553,9 @@ IV. Estar al corriente en el cumplimiento de sus obligaciones de pago que derive
 
 V. Estar al corriente en el cumplimiento de sus obligaciones de información al Registro de Deuda Pública Estatal.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Los sujetos de esta ley avalados por el Gobierno del Estado o Gobierno municipal, según sea el caso, serán responsables de llevar el registro y control de los financiamientos que contraten así como de rendir los informes que le sean solicitados por dichas instancias.
 
@@ -577,19 +577,19 @@ IV. Información sobre el destino del financiamiento, y
 
 V. Cualquier otro requisito que en forma general determine el Ejecutivo del Estado, a través de la Secretaría, o el Gobierno municipal, en el ámbito de sus respectivas competencias.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 29-A.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 El Gobierno del Estado y los Municipios, podrán solicitar la garantía del Gobierno Federal a las Obligaciones constitutivas de Deuda Pública, por conducto de la Secretaría de Hacienda y Crédito Público, previo cumplimiento de los requisitos que esta determine y conforme a la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO IV · DE LA MODIFICACIÓN DE LA DEUDA PÚBLICA
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 30.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Previa autorización del Congreso los sujetos a que se refiere esta ley, podrán modificar su deuda pública con el objeto de lograr mejores condiciones de plazo, tasas de interés, comisiones o reducir las cargas financieras por servicio de la deuda pública, a través de las figuras siguientes:
 
@@ -599,9 +599,9 @@ II. El refinanciamiento que consiste en la contratación de uno o varios Financi
 
 Las Obligaciones a corto plazo a que se refiere el artículo 3 no podrán ser objeto de Refinanciamiento o Reestructura.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 30-A.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Las operaciones de Refinanciamiento o Reestructura no requerirán autorización específica del Congreso, siempre y cuando cumplan con las siguientes condiciones:
 
@@ -649,9 +649,9 @@ m) Garantías, e
 
 n) Cualquier otro documento o información complementaria del financiamiento que requiera la Secretaría.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Los sujetos a que se refiere esta ley están obligados a solicitar a la Secretaría, la inscripción en el Registro Público Único a cargo de la Secretaría de Hacienda y Crédito Público, a que se refiere la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios de las obligaciones y financiamientos contratados, dentro de los cinco días hábiles posteriores a la formalización de los instrumentos que correspondan; asimismo, deberán informar la totalidad de datos y modificaciones que en los mismos se efectúen.
 
@@ -683,9 +683,9 @@ Una vez integrado el expediente respectivo, la Secretaría, resolverá sobre la 
 
 La Secretaría deberá inscribir en el registro de obligaciones y empréstitos de entidades y municipios de la Secretaría de Hacienda y Crédito Público, los financiamientos y empréstitos a que se refiere el artículo 9° de la Ley de Coordinación Fiscal.
 
-*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 34-A.
+
+*ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Las Entidades Públicas deberán inscribir en el Registro Único de Obligaciones y Financiamientos constitutivos de deuda pública estatal y municipal, a cargo de la Secretaría de Hacienda y Crédito Público, las obligaciones y financiamientos, así como tramitar la modificación y cancelación de los asientos registrales. Lo anterior, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
@@ -703,9 +703,9 @@ Los financiamientos autorizados, así como su registro, sólo podrán modificars
 
 La cancelación de los financiamientos registrados, procederá cuando la entidad pública solicitante, acredite ante la Secretaría el cumplimiento de sus obligaciones, para lo cual exhibirá constancia del acreedor o la resolución judicial que así lo declare.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Las obligaciones constitutivas de deuda pública a cargo del Estado y de los municipios, inscritas en el Registro, confieren a los acreedores que no cuenten con un fideicomiso u otro mecanismo de afectación de participaciones como fuente de pago o garantía, el derecho a que los adeudos, en caso de incumplimiento, se cubran con cargo a las participaciones, deduciendo su importe de las que les correspondan, siempre y cuando, se cumpla con lo estipulado en el artículo 9 de la Ley de Coordinación Fiscal Federal. Para este efecto, el acreditante deberá presentar solicitud por escrito, de pago ante la Secretaría, comunicándolo simultáneamente al deudor. La Secretaría, confirmará la mora existente y, en su caso, efectuará el pago respectivo con cargo a las participaciones afectadas, informándole al titular del ente deudor.
 
@@ -811,9 +811,9 @@ La autorización que otorgue el Congreso, para que los entes públicos del Estad
 
 En todo lo referente al manejo, colocación, emisión y operación de los valores, se aplicará la Ley de Mercado de Valores y demás disposiciones legales.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 Los titulares de las entidades públicas serán responsables del estricto cumplimiento de las disposiciones de esta ley. Las infracciones a la presente ley y a los ordenamientos citados se sancionarán de conformidad al régimen de responsabilidades de los servidores públicos y demás aplicables.
 

@@ -90,9 +90,9 @@ El o los imputados que resulten condenados por sentencia firme, deben resarcir a
 
 #### CAPÍTULO II · DE LAS AUTORIDADES COMPETENTES
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019*
 
 Competencia.
 
@@ -102,9 +102,9 @@ La Fiscalía podrá auxiliarse para la prestación de los servicios de protecci�
 
 La Fiscalía, a través de la Fiscalía de Investigación Especializada, será la encargada de vigilar el cumplimiento de los derechos de atención y protección regulados por este ordenamiento, incluyendo la ejecución de los acuerdos y demás determinaciones emitidas por el titular de la Fiscalía.
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019*
 
 Coordinación y colaboración.
 
@@ -116,9 +116,9 @@ Medidas suplementarias.
 
 Las autoridades competentes para la aplicación de la presente ley, tienen el deber de instrumentar todo tipo de medidas para el cumplimiento de la misma. Las medidas podrán ser administrativas, judiciales y de cualquier otro carácter, para garantizar los derechos de las personas protegidas.
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019*
 
 Competencia de la Procuraduría.
 
@@ -204,9 +204,9 @@ Intervención de los cuerpos de seguridad.
 
 Los cuerpos de seguridad pública estatal y municipal, como órganos auxiliares del Ministerio Público, deben brindar las medidas de vigilancia para la protección y atención ordenadas por la Dirección o la autoridad jurisdiccional para los testigos y personas en situación de riesgo, sus allegados y los terceros involucrados en el proceso, que sean necesarias y proporcionales.
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019*
 
 Previsiones presupuestales.
 
@@ -214,9 +214,9 @@ El titular de la Fiscalía, deberá solicitar anualmente las partidas presupuest
 
 En el presupuesto de la Fiscalía General, se debe incorporar una partida destinada a asegurar el pago de los gastos por concepto de atención y protección a testigos y personas en situación de riesgo, a sus allegados y a los terceros involucrados en el proceso, así como también para financiar la ejecución de programas, acciones o servicios de protección y atención.
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019*
 
 Administración de los fondos.
 

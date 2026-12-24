@@ -17,9 +17,9 @@ congress_last_reform: '2019-08-16'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 1.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 La presente ley es de orden público e interés social y tiene por objeto promover, proteger y garantizar el pleno ejercicio de los derechos sociales de los veracruzanos y demás habitantes del Estado, mediante una política integral de desarrollo social y humano, sustentada en el concepto de seguridad humana que establece la Constitución de Veracruz.
 
@@ -165,9 +165,9 @@ XIII. Enfoque en la prevención: Examen de las causas y raíces que provocan las
 
 La interpretación de esta Ley atenderá a su finalidad, sistematicidad y a los principios rectores del desarrollo social. La Ley General, la Ley de Planeación del Estado y demás ordenamientos vigentes en la materia, serán de aplicación supletoria a la presente Ley.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 6.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Todos los programas estatales y municipales que beneficien los derechos humanos y sociales se considerarán como de desarrollo social y deberán aplicar el enfoque de seguridad humana que establece la Constitución de Veracruz.
 
@@ -209,9 +209,9 @@ IX. Cumplir la normatividad de los programas de desarrollo social y humano.
 
 #### CAPÍTULO III · DE LA POLÍTICA ESTATAL DE DESARROLLO SOCIAL Y HUMANO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE AGOSTO DE 2019*
-
 ###### Artículo 10.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE AGOSTO DE 2019*
 
 La Política Estatal de Desarrollo Social, deberá ser congruente con los Planes Nacional, Estatal y Municipales de Desarrollo, así como con los programas que deriven de ellos, y tiene los siguientes objetivos:
 
@@ -281,15 +281,15 @@ VII. Fomento del sector social de la economía.
 
 #### CAPÍTULO IV · DE LA PLANEACIÓN DEL DESARROLLO SOCIAL
 
-*REFORMADO, G.O. 16 DE AGOSTO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 16 DE AGOSTO DE 2019*
 
 La planeación del desarrollo social y la seguridad humana en el Estado estará a cargo del Ejecutivo Estatal, por conducto de la Secretaría, y los Ayuntamientos, en el ámbito de sus respectivas competencias y con apego a lo establecido en esta Ley, la Ley de Planeación del Estado, la Ley General y demás disposiciones aplicables en la materia.
 
-*REFORMADO, G.O. 16 DE AGOSTO DE 2019*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 16 DE AGOSTO DE 2019*
 
 La planeación del desarrollo social y la seguridad humana incluirá los programas que guardan relación con la materia, así como los planes de desarrollo de los tres órdenes de gobierno.
 
@@ -301,47 +301,47 @@ La planeación del desarrollo social en el Estado y los Municipios se sustentar�
 
 Los programas operativos anuales correspondientes, bajo la perspectiva de seguridad humana, deberán ser congruentes con los programas estatales y municipales de desarrollo social y humano y éstos a su vez con los Planes Estatal y Municipales de Desarrollo.
 
-*REFORMAD,O G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 16.
+
+*REFORMAD,O G.O. 21 DE NOVIEMBRE DE 2018*
 
 La Secretaría deberá publicar en la Gaceta Oficial del Gobierno del Estado el Programa Operativo de Desarrollo Social y Seguridad Humana.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Gobierno del Estado y los Municipios implementarán campañas de difusión con el objeto de informar a la población del contenido, reglas de operación y beneficios de los programas de desarrollo social y seguridad humana que se apliquen en el Estado.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Toda publicidad e información relativa a los programas de desarrollo social y seguridad humana deberá incluir la siguiente leyenda: "Este programa es de carácter público, ajeno a cualquier partido político. Queda prohibido su uso para fines distintos al desarrollo social".
 
-*ADICIONADO, G.O. 5 DE OCTUBRE DE 2018*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, G.O. 5 DE OCTUBRE DE 2018*
 
 Los servidores públicos de cualquier nivel, distintos a aquellos cuyas funciones estén adscritas a la Secretaría, no podrán operar ni participar en la entrega de los beneficios de los programas de desarrollo social.
 
 De igual manera, los beneficios de los programas de desarrollo social no podrán ser entregados en eventos masivos o modalidades que afecten el principio de equidad en la contienda electoral, durante el tiempo que duren las campañas electorales y la jornada comicial.
 
-*ADICIONADO, G.O. 5 DE OCTUBRE DE 2018*
-
 ###### Artículo 18 Ter.
+
+*ADICIONADO, G.O. 5 DE OCTUBRE DE 2018*
 
 El reparto de bienes y servicios relativos a programas sociales que no cuenten con reglas de operación publicadas, o que no se ciña estrictamente a las mismas, será sancionado conforme a lo dispuesto en la Ley correspondiente.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Cuando en un municipio exista población indígena, las autoridades municipales, en coordinación con el Estado, deberán difundir, en su lengua o dialecto, los programas de desarrollo social y seguridad humana que deberán impulsar en el Municipio.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 20.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 En la planeación, programación y presupuestación del desarrollo social y seguridad humana, son prioritarios y de interés público los siguientes programas en orden preferente.
 
@@ -361,9 +361,9 @@ VII. Los programas de cuidado y mejoramiento ambiental; y
 
 VIII. Los programas y fondos públicos destinados a la generación y conservación del empleo, a las actividades productivas sociales y a las empresas del sector social de la economía.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 21.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 Los programas, fondos y recursos destinados al desarrollo social y a la seguridad humana son prioritarios y de interés público. En su programación y presupuestación se atenderán los siguientes criterios presupuestales:
 
@@ -375,29 +375,29 @@ II. El monto de los recursos asignados no podrá destinarse a fines distintos ni
 
 Los recursos estatales destinados al desarrollo social y a la seguridad humana podrán ser complementados con recursos provenientes del Gobierno Federal, de organismos internacionales y de los sectores social y privado.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 La planeación, aplicación y distribución de los recursos destinados a financiar los programas de desarrollo social y seguridad humana se basarán en indicadores de eficacia, eficiencia y calidad en la prestación de los servicios.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Con el propósito de asegurar la transparencia, equidad y eficacia de los programas de desarrollo social y seguridad humana, el Gobierno Estatal, por conducto de la Secretaría, con la participación de las dependencias y entidades del Gobierno Estatal y de los municipios, en el ámbito de sus respectivas competencias, integrará el Padrón Único de Beneficiarios de Programas Sociales.
 
 En términos de lo dispuesto por la Ley General se deberá procurar la coordinación de acciones, para este fin, con las dependencias del Gobierno Federal con presencia en la Entidad.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Ejecutivo del Estado y los municipios, podrán convenir acciones entre sí y con el Gobierno Federal, en términos de la Ley General, para destinar recursos y la ejecución de programas especiales de desarrollo social y seguridad humana.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 25.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Ejecutivo del Estado podrá establecer un Fondo de Contingencia Social con el fin de contar con las reservas de recursos necesarios para hacer frente a fenómenos económicos, presupuestarios y de desastres imprevistos, que deterioren gravemente las condiciones de vida de las familias de la entidad.
 
@@ -405,15 +405,15 @@ En el Presupuesto de Egresos del Estado se determinarán el monto y las reglas a
 
 #### CAPÍTULO V · DE LAS ZONAS DE ATENCIÓN PRIORITARIA
 
-*REFORMADO, G.O. 16 DE AGOSTO DE 2019*
-
 ###### Artículo 26.
+
+*REFORMADO, G.O. 16 DE AGOSTO DE 2019*
 
 Son zonas de atención prioritaria, las zonas rurales o urbanas cuya población se encuentre en situación de desigualdad, pobreza o presenten grado muy alto o alto de rezago social y marginación.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Titular del Poder Ejecutivo determinará, mediante declaratoria, las zonas de atención prioritaria y los segmentos de la población objetivo a las que se canalizará preferentemente el financiamiento destinado al desarrollo social y la seguridad humana, tomando como referencia:
 
@@ -449,9 +449,9 @@ VII. Los demás que determine el titular del Poder Ejecutivo.
 
 #### CAPÍTULO VI · DEL FOMENTO A LAS ACTIVIDADES PRODUCTIVAS PARA EL DESARROLLO SOCIAL
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 29.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Ejecutivo del Estado y los Municipios, con la concurrencia, en su caso, del Gobierno Federal, con el fin de estimular el crecimiento de las actividades productivas sustentables y de beneficio social, que fortalezcan la seguridad humana, deberán:
 
@@ -483,9 +483,9 @@ V. Programas para promover exportaciones.
 
 #### CAPÍTULO VII · DEL SISTEMA ESTATAL DE DESARROLLO SOCIAL
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 31.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Sistema Estatal de Desarrollo Social y Seguridad Humana es un mecanismo de coordinación, colaboración y concertación de las dependencias y entidades del Ejecutivo del Estado y los gobiernos municipales, así como los sectores social y privado, que tiene por objeto:
 
@@ -509,9 +509,9 @@ V. Coordinar las acciones orientadas a la consecución de los objetivos, estrate
 
 VI. Concentrar la información relativa a las obras y acciones planeadas y realizadas.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 La Coordinación del Sistema Estatal de Desarrollo Social y Seguridad Humana compete al Ejecutivo del Estado a través de la Secretaría, con la concurrencia de las dependencias y entidades del Gobierno Estatal que tengan relación con esta materia, con la participación de los municipios, de las organizaciones sociales y, en su caso, de las dependencias y entidades de la Federación con presencia en el Estado. El Ejecutivo, por conducto de la Secretaría, diseñará y ejecutará la política general estatal de desarrollo social y seguridad humana. Al efecto, coordinará y promoverá la celebración de convenios y acuerdos de coordinación para el desarrollo social y la seguridad humana.
 
@@ -623,9 +623,9 @@ XII. Participar en el Sistema Nacional de Desarrollo Social, en términos de est
 
 #### CAPÍTULO VIII · DEL CONSEJO ESTATAL DE DESARROLLO SOCIAL
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 35.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Ejecutivo del Estado, en el seno del Comité de Planeación para el Desarrollo del Estado de Veracruz, deberá instalar el Consejo Estatal de Desarrollo Social y Seguridad Humana.
 
@@ -673,9 +673,9 @@ c. Representantes de instituciones académicas o de investigación; y
 
 d. Representantes de la sociedad, que tengan reconocimiento en el ámbito del desarrollo social y la seguridad humana.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Consejo es la instancia de enlace, coordinación y concertación de las dependencias y entidades del Ejecutivo Estatal, del Ejecutivo Federal, del Congreso del Estado, de los Ayuntamientos y de la sociedad, que tiene por objeto establecer los mecanismos de planeación, programación, ejecución, control y evaluación de los programas de desarrollo social y de seguridad humana en la Entidad.
 
@@ -741,17 +741,17 @@ XVI. Conocer y publicar los resultados de las evaluaciones de la Política Estat
 
 XVII. Las demás que le señale esta Ley y la Ley de Planeación del Estado.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 39.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Consejo deberá reunirse trimestralmente, a fin de dar seguimiento a las estrategias y programas de desarrollo social y seguridad humana, y podrá convocar a reuniones de manera extraordinaria cuando sea necesario.
 
 #### CAPÍTULO IX · DE LA PARTICIPACIÓN SOCIAL
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Gobierno del Estado y los ayuntamientos garantizarán el derecho de los beneficiarios y de la sociedad a participar de manera corresponsable en la planeación, programación, organización, ejecución, evaluación y supervisión de la política social y de seguridad humana. Las organizaciones que tengan como objetivo impulsar el desarrollo social podrán sugerir acciones y aspectos relacionados con el diseño, ejecución y evaluación de las políticas, programas y acciones públicas en esta materia.
 
@@ -761,9 +761,9 @@ Las organizaciones estarán sometidas a la supervisión de la Secretaría, sin p
 
 #### CAPÍTULO X · DE LA CONTRALORÍA SOCIAL Y DENUNCIA POPULAR
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Se reconoce a la Contraloría Social como el mecanismo de los beneficiarios para verificar y vigilar, de manera organizada, el cumplimiento de las metas y la correcta aplicación de los recursos públicos asignados a los programas de desarrollo social y seguridad humana.
 
@@ -773,9 +773,9 @@ El Ejecutivo del Estado y los ayuntamientos facilitarán el acceso a la informac
 
 Toda persona u organización podrá presentar las quejas y denuncias ante la autoridad competente, respecto a los hechos, actos u omisiones que puedan constituir irregularidades o conductas ilícitas o impliquen incumplimiento con lo dispuesto en la presente Ley.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Los ciudadanos que adviertan una anomalía en la operación o atención de la Política Estatal de Desarrollo Social y Seguridad Humana o cualquier otra circunstancia que atente contra los derechos humanos consignados en la presente Ley, podrán denunciar los hechos ante el Órgano de Fiscalización Superior del Estado, la Contraloría General, o en la ventanilla de atención ciudadana, información y quejas que instale la Secretaría o la Dependencia o Entidad encargada de darle la canalización respectiva.
 
@@ -785,9 +785,9 @@ Los ciudadanos que adviertan una anomalía en la operación o atención de la Po
 
 DE LA EVALUACIÓN DE LA POLÍTICA ESTATAL DE DESARROLLO SOCIAL Y SEGURIDAD HUMANA
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 45.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 La evaluación de la Política Estatal de Desarrollo Social y Seguridad Humana se realizará cada año conforme a lo previsto por esta Ley y por la Ley de Planeación del Estado, y estará a cargo de la Secretaría, la que deberá presentar el informe correspondiente ante el Consejo Estatal de Desarrollo Social y Seguridad Humana y el Consejo Nacional de Evaluación de la Política de Desarrollo Social, para los efectos señalados en la Ley General, debiendo además hacerlo del conocimiento público.
 
@@ -799,9 +799,9 @@ La evaluación deberá ser realizada por organismos evaluadores independientes c
 
 La evaluación de resultados y su impacto se realizará atendiendo al cronograma de ejecución de los programas, proyectos y obras.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 48.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Las evaluaciones, de manera invariable, incluirán indicadores de resultados y de gestión y servicios para medir el desempeño de los programas sociales y de seguridad humana en cuanto a cobertura, calidad e impacto. Los indicadores de resultados deberán mostrar el cumplimiento de los objetivos, metas y acciones de la Política Estatal de Desarrollo Social y Seguridad Humana, mientras que los de gestión y servicios, deberán informar sobre los procedimientos y calidad de los servicios que ofrecen a la sociedad los programas sociales y de seguridad humana estatales.
 
@@ -809,9 +809,9 @@ Las evaluaciones, de manera invariable, incluirán indicadores de resultados y d
 
 Las conclusiones de las evaluaciones permitirán actualizar las políticas públicas, las estrategias y las líneas de acción de los programas prioritarios; establecer las consideraciones necesarias para la determinación de las zonas de atención prioritaria; incluir, en su caso, los proyectos y programas propuestos por la sociedad; y establecer los sistemas de mejora continua necesarios.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 50.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Sistema Estatal de Desarrollo Social y Seguridad Humana, en función a lo que establece la normatividad, deberá utilizar la información que genere el Instituto Nacional de Estadística y Geografía, el Consejo Nacional de Evaluación de la Política de Desarrollo Social y el Consejo Nacional de Población.
 
@@ -845,9 +845,9 @@ VI. Las demás que establezcan otras disposiciones legales aplicables.
 
 Los servidores públicos que incurran en las conductas previstas en el artículo anterior serán sancionados conforme a lo dispuesto en la Ley de Responsabilidades de los Servidores Públicos para el Estado, así como en la legislación civil y penal, según corresponda.
 
-*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 53.
+
+*REFORMADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 Los representantes de las asociaciones civiles o sociales que hagan un uso indebido de los recursos destinados a los programas de desarrollo social y seguridad humana, o que violen la normatividad de los programas con el fin de favorecer a personas o grupos que no forman parte de la población objetivo, serán sancionados en los términos de la legislación aplicable.
 

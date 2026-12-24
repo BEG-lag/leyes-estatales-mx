@@ -88,21 +88,21 @@ XVII. Diseñar e implementar una política digital que fortalezca la comunicaci�
 
 XVIII. Los demás que se deriven de otras leyes y ordenamientos legales y estén vinculados con los principios de la política de desarrollo social.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2018*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2018*
 
 La aplicación de la presente Ley corresponde al Poder Ejecutivo del Estado por conducto de la Secretaría de Desarrollo Social, el Consejo Estatal de Evaluación de la Política de Desarrollo Social, la Comisión de Desarrollo Social, al Sistema Estatal de Desarrollo Social y a los Municipios en el ámbito de sus respectivas competencias de acuerdo con lo establecido por la Ley General de Desarrollo Social, así como las que les corresponden, de acuerdo a sus atribuciones, al Poder Legislativo.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 En lo no previsto en esta Ley, se aplicarán en forma supletoria y en lo conducente, las disposiciones legales contenidas en la Ley General de Desarrollo Social y en las demás leyes aplicables.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4°.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Queda prohibida cualquier práctica de discriminación y exclusión en la prestación de los bienes y servicios contenidos en los programas para el desarrollo social, ya sea de carácter político, religioso u otros, fomentando la reintegración de los sectores de la población excluidos de este ámbito, así como garantizando la igualdad y equidad de género.
 
@@ -166,9 +166,9 @@ XIII. TRANSPARENCIA: La información relativa al desarrollo social es pública e
 
 XIV. UNIVERSALIDAD: El reconocimiento de todas las personas como titulares de los derechos sociales y sujetos del desarrollo social.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2021*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2021*
 
 Para efectos de la presente Ley, se entenderá por:
 
@@ -216,9 +216,9 @@ XVIII. ZONA DE ATENCIÓN PRIORITARIA: Es el área o región, sea predominantemen
 
 #### CAPÍTULO I · De los Derechos y Obligaciones de los Sujetos
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Los planes y programas del Estado, así como Municipales de Desarrollo Social, deberán guardar congruencia con el Federal y deberán contemplar prioritariamente y sin perjuicio de lo que otros ordenamientos dispongan, los siguientes: la educación, la salud, la nutrición y alimentación, la vivienda digna y decorosa, el disfrute de un medio ambiente sano y sustentable, la capacitación para el trabajo bien remunerado, la seguridad social, la igualdad sustantiva, y la equidad sin discriminación, en los términos que señala la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -226,9 +226,9 @@ Los planes y programas del Estado, así como Municipales de Desarrollo Social, d
 
 El Gobierno del Estado y los Municipios deberán vigilar que se cumplan y se respeten los derechos sociales de los sectores más vulnerables en el territorio de su competencia.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 9°.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Toda persona tiene derecho a participar y a beneficiarse de los programas de desarrollo social, cubriendo los requisitos que para el caso señale la normatividad de cada programa.
 
@@ -272,17 +272,17 @@ IV. Cumplir la normatividad de los programas de desarrollo social.
 
 #### CAPÍTULO II · Del Padrón Único de Beneficiarios
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Con el propósito de asegurar la equidad, eficacia y transparencia de los programas de Desarrollo Social, el Gobierno Estatal, por conducto de la Secretaría, así como los Ayuntamientos en el ámbito de sus respectivas competencias; integrarán al Padrón Único de Beneficiarios de sus respectivos programas de desarrollo social.
 
 El Padrón Único de Beneficiarios es la relación oficial de beneficiarios que incluye la información sobre las personas atendidas por los programas sociales Estatales y Municipales, relacionados con derechos sociales o de bienestar económico. Dicha información será de libre acceso y consulta.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 El Padrón Único de Beneficiarios tendrá los siguientes objetivos:
 
@@ -294,15 +294,15 @@ III. Apoyar el cumplimiento de los criterios y requisitos de elegibilidad para s
 
 IV. Generar información sobre la distribución geográfica y características socioeconómicas de los beneficiarios de los programas sociales para identificar las necesidades y prioridades de atención, así como apoyar su seguimiento y evaluación.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 El Padrón Único de Beneficiarios contendrá cuando menos lo previsto por la Fracción XV del Artículo 70 de la Ley General de Transparencia y Acceso a la Información Pública.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2019*
 
 El Gobierno del Estado y los Municipios, que tengan bajo su cargo la ejecución de programas o acciones de desarrollo social deberán sujetarse a lo siguiente:
 
@@ -410,17 +410,17 @@ VII. Atención a grupos vulnerables; y
 
 VIII. La igualdad de género.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 La elaboración de los Programas Sectoriales y el programa Estatal de Desarrollo Social estarán a cargo del Poder Ejecutivo del Estado, en los términos y condiciones que marca la Ley de Planeación del Desarrollo Estatal y Regional del Estado de Aguascalientes.
 
 #### CAPÍTULO III · De la Publicidad de los Programas de Desarrollo Social
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado en un plazo máximo de noventa días, a partir de la aprobación del presupuesto anual de egresos, deberá elaborar y publicar en el Periódico Oficial del Estado de Aguascalientes, las reglas de operación de los programas de desarrollo social, así como la metodología, normatividad y calendarización.
 
@@ -428,9 +428,9 @@ El Gobierno del Estado en un plazo máximo de noventa días, a partir de la apro
 
 La distribución que se haga de los recursos federales a Municipios para el desarrollo social será publicada en el Periódico Oficial del Estado, en un plazo máximo de treinta días, a partir de que se obtengan recursos extraordinarios de la Federación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE ENERO DE 2023*
 
 Toda publicidad de los programas de desarrollo social deberá incluir la siguiente leyenda: “Este programa es público ajeno a cualquier partido político, queda prohibido su uso para fines políticos, quien haga uso indebido de los recursos de este programa deberá ser denunciado y sancionado ante las autoridades conforme a lo que dispone la Ley de Responsabilidades Administrativas del Estado de Aguascalientes”.
 
@@ -438,9 +438,9 @@ Toda publicidad de los programas de desarrollo social deberá incluir la siguien
 
 Asimismo, toda publicidad e información relativa a los programas de desarrollo social federales, estatales o municipales atenderá a los términos y plazos fijados por la normatividad electoral federal y local.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Los Municipios en el mismo plazo que señala el Artículo 27 de esta Ley; deberán publicar en el Periódico Oficial del Estado de Aguascalientes o en su caso en la gaceta o estrado Municipal, los programas de desarrollo social así como su metodología, normatividad y calendarización de los que puedan ser beneficiados sus habitantes, así como el monto y la distribución de los recursos que les fueron entregados para la implementación de estos programas, se publicará a qué programas se destinarán y cuánto corresponde a cada Municipio, así como las listas de beneficiarios.
 
@@ -448,9 +448,9 @@ Los Municipios en el mismo plazo que señala el Artículo 27 de esta Ley; deber�
 
 La publicidad y la información relativa a todos los programas sociales deberán identificarse con el escudo del Estado, o del Municipio que corresponda y en los casos de participación conjunta con el de ambos.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Además de las obligaciones que señalan los Artículos anteriores, el gobierno del Estado, los Municipios y el Consejo implementarán campañas de difusión masivas por distintos medios de comunicación, procurando la utilización de los medios digitales más adecuados a través de las tecnologías de la información y la comunicación, para que toda la población se entere del contenido, reglas de operación y beneficios de los programas de desarrollo social que se aplican en el Estado.
 
@@ -614,13 +614,13 @@ El Fondo de Contingencia Social, podrá conformarse además con recursos que apo
 
 Los programas financiados a través del fondo deberán ser puestos a consideración y aprobados por el Consejo y evaluados por el Congreso del Estado a través de la Comisión de Vigilancia y el Órgano Superior de Fiscalización, en términos de la Ley de Fiscalización Superior del Estado de Aguascalientes, asimismo la Comisión de Desarrollo Social hará lo propio para evaluar los resultados en materia de política social.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
-
 ### TÍTULO CUARTO · DE LA PARTICIPACIÓN DEL SECTOR SOCIAL
 
 *REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
 
 #### CAPÍTULO I · De las Organizaciones de la Sociedad Civil
+
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
 
 ###### Artículo 43.
 
@@ -630,37 +630,37 @@ La Secretaría y los Ayuntamientos fomentarán el derecho de la sociedad a parti
 
 Las dependencias estatales y municipales encargadas de desarrollo social promoverán y propiciarán la organización social, como el medio idóneo de acercar programas, servicios y acciones del desarrollo humano colectivo.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Las Organizaciones podrán participar corresponsablemente con el gobierno, en la ejecución de políticas de desarrollo social, así como, generar iniciativas de proyectos y programas que serán presentadas a la Secretaría.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Las Organizaciones legalmente constituidas podrán recibir acciones de fomento a sus actividades y recursos públicos para operar programas para el desarrollo social en términos de la Ley de Fomento a las Organizaciones de la Sociedad Civil del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 La Secretaría para el cumplimiento del Artículo anterior integrará en las estimaciones presupuestales enviadas al Ejecutivo Estatal, un fondo de fomento a las actividades de las Organizaciones, observando para ello, los mecanismos de asignación de recursos previstos por la Ley de Fomento a las Organizaciones de la Sociedad Civil del Estado de Aguascalientes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO II · Del Fomento del Sector Social de la Economía
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
 
 ###### Artículo 48.
 
-Los municipios y el Gobierno del Estado fomentarán las actividades productivas para promover la generación de empleos e ingresos de personas, familias, grupos y organizaciones productivas.
-
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
+Los municipios y el Gobierno del Estado fomentarán las actividades productivas para promover la generación de empleos e ingresos de personas, familias, grupos y organizaciones productivas.
+
 ###### Artículo 49.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Los municipios y el Gobierno del Estado estimularán la organización de personas familias y grupos sociales, destinando recursos públicos para promover proyectos productivos; identificar oportunidades de inversión, y brindar capacitación, asistencia técnica y asesoría para la organización y el diseño de proyectos y apoyo legal para la realización de éstas actividades.
 
@@ -722,9 +722,9 @@ V. Vigilar y asegurar que los recursos asignados para el desarrollo social sean 
 
 VI. Integrar la participación de los sectores público, social y privado en el cumplimiento de los objetivos, estrategias y prioridades.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 57.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2017*
 
 Para el adecuado funcionamiento del Sistema Estatal, la Secretaría coordinará las acciones de desarrollo social con los organismos ejecutores de los programas.
 
@@ -748,9 +748,9 @@ II. La Comisión; y
 
 III. El Consejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
 
 La Secretaría tendrá las atribuciones que le confiere la Ley Orgánica de la Administración Pública Estatal; y sin perjuicio de estas le corresponderán además las siguientes:
 
@@ -782,9 +782,9 @@ VII. Las demás que señale la Ley General de Desarrollo Social y demás disposi
 
 La Comisión de Desarrollo Social es un organismo de coordinación, apoyo y vinculación entre las diferentes dependencias y entidades de la administración pública estatal que tengan atribuciones relacionadas con la política de desarrollo social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
 
 La Comisión de Desarrollo Social será presidida por la persona Titular del Poder Ejecutivo del Estado, o en su caso, por la persona que ésta designe, y estará integrada de la manera siguiente:
 
@@ -970,9 +970,9 @@ Los Municipios podrán constituir Consejos Municipales de Desarrollo Social de a
 
 ### TÍTULO SEXTO · DE LA EVALUACIÓN
 
-*REFORMADA SU NUMERACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO I · Disposiciones Generales
+
+*REFORMADA SU NUMERACIÓN, P.O. 18 DE DICIEMBRE DE 2017*
 
 ###### Artículo 68.
 
@@ -1016,19 +1016,19 @@ Dicha evaluación será independiente de la que realice el Congreso del Estado e
 
 Los resultados de la evaluación permitirán cuantificar y determinar las desviaciones y actualizar los programas sociales, mejorar las estrategias y las líneas de acción. Se incluirán anualmente en su caso, los proyectos o programas propuestos por la sociedad; y se establecerán los sistemas de mejora continua.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO II · De los Comités de Participación Ciudadana
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE DICIEMBRE DE 2017*
 
 ###### Artículo 71-A.
 
-Los Comités de Participación Ciudadana son organismos ciudadanizados, auxiliares de la Secretaría y que se constituyen para lograr la mejora y evaluación de programas y acciones del desarrollo social, que atañen a una cuadra, manzana, barrio, colonia, fraccionamiento o comunidad determinada; así como fomentar la participación social, voluntaria, ordenada y responsable del ciudadano en la toma de decisiones gubernamentales.
-
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2017*
 
+Los Comités de Participación Ciudadana son organismos ciudadanizados, auxiliares de la Secretaría y que se constituyen para lograr la mejora y evaluación de programas y acciones del desarrollo social, que atañen a una cuadra, manzana, barrio, colonia, fraccionamiento o comunidad determinada; así como fomentar la participación social, voluntaria, ordenada y responsable del ciudadano en la toma de decisiones gubernamentales.
+
 ###### Artículo 71-B.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Los Comités de Participación Ciudadana se integrarán por cinco ciudadanos vecinos de la colonia, fraccionamiento o comunidad de que se trate y que tendrán los cargos siguientes:
 
@@ -1050,9 +1050,9 @@ Podrán ser removidos de su cargo por el voto de la mayoría de los integrantes 
 
 Queda prohibido que los Comités de Participación Ciudadana estén conformados por ciudadanos que participen en la estructura o dirigencia de algún partido político, para tal efecto, es responsabilidad de la Secretaría, cerciorarse que los mismos no pertenecen a su estructura interior.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 71-C.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Las atribuciones de los Comités de Participación Ciudadana son:
 
@@ -1092,9 +1092,9 @@ Las contralorías internas de las dependencias y entidades del Poder Ejecutivo y
 
 Esta Ley garantiza el pleno ejercicio de la denuncia ciudadana, como un instrumento de vigilancia en materia de desarrollo social.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Toda persona u organización podrá presentar denuncia ante la Contraloría Social sobre cualquier hecho, acto u omisión, que a su juicio produzca o pueda producir daños al ejercicio de los derechos establecidos en esta Ley o contravengan sus disposiciones y de los demás ordenamientos que regulen materias relacionadas con el desarrollo social. Para que las autoridades competentes determinen si existe o no responsabilidad administrativa, e impongan las sanciones correspondientes según sea el caso.
 
@@ -1102,15 +1102,15 @@ Cuando exista además una violación a los derechos humanos o la comisión de un
 
 Todo servidor público que tenga conocimiento de violación, faltas a esta Ley o tiene conocimiento de que alguien es vulnerado en sus derechos está obligado a denunciar.
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La Contraloría Social al tener conocimiento de las denuncias presentadas deberá actuar de manera inmediata, de conformidad con los procedimientos establecidos en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y el Código Penal para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 La denuncia ciudadana podrá presentarse por cualquier persona, de forma escrita, oral, telefónica, por correo con porte pagado o por medios electrónicos, así mismo podrá presentarse en forma directa ante la contraloría social.
 

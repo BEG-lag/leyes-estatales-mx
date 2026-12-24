@@ -27,9 +27,9 @@ I. Establecer los ejes rectores de la política estatal en materia migratoria, y
 
 II. Establecer la estructura orgánica del Instituto de Migración y Enlace Internacional del Estado, y sus funciones.
 
-*ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 1º BIS.
+
+*ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Son principios rectores de la presente Ley:
 
@@ -69,9 +69,9 @@ I. Los migrantes, y
 
 II. Familiares de migrantes.
 
-*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Para efectos de la presente Ley se entenderá por:
 
@@ -127,13 +127,13 @@ Para tal efecto, el Poder Ejecutivo y los gobiernos municipales, de acuerdo a su
 
 El Ejecutivo del Estado, así como los ayuntamientos, preverán en sus proyectos de Presupuesto de Egresos anual, las partidas necesarias para dar cumplimiento a la presente Ley.
 
-(SE REFORMA SU DENOMINACIÓN P.O. 23 DE NOVIEMBRE DE 2026)
-
 #### Capítulo II · De los Derechos de las Personas Migrantes y sus Familiares
 
-*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
+(SE REFORMA SU DENOMINACIÓN P.O. 23 DE NOVIEMBRE DE 2026)
 
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Además de los señalados en la Constitución Política de los Estados Unidos Mexicanos; la Constitución Política del Estado Libre y Soberano de San Luis Potosí, las leyes que de ambas emanen, así como de los tratados y convenios internacionales de los cuales sea parte el Estado Mexicano, se reconoce a las personas migrantes, los siguientes derechos:
 
@@ -157,13 +157,13 @@ VIII. Garantía del derecho a la preservación de la unidad familiar; y
 
 IX. Salvaguarda del interés superior de niñas, niños y adolescentes migrantes, observando lo establecido en la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de San Luis Potosí.
 
-*ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 #### CAPÍTULO III · De las obligaciones de las Personas Migrantes
 
 *ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 ###### ARTÍCULO 10 BIS.
+
+*ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Las personas migrantes deberán cumplir con las siguientes obligaciones:
 
@@ -581,9 +581,9 @@ Para la inscripción, además de la documentación e información que les solici
 
 El Ayuntamiento de que se trate, extenderá un certificado de inscripción en forma anual, el que no tendrá costo. Por su parte, el prestador de servicios deberá exhibir en un lugar visible dicho certificado.
 
-*ADICIONADO EN EL PER. OFIC. DEL EDO. EL 12 DE FEBRERO 2025*
-
 ###### ARTÍCULO 39 Bis.
+
+*ADICIONADO EN EL PER. OFIC. DEL EDO. EL 12 DE FEBRERO 2025*
 
 Con el objeto de facilitar la consulta de la información, cada ayuntamiento deberá publicar en su portal de internet, el padrón de prestadores de servicios relacionados con las personas migrantes, debiéndolo actualizar en forma inmediata ante cada alta, baja o modificación que se le realice.
 
@@ -591,9 +591,9 @@ Con el objeto de facilitar la consulta de la información, cada ayuntamiento deb
 
 #### Capitulo Único
 
-*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Las sanciones a las personas servidoras públicas del Instituto serán aplicadas en los términos de la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí
 

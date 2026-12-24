@@ -27,9 +27,9 @@ La presente Ley es de orden público e interés social y tiene por objeto promov
 
 Las disposiciones del presente ordenamiento, son aplicables a las aguas de jurisdicción estatal, así como aquellas que la federación haya transmitido al Estado, en administración, posesión o uso.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 3.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 La facultad de interpretación, aplicación y vigilancia del cumplimiento de esta ley corresponde al Poder Ejecutivo, quien la ejercerá a través de la Secretaría de Recursos Naturales y Protección Ambiental del Estado, sin menoscabo de ejercerla directamente, cuando lo considere necesario, asimismo ejercerá, a través de dicha secretaría, las siguientes atribuciones:
 
@@ -45,9 +45,9 @@ V. Las que le asignen otras disposiciones legales, en materia de prevención y c
 
 VI. Las demás que determinen otras disposiciones legales.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 4.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Para los efectos de esta ley, se entenderá por:
 
@@ -211,13 +211,13 @@ XVII. La promoción necesaria para que quien use agua, la restaure a las condici
 
 XVIII. Las demás que resulten necesarias para garantizar el uso racional y una adecuada explotación, aprovechamiento o distribución del agua, en calidad y cantidad suficientes para la población del Estado.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 #### CAPÍTULO SEGUNDO · COMISIÓN ESTATAL DE AGUA Y SANEAMIENTO
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 ###### Artículo 6.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Se crea la Comisión Estatal de Agua y Saneamiento como organismo público descentralizado del Poder Ejecutivo, con personalidad jurídica y patrimonio propio, el cual tendrá las atribuciones siguientes:
 
@@ -269,9 +269,9 @@ XXIII. En coordinación con la Secretaría, promover y operar dentro del sistema
 
 XXIV. Las demás que resulten necesarias, o que determine el Poder Ejecutivo, para preservar o conservar el agua en las condiciones de pureza que establezca la normatividad correspondiente.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 6 bis.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El patrimonio de la Comisión estará constituido por:
 
@@ -291,9 +291,9 @@ VII. Los bienes afectos directamente a la prestación de los servicios públicos
 
 VIII. Los demás bienes y derechos que adquiera por cualquier título legal.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 6 ter.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El gobierno y administración de la Comisión estará a cargo de:
 
@@ -329,17 +329,17 @@ Cada titular podrá designar mediante oficio un suplente, el cual tendrá los mi
 
 Previo acuerdo del Consejo, se podrá invitar a sus sesiones a representantes de las dependencias estatales, federales, municipales y titulares de los Organismos Operadores Municipales, representantes de organizaciones del sector social y privado, vinculados directamente con la materia de aguas.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 6 quinquies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El Consejo celebrará sesiones ordinarias cada tres meses, por lo menos, así como las extraordinarias que a juicio de sus integrantes, sean necesarias. El Presidente y los Vocales tendrán derecho a voz y voto.
 
 El Consejo tomará sus resoluciones mediante el voto de la mayoría de sus miembros presentes y en caso de empate, el Presidente tendrá voto de calidad.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 6 sexies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El Consejo de Administración tendrá las siguientes atribuciones:
 
@@ -369,9 +369,9 @@ XII. Aprobar el Reglamento Interior de la Comisión, así como los manuales de o
 
 XIII. Las que le otorgue la presente Ley y demás disposiciones jurídicas aplicables.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 6 septies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El órgano de administración de la Comisión, será el Director General, quien deberá cumplir con los requisitos siguientes:
 
@@ -383,9 +383,9 @@ III. Contar, al momento de su designación, con una experiencia profesional, té
 
 IV. No tener antecedentes penales por la comisión de delitos realizados con dolo.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 6 octies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El Gobernador del Estado nombrará y removerá libremente al Director General, quien tendrá las siguientes atribuciones:
 
@@ -431,9 +431,9 @@ XX. Someter a la aprobación del Consejo de Administración el proyecto de regla
 
 XXI. Las demás que señalen expresamente esta Ley y demás ordenamientos aplicables.
 
-*ADICIONADO SUP. “E” AL P.O. NÚMERO 7561 DE FECHA 21 DE FEBRERO DE 2015*
-
 ###### Articulo 6 nonies.
+
+*ADICIONADO SUP. “E” AL P.O. NÚMERO 7561 DE FECHA 21 DE FEBRERO DE 2015*
 
 La comisión contará con un órgano de control interno integrado por la figura de un comisario; designado por el Consejo de Administración a propuesta del Titular de la Secretaria de Contraloría.
 
@@ -441,9 +441,9 @@ La comisión contará con un órgano de control interno integrado por la figura 
 
 Las relaciones laborales entre la Comisión y sus trabajadores se regularán por la Ley de los Trabajadores al Servicio del Estado de Tabasco, el Reglamento Interior de Trabajo, las condiciones generales de trabajo, las disposiciones que expida el Consejo de Administración y demás ordenamientos jurídicos aplicables.
 
-*ADICIONADO SUP. “E” AL P.O. NÚMERO 7561 DE FECHA 21 DE FEBRERO DE 2015*
-
 ###### Articulo 6 decies.
+
+*ADICIONADO SUP. “E” AL P.O. NÚMERO 7561 DE FECHA 21 DE FEBRERO DE 2015*
 
 El comisario tendrá entre sus funciones la vigilancia del ejercicio del presupuesto autorizado de la Comisión y practicará al efecto las auditorias que correspondan para el buen desempeño de sus funciones; así como observar las reglas, manuales y lineamientos que la secretaria de Contraloría emita, para el mejor desempeño de su función.
 
@@ -493,9 +493,9 @@ Los contratos que se celebren con particulares en contravención con lo establec
 
 Los organismos que realicen la ejecución de las obras, la administración u operación de los servicios públicos a que se refiere el artículo 12 de esta Ley, estarán facultados para determinar, en cualquier tiempo y frente a terceros, la restricción en la prestación del servicio de agua potable que demande el interés público, a fin de evitar el dispendio en el consumo o uso del agua potable, distribuciones inequitativas de ésta, concentraciones que afecten la satisfacción del interés público o el incumplimiento de las obligaciones contractuales.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 10.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 El organismo operador correspondiente, tendrá a su cargo:
 
@@ -601,9 +601,9 @@ Igualmente, se podrá convenir entre las autoridades estatales y municipales la 
 
 #### CAPÍTULO CUARTO · USOS DEL AGUA
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 13.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los usos específicos correspondientes a la prestación de los servicios públicos, auxiliares y conexos, podrán ser:
 
@@ -703,9 +703,9 @@ II. Cuando aún sin mediar la circunstancia prevista en la fracción I anterior,
 
 En el supuesto de que la autoridad competente determine que la prestación de los servicios a que se refiere este artículo, sea proporcionada por grupos organizados de usuarios del sector social, sea en forma total o parcial y en algunas de las comunidades del municipio; esta circunstancia no impedirá que se presten a través del organismo operador respectivo, los servicios a su cargo en el resto de las comunidades que comprendan el municipio, o bien, proceder a solicitar la prestación y administración de los mismos por conducto del Poder Ejecutivo, en los términos de esta Ley.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 18 bis.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 La Comisión, previa la suscripción del Convenio de coordinación respectivo, podrá prestar transitoriamente, de conformidad con lo dispuesto por la Constitución Federal, la Constitución Local y demás legislación aplicable, los servicios públicos de suministro de agua potable, drenaje, alcantarillado, tratamiento, y disposición de aguas residuales, así como realizar la construcción, operación, conservación y mantenimiento de la infraestructura hidráulica correspondiente.
 
@@ -731,9 +731,9 @@ Un organismo operador municipal se podrá convertir en organismo operador interm
 
 Los organismos operadores realizarán las obras públicas e hidráulicas que correspondan, por sí o a través de terceros, de conformidad con el plan de ordenamiento territorial y el Programa Estatal de Agua y Saneamiento a que se refiere la presente Ley.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 22.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los organismos operadores podrán contratar la prestación de los servicios públicos, adecuando su estructura y operación para ejecutar la normatividad, asistencia, supervisión, control, evaluación y la contratación de créditos, según corresponda, conforme a la Ley Orgánica de los Municipios del Estado de Tabasco.
 
@@ -795,9 +795,9 @@ Además de lo anterior, la Junta de Gobierno también podrá invitar a represent
 
 Los invitados y el Comisario tendrán derecho a voz, pero no a voto.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 27.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 La Junta de Gobierno, a través de su Presidente y conforme a la Ley Orgánica de los Municipios del Estado de Tabasco, para el cumplimiento de los objetivos del organismo, tendrá las más amplias facultades de dominio, administración o representación que requieran poder o cláusula especial conforme a la ley, así como las siguientes atribuciones:
 
@@ -895,9 +895,9 @@ Los nombramientos de los integrantes del Consejo Consultivo serán de carácter 
 
 El Organismo Operador tendrá un Director General que será designado y removido por el Presidente Municipal, a propuesta de la Junta de Gobierno.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 33.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Para ser Director del Organismo Operador, se requiere:
 
@@ -1107,9 +1107,9 @@ Para la ejecución de una garantía se deberán cumplir los requisitos estableci
 
 En caso de que la prestación de los servicios se concesione, los representantes legales del consejo de administración del concesionario deberán participar con voz, pero sin voto, en las sesiones del consejo consultivo.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 50.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Las actividades a que se refieren las fracciones II a IV del artículo 36 se podrán realizar mediante los siguientes contratos celebrados con el organismo operador que preste los servicios públicos:
 
@@ -1137,8 +1137,6 @@ Las controversias que se susciten con motivo de la interpretación y aplicación
 
 Se faculta al titular del Poder Ejecutivo para intervenir cuando, por causa de utilidad pública, situaciones de índole laboral, legal, por caso fortuito o con la finalidad de garantizar el abastecimiento adecuado de agua a la población, resulte necesaria su injerencia, con base en el interés público.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ### TÍTULO TERCERO · DE LA DOTACIÓN DE LOS SERVICIOS PÚBLICOS
 
 *Reformado P.O. 7005 Spto. L 24-Oct-2009*
@@ -1148,6 +1146,8 @@ Se faculta al titular del Poder Ejecutivo para intervenir cuando, por causa de u
 *Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 ###### Artículo 53.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los propietarios o poseedores frente a cuyos predios se encuentre instalada la tubería de distribución de agua y/o recolección de aguas residuales y pluviales, para contar con los servicios públicos, deberán solicitar al organismo prestador de los mismos, la instalación de la toma respectiva y la conexión de sus descargas, cumpliendo previamente con los requisitos señalados al efecto.
 
@@ -1189,9 +1189,9 @@ III. Determinar el presupuesto para efectos de cobro, que comprenderá el import
 
 IV. Las conexiones e instalaciones de tomas solicitadas se autorizarán con base en el resultado de la visita practicada de acuerdo a esta Ley, en un término de cinco días hábiles computables a partir de la recepción del informe. La elaboración del informe no podrá extenderse por más de diez días hábiles a partir de la visita.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 59.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Firmado el contrato correspondiente y pagado el importe del costo de la instalación, conexión y accesorios, así como de los derechos que correspondan por el usuario, el organismo prestador de los servicios ordenará la instalación de la toma y la conexión de las descargas de aguas residuales y/o pluviales, según corresponda, dentro de los treinta días hábiles siguientes a la fecha de pago.
 
@@ -1211,9 +1211,9 @@ En los casos en que, con motivo de la instalación de la toma o las descargas, s
 
 Cuando el prestador de los servicios no cumpla con la obligación establecida en este precepto en el plazo señalado, el Ayuntamiento deberá hacer la reparación del pavimento, la guarnición o la banqueta, según sea el caso, con cargo al organismo prestador de los servicios.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 62.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Cualquier modificación que se pretenda hacer al inmueble o establecimiento, que afecte las instalaciones correspondientes a los servicios públicos materia de esta Ley, requerirá de la presentación previa de la solicitud respectiva, por los interesados, al organismo prestador de los servicios.
 
@@ -1229,15 +1229,15 @@ III. En los demás casos, mediante el estudio detallado de la situación especí
 
 En los casos de conexión a una ya existente legalmente por derivación, deberá contarse previamente con la autorización del propietario del predio, giro o establecimiento derivante, quien estará obligado solidariamente a pagar los derechos o tarifas que correspondan.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 63.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 En los casos que conforme a la Ley proceda la restricción o, en su caso, la supresión de una toma de agua. El gasto correspondiente se ejecutará con cargo al usuario, por el prestador de servicios correspondiente.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 64.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Las interconexiones de toma de agua o de descarga al alcantarillado requerirán de previa autorización del proyecto o control en su ejecución por el prestador de los servicios públicos, debiendo en todo caso contarse con las condiciones necesarias para que éste pueda cobrar los derechos y tarifas que le correspondan por el suministro de dichos servicios.
 
@@ -1259,9 +1259,9 @@ Cuando el prestador de los servicios detecte una toma clandestina deberá darla 
 
 Todo lo relacionado con los predios o establecimientos, la forma en que otras autoridades o terceros deberán informar o avisar al prestador de los servicios de autorizaciones o actividades relacionadas con la presente ley; los trámites y procedimientos que se requieran para su cumplimiento, la obligación de proporcionar información para integrar el padrón de usuarios y para facilitar las atribuciones de la autoridad o la operación de los servicios públicos y, en general, las demás para proveer la exacta observancia de la presente ley, se precisarán en el reglamento de la misma.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 67 bis.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 Corresponde a los Organismos Operadores, en sus respectivos ámbitos de competencia:
 
@@ -1277,9 +1277,9 @@ V. Revisar los proyectos de obra de los sistemas de tratamiento que se pretendan
 
 VI. Las demás que señale expresamente esta Ley y demás legislación aplicable.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 67 ter.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los comercios, talleres e industrias instalarán por cuenta propia, frente a su predio y antes de la descarga al drenaje o alcantarillado, un registro o pozo de visita para efecto de que el prestador del servicio pueda llevar a cabo la operación, el mantenimiento de la descarga y, en su caso, la toma de muestras para analizar las características de las aguas residuales que se descarguen. Estos análisis serán por cuenta del usuario.
 
@@ -1309,15 +1309,15 @@ II. Se deba reparar o dar mantenimiento al sistema; y
 
 III. La descarga pueda obstruir la infraestructura, o poner en peligro la seguridad de la población o de sus habitantes.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 67 quinquies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 Queda prohibido descargar a los sistemas de drenaje, ríos, manantiales, arroyos, corrientes, colectores o canales localizados en el territorio de la Entidad, desechos tóxicos sólidos o líquidos, productos de procesos industriales u otros clasificados como peligrosos conforme a las disposiciones aplicables.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 67 sexies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 El prestador del servicio instrumentará lo necesario para que los usuarios no domésticos que descarguen aguas residuales, cumplan con las disposiciones legales y normas técnicas en dicha materia, mediante la construcción de sistemas particulares de tratamiento o, en su caso, promoverá la construcción y operación de sistemas públicos de tratamiento y disposición de aguas residuales.
 
@@ -1325,15 +1325,15 @@ Tratándose de usuarios domésticos, el Organismo Operador procederá a fijar lo
 
 La construcción de las obras y el costo de operación de los sistemas municipales correrán a cargo de quien tenga obligación de tratar sus aguas residuales.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 67 septies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 No efectuarán el pago de los derechos y tarifas los propietarios o poseedores de los predios responsables de las descargas que demuestren, que éstas cumplen con las diversas disposiciones aplicables en materia de calidad de aguas residuales, comprobación que se hará en la forma y términos que determine el reglamento de la presente Ley.
 
-*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 67 octies.
+
+*Adicionado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los Organismos Operadores elaborarán y notificarán a las autoridades competentes, el inventario de las descargas de aguas residuales no domésticas que se viertan al sistema de drenaje y alcantarillado a su cargo, en el que se incluirán los volúmenes y condiciones de descarga autorizados.
 
@@ -1343,15 +1343,15 @@ En los sistemas de disposición y tratamiento de aguas residuales que se pretend
 
 #### CAPÍTULO ÚNICO · DERECHOS Y OBLIGACIONES DE LOS USUARIOS
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 68.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Todo usuario, tanto del sector público como del sector social o privado, está obligado al pago de los servicios públicos que se proporcionen, con base en los derechos y tarifas fijadas en los términos de esta Ley.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 69.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los usuarios deberán pagar el importe del derecho dentro del plazo que se señale en el recibo correspondiente, debiendo efectuarse en las oficinas que determine el prestador de los servicios públicos.
 
@@ -1361,23 +1361,23 @@ El propietario de un predio responderá ante el prestador de los servicios públ
 
 Cuando se transfiera la propiedad de un inmueble, con sus servicios públicos, el nuevo propietario se subrogará en los derechos y obligaciones derivados de la contratación anterior, debiendo dar aviso al prestador de los servicios, salvo en el caso de que se realice una nueva contratación, en donde deberá verificarse la liquidación total de los adeudos que en su caso existieren.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 71.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Cuando los predios no cuenten con medidor por causas imputables al organismo operador, los usuarios cubrirán el derecho previamente aprobado por el Congreso del Estado.
 
 Cuando no sea posible medir el consumo debido a la destrucción total o parcial del medidor respectivo, el prestador de los servicios podrá optar por determinar los derechos en función de los consumos realizados con anterioridad, independientemente de los derechos a cubrir por la reposición del medidor.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 72.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los usuarios que se surtan de agua potable por medio de interconexiones autorizadas por los prestadores de los servicios, pagarán las tarifas correspondientes al medidor de la toma original, de la que se conecte, pero si la toma no tiene medidor aún, cubrirán el derecho previamente aprobado por el Congreso del Estado.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 73.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Por cada interconexión, el usuario pagará al prestador de los servicios públicos el importe de los derechos de conexión que correspondan a una toma, así como el servicio respectivo.
 
@@ -1421,9 +1421,9 @@ X. Participar, a través de los consejos consultivos, en la planeación, program
 
 ##### SECCIÓN PRIMERA · ESTRUCTURA TARIFARÍA
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 #### CAPÍTULO PRIMERO · DE LOS DERECHOS Y TARIFAS
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 ###### Artículo 77.
 
@@ -1443,11 +1443,11 @@ VI. Impulsar el mejoramiento de la calidad del agua; y
 
 VII. Considerar el costo de operación y todas las actividades inherentes al mismo. Así como la ampliación de coberturas.
 
+###### Artículo 78.
+
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 *Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
-###### Artículo 78.
 
 Los derechos y tarifas resultantes se determinarán y actualizarán por quien preste los servicios, previa aprobación del Congreso del Estado, con base en lo que defina el organismo operador, en los procedimientos se establecerán los parámetros y su interrelación para el cálculo de las tarifas medias de equilibrio, mismas que se determinarán en veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -1455,9 +1455,9 @@ Las tarifas medias de equilibrio deberán ser suficientes para cubrir los costos
 
 Una vez aprobados los derechos y tarifas por el Congreso del Estado, serán publicadas en el Periódico Oficial y en el periódico de mayor circulación en el Municipio.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 79.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los procedimientos para el cálculo de las tarifas medias de equilibrio deberán diferenciar las correspondientes a la prestación de los diferentes servicios en ese sentido, los procedimientos que establezca el organismo operador determinarán:
 
@@ -1471,9 +1471,9 @@ IV. El derecho por conexión a la red de drenaje; y
 
 V. Las demás que se requieran conforme al criterio del organismo operador.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 80.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Las revisiones, en lo que se refiere a los componentes del costo y la relación entre ellos, se harán por el organismo operador, dichas revisiones podrán hacerse en base a una propuesta y un estudio técnico que las justifique.
 
@@ -1483,15 +1483,15 @@ Derogado P.O. 7005 Spto. L 24-Oct-2009
 
 La estructura tarifaría debe establecer criterios de equidad en el costo de dichos servicios, y diseñarse de manera tal que de su aplicación resulten los mismos ingresos que si se aplicaran las tarifas medias.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 82.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Artículo 82. La Junta de Gobierno del organismo operador vigilará la correcta aplicación de los derechos, así como la congruencia entre las tarifas medias y la estructura tarifaría correspondiente.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 83.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 No se concederán exenciones respecto a los derechos y tarifas a que se refiere el presente capítulo, salvo las previstas en las disposiciones legales aplicables.
 
@@ -1499,9 +1499,9 @@ No se concederán exenciones respecto a los derechos y tarifas a que se refiere 
 
 Derogado P.O. 7005 Spto. L 24-Oct-2009.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 85.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 La falta de pago, por parte de los usuarios, facultará al organismo operador o al prestador de los servicios públicos correspondiente, para la restricción de los mismos, hasta que se regularice su pago.
 
@@ -1509,9 +1509,9 @@ Igualmente, quedan facultados el organismo operador o los prestadores de los ser
 
 Lo anterior será independiente de poner en conocimiento de tal situación a las autoridades correspondientes, para los efectos legales a que haya lugar.
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 86.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 Los notarios públicos o jueces no autorizarán o certificarán los actos traslativos de dominio de bienes inmuebles urbanos, cuando no se acredite estar al corriente en el pago de los derechos o tarifas por los servicios públicos proporcionados.
 
@@ -1635,9 +1635,9 @@ El organismo operador o el prestador de los servicios públicos podrán realizar
 
 #### CAPÍTULO PRIMERO · INFRACCIONES Y SANCIONES
 
-*Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
 ###### Artículo 104.
+
+*Reformado P.O. 7005 Spto. L 24-Oct-2009*
 
 La autoridad estatal, municipal o los organismos operadores, sancionarán conforme a lo previsto por esta Ley, los siguientes hechos:
 
@@ -1693,13 +1693,13 @@ XXV. No registrar las instalaciones u obras hidráulicas ante la Comisión y Org
 
 XXVI. Incurrir en cualquier otra violación a los preceptos que señala esta Ley y su Reglamento.
 
+###### Artículo 105.
+
 *Reformado P.O. Extraordinario 192 11-Dic-2020*
 
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 *Reformado P.O. 7005 Spto. L 24-Oct-2009*
-
-###### Artículo 105.
 
 Las faltas a que se refiere el artículo anterior, sin perjuicio de las sanciones que resulten aplicables en términos de otras disposiciones legales, serán sancionadas administrativamente por la autoridad estatal, municipal o los organismos operadores con multas equivalentes al valor diario de la Unidad de Medida y Actualización en el momento en que se cometa la infracción y en las cantidades que a continuación se expresan:
 

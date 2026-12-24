@@ -199,17 +199,17 @@ Cuando en las manifestaciones o avisos exigidos no se expresen los datos o no se
 
 Si transcurrido dicho plazo no se expresan los datos o no se presentan los documentos o planos requeridos, la Tesorería Municipal no tomará en cuenta las manifestaciones o avisos, sin perjuicio de imponer al infractor las sanciones que procedan.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 #### CAPITULO II · Del Impuesto sobre Adquisición de Inmuebles
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 1991*
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 ##### SECCION PRIMERA · Del Objeto
 
-*REFORMADO PRIMER PARRAFO, P.O. 23 DE AGOSTO DE 2010*
+*REFORMADA, P.O. 11 DE AGOSTO DE 1991*
 
 ###### ARTICULO 22.
+
+*REFORMADO PRIMER PARRAFO, P.O. 23 DE AGOSTO DE 2010*
 
 Será objeto de este impuesto:
 
@@ -253,9 +253,9 @@ En la constitución, adquisición o extinción del usufructo o de la nuda propie
 
 DE LOS SUJETOS
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Están obligados al pago de este impuesto, las personas físicas o morales que adquieran inmuebles que consistan en el suelo o en el suelo (sic) y las construcciones adheridas a él, ubicados en el Municipio, por cualesquiera de las figuras enumeradas en el Artículo 22 de esta Ley.
 
@@ -263,9 +263,9 @@ Están obligados al pago de este impuesto, las personas físicas o morales que a
 
 DE LA BASE
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Será base para el pago de impuesto, el avalúo para efectos fiscales, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere realizado dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo podrá ser a elección del adquirente:
 
@@ -301,9 +301,9 @@ Para los fines de esta ley se considera que el usufructo y la nuda propiedad tie
 
 DE LA TASA
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas que para tal efecto señale la Ley de Ingresos del Municipio.
 
@@ -311,9 +311,9 @@ Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas q
 
 DEL PAGO
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 El pago de este impuesto se hará dentro del plazo de treinta días, contados a partir de la fecha en que se hubiere celebrado el acto o contrato, protocolizado las diligencias o causado ejecutoria la resolución por virtud de la cual se adjudiquen los bienes. Si la operación se efectúa fuera del Estado, el plazo para el pago del impuesto será de sesenta días.
 
@@ -325,9 +325,9 @@ En caso de rescisión tendrá derecho a la devolución del impuesto.
 
 DE LAS EXENCIONES
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 No se pagará el impuesto establecido en esta ley:
 
@@ -343,9 +343,9 @@ II.- En las transmisiones de bienes y derechos que por rescisión del contrato v
 
 DE LA RESPONSABILIDAD SOLIDARIA
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 El pago del impuesto deberá hacerse dentro de los quince días siguientes a aquél en el que se realice cualquiera de los supuestos que a continuación se señalan:
 
@@ -365,17 +365,17 @@ El contribuyente podrá pagar el impuesto por anticipado.
 
 DE LAS OBLIGACIONES DE TERCEROS
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Para los efectos del Artículo 26, los notarios públicos o quienes hagan sus veces y los funcionarios públicos, deberán dar aviso a la Dirección de Finanzas de los actos o contratos en que intervengan y que resulten gravados con este impuesto.
 
 Los particulares tendrán la misma obligación, tratándose de Escrituras otorgadas fuera del Estado.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los avisos a que se refiere el artículo anterior, se harán en las formas aprobadas por las autoridades fiscales, debiendo proporcionar los datos que las mismas indiquen.
 
@@ -383,9 +383,9 @@ Tratándose de operaciones sobre inmuebles se acompañarán el plano catastral c
 
 Estos documentos deberán contener los datos actualizados hasta el mes en que los jueces y notarios autoricen la Escritura, actos o contratos.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los avisos deberán presentarse ante la autoridad fiscal dentro de los treinta días siguientes a la fecha del documento en que se haga constar el acto o contrato.
 
@@ -393,9 +393,9 @@ Cuando en los avisos o manifestaciones no se acompañe la documentación requeri
 
 Si transcurrido dicho término no se presenta la documentación requerida, se tendrán por no presentadas dichas manifestaciones o avisos; sin perjuicio de imponer al infractor las sanciones que procedan.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los notarios o quienes hagan sus veces, los registradores y las autoridades competentes, no expedirán testimonio, ni registrarán o darán trámite a actos o contratos en que intervengan, o documentos que se les presenten si no se les comprueba el pago de este impuesto.
 
@@ -673,9 +673,9 @@ Este impuesto se causará y pagará de conformidad con lo que al efecto señale 
 
 ### TITULO SEGUNDO · DE LOS DERECHOS
 
-*ADICIONADO [N. DE E. REFORMADO, ANTES SECCION UNICA], P.O. 22 DE DICIEMBRE DE 2008*
-
 #### CAPÍTULO I · De las Disposiciones Generales
+
+*ADICIONADO [N. DE E. REFORMADO, ANTES SECCION UNICA], P.O. 22 DE DICIEMBRE DE 2008*
 
 ###### ARTICULO 68.
 
@@ -697,47 +697,47 @@ El funcionario o empleado público que preste algún servicio por el que se caus
 
 En caso de discrepancia acerca de la procedencia o cuantía del derecho, cuando de su pago dependa la prestación del servicio o del desarrollo de una actividad, la consignación del importe fijado por el órgano recaudador en los términos establecidos por las leyes fiscales, dará lugar a la prestación de dicho servicio, o al desarrollo de la actividad.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2008*
-
 #### CAPÍTULO II · De los Servicios de Alumbrado Público
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2008*
 
 ###### ARTICULO 72 A.
 
-Se considera servicio de alumbrado público a la actividad técnica que realiza el Ayuntamiento consistente en iluminar las avenidas, calles, plazas, parques, áreas públicas, comerciales e industriales, edificios públicos y demás lugares de uso común, de manera permanente, regular y continua, encaminado a la satisfacción de la necesidad colectiva de iluminación, la cual se constituye de interés general y se presta sin aspiración alguna de lucro.
-
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
+
+Se considera servicio de alumbrado público a la actividad técnica que realiza el Ayuntamiento consistente en iluminar las avenidas, calles, plazas, parques, áreas públicas, comerciales e industriales, edificios públicos y demás lugares de uso común, de manera permanente, regular y continua, encaminado a la satisfacción de la necesidad colectiva de iluminación, la cual se constituye de interés general y se presta sin aspiración alguna de lucro.
 
 ###### ARTICULO 72 B.
 
-Las personas físicas o morales, habitantes o residentes, propietarias o poseedoras de predios, construidos o no, ubicados en las zonas urbanas, rurales o poblaciones del municipio, están obligadas a contribuir para el sostenimiento del servicio de alumbrado público, a través del pago de los derechos correspondientes en la forma y términos que se establecen en este Capítulo.
-
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
+Las personas físicas o morales, habitantes o residentes, propietarias o poseedoras de predios, construidos o no, ubicados en las zonas urbanas, rurales o poblaciones del municipio, están obligadas a contribuir para el sostenimiento del servicio de alumbrado público, a través del pago de los derechos correspondientes en la forma y términos que se establecen en este Capítulo.
+
 ###### ARTICULO 72 C.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 La tesorería municipal determinará el crédito fiscal que corresponda a cada contribuyente, recaudará la contribución y aplicará, en su caso, la facultad económico-coactiva, para hacerla efectiva.
 
 El Ayuntamiento podrá celebrar convenios con instituciones públicas o privadas para el cobro de los Derechos del Servicio de Alumbrado Público.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 D.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 El pago de los derechos del servicio se causará en todas las colonias, comunidades, centros de población, rancherías, parques industriales y demás unidades poblacionales, comerciales o industriales y, el cálculo de su distribución se hará tomando como base gravable, el costo total anual que se genera para el Ayuntamiento, ocasionado con motivo de la prestación del servicio de alumbrado público en todo el municipio.
 
 La Ley de Ingresos señalará el costo total anual del servicio de alumbrado público correspondiente al año de que se trate, así como la tarifa o cuota a pagar por cada usuario beneficiado, en razón del sistema de fórmulas establecidas en el presente Capitulo.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 E.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 El costo total del servicio de alumbrado público, se distribuirá entre los propietarios y poseedores de predios urbanos en la forma que se señala en este Capítulo. En caso de arrendamiento, el arrendador podrá trasladar al arrendatario el costo de esta contribución.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 F.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 El costo total del servicio de alumbrado público se compondrá por aquellas cantidades que representen o sean equivalentes a los siguientes conceptos:
 
@@ -751,27 +751,27 @@ D) Costo del suministro de energía eléctrica, el cual se compondrá del que de
 
 E) Costo de la ejecución de los nuevos proyectos de ampliación e introducción del servicio de alumbrado público.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 G.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 Para calcular el costo total anual aplicable en un ejercicio, se considerará el costo total del año inmediato anterior, a aquél para el cual se aplicará el tributo, incrementado en un porcentaje igual al índice de inflación esperado por el Gobierno Federal en su programa económico para ese mismo Ejercicio Fiscal, adicionado con los costos de los nuevos proyectos, expansión y crecimiento natural del servicio.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 H.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 El costo total anual del servicio será el que al efecto apruebe anualmente el Congreso del Estado, previa propuesta del Ayuntamiento que se realice en la Iniciativa de Ley del Ingresos del año de que se trate.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 I.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 El Ayuntamiento deberá someter de igual forma a la aprobación anual del Congreso del Estado, dentro de la Ley de Ingresos del año de que se trate el número total de beneficiarios que se proyecte para dicho año.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 J.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 La determinación del crédito fiscal individual de cada contribuyente, se calculará aplicando las siguientes fórmulas:
 
@@ -861,9 +861,9 @@ TI = Total de Trabajadores
 
 El Presente valor se obtendrá del número de registro de trabajadores que tenga dados de alta la empresa ante el Instituto Mexicano del Seguro Social.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 K.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 Los derechos a que se refiere este Capítulo se causarán en forma anual y se pagarán bimestralmente durante los primeros quince días de los meses de enero, marzo, mayo, julio, septiembre y noviembre, en la Tesorería Municipal o en las instituciones que ésta autorice mediante la celebración de los convenios respectivos.
 
@@ -871,15 +871,15 @@ Esta contribución podrá cubrirse en forma anual durante el primer bimestre, en
 
 De igual forma la presente contribución podrá ser pagada en forma anual conjunción de tiempos y sistema con el pago de las licencias comerciales, reglamentarias, industriales y de servicio, así como del impuesto predial.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 L.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 La Federación, Estado y Municipios, estarán exentos de esta contribución y no serán considerados en la aplicación de la fórmula de distribución de la carga tributaria.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 72 M.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2008*
 
 El Ayuntamiento podrá realizar descuentos al costo de los Derechos del Servicio de Alumbrado Público en los porcentajes y supuestos que sean previstos en la Ley de Ingresos.
 

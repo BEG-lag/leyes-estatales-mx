@@ -143,9 +143,9 @@ En este caso, el médico tratante interrumpe, suspende o no inicia el tratamient
 
 ·. El paciente en fase terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2023*
 
 Si el paciente en fase terminal es niña, niño o adolescente, o se encuentra incapacitado para expresar su voluntad, las decisiones derivadas de los derechos señalados en este Título, serán asumidos por los padres o el tutor y, a falta de éstos, por su representante legal o juez, de conformidad con las disposiciones aplicables.
 
@@ -257,11 +257,11 @@ DEL DOCUMENTO DE DISPOSICIONES PREMORTEM
 
 Características del Documento de Disposiciones Premortem
 
+###### ARTÍCULO 23.
+
 *REFORMADO P.O. 27 DE FEBRERO DE 2023*
 
 *REFORMADA P.O. 29 DE MAYO DE 2023*
-
-###### ARTÍCULO 23.
 
 El documento de disposiciones premortem es un acto personalísimo, voluntario, revocable y libre, de carácterinequívoco. Toda persona tiene derecho a suscribirlo en términos de la presente Ley.
 
@@ -271,9 +271,9 @@ Cuando la persona en fase terminal sea menor de edad, podrán suscribir el docum
 
 Para que sea válida la disposición de voluntad referida en el párrafo anterior, se estará a lo dispuesto en la presente ley, en el Código Familiar para el Estado de San Luis Potosí, en los ordenamientos estatales, nacionales e internacionales relativos a los derechos de niñas, niños y adolescentes, y en las demás disposiciones que resulten aplicables.
 
-*REFORMADA P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 24.
+
+*REFORMADA P.O. 29 DE MAYO DE 2023*
 
 La persona autora podrá dictar en el documento de disposiciones premortem las instrucciones que deberán puntualmente respetarse en el caso de que se ubique en fase terminal pudiendo ser éstas, de manera enunciativa más no limitativa, las siguientes:
 
@@ -297,9 +297,9 @@ Las instrucciones y facultades que se consignen en este documento serán válida
 
 Bajo ninguna circunstancia podrá establecerse o pretenderse hacer valer disposiciones testamentarias, legatarias o donatarias de bienes, derechos u obligaciones diversas a las contenidas en el documento que regula la presente ley.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 24 BIS.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 La persona autora deberá nombrar en el mismo acto a un representante legal y un sustituto que velen por el cumplimiento de su voluntad en los términos del documento de disposiciones premortem, cargos que serán voluntarios y gratuitos, constituyendo una obligación desempeñarlos una vez aceptados.
 
@@ -313,9 +313,9 @@ III. La defensa en cualquier procedimiento del documento de disposiciones premor
 
 IV. Las demás que establezcan la presente ley y otras disposiciones jurídicas aplicables.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 24 TER.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 Podrán excusarse de ser representantes legales:
 
@@ -337,9 +337,9 @@ El representante que presente excusas para fungir como tal, deberá hacerlo al m
 
 Formalidades Jurídícas del Documento de Disposiciones Premortem
 
-*REFORMADA P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 25.
+
+*REFORMADA P.O. 29 DE MAYO DE 2023*
 
 El documento de disposiciones premortem deberá otorgarse por escrito y formalizarse ante persona titular o adscrita a notaría pública y no tendrá costo económico. Asimismo, se hará constar la identidad del otorgante conforme a lo establecido en la Ley del
 
@@ -355,15 +355,15 @@ II. La declaración de dos testigos mayores de edad, a su vez debidamente identi
 
 En cualquiera de los dos supuestos, cuando la persona autora declare que no sabe o no puede firmar, el documento deberá suscribirse ante dos testigos, y uno de ellos firmará a ruego del solicitante, quien imprimirá su huella digital.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 25 BIS.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 La persona autora del documento de disposiciones premortem y se encuentre en posibilidad de asistir a otorgar dicho acto jurídico preferentemente acompañada de quienes fungirán como representante legal y sustituto a efecto de asentar en el mismo acto la aceptación del cargo y su pleno conocimiento sobre las disposiciones contenidas en el documento.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 25 TER.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 Podrán fungir como testigos, representantes legales o sustitutos para efectos del documento de disposiciones premortem todas las personas que gocen plenamente de su capacidad de ejercicio, a excepción de:
 
@@ -375,21 +375,21 @@ III. Las que hayan sido condenadas por delito de falsedad, y
 
 IV. Las que expresamente estén excluidas de esta facultad por la persona autora.
 
-*ADICIONADO EL CAPITULO, P.O. 29 DE MAYO DE 2023*
-
 #### Capítulo III · De la Nulidad y Revocación del Documento de Disposiciones Premortem
 
-*REFORMADO P.O. 29 DE MAYO DE 2023*
+*ADICIONADO EL CAPITULO, P.O. 29 DE MAYO DE 2023*
 
 ###### ARTÍCULO 26.
+
+*REFORMADO P.O. 29 DE MAYO DE 2023*
 
 La persona titular o adscrita a notaría pública o las instituciones de salud que intervengan en la formalización del documento de disposiciones premortem lo expedirá por duplicado, a fin de que un tanto se entregue a la persona autora del mismo y el otro se remita inmediatamente a los Servicios de Salud.
 
 Asimismo, la persona titular o adscrita a notaría pública o el personal de salud responsable deberá remitir una copia simple del documento al Centro Estatal de Trasplantes de San Luis Potosí y a la Comisión Estatal de Bioética del Estado para su debido conocimiento.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 26 BIS.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 Será nulo el documento de disposiciones premortem en los siguientes casos:
 
@@ -403,53 +403,53 @@ IV. Cuando medie coacción alguna o vicios de la voluntad para su otorgamiento.
 
 En cualquiera de estos supuestos la persona autora podrá convalidar el documento de disposiciones premortem con las formalidades previstas en la presente ley, una vez que hayan cesado las causas de nulidad.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 26 TER.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 El documento de disposiciones premortem podrá ser revocado en cualquier momento mediante la manifestación de la voluntad de la persona autora con las mismas formalidades que señala la presente ley para su otorgamiento.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 26 QUÁTER.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 En caso de que existan dos o más documentos de disposiciones premortem, será válido el último otorgado.
 
-*ADICIONADO EL CAPITULO, P.O. 29 DE MAYO DE 2023*
-
 #### Capítulo IV · Del Cumplimiento de las Disposiciones Premortem
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
+*ADICIONADO EL CAPITULO, P.O. 29 DE MAYO DE 2023*
 
 ###### ARTÍCULO 26 QUINQUE.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 La persona autora o su representante legal deberán entregar el documento de disposiciones premortem al personal de salud encargado de implementar el tratamiento respectivo para su integración al expediente clínico y para el cumplimiento de las disposiciones establecidas en él.
 
 Al momento en que el personal de salud dé inicio al cumplimiento de los términos contenidos en el documento de disposiciones premortem, deberá asentar en el historial clínico del paciente en fase terminal toda la información que haga constar dicha circunstancia hasta su conclusión, incluyendo lo relativo a la práctica de cuidados paliativos, en los términos de la normatividad correspondiente.
 
-*REFORMADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. 29 DE MAYO DE 2023*
 
 A los Servicios de Salud les corresponde la custodia y conservación de una de las copias del documento de disposiciones premortem, que se otorguen modifiquen o revoquen.
 
 Los Servicios de Salud determinarán la organización y funcionamiento del registro de los documentos de disposiciones premortem, asegurando en todo caso el derecho de acceso a la información, así como la confidencialidad y el respeto de los datos personales, de acuerdo con la Ley de Transparencia y Acceso a la Información Pública y la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados, ambas del Estado de San Luis Potosí.
 
-*REFORMADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO P.O. 29 DE MAYO DE 2023*
 
 Cuando se preste atención clínica a una persona que se encuentre en fase terminal, el personal médico de instituciones de salud públicas y privadas deberán consultar de forma inmediata a los Servicios de Salud si existe o no documento de disposiciones premortem.
 
-*REFORMADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. 29 DE MAYO DE 2023*
 
 El personal médico y las instituciones de salud que cumplan con esta ley quedarán eximidos de cualquier consecuencia legal que derive de la observancia de la voluntad expresada por la persona autora del documento de disposiciones premortem.
 
-*REFORMADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO P.O. 29 DE MAYO DE 2023*
 
 El incumplimiento de las disposiciones de esta Ley por parte del personal médico o de las instituciones de salud a cargo del cuidado de la persona autora, los hace responsables de indemnizar los daños y perjuicios que causen con su conducta, lo que será sancionado con multa equivalente de doscientos y hasta mil veces la unidad de medida de actualización vigente.
 
@@ -459,21 +459,21 @@ Sin perjuicio de lo anterior, el incumplimiento del documento de disposiciones p
 
 (DEROGADO P.O. 29 DE MAYO DE 2023)
 
-*REFORMADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO P.O. 29 DE MAYO DE 2023*
 
 Las disposiciones derivadas del documento de disposiciones premortem en lo relacionado con la donación de órganos se regirán por lo dispuesto en la Ley de Salud del Estado.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 33.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 Los Servicios de Salud son el organismo encargado de velar por el cumplimiento de lo establecido en la presente ley y en los documentos de disposiciones premortem que estén bajo su resguardo.
 
-*ADICIONADO P.O. 29 DE MAYO DE 2023*
-
 ###### ARTÍCULO 34.
+
+*ADICIONADO P.O. 29 DE MAYO DE 2023*
 
 Son atribuciones de los Servicios de Salud:
 

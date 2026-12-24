@@ -207,9 +207,9 @@ En lo conducente, las entidades paraestatales se ajustarán además, a la ley qu
 
 Los programas especiales se referirán a las prioridades del desarrollo integral del Estado, así como a la solución de problemas estratégicos o emergentes y al enlace ordenado de las actividades de dos o más dependencias coordinadoras del sector.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 Para la ejecución del plan y los programas sectoriales, regionales y especiales, las dependencias, entidades y ayuntamientos, elaborarán programas anuales que incluirán los aspectos administrativos y de política económica, social y de protección, fomento y difusión de los derechos humanos; estos programas deberán ser congruentes entre sí y servirán de base para la composición del presupuesto de egresos.
 
@@ -231,9 +231,9 @@ Mediante las atribuciones y obligaciones que les confiere esta Ley y las disposi
 
 El Ejecutivo del Estado, en el informe que rinda sobre el estado que guarda la administración pública, hará mención de las decisiones adoptadas en el proceso de la planeación y de la actividad programática.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2007*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2007*
 
 Antes de que concluya el año legislativo, el Congreso del Estado recibirá del Ejecutivo, un informe de las acciones y resultados de la ejecución del plan y los programas sectoriales.
 
@@ -245,9 +245,9 @@ El Ejecutivo del Estado podrá autorizar que comparezcan ante el Congreso los ti
 
 El Gobernador al solicitar a la Legislatura del Estado la aprobación de la Ley de Ingresos y Presupuesto de Egresos de cada año, le dará a conocer en las iniciativas correspondientes el contenido y orientación que pretenda dar a los ingresos y egresos, relacionando sus alcances con los objetivos, metas y prioridades de los programas anuales que operarán en el ejercicio fiscal siguiente, mismos que serán entregados al Congreso del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2007*
-
 ###### ARTICULO 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2007*
 
 Los ayuntamientos del Estado elaborarán y aprobarán conforme a las bases de coordinación que se hubieren convenido con el Gobierno del Estado, los planes y programas de desarrollo municipales, sujetándose a las siguientes bases:
 
@@ -267,9 +267,9 @@ La información a que se refiere el párrafo anterior deberá efectuarse en el m
 
 Los planes de desarrollo y los programas estatales: sectoriales, subregionales y especiales; así como los municipales, se referirán a los mecanismos de coordinación entre las diferentes instancias de gobierno y podrán concertarse conforme a esta Ley con las representaciones de los grupos sociales interesados o con los particulares.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JUNIO DE 2014*
-
 ###### ARTICULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JUNIO DE 2014*
 
 El plan de desarrollo integral del Estado de Michoacán, se publicará en el Periódico Oficial del Estado y los planes de desarrollo municipales, por bando municipal, en ambos casos se procurará su más amplia difusión tanto en español, como en las lenguas originarias del Estado de Michoacán, en el caso de los planes municipales, en aquellas lenguas de más amplia presencia en el Municipio correspondiente y a través de cualquier medio tecnológico, así como el sistema braille.
 
@@ -359,9 +359,9 @@ Las acciones del Estado para fomentar, promover, persuadir, encauzar, restringir
 
 La función del Gobierno del Estado en materia de Planeación del Desarrollo tomará en cuenta la participación organizada, conciente y responsable de los individuos y grupos sociales de la entidad.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 Las acciones y opiniones de las representaciones de obreros, campesinos, mujeres, indígenas, personas con discapacidad, jóvenes, adultos mayores y de los ciudadanos con preferencias sexuales de acuerdo con su orientación sexual o identidad de género y demás organizaciones del sector social, de los empresarios, profesionales e instituciones de investigación científica, académica y de desarrollo cultural y artístico, se realizarán dentro de los foros de consulta que para tal efecto llevan a cabo las autoridades del Estado y municipales ya integrados en la medida de su factibilidad y viabilidad en el Plan Estatal y Municipal de desarrollo, dentro del sistema de planeación integral del Estado.
 

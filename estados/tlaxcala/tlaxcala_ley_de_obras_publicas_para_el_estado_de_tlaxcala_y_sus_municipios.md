@@ -115,9 +115,9 @@ XIII. Entidades Federativas. Los Estados de la Federación conforme al artículo
 
 XIV. Padrón. El Padrón Único de Contratistas del Estado de Tlaxcala y sus Municipios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 La Secretaría es la dependencia encargada de ejecutar, controlar y evaluar las obras públicas y la infraestructura del Estado, conforme los criterios fijados por la persona titular del Poder Ejecutivo y en apego a las atribuciones conferidas en la legislación vigente.
 
@@ -143,9 +143,9 @@ Los titulares de las dependencias, entidades y gobiernos municipales, en coordin
 
 Las obras públicas se realizarán con estricto apego a los criterios de transparencia, economía, imparcialidad, eficiencia, eficacia y honradez, a fin de poder contar con las mejores opciones disponibles en cuanto a precio, calidad, financiamiento y oportunidad, que aseguren las mejores condiciones para el Estado o los municipios.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Corresponde a los Entes Públicos llevar a cabo los procedimientos para contratar y ejecutar las obras públicas, por lo que queda estrictamente prohibido cualquier contratación de los titulares de los Entes Públicos en forma personal.
 
@@ -171,9 +171,9 @@ Las obras públicas financiadas con créditos otorgados al Gobierno Estatal o co
 
 Los poderes Legislativo y Judicial, los órganos públicos autónomos y los gobiernos municipales, podrán convenir con la Secretaría la ejecución de la obra pública que esté relacionada con el ejercicio de sus funciones.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En los procedimientos de contratación los Entes Públicos, en igualdad de condiciones, preferirán a los contratistas del Estado.
 
@@ -181,9 +181,9 @@ En los procedimientos de contratación los Entes Públicos, en igualdad de condi
 
 En lo no previsto por esta ley y demás disposiciones que de ella se deriven, serán aplicables supletoriamente las disposiciones contenidas en el Código Civil para el Estado Libre y Soberano de Tlaxcala y en la Ley del Procedimiento Administrativo para el Estado de Tlaxcala y sus Municipios.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los actos, contratos y convenios que los Entes Públicos y los contratistas realicen o celebren en contravención a lo dispuesto por esta Ley, serán nulos.
 
@@ -207,9 +207,9 @@ III. Las demás disposiciones legales, reglamentarias y administrativas aplicabl
 
 Las dependencias, entidades y gobiernos municipales que requieran contratar servicios de consultorías, asesorías, estudios e investigaciones, previamente verificarán si existen trabajos sobre la materia de que se trate, en sus archivos o, en su caso, en los archivos generales de la dependencia, entidad o gobierno municipal que por la naturaleza de sus funciones pudiese poseer. En este caso, sólo procederá la contratación de los trabajos que sean necesarios para su adecuación, actualización o complemento.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos podrán solicitar la participación y opinión de los colegios de profesionales de la construcción, cámaras de la construcción e instituciones educativas, en los procesos que regula esta Ley, con el objeto de elevar la calidad en la ejecución de las obras públicas.
 
@@ -257,9 +257,9 @@ XIV. Anticipadamente a la contratación de obras públicas bajo cualquier proced
 
 XV. Las demás previsiones y características de los trabajos.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos preverán los efectos sobre el medio ambiente que puedan ocasionar las obras públicas que realicen, con sustento en los estudios de impacto ambiental previstos por las leyes y reglamentos de la materia.
 
@@ -283,9 +283,9 @@ El documento que contenga los programas será de carácter informativo, no impli
 
 Para efectos informativos, la Secretaría integrará y difundirá los programas anuales de obras públicas, para lo cual podrá requerir a las dependencias, entidades o gobiernos municipales la información que sea necesaria respecto de las modificaciones a dichos programas y los pondrá a disposición de los interesados.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos podrán convocar, adjudicar y contratar obras públicas, solamente cuando cuenten con recursos disponibles dentro del presupuesto aprobado y en las partidas correspondientes.
 
@@ -309,9 +309,9 @@ II. Administración directa. No excediendo el cinco por ciento de su presupuesto
 
 #### Capítulo I · Comités de Obras Públicas
 
-*REFORMADA PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29.
+
+*REFORMADA PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos, en el ámbito de su competencia, que realicen obra pública y servicios relacionados con las mismas, deberán establecer comités de obras públicas, que tendrá por objeto determinar las acciones tendientes a la optimización de recursos que se destinen a las mismas, así como, el coadyuvar a la observancia de esta Ley y demás disposiciones aplicables, los cuales tendrán las facultades y obligaciones siguientes:
 
@@ -333,9 +333,9 @@ VII. Coadyuvar al cumplimiento de esta ley y demás disposiciones aplicables.
 
 Las bases para la integración y funcionamiento de los comités de obras, serán determinadas en el reglamento de esta ley.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Bis.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 El Padrón es un registro de carácter administrativo, que tiene por objeto establecer su inscripción como requisito indispensable para que las personas físicas o morales, cuyas actividades industriales o comerciales los conduzcan a participar en la realización de las obras públicas que se realicen en la entidad y los servicios que con ellas se relacionen, facilitando a los Entes Públicos la información completa, confiable y oportuna sobre las personas con capacidad de prestar servicios para la contratación de obra pública o servicios relacionados con la misma, en las mejores condiciones de oferta, con la mejor calidad atendiendo a su especialidad, capacidad técnica y económica, que aseguren al Estado y a los municipios las mejores condiciones en la adjudicación de contratos de obra pública y servicios relacionados con la misma.
 
@@ -345,9 +345,9 @@ La Secretaría de Finanzas del Gobierno del Estado tendrá a su cargo la operaci
 
 La actualización del Padrón por parte de los contratistas o prestador de servicios relacionados con obra pública será obligatoria y condición para mantener vigente su registro.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Ter.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 Las personas físicas o morales que deseen adoptar el carácter de Contratista de los Entes Públicos del Estado de Tlaxcala, deberán satisfacer ante la Secretaría de Finanzas del Gobierno del Estado, los requisitos siguientes:
 
@@ -369,9 +369,9 @@ VIII. Exhibir curriculum, mismo que en su caso, contendrá una relación de cont
 
 IX. Los que determine la Secretaría de Finanzas del Gobierno del Estado.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Quater.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 Las personas interesadas en ser registradas en el Padrón deberán presentar los documentos siguientes:
 
@@ -411,9 +411,9 @@ g) Acreditar que cuenta con la capacidad material, económica y operativa para e
 
 h) Las demás que se establezcan en las disposiciones reglamentarias o administrativas, las cuales se publicarán en el Periódico Oficial del Gobierno del Estado.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Quinquies.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 La Secretaría Finanzas del Gobierno del Estado, publicará en el Periódico Oficial del Gobierno del Estado, los lineamientos del procedimiento de inscripción al Padrón.
 
@@ -423,21 +423,21 @@ Transcurrido este plazo sin que haya respuesta, se tendrá por registrado al sol
 
 En caso de negativa, ésta deberá informarse al interesado mediante resolución debidamente fundada y motivada, respecto de la causa por la que se rechazó su solicitud
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Sexies.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 Las personas registradas en el padrón deberán comunicar en cualquier tiempo las modificaciones relativas a datos generales, capacidad técnica o económica, o en su actividad cuando tales circunstancias puedan implicar cambios que afecten su clasificación o localización.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Septies.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 La información que proporcionen las personas físicas y morales para su incorporación al Padrón, podrá ser corroborada por las instancias competentes en materia fiscal, de fiscalización o de control interno, con audiencia del interesado. En caso de resultar falsa la información se procederá conforme a lo que las leyes establezcan.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Octies.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 La suspensión del registro de un contratista hasta por el plazo de doce meses procederá cuando:
 
@@ -471,17 +471,17 @@ IX. No proporcione la información solicitada por autoridad competente en materi
 
 X. Exista solicitud expresa del contratista.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Nonies.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 La Secretaría de Finanzas del Gobierno del Estado pondrá a disposición de los Entes Públicos y del público en general el Padrón, el cual será considerado información pública, conforme a lo dispuesto por la Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala, sin más limitantes que las expresamente establecidas por la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Tlaxcala.
 
 #### Capítulo II · Procedimientos de Adjudicación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos podrán contratar obras públicas y servicios relacionados, mediante los procedimientos de adjudicación que se señalan a continuación:
 
@@ -491,25 +491,25 @@ II. Invitación a cuando menos tres personas, y
 
 III. Adjudicación directa.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En los procedimientos de contratación se establecerán los mismos requisitos y condiciones para todos los participantes, especialmente por lo que se refiere a las características específicas de la obra.
 
 Los Entes Públicos proporcionarán a todos los interesados igual acceso a la información relacionada con dichos procedimientos, a fin de evitar favorecer a algún participante.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En los procedimientos de contratación de obras públicas y servicios relacionados, los Entes Públicos optarán, en igualdad de condiciones, por la contratación de licitantes que aseguren emplear a residentes de la entidad y por la utilización de materiales, bienes o servicios propios de la región.
 
 #### Capítulo III · Licitación Pública
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Las obras públicas y servicios se adjudicarán, a través de licitaciones públicas, mediante convocatoria pública, para que libremente se presenten proposiciones solventes en sobre cerrado, que será abierto públicamente, a fin de asegurar al Ente Público respectivo, las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes, de acuerdo con lo que establece esta Ley.
 
@@ -521,9 +521,9 @@ Las proposiciones presentadas serán firmadas autógrafamente por los licitantes
 
 Los órganos de control interno, se encargarán del sistema de certificación de los medios de identificación electrónica que utilicen los licitantes y serán responsables de ejercer el control de estos medios, salvaguardando la confidencialidad de la información que se remita por esta vía.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Las convocatorias a las licitaciones públicas, podrán referirse a uno o más contratos y se publicarán en el diario de mayor circulación en el Estado, adicionalmente, a juicio del Ente Público de que se trate, podrá ordenarse su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -553,9 +553,9 @@ IX. La indicación de que no podrán participar las personas que se encuentren e
 
 X. Los demás requisitos generales que cumplan los interesados, según las características, complejidad y magnitud de los trabajos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Las bases que emitan los Entes Públicos para las licitaciones públicas se pondrán a disposición de los interesados a partir del día en que se publique la convocatoria y hasta, inclusive, el sexto día natural previo al acto de presentación y apertura de proposiciones, siendo responsabilidad exclusiva de los interesados adquirirlas oportunamente durante este período, y contendrán en lo aplicable como mínimo, lo siguiente:
 
@@ -615,9 +615,9 @@ Para la participación, contratación o adjudicación en obras públicas o servi
 
 El plazo para la presentación y apertura de proposiciones de las licitaciones no podrá ser inferior a quince días naturales, contados a partir de la fecha de publicación de la convocatoria, en casos debidamente justificados y previa autorización del Comité de Obras Públicas, el plazo podrá reducirse a diez días naturales.
 
-*REFORMADO PRIMER PÁRFRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PÁRFRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos, siempre que ello no tenga por objeto limitar el número de licitantes, podrán modificar los plazos, contenidos u otros aspectos establecidos en la convocatoria o en las bases de licitación, a partir de la fecha en que sea publicada la convocatoria y hasta, inclusive, el sexto día natural previo al acto de presentación y apertura de proposiciones, siempre que:
 
@@ -645,9 +645,9 @@ III. El cumplimiento de las obligaciones contenidas en los contratos. Esta garan
 
 IV. Responder por los vicios ocultos de los trabajos. Esta garantía se otorgará previamente a la recepción de los trabajos.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Tratándose de la aplicación de recursos estatales, las garantías a que se refiere el artículo anterior, se otorgarán en favor de la Secretaría de Finanzas del Gobierno del Estado cuando los contratos los celebre la Secretaría; asimismo, serán otorgadas en favor de los poderes Legislativo, Judicial, y organismos autónomos, respectivamente, cuando los contratos sean celebrados por éstos y en caso de los gobiernos municipales o las instituciones privadas que apliquen recursos municipales, las garantías deberán ser otorgadas en favor de la tesorería que corresponda.
 
@@ -685,9 +685,9 @@ b). Se señalará lugar, fecha y hora en que se dará a conocer el fallo de la l
 
 La presentación de propuestas significa, para el licitante, la plena aceptación de los requisitos y lineamientos establecidos en las bases de la licitación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos, para hacer la evaluación de las proposiciones, deberán verificar que las mismas cumplan con los requisitos solicitados en las bases de licitación, para tal efecto, el convocante deberá establecer los procedimientos y los criterios claros y detallados para determinar la solvencia de las propuestas, dependiendo de las características, complejidad y magnitud de los trabajos por realizar.
 
@@ -725,9 +725,9 @@ En el mismo acto de fallo o adjunta a la comunicación referida, los Entes Públ
 
 Contra la resolución que contenga el fallo no procederá recurso alguno, sin embargo, procederá la inconformidad que se interponga por los licitantes en los términos del artículo 91 de esta ley.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 La Oficialía y los Entes Públicos declararán desierta una licitación cuando las propuestas presentadas no reúnan los requisitos de las bases de la licitación o sus precios no fueren aceptables, y expedirán una segunda convocatoria.
 
@@ -735,9 +735,9 @@ La Oficialía y los Entes Públicos podrán cancelar una licitación por caso fo
 
 #### Capítulo IV · Excepciones a la Licitación Pública
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En los supuestos que prevé el siguiente artículo, la Oficialía y los Entes Públicos, bajo su responsabilidad, podrán optar por no llevar a cabo el procedimiento de licitación pública y celebrar contratos a través de los procedimientos de invitación a cuando menos tres personas o de adjudicación directa.
 
@@ -751,9 +751,9 @@ En cualquier supuesto se invitará a personas que cuenten con capacidad de respu
 
 En estos casos, los Entes Públicos de que se trate, responsables de la contratación de los trabajos, a más tardar el último día hábil de cada mes, enviará al Órgano Interno de Control respectivo, un informe relativo a los contratos formalizados durante el mes calendario inmediato anterior, acompañando copia del escrito aludido en este artículo y de un dictamen en el que se hará constar el análisis de la o las propuestas y las razones para la adjudicación del contrato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos de que se trate, bajo su responsabilidad, podrán contratar obras públicas o servicios relacionados con las mismas, sin sujetarse al procedimiento de licitación pública, a través de los procedimientos de invitación a cuando menos tres personas o de adjudicación directa, en los casos siguientes:
 
@@ -817,9 +817,9 @@ Los sobres se entregarán cerrados con mecanismos de seguridad como sellos o rú
 
 #### Capítulo VI · Adjudicación Directa
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos podrán llevar a cabo la adjudicación directa de contratos de obra pública, en los casos de excepción a la licitación pública, siempre y cuando el Comité de Obras Públicas en el dictamen por el que apruebe la excepción, establezca no conveniente llevarla a cabo mediante el procedimiento de invitación, o bien se encuentren dentro de los montos máximos que el Presupuesto de Egresos del Estado señale para cada ejercicio fiscal.
 
@@ -827,9 +827,9 @@ La suma de los montos de los contratos que se realicen por adjudicación directa
 
 #### Capítulo VII · Prohibición para Participar y Contratar
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos se abstendrán de recibir propuestas o celebrar contrato alguno en las materias a que se refiere esta Ley, con las personas siguientes:
 
@@ -929,9 +929,9 @@ XV. Los procedimientos mediante los cuales las partes, entre sí, resolverán la
 
 Para los efectos de esta ley, el contrato, sus anexos y la bitácora de los trabajos, son los instrumentos que vinculan a las partes en sus derechos y obligaciones.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 La adjudicación del contrato obligará a los Entes Públicos y a la persona en quien hubiere recaído, a formalizar el documento relativo dentro de los diez días hábiles siguientes al de la notificación del fallo. Para tal efecto, la Oficialía deberá remitir en un término no mayor a tres días el fallo respectivo
 
@@ -979,49 +979,49 @@ El contratista que no reintegre el saldo por amortizar en el plazo señalado cub
 
 #### Capítulo II · Ejecución de la Obra Pública
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 La ejecución de los trabajos deberá iniciarse en la fecha señalada en el contrato respectivo, el Ente Público contratante oportunamente pondrá a disposición del contratista el o los inmuebles en que deban llevarse a cabo.
 
 El incumplimiento del Ente Público, prorrogará en igual plazo la fecha originalmente pactada para la conclusión de los trabajos. La entrega deberá constar por escrito.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 El Ente Público establecerá la residencia de obra o servicios con anterioridad al inicio de las mismas, la cual deberá recaer en un servidor público designado por el Ente Público, quien fungirá como su representante ante el contratista y será el responsable directo de la supervisión, vigilancia, control y revisión de los trabajos, incluyendo la aprobación de las estimaciones presentadas por los contratistas.
 
 Cuando la supervisión sea realizada por contrato, la aprobación de las estimaciones para efectos de pago será autorizada por la residencia de obra del Ente Público.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Las estimaciones de los trabajos ejecutados se formularán con una periodicidad no mayor de treinta días naturales. El contratista presentará a la residencia de obra o servicio dentro de los cinco días naturales siguientes a la fecha de corte para el pago de las estimaciones que hubiere fijado el Ente Público, en el contrato, acompañadas de la documentación que acredite la procedencia de su pago. La residencia de obra para realizar la revisión y autorización de las estimaciones contará con un plazo no mayor de cinco días naturales siguientes a su presentación. En el supuesto de que surjan diferencias técnicas o numéricas que no puedan ser autorizadas dentro de dicho plazo, éstas se resolverán e incorporarán en la siguiente estimación.
 
 Las estimaciones por trabajos ejecutados deberán pagarse por parte del Ente Público, bajo su responsabilidad, en un plazo no mayor a diez días naturales, contados a partir de la fecha en que hayan sido autorizadas por la residencia de la obra o servicio de que se trate.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En caso de incumplimiento en los pagos de estimaciones y de ajustes de costos, el Ente Público, a solicitud del contratista, pagará gastos financieros conforme al procedimiento establecido en el Código Financiero para el Estado de Tlaxcala y sus Municipios, como si se tratara del supuesto de prórroga para el pago de créditos fiscales. Dichos gastos se calcularán sobre los importes no pagados y se computarán por días naturales desde que se venció el plazo hasta la fecha en que se ponga efectivamente los importes a disposición del contratista.
 
 Tratándose de pagos en exceso que haya recibido el contratista, éste reintegrará los importes pagados en exceso más los intereses correspondientes, conforme a lo señalado en el párrafo anterior. Los cargos se calcularán sobre los importes pagados en exceso en cada caso y se computarán por días naturales, desde la fecha del pago hasta la fecha en que se pongan efectivamente los importes a disposición del Ente Público.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Cuando a partir de la celebración del contrato ocurran circunstancias de orden económico no previstas en el mismo, que determinen un aumento o reducción de los costos directos de los trabajos aún no ejecutados conforme al programa pactado, de ser procedentes, deberán ser ajustados atendiendo al procedimiento de ajuste de costos acordado por las partes en el contrato, de acuerdo con lo establecido por el artículo 62 de esta Ley. El aumento o reducción correspondientes deberá constar por escrito.
 
 No darán lugar a ajuste de costos, las cuotas compensatorias a que, conforme a la ley de la materia, pudiera estar sujeta la importación de bienes contemplados en la realización de los trabajos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 El ajuste de costos directos podrá llevarse a cabo mediante cualesquiera de los procedimientos siguientes:
 
@@ -1049,9 +1049,9 @@ II. Los incrementos o decrementos de los costos de los insumos serán calculados
 
 III. Los precios originales del contrato permanecerán fijos hasta la terminación de los trabajos contratados. El ajuste se aplicará a los costos directos, conservando constantes los porcentajes de indirectos y utilidad originales durante el ejercicio del contrato; el costo por financiamiento estará sujeto a las variaciones de la tasa de interés que el contratista haya considerado en su propuesta.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos podrán, dentro de su presupuesto autorizado, bajo su responsabilidad y por razones fundadas y explícitas, modificar los contratos sobre la base de precios unitarios y mixtos en la parte correspondiente, mediante convenios, siempre y cuando éstos, considerados conjunta o separadamente, no rebasen el veinticinco por ciento del monto o del plazo pactados en el contrato, ni impliquen variaciones sustanciales al proyecto original, ni se celebren para eludir en cualquier forma el cumplimiento de la Ley.
 
@@ -1065,17 +1065,17 @@ De las autorizaciones a que se refiere este artículo, el titular del área resp
 
 Cuando durante la ejecución de los trabajos se requiera la realización de cantidades o conceptos de trabajo adicionales a los previstos originalmente, las dependencias, entidades y gobiernos municipales deberán autorizar el pago de las estimaciones de los trabajos ejecutados, previamente a la celebración de los convenios respectivos, vigilando que dichos incrementos no rebasen el presupuesto autorizado para el contrato. Tratándose de cantidades adicionales, éstas se pagarán a los precios unitarios pactados originalmente; tratándose de los conceptos no previstos en el catálogo de conceptos del contrato, sus precios unitarios deberán ser conciliados y autorizados, previamente a su pago.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos podrán suspender temporalmente, en todo o en parte, los trabajos contratados por cualquier causa justificada. Los titulares de los Entes Públicos, en su caso, designarán a los servidores públicos que podrán ordenar la suspensión y determinar la temporalidad de ésta, la que no podrá prorrogarse o ser indefinida.
 
 Asimismo, podrán dar por terminados anticipadamente los contratos cuando concurran razones de interés general; existan causas justificadas que le impidan la continuación de los trabajos, y se demuestre que de continuar con las obligaciones pactadas se ocasionaría un daño o perjuicio grave al Estado o Municipio del que se trate, o bien, no sea posible determinar la temporalidad de la suspensión de los trabajos a que se refiere este artículo.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos rescindirán administrativamente los contratos en caso de incumplimiento de las obligaciones a cargo del contratista.
 
@@ -1087,9 +1087,9 @@ II. Transcurrido el término a que se refiere la fracción anterior, se resolver
 
 Los Entes Públicos bajo su responsabilidad, podrán suspender el trámite del procedimiento de rescisión, cuando se hubiere iniciado un procedimiento de conciliación respecto del contrato materia de la rescisión.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Para la suspensión, rescisión administrativa o terminación anticipada de los contratos se considerará lo siguiente:
 
@@ -1109,9 +1109,9 @@ El contratista estará obligado a devolver a los Entes Públicos, en un plazo de
 
 De ocurrir los supuestos establecidos en el artículo anterior, las dependencias, entidades y gobiernos municipales comunicarán la suspensión, rescisión o terminación anticipada del contrato al contratista; posteriormente, lo harán del conocimiento del órgano de control interno respectivo, a más tardar el último día hábil de cada mes, mediante un informe en el que se referirá los supuestos ocurridos en el mes calendario inmediato anterior.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 El contratista comunicará al Ente Público, de que se trate, la conclusión de los trabajos que le fueron encomendados, para que, dentro del plazo pactado, verifique la debida terminación de los mismos conforme a las condiciones establecidas en el contrato. Al finalizar la verificación de los trabajos, los Entes Públicos contarán con un plazo de quince días naturales para proceder a su recepción física, mediante el levantamiento del acta correspondiente, quedando los trabajos bajo su responsabilidad.
 
@@ -1125,9 +1125,9 @@ De existir desacuerdo entre las partes respecto al finiquito, o bien, el contrat
 
 Determinado el saldo total, el Ente Público pondrá a disposición del contratista el pago correspondiente, mediante su ofrecimiento o la consignación respectiva, o bien, solicitará el reintegro de los importes resultantes; debiendo, en forma simultánea, levantar el acta administrativa que dé por extinguidos los derechos y obligaciones asumidos por ambas partes en el contrato.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Concluidos los trabajos, el contratista quedará obligado a responder de los defectos que resultaren en los mismos, de los vicios ocultos y de cualquier otra responsabilidad en que hubiere incurrido, en los términos señalados en el contrato respectivo y en la legislación aplicable, debiendo subsanarlos en un plazo no mayor de treinta días naturales, plazo que iniciará a partir de la notificación que por escrito le realice el Ente Público.
 
@@ -1147,15 +1147,15 @@ En los casos a que se refieren los artículos 47 fracción IX y 50 de esta ley, 
 
 El contratista será el único responsable de la ejecución de los trabajos y se sujetará a todos los reglamentos y ordenamientos de las autoridades competentes en materia de planeación urbana, construcción, seguridad, uso de la vía pública, protección ecológica y de medio ambiente que rijan en el ámbito federal, estatal o municipal, así como, a las instrucciones que al efecto le señale la dependencia, entidad o gobierno municipal. Las responsabilidades, daños y perjuicios que resultaren por su inobservancia serán a cargo del contratista.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Una vez concluida la obra o parte utilizable de la misma, los Entes Públicos vigilarán que la unidad que debe operarla reciba oportunamente de la responsable de su realización, el inmueble en condiciones de operación, los planos correspondientes a la construcción final, las normas y especificaciones que fueron aplicadas durante su ejecución, así como los manuales e instructivos de operación y mantenimiento correspondientes y los certificados de garantía de calidad y funcionamiento de los bienes instalados.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos, bajo cuya responsabilidad quede una obra pública concluida, estarán obligados, por conducto del área responsable de su operación, a mantenerla en niveles apropiados de funcionamiento, y en caso de incumplimiento deberá intervenir el Órgano Interno de Control del Ente Público para iniciar y substanciar el procedimiento administrativo sancionador respectivo, y en su caso se aplicará la Ley General de Responsabilidades Administrativas.
 
@@ -1187,9 +1187,9 @@ Previamente a la ejecución de la obra pública por administración directa, los
 
 El Órgano Interno de Control respectivo y el Comité de Obras, previamente a la ejecución de las obras públicas por administración directa, verificarán que las instituciones cuenten con los terrenos, programas de ejecución, utilización de recursos humanos, utilización de maquinaria y equipo de construcción.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 La ejecución de los trabajos estará a cargo del Ente Público, respectivo, a través de la Residencia de Obra; una vez concluida la obra pública por administración directa, se entregará al área responsable de su operación o de su conservación y mantenimiento.
 
@@ -1201,9 +1201,9 @@ Las dependencias, entidades y gobiernos municipales que realicen obra por admini
 
 #### Capítulo I · Información y Verificación
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos remitirán a su Órgano Interno de Control, en las formas y términos que
 
@@ -1211,9 +1211,9 @@ estos determinen, la información relativa a los actos y contratos materia de es
 
 Los Entes Públicos conservarán en forma ordenada y sistemática toda la documentación comprobatoria física y digital de los actos y contratos materia de este ordenamiento, cuando menos por un lapso de cinco años, contados a partir de la fecha de su recepción; excepto la documentación fiscal y contable, en cuyo caso se estará a lo previsto por las disposiciones aplicables.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 El Órgano Interno de Control de los Entes Públicos, en ejercicio de sus facultades, podrá verificar, en cualquier tiempo, que las obras públicas y servicios se realicen conforme a lo establecido en esta Ley o en otras disposiciones aplicables.
 
@@ -1233,15 +1233,15 @@ El órgano de control interno respectivo, de las dependencias, entidades y gobie
 
 #### Capítulo II · Inventario de Obra Pública
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los Entes Públicos, en su respectivo ámbito de competencia, integrarán los inventarios estatal y municipales de obra pública, que tendrá por objeto establecer un catálogo de las obras realizadas en la entidad, el cual contendrá una descripción general de obra, inversión aplicada, fecha de terminación, tipo de recursos, vida útil de la obra, requerimientos sobre mantenimiento y responsable de su operación, entre otros aspectos. El inventario se mantendrá permanentemente actualizado.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 A la conclusión de las obras públicas, los Entes Públicos deberán inscribir ante el Instituto de Catastro del Estado de Tlaxcala y el Registro Público de la Propiedad y del Comercio en el Estado, los títulos de propiedad correspondientes de aquellos inmuebles que se hayan adquirido con motivo de la construcción de las obras públicas.
 
@@ -1249,21 +1249,21 @@ A la conclusión de las obras públicas, los Entes Públicos deberán inscribir 
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 El Órgano Interno de Control de los Entes Públicos vigilará que se promuevan eficazmente las acciones necesarias ante los tribunales competentes, derivadas del incumplimiento de las obligaciones en que incurran los contratistas, con motivo de los contratos regulados por esta Ley.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los licitantes o contratistas que infrinjan las disposiciones de esta Ley, serán sancionados por la Secretaría de Finanzas del Gobierno del Estado, tratándose de las dependencias y entidades del Poder Ejecutivo, de los poderes Legislativo y Judicial, de los órganos públicos autónomos y de las instituciones que apliquen recursos estatales o por la tesorería municipal de que se trate, con multa equivalente a cincuenta y hasta mil veces el valor de la Unidad de Medida y Actualización vigente en la fecha de la infracción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 86.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 El Órgano Interno de Control, además de la sanción a que se refiere el artículo anterior, inhabilitará temporalmente para participar en procedimientos de contratación o celebrar contratos regulados por esta Ley, al licitante o contratista que se encuentre en alguno de los supuestos siguientes:
 
@@ -1289,9 +1289,9 @@ Para efectos del artículo anterior, los órganos internos de control establecer
 
 Los Entes Públicos, dentro de los quince días siguientes a la fecha en que tengan conocimiento de alguna infracción a las disposiciones de esta Ley, remitirán a su Órgano Interno de Control la documentación comprobatoria de los hechos presumiblemente constitutivos de la infracción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 87.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 La Secretaría de Finanzas del Gobierno del Estado o las tesorerías municipales, impondrán las sanciones considerando:
 
@@ -1307,9 +1307,9 @@ IV. Las condiciones del infractor.
 
 La Secretaría de Finanzas del Gobierno del Estado o las tesorerías municipales, impondrán las sanciones administrativas referidas en este título, con base en lo dispuesto por la Ley del Procedimiento Administrativo del Estado de Tlaxcala y sus Municipios.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los servidores públicos que infrinjan las disposiciones de esta Ley, serán sancionados en términos de la Ley General de Responsabilidades Administrativas y demás disposiciones que resulten aplicables.
 
@@ -1325,9 +1325,9 @@ Cuando se haya incurrido en infracción por causa de fuerza mayor o de caso fort
 
 #### Capítulo I · Inconformidades
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En contra de los actos derivados del procedimiento de adjudicación, que contravengan las disposiciones de esta Ley, procederá inconformidad ante el Órgano Interno de Control de los Entes Públicos, según corresponda.
 
@@ -1339,9 +1339,9 @@ La manifestación de hechos falsos se sancionará conforme a las disposiciones d
 
 Cuando una inconformidad se resuelva como no favorable al promovente por resultar notoriamente improcedente y se advierta que se hizo con el único propósito de retrasar y entorpecer la continuación del procedimiento de contratación; dará lugar a la inhabilitación temporal en términos del artículo 86 de esta ley.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 El Órgano Interno de Control de los Entes Públicos podrá, de oficio o en atención a las quejas que se presenten, realizar las investigaciones que resulten pertinentes, a fin de verificar que los actos de cualquier procedimiento de contratación se ajusten a las disposiciones de esta Ley, dentro de un plazo que no excederá de veinte días hábiles contados a partir de la fecha en que tenga conocimiento del acto irregular. Transcurrido dicho plazo, emitirá la resolución correspondiente dentro de los veinte días hábiles siguientes. Salvo que para ello se requiera la intervención de peritos o la práctica de otras diligencias, en cuyo caso, el plazo para resolver se contará a partir de la fecha en que se concluyan.
 
@@ -1361,9 +1361,9 @@ Cuando sea el inconforme quien solicite la suspensión, éste garantizará los d
 
 El monto de la fianza y contrafianza no podrá ser menor al valor total que corresponda a la obra pública de que se trate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 94.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 La resolución que emita el Órgano Interno de Control del Ente Público, tendrá por consecuencia:
 
@@ -1373,17 +1373,17 @@ II. La nulidad total del procedimiento, o
 
 III. La declaración de ser infundada la inconformidad.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Las resoluciones del Órgano Interno de Control del Ente Público, respecto al procedimiento a que se refiere este título serán definitivas. En el caso de los gobiernos municipales, todas las resoluciones que se dicten con motivo de la inconformidad requerirán la validación mediante sesión de cabildo.
 
 #### Capítulo II · Procedimiento de Conciliación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 96.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los contratistas podrán solicitar ante el Órgano Interno de Control una audiencia de conciliación, con motivo del incumplimiento de los términos y condiciones pactados en los contratos que tengan celebrados.
 
@@ -1397,9 +1397,9 @@ La asistencia a la audiencia de conciliación será obligatoria para los Entes P
 
 La inasistencia injustificada de los representantes de los Entes Públicos será sancionada con multa de hasta cien veces el valor de la Unidad de Medida y Actualización, vigente al momento de la incomparecencia.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En la audiencia de conciliación el Órgano Interno de Control, tomando en cuenta los hechos manifestados en la solicitud y los argumentos que haga valer el Ente Público, determinará los elementos comunes y los puntos de controversia y exhortará a las partes para conciliar sus intereses, conforme a las disposiciones de esta Ley, sin prejuzgar sobre el conflicto planteado.
 
@@ -1411,9 +1411,9 @@ De estimarlo procedente se solicitará a la Secretaría o alguna de las instituc
 
 De toda diligencia deberá levantarse acta circunstanciada, en la que consten los resultados de las actuaciones.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 En el supuesto de que las partes lleguen a un acuerdo conciliatorio, se formalizará el contrato de transacción en los términos que establece el Código Civil para el Estado Libre y Soberano de Tlaxcala y en caso de no existir acuerdo de voluntades, las partes podrán concurrir por vía legal para la solución a su controversia.
 

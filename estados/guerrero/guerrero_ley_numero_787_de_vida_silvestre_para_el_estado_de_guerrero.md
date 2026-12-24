@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 ### TÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
 
 La presente Ley es de orden público, interés social y de observancia obligatoria para el Estado de Guerrero, con fundamento en lo dispuesto por los artículos 22 y 23 de la Constitución Política del Estado Libre y Soberano de Guerrero. Su objeto primordial es ejercitar las facultades de concurrencia que le otorga la federación a las entidades federativas en el ámbito de sus respectivas competencias, relativa a la conservación y aprovechamiento sustentable de la vida silvestre y su hábitat en los municipios que conforman el territorio estatal, además de establecer los lineamientos normativos para el aprovechamiento sustentable de especies o poblaciones en riesgo, respetando la competencia y jurisdicción territorial de la federación en términos de las disposiciones jurídicas aplicables por la Ley General de Vida Silvestre.
 
@@ -52,9 +52,9 @@ Tomando en consideración que todas las especies de animales silvestres que subs
 
 El aprovechamiento de la fauna silvestre dentro de las zonas de amortiguamiento de las áreas naturales protegidas, deberá realizarse atendiendo a las restricciones ecológicas que al efecto emitan las autoridades competentes, sin perjuicio de lo que establezca el calendario cinegético y otras disposiciones aplicables.
 
-*REFORMADO P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
 
 En todo lo no previsto por la presente Ley, se aplicarán las disposiciones de la Ley General de Vida Silvestre, la Ley Número 878 del Equilibrio Ecológico y la Protección al Ambiente del Estado de Guerrero y además leyes que incidan en la materia.
 
@@ -344,9 +344,9 @@ Los convenios o acuerdos de coordinación a que se refiere el presente artículo
 
 Los Municipios en el ámbito de su jurisdicción, están facultados a ejercer las atribuciones relacionadas a esta materia que prevé el artículo 115 constitucional, además de aquellas que les otorgue la presente ley y demás ordenamientos locales, así como las atribuciones que el Estado les transfieran mediante acuerdos o convenios que entre estos ordenes de gobierno celebren.
 
-*REFORMADO PRIMER PÁRRAFO P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 Cuando por razón de la materia y de conformidad con la Ley Orgánica de la Administración Pública del Estado de Guerrero Número 08 u otras disposiciones aplicables, se requiera de la intervención de otras dependencias estatales o federales, la SEMAREN ejercerá sus atribuciones en coordinación con las mismas.
 
@@ -638,9 +638,9 @@ Para el eficaz cumplimiento de este Capítulo, se observará lo dispuesto en lo 
 
 #### CAPÍTULO VII · CENTROS PARA LA CONSERVACIÓN E INVESTIGACIÓN
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 Tratándose del rubro de los Centros para la Conservación e Investigación, la SEMAREN y la PROPEG, coadyuvarán en la inspección y vigilancia del cumplimiento a lo previsto por los preceptos normativos previstos por el Capítulo VII del Título V de la Ley General y su respectivo Reglamento.
 
@@ -762,9 +762,9 @@ Asimismo, la SEMAREN promoverá que dentro de las áreas naturales protegidas, q
 
 #### CAPÍTULO IX · SISTEMA ESTATAL DE INFORMACIÓN
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 Dentro del Sistema Estatal de Información Ambiental y de Recursos Naturales, toda persona tendrá derecho a que la SEMAREN, la PROPEG y los Ayuntamientos pongan a su disposición la información sobre la vida silvestre que les soliciten, en términos previstos por la Ley Número 207 de Transparencia y de Acceso a la Información Pública del Estado de Guerrero.
 
@@ -806,9 +806,9 @@ Los registros y autorizaciones relacionados con ejemplares, partes y derivados d
 
 ### TÍTULO VI · CONSERVACIÓN DE LA VIDA SILVESTRE
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 #### CAPÍTULO I · ESPECIES Y POBLACIONES EN RIESGO Y PRIORITARIAS PARA LA CONSERVACIÓN
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 ###### ARTÍCULO 90.
 
@@ -918,9 +918,9 @@ El Ejecutivo del Estado, a través de la SEMAREN, en el ámbito de su jurisdicci
 
 #### CAPÍTULO VI · VEDAS
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 El rubro de las vedas se sujetará a la observancia del Capítulo V, Título VI de la Ley General y 81 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y demás ordenamientos legales que incidan en la materia; por lo que la SEMAREN en coordinación con la PROPEG coadyuvará en la inspección y vigilancia del cumplimiento de los preceptos señalados.
 
@@ -946,17 +946,17 @@ La comercialización o exportación, así como el aprovechamiento extractivo de 
 
 En el ámbito estatal, en materia del uso de cercos u otros métodos, para retener o atraer ejemplares de la fauna silvestre nativa, la SEMAREN se sujetará a las disposiciones normativas contenidas en el Capítulo VII de la Ley General.
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 En los caso en que, para el desarrollo natural de poblaciones de especies silvestres nativas, sea necesario establecer una estrategia que abarque el conjunto de unidades de manejo para la conservación de vida silvestre colindantes, la PROPEG en coordinación con la SEMAREN, en coadyuvancia a los lineamientos de la federación, podrá inspeccionar y vigilar se cumpla con las normas que se establecen en la Ley General.
 
 #### CAPÍTULO IX · CONSERVACIÓN DE LA VIDA SILVESTRE FUERA DE SU HÁBITAT NATURAL
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 116.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 Tratándose al rubro de conservación de la vida silvestre fuera de su hábitat natural, se sujetará a las condiciones establecidas por la Ley General, quedando facultada la PROPEG en la inspección y vigilancia de la observancia de la Ley; asimismo podrá adoptar las medidas de seguridad y sanciones administrativas establecidas por la misma y por la presente Ley y su respectivo reglamento.
 
@@ -1088,9 +1088,9 @@ La SEMAREN, podrá establecer limitaciones o negar el aprovechamiento, en los ca
 
 #### CAPÍTULO III · DE LA CAZA DEPORTIVA Y SU APROVECHAMIENTO
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 133.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 El Estado, a través de la SEMAREN, en ejercicio de las facultades que le confiera la Federación, acorde a lo establecido por el artículo 11 de las Ley General, podrá otorgar, suspender, modificar y revocar las autorizaciones, certificaciones, registros y demás actos administrativos vinculados al ejercicio de la caza deportiva y para la presentación de servicios de este tipo de aprovechamiento, de conformidad a las Normas Oficiales Mexicanas y demás disposiciones legales aplicables.
 
@@ -1122,9 +1122,9 @@ III. Exhibir en buen estado dicho material en las mencionadas instituciones o co
 
 #### CAPÍTULO V · APROVECHAMIENTO NO EXTRACTIVO
 
-*REFORMADO, PRIMER PÁRRAFO P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 El aprovechamiento no extractivo de vida silvestre se sujetará a las disposiciones expuestas en la Ley General, correspondiendo a la PROPEG, en coordinación con la SEMAREN, el coadyuvar en la inspección y vigilancia de las normas oficiales mexicanas y de las leyes que incidan en la materia, siempre y cuando se dé el principio de concurrencia previsto por el artículo 73 fracción XXIX-G de la Constitución Política de los Estados Unidos Mexicanos, a través de los instrumentos jurídicos delegatorios de facultades en la materia que descentralice la federación al estado, en su caso con la participación de sus municipios.
 
@@ -1134,9 +1134,9 @@ De acuerdo a lo establecido por la Ley General, Los ingresos que obtengan los Mu
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, PRIMER PÁRRAFO P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 El Estado, a través de la PROPEG, homologando los criterios y lineamientos legales de la Ley General, podrá realizar actos de inspección y vigilancia necesarios para la conservación y aprovechamiento sustentable de la vida silvestre, con arreglo a lo previsto en esta Ley, la Ley del Equilibrio, la Ley General, la Ley General del Equilibrio Ecológico y la Protección al Ambiente y en las disposiciones que de ellas se deriven, debiendo llevar un padrón de los infractores a las mismas.
 
@@ -1168,9 +1168,9 @@ Esta acción podrá ser ejercitada sin perjuicio de la acción indemnizatoria pr
 
 La reparación del daño para el caso de la acción de responsabilidad por daño a la vida silvestre y su hábitat, consistirá en el restablecimiento de las condiciones anteriores a la comisión de dicho daño y, en el caso de que el restablecimiento sea imposible, en el pago de una indemnización la cual se destinará, de conformidad con lo establecido en el reglamento, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 143.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 Serán competentes para conocer de la acción de responsabilidad por daño a la vida silvestre y su hábitat dentro de la jurisdicción territorial del Estado, los Juzgados Estatales en materia civil, conforme a la competencia territorial que establezcan las disposiciones respectivas, regulándose el procedimiento conforme al Código Procesal Civil del Estado Libre y Soberano de Guerrero Número 364.
 
@@ -1280,9 +1280,9 @@ Las personas sujetas a inspección que sean designadas como depositarias de los 
 
 En caso de que el depositario incumpla con sus obligaciones legales, la PROPEG procederá a hacer efectivas las garantías exhibidas, independientemente de cualquier otra responsabilidad civil, penal o administrativa que proceda y sin perjuicio de las sanciones que en su caso, se haya hecho acreedor el inspeccionado, por las infracciones que conforme a esta Ley y las disposiciones jurídicas que de ella emanen, hubiere cometido.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 La PROPEG podrá ordenar la venta al precio de mercado de bienes perecederos asegurados precautoriamente, si el presunto infractor no acredita la legal procedencia de los mismos dentro de los quince días siguientes a su aseguramiento, siempre y cuando se trate de un bien permitido en el comercio, la cual se realizará conforme a lo establecido en la Ley del Equilibrio o la Ley General de aplicación supletoria a la local, en términos de su artículo 12. En este caso, la PROPEG deberá invertir las cantidades correspondientes en programas de conservación y preservación de flora y fauna silvestre, en términos del Reglamento de la presente Ley (sic)
 
@@ -1420,9 +1420,9 @@ II. El domicilio proporcionado por el inspeccionado resulte ser falso o inexacto
 
 III. No se señale domicilio en el lugar en el que se encuentra la autoridad encargada de sustanciar el procedimiento administrativo de inspección.
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 163.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 La PROPEG, podrá solicitar a instituciones de educación superior, centros de investigación y de expertos reconocidos en la materia la elaboración de dictámenes que, en su caso, serán considerados en la emisión de las resoluciones que pongan fin a los procedimientos administrativos a que se refiere este Título, así como en otros aspectos que realice la SEMAREN.
 
@@ -1446,9 +1446,9 @@ En el caso de reincidencia, el monto de la multa podrá ser hasta por dos veces 
 
 La autoridad correspondiente podrá otorgar al infractor la opción a que se refiere el artículo 159 de la presente ley, si éste se obliga a reparar el daño cometido mediante el restablecimiento de las condiciones anteriores a su comisión o a realizar una inversión equivalente en los términos que se establezcan, en cuyo caso se observará lo previsto en esas disposiciones.
 
-*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 En el caso de que se imponga el decomiso como sanción, el infractor estará obligado a cubrir los gastos que se hubieren realizado para la protección, conservación, liberación o el cuidado, según corresponda, de los ejemplares de vida silvestre que hubiesen sido asegurados. Las cantidades respectivas tendrán el carácter de crédito fiscal y serán determinadas por la PROPEG en las resoluciones que concluyan los procedimientos de inspección correspondientes.
 

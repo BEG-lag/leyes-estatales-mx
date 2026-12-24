@@ -39,9 +39,9 @@ III. Reconocer la existencia y la validez de los sistemas normativos de los pueb
 
 La aplicación de esta Ley corresponde al Estado, a los Ayuntamientos y a las Autoridades Indígenas en el ámbito de sus respectivas competencias, con el objeto de asegurar el respeto y ejercicio de los derechos individuales y colectivos de los pueblos y comunidades de indígenas del Estado de Veracruz de Ignacio de la Llave.
 
-*ADICIONADO, G.O. 22 DE AGOSTO DE 2013*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, G.O. 22 DE AGOSTO DE 2013*
 
 Los Poderes del Estado y los municipios deberán incorporar en el desarrollo de sus funciones y diseño de políticas públicas, el enfoque intercultural, así como considerar una evaluación de su pertinencia cultural.
 
@@ -51,9 +51,9 @@ Para garantizar el desarrollo económico y humano de los pueblos y comunidades d
 
 Para el diseño de las políticas públicas a que se refiere el párrafo anterior, el Estado y los Ayuntamientos con la coadyuvancia de los Consejos Consultivos Estatal y en su caso, de los Regionales para el Desarrollo Integral de los Pueblos y Comunidades de Indígenas, asegurarán la participación de éstos, a través de sus asambleas comunitarias.
 
-*REFORMADO, G.O. 22 DE AGOSTO DE 2013*
-
 ###### Artículo 5.
+
+*REFORMADO, G.O. 22 DE AGOSTO DE 2013*
 
 El Estado reconoce a los pueblos y comunidades de indígenas como sujetos de interés público, personalidad jurídica propia, para contraer derechos y obligaciones con el Gobierno Estatal y con el Gobierno del Municipio en el que estén asentados. Asimismo, les otorga autonomía en los términos de la fracción III del artículo 7 de la presente Ley.
 
@@ -465,9 +465,9 @@ La Secretaría de Salud, con la participación de las autoridades indígenas, im
 
 A las mujeres indígenas se les garantizará el derecho a decidir libre e informadamente sobre el número y espaciamiento de los hijos. Para este efecto el Estado, a través de las autoridades sanitarias, implementará programas de salud sexual y reproductiva que permitan la planificación familiar, como una responsabilidad compartida entre mujeres y hombres y atender con prioridad la salud física y emocional de la madre.
 
-*ADICIONADO, G.O. 21 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 48 Bis.
+
+*ADICIONADO, G.O. 21 DE NOVIEMBRE DE 2018*
 
 El Estado promoverá la extensión progresiva de los regímenes de seguridad social a los pueblos y comunidades indígenas interesados, aplicándolos sin discriminación alguna.
 
@@ -797,13 +797,13 @@ VII. Las demás que prevenga la Ley.
 
 En los casos de desacato o resistencia a la ejecución de las resoluciones pronunciadas por las Autoridades Indígenas o Jueces de Comunidad, éstos comunicarán esa circunstancia al Juez Municipal o Menor de la Jurisdicción, a fin de que solicite la intervención de las Autoridades Administrativas competentes para la eficaz ejecución del fallo.
 
-*ADICIONADO CON SUS RESPECTIVOS ARTICULOS; G.O. 22 DE AGOSTO DE 2013*
-
 #### CAPÍTULO III · Disposiciones Complementarias
 
-*ADICIONADO; G.O. 22 DE AGOSTO DE 2013*
+*ADICIONADO CON SUS RESPECTIVOS ARTICULOS; G.O. 22 DE AGOSTO DE 2013*
 
 ###### Artículo 100.
+
+*ADICIONADO; G.O. 22 DE AGOSTO DE 2013*
 
 Tratándose de peticiones o quejas por presuntas violaciones a los derechos humanos, en los que se vean involucrados personas indígenas, pueblos o comunidades de éstos, la Comisión Estatal de Derechos Humanos deberá:
 
@@ -823,9 +823,9 @@ VII. Explicar a las autoridades tradicionales o representantes del pueblo o comu
 
 Tratándose de personas que se autoadscriban a un pueblo o comunidad indígena, recibirán el servicio sin perjuicio de que, en caso de duda, se pruebe su pertenencia, cuidando de que todas las diligencias, sin excepción, se realicen con asistencia de un intérprete-traductor, preferentemente certificado, de la lengua indígena que habla la parte actora, explicándole los trámites y sus resultados.
 
-*ADICIONADO; G.O. 22 DE AGOSTO DE 2013*
-
 ###### Artículo 101.
+
+*ADICIONADO; G.O. 22 DE AGOSTO DE 2013*
 
 En materia indígena, los municipios deberán:
 

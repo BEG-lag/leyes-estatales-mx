@@ -57,15 +57,15 @@ IX.- La utilización del suelo, la protección de la imagen urbana y la vivienda
 
 X.- Las responsabilidades, medidas de seguridad, verificación, infracciones, imposición de sanciones, y los procedimientos a los que deberán sujetarse las autoridades y los particulares;
 
-*REFORMA, PO. 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 3°.
+
+*REFORMA, PO. 29 DE JUNIO DE 2026*
 
 Las personas sin distinción de sexo, raza, etnia, edad, limitación física, orientación sexual, o situación migratoria tienen derecho a vivir y disfrutar ciudades y asentamientos humanos en condiciones sustentables, resilientes, saludables, productivos, equitativos, justos, incluyentes, democráticos y seguros, por tal motivo, se deberá garantizar en el Estado su cumplimiento, promoviendo una cultura de corresponsabilidad cívica y social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Para los efectos de este Código, además de lo previsto en el artículo 3º de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, se entenderá por:
 
@@ -345,9 +345,9 @@ CXVIII.- ZONIFICACIÓN SECUNDARIA: la contenida en los programas de desarrollo u
 
 Las acciones urbanísticas, autorizaciones, ejecución de obras, construcciones, proyectos, servicios, así como la actuación de las autoridades, deberán sujetarse a las disposiciones del Código, los programas, reglamentos, lineamientos y demás ordenamientos que deriven del mismo.
 
-*REFORMA, PO. 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 6°.
+
+*REFORMA, PO. 29 DE JUNIO DE 2026*
 
 Toda acción en materia de ordenamiento territorial o de asentamientos humanos que el Estado o Municipio realice, deberá ejecutarse con pleno respeto a los derechos humanos, sin distinción de sexo, raza, etnia, edad, limitación física, orientación sexual, situación migratoria y siempre atendiendo al derecho a vivir y disfrutar ciudades y asentamientos humanos en condiciones sustentables, resilientes, saludables, productivas, equitativas, justas, incluyentes, democráticas y seguras.
 
@@ -517,9 +517,9 @@ XIII.- Otorgar, suspender, rescatar y revocar las concesiones y permisos que le 
 
 XIV.- Ejercer las demás atribuciones que se le otorguen en este Código y otros ordenamientos en materia de asentamientos humanos, ordenamiento territorial y desarrollo urbano.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE tendrá las atribuciones siguientes:
 
@@ -929,9 +929,9 @@ Para ello podrán aprobar planes y programas de desarrollo urbano en materia de 
 
 XXX.- Las demás que le señalen este Código y que sean necesarias para el cumplimiento de su objeto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Cada integrante del Consejo Estatal designará un suplente por escrito, que lo suplirá en sus inasistencias, deberá de ser del nivel jerárquico inmediato inferior con la capacidad de decisión y de análisis sobre los asuntos que se presentan en el Consejo Estatal. ... (sic)
 
@@ -1137,9 +1137,9 @@ El Comité Interinstitucional de Fallas y Grietas Geológicas en el Estado estar
 
 Su organización, integración y funcionamiento se regulará a través de la normatividad que para tal efecto expida el Titular del Poder Ejecutivo del Estado.
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE MARZO DE 2025*
-
 #### CAPÍTULO V · Procuraduría Estatal del Desarrollo Urbano
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE MARZO DE 2025*
 
 ###### ARTÍCULO 49.
 
@@ -1171,9 +1171,9 @@ Los programas que prevé este Código conforman el Sistema Estatal de Planeació
 
 En caso de contradicción, las disposiciones de este Código prevalecerán sobre las disposiciones de los programas y reglamentos estatales y municipales.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Para cumplir con los objetivos del Sistema Estatal de Planeación Democrática, debe existir congruencia entre los diversos programas estatales y municipales de ordenamiento territorial y desarrollo urbano, correspondiendo al Consejo Estatal y la SEPLADE, constatar que, al formularse los diversos instrumentos de planeación señalados, se observen las disposiciones y objetivos del referido Sistema, así como el que no se modifiquen las tendencias naturales de crecimiento de los centros de población.
 
@@ -1185,9 +1185,9 @@ I.- Los lineamientos generales de articulación y congruencia con la estrategia 
 
 II.- El análisis y congruencia territorial con el Programa Nacional de Ordenamiento Territorial y Desarrollo Urbano, los programas de ordenamiento ecológico, de prevención de riesgos y de otros programas sectoriales que incidan en el territorio estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los programas de desarrollo urbano que prevé este Código, pueden ser consultados por los particulares, ya sea de forma física en las oficinas de la SEPLADE y de los Municipios o a través de sitios electrónicos o página web que para el efecto se habiliten, cumpliéndose la legislación en materia de información y transparencia.
 
@@ -1357,9 +1357,9 @@ i).- Los requerimientos globales de reservas territoriales para el desarrollo ur
 
 j).- Los mecanismos e instrumentos financieros para el desarrollo urbano y el ordenamiento del territorio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Corresponde a la SEPLADE, la coordinación para la elaboración, modificación o actualización del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, bajo el siguiente procedimiento:
 
@@ -1379,9 +1379,9 @@ IV.- La SEPLADE se coordinará con las dependencias del orden federal, estatal y
 
 V.- Para la elaboración, actualización o modificación del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, la SEPLADE se apegará a lo dispuesto en este Código.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La actualización del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano se realizará dentro de un plazo no mayor a cuatro años, contados a partir de su última fecha de inscripción en el Instituto Registral y Catastral con la misma metodología y procedimiento que se utilizó para su elaboración.
 
@@ -1763,25 +1763,25 @@ Las resoluciones previstas en este artículo, serán definitivas y con carácter
 
 Serán nulas de pleno derecho las aprobaciones, modificaciones o cancelaciones de Programas de Desarrollo Urbano que no cuenten previamente con la opinión del Consejo Estatal o del Consejo Municipal respectivo, según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El Programa Estatal de Desarrollo Urbano y Ordenamiento del Territorio y los que de este deriven, serán elaborados, aprobados, ejecutados, controlados y evaluados por el Titular del Ejecutivo Estatal, a través de la coordinación que para el efecto establezca la SEPLADE, con otras dependencias y entidades de la Administración Pública del Estado y, en su caso federales, así como con los Municipios de la Entidad y el Consejo Estatal.
 
 Para los fines indicados en el párrafo anterior, se aplicará supletoriamente la Ley de Planeación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los Programas Municipales de Desarrollo Urbano y los que de estos deriven, serán elaborados, aprobados, ejecutados, controlados y evaluados por los Municipios correspondientes, con el apoyo de la Secretaría Municipal respectiva o del Instituto Municipal de Planeación si los hubiere y con la asesoría que decidan las personas titulares de las presidencias municipales en el Estado, en su caso, de la SEPLADE y de la Federación, contando a su vez, con el apoyo del Consejo Estatal y del Consejo Municipal respectivo.
 
 La coordinación entre los Municipios y el Gobierno del Estado debe propiciarse y convenirse para establecer la congruencia entre los programas municipales y el Programa Estatal de Ordenamiento del Territorial y Desarrollo Urbano, para definir el financiamiento por parte del Estado y los Municipios, en relación con las acciones, obras e inversiones conjuntas previstas en dichos programas.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Programa de Ordenamiento Territorial y Desarrollo Urbano de la Zona Metropolitana correspondiente, será elaborado y aprobado mediante convenio por la Comisión de Zona Conurbada y Metropolitana, y ejecutados, controlados y evaluados por el Titular del Ejecutivo Estatal, a través de la coordinación que para el efecto establezca la SEPLADE, con el Consejo Estatal, la Comisión Metropolitana y de Conurbación correspondiente, y los Municipios.
 
@@ -1789,21 +1789,21 @@ El Programa de Ordenamiento Territorial y Desarrollo Urbano de la Zona Metropoli
 
 Los Programas Regionales y Subregionales de Desarrollo Urbano, serán elaborados, aprobados, ejecutados, controlados y evaluados por las autoridades que se señalen en los convenios que para tal efecto se suscriban.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 A partir de la fecha en que se publique en el Periódico Oficial del Estado y se inscriba un programa en el Instituto Registral y Catastral y en el Registro Estatal del Desarrollo Urbano, las autoridades correspondientes podrán expedir constancias, licencias, permisos, autorizaciones o convenios de su competencia, relativas a la utilización de áreas y predios que resulten comprendidos, sí las solicitudes están de acuerdo con el Programa respectivo; las que se expidan en contravención de lo anterior, serán nulas de pleno derecho.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Los Programas de Desarrollo Urbano, una vez que sean publicados en el Periódico Oficial del Estado e inscritos en el Instituto Registral y Catastral y en el Registro Estatal de Ordenamiento Territorial, serán obligatorios para los particulares y las autoridades correspondientes, conforme a lo previsto en este Código.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Instituto Registral y Catastral contará con una sección en la que habrán de inscribirse los Programas de Desarrollo urbano que establece este Código y todas aquellas resoluciones administrativas que se dicten con apoyo en los propios Programas o que se relacionen con el desarrollo urbano, los asentamientos humanos y el ordenamiento del territorio, que deban surtir efectos ante terceros y propietarios o poseedores de bienes inmuebles en el Estado.
 
@@ -1811,9 +1811,9 @@ El Instituto Registral y Catastral contará con una sección en la que habrán d
 
 Se establece el Registro Estatal de Ordenamiento Territorial, en los que se inscribirán los programas y resoluciones de la materia para su difusión, consulta pública, control y evaluación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El Registro Estatal de Ordenamiento Territorial dependerá de la SEPLADE y para su debida inscripción se deberá de integrar la siguiente documentación:
 
@@ -1873,9 +1873,9 @@ VIII.- Los Institutos Municipales de Planeación.
 
 ##### Sección Primera · Disposiciones Generales
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Para cumplir con los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos en materia de fundación, conservación, mejoramiento y crecimiento de los centros de población, el derecho de propiedad o de posesión sobre bienes inmuebles ubicados en dichos centros se sujetará a las provisiones, reservas, usos y destinos que determinen las autoridades competentes, en los programas de desarrollo urbano y ordenamiento territorial.
 
@@ -1993,9 +1993,9 @@ I.- El Titular del Ejecutivo Estatal; y
 
 II.- Los Municipios.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Para la fundación de centros de población, el Congreso del Estado solicitará en todos los casos, la opinión del Gobierno del Estado, por conducto de la SEPLADE y del Consejo Estatal, así como del Municipio y del Consejo Municipal correspondiente.
 
@@ -2003,9 +2003,9 @@ Para la fundación de centros de población, el Congreso del Estado solicitará 
 
 El Congreso del Estado a través de un decreto, otorgará la categoría político administrativa y la denominación que le corresponda a los nuevos centros de población cuya fundación autorice, de conformidad con lo dispuesto en este Código, la Ley Municipal para el Estado de Aguascalientes y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El decreto a que se refiere el artículo anterior, deberá publicarse en el Periódico Oficial del Estado e inscribirse en el Registro Estatal de Ordenamiento Territorial, en el municipal que corresponda y ante el Instituto Registral y Catastral.
 
@@ -2257,9 +2257,9 @@ Los programas de ordenación de zonas metropolitanas o conurbadas, de desarrollo
 
 La zonificación deberá ser congruente con los programas que regula este Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 139.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La zonificación primaria, con visión de mediano y largo plazo, deberá establecerse en los programas de desarrollo urbano, conforme a lo señalado en el artículo anterior, en los que se determinarán:
 
@@ -2379,9 +2379,9 @@ La determinación de la relación entre el COS y el CUS se efectuará conforme a
 
 En los predios ubicados en áreas con potencial de desarrollo definidas en los programas de desarrollo urbano municipal, el COS y el CUS deberán determinarse conforme a estudios técnicos que aseguren su congruencia con las condiciones físicas y urbanas del entorno, garantizando la protección del paisaje, la infraestructura existente y la calidad de vida de la población.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 144 BIS.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2026*
 
 Se podrá autorizar el incremento del Coeficiente de Utilización del Suelo respecto del establecido en los instrumentos de planeación urbana, exclusivamente en áreas de actuación con potencial de desarrollo, en términos de lo dispuesto por el artículo 59 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano y demás disposiciones aplicables, a efecto de garantizar la suficiencia de infraestructura, movilidad y servicios urbanos.
 
@@ -2433,9 +2433,9 @@ b) Multifamiliar vertical, y
 
 c) Multifamiliar mixto, que contenga horizontal y vertical.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Los usos de suelo habitacional se establecerán conforme a lo previsto en el Programa de Desarrollo Urbano correspondiente y/o disposiciones reglamentarias municipales, mismos que deberán definir el COS y el CUS.
 
@@ -2449,9 +2449,9 @@ IV. (DEROGADA, P.O. 13 DE NOVIEMBRE DE 2025)
 
 La determinación de la relación entre el COS y el CUS se efectuará conforme a los usos y destinos del suelo señalados en la zonificación secundaria de los programas de desarrollo urbano y ordenamiento del territorio.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 147 BIS.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 Los derechos correspondientes a la densidad de un predio podrán cederse de manera parcial o total a favor de otro, siempre que se haya establecido previamente la viabilidad de dicha transmisión en los Planes y Programas de Desarrollo Urbano autorizados. Además, se deberá señalar las áreas susceptibles para ello, en las cuales se definirán los mecanismos y procesos necesarios para evaluar la factibilidad de la transferencia de densidad.
 
@@ -2665,9 +2665,9 @@ VI. Vialidad y obras complementarias: las carreteras y caminos, autopistas, call
 
 (DEROGADO, P.O. 22 DE ENERO DE 2024)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los municipios podrán dictaminar la homologación de cualquier uso o destino del suelo no especificado en los artículos 138, 140 y 141 de este Código, a los usos y destinos señalados por esos mismos artículos, sujetándose al procedimiento siguiente:
 
@@ -2709,9 +2709,9 @@ Los usos del suelo o edificaciones para almacenamiento, tratamiento, comercio de
 
 En el caso de que las zonas, áreas, lotes o predios no sean utilizados conforme al destino previsto en un plazo de 5 años a partir de la entrada en vigor del programa respectivo, quedará sin efectos ese uso o destino y el inmueble podrá ser utilizado en usos compatibles con los asignados para la zona de que se trate, de acuerdo a la modificación que, en su caso, se haga al programa de desarrollo urbano y ordenamiento del territorio correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 163.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El aprovechamiento permanente del suelo para construir y operar casinos, centros de apuestas, salas de sorteos, casas de juego y similares, será condicionado, restringido o no permitido por razones de seguridad, orden, tranquilidad y de salud pública en cuanto a su ubicación, tamaño y tipo, conforme a lo previsto en los programas aplicables y en la zonificación secundaria que de ellos derive, la cual deberá cumplir con lo dispuesto en este artículo.
 
@@ -2933,9 +2933,9 @@ Las autoridades municipales no serán responsables del diseño, cálculo y proye
 
 Las autoridades al otorgar las licencias o permisos de construcción únicamente revisarán que dichos proyectos se ajusten a lo que establecen las disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 187.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Las personas físicas o moral, públicas y privadas, que pretendan realizar obras de edificación, reconstrucción, demolición y adaptación de inmuebles, cuyas dimensiones, características o superficie lo requieran, deberán contar con la opinión favorable de la SEPLADE antes de que el Municipio expida la licencia de construcción correspondiente.
 
@@ -3003,9 +3003,9 @@ Para las construcciones y obras localizadas en zonas y monumentos del patrimonio
 
 El Municipio en su reglamentación de construcciones, establecerá los supuestos en los que la expedición de licencia o permiso de construcción no requerirá la responsiva del perito, así como las obras o acciones que no requieran de licencia o permiso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 192.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 En los fraccionamientos, condominios o desarrollos inmobiliarios especiales, el Municipio no expedirá licencias o permisos de construcción, sin antes comprobar que estos fueron autorizados por el Consejo Estatal, la SEPLADE o el mismo y cuenten con la autorización del inicio de obras de urbanización.
 
@@ -3247,9 +3247,9 @@ IV.- En los demás supuestos que establezca el Código Municipal o Reglamento de
 
 El término de las funciones del perito responsable de obra o especializado no le exime de la responsabilidad de carácter civil, administrativo o penal que pudiera derivarse de su intervención en la obra para la cual haya otorgado su responsiva profesional.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 222.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Los propietarios o poseedores, están obligados conjuntamente con el perito responsable de la obra y especializado, a manifestar por escrito a la Secretaria Municipal la terminación de obras, anexando la siguiente documentación:
 
@@ -3379,9 +3379,9 @@ Los anuncios de carácter político se sujetarán a los periodos y condiciones q
 
 #### CAPÍTULO IV · De las Vías Públicas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 237.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los inmuebles que en el plano oficial de una fusión, subdivisión o fraccionamiento aprobados, aparezcan destinados a vías públicas, al uso común o a algún servicio público se considerarán, por ese solo hecho, como bienes del dominio público del Municipio, para cuyo efecto, la unidad administrativa correspondiente, remitirá copias del plano aprobado al Instituto Registral y Catastral y la oficina municipal para que hagan los registros y las cancelaciones respectivas.
 
@@ -3393,9 +3393,9 @@ El fraccionador o promotor de un fraccionamiento, subdivisión o fusión se enco
 
 La donación se deberá perfeccionar en escritura pública y cuyo costo cubrirá en su totalidad el fraccionador o promotor. La escrituración de las vialidades a favor del Municipio, no implican la municipalización de las mismas, ya que esta se podrá dar hasta que se hubieran urbanizado esas calles.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 239.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Instituto Registral y Catastral y la Secretaría de Finanzas Municipal correspondiente, al momento en que el Municipio expida la autorización de una subdivisión que contemple vías públicas y restricciones, deberán realizar las anotaciones correspondientes en sus registros, a efecto de que esos espacios no se enajenen a terceras personas, sino que se consideren como bienes propiedad del Municipio. A partir de ese momento esos espacios considerados y determinados como vías públicas municipales, no causarán el impuesto a la propiedad raíz. Ese mismo tratamiento se dará a las calles de los fraccionamientos autorizados por el Consejo Estatal.
 
@@ -3491,9 +3491,9 @@ Previa solicitud, señalará para cada predio que tenga frente a la vía públic
 
 Los Municipios podrán expedir permisos para urbanizaciones cerradas que impliquen el control de acceso y salida de vías públicas en fraccionamientos, barrios o colonias a favor de organizaciones vecinales, conforme a lo dispuesto en este Código y el reglamento respectivo, previa opinión del Consejo Municipal correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 250.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Será requisito entre otros para que en su caso se otorgue permiso para urbanización cerrada, que la organización vecinal solicitante se encuentre formal y jurídicamente constituida e inscrita en el Instituto Registral y Catastral como asociación civil.
 
@@ -3577,17 +3577,17 @@ Con el objeto de racionalizar las obras e inversiones destinadas a la dotación 
 
 Corresponde al Gobierno del Estado y a los Municipios, en coordinación con la Federación y con los sectores social y privado, realizar las acciones que otorguen certeza jurídica, agilicen la adquisición o manejo de reservas territoriales para la construcción de vivienda digna y para la ejecución de obras públicas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 263.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE, en coordinación con los Municipios y el IVSOP efectuará los estudios necesarios, a fin de determinar las necesidades que existen en el Estado de suelo urbano y reservas territoriales para ser canalizadas dentro de los programas de desarrollo urbano y de la vivienda, tomando en cuenta los requerimientos presentes y del futuro inmediato, que servirán de base para su adquisición y urbanización.
 
 Asimismo, formulará un inventario de predios que pueden aprovecharse en programas de desarrollo urbano y de la vivienda, con base en las condiciones básicas de infraestructura y equipamiento urbano y la posibilidad de introducción de servicios públicos, con el menor costo y tiempo posible.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 264.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Las dependencias y entidades paraestatales de la Administración Pública Estatal podrán adquirir y enajenar predios destinados a la ejecución de programas de desarrollo urbano, industria y vivienda, mediante la autorización de la SEPLADE, cumpliendo con los requisitos siguientes:
 
@@ -3681,9 +3681,9 @@ El Estado y los Municipios tendrán derecho de preferencia para adquirir áreas,
 
 Dichos inmuebles serán destinados, preferentemente, a la constitución de espacios públicos. En caso de darle un destino diferente, la autoridad deberá fundar y motivar su decisión justificando la necesidad apremiante de darle un uso diferente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 275.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los propietarios, ejidatarios o comuneros, los notarios públicos, los jueces o las autoridades administrativas deberán notificar al Estado por conducto de la SEPLADE y al Municipio correspondiente, dando a conocer el monto y características de la operación y oferta inmobiliaria, a efecto de que aquellos, en un plazo no mayor de 30 días naturales, ejerzan o no el derecho de preferencia, garantizando el pago respectivo. El Estado tendrá prioridad con relación a los Municipios.
 
@@ -3705,9 +3705,9 @@ El pago fijado para el ejercicio del derecho de preferencia, se realizará al fi
 
 En aquellos casos que por la naturaleza del acto traslativo de dominio no se haya determinado el precio del inmueble, este se fijará por avalúo comercial practicado conforme las disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 278.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Una vez que el notario público autorice la escritura donde conste el acto traslativo de dominio de inmuebles comprendidos en la determinación de la reserva, en un plazo de 30 días naturales, deberá informar a la SEPLADE o al Municipio, sobre las condiciones definitivas de la operación, adjuntando:
 
@@ -3721,9 +3721,9 @@ II.- Copia de las notificaciones del derecho de preferencia.
 
 Se considera de interés público y prioritario el establecimiento de mecanismos de coordinación entre el gobierno federal, estatal y municipal tendiente a la regularización de la tenencia de la tierra.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 280.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Son competentes para resolver los procedimientos de la regularización de la tenencia de la tierra, los Municipios, la SEPLADE, el IVSOP y las instancias federales en la materia.
 
@@ -3749,9 +3749,9 @@ III.- (DEROGADA, P.O. 22 DE ENERO DE 2024)
 
 ##### Sección Primera · Asentamientos Humanos Irregulares
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 282.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Cada uno de los Municipios deberá entregar a la SEPLADE el inventario de los asentamientos humanos irregulares en su territorio con la siguiente información:
 
@@ -3783,9 +3783,9 @@ Esta información deberá de entregarse a finales del mes de marzo de cada año 
 
 En caso de que exista un asentamiento humano irregular en un bien inmueble de propiedad Estatal, será el IVSOP quien promoverá el proceso de regularización. Así mismo, si se dan en una propiedad municipal, éste determinará a la dependencia con la facultad para llevar a cabo la regularización.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 284.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 El Municipio respectivo, en coordinación con la SEPLADE y el IVSOP, al tener conocimiento de un asentamiento humano irregular o la formación de este, deberá proceder a la suspensión de cualquier obra y, en su caso, ventas de predios que se transmitan ilícitamente, fijando en lugares públicos y visibles, copias del ordenamiento que disponga tal situación, el cual deberá estar fundamentado en las disposiciones de este Código, así como publicado como advertencia pública en un diario de mayor circulación de la localidad y notificarse al Colegio de Notarios y al Instituto Registral y Catastral que no inscriban ningún acto, contrato o convenio derivado de la propiedad o posesión de inmuebles ubicados en ese asentamiento humano.
 
@@ -3827,9 +3827,9 @@ IX.- Tratándose de asociaciones o grupos sociales, estos deberán estar integra
 
 No obstante, lo anterior, aquellos habitantes que no formen parte de la asociación, podrán beneficiarse del procedimiento de regularización cuando cumplan con los requisitos establecidos en sus estatutos o análogos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 286.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El procedimiento de regularización de un asentamiento humano irregular deberá de ser integrado en la SEPLADE, y comprenderá de las siguientes etapas:
 
@@ -3847,9 +3847,9 @@ III.- Opinión favorable del Sub-Consejo correspondiente del Consejo Estatal.
 
 IV.- Autorización del Consejo Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 287.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La solicitud para la regularización y la integración del expediente técnico jurídico del asentamiento humano irregular que cumpla con lo establecido por el artículo 285, deberá contener de manera enunciativa más no limitativa lo siguiente:
 
@@ -3929,9 +3929,9 @@ q).- (DEROGADO, P.O. 22 DE ENERO DE 2024)
 
 Cuando a juicio de la SEPLADE o a petición del promotor, tomando en cuenta las condiciones del asentamiento humano irregular, se considere que no sea procedente o posible la presentación o acreditación de alguno o varios de los requisitos con documentos públicos en términos de este artículo. La SEPLADE dará respuesta por escrito al solicitante, previo estudio del caso concreto, debiendo emitir una determinación, fundada y motivada, para resolver sobre la regularización y en los casos que sea necesario la autoridad correspondiente deberá subsanar las deficiencias en la integración del expediente.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 287 BIS.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 Cuando el asentamiento humano irregular no cumpla con lo establecido en el artículo 285, el promovente deberá integrar como parte del expediente además de lo señalado por el artículo 287, la siguiente documentación:
 
@@ -3973,9 +3973,9 @@ IV.- Aprobación de la propuesta de denominación del asentamiento.
 
 A fin de contar con los suficientes elementos que le permitan emitir la opinión referida el Municipio, en caso de ser necesario solicitará la opinión técnica de las dependencias o entidades federales, estatales o municipales, respecto de cada uno de los aspectos técnico que se requieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 289.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Contando con todos los requisitos establecidos en el presente Código y la opinión procedente del Municipio, la SEPLADE integrará el proyecto de dictamen de regularización del asentamiento humano correspondiente.
 
@@ -3983,15 +3983,15 @@ El proyecto de dictamen deberá plasmar toda la documentación presentada, inclu
 
 El proyecto de dictamen se remitirá al promotor o propietario para firma, en caso de que se requiera realizar correcciones o modificaciones, dispondrá de un plazo no mayor de 15 días hábiles para contestar, contados a partir del día siguiente de la fecha en que se le notifique el requerimiento respectivo; si el solicitante no realiza las correcciones o modificaciones requeridas, la solicitud quedará como no presentada.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 289 BIS.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Cuando el asentamiento humano irregular cumpla con lo establecido en el artículo 285 de este Código, la SEPLADE deberá de validar y remitir el padrón de beneficiarios al IRC, el cual deberá realizar los traslados de dominio exclusivamente en atención a éste.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 289 TER.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 El IVSOP o el Municipio, en el ámbito de sus competencias deberá:
 
@@ -4005,9 +4005,9 @@ III. (DEROGADA, P.O. 31 DE MARZO DE 2025)
 
 Una vez aceptado y firmado por el propietario o promotor el proyecto de dictamen de regularización del asentamiento humano, será sometido como parte del orden del día a la próxima sesión del Consejo Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 291.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Estatal, tomando en cuenta lo dictaminado, la opinión en su caso del Sub-consejo correspondiente y del Municipio, en sesión plenaria aprobará o rechazará el proyecto de dictamen que sea sometido a su consideración por la SEPLADE, una vez que se hubiera analizado, de acuerdo a las disposiciones legales vigentes en la materia, aspectos técnicos y normas de planeación urbana.
 
@@ -4019,15 +4019,15 @@ El acta de la sesión del Consejo Estatal, será publicada por una sola vez en e
 
 ##### Sección Segunda · Reservas de Crecimiento Ejidal
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 292.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El fraccionamiento de la reserva de crecimiento ejidal, se realizará conforme a lo previsto en la Ley General, la Ley Agraria, su Reglamento, el Código y el Programa de Desarrollo Urbano aplicable, a través de los organismos competentes para ello.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 293.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Serán susceptibles de fraccionar las reservas de crecimiento ejidal que cumplan los siguientes requisitos:
 
@@ -4039,9 +4039,9 @@ III.- Que no se encuentre ubicado en zonas no urbanizables, de riesgo o de prese
 
 IV.- Que el predio origen se encuentre libre de procesos judiciales, procedimientos administrativos o gravámenes que afecten o puedan afectar el derecho de posesión o de propiedad del mismo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 294.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El procedimiento de fraccionamiento o regularización de las reservas ejidales, deberá de ser integrado en el Municipio correspondiente, y comprenderá las siguientes etapas:
 
@@ -4055,9 +4055,9 @@ II.- Opinión favorable por parte de la SEPLADE; y
 
 III.- Dictamen aprobado por el Municipio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 295.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La solicitud para el fraccionamiento o regularización y la integración del expediente técnico jurídico de la reserva de crecimiento ejidal, deberá contener de manera enunciativa más no limitativa lo siguiente:
 
@@ -4123,9 +4123,9 @@ n).- (DEROGADO, P.O. 3 DE ABRIL DE 2023)
 
 Cuando a juicio del Municipio o a petición del promotor, tomando en cuenta las condiciones de la reserva de crecimiento ejidal, se considere que no sea procedente o posible la presentación o acreditación de alguno o varios de los requisitos con documentos públicos en términos de este artículo. El Municipio, previa opinión de la SEPLADE, dará respuesta por escrito al solicitante, previo estudio del caso concreto, debiendo emitir una determinación, fundada y motivada, para resolver sobre el fraccionamiento de la reserva de crecimiento ejidal supliendo las deficiencias de oficio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 296.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Recibida la solicitud será revisada por parte del Municipio para verificar que esté correctamente integrada conforme a lo dispuesto en este Código, en caso de que falte algún documento será devuelto al interesado.
 
@@ -4133,9 +4133,9 @@ Recibida la solicitud será revisada por parte del Municipio para verificar que 
 
 En caso de que los datos o documentos estén incompletos o no exista congruencia entre estos, el Municipio notificará al promotor y determinará un plazo razonable para que subsane las observaciones; en caso de no ser subsanadas se devolverá el expediente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 297.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Una vez avalado el expediente por el Municipio, se enviará el mismo a la SEPLADE con objeto de que emita su opinión.
 
@@ -4167,9 +4167,9 @@ VI.- En su caso, establecimiento de las especificaciones o características que 
 
 A fin de contar con los suficientes elementos que le permitan emitir la autorización referida la SEPLADE, podrá si lo considera necesario solicitar la opinión técnica de las dependencias o entidades federales, estatales o municipales respecto de cada uno de los aspectos técnico que se requieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 298.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Contando con todos los requisitos establecidos en el presente Código y la opinión procedente de la SEPLADE, el Municipio integrará el proyecto de dictamen de fraccionamiento o regularización de reserva de crecimiento ejidal.
 
@@ -4183,9 +4183,9 @@ El proyecto de dictamen se remitirá al Comisariado Ejidal para que sea sometido
 
 (DEROGADO, P.O. 13 DE NOVIEMBRE DE 2025)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 300.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Municipio notificará al Comisariado Ejidal la resolución.
 
@@ -4299,9 +4299,9 @@ XI.- Equipamiento de limpia que cuente con contenedores de basura, los cuales de
 
 XII.- En su caso, equipamiento para la seguridad pública, con las especificaciones que determine el Municipio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 305.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El IVSOP en coordinación con la SEPLADE, los Municipios o los organismos públicos de vivienda de la Federación, podrán promover la realización de fraccionamientos habitacionales urbanos de interés social.
 
@@ -4317,9 +4317,9 @@ Los fraccionamientos habitacionales de interés social desarrollados por las ins
 
 Únicamente se podrá autorizar la urbanización progresiva en los fraccionamientos habitacionales urbanos de interés social.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 308.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 En los centros de población rural se podrán autorizar fraccionamientos habitacionales con las características de urbanización, requisitos y lineamientos que establezca la SEPLADE.
 
@@ -4539,9 +4539,9 @@ III.- Habitacionales; y
 
 IV.- Mixtos.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 318.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La autorización de los desarrollos inmobiliarios especiales de una superficie total del terreno de 20,000 metros cuadrados compete a los Municipios, previa opinión favorable de la SEPLADE, quien para efecto de expedirla tomará en cuenta los lineamientos, requisitos, zonificación y procedimientos que establece este Código, los códigos municipales, los programas de desarrollo urbano aplicables y demás disposiciones jurídicas aplicables.
 
@@ -4563,9 +4563,9 @@ III.- Aplicar las disposiciones del Reglamento de funcionamiento del Desarrollo 
 
 IV.- Mantener en buen estado de funcionamiento las instalaciones y servicios generales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 321.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El promotor deberá presentar al Municipio o a la SEPLADE, según corresponda, junto con la solicitud para que se autorice un desarrollo inmobiliario especial, la propuesta de un Reglamento de funcionamiento del mismo, el cual deberá contemplar como mínimo, lo siguiente:
 
@@ -4667,9 +4667,9 @@ El propietario quedará exento de dicha obligación si el predio es propiedad de
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 329 BIS.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 La construcción de vivienda multifamiliar, edificios o conjuntos habitacionales dentro de algún fraccionamiento o condominio sólo podrá ejecutarse en las zonas establecidas en los programas de desarrollo urbano aplicable o en los porcentajes que para tal efecto hayan sido autorizados por el Consejo Estatal o, en su caso, por el Municipio en coordinación con la SEPLADE, tomando en cuenta los coeficientes de construcción, de ocupación del suelo y de densidad de población.
 
@@ -4693,9 +4693,9 @@ Del área total que reciba el Municipio en donación por cada fraccionamiento, c
 
 Los bienes inmuebles que comprenden las áreas de donación de un fraccionamiento, condominio, desarrollo inmobiliario especial o subdivisión, son inalienables, imprescriptibles e inembargables, mientras no se les desafecten del servicio público al que se encuentren destinados. Las áreas verdes, de recreación y espacios abiertos, así como parques y jardines de donación, no podrán desafectarse y cambiarse de ese destino.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 334.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Respecto de la donación que corresponda a los fraccionadores o desarrolladores otorgar al Municipio por el desarrollo de un proyecto inmobiliario conforme a lo dispuesto en este Código, se podrá sustituir hasta un 25% de esa superficie de donación por acciones que en materia de infraestructura urbana o equipamiento urbano se realicen por parte del fraccionador o desarrollador en áreas de donación del mismo proyecto, o en acciones realizadas donde así lo determine la autoridad municipal en el contexto urbano inmediato al proyecto.
 
@@ -4767,9 +4767,9 @@ Tratándose de superficies afectadas por fallas o grietas geológicas, líneas d
 
 La superficie referida en el párrafo anterior se deberá entregar en las condiciones que señale el Municipio respectivo, a efecto de poderse utilizar como áreas verdes.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 339.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 En los fraccionamientos, condominios o desarrollos inmobiliarios especiales, ubicados en una zona en que exista la cobertura suficiente de infraestructura, equipamiento y servicios, o no se requieran los mismos, previo dictamen del municipio conjuntamente con la SEPLADE, se podrán modificar los porcentajes de destino de la donación establecida conforme a lo determinado en este Código siempre y cuando no se modifique el porcentaje de áreas verdes previamente establecido.
 
@@ -4861,9 +4861,9 @@ Cuando cualquiera de los tipos de calles a que se refiere este Código tengan cr
 
 El fraccionador o promotor que hubiera realizado la obra, podrá repercutir proporcionalmente el costo de la misma a los demás desarrolladores de la zona, para que también reciban un beneficio a sus proyectos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 353.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Para conectar un fraccionamiento, condominio o desarrollo inmobiliario especial a una arteria de alta velocidad en proyecto o ya exista, se tendrá que proyectar un carril lateral de baja velocidad y de estacionamiento, conforme a las dimensiones que determine El Consejo Estatal, la SEPLADE o el Municipio. Podrán existir lotes o predios con acceso directo a dicho carril de baja velocidad, pero se destinarán exclusivamente para uso comercial o de servicios.
 
@@ -4893,9 +4893,9 @@ Asimismo, se deberá asignar por el Municipio, previa solicitud, el número ofic
 
 #### CAPÍTULO III · De los Requisitos y Procedimientos para la Autorización
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 357.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La tramitación, autorización y modificación de un fraccionamiento, condominio y desarrollo inmobiliario especial; la ejecución y control de las obras de urbanización; la municipalización de un fraccionamiento o subdivisión; y la entrega de las obras de urbanización de los condominios, se hará en un expediente digital único, en el que participarán la SEPLADE, las dependencias y entidades estatales y los Municipios.
 
@@ -4905,29 +4905,29 @@ Para una adecuada integración y funcionamiento del expediente digital único, l
 
 La autorización de las solicitudes de fraccionamientos en todos los supuestos, así como para la constitución del régimen de propiedad en condominio cuando éste cuente con 100 o más predios, viviendas, departamentos, unidades o áreas o tenga una superficie mayor a 20,000 metros cuadrados será facultad exclusiva del Consejo Estatal, previa opinión del Municipio.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 359.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 La autorización para constituir el régimen de propiedad en condominio en terrenos de hasta de 20,000 metros cuadrados o con menos 100 predios, viviendas, departamentos, unidades o áreas, compete al Municipio previa opinión de la SEPLADE; excepto en el caso de desarrollos de hasta 10 predios, viviendas, departamentos, unidades o áreas, en cuyo caso la autorización podrá ser otorgada directamente por el Municipio, sin necesidad de dicha opinión.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 360.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La autorización de desarrollos inmobiliarios especiales, en predios mayores a 20,000 metros cuadrados, será facultad de la SEPLADE, previa opinión del Municipio. Si el terreno es de 20,000 metros cuadrados o menor, le corresponderá al Municipio, con la previa opinión de la SEPLADE.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 361.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El régimen de propiedad en condómino, autorizado por el Consejo Estatal, que se pretenda modificar o extinguir total o parcialmente, compete en todos los casos a la SEPLADE, previa opinión del Municipio.
 
 Respecto del régimen de propiedad autorizado por el Municipio, a éste le corresponderá autorizar su modificación o extinción total o parcial, previa opinión de la SEPLADE.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 362.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Estatal, la SEPLADE o el Municipio autorizarán un fraccionamiento, condominio o desarrollo inmobiliario especial según corresponda, siguiendo las formalidades establecidas en este Código, una vez satisfechos todos los requisitos legales por parte del fraccionador o promotor y cubiertas las obligaciones fiscales que correspondan.
 
@@ -4939,9 +4939,9 @@ Será requisito para la autorización de un fraccionamiento, desarrollo inmobili
 
 La SEPLADE previa opinión del Municipio o viceversa, según corresponda, deberá expedir la constancia de cumplimiento de obligaciones anteriores por parte de los fraccionadores o promotores.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 364.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 La solicitud para la autorización de un fraccionamiento, así como para la constitución, extinción o modificación del régimen de propiedad en condominio horizontal y vertical con obras de urbanización y de ejecución de un desarrollo inmobiliario especial, se deberá presentar e integrar por el interesado en el expediente digital único, precisando su tipo conforme a la clasificación prevista en este Código, así como la siguiente información:
 
@@ -4953,9 +4953,9 @@ a).- Propuesta de denominación del proyecto; y
 
 b).- Generales del solicitante, los cuales deberán incluir domicilio fiscal en el Estado, número de teléfono, correo electrónico, registro federal de contribuyentes e identificación oficial del propietario o representante legal, así como la relación de desarrollos que se le hubiesen autorizado en el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 365.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La solicitud a que se refiere el artículo anterior, deberá constar de la siguiente documentación y requisitos:
 
@@ -5081,9 +5081,9 @@ XVIII.- Propuesta de fachadas en los accesos a vialidades públicas, donde se mu
 
 Cuando a consideración de la SEPLADE o el Municipio o por solicitud del fraccionador o promotor, tomando en cuenta el tipo, características y tamaño del fraccionamiento, condominio o desarrollo inmobiliario especial, dichas instancias consideren que no procede la presentación o acreditación de alguno de los requisitos o documentos que establece este artículo, estas lo indicarán al solicitante por no ser necesarias en el caso específico. La SEPLADE podrá solicitar la opinión del Municipio y viceversa para resolver sobre ese asunto.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 365 BIS.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 La solicitud para la autorización de constitución, extinción o modificación del régimen de propiedad en condominio vertical sin obras de urbanización deberá presentarse e integrarse por el interesado en el expediente digital único, precisando su tipo conforme a la clasificación prevista en este Código, y contendrá la siguiente documentación:
 
@@ -5139,9 +5139,9 @@ b).- Dictamen emitido por la Comisión Nacional del Agua, en el que se indiquen 
 
 Cuando a consideración de la SEPLADE o el Municipio o por solicitud del fraccionador o promotor, y considerando el tipo, características y tamaño del fraccionamiento, condominio o desarrollo inmobiliario especial, dichas instancias determinen que no procede la presentación o acreditación de alguno de los requisitos o documentos establecidos en este artículo, lo comunicarán al solicitante por considerarlos innecesarios en el caso específico. La SEPLADE podrá solicitar la opinión del Municipio, y viceversa, para resolver sobre ese asunto.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 365 TER.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 La documentación y los requisitos que deberá adjuntar el promotor para obtener la autorización para la constitución del régimen de propiedad en condominio en una edificación existente, situada en una zona urbana consolidada y con servicios básicos municipales, son los siguientes:
 
@@ -5183,17 +5183,17 @@ En caso de que sea sustituida una parte del área de donación, se deberá prese
 
 Cuando, a consideración de la SEPLADE o el Municipio o por solicitud del fraccionador o promotor, y tomando en cuenta el tipo, características y tamaño del fraccionamiento, condominio o desarrollo inmobiliario especial, dichas instancias consideren que no procede la presentación o acreditación de alguno de los requisitos o documentos que establece este artículo, lo indicarán al solicitante por no ser necesarias en el caso específico. La SEPLADE podrá solicitar la opinión del Municipio, y viceversa, para resolver sobre ese asunto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 366.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Con la finalidad de realizar el estudio y análisis de los respectivos proyectos, así como para resolverlos en tiempo y forma, la documentación señalada en el artículo que antecede, podrá ser presentada en partes por el interesado, conforme a los lineamientos generales que establezca la SEPLADE o el Municipio.
 
 Si la documentación entregada no reúne los requisitos establecidos en este Código, será devuelta al interesado para que subsane la omisión dentro del plazo de 10 días hábiles, con la posibilidad de que, por única ocasión, solicite una prórroga por un plazo proporcional, atendiendo a la naturaleza de dicha documentación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 367.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Una vez que la SEPLADE determine la viabilidad de la solicitud, le informará al fraccionador o promotor que el proyecto será sometido a los sub-consejos que correspondan según lo establezca el Reglamento Interior del Consejo Estatal.
 
@@ -5207,9 +5207,9 @@ Los sub-consejos del Consejo Estatal o del Consejo Municipal en el ámbito de su
 
 Cuando a determinación de los sub-consejos sean requeridas obras de acuerdo a las necesidades del proyecto, deberá presentar la documentación necesaria.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 367 BIS.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 El fraccionador y/o promotor para someter a aprobación la traza urbana a los sub-consejos del Consejo Estatal o del Consejo Municipal, además de cumplir con los requisitos establecidos en el artículo 365 de este Código, deberá cumplir con lo siguiente:
 
@@ -5231,9 +5231,9 @@ VIII. Indicar las secciones de las vialidades interiores y colindantes del proye
 
 Cuando a juicio de los sub-consejos del Consejo Estatal o del Consejo Municipal o a petición del fraccionador y/o promotor, tomando en cuenta las condiciones del desarrollo inmobiliario, se considere que no sea procedente o posible la presentación o acreditación de alguno o varios de los requisitos con documentos públicos en términos de este artículo, los sub-consejos del Consejo Estatal o del Consejo Municipal darán respuesta por escrito al solicitante, previo estudio del caso concreto, debiendo emitir una determinación, fundada y motivada, con base en el perímetro y la zona que corresponda a cada tipo de desarrollo, cuyo diseño deberá ser acorde a su compatibilidad urbanística.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 368.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 El expediente para integrar el proyecto de dictamen y ser presentado a la consideración de (sic) Consejo Estatal o al Municipio según corresponda, se complementará por parte del fraccionador o promotor, con la siguiente documentación y requisitos:
 
@@ -5299,9 +5299,9 @@ En caso de no cumplir con lo señalado en el párrafo anterior, el fraccionador 
 
 Cuando a consideración de la SEPLADE o el Municipio o por solicitud del fraccionador o promotor, tomando en cuenta el tipo, características y tamaño del fraccionamiento, condominio o desarrollo inmobiliario especial, dichas instancias consideren que no procede la presentación o acreditación de alguno de los requisitos o documentos que establece este artículo, estos lo indicarán al solicitante por no ser necesarios en el caso específico. La SEPLADE podrá solicitar la opinión del Municipio y viceversa para resolver sobre ese asunto.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 368 BIS.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 En el caso de condominios verticales, el expediente para integrar el dictamen y ser presentado a la consideración del Consejo Estatal o al Municipio según corresponda, se complementará por parte del promotor, con la siguiente documentación y requisitos:
 
@@ -5331,9 +5331,9 @@ En caso de no cumplir con lo señalado en el párrafo anterior, el fraccionador 
 
 Cuando a consideración de la SEPLADE o el Municipio o por solicitud del fraccionador o promotor, tomando en cuenta el tipo, características y tamaño del fraccionamiento, condominio o desarrollo inmobiliario especial, dichas instancias consideren que no procede la presentación o acreditación de alguno de los requisitos o documentos que establece este artículo, estas lo indicarán al solicitante por no ser necesarias en el caso específico. La SEPLADE podrá solicitar la opinión del Municipio, por medio de la dirección o área de desarrollo urbano municipal y viceversa para resolver sobre ese asunto.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 368 TER.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 Una vez autorizado el Condominio Vertical, se deberá presentar lo siguiente:
 
@@ -5351,9 +5351,9 @@ VI.- Plano y memoria descriptiva de la instalación eléctrica.
 
 Cuando, por consideración el Municipio y tomando en cuenta el tipo, características y tamaño del Condominio, se considere que no procede la presentación o acreditación de alguno de los requisitos o documentos establecidos en el presente artículo, el Municipio lo indicará al solicitante por no ser necesario en el caso específico. Para ese fin el Municipio podrá solicitar la opinión a la SEPLADE.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 369.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Contando con todos los requisitos y documentos que establece el artículo anterior, la SEPLADE integrará el proyecto de dictamen de procedencia o improcedencia de la solicitud de fraccionamiento, condominio o desarrollo inmobiliario especial, mismo que se remitirá al interesado en caso de que se requiera realizar correcciones o modificaciones, con el objeto de que éste se ajuste a los requisitos, especificaciones y obligaciones que se le establezcan en el proyecto de dictamen de referencia, disponiendo de un plazo no mayor de 30 días hábiles para contestar, contados a partir del día siguiente de la fecha en que se le notifique el requerimiento respectivo; sí el solicitante no realiza las correcciones o modificaciones requeridas, la solicitud quedará como no presentada.
 
@@ -5361,21 +5361,21 @@ Si el proyecto del condominio o desarrollo inmobiliario especial, es competencia
 
 #### CAPÍTULO IV · Procedimientos para la Autorización de los Proyectos de Urbanización y Construcción
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 370.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Cuando el predio, objeto de la solicitud para autorizar un fraccionamiento, condominio o desarrollo inmobiliario especial, se encuentre gravado o con reserva de dominio a favor de una tercera persona, a efecto de que se pueda integrar el expediente y, en su caso, autorizar el trámite, el solicitante deberá presentar la conformidad del acreedor respectivo y el Consejo Estatal, la SEPLADE o el Municipio tomarán en cuenta los antecedentes del fraccionador o promotor, las etapas para su ejecución y las garantías para su urbanización y edificación.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 371.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Una vez que se hayan cubierto los requisitos para la solicitud de autorización, la SEPLADE o el Municipio según corresponda, procederá a analizar la solicitud y a integrar el expediente, de acuerdo a las disposiciones legales vigentes en la materia, aspectos técnicos, lineamientos y normas de planeación urbana, contando con el previo apoyo de las sub-consejos del Consejo Estatal o los de índole municipal que correspondan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 372.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El expediente del fraccionamiento, condominio o desarrollo inmobiliario especial, por parte de la instancia integradora se enviará al Municipio o a la SEPLADE según corresponda, con objeto de que emita su opinión. Dicha opinión deberá contener los siguientes elementos:
 
@@ -5403,15 +5403,15 @@ VIII.- Establecimiento de especificaciones o características que a su juicio de
 
 Respecto de la opinión a que se refiere este artículo, la SEPLADE la emitirá considerando únicamente lo dispuesto en sus fracciones I, II y VIII.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 373.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 A fin de contar con los suficientes elementos que le permitan emitir la opinión referida en el artículo anterior, respecto de la dotación de equipamiento urbano e infraestructura urbana en el área de donación, el Municipio respectivo si lo aprecia necesario solicitará la opinión técnica de las dependencias o entidades federales, estatales o municipales, respecto de cada uno de los aspectos técnicos que se requieran, incluyendo la viabilidad para que opere y funcione dicho equipamiento urbano e infraestructura.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 374.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La opinión de la SEPLADE o el Municipio deberá ser emitida en un plazo máximo de 15 días hábiles, contados a partir de la fecha de recepción del expediente completo respectivo o a la debida integración del expediente digital único, de no obtenerse la opinión en el plazo señalado se entenderá que no se tiene objeción y podrá continuarse con el trámite.
 
@@ -5419,33 +5419,33 @@ En caso de que se considere improcedente el proyecto, la SEPLADE o el Municipio,
 
 Una vez solventadas las observaciones, la SEPLADE o el Municipio respectivo informará a la otra instancia la opinión definitiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 375.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 En el supuesto de que la opinión del Municipio, en relación con la solicitud de un fraccionamiento, condominio o desarrollo inmobiliario especial difiera de la que adopte la SEPLADE, resolverá en definitiva el Consejo Estatal, en cuyo proyecto se incluirá esa situación
 
 Para el supuesto del párrafo anterior, sí el proyecto es competencia del Municipio, quien resolverá en definitiva será el Cabildo.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 376.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 A fin de contar con los suficientes elementos que le permitan integrar el proyecto de dictamen sobre la solicitud de fraccionamiento, condominio o desarrollo inmobiliario especial, la SEPLADE o el Municipio podrán solicitar, en su caso, la opinión técnica de las autoridades u organismos competentes, en cada uno de los aspectos técnicos o legales que se requieran incluir en el proyecto de dictamen mencionado.
 
 En caso de que en los documentos recibidos se señale que existen discontinuidades geológicas, la SEPLADE o el Municipio, tendrá la obligación de enviar una copia del estudio a la autoridad competente, para que sea integrado al sistema de información de las discontinuidades geológicas detectadas, para que emita su opinión al respecto.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 377.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las opiniones técnicas a que se refiere el artículo anterior, deberán de ser proporcionadas en un plazo máximo de 10 días hábiles contados a partir de la fecha de recepción del requerimiento respectivo.
 
 Transcurrido el plazo antes señalado, sin que se hayan obtenido las opiniones mencionadas, se entenderá que dichas autoridades u organismos no tienen objeción respecto a la solicitud. En caso de que la hubiera, la SEPLADE o el Municipio, valorarán en su caso, si se suspende el trámite hasta en tanto el solicitante las subsane o se incluyan como observación dentro del proyecto de dictamen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 378.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El proyecto de dictamen que elabore la SEPLADE o el Municipio para someter a la consideración del Consejo Estatal o la instancia municipal correspondiente, la autorización o rechazo, en su caso, de un fraccionamiento, condominio o desarrollo inmobiliario especial, deberá contener como mínimo la siguiente información, la cual será proporcionada por el propietario, desarrollador o promotor:
 
@@ -5489,25 +5489,25 @@ XIII.- Proyecto de resolución; y
 
 XIV.- Medio de defensa que podrá hacer valer el fraccionador o promotor, en caso de que no esté de acuerdo con el contenido de la resolución del Consejo Estatal o Municipio, según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 379.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Una vez elaborado el proyecto de dictamen que se someterá a la decisión del Consejo Estatal, la SEPLADE deberá presentarlo previamente a la consideración del fraccionador o promotor y del perito responsable de las obras, para que conozcan sus características, condiciones y obligaciones, suscribiéndolo para acreditar su aceptación y efectos legales.
 
 Si el proyecto es de competencia del Municipio, este procederá a lo referido en el párrafo anterior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 380.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Contando en su caso, con los estudios y planos conforme al proyecto de dictamen, previamente aceptado por el fraccionador o promotor de acuerdo a lo dispuesto en el artículo anterior, la SEPLADE gestionará que la solicitud de referencia sea incluida en el orden del día de la siguiente sesión del Consejo Estatal, debiendo enviar el proyecto de dictamen a los integrantes del mismo, cuando menos 3 días hábiles previos a la sesión, para su conocimiento y análisis.
 
 Si el proyecto lo resolverá el Municipio, se deberá observar y cumplir lo referido en la reglamentación municipal aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 381.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Estatal en sesión plenaria aprobará o rechazará el proyecto de dictamen que sea sometido a su consideración por la SEPLADE, una vez que hubiera sido analizado, de acuerdo a las disposiciones legales vigentes en la materia, aspectos técnicos y normas de planeación urbana.
 
@@ -5535,9 +5535,9 @@ El acta de la sesión del Consejo Estatal en la cual se autoricen, modifiquen o 
 
 En la sesión posterior del Consejo Estatal se validará el contenido del acta de la sesión anterior publicada en el Periódico Oficial del Estado y en su caso, se ordenará la inmediata publicación de las modificaciones. Igual tratamiento se dará en la acta (sic) o el dictamen del Municipio.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 385.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE notificará al interesado la resolución del Consejo Estatal, al igual el Municipio cuando le corresponda, indicándole al promovente cuando haya sido autorizado, las obligaciones que deberá cumplir, relativas al pago de los derechos o cargas fiscales estatales y municipales, al otorgamiento de donaciones, a las características y especificaciones de las obras de urbanización, a la constitución de las garantías para caucionar el cumplimiento de las disposiciones contenidas en la autorización, así como a la entrega del proyecto definitivo y del plano de la lotificación o zonificación con las medidas físicamente reales y georreferenciadas.
 
@@ -5545,9 +5545,9 @@ La SEPLADE notificará al interesado la resolución del Consejo Estatal, al igua
 
 En el supuesto de que al fraccionador o, al promotor, le corresponda dotar de equipamiento urbano e infraestructura en las áreas de donación, también se le notificará las condiciones bajo las cuales se deberán realizar estas obras.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 387.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 El fraccionador o promotor del condominio entregarán firmados a la SEPLADE o el Municipio, según proceda, por el propietario o representante legal, como por el perito responsable de obra, en un plazo máximo de 10 días hábiles, computados a partir del día que se les notificó la resolución favorable, el original y dos tantos de los planos del fraccionamiento, condominio o desarrollo inmobiliario especial autorizado por el Consejo Estatal o el Municipio, lo que corresponde al conjunto, a la lotificación o zonificación, las vialidades y usos de suelo, mismos que deberán estar georreferenciados en coordenadas U.T.M. y en formato DWG conforme a los lineamientos, características y especificaciones que se deriven de este Código y de la autorización respectiva o, en su caso, de la reglamentación municipal, a efecto de que sean debidamente firmados y sellados por las autoridades correspondientes municipales y/o estatales, según sea procedente.
 
@@ -5555,15 +5555,15 @@ El fraccionador o promotor del condominio entregarán firmados a la SEPLADE o el
 
 También se deberán de anexar memorias de lotificación tratándose de fraccionamientos y cédulas condominales, el reglamento de administración y la tabla de indivisos, en el caso de condominios.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 388.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 En caso de existir alguna diferencia por error u omisión en el cuadro de superficies de lo autorizado por el Consejo Estatal o el Municipio al presentado por el promotor o desarrollador para su firma; la SEPLADE o el Municipio aprobará dicho cambio, siempre y cuando no se modifiquen las áreas de donación, la sección de vialidades, cambios de usos de suelo y/o números de predios; ni tampoco los metros cuadrados totales del predio. Dicha aprobación deberá de ser notificada de manera formal a todos los integrantes del Consejo Estatal o a la instancia municipal respectiva, mismos que tendrán 10 días hábiles para emitir, sí la tuvieren, opinión negativa, de lo contrario se dará por aprobada la modificación y deberá publicarse en el Periódico Oficial del Estado el nuevo dictamen modificado.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 389.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 11 DE NOVIEMBRE DE 2025*
 
 Una vez firmados y sellados por las autoridades competentes los planos de lotificación o zonificación autorizados del fraccionamiento, condominio o desarrollo inmobiliario especial, la SEPLADE o el Municipio, remitirá copia simple y digitalizada de los planos y de las memorias descriptivas de lotes o predios al Instituto Registral y Catastral. Si son condominios, también se deberá remitir el reglamento de administración del condominio y la tabla de indivisos.
 
@@ -5573,23 +5573,23 @@ Los planos que se envíen a la autoridad competente en materia catastral, deber�
 
 Cuando la solicitud para la autorización de un fraccionamiento, condominio o desarrollo inmobiliario especial sea rechazada, se notificará al interesado con los fundamentos y motivos del rechazo, señalándole los medios de defensa y plazos legales correspondientes para que en su caso impugne esa resolución.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 391.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Tratándose de solicitudes para constituir desarrollos inmobiliarios especiales de predios con una superficie menor a los 20,000 metros cuadrados o el régimen de propiedad en condominio en predios de hasta de 20,000 metros cuadrados o con menos de 100 predios, viviendas, departamentos, o áreas, compete al Municipio su autorización, previa opinión de la SEPLADE.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 392.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La modificación o extinción de todo tipo de condominios autorizados por el Municipio, compete exclusivamente al mismo, previa opinión de la SEPLADE; respecto de los autorizados por el Consejo Estatal, le corresponderá a la SEPLADE, con previa opinión del Municipio.
 
 La SEPLADE y el Municipio establecerán los criterios, requisitos, documentos y procedimientos para la tramitación de esas solicitudes, tomando en cuenta en lo conducente, lo que establece este Código para las solicitudes que se sometan a resolución del Consejo Estatal y el Municipio, respectivamente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 393.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 Los fraccionadores o promotores podrán ceder los derechos y obligaciones respecto de la autorización de un fraccionamiento, condominio o desarrollo inmobiliario especial, para lo cual deberá integrar la siguiente documentación:
 
@@ -5619,9 +5619,9 @@ f) En caso de haber iniciado la ejecución de obras de urbanización, reporte de
 
 La cesión de derechos a favor de una tercera persona, podrá hacerse de las etapas de urbanización que no se hubieran municipalizado o entregado a la Asamblea de Condóminos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 394.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE o el Municipio, no otorgará dicha autorización sí el cesionario cuenta con antecedentes de incumplimiento, imputables a él, respecto a otros fraccionamientos, condominios o desarrollos inmobiliarios especiales realizados en el Estado.
 
@@ -5631,9 +5631,9 @@ La persona física o moral cesionaria, se subrogará en todos los derechos y obl
 
 Para efecto de expedir la autorización, la SEPLADE deberá contar con la opinión favorable del Municipio correspondiente, en los asuntos de su competencia. Si la cesión la va otorgar el Municipio, este requerirá la opinión de la SEPLADE.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 395.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Estatal, la SEPLADE o el Municipio, podrán autorizar la ampliación de la superficie de un fraccionamiento, condominio o desarrollo inmobiliario especial, respecto de los proyectos autorizados de su parte, previo el cumplimiento de los requisitos legales y contando con la opinión del Municipio o la SEPLADE, según corresponda, ajustándose la solicitud en lo conducente, a los requisitos y procedimientos que establece este Código.
 
@@ -5649,9 +5649,9 @@ La regularización de un fraccionamiento, condominio o desarrollo inmobiliario e
 
 #### CAPÍTULO V · Inicio de Ejecución de las Obras de Urbanización
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 398.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 Para que la SEPLADE o el Municipio, le expida al fraccionador o promotor la autorización de inicio de obras de urbanización, esté deberá presentar su solicitud de autorización ante la dependencia correspondiente, cumplir previamente con las obligaciones que le señala este Código y la autorización respectiva, y además en el expediente correspondiente se deberá acreditar la siguiente documentación:
 
@@ -5773,9 +5773,9 @@ VIII.- Opinión favorable del Municipio respectivo, respecto de los proyectos ap
 
 IX.- En el caso de que se hubieran autorizado las obras de urbanización por etapas, dictamen emitido por el Municipio, que acredite que la etapa inmediata anterior de las obras de urbanización tiene un avance mínimo del 70%, acompañado del informe de la unidad externa de supervisión correspondiente y del perito responsable de obra.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 399.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE podrá en coordinación con el Municipio o viceversa, según corresponda, requerir por etapas el cumplimiento de las obligaciones y documentación que se requiere conforme a lo dispuesto en el artículo anterior, con excepción del pago de los derechos derivados de la autorización del fraccionamiento, condominio desarrollo inmobiliario especial que deberá estar cubierta en su totalidad.
 
@@ -5903,9 +5903,9 @@ Previo a que en su caso se hagan efectivas las garantías de las obras de urbani
 
 Para tales efectos, deberá conceder audiencia al fraccionador o promotor, para que alegue lo que a su derecho convenga y en su caso aporte pruebas.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 409.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Cuando el fraccionador, promotor del condominio, en un predio subdividido o de un desarrollo inmobiliario especial, haya ejecutado obras, equipamiento urbano, infraestructura, construcciones, instalaciones o servicios en contravención a lo dispuesto en este Código, la autorización respectiva o en las demás disposiciones jurídicas aplicables, la SEPLADE y, en su caso, el Municipio podrán ordenar la corrección de dichas obras, o bien, demolerlas total o parcialmente, sin ninguna obligación de pagar indemnización al fraccionador o promotor, quien deberá cubrir el costo de los trabajos efectuados, cuando éste no cumpla con el requerimiento de la autoridad competente, generándose a su cargo un crédito fiscal.
 
@@ -5921,9 +5921,9 @@ II.- Urbanización por etapas; y
 
 III.- Urbanización progresiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 411.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 En la urbanización por etapas, las últimas pueden estar ligadas a la realización diferida de ciertas infraestructuras urbanas que permitan su conexión a las iniciales, sin que dichas obras rebasen el plazo máximo de ejecución, el cual será de 5 años y comprenderá todas las etapas. En caso de requerir la modificación de etapas, deberá solicitarlo a la SEPLADE o al Municipio; de lo contrario la SEPLADE o el Municipio, deberá iniciar un procedimiento de revocación.
 
@@ -5947,9 +5947,9 @@ El fraccionador o promotor ejecutará las obras de urbanización del fraccionami
 
 Es facultad del Municipio, autorizar el calendario o programa de obras de urbanización, determinando la temporalidad para la ejecución de estas, de acuerdo con la superficie y las implicaciones del proyecto del fraccionamiento, condominio o desarrollo inmobiliario especial; así como a solicitud justificada del promotor o desarrollador otorgar las suspensiones de obra que se requieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 414.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Obtenida la autorización del fraccionamiento, condominio o desarrollo inmobiliario especial, el fraccionador o promotor contará con un plazo de dieciocho meses para iniciar las obras de urbanización, contados a partir del día siguiente de la notificación de la autorización; sí vencido el plazo no se han iniciado las obras; se podrá conceder una prórroga por una única vez de un plazo máximo de 1 año.
 
@@ -5957,9 +5957,9 @@ Obtenida la autorización del fraccionamiento, condominio o desarrollo inmobilia
 
 En el supuesto de que el fraccionador o promotor no inicie las obras de urbanización en el plazo referido o no concluya las obras de las etapas de urbanización, conforme a lo autorizado y dispuesto en este Código, la autorización concedida se revocará total o parcialmente por el Consejo Estatal, la SEPLADE o el Municipio según corresponda, a partir de la fecha de vencimiento del plazo definitivo.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 415.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Estatal, la SEPLADE o el Municipio al realizar el procedimiento de revocación de la autorización de un fraccionamiento, condominio o desarrollo inmobiliario especial, deberá considerar que no se afecten derechos de adquirentes o usuarios de lotes, predios, locales o áreas, así como el que queden inconclusas obras de urbanización y edificación necesarias para dar soporte y funcionalidad a otras etapas ya concluidas.
 
@@ -5981,9 +5981,9 @@ La autorización de fraccionamientos, condominios o desarrollos inmobiliarios es
 
 Las edificaciones habitacionales, de equipamiento o de otro tipo, requerirán de los permisos o licencias de construcción expedidas por los Municipios conforme a sus códigos o reglamentos municipales y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 420.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El fraccionador o promotor deberá de solicitar por escrito a la SEPLADE o al Municipio, según corresponda la autorización para iniciar las obras de urbanización, conforme al proyecto autorizado del fraccionamiento, condominio, desarrollo inmobiliario especial o subdivisión y cumpliendo con los requisitos señalados en este Código.
 
@@ -5993,9 +5993,9 @@ El fraccionador o promotor contará con el plazo indicado en la Ley de Ingresos 
 
 En el caso de haberse autorizado la urbanización por etapas, las obligaciones fiscales correspondientes a la supervisión se fijarán y cubrirán por cada etapa, tomando como base el presupuesto actualizado de dichas obras de urbanización o la tarifa correspondiente determinados por el Municipio.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 422.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Una vez que la SEPLADE o el Municipio según corresponda, compruebe que en el expediente del fraccionamiento, condominio o desarrollo inmobiliario especial se encuentra la documentación necesaria y, en su caso, cuente con la opinión favorable, ya sea del Municipio o la SEPLADE, tendrá un plazo de 10 días hábiles contado a partir de que recibió la mencionada opinión para expedir la resolución a la autorización para el inicio de las obras de urbanización.
 
@@ -6009,9 +6009,9 @@ En el supuesto que no se emita esa autorización o no se justifique la negativa 
 
 Una vez que se le hubiera autorizado el inicio de las obras de urbanización, el fraccionador o promotor podrá solicitar la licencia de construcción al Municipio, que le autorice la edificación de prototipos muestra de viviendas, departamentos o locales, la construcción de sus oficinas de comercialización y de accesos principales y monumentales, sin que esto represente la posibilidad de realizar actos de venta de esos inmuebles.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 424.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Como parte de los requisitos que deben cumplir para que la SEPLADE o el Municipio otorgue la autorización de inicio de obras de urbanización, el fraccionador o promotor, deberá constituir garantía ante la Secretaría de Finanzas o Tesorería Municipal, a efecto de asegurar que ejecutará adecuadamente las obras de urbanización y del equipamiento urbano e infraestructura complementarios, así como cumplir con todas y cada una de las obligaciones que asumió conforme a este Código y la resolución correspondiente del Consejo Estatal, de la SEPLADE o el Municipio según corresponda. Dicha garantía podrá consistir a juicio del Municipio respectivo, en:
 
@@ -6023,9 +6023,9 @@ II.- Hipoteca de inmuebles que cubran el valor amparado por la fianza señalada 
 
 III.- Depósito en efectivo por el 20% del presupuesto total de las obras de urbanización y adicionalmente del equipamiento urbano y la infraestructura complementaria.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 425.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Cuando el Consejo Estatal, la SEPLADE o el Municipio, resuelva que un fraccionamiento, condominio, desarrollo inmobiliario especial o subdivisión, se urbanice por etapas, la garantía se constituirá antes de iniciar cada etapa, tomando como base para fijar su monto, el presupuesto de las obras de urbanización de la etapa por ejecutar; actualizando los precios al momento en que esta se inicie.
 
@@ -6043,9 +6043,9 @@ La garantía constituida para asegurar la correcta ejecución de las obras de ur
 
 Una vez expedido el dictamen mencionado en el párrafo anterior, la garantía que deberá otorgar el fraccionador o promotor por el año posterior, será por un valor equivalente al 50% de la otorgada inicialmente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 428.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Transcurrido el plazo a que se refiere el artículo anterior, el fraccionador o promotor solicitará al Municipio, la cancelación de la garantía que al efecto se haya constituido.
 
@@ -6073,9 +6073,9 @@ En el caso de que dichos recursos sean insuficientes para ejecutar las obras de 
 
 Si el Municipio es quien ejecuta las obras de urbanización y de equipamiento urbano o infraestructura con recursos propios por ser insuficientes las garantías; los gastos que se deriven se harán efectivos como si se trataran de créditos fiscales, en términos de la legislación aplicable. Lo anterior, independientemente de la de las responsabilidades, e imposición de sanciones administrativas, civiles o penales correspondientes, a cargo del fraccionador o promotor.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 431.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 En caso de que el fraccionador o promotor no realice las obras de urbanización en el plazo autorizado y conforme al calendario de obras, podrá solicitar a la SEPLADE o al Municipio, según corresponda, con un mes de anticipación y por escrito, la prórroga que considere necesaria, exponiendo los motivos que ocasionaron el retraso; quienes dictaminarán sobre la procedencia de dicha petición, podrán otorgar esta, cuando la prórroga no exceda del 50% del plazo originalmente autorizado y además, el fraccionador o promotor deberá actualizar los documentos que la SEPLADE o el Municipio consideren convenientes.
 
@@ -6093,17 +6093,17 @@ Cuando en el fraccionamiento, condominio o desarrollo inmobiliario especial, la 
 
 En lo que corresponde a la ejecución de las obras e instalaciones para el equipamiento urbano e infraestructura complementaria que se hubiera sustituido por una parte de las áreas de donación o por obligaciones fiscales municipales, las mismas iniciarán conforme a lo que dictamine el Municipio respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 433.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 Una vez concluida la totalidad, una etapa o parcialmente las obras de urbanización, el fraccionador o promotor, solicitará por escrito al Municipio y la SEPLADE, el dictamen técnico jurídico de la ejecución de dichas obras total o parcialmente.
 
 En el supuesto de que el fraccionador o promotor hubiera realizado obras e instalaciones de equipamiento urbano e infraestructura complementaria en sustitución de una parte de las áreas de donación o por obligaciones fiscales municipales, el dictamen de conclusión también lo expedirá el Municipio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 434.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los dictámenes técnicos a que se refiere el artículo anterior, tendrán por objeto verificar que el fraccionador o promotor, haya cumplido con todas las obligaciones que le señala este Código, ejecutadas las obras de urbanización y el equipamiento urbano e infraestructura complementaria, conforme a las especificaciones y calidad previstas en el proyecto definitivo del fraccionamiento, desarrollo inmobiliario especial, condominio o subdivisión autorizada.
 
@@ -6111,9 +6111,9 @@ Los dictámenes técnicos a que se refiere el artículo anterior, tendrán por o
 
 Esos documentos técnicos y jurídicos serán expedidos tomando en cuenta lo dictaminado por las unidades externas de supervisión, los peritos y la documentación del expediente correspondiente y en su caso la opinión de las dependencias o entidades municipales correspondientes a un servicio u obra. Instancias que tendrán un plazo máximo de 10 días hábiles para emitir dicha opinión, ya que, en caso de no hacerlo, se considerará que lo dictaminado por la Unidad Externa de Supervisión correspondiente es lo correcto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 435.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 El dictamen técnico jurídico indicado será generado por el Municipio en conjunto con la SEPLADE, debiéndose hacer del conocimiento del fraccionador o del promotor; además en su caso, de la asociación de colonos o de la administración del condominio.
 
@@ -6157,23 +6157,23 @@ VI.- Equipo de limpia, aseo y mantenimiento de áreas comunes.
 
 Lo anterior, salvo lo dispuesto para los condominios de tipo especial.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 441.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Para los efectos del artículo anterior, también se consideran servicios urbanos indispensables, las áreas destinadas al estacionamiento vehicular, incluyendo para visitantes, de bici estacionamientos o de actividades comerciales, educativas, de recreo y de vigilancia, en la extensión necesaria, cuando una o varias de dichas áreas deban existir a consideración del Consejo Estatal o del Municipio en su caso, previa opinión de la SEPLADE.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 442.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2025*
 
 Los servicios urbanos indispensables serán prestados permanentemente por la administración del condominio o promotor, según lo establezca el Reglamento de la Administración del Condominio con las cuotas y aportaciones de los condóminos, por lo que no serán responsabilidad del Municipio; salvo los servicios que hubiera recibido el mismo, conforme a lo establecido en este Código.
 
 El reglamento de administración del condominio establecerá el grado de participación del promotor en la prestación de los servicios urbanos indispensables, además deberá contemplar las medidas que se adoptarán para que los condóminos cumplan con la obligación de cubrir las cuotas para la prestación de los servicios comunes y, en su caso la suspensión de su prestación por falta de pago de dichas cuotas.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 443.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2025*
 
 La SEPLADE y el Municipio respectivo exigirán que la prestación de los servicios en los condominios se haga de manera adecuada, oportuna y suficiente por parte de los promotores o la administración de los mismos según lo establezca el Reglamento de la Administración del Condominio. El dictamen de la autorización correspondiente, determinará las especificaciones y características de construcción de la infraestructura y equipamiento que se requiera en el condominio.
 
@@ -6187,9 +6187,9 @@ La sección de las calles interiores de los condominios podrá ser de diez metro
 
 Los fraccionadores o promotores deberán garantizar en los términos de este Código, la existencia de una fuente suficiente de abastecimiento de agua potable para dotar al fraccionamiento, condominio o desarrollo inmobiliario especial, a criterio del Municipio respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 446.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Una vez autorizado el fraccionamiento, condominio o desarrollo inmobiliario especial por el Consejo Estatal, la SEPLADE o el Municipio según sea el caso, las modificaciones posteriores a las factibilidades presentadas en el proyecto inicial que correspondan al abastecimiento de agua por el organismo operador, deberán someterse nuevamente a su autorización ante la autoridad correspondiente.
 
@@ -6203,9 +6203,9 @@ En todo caso, el Municipio autorizará la conexión de las redes de agua potable
 
 (DEROGADO, P.O. 11 DE NOVIEMBRE DE 2025)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 448.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los fraccionadores y promotores previamente deberán solicitar a la SEPLADE o al Municipio, según proceda, que les autorice la venta de lotes, predios, viviendas, departamentos o áreas.
 
@@ -6243,23 +6243,23 @@ Esa garantía se cancelará al momento en que el Municipio emita la constancia d
 
 Cuando alguna persona física o moral pretenda obtener la cesión de derechos y obligaciones de un fraccionamiento o condominio, podrá autorizarse el traslado de dominio del predio o predios respectivos, sin cumplirse los requisitos anteriores, con la condicionante de que el adquirente no realice la promoción y venta de los lotes o predios resultantes, hasta que obtenga la citada cesión de derechos y obligaciones y cumpla con lo dispuesto en párrafos anteriores.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 448 BIS.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 La autorización de venta en los condominios constituidos en edificaciones existentes, situados en zonas urbanas consolidadas y servicios básicos urbanos, se expedirá una vez que se cuente con la escritura pública constitutiva e inscrita en el Registro Público de la Propiedad del Estado, así como del Reglamento de Administración correspondiente inscrito en el Registro Público de la Propiedad del Estado.
 
 Si el Condominio es de tipo vertical, comercial o de servicios, también deberá contar con el seguro vigente contra incendios y la Constancia de habitabilidad expedida por el municipio.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 449.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Una vez que la SEPLADE o el Municipio, compruebe que el expediente está completo y se cuente con la correspondiente opinión favorable, tendrá un plazo de 10 días hábiles contados a partir de que recibió dicha opinión para expedir en su caso la correspondiente autorización de venta. En caso de no hacerlo dentro de ese plazo o resolver por escrito una negativa, el interesado entenderá que la autorización fue expedida favorablemente y por ende podrá realizar actos traslativos de dominio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 450.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 El Instituto Registral y Catastral y las oficinas municipales, no realizaran ningún movimiento traslativo de dominio, hasta en tanto no se hubiera expedido la autorización de venta y se les haya notificado por la SEPLADE o el Municipio, según proceda. Lo anterior con excepción de las relativas a las áreas de donación para los Municipios y vías públicas, que no requieren de una autorización de venta. En caso de incumplimiento de obligaciones por parte de los fraccionadores o promotores la SEPLADE o Municipio solicitarán al Instituto Registral y Catastral de la abstención de movimientos traslativos de dominio de sus predios.
 
@@ -6269,9 +6269,9 @@ En este caso, deberá existir convenio con el Municipio, en el que se especifica
 
 Para efectos del presente artículo y tratándose de fraccionamientos, el Municipio podrá prestar los servicios, quedando reservada dicha facultad para emprender las acciones legales que procedan en caso de incumplimiento por parte del fraccionador.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 451.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE o el Municipio podrá revocar previo al procedimiento administrativo, la autorización de venta en los siguientes casos:
 
@@ -6307,9 +6307,9 @@ El Municipio podrá recibir previamente a la municipalización de un fraccionami
 
 En lo que se refiere a los sistemas de agua potable, cuando así le sea exigido, el fraccionador está obligado a entregar éstos al Municipio, con el objeto de interconectarlos a la red municipal y optimizar el aprovechamiento de su fuente de abastecimiento, independientemente de que el fraccionamiento esté o no municipalizado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 455.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El Municipio recibirá la totalidad de un fraccionamiento o subdivisión o de alguna etapa de urbanización, servicio o equipamiento mediante el levantamiento de un acta administrativa total o parcial, en la que intervendrán la persona titular de la Presidencia Municipal, el titular de la Secretaría Municipal, el fraccionador, el perito responsable de las obras de urbanización, un representante de la SEPLADE, un representante de la unidad externa de supervisión y un representante de la asociación de colonos si la hubiere, a fin de que previo dictamen técnico-jurídico por el que se certifique que el fraccionador cumplió con todas las obligaciones, así como que se encuentran en buen funcionamiento y calidad las obras y servicios que se entreguen.
 
@@ -6409,15 +6409,15 @@ XI.- Tratándose de condominios verticales y comerciales o de servicios, la exis
 
 Al apéndice de la escritura, se agregarán foliados y autorizados, el plano general y parciales de zonificación, con especificación precisa de su separación del resto de áreas, si está ubicado dentro de un conjunto condominal, los planos tipo correspondientes a cada uno de los predios, departamentos, viviendas o áreas y a los elementos comunes; el reglamento de administración del condominio en donde se establezca el grado de participación del promotor en la prestación de servicios y cualquier otro de los documentos, constancias o descripciones a que se refiere este artículo, a fin de simplificar la escritura pública correspondiente. De la documentación anterior, se entregará a la administración del condominio copias certificadas por el notario público, para el debido desempeño de sus atribuciones.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 465.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2026*
 
 El número máximo de bienes de propiedad exclusiva que podrán constituirse bajo el régimen de propiedad en condominio horizontales será de 150.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 466.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 El conjunto condominal podrá desarrollarse en cotos, clúster o alas por sub-regímenes de máximo 150 unidades, las que deberán ser diferenciables entre ellas. En los condominios que lo integran deberá garantizarse los servicios, infraestructura y equipamiento de los elementos y construcciones comunes a cada uno de ellos.
 
@@ -6431,9 +6431,9 @@ Los conjuntos condominales no cuentan con bienes de propiedad exclusiva, toda ve
 
 En dichos conjuntos se constituirán bienes de propiedad común que pertenezcan proindiviso a todos los condóminos del condominio maestro o exclusivamente a los condóminos de uno o más subregímenes de propiedad en condominio, de conformidad con lo que se establezca en las escrituras constitutivas y en los reglamentos de administración respectivos.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 469.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las escrituras constitutivas del régimen de propiedad en condominio o de conjuntos condominales y los reglamentos de administración, deberán inscribirse en el Instituto Registral y Catastral.
 
@@ -6441,9 +6441,9 @@ Las modificaciones que se autoricen a los reglamentos de administración o en su
 
 Previa a la inscripción de las escrituras constitutivas del régimen de propiedad en condominio en el Instituto Registral y Catastral, y la autoridad competente en materia catastral en el Estado realizarán la apertura de las claves catastrales del condominio de que se trate y emitirá la constancia correspondiente a fin de que se proceda a su registro.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 470.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 En los contratos para adquisición de los derechos de propiedad sobre un predio, departamento, vivienda, o área, sujeto al régimen de propiedad en condominio, tiene la obligación el promotor de informar al propietario de los derechos y obligaciones de haber adquirido bajo ese régimen de propiedad; además se insertarán las declaraciones y cláusulas conducentes de la escritura constitutiva y se hará constar que el notario público entrega al condómino una copia del reglamento de administración del condominio, avalado por la SEPLADE o el Municipio según corresponda e inscrito en el Instituto Registral y Catastral.
 
@@ -6459,9 +6459,9 @@ Los condominios habitacionales desarrollados por las instituciones de vivienda d
 
 ##### Sección Tercera · Modificación y Extinción
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 472.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Podrán solicitar la autorización de la SEPLADE o el Municipio, según corresponda, respecto de la modificación del régimen de propiedad en condominio:
 
@@ -6481,9 +6481,9 @@ IV.- La asamblea de condóminos en los demás casos, requiriéndose la aprobaci�
 
 La fusión de predios condominales no requiere la modificación del régimen de propiedad en condominio, sino únicamente la autorización del Municipio. El predio fusionante acumulará el indiviso de los predios fusionados y tendrá su propietario los derechos y obligaciones que se deriven de los mismos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 474.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La extinción voluntaria parcial o total del régimen de propiedad en condominio, en caso de ser procedente, requiere del acuerdo por unanimidad en asamblea de condóminos del indiviso que representen los bienes de propiedad exclusiva del mismo, previo a la solicitud de autorización ante la SEPLADE o el Municipio.
 
@@ -6491,9 +6491,9 @@ Si la extinción es parcial y se refiere a predios que no han sido urbanizados y
 
 El acuerdo que emitan los condóminos deberá contemplar la forma en que se liquidará en su caso la administración del condominio, el cumplimiento de las obligaciones ante terceros y demás derivadas de la extinción del régimen.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 475.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La modificación o extinción parcial o total del régimen de propiedad en condominio contando con las formalidades de la constitución del régimen, y previa autorización de la SEPLADE o el Municipio, según proceda, se protocolizará en escritura pública mediante la declaración unilateral del promotor o de quien represente legalmente al condominio y que haya sido designado por la Asamblea de Condóminos.
 
@@ -6587,9 +6587,9 @@ Los notarios o fedatarios públicos, para efecto de realizar una escritura trasl
 
 ##### Sección Quinta · Administración y Asamblea General
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 490.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
 
 La escritura pública constitutiva y el reglamento de administración del condominio establecerán las características y condiciones para la organización y funcionamiento del condominio, el grado de participación del promotor en la prestación de servicios y, en su caso, del conjunto condominal.
 
@@ -6697,9 +6697,9 @@ Cualesquiera de los disidentes o ausentes podrán oponerse judicialmente a las r
 
 La oposición no suspende, mientras se dicta resolución judicial, la ejecución de los acuerdos impugnados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 498.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
 
 La administración de los inmuebles sujetos al régimen de propiedad en condominio estará a cargo de un administrador o comité de administración que establezca el Reglamento de Administración del Condominio o que esté designado en la Asamblea General de Condóminos. El primer Administrador podrá ser el Promotor o quien este designe.
 
@@ -6847,9 +6847,9 @@ X.- Opinar sobre la destrucción, ruina o reconstrucción del condominio, previa
 
 XI.- Las demás que le confieren este Código, el reglamento de administración del condominio, la escritura pública constitutiva, la propia asamblea general de condóminos y otras disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 509.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
 
 La elaboración del primer reglamento de administración del condominio será por el promotor, en este primer reglamento determinará su grado de participación para el buen funcionamiento de la administración del condominio, así como en la prestación de los servicios urbanos indispensables y todo lo referente a las medidas que le permitan preservar el entorno estético condominal.
 
@@ -6909,27 +6909,27 @@ Los comités de propietarios y vigilancia de cada uno de los condominios que int
 
 La administración por decisión de las asambleas respectivas, podrá ser una misma para el conjunto condominal y todos los subregímenes del mismo o en su caso una administración para cada subregímen.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 512.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 En aquellos condominios que cuenten con menos de 10 unidades de propiedad exclusiva o que no requieran de infraestructura, equipamiento urbano, servicios comunes o prestación de servicios básicos urbanos, podrán ser administrados directamente por los condóminos sin necesidad de asamblea general, administrador y comité de propietarios y de vigilancia. Sus decisiones deberán hacerse constar en actas firmadas por la mayoría de ellos.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 513.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 La SEPLADE y los Municipios en su ámbito de competencia proporcionarán a los condóminos y administradores de inmuebles sujetos al régimen de propiedad en condominio, orientación y capacitación a través de diversos cursos y talleres en materia de cultura condominal, en coordinación con los organismos de vivienda y otras dependencias e instituciones públicas y privadas.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 514.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 Toda persona que sea administrador, miembro del comité de administración o del comité de propietarios y de vigilancia de un condominio, deberá acreditar su asistencia a los cursos de capacitación y actualización impartidos por el Municipio y la SEPLADE una vez al año.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 515.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 Los Municipios y la SEPLADE promoverán una cultura condominal, con base en el espíritu y principios de este Código; coadyuvando y asesorando en la creación y funcionamiento de asociaciones civiles orientadas a la difusión y desarrollo de la cultura condominal, así como a iniciativas ciudadanas relacionadas con ésta.
 
@@ -6945,9 +6945,9 @@ Si el acuerdo de que se trate es por la reconstrucción del inmueble o inmuebles
 
 Si al término de tres meses contados a partir de la fecha del acuerdo respectivo, los minoritarios no hubieren optado por alguna de las opciones anteriores, la enajenación será forzosa, al precio del avalúo practicado por un perito valuador colegiado o por institución de crédito.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 517.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 En caso de ruina del bien de que se trate, una mayoría de los condóminos que representen el 51% de los derechos de propiedad podrá resolver, previo dictamen del Municipio respectivo, la reconstrucción o la demolición de los bienes comunes, o en su caso, la venta, según las prevenciones del artículo anterior.
 
@@ -6965,15 +6965,15 @@ Tratándose de la entrega de obras de edificación, el promotor deberá contar p
 
 La administración del condominio que reciba la administración, operación y mantenimiento de la infraestructura y equipamiento urbano y prestación de los servicios básicos, debe ser designada por la asamblea general de condóminos.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 520.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las obras de edificación, equipamiento, instalaciones y otras diversas que no formen parte de las obras de urbanización autorizadas por el Consejo Estatal o el Municipio, en el caso de que no estén concluidas, no será impedimento para la entrega de las obras de urbanización determinadas en el artículo anterior. Debiéndose apegar el promotor a lo establecido en las licencias de construcción otorgadas.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 521.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Para la formalización de la entrega recepción que se realice por parte del promotor a la administración del condominio, se deberá convocar a una asamblea general extraordinaria de condóminos, la cual constatará esa situación y cuya acta deberá protocolizarse ante notario público e inscribirse en el Instituto Registral y Catastral.
 
@@ -7111,9 +7111,9 @@ En los fraccionamientos o subdivisiones habitacionales promovidos por el IVSOP, 
 
 Los desarrolladores de vivienda podrán adquirir más de un lote en ese tipo de fraccionamientos o subdivisiones siempre y cuando la venta al usuario final sea realizada en forma directa por ellos, y no sea obras de urbanización progresiva, con el fin de construir casas económicas.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 539.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Los adquirentes de lotes deberán cerciorarse de que la compra de lote o lotes que les transmitan los fraccionadores o promotores, cuenten con las condiciones de urbanización autorizadas al fraccionamiento o subdivisión, el uso del suelo compatible, así como que la compraventa en la que participan, sea con base en el plano de lotificación autorizado por la SEPLADE y/o el Municipio, el cual deberá ser mostrado por el fraccionador o promotor.
 
@@ -7215,17 +7215,17 @@ Del total de la superficie que deba donar el promotor al Municipio, hasta un 30%
 
 Respecto del resto del área de donación, hasta un 70% de esa superficie se podrá sustituir por la dotación de equipamiento urbano e infraestructura, conforme a lo previsto en este Código.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 547.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Instituto Registral y Catastral y las oficinas municipales, no realizaran movimiento traslativo de dominio alguno, en tanto no exista la autorización de venta de predios, lotes o áreas. Lo anterior con excepción de las relativas a las áreas de donación para los Municipios y vías públicas, que no requerirán para su traslado de una autorización de venta.
 
 Una vez que exista la autorización de venta, se notificará a las autoridades ya señaladas por parte de la SEPLADE o el Municipio, según corresponda, a fin de que puedan realizarse las traslaciones de dominio conducentes.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 548.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El notario público que vaya a realizar la escrituración respectiva de un traslado de dominio, deberá insertar en la escritura correspondiente los datos de la autorización de la SEPLADE o el Municipio para que se realice la enajenación correspondiente.
 
@@ -7265,15 +7265,15 @@ El Municipio podrá convenir con el fraccionador o promotor, la prestación tota
 
 ##### Sección Primera · Relotificaciones
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 554.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las relotificaciones serán autorizadas por el Municipio en coordinación con la SEPLADE, siempre y cuando se respete el lote tipo del fraccionamiento autorizado, así como los usos o destinos del suelo y el tipo de fraccionamiento que le sean aplicables.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 555.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Cualquier solicitud de relotificación parcial o total que implique la modificación, creación o cancelación de vías públicas clasificadas como colectoras o de mayor jerarquía, o no cumpla con lo señalado en el artículo anterior, deberá considerarse como una modificación al fraccionamiento y por ende será competencia del Consejo Estatal, quien resolverá lo conducente.
 
@@ -7295,21 +7295,21 @@ En caso de que la relotificación incremente el número de lotes inicialmente au
 
 El solicitante de una relotificación efectuará a su costa las adecuaciones en la infraestructura, equipamiento y redes de servicios públicos necesarias para atender la demanda adicional que se genere, así como cubrir los derechos de conexión.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 559.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Recibida la solicitud de relotificación e integrado el expediente, el Municipio solicitará opinión a la SEPLADE, que en el plazo de 10 días hábiles deberá emitirla. En caso de no responder se entenderá que está de acuerdo con la misma.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 560.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Autorizada la relotificación, se procederá a firmar conjuntamente, por parte del Municipio y la SEPLADE un plano general actualizado de lotificación del fraccionamiento, que incluya la modificación parcial o total.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 561.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Municipio posterior a la autorización de la relotificación, deberá remitir al Instituto Registral y Catastral, copia certificada o bien, se enviará vía electrónica el formato vectorial, el plano general de lotificación y memorias descriptivas de los lotes modificados. El Municipio y la SEPLADE deberán cancelar los planos que existieran autorizados con anterioridad y que se hayan modificado por la relotificación autorizada.
 
@@ -7327,9 +7327,9 @@ III.- Las que se ubiquen dentro de predios rurales o rústicos que no sean de or
 
 IV.- Las que estén relacionadas con un presente o futuro asentamiento humano.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 563.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las fusiones y subdivisiones que se autoricen o realicen en contravención de lo dispuesto en este Código no podrán surtir efectos ni inscribirse en el Instituto Registral y Catastral.
 
@@ -7373,9 +7373,9 @@ VIII.- Cuando se trate de un asentamiento humano irregular establecido en un pre
 
 La SEPLADE para emitir la opinión a que se refiere la fracción I de este artículo, contará con un plazo de 10 días hábiles, a partir de que recibió el expediente debidamente integrado, si en ese plazo no dio respuesta al Municipio o no pidió una prórroga razonable, el Municipio procederá a resolver sobre esa solicitud conforme resulte procedente y bajo su responsabilidad correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 566.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La autorización de subdivisiones de predios urbanos o en zonas de crecimiento que tengan como finalidad generar macrolotes, contemplando vialidades públicas o de uso común, sin la ejecución de obras de urbanización en toda su superficie; sino en su caso y sin ser un requisito, únicamente obras de infraestructura primaria básica en alguna de sus vialidades, sin la dotación de equipamiento urbano y servicios públicos, serán autorizadas por los Municipios en coordinación con la SEPLADE, sin que los promotores tengan la obligación de otorgar áreas de donación al Municipio respectivo. Para ese fin el Municipio solicitará la opinión a la SEPLADE, quien la deberá emitir por escrito dentro del plazo de 10 días hábiles, una vez que estuviera integrado el expediente respectivo; y en caso de no emitirla dentro de ese plazo o no haber pedido una prórroga razonable, se entenderá que no existe inconveniente para que la solicitud la resuelva el Municipio, conforme resulte procedente.
 
@@ -7511,15 +7511,15 @@ V.- Para el efecto de que se municipalicen las subdivisiones, su promotor deber�
 
 A toda situación no prevista en este artículo, le será aplicable la normatividad señalada para los fraccionamientos.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 575.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Los Municipios, de conformidad con los lineamientos que emita la SEPLADE, podrán autorizar subdivisiones de predios urbanos y suburbanos mayores de 10,000.00 metros cuadrados, cuando éstas se deriven de afectaciones o restricciones para la ejecución de obras públicas, o debido a las características que requiera la urbanización del centro de población que corresponda y que estén apegados a lo establecido en los programas aplicables. En este caso el Municipio solicitará a la SEPLADE la apertura de cuentas catastrales y la inscripción de los actos jurídicos en el Instituto Registral y Catastral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 576.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 Toda persona que pretenda fusionar o subdividir áreas o predios, deberá presentar solicitud por escrito ante el Municipio, adjuntando y cumpliendo con los siguientes requisitos:
 
@@ -7557,9 +7557,9 @@ XI.- Las demás que establezca la reglamentación municipal respectiva, atendien
 
 XII.- (DEROGADA, P.O. 11 DE NOVIEMBRE DE 2025)
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 576 BIS.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2025*
 
 En los casos de predios rústicos o urbanos de cualquier superficie en los que en el levantamiento topográfico catastral presenten traslapes y/o invasiones, no se podrá llevar a cabo fusiones en tanto no sea aclarada su situación jurídica por autoridad jurisdiccional competente; mientras que, cuando se trate de predios a subdividir; será necesario para su trámite que se manifieste y señale el traslape en el mismo plano y dentro del cuadro de información de la subdivisión en la correspondiente autorización municipal, en conjunto con la opinión de la SEPLADE o su equivalente.
 
@@ -7599,15 +7599,15 @@ Será nulo de pleno derecho cualquier acto, contrato o convenio contrario a esta
 
 El Municipio o la autoridad competente, sólo autorizará la construcción en áreas, lotes y predios provenientes, cuando estos provengan de relotificaciones, fusiones o subdivisiones, una vez que estas hayan sido autorizadas.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 582.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Los Municipios se coordinarán con la SEPLADE y la autoridad competente en materia catastral, a efecto de clasificar los fraccionamientos, condominios, áreas, barrios y colonias existentes en el territorio del Estado, para determinar el tipo y la procedencia de las subdivisiones y fusiones que se les soliciten, tomando en cuenta la zonificación prevista en los programas aplicables y lo dispuesto en este Código.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 583.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Toda fusión o subdivisión de predios deberá protocolizarse en la totalidad de sus fracciones mediante escritura pública, en un plazo no mayor a 1 año a partir de su autorización, debiéndose notificar dicha protocolización al Municipio respectivo y al Instituto Registral y Catastral mediante los formatos oficiales e inscribirse en dicho Instituto; en caso contrario quedará sin efectos dicha autorización y serán nulas de pleno derecho toda operación inmobiliaria que se derive de la misma.
 
@@ -7617,29 +7617,29 @@ Transcurrido el plazo señalado en el párrafo anterior, la autorización de fus
 
 En caso de que el Municipio o la SEPLADE tengan conocimiento de que existe una discontinuidad o falla geológica en las áreas, lotes o predios que se pretendan fusionar o subdividir, deberá referirlo en la autorización respectiva.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 584.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 No se autorizará una nueva subdivisión o fusión de áreas, lotes o predios, sin que previamente se hubiere protocolizado en escritura pública la totalidad de las fracciones previamente autorizadas y que involucren el o los predios originales objeto de la nueva solicitud y se haya inscrito ante el Instituto Registral y Catastral.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 585.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE podrá solicitar al Municipio la corrección de una autorización de fusión y subdivisión, cuando detecte que presenta errores en las medidas de las superficies y colindancias.
 
 El Municipio se coordinará con el promotor de esa autorización para que se hagan las rectificaciones respectivas, se protocolicen en escritura pública y se inscriban ante el Instituto Registral y Catastral.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 586.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las resoluciones judiciales que determinen la subdivisión o fusión de áreas, lotes y predios para efecto de que procedan, deberán obtenerse las autorizaciones municipales correspondientes y formalizarse en escritura pública, tramitarse ante el Instituto Registral y Catastral e inscribirse en dicho Instituto, cumpliendo con lo dispuesto en este Código.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 587.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 No se podrá inscribir ningún acto, contrato, convenio o afectación en él, cuando se contravenga lo dispuesto en este apartado o no se cuente con la (sic) Instituto Registral y Catastral opinión favorable de la SEPLADE, en los casos que se requiere de la misma, conforme a lo dispuesto en este Código.
 
@@ -7693,9 +7693,9 @@ Comprende la reparación y remodelación de pisos, muros y estructura en general
 
 La vivienda rural es aquella cuyas características deben ser congruentes con las condiciones económicas y sociales, de la región o comunidad rural a la que corresponda, deberán ser reconocidas y atendidas sus características culturales respetando sus formas de asentamiento territorial y favoreciendo los sistemas constructivos con el entorno bioclimático, tanto las que prevalecen globalmente como las que se presenten de manera específica en cada microrregión.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 594.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El IVSOP en coordinación con la SEPLADE y los Municipios respectivos deberán apoyar la construcción de vivienda para la población rural en el Estado, mediante el desarrollo de lineamientos jurídicos, programáticos, financieros, administrativos y de fomento habitacional.
 
@@ -7777,17 +7777,17 @@ II. Los programas municipales de vivienda; y
 
 III. Los programas operativos anuales, que elaboren conjuntamente el IVSOP y las demás dependencias y entidades paraestatales de la Administración Pública Estatal relacionadas con la vivienda, a fin de regular la ejecución de las acciones habitacionales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 607.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 El Programa Estatal de Vivienda, como programa sectorial derivado del Plan de Desarrollo del Estado, será elaborado por la SEPLADE en coordinación con el IVSOP y el Consejo Estatal.
 
 El Programa Estatal de Vivienda tendrá una visión de mediano y largo plazo, que permita la continuidad de las políticas y programas en la materia, más allá de los periodos de los gobiernos Estatal y Municipal. Se tomarán en consideración para la elaboración de la política y los programas de vivienda, las propuestas que formulen los sectores privado y social, a través de las comisiones.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 608.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE y el IVSOP conjuntamente someterán a la consideración del Titular del Ejecutivo Estatal el Programa Estatal de Vivienda, y una vez que este lo apruebe, deberá publicarse en el Periódico Oficial del Estado y una versión abreviada en un diario de mayor circulación en el Estado.
 
@@ -7871,9 +7871,9 @@ Los programas estatal y municipal de vivienda, una vez aprobados y publicados, s
 
 El Programa Estatal de Vivienda, estará sujeto a un proceso permanente de control, evaluación y seguimiento por parte del IVSOP.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 614.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los programas operativos anuales de vivienda, que elaboren conjuntamente el IVSOP en coordinación con la SEPLADE y las demás dependencias y entidades de la administración pública estatal y municipal relacionadas con la vivienda, a fin de regular la ejecución de las acciones habitacionales, deberán contener:
 
@@ -8167,17 +8167,17 @@ El IVSOP tendrá un padrón único de beneficiarios, que se conformará con base
 
 En los conjuntos habitacionales, ya sean fraccionamientos, condominios o desarrollos inmobiliarios especiales, construidos o financiados por dependencias y entidades federales, estatales o municipales, ninguna persona por sí o por interposición de terceros, podrá adquirir la propiedad o posesión de un lote, predio, departamento o vivienda, siendo propietario de algún inmueble ubicado en el centro de población donde se encuentre dicho conjunto habitacional, ni tampoco persona alguna, podrá adquirir más de un lote o vivienda en los mismos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 635.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Tratándose de fraccionamientos y condominios señalados en el artículo anterior, en los contratos que se celebren con motivo de la enajenación de sus lotes, predios, departamentos o viviendas, deberá estipularse que el beneficiario ocupará ininterrumpidamente por 5 años el lote, predio, departamento o vivienda asignada, contados a partir de la celebración del contrato respectivo, por lo que durante dicho plazo, no podrá enajenar, arrendar o transmitir sus derechos, salvo autorización expresa en contrario, otorgada por la autoridad competente, quien indicará a la persona que reúna los mismos requisitos y condiciones establecidas para la enajenación de lotes, predios, departamentos o viviendas de ese tipo.
 
 En caso de enajenación o cesión de derechos de un lote o vivienda tratándose de aquellos financiados por organismos estatales o municipales o cualquier fraccionamiento o desarrollo en que se hubiere otorgado algún tipo de subsidio por parte de la autoridad federal estatal o municipal; el enajenante o cedente deberá notificar en primer término al organismo que financió o construyó el desarrollo respectivo, y en segundo lugar al IVSOP por medio de notario público o judicialmente, con expresión del precio ofrecido el cual no podrá ser mayor al precio del inmueble pactado en el contrato de compraventa inicial más la debida actualización acorde a los incrementos presentados en la UMA, en caso de que el precio se hubiere pactado en salarios mínimos o en su defecto acorde al índice inflacionario correspondiente y demás condiciones de la operación, a efecto de que, dentro de los 10 días naturales siguientes, manifieste si hace uso del derecho de preferencia al tanto.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 636.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 En los conjuntos habitacionales a que se refieren los artículos anteriores, serán nulas y no producirán efecto jurídico alguno, las transmisiones de lotes, predios, departamentos o viviendas que se celebren contraviniendo las disposiciones de este Código.
 
@@ -8267,17 +8267,17 @@ IX. Impulsar y desarrollar modelos educativos para formar especialistas en vivie
 
 X. Las demás acciones que acuerden las partes para el cumplimiento de este Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 647.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Para el cumplimiento de los fines citados en el artículo anterior, el Titular del Ejecutivo Estatal y los Municipios, aportarán en la medida de sus posibilidades de acuerdo a sus atribuciones, los instrumentos jurídicos respectivos, reservas territoriales, recursos técnicos, financieros y humanos, para llevar a cabo acciones de vivienda.
 
 El IVSOP promoverá las acciones para atraer la inversión de las dependencias y organismos nacionales de vivienda, así como de las instituciones de crédito, organismos que apoyen acciones de vivienda, de la iniciativa privada y del sector social para apoyar el proceso habitacional en el Estado.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 648.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La participación de los promotores privados en los programas de vivienda que realice o promueva el Estado, estará sujeta a la coordinación, supervisión y certificación del IVSOP y en su caso la SEPLADE, la cual dictará las normas para la ejecución de obras e inversiones, incluyendo las de urbanización y contratación correspondientes, así como los requisitos y trámites, y el registro de los promotores, en observancia de las disposiciones vigentes.
 
@@ -8305,9 +8305,9 @@ VII. Prioridad en la asignación de los recursos públicos disponibles.
 
 El Consejo Estatal promoverá programas, acciones y estímulos que induzcan la colaboración y coordinación con el gobierno federal y los Municipios, así como la participación de propietarios, promotores, desarrolladores y usuarios para generar o reutilizar suelo con oportunidad, calidad y servicios, preferentemente para beneficio de la población en situación de pobreza, riesgo o vulnerabilidad y de los productores sociales de vivienda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 651.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE en coordinación con el IVSOP, de acuerdo con lo previsto en este Código, realizará estudios que determinen los requerimientos de tierra urbana para vivienda, a efecto de desarrollar y operar el Programa Estatal de Suelo y Reservas Territoriales.
 
@@ -8361,9 +8361,9 @@ VI. La observancia de los criterios para evitar la contaminación del suelo y de
 
 El Consejo Estatal fomentará la participación de los sectores público, social y privado en esquemas de financiamiento dirigidos al desarrollo y aplicación de ecotecnologías y de nuevas tecnologías en vivienda y saneamiento, principalmente de bajo costo y alta productividad, que cumplan con parámetros de certificación y con los principios de una vivienda digna y decorosa. Asimismo, promoverá que las tecnologías sean acordes con los requerimientos sociales, regionales y a las características propias de la población, estableciendo mecanismos de investigación y experimentación tecnológicas.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 657.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 El Consejo Estatal promoverá que las autoridades municipales expidan y apliquen sus reglamentos de construcción y demás disposiciones que contengan los requisitos técnicos que garanticen la calidad, seguridad estructural, habitabilidad y sustentabilidad de toda vivienda, y que definan los responsables y las responsabilidades de los diferentes agentes que intervienen en cada etapa del proceso de producción de vivienda.
 
@@ -8397,9 +8397,9 @@ III. Evaluación de los productos habitacionales en términos de su ubicación e
 
 IV. Evaluación de los precios de suelo como medida de control para evitar su especulación y sus efectos en los programas habitacionales.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 662.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El IVSOP en coordinación con la SEPLADE diseñará y promoverá mecanismos e instrumentos de difusión de la información que generen las instituciones públicas y privadas en materia de programas de vivienda, acciones y financiamiento para la vivienda, con el fin de que la población conozca las opciones que existen en materia habitacional.
 
@@ -8453,9 +8453,9 @@ Es obligación del Gobierno del Estado y los Municipios asegurarse, previamente 
 
 Todas las acciones que impliquen la expansión del área urbana, para el fraccionamiento de predios o conjuntos habitacionales, para la subdivisión o parcelación de la tierra, para el cambio de usos del suelo o en autorizaciones de impacto ambiental, el Gobierno del Estado y los Municipios deberán asegurarse que no se ocupen áreas de alto riesgo, sin que se tomen las medidas de prevención correspondientes.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 670.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La SEPLADE promoverá la emisión de las normas, lineamientos y manuales para fortalecer los procesos de resiliencia urbana y para las zonas metropolitanas. Asimismo, promoverá en los Municipios, la elaboración de guías de resiliencia urbana y metropolitana que permitan la identificación de riesgos y recursos para la recuperación de contingencias catastróficas.
 
@@ -8489,9 +8489,9 @@ IX. Anexos.
 
 El ámbito espacial de validez de los atlas de riesgo preferentemente será congruente con las regiones establecidas por el Programa Estatal de Ordenamiento Ecológico y Territorial, así como el Programa Estatal de Desarrollo Urbano y Ordenamiento del Territorial, de no ser así se deberán mencionar las causas que motivaron esta situación.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 673.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Los atlas de riesgo se elaborarán y consultarán conforme al procedimiento seguido para los programas de desarrollo urbano, según corresponda al espacio territorial que correspondan y se aprobarán mediante acuerdo conjunto del Estado y los Municipios, se publicarán en el Periódico Oficial del Estado y en las Gacetas Municipales, y se inscribirán en el Instituto Registral y Catastral, adicionalmente estarán a la disposición del público en las instalaciones de la dependencia estatal y de los Municipios y serán accesibles a través de medios electrónicos.
 
@@ -8601,9 +8601,9 @@ IV. Los Consejos Municipales; y
 
 V. Los demás organismos consultivos contemplados en la legislación aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 681.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Para efecto de integrar los organismos referidos en el artículo anterior, el Gobierno del Estado y los Municipios llevarán a cabo lo siguiente:
 
@@ -8719,9 +8719,9 @@ Podrán realizarse obras y servicios por medio del sistema de cooperación en as
 
 En complemento a las disposiciones de este Código, en cuanto a los sistemas de financiamiento del desarrollo urbano, se aplicarán el Código Fiscal del Estado de Aguascalientes, las leyes estatales de hacienda y de ingresos y las leyes municipales de hacienda y de ingresos correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 695.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Las obras y servicios públicos objeto del sistema de cooperación y que por tanto podrán financiarse a través de éste, son:
 
@@ -8755,15 +8755,15 @@ XII. Cualquier otro tipo de obra o servicios relacionados con la misma, tendente
 
 Las obras anteriores, así como los servicios serán realizados con los tipos de materiales apropiados según la zona de que se trate, y de acuerdo con los estudios que al efecto hagan las autoridades correspondientes.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 696.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El financiamiento para las acciones a las que se refiere el artículo anterior, podrá incluir la adquisición de los bienes inmuebles necesarios para los fines previstos.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 697.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 La ejecución de obras relativas a las que se refiere el artículo 695 de este Código, podrán realizarse por el sistema de cooperación cuando el Municipio respectivo o el Gobierno del Estado así lo determinen.
 
@@ -8797,15 +8797,15 @@ I. Las personas propietarias de inmuebles ubicados en la calle donde se ejecuten
 
 II. Las personas poseedoras de los inmuebles cuya ubicación sea alguna de las descritas en la fracción anterior pero no existan propietarios o no sean conocidos, o cuando su posesión se derive de contratos de promesa de venta, de venta con reserva dominio o de cualquier otro acto similar.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 700.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Las obras y servicios a que se refiere el artículo 695 de este Código, podrán ser realizados con apoyo en el sistema de cooperación, a través de los programas federales, estatales o municipales, bajo el esquema de coordinación que en su caso se establezca.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 701.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Podrán promover las obras y servicios de utilidad pública e interés social, a que se refiere el artículo 698 mediante el sistema de cooperación, tanto los propietarios o poseedores de inmuebles de la zona beneficiada, cuando representen un 70 % como mínimo, como el Municipio respectivo o el Gobierno del Estado o la Federación, a fin de que puedan realizarse oportunamente.
 
@@ -8813,31 +8813,31 @@ Podrán promover las obras y servicios de utilidad pública e interés social, a
 
 Los consejos municipales funcionarán como mecanismos de representación y coordinación de la iniciativa privada y social, para colaborar con las autoridades municipales o estatales, en todo lo relativo a obras y servicios de carácter estatal, municipal o intermunicipal, bajo el sistema de cooperación.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 703.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Los colonos, atendiendo a lo previsto en el artículo 701 del presente Código, podrán presentar propuestas ante el Consejo Estatal o ante los Consejos Municipales, para la realización de obras y servicios por cooperación a fin de que se promuevan ante el Gobierno del Estado o el Municipio que corresponda.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 704.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El Consejo Estatal y los Consejos Municipales coadyuvarán con el Gobierno del Estado y el Municipio en la elaboración de los proyectos de costo, así como la repercusión de la cooperación entre los propietarios o poseedores beneficiados.
 
 Cuando la ley de ingresos estatal o municipal, según corresponda, ya establezca tarifas para el pago de derechos por la obra o servicio público a financiarse a través del sistema de cooperación, se cobrarán dichas tarifas y en esos casos no será aplicable lo previsto en las secciones tercera, cuarta y quinta del presente Capítulo.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 705.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El Consejo Estatal o los Consejos Municipales, según corresponda, coadyuvarán en la elaboración de los estudios de las obras en las que intervengan con el Municipio o con el Estado.
 
 ##### Sección Tercera · Dictamen y el Procedimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 706.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Una vez realizados los estudios técnicos correspondientes sobre los diversos aspectos de la obra, servicio, costo y repercusión, precios unitarios, bases para calcular la cuota que a cada cooperador corresponde y, en general, todos los aspectos relacionados a la obra o servicio como proyectos de contrato de obras, financiamiento y sus bases, el Municipio correspondiente escuchando la opinión de los Consejos Municipales, emitirá su dictamen. En el caso de que sea Gobierno del Estado, el titular de la realización de la obra u obras deberá tomar en cuenta la opinión de los consejos municipales por conducto de la SEPLADE, para emitir su dictamen respectivo.
 
@@ -8853,23 +8853,23 @@ Cumplidos los requisitos, las obras o servicios públicos serán considerados de
 
 Una vez realizada la fase de procedimiento de estudios y proyección técnica, previo al dictamen definitivo y a la ejecución de las obras mencionadas en este Código, el Municipio o el Gobierno del Estado citará a los propietarios y poseedores de la zona correspondiente a una reunión para informar sobre los diversos aspectos de la obra o servicio, así como de los contratos que se hubieren proyectado.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 708.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 En esa reunión se escuchará a los propietarios o poseedores que se beneficien, quienes podrán opinar respecto de todos los puntos de la obra o servicio, repercusión de su costo, precios unitarios, bases de cálculo de la cuota de cooperación que corresponda, así como todo aquello que a su derecho convenga.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 709.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Para la realización de la reunión, se citará a los propietarios o poseedores que se beneficien de la obra o servicio en su domicilio, con 2 días hábiles de anticipación por lo menos, así como mediante un edicto publicado en el Periódico Oficial del Estado y en uno de los diarios de circulación estatal. El citatorio señalará la hora, día y lugar de la reunión, así como el asunto a tratar.
 
 La reunión será presidida por la persona que al efecto acredite ser representante del Municipio o del Gobierno del Estado, y se celebrará con los propietarios o poseedores que asistan.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 710.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Para tener derecho a concurrir a las reuniones de propietarios o poseedores beneficiados y participar en ellas con voz y voto, se necesitará, además de exhibir identificación oficial:
 
@@ -8885,9 +8885,9 @@ De toda reunión se levantará un acta en la que se asienten los nombres complet
 
 Se deberá entregar copia certificada a quien funja como representante de los beneficiarios para los efectos legales a que haya lugar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 712.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Cada propietario o poseedor beneficiado representará un voto, aun cuando fuere propietario o poseedor de varios inmuebles dentro de la zona. El poseedor legítimo cuando no se encuentre en alguno de los supuestos previstos en el artículo 699 fracción II de este Código, podrá asistir a las reuniones con voz, pero sin voto.
 
@@ -8919,9 +8919,9 @@ Los contratos para la ejecución de obras y servicios incluirán estipulaciones 
 
 Las especificaciones de calidad de materiales incluidos en los contratos respectivos, serán acordes con las normas de calidad que deberá señalar el Gobierno del Estado a través de la SOP, o el Municipio.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 716.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El contrato de obras por cooperación será nulo de pleno derecho, en los casos de contubernio o asociación con los contratistas de obras. El texto de este artículo deberá insertarse en los contratos que el Municipio, el Gobierno del Estado o el tercero designado por los anteriores celebren para la ejecución de obras.
 
@@ -8941,23 +8941,23 @@ Las obras o servicios por cooperación podrán ser ejecutados por el Municipio o
 
 ##### Sección Séptima · Pago y el Sistema de Recaudación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 719.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El costo de las obras se aplicará equitativamente entre los propietarios o poseedores beneficiados conforme al artículo 699 del presente Código, y entre las autoridades cuando éstas participen con financiamiento, conforme a lo establecido en el estudio técnico correspondiente, aprobado en definitiva por el Gobierno del Estado o por el Municipio.
 
 La aportación definida para cada beneficiario será obligatoria para la totalidad de estos, si el 60 % más uno, manifiestan su conformidad con la obra y con el monto de la cooperación.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 720.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El Estado, los Municipios y, en su caso, la Federación, podrán aportar conjunta o separadamente recursos para la ejecución de las obras o servicios por cooperación, de acuerdo con los convenios que celebren.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 721.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Los beneficiarios otorgarán sus aportaciones conforme a la calendarización aprobada con el proyecto de obra respectivo.
 
@@ -8965,9 +8965,9 @@ Cuando la ley de ingresos estatal o municipal, según corresponda, ya establezca
 
 Los Municipios o el Estado podrán aceptar la aportación de los beneficiarios mediante materiales de construcción o mano de obra.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 722.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 Cada propietario o poseedor beneficiados conforme al artículo 699 del presente Código, cubrirá por cooperación:
 
@@ -8987,9 +8987,9 @@ VI. El costo de obras o servicios de infraestructura y equipamiento urbano que s
 
 Cuando la ley de ingresos estatal o municipal, según corresponda, ya establezca tarifas para el pago de derechos por la obra o servicio público de que se trate, cada propietario o poseedor, según corresponda, deberá realizar el pago a razón de dichas tarifas.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 723.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las cuotas que corresponda cubrir a los particulares beneficiados con las obras por cooperación, tendrán el carácter de créditos fiscales objetivos como gravámenes reales sobre los inmuebles respectivos, inscribiéndose en el Instituto Registral y Catastral, sin costo alguno y se harán efectivos al vencerse los términos fijados en cada caso.
 
@@ -8997,9 +8997,9 @@ Las cuotas que corresponda cubrir a los particulares beneficiados con las obras 
 
 Cuando los cooperadores no hagan la exhibición oportuna de sus aportaciones, se dará cuenta a las autoridades hacendarias estatales o municipales, solicitando su intervención para que se hagan efectivos los pagos, respecto a los adeudos fiscales.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 725.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El importe de la cooperación a cargo de cada propietario o poseedor, se cubrirá conforme a la calendarización aprobada. El plazo máximo para cubrir las aportaciones no podrá ser mayor a 5 años. En el caso de los programas federales, los pagos se harán en el año fiscal en que se ejecute la obra salvo convenio expreso que celebren los propietarios o poseedores beneficiados con el Municipio.
 
@@ -9157,9 +9157,9 @@ I. Las características, magnitud e importancia de la obra; y
 
 II. La estimación de los beneficios que se derivan de la obra, y de los que se traduzcan en forma de aumento de valor de los predios de la zona o zonas que abarque, considerando las condiciones previas y posteriores a la ejecución de la obra, así como el alcance o extensión de los beneficios o aumentos de valor para los predios colindantes o próximos a dicha obra.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 746.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Las contribuciones de mejoras bajo el sistema de plusvalía, tendrán carácter objetivo y afectarán a todos los inmuebles comprendidos dentro de la zona general de beneficio por una obra, la cual será determinada por el Consejo Estatal, como resultado de los proyectos y estudios técnicos siguientes, los cuales serán elaborados por la SOP en coordinación con la SEPLADE y el Instituto Registral y Catastral, cuando se trate de obras con aportación estatal y municipal, y por el Municipio cuando el recurso sea únicamente municipal:
 
@@ -9325,9 +9325,9 @@ No se aplicarán los deméritos del presente artículo, cuando se trate de obras
 
 ##### Sección Quinta · Bases para el Pago y Recaudación de la Contribución de Mejora bajo el Sistema de Plusvalía
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 756.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La operación de cálculo para la individualización de la contribución, le corresponderá hacerla a la SOP en coordinación con la SEPLADE y el Instituto Registral y Catastral junto con las autoridades fiscales estatales y municipales competentes.
 
@@ -9677,9 +9677,9 @@ VI. Si existe algún motivo fundado de interés público; o
 
 VII. Cuando a juicio de la autoridad no sea pertinente el otorgamiento de la misma.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE JULIO DE 2025*
-
 ###### ARTÍCULO 792.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE JULIO DE 2025*
 
 Las concesiones sobre carreteras, puentes y otros inmuebles, y obras de infraestructura, salvo excepciones previstas en otras leyes, podrán otorgarse por un plazo de hasta 30 años, el cual podrá ser prorrogado una o varias veces sin exceder otros 30 años adicionales, a juicio de la autoridad concedente, atendiendo tanto para su otorgamiento, prórrogas y/o ampliación del objeto del título de concesión, a lo siguiente:
 
@@ -10051,9 +10051,9 @@ IV. El plazo de caducidad para la aplicación de las sanciones será de 5 años 
 
 #### CAPÍTULO II · SANCIONES EN MATERIA DE FRACCIONAMIENTOS, SUBDIVISIONES, CONDOMINIOS Y DESARROLLOS INMOBILIARIOS ESPECIALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 823.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 La imposición de multas por parte de la SEPLADE o el Municipio, según corresponda, por incumplimiento de las disposiciones de este Código, se ajustarán a lo siguiente:
 
@@ -10187,9 +10187,9 @@ Las resoluciones dictadas con motivo de la aplicación de este Código podrán s
 
 #### CAPÍTULO IV · Denuncia Pública
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 833.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 La persona física o moral que tenga conocimiento de que se hubieran autorizado, o se estén llevando a cabo o se pretendan realizar acciones, inversiones, proyectos, construcciones, cambios de usos y destinos del suelo, edificaciones, instalaciones o cualesquiera otros actos o acciones urbanas en contravención a las disposiciones de este Código, a las demás disposiciones jurídicas aplicables y a los programas aplicables, así como en contra de las determinaciones de las autoridades competentes, tendrá derecho a denunciarlo ante la SEPLADE o el Municipio correspondiente, para exigir que se lleven a cabo las suspensiones, demoliciones, modificaciones o cancelaciones de obra o proyecto que sean necesarias para cumplir y ajustarse a los citados ordenamientos.
 
@@ -10211,9 +10211,9 @@ IV. Los datos que permitan identificar al presunto infractor; y
 
 V. Las pruebas que, en su caso, ofrezca el denunciante.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 836.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 La autoridad estatal o municipal que reciba una denuncia pública, deberá turnarla de inmediato a la SEPLADE y a la dependencia municipal competente para la indagatoria de los hechos denunciados, sin perjuicio de que la autoridad receptora tome o gestione las medidas preventivas o correctivas que juzgue convenientes.
 
@@ -10225,9 +10225,9 @@ La resolución que corresponda por parte de la autoridad competente a la denunci
 
 Es obligación de la autoridad competente estatal o municipal hacer del conocimiento del denunciante sobre el trámite, resultado de la verificación de los hechos, medidas de seguridad impuestas, sanciones aplicadas y resolución de la denuncia popular planteada.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
-
 ###### ARTÍCULO 839.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 Cuando los hechos que motiven una denuncia pública hubiesen causado daños o perjuicios, los interesados o afectados deberán solicitar a la SEPLADE y a los Municipios en su ámbito de competencia o a la autoridad competente que dicte la resolución correspondiente, un dictamen técnico-jurídico, para efecto de que éstas lo canalicen a la autoridad competente con la finalidad de que se obtenga la reparación de los mismos, sin perjuicio de las sanciones responsabilidades civiles, penales o administrativas en que hubiere incurrido la persona física o moral, pública o privada, que haya ejecutado los actos o las acciones denunciadas.
 

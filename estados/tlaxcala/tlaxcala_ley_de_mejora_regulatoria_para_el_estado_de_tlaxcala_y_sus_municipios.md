@@ -1126,9 +1126,9 @@ Los Programas de Mejora Regulatoria son una herramienta que tiene por objeto mej
 
 La Autoridad Estatal de Mejora Regulatoria emitirá, considerando los lineamientos generales contenidos en la Estrategia Nacional, los lineamientos para establecer los calendarios, mecanismos, formularios e indicadores para la implementación de los Programas de Mejora Regulatoria.
 
-*REFORMADO, P.O. 03 DE OCUBRE DE 2023*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 03 DE OCUBRE DE 2023*
 
 La Autoridad Estatal de Mejora Regulatoria, en el ámbito de sus respectivas competencias, podrá emitir opinión a los Sujetos Obligados con propuestas específicas para mejorar sus Regulaciones y simplificar sus Trámites y Servicios, así como para su migración a esquemas digitales, de conformidad con la política estatal de gobernanza digital. Los Sujetos Obligados deberán valorar dichas propuestas para incorporarlas a sus Programas de Mejora Regulatoria o, en su defecto, manifestar por escrito las razones por las que no considera factible su incorporación en un plazo no mayor a diez días. La opinión de la Autoridad de Mejora Regulatoria y la contestación del Sujeto Obligado serán publicadas en el portal de la Autoridad Estatal de Mejora Regulatoria.
 
@@ -1136,9 +1136,9 @@ La Autoridad Estatal de Mejora Regulatoria, en el ámbito de sus respectivas com
 
 La Autoridad Estatal de Mejora Regulatoria difundirá los Programas de Mejora Regulatoria para su consulta pública durante al menos treinta días, a fin de recabar comentarios y propuestas de los interesados. Los Sujetos Obligados deberán valorar dichos comentarios y propuestas para incorporarlas a sus Programas de Mejora Regulatoria o, en su defecto, manifestar las razones por las que no se considera factible su incorporación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCUBRE DE 2023*
-
 ###### Artículo 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCUBRE DE 2023*
 
 Para el caso de Trámites y Servicios los Programas de Mejora Regulatoria inscritos serán vinculantes para los Sujetos Obligados y no podrán darse de baja, salvo que las modificaciones al programa original reduzcan al menos los costos de cumplimiento de los Trámites y Servicios comprometidos originalmente o los mismos sean migrados a su modalidad digital.
 

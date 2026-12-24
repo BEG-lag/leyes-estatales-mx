@@ -525,9 +525,9 @@ Las personas sentenciadas tendrán derecho a una defensa adecuada por abogado du
 
 No recae sobre la defensa el deber de vigilar la ejecución de la sanción, tan sólo deberá asesorar y representar a la persona sentenciada cuando ésta lo requiera, e intervenir en los procedimientos que sean necesarios para la protección de sus derechos.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2016*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2016*
 
 Toda intervención médica, psicológica o psiquiátrica que se aplique a las personas internas, tendrá como única finalidad la protección de su salud, y para ello se requerirá del consentimiento informado de la persona interna o de sus familiares, y a falta de éstos, el Ministerio Público, excepción hecha en los casos en que por requerimiento de la autoridad judicial, se examine la calidad de inimputable de la persona interna por discapacidad mental u otra circunstancia relevante para el proceso penal.
 
@@ -1139,15 +1139,15 @@ El traslado de personas internas de un-Centro a otro, deberá ser comunicado de 
 
 La Subsecretaría reglamentará el procedimiento para realizar los traslados de las personas con sentencia ejecutoriada, de un Centro a otro, debiendo en todo momento, tomar las medidas necesarias para el traslado y custodia.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Fiscalía General del Estado, de conformidad con la disponibilidad de personal, auxiliará al personal de la Secretaría a realizar los traslados de personas internas procesadas de un Centro a otro, dentro de esta entidad federativa o de ésta a otra o viceversa, de conformidad con los convenios de colaboración que existan y de acuerdo a la normatividad aplicable.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Subsecretaría ejecutará los traslados, custodia, vigilancia y reingreso de aquellas personas internas que son requeridas por la autoridad judicial para el desahogo de diligencias, pudiendo contar con el apoyo de la Fiscalía General del Estado, de conformidad con la disponibilidad de personal.
 

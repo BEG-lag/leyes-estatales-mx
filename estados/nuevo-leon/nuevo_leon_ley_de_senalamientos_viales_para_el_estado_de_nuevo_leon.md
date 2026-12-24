@@ -20,9 +20,9 @@ audit_date: '2026-12-19'
 
 Normas Aplicables a la Publicidad en las Vías Públicas
 
-*REFORMADO, P.O. 09 DE OCTUBRE DE 2025*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 09 DE OCTUBRE DE 2025*
 
 La presente Ley es de interés público y tiene por objeto establecer las bases generales referentes a los señalamientos viales eficaces y visibles para el control del tránsito, con la finalidad de brindar mayor seguridad a los usuarios de las vías públicas, así como estandarizar y ordenar la información vial necesaria para la circulación de vehículos y peatones dentro del territorio estatal, exceptuando las vías sujetas a jurisdicción federal; determinando para tal efecto, la elaboración de Normas Técnicas Estatales para el Control del Tránsito.
 
@@ -46,9 +46,9 @@ En los casos anteriores las autoridades y los particulares tendrán obligación 
 
 De igual forma, deberán realizar los estudios de ingeniería del tránsito, de las condiciones del tráfico peatonal y vehicular, o cualquier otro análisis que se indique en las Normas Técnicas Estatales para el Control del Tránsito, atendiendo a los lineamientos específicos que al efecto éstas determinen.
 
-*ADICIONADO, P.O. 09 DE OCTUBRE DE 2025*
-
 ###### Artículo 2 Bis.
+
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2025*
 
 La autoridad estatal y los municipios en el ámbito de su competencia, realizarán el mantenimiento de los señalamientos horizontales de su jurisdicción cuando este así lo requiera.
 
@@ -142,9 +142,9 @@ XI. Las demás establecidas en las Normas Técnicas Estatales para el Control de
 
 Para los efectos de esta Ley, se entenderá por Norma Técnica Estatal para el Control del Tránsito, la regulación técnica de observancia general en el Estado, mediante la cual se sistematizarán y definirán los dispositivos para el control del tránsito, y se determinará lo relativo a la planeación de su colocación; los casos y condiciones en que deberán instalarse; utilidad; estudios técnicos que se requieran; forma, diseño, tamaño, características, contenido, mensajes, tipografía y distribución de la información en los tableros; color; ubicación; altura; ángulo de colocación; materiales; soportes; instalación; evaluación de efectividad; mantenimiento; retiro y cualquier otra información técnica que se relacione con dichos dispositivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La formulación de las Normas Técnicas Estatales para el Control del Tránsito corresponderá de forma coordinada a la Secretaría de Desarrollo Sustentable, la Agencia para la Racionalización y Modernización del Sistema de Transporte Público, el Consejo Estatal de Transporte y Vialidad, y el Sistema de Caminos de Nuevo León.
 
@@ -170,9 +170,9 @@ V. La bibliografía que corresponda a la Norma; y
 
 VI. La demás información que se considere necesaria para la debida comprensión y observancia de la Norma.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las personas físicas o morales, públicas o privadas, podrán proponer a la Secretaría de Desarrollo Sustentable la elaboración o modificación de las Normas Técnicas Estatales para el Control del Tránsito.
 

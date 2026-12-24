@@ -27,9 +27,9 @@ A falta de convenio se sujetarán a las disposiciones del presente arancel, sin 
 
 Los servicios profesionales que no se encuentren cotizados en el presente arancel, pero que tuvieren analogía con algunos de los especificados en el mismo, causarán las cuotas de aquéllos con los que presenten mayor semejanza.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Los honorarios que fija el presente arancel, sólo podrán ser cobrados, por los Abogados con Título registrado en el Tribunal Superior de Justicia del Estado, y acreditado su grado académico si lo tuviere, en los términos de Ley. Si se tratare de Abogados de otras entidades federativas o del Distrito Federal podrán cobrarlos sólo si ejercieron ocasionalmente su profesión en el Estado, y si acreditan el registro de su Título en la entidad de su domicilio o en el Distrito Federal.
 
@@ -37,9 +37,9 @@ Los honorarios que fija el presente arancel, sólo podrán ser cobrados, por los
 
 Por. costas en los juicios se entenderán tanto los honorarios del abogado o abogados que intervengan, como los gastos que se eroguen con motivo de la tramitación del juicio.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 6o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 En los juicios contenciosos de cuantía determinada o determinable cobrarán los Abogados, por concepto de honorarios, por todos sus trabajos, desde la iniciación del juicio hasta la conclusión, una cuota fija consistente en un porcentaje sobre lo obtenido, conforme a la siguiente tarifa:
 
@@ -51,9 +51,9 @@ Sobre excedente de 180 cuotas hasta 1,800 cuotas 15% QUINCE POR CIENTO.
 
 Sobre el excedente de 1,800 cuotas----------------------- 10% DIEZ POR CIENTO.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 7º.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Tratándose de juicios ejecutivos los honorarios que se establecen en el Artículo que precede serán reducidos en los siguientes casos:
 
@@ -69,9 +69,9 @@ e).- Si el pago o cumplimiento se efectuara después de 3 días de la diligencia
 
 "Los días a que se refiere este artículo se entienden naturales, pero si un término concluyere en un día inhábil se entenderá prorrogado hasta el siguiente día hábil".
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 8o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 En los juicios contenciosos en que se versen cuestiones de arrendamiento servirá de base para fijar los honorarios la tarifa señalada en el Artículo 6o. si únicamente se demanda el cobro de rentas. Si también o solamente se reclama y obtiene, la rescisión o terminación del contrato y la desocupación del inmueble, o solamente esta última se cobrará adicionalmente del 2 al 7% del valor catastral del bien arrendado.
 
@@ -93,9 +93,9 @@ Cada parte y sus abogados podrán, en cualquier momento desde el principio del p
 
 La cuantificación prefijada de común acuerdo por el abogado y su cliente para efectos de este arancel, surtirá efectos entre ellos únicamente, siempre que en el mismo instrumento se haga aparecer con toda claridad el porcentaje de honorarios correspondiente o la cantidad líquida que resultare por tal concepto.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 12o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 En los juicios contenciosos cuya cuantía no pueda ser determinada, se cobrará por concepto de honorarios:
 
@@ -119,9 +119,9 @@ IX.- Por el total de las gestiones personales o verbales en cada instancia, cual
 
 Para efectos de la regulación de honorarios a que se refiere este Artículo, la diferencia entre el mínimo y el máximo que señala cada fracción se determinará tomando en cuenta lo establecido en el Artículo 36.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 13o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Por los actos prejudiciales que establece el Código de Procedimientos Civiles, sin perjuicio de lo dispuesto por el Artículo 8o. anterior, se cobrará:
 
@@ -133,9 +133,9 @@ c).- Si mediante ellos se concluyere el negocio, se cobrarán 2/3 de lo correspo
 
 d).- Si se tratare de providencias precautorias de embargo o secuestro de bienes y mediante ellas se concluyere el negocio, se estará a las cuotas señaladas en el Artículo 7o. para los juicios ejecutivos. Si fuere necesario seguir el juicio correspondiente se aumentará solamente en un 20% las cuotas aplicables, siempre que la providencia no hubiere sido revocada por innecesaria o levantada por incumplimiento del actor, conforme a lo dispuesto por el Código de Procedimientos Civiles.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 14o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Por la intervención y gestiones en los expedientes de jurisdicción voluntaria
 
@@ -145,9 +145,9 @@ se cobrará por honorarios el equivalente de 20 a 120 cuotas.
 
 En .los juicios de quiebra, concursos o suspensión de pagos, el abogado que asesore al síndico cobrará de un 50 a un 100% de los honorarios fijados al propio síndico por la Ley relativa, según su intervención en el caso.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 16o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 En los juicios contenciosos seguidos ante los Juzgados Civiles en que se interponga amparo en contra de la sentencia definitiva o en el curso del procedimiento, se cobrará por concepto de honorarios además de las cantidades fijadas en los Artículos relativos de este arancel, un 5% (cinco por ciento) más sobre la suerte principal, o el 20% (veinte por ciento) más de los honorarios correspondientes en el caso del Artículo 12o. que precede.
 
@@ -155,15 +155,15 @@ Se procederá en la misma forma cuando durante el procedimiento se promueva un i
 
 Cuando se interponga y resuelva un recurso de apelación en contra de sentencias interlocutorias o contra la sentencia definitiva, también se procederá en los términos del primer párrafo.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2016*
-
 ###### Artículo 17o.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2016*
 
 En los juicios contenciosos del orden familiar se aplicará para la regulación de honorarios, lo establecido en el Artículo 6o. anterior, si en los mismos se incluye controversia sobre el patrimonio de la sociedad conyugal, en la inteligencia de que servirá como base para determinar la cuantía el 50% del mismo. Si en el procedimiento no se involucra discusión sobre el patrimonio conyugal, para la regulación de honorarios se aplicará el Artículo 12o. de este arancel.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 18o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Por la tramitación de los juicios sucesorios, incluyéndose las gestiones y trabajos en el expediente judicial, se cobrará por concepto de honorarios, tomando como base el valor de los bienes que constituyan el acervo hereditario al momento del pago de los mismos, la cantidad que resulte al aplicar la siguiente tarifa:
 
@@ -177,9 +177,9 @@ d).- De 30,001 cuotas en adelante el 3%.
 
 En los casos en los cuales el Abogado no hubiere concluido la tramitación del expediente judicial, cobrará por concepto de honorarios únicamente la parte proporcional a los trabajos realizados. Para este efecto se entenderá que cada una de las cuatro secciones de los juicios sucesorios representan un 25% de los honorarios. Sólo podrá cobrar lo correspondiente a cada sección el Abogado que haya concluido su tramitación, salvo que hubiere dejado de hacerlo por causas imputables a su cliente o a impedimentos insuperables propios del negocio, en cuyo caso podrá cobrar el trabajo desarrollado. No es causa imputable al cliente si éste da por terminada la relación de servicios por negligencia del profesionista.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 19o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Los Abogados que intervengan como defensores o asesores de los denunciantes en las causas criminales, tendrán derecho a cobrar:
 
@@ -213,27 +213,27 @@ En los negocios administrativos queda al arbitrio del abogado que haya prestado 
 
 Los peritos, en los casos en que intervinieren para regular honorarios, deberán tomar en consideración, para fundar sus dictámenes, las circunstancias a que se refiere el Art. 2500 del Código Civil, que concurrieren en el caso.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 22o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Si se tratare de concesiones meramente graciosas, debiendo entenderse por tales, las que una autoridad administrativa puede abstenerse de otorgar sin necesidad de expresar el fundamento de su negativa, el profesionista cobrará el 15% sobre el valor de la concesión que obtenga, como único honorario por todos sus trabajos. Si se tratare de concesiones otorgables mediante la satisfacción de requisitos legales o reglamentarios cobrará el 10% sobre el valor de la concesión si el mismo no excede de 3,650 cuotas y el 5% sobre el valor que exceda de éstas.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 23o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Si la concesión otorgada no tiene un valor determinado, éste se fijará para sólo los efectos del cobro de honorarios, por prueba pericial que se rendirá conforme al Artículo 20o. Si el abogado y el cliente hubieren fijado en convenio escrito, la cuantía en que estimen el valor de la concesión para los efectos arancelarios, los Tribunales aceptarán esa cuantía como indiscutible.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 24o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Por la redacción de cualquier minuta o convenio que por voluntad de las partes o por disposición de la Ley hayan de ser elevadas a Escritura Pública o póliza ante corredor, cobrarán el 3% del valor del negocio, si su cuantía no pasa del equivalente de 365 cuotas, el 1½ % además del anterior por la cantidad que excediere hasta 1,800 cuotas y el 1% sobre el excedente, sea cual fuere. Igual cobro harán por los convenios que se celebren en juicio, si en el convenio no se expresare un valor determinado, este se fijará pericialmente por el Juez de los Autos. Si el contrato fuere privado, estos honorarios se reducirán en un 25%.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 25o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 En las transacciones obtenidas por su intervención, cobrarán los Abogados el 10% sobre el monto de la parte que, debido a sus gestiones, obtuviere su cliente, en capitales que no excedan de 750 cuotas; el 5% en los mayores hasta 3,640 cuotas y el 3% en los que excedan de esta última cifra. Los gastos que se hicieren serán por cuenta del cliente.
 
@@ -241,21 +241,21 @@ Si el interesado celebrase por sí solo la transacción en el curso de un juicio
 
 Cuando el negocio no fuere apreciable en dinero, se cobrará lo que se estimare justo a juicio de peritos, atendida la importancia del asunto, ventajas obtenidas por la parte y el trabajo emprendido para llevar a cabo la transacción a término. Los peritos se nombrarán en los términos establecidos en la parte final del Artículo 20 de este arancel.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 26o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Cuando un Abogado saliere del lugar de su residencia devengará, además de los honorarios que le correspondan conforme a las disposiciones aplicables de este arancel, de 4 a 8 cuotas diarias desde el día de su salida hasta el de su regreso, ambos inclusive, considerándose éstos completos. Los gastos de transporte y demás viáticos del Abogado serán por cuenta del cliente. Si el Abogado aportare el vehículo en que se hiciere el viaje, deberá abonarse cuatro veces el importe del combustible empleado, sin perjuicio del pago de los demás viáticos.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 27o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 El equivalente de 3 a 8 cuotas se cobrarán por cada consulta verbal que se les hiciere sobre cualquier asunto profesional, siempre que el tiempo empleado no exceda de una hora y si excediere podrán cobrar, además, de una a cuatro cuotas del salario mínimo general por cada hora o más o fracción de exceso y el doble si la consulta tuviere lugar fuera del despacho. En las consultas por escrito, tendrán derecho a que se les abone lo que les corresponde en los términos de la Fracción I del Artículo 12 de este arancel.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 28o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Cobrarán el equivalente de 1 décima parte de una cuota por la lectura de cada hoja del documento o expediente de que se haya impuesto, fuera del dictamen o consulta que rindieren, si aquellos excedieren de 10 hojas.
 
@@ -271,9 +271,9 @@ Por los amparos administrativos cobrarán las cuotas que para los negocios de cu
 
 En los negocios de comunidad o cuando el abogado gestione como apoderado o director de varias personas o con varias personas, podrá cobrar un 50% más de los honorarios señalados en este arancel.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 32o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 En los juicios escritos tendrán derecho a que se les abone el trabajo del escribiente, a razón de una décima parte de una cuota el pliego.
 
@@ -281,27 +281,27 @@ En los juicios escritos tendrán derecho a que se les abone el trabajo del escri
 
 Los abogados que litigaren en causa propia, podrán cobrar los honorarios que fija el presente arancel, cuando no sean patrocinados por otro abogado.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 34o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Las personas que sin tener título profesional estuvieren autorizados para ejercer la Abogacía conforme a la ley, y en los casos especiales que ésta establece, podrán cobrar un 50% de los honorarios señalados en un arancel.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 35o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 Los estudiantes y los pasantes en Derecho que al amparo de las leyes en ejercicio de la Abogacía y de profesiones pudiesen patrocinar a sus clientes asistidos por un Abogado titulado, podrán cobrar el 75% de honorarios que para los Abogados establece este arancel.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 1988*
-
 ###### Artículo 36o.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 1988*
 
 La determinación del número de cuotas o porcentajes aplicables al caso concreto, dentro del mínimo y máximo señalados en este arancel, se hará tomando en cuenta la importancia del asunto, calidad y cantidad del trabajo profesional realizado, resultados obtenidos, si se requirió utilizar idiomas extranjeros, así como el grado académico del Abogado que proporcionó el servicio.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 37o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Para los efectos de esta Ley, se entenderá por cuota el valor diario de la Unidad de Medida y Actualización.
 

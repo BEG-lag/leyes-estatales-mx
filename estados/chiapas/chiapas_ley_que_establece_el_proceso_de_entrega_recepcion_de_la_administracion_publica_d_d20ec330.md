@@ -151,9 +151,9 @@ II. Preparar con oportunidad la información documental y electrónica que se in
 
 Cuando exista impedimento para llevar a cabo el Acto de Entrega Recepción por deceso, por incapacidad física o mental, o por la privación de la libertad por la comisión de un delito, dicha obligación correrá a cargo del titular de la Unidad de Apoyo Administrativo o su equivalente, o quien designe el Titular.
 
-(adición publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024)
-
 ###### Artículo 10 Bis.
+
+(adición publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024)
 
 El Gobernador en funciones podrá designar mediante oficio a un servidor público para que se encargue de realizar la entrega física y documental de su despacho.
 
@@ -433,9 +433,9 @@ Los Anexos del Acta deberán ser validados mediante firma electrónica estatal p
 
 (Adición publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024) El incumplimiento de los Servidores Públicos obligados, será sancionado de acuerdo a lo establecido en el artículo 55, segundo párrafo de la presente Ley.
 
-(Se deroga mediante P.O. Num. 346, de fecha 15 de mayo de 2024)
-
 ###### Artículo 28.
+
+(Se deroga mediante P.O. Num. 346, de fecha 15 de mayo de 2024)
 
 Se deroga.
 
@@ -491,9 +491,9 @@ III. El tercer ejemplar quedará en posesión del Órgano Interno de Control.
 
 IV. El cuarto ejemplar quedará en posesión de la Unidad de Apoyo Administrativo o equivalente del Organismo Público correspondiente.
 
-*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
-
 ###### Artículo 32.
+
+*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
 
 Previo a la formulación del Acta de Entrega Recepción Ordinaria y Final, el Servidor Público Saliente deberá presentar un escrito, en el término de cinco días hábiles de anticipación, ante el Órgano Interno de Control que corresponda, solicitando la designación de un representante para la realización de dicho acto, turnando copia al Servidor Público Entrante y a la Unidad de Apoyo Administrativo o su equivalente, con la finalidad de que todos los participantes tengan conocimiento pleno del mismo; el cual contará al menos con los siguientes requisitos:
 
@@ -513,9 +513,9 @@ De no existir esta solicitud oficial o agotarse los plazos establecidos para rea
 
 Una vez enviado el escrito antes mencionado, el Servidor Público Saliente deberá enviar a validación a través del SERAPE, los Anexos correspondientes del Acta.
 
-*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
-
 ###### Artículo 33.
+
+*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
 
 Una vez recibida la solicitud realizada por el Servidor Público Saliente, el Órgano Interno de Control dentro del término de dos días hábiles, designará de forma oficial al representante que participará en dicho acto. Dicha designación será comunicada por cualquiera de los medios señalados para oír y recibir notificaciones, proporcionados por el Servidor Público Saliente.
 
@@ -535,9 +535,9 @@ La formalización del Acta de Entrega Recepción se elaborará en el domicilio l
 
 Una vez firmada el Acta de Entrega Recepción, el Servidor Público Entrante, tendrá un término de quince días hábiles para llevar a cabo la verificación de su contenido, Anexos del Acta y soportes documentales.
 
-*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
-
 ###### Artículo 38.
+
+*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
 
 Durante el término señalado en el artículo anterior, el Servidor Público Entrante, podrá requerir por escrito al Servidor Público Saliente que realice las aclaraciones que considere necesarias.
 
@@ -601,9 +601,9 @@ Las notificaciones, citatorios, emplazamientos, requerimientos, solicitud de inf
 
 Las notificaciones personales se harán en el domicilio del Servidor Público Entrante y/o Saliente, en su lugar de trabajo actual o en el último domicilio que este hubiere señalado en el Acta de Entrega Recepción.
 
-*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
-
 ###### Artículo 46.
+
+*Reforma publicada mediante P.O. Num. 346, de fecha 15 de mayo de 2024*
 
 El notificador habilitado deberá cerciorarse del domicilio del Servidor Público, identificándose en el acto con constancia o credencial expedida por el Órgano Estatal de Control y deberá entregar, junto con la copia del citatorio o documento en el que conste el acto que se notifique, una copia del acta que se formule en el momento de la diligencia y en la que se hagan constar en forma circunstanciada los hechos, señalando lugar, fecha y hora en que la notificación se efectúe, recabando el nombre y la firma de la persona con quien se atienda la diligencia; de negarse a firmar, se hará constar en el acta de notificación, sin que esto afecte su validez.
 
@@ -659,9 +659,9 @@ Para efectos de la investigación y determinación de la presunta responsabilida
 
 El incumplimiento a cualquiera de las disposiciones contenidas en la presente Ley, será sancionado según corresponda por la autoridad competente de conformidad con lo dispuesto por la Ley de Responsabilidades Administrativas para el Estado de Chiapas y demás disposiciones legales aplicables.
 
-(Se deroga mediante P.O. Num. 346, de fecha 15 de mayo de 2024)
-
 ###### Artículo 56.
+
+(Se deroga mediante P.O. Num. 346, de fecha 15 de mayo de 2024)
 
 Se deroga.
 

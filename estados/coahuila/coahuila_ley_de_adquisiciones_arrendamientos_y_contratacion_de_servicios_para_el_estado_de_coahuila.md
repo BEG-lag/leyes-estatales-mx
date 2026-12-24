@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, PRIMER PÁRRAFO P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 1.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. 6 DE JULIO DE 2012*
 
 La presente Ley es de orden público e interés social y tiene por objeto regular las disposiciones contenidas en el artículo 171 de la Constitución Política del Estado de Coahuila de Zaragoza en materia de adquisiciones, arrendamientos y contratación de servicios que realicen las unidades administrativas del ejecutivo del estado; las dependencias y entidades de la administración pública estatal, los municipios del Estado de Coahuila de Zaragoza y los organismos paramunicipales.
 
@@ -260,9 +260,9 @@ VIII. En general, cumplir con los lineamientos que emitan la Secretaría y los �
 
 Las adquisiciones, arrendamientos y contratación de servicios con cargo total o parcial a fondos federales conforme a los convenios celebrados entre el Ejecutivo Federal con el Estado o los municipios, estarán sujetas a las disposiciones del ordenamiento federal de la materia. Para estos efectos, se acordará lo conducente en los mencionados convenios.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 En lo no previsto por esta Ley y demás disposiciones que de ella se deriven, será aplicable supletoriamente el Código Civil para el Estado de Coahuila de Zaragoza, la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza y demás disposiciones que resulten conducentes.
 
@@ -282,15 +282,15 @@ Tratándose de bienes cuyo proceso de fabricación sea superior a 90 días, la C
 
 La Secretaría podrá autorizar el pago de suscripciones, seguros o de otros servicios, en los que no sea posible pactar que su costo sea cubierto después de que la prestación del servicio se realice.
 
-*REFORMADO, P.O. 12 DE FEBRERO DE 2021) (REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 12 DE FEBRERO DE 2021) (REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 En los procedimientos de contratación de carácter internacional, las Dependencias y Entidades optarán, en igualdad de condiciones, por el empleo de los recursos humanos del país y por la adquisición y arrendamiento de bienes producidos en el país, con un margen hasta del quince por ciento de preferencia en el precio respecto de los bienes de importaciones, el caso de concurso para la adquisición de bienes o servicios, en igualdad de condiciones, se dará preferencia a personas con discapacidad o a la empresa que cuente con personal con discapacidad en una proporción del cinco por ciento cuando menos de la totalidad de su planta de empleados, cuya antigüedad no sea inferior a seis meses; antigüedad que se comprobará con el aviso de alta al régimen obligatorio del Instituto Mexicano del Seguro Social; de igual forma, se dará preferencia a las empresas que hayan aplicado políticas y prácticas de igualdad de género, conforme a la certificación correspondiente emitida por las autoridades y organismos facultados para tal efecto.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Aplicando el principio establecido en el artículo 34 fracción V de la presente Ley, en igualdad de circunstancias en la propuesta técnica, cuando se haya utilizado el criterio de evaluación binario, la convocante deberá tomar en cuenta para la emisión del fallo a los contratistas y proveedores locales, así como a las micro, pequeñas y medianas empresas de la entidad, dándoles un margen de preferencia de hasta el quince por ciento de su propuesta económica, siempre que se garantice el objeto a que se refiere el artículo 43 de esta Ley.
 
@@ -332,9 +332,9 @@ VI. Baja o destino.
 
 #### CAPÍTULO TERCERO · DE LOS PROVEEDORES Y SU REGISTRO
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control establecerá y mantendrá actualizado el Padrón de Proveedores de la Administración Pública Estatal y será exigible únicamente en los procesos de contratación de las adquisiciones, arrendamientos y servicios, que lleven a cabo las dependencias y entidades de la administración pública estatal, y cuando el financiamiento de las acciones de administración u operación de los municipios y organismos paramunicipales sean financiadas total o parcialmente con recursos del estado.
 
@@ -404,9 +404,9 @@ Además de la revisión documental, se podrán realizar las consultas que se con
 
 Las personas interesadas en inscribirse vía electrónica en el padrón, deberán atender los lineamientos que al efecto emita el Órgano de Control.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2015) (REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2015) (REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Los interesados presentarán su solicitud con los documentos señalados en el artículo 23 de esta ley ante el Órgano de Control el cual, dentro de un término de veinte días hábiles siguientes a su presentación, resolverá sobre la inscripción en el padrón, este término podrá prorrogarse por diez días más, debiendo expedir el Órgano de Control, el Certificado de Aptitud.
 
@@ -420,9 +420,9 @@ En el caso de que el interesado hubiere acompañado esta solicitud de los docume
 
 El Certificado de Aptitud deberá estar vigente y será requisito indispensable para que comparezca el interesado en cualquier procedimiento de los previstos por este ordenamiento.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015*
 
 El Certificado de Aptitud, y en su caso, la calidad de Salarialmente Responsable, en el Padrón de Proveedores de la Administración Pública Estatal, tendrá una vigencia anual y podrá revalidarse anualmente siempre y cuando no se incurra en alguna de las causales de suspensión o cancelación.
 
@@ -444,9 +444,9 @@ Cuando el Proveedor dejase de revalidar su Certificado de Aptitud y en su caso l
 
 La omisión de la revalidación traerá como consecuencia la cancelación del Certificado de Aptitud y en su caso, de su calidad de Salarialmente Responsable, a su vencimiento, sin perjuicio del derecho del interesado para formular nueva solicitud.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 25-A.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2015*
 
 Será responsabilidad única y exclusiva de los proveedores registrados, mantener la calidad de Salarialmente Responsable, por lo que en caso de ya no cumplir con esta condición, deberá dar aviso por escrito al Órgano de Control a efecto de que este actualice la anotación en el registro, dicho aviso deberá hacerlo en un plazo de 30 días posteriores a que haya dejado de tener la calidad de Proveedor Salarialmente Responsable.
 
@@ -454,9 +454,9 @@ En caso de ser omiso en la presentación de éste aviso, se dará parte al Órga
 
 En el supuesto de que el Proveedor Salarialmente Responsable deje de tener esta calidad y que tenga vigentes contratos y asignaciones con cualquier dependencia, entidad o municipio que ejerza presupuesto del erario público del Estado de Coahuila de Zaragoza, se procederá a la inhabilitación en términos de la presente ley por el Órgano de Control.
 
-*REFORMADO, PRIMER PÁRRAFO P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 26.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control, sin perjuicio de la cancelación definitiva, podrá:
 
@@ -522,17 +522,17 @@ Se cancelará la calidad de Salarialmente Responsable, a todos aquellos proveedo
 
 Contra las resoluciones que nieguen las solicitudes de inscripción o determinen la suspensión o la cancelación del Certificado de Aptitud, o en su caso de la calidad de Salarialmente Responsable, el interesado podrá interponer recurso de inconformidad, en los términos de esta Ley.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Los pedidos o contratos celebrados con proveedores no registrados en el Padrón de Proveedores de la Administración Pública, o cuyo registro no se encuentre vigente, serán nulos de pleno derecho, de conformidad con lo establecido en las disposiciones reglamentarias de esta Ley.
 
 Las autoridades competentes, fincarán las responsabilidades correspondientes a los servidores públicos involucrados, a los proveedores en lo que corresponda por las operaciones que se hayan hecho sin contar con la autorización de la exención de parte del Órgano de Control, y, en su caso, a los responsables de los Órganos Internos de Control, cuando se acredite que incumplieron dolosamente con sus deberes para favorecer este tipo de contratos.
 
-*REFORMADO, PRIMER PÁRRAFO P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 28.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control, a petición de la Unidad, la Secretaría y las dependencias y entidades, podrá eximir de la obligación de inscribirse en el Padrón de Proveedores a las personas físicas o morales que se encuentren en los supuestos de las fracciones I, XII, XVI, XVIII, XIX y XXIII del artículo 64 de la presente Ley, y los que suministren artículos perecederos o cuando se trate de adquisiciones extraordinarias.
 
@@ -574,9 +574,9 @@ IX. Las demás que le atribuya su instrumento de creación.
 
 Previo al inicio de los procedimientos de contratación y de la emisión del fallo de las adquisiciones de bienes o contratación servicios, las Dependencias y Entidades deberán enviar al Comité la documentación correspondiente.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Las entidades deberán establecer subcomités de adquisiciones con carácter técnico, consultivo y de opinión, que tendrán por objeto analizar y vigilar las acciones encaminadas a la planeación, programación, presupuestación y contratación de las adquisiciones, arrendamientos y servicios, en los términos de la presente Ley, sin perjuicio del dictamen en el que conste la opinión y recomendación que en su caso deberá emitir en uso de sus facultades, el Comité.
 
@@ -724,9 +724,9 @@ En las licitaciones públicas se podrá utilizar la modalidad de subasta electr�
 
 Tratándose de licitaciones públicas en las que participen de manera individual micro, pequeñas y medianas empresas nacionales, debidamente constituidas y estratificadas, conforme a la Ley para el Desarrollo de la Competitividad de las Micros, Pequeña y Mediana Empresa, no se aplicará la modalidad de subasta electrónica inversa de descuento.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 42-A.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Los proveedores, con independencia de otros requisitos que establezcan las disposiciones aplicables, deberán de presentar por duplicado el manifiesto de no conflicto de intereses, que deberá de contener por lo menos:
 
@@ -762,9 +762,9 @@ XV. Si se conduce conforme a los principios de legalidad, honradez, imparcialida
 
 XVI. El nombre y firma de los contratistas o proveedores que lo suscriban.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 42-B.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Además de lo establecido en el artículo anterior, los proveedores deberán de observar el Código de Conducta que para tal efecto expida el Órgano de Control, el cual deberá de contener por lo menos:
 
@@ -820,9 +820,9 @@ El Órgano de Control operará y se encargará del sistema de certificación de 
 
 El Órgano de Control deberá aceptar la certificación de medios de identificación electrónica que realicen las dependencias y entidades, las entidades federativas y el Distrito Federal, así como terceros facultados por autoridad competente en la materia, cuando los sistemas de certificación empleados se ajusten a las disposiciones que emita el Órgano de Control.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 43-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 La licitación pública conforme a los medios que se utilicen, podrá ser:
 
@@ -836,9 +836,9 @@ La o las juntas de aclaraciones, el acto de presentación y apertura de proposic
 
 III. Mixta, en la cual los licitantes, a su elección, podrán participar en forma presencial o electrónica en la o las juntas de aclaraciones, el acto de presentación y apertura de proposiciones y el acto de fallo.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 43-B.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 Para la aplicación de la modalidad de subasta electrónica inversa, se atenderá lo siguiente:
 
@@ -870,9 +870,9 @@ XIII. Verificar que en su caso, se cuenta con las fórmulas de ajuste que permit
 
 Previo al inicio del procedimiento de contratación, el titular del área responsable para llevar a cabo el mismo, deberá constatar que se cumplen los requisitos contenidos en este artículo.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 43-C.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 Atendiendo al impacto que la contratación tenga en los programas sustantivos en la dependencia o entidad, en las licitaciones públicas, e invitaciones a cuando menos tres personas deberán participar testigos sociales, en la forma y términos señalados en los lineamientos para regular la participación de testigos sociales, que para el efecto emita el Órgano de Control, conforme a lo siguiente:
 
@@ -958,17 +958,17 @@ Así mismo, podrán darse por terminados o rescindidos los actos mencionados cua
 
 Cuando ocurran circunstancias de orden económico no previstas en el contrato respectivo que determinen un aumento o reducción en los costos de adquisición de bienes aún no suministrados, conforme al programa pactado, dichos costos podrán ser revisados por las partes en los términos previstos en el respectivo contrato, atendiendo a las circunstancias del caso, siempre que se haga un estudio económico y de mercado que le sirva de base. El aumento o reducción correspondiente deberá constar por escrito.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades, previa resolución motivada, solicitarán autorización al Órgano de Control para contratar asesoría técnica para la realización de investigaciones de mercado, el mejoramiento de sistemas de adquisiciones, arrendamientos, servicios y almacenes, la verificación de precios, pruebas de calidad y otras actividades relacionadas con el objeto de esta Ley, de todo lo cual se dejará constancia en el expediente respectivo.
 
 #### CAPÍTULO SEGUNDO · DE LOS PROCEDIMIENTOS Y CONTRATOS
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 51.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017*
 
 Para llevarse a cabo los procedimientos de licitaciones públicas, las convocatorias, que podrán referirse a una o más de las operaciones reguladas en este ordenamiento, se publicarán invariablemente en el medio de difusión electrónica autorizado por el Órgano de Control y por una sola vez en uno de los diarios de mayor circulación en el municipio o la región en donde haya de ser adquirido o arrendado el bien o prestado el servicio y, contendrá cuando menos:
 
@@ -1010,9 +1010,9 @@ XIII. Los criterios generales conforme a los cuales se adjudicará el contrato.
 
 En igualdad de condiciones en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes, se preferirá a las personas físicas o morales que hayan acreditado ser Proveedores Salarialmente Responsables, como factor para determinar la adjudicación.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 52.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 Las bases que emitan las dependencias y entidades para las licitaciones públicas se pondrán a disposición para su venta a los interesados invariablemente en el medio electrónico autorizado por el Órgano de Control y en el domicilio señalado por las mismas, a partir del día en que se publique la convocatoria y hasta, inclusive, el séptimo día natural anterior al acto de presentación y apertura de proposiciones, siendo responsabilidad exclusiva de los interesados adquirirlas oportunamente durante este período y deberán contener, en lo aplicable, lo siguiente:
 
@@ -1138,17 +1138,17 @@ Se entenderá que no se limita la libre participación, cuando con la investigac
 
 Todo interesado que satisfaga los requisitos de la convocatoria, las bases y las especificaciones de la licitación tendrá derecho a presentar proposiciones, según el tipo de licitación de que se trate conforme a lo señalado en los artículos 42 y 43 de esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 54.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 En licitaciones públicas nacionales, el plazo para la presentación y apertura de proposiciones no será menor de diez días y hasta un máximo de quince días naturales, contados a partir de la fecha de publicación de la convocatoria, salvo que se requiera llevar a cabo más de una junta de aclaraciones, en cuyo caso se deberá considerar que entre la fecha de la última junta de aclaraciones y la presentación y apertura de proposiciones deberán existir siete días naturales.
 
 El plazo para la presentación y apertura de proposiciones de las licitaciones internacionales no podrá ser inferior a veinte días naturales, contados a partir de la fecha de publicación de la convocatoria.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 54-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 Para la junta de aclaraciones se considerará lo siguiente:
 
@@ -1222,17 +1222,17 @@ Cualquier modificación a las bases de la licitación, derivada del resultado de
 
 En las juntas de aclaraciones, las Dependencias o Entidades resolverán las dudas o cuestionamientos que sobre las bases de licitación les formulen los interesados, debiendo constar solo aquellas que no tengan respuesta en el contenido de las propias bases y sus anexos, en el acta respectiva que para tal efecto se levante.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 56.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 La entrega de los documentos que conforman las propuestas técnica y económica, se hará en la forma y medios que se prevean en las bases de la licitación.
 
 Al acto de apertura de proposiciones podrá invitarse a funcionarios o representantes de los sectores, público privado y social que se considere conveniente para atestiguar el acto.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 El acto de presentación y apertura de proposiciones presenciales y mixtas se llevará a cabo el día, en el lugar y a la hora señalada en la convocatoria y en las bases de la licitación, conforme a lo siguiente:
 
@@ -1262,9 +1262,9 @@ Se levantará acta que servirá de constancia de la celebración del acto de pre
 
 En caso de que el fallo de la licitación no se realice en la fecha señalada en la convocatoria ni en las bases, la convocante señalará la fecha, lugar y hora en que se dará a conocer el fallo de la licitación, el que deberá quedar comprendido dentro de los veinte días naturales siguientes a la fecha de presentación de proposiciones y podrá diferirse, siempre que el nuevo plazo fijado no exceda de veinte días naturales contados a partir del plazo establecido originalmente para el fallo, notificando a los licitantes la nueva fecha a través del medio de difusión electrónica que establezca el Órgano de Control.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 57-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 En las licitaciones en que se prevea el uso de la modalidad de subastas electrónicas inversas, la presentación y apertura de proposiciones se llevará a cabo conforme a lo siguiente:
 
@@ -1298,9 +1298,9 @@ Cuando el servidor público que presida el acto determine la interrupción de la
 
 El procedimiento de contratación que hubiera sido cancelado en los términos del párrafo anterior, no será contabilizado para efectos de la excepción para no llevar a cabo la licitación pública prevista en el artículo 64 fracción X de la presente Ley.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 Las Dependencias y Entidades para hacer la evaluación de las proposiciones, deberán verificar que las mismas cumplan con los requisitos solicitados en las bases de licitación considerando los criterios de evaluación y adjudicación de las propuestas, establecidos en las propias bases de licitación.
 
@@ -1320,9 +1320,9 @@ e) Cualquier otro que no tenga por objeto determinar objetivamente la solvencia 
 
 En ningún caso la convocante o los licitantes podrán suplir o corregir las deficiencias de las proposiciones presentadas.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 59.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2015*
 
 Una vez hecha la evaluación de las proposiciones y atendiendo, en su caso, la opinión y dictamen del Comité, el contrato se adjudicará al licitante cuya propuesta resulte solvente porque reúne, conforme a los criterios de adjudicación establecidos en las bases de licitación, las condiciones legales, técnicas y económicas requeridas por la convocante, garantice satisfactoriamente el cumplimiento de las obligaciones respectivas, y en su caso a:
 
@@ -1354,9 +1354,9 @@ Si las propuestas a que se refiere el párrafo anterior, existieran dos o más p
 
 La convocante emitirá un dictamen en el que hará constar el análisis de las proposiciones admitidas y se hará mención de las proposiciones desechadas con motivo de la evaluación técnica o económica.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 59-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 La convocante emitirá un dictamen de fallo, que contendrá como mínimo:
 
@@ -1384,9 +1384,9 @@ VIII. Nombre, cargo y firma del servidor público que lo emite, señalando sus f
 
 En caso de que se declaren desiertas, partidas, conceptos, lotes o paquetes de una licitación, o una licitación completa, porque se determine que sus precios no fueren aceptables conforme al resultado de la investigación de mercado que en su caso se realice por la convocante, dichos resultados se deberán incluir en el presente dictamen.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 Cuando la licitación sea presencial o mixta, en junta pública se dará a conocer el fallo de la licitación, a la que libremente podrán asistir los licitantes que hubieren participado en el acto de presentación y apertura de proposiciones, levantándose el acta respectiva que firmarán los asistentes, a quienes se entregará copia de la misma y se subirá al medio de difusión electrónica que establezca el Órgano de Control el mismo día en que se celebre la junta. La falta de firma de algún licitante no invalidará su contenido y efectos, poniéndose a partir de esa fecha a disposición de los que no hayan asistido, para efectos de su notificación.
 
@@ -1438,9 +1438,9 @@ En este caso, los precios de los bienes o servicios contenidos en una misma part
 
 #### CAPÍTULO TERCERO · DE LAS EXCEPCIONES A LA LICITACION PÚBLICA
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 La Unidad, la Secretaría y las Dependencias y Entidades, en los supuestos a que se refiere el presente capítulo, bajo su responsabilidad, podrán optar por no llevar a cabo el procedimiento de licitación pública y celebrar contratos de adquisiciones, arrendamientos y servicios a través de los procedimientos de invitación a cuando menos tres personas o adjudicación directa.
 
@@ -1528,9 +1528,9 @@ XXIII. Se acepte la adquisición de bienes o la prestación de servicios a títu
 
 XXIV. Cuando se trate de bienes usados, siempre que el precio de adquisición no sea mayor al que se determine mediante avalúo que practicarán las instituciones de crédito, peritos valuadores autorizados o demás habilitados para ello conforme a las disposiciones aplicables. El avalúo no deberá tener una vigencia mayor de seis meses a la firma del contrato.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 Sin perjuicio de lo dispuesto en el artículo anterior, las dependencias y entidades, bajo su responsabilidad, podrán contratar adquisiciones, arrendamientos y servicios, de acuerdo a los montos de cada operación, a través del procedimiento de invitación a cuando menos tres personas, sin sujetarse al procedimiento de licitación pública, siempre que éstas no se fraccionen, para evitar llevar a cabo la licitación pública, cuando el importe de la operación sea de más de 4,460 y hasta un máximo de 17,850 días de salario mínimo general vigente en el capital del estado, sin considerar el Impuesto al Valor Agregado, siempre y cuando para la asignación del contrato, se cuente con un mínimo de tres propuestas susceptibles de analizarse técnicamente.
 
@@ -1544,9 +1544,9 @@ En el supuesto de que dos procedimientos de invitación a cuando menos tres pers
 
 Para fomentar el desarrollo y la participación de las empresas estatales, micro, pequeñas y medianas, las Dependencias y Entidades procurarán que en las operaciones comprendidas en los supuestos de excepción a la licitación pública a que se refiere este artículo, se invite a empresas con domicilio fiscal en el Estado.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 65-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 Para efectos del primero y segundo párrafo del artículo 65 de la ley, se considerará que existe fraccionamiento de las operaciones, cuando en las contrataciones involucradas se presenten las siguientes circunstancias:
 
@@ -1586,9 +1586,9 @@ El procedimiento por invitación a cuando menos tres personas se ajustará en lo
 
 En el supuesto de que dos procedimientos de invitación a cuando menos tres personas hayan sido declarados desiertos, el titular del área responsable de la contratación en la dependencia o entidad podrá adjudicar directamente el contrato siempre que no se modifiquen los requisitos establecidos en dichas invitaciones.
 
-*ADICIONADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 66-A.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2012*
 
 El procedimiento de adjudicación directa, se sujetará a lo siguiente:
 
@@ -1712,9 +1712,9 @@ Para los efectos de las fracciones II y III de este artículo, las garantías de
 
 La garantía de cumplimiento del contrato deberá presentarse a más tardar dentro de los diez días hábiles siguientes a la firma del contrato, salvo que la entrega de los bienes o la prestación de los servicios se realice dentro del citado plazo, en cuyo caso, no se hará necesaria la presentación de dicha garantía; y la correspondiente al anticipo se presentará previamente a la entrega de éste, a más tardar en la fecha establecida en el contrato.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las garantías que deban otorgarse conforme a esta Ley, serán constituidas en favor de la Secretaría o de las tesorerías municipales, según sea el caso, salvo que se trate de entidades, en cuyo caso las garantías se constituirán en su favor.
 
@@ -1790,9 +1790,9 @@ En caso de rescisión del contrato, el proveedor deberá reintegrar el anticipo 
 
 Dependencias y Entidades podrán establecer en sus políticas, bases y lineamientos, preferentemente, el pago a proveedores a través de medios de comunicación electrónica.
 
-*ADICIONADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 74-A.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades, de acuerdo a su disponibilidad presupuestaria y calendarios autorizados, podrán establecer en la convocatoria a la licitación pública o en la invitación a cuando menos tres personas, así como en los contratos, la condición de pronto pago en favor de proveedores, misma que operará cuando éstos, a su elección, acepten el descuento en el precio de los bienes o servicios por el adelanto en pago en relación con la fecha pactada. En estos casos, deberá indicarse el porcentaje de descuento aplicable por cada día de adelanto en el pago.
 
@@ -1868,9 +1868,9 @@ En cualquiera de los casos previstos en este artículo, se pactará por las part
 
 #### CAPÍTULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 80.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 La forma y términos en que las dependencias deberán remitir a la Secretaría y al Órgano de Control, la información relativa a los actos y contratos materia de esta ley, serán establecidos de manera sistemática y coordinada por dichas secretarías, en el ámbito de sus respectivas atribuciones; las entidades, además, informarán a su órgano de gobierno en los términos de esta Ley.
 
@@ -1884,9 +1884,9 @@ Las Dependencias y Entidades conservarán en forma ordenada y sistemática, toda
 
 Las propuestas desechadas durante la licitación pública o invitación a cuando menos tres personas, que no fueron sujetas a la evaluación técnica y económica, podrán ser devueltas a los licitantes que lo soliciten, una vez transcurridos quince días contados a partir de la fecha en que se hubiere vencido el plazo para la formalización del contrato en los términos establecidos en las bases o en esta Ley, salvo que exista alguna inconformidad en trámite, en cuyo caso las propuestas deberán conservarse hasta la total conclusión de la inconformidad e instancias subsecuentes; agotados dichos términos, la convocante podrá proceder a su devolución o su destrucción transcurridos sesenta días sin que hubiere habido reclamación.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 La Secretaría y el Órgano de Control, en el ejercicio de sus facultades, podrá verificar, en cualquier tiempo, que las adquisiciones, arrendamientos y servicios se realicen conforme a lo establecido en esta Ley o en otras disposiciones aplicables. Si el Órgano de Control determina la nulidad total del procedimiento de contratación por causas imputables a la convocante, la dependencia o entidad reembolsará a los licitantes los gastos no recuperables en que hayan incurrido, siempre que éstos sean razonables, estén debidamente comprobados y se relacionen directamente con la operación correspondiente.
 
@@ -1898,9 +1898,9 @@ El Órgano Interno de Control, en ejercicio de sus respectivas facultades, deber
 
 Sin perjuicio de lo establecido en los párrafos anteriores, el Órgano Interno de Control, incluirá en su programa anual de actividades, revisión y verificación de todos los proveedores que realizaron operaciones de compra venta y/o prestación de servicios, con autorización de la exención a la inscripción en el Padrón de Proveedores de conformidad con los artículos 28 y 64 de la Ley a fin de comprobar que han cumplido con todos los requisitos establecidos en esta ley.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 82.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 En caso de ser necesario, el Órgano de Control podrá solicitar la comprobación de la calidad de las especificaciones de los bienes muebles, ésta se hará en los laboratorios que la misma determine y que podrán ser aquellos con los que cuente la unidad, la dependencia o entidad adquirente o mediante las personas acreditadas en los términos que establece la Ley Federal sobre Metrología y Normalización.
 
@@ -1908,9 +1908,9 @@ El resultado de las comprobaciones se hará constar en un dictamen que será fir
 
 ### TÍTULO QUINTO · DE LAS INFRACCIONES Y SANCIONES
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Los licitantes o proveedores que infrinjan las disposiciones de esta Ley, serán sancionados por el Órgano de Control, con multa equivalente a la cantidad de diez hasta diez mil días del salario mínimo general vigente en el estado de Coahuila de Zaragoza, en la fecha de la infracción.
 
@@ -1950,9 +1950,9 @@ Las dependencias y entidades dentro de los quince días naturales siguientes a l
 
 En los casos de pagos en exceso que haya recibido el proveedor, éste deberá reintegrarlos más los intereses correspondientes, conforme a una tasa que será igual a la establecida en las Leyes fiscales del Estado para el pago de los créditos fiscales. Tratándose de menoscabo patrimonial o cantidades anticipadas, se reintegrarán considerando el índice nacional de precios al consumidor, que se computará por días calendario desde la fecha en que se haya causado el daño o se haya hecho el pago respectivo, hasta la fecha en que se pongan efectivamente las cantidades a disposición de la Secretaría, la Unidad, las Dependencias o Entidades, según correspondan.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 85.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control impondrá las sanciones considerando:
 
@@ -1964,9 +1964,9 @@ III. La gravedad de la infracción; y
 
 IV. Las condiciones del infractor.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control aplicará las sanciones que procedan, conforme a lo dispuesto por la Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila de Zaragoza, a los servidores públicos que infrinjan las disposiciones de este ordenamiento.
 
@@ -2028,9 +2028,9 @@ El titular de la Secretaría de Fiscalización y Rendición de Cuentas responder
 
 Las responsabilidades a que se refiere la presente Ley son independientes de las de orden civil o penal, que puedan derivar de la comisión de los mismos hechos.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control podrá convenir, en cualquier tiempo, el reconocimiento de adeudo del proveedor, el cual se considerará crédito fiscal para todos los efectos legales
 
@@ -2038,9 +2038,9 @@ El Órgano de Control podrá convenir, en cualquier tiempo, el reconocimiento de
 
 #### CAPÍTULO PRIMERO · DE LOS RECURSOS DE REVISIÓN Y REVOCACIÓN
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Los acuerdos y resoluciones que dicten las autoridades por los que se desahogue el procedimiento para imponer sanciones administrativas a los proveedores y multa a los servidores públicos, conforme a esta ley, podrán ser impugnadas por los afectados mediante el recurso de revisión, de conformidad con lo dispuesto en la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza, y el de revocación, del que conocerá el propio resolutor, que se interpondrán conforme a las siguientes reglas:
 
@@ -2078,9 +2078,9 @@ VIII. Concluido el período probatorio, la autoridad revisora emitirá resoluci�
 
 #### CAPÍTULO SEGUNDO · DE LAS INCONFORMIDADES
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Podrá interponer inconformidad ante el Órgano de Control, por actos del procedimiento de contratación que contravengan las disposiciones que rigen las materias objeto de esta ley, cuando dichos actos se relacionen con:
 
@@ -2124,9 +2124,9 @@ En las inconformidades que se presenten a través de medios remotos de comunicac
 
 Dichas inconformidades, la documentación que las acompañe y la manera de acreditar la personalidad del promovente, se sujetarán a las disposiciones técnicas que para efectos de la transmisión expida el Órgano de Control, en cuyo caso producirán los mismos efectos que las leyes otorgan a los medios de identificación y documentos correspondientes.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control podrá de oficio o en atención a las inconformidades a que se refiere el artículo 96 del presente ordenamiento, realizar las investigaciones que resulten pertinentes, a fin de verificar que los actos del procedimiento de licitación pública o invitación a cuando menos tres personas se ajustan a las disposiciones de esta ley, dentro de un plazo que no excederá de veinte días hábiles contados a partir de la fecha en que tenga conocimiento del acto irregular. Transcurrido dicho plazo, deberá emitir la resolución correspondiente dentro de los veinte días hábiles siguientes.
 
@@ -2144,9 +2144,9 @@ Cuando sea el inconforme quien solicite la suspensión, éste deberá garantizar
 
 Cuando el Órgano de Control determine la suspensión de algún procedimiento de contratación que implique para la convocante poner en riesgo el abastecimiento de bienes y la prestación de servicios de necesidad inmediata, podrá la dependencia o entidad realizar las contrataciones que, en tanto cesa la aludida suspensión, contribuyan a afrontar dicha eventualidad, en los términos del artículo 64, fracción V de esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 100.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 La resolución que emita el Órgano de Control tendrá por consecuencia:
 
@@ -2158,15 +2158,15 @@ III. La declaración relativa a lo infundado de la inconformidad; o
 
 IV. Las directrices para que el contrato se firme.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 En contra de la resolución de inconformidad que dicte el Órgano de Control se podrá interponer el recurso que establece la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza o bien, impugnarla ante las instancias jurisdiccionales competentes.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Los proveedores podrán presentar quejas ante el Órgano de Control, con motivo del incumplimiento de los términos y condiciones pactados en los contratos que tengan celebrados con las dependencias y entidades.
 
@@ -2176,9 +2176,9 @@ Una vez recibida la queja respectiva, el Órgano de Control señalará día y ho
 
 La asistencia a la audiencia de conciliación será obligatoria para ambas partes, la inasistencia por parte del proveedor se asumirá por desistido de su queja.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 103.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 En la audiencia de conciliación, el Órgano de Control, tomando en cuenta los hechos manifestados en la queja y los argumentos que hiciere valer la dependencia o entidad respectiva, determinará los elementos comunes y los puntos de controversia y exhortará a las partes para conciliar sus intereses, conforme a las disposiciones de esta Ley, sin prejuzgar sobre el conflicto planteado.
 

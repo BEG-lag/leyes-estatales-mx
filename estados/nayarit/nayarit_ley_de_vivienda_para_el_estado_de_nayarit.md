@@ -45,17 +45,17 @@ VIII.- Informar los mecanismos jurídicos y financieros para que los beneficiari
 
 Serán de aplicación supletoria a lo dispuesto en este ordenamiento; la Ley Estatal de Asentamientos Humanos y Desarrollo Urbano para el Estado de Nayarit; la Ley de Planeación del Estado de Nayarit; la Ley de Justicia y Procedimientos Administrativos, así como los demás ordenamientos legales relacionados en materia de vivienda, vigentes en la Entidad.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 Las disposiciones de la presente Ley deberán aplicarse bajo los principios de equidad e inclusión social que permitan generar las condiciones para que los habitantes del Estado, sin importar su origen étnico, nacionalidad, género, edad, discapacidad, condición social o económica, salud, religión, opinión, preferencias o estado civil; puedan acceder a una vivienda digna, decorosa y un hábitat adecuado.
 
 Se considerará vivienda digna y decorosa la que cumpla con las disposiciones jurídicas y normativas aplicables en materia de asentamientos humanos, construcción, habitabilidad y salubridad; aquella que cuente con un lugar donde poder aislarse, espacio adecuado, seguridad, iluminación y ventilación; cuente con los servicios básicos; brinde a sus ocupantes seguridad jurídica en cuanto a su propiedad o legítima posesión; contemple criterios para la prevención de desastres y la protección física de sus ocupantes ante los elementos naturales potencialmente agresivos.
 
-*REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 Las políticas y los programas, así como los instrumentos y los apoyos a la vivienda a que se refiere este ordenamiento, se regirán bajo los principios de respeto a la legalidad y la protección jurídica a la legítima tenencia; derecho a la vivienda y hábitat adecuado.
 
@@ -1031,9 +1031,9 @@ VI.- El análisis del equipamiento requerido dentro del conjunto y en relación 
 
 VII.- Considerar elementos constructivos para personas con discapacidad, tanto en las áreas comunes como privadas.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### Artículo 73.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
 
 El Gobierno del Estado en coordinación con las autoridades competentes tanto federales como municipales, promoverá, que en el desarrollo de las acciones habitacionales en sus distintas modalidades y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con:
 

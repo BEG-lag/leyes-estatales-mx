@@ -537,9 +537,9 @@ XXIX. XXIX. Impulsar y promover un instituto municipal de planeación, cuando se
 
 XXX. XXX. Las demás que les señale esta Ley y otras disposiciones aplicables.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
 
 Los municipios podrán suscribir convenios de coordinación con el Gobierno del Estado de Coahuila de Zaragoza, con el propósito de que este último asuma el ejercicio de funciones que en materia de asentamientos humanos y desarrollo urbano le corresponden a los municipios, o bien para que los municipios asuman las funciones o servicios que les corresponden al Estado a través de la Secretaría, justificando sus razones para ello. Dichos convenios serán publicados en el Periódico Oficial del Gobierno del Estado.
 
@@ -571,9 +571,9 @@ IX. Las demás funciones que determinen los ayuntamientos.
 
 Los reglamentos y demás disposiciones municipales establecerán las normas y lineamientos particulares para la integración, operación y funcionamiento de los Institutos Municipales de Planeación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2018*
 
 La Procuraduría de Protección al Ambiente del Estado de Coahuila de Zaragoza, tendrá las siguientes atribuciones:
 
@@ -2405,9 +2405,9 @@ Transcurrido el plazo aplicable, sin que se haya dictado resolución por la auto
 
 A petición del interesado, se deberá expedir constancia de tal circunstancia dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante quien deba resolver.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 161.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Las autorizaciones, permisos, licencias, certificaciones o constancias establecidas en la presente Ley, otorgados por las autoridades estatales o municipales competentes, tendrán una vigencia anual y se entenderán refrendados, renovados o revalidados con la presentación del pago de los derechos correspondientes.
 
@@ -2553,9 +2553,9 @@ Para los efectos de esta Ley, se entenderá por superficie neta, la total del pr
 
 Queda prohibido el establecimiento de fraccionamientos en lugares no aptos para el desarrollo urbano, según las normas que establecen los atlas de riesgo y los diversos planes y programas en la materia, o en zonas insalubres o inundables, a menos que se realicen las obras necesarias de saneamiento o protección, con autorización del ayuntamiento correspondiente, previa autorización o en su caso opinión de las dependencias y entidades federales, estatales o municipales que correspondan.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### Artículo 174.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
 
 Los fraccionamientos deberán sujetarse a las normas y disposiciones en materia de accesibilidad de las personas con discapacidad y adultos mayores.
 
@@ -3775,9 +3775,9 @@ V. La circulación sobre las vías públicas pavimentadas de vehículos que care
 
 VI. Aquellos otros fines que se consideren contrarios al interés público.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### Artículo 285.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 14 DE AGOSTO DE 2020*
 
 En las construcciones destinadas a comercio, servicios, salud, educación, cultura, recreación, deportes y en general los equipamientos públicos y privados, así como en las banquetas en las vías públicas, deberán dejarse rampas para la circulación peatonal de personas con discapacidad, adultos mayores y personas gestantes, así como lugares especiales en los estacionamientos, conforme a las disposiciones que rigen en esta materia en el Estado.
 

@@ -1491,9 +1491,9 @@ Se impulsarán programas y apoyos para la mejora regulatoria en la administraci�
 
 #### Capítulo IV · Observatorios Ciudadanos
 
-*REFORMADO, P.O. 14 JUNIO DE 2024*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 14 JUNIO DE 2024*
 
 El sector social y privado podrá crear observatorios urbanos, con la participación plural de la sociedad, de las instituciones de investigación académica, de los colegios de profesionistas, de los organismos empresariales, de las organizaciones de la sociedad civil y el gobierno, para el estudio, investigación, organización y difusión de información y conocimientos sobre los problemas socioeconómicos y espaciales, y los nuevos modelos de políticas urbanas, regionales y de gestión pública, así como de la movilidad y la seguridad vial.
 
@@ -3387,9 +3387,9 @@ Los sistemas de agua potable y alcantarillado sanitario y pluvial, energía elé
 
 En las vías públicas lo relativo a las aguas pluviales, corresponde a los municipios a través de los organismos operadores de agua en donde los hubiere, o directamente a los ayuntamientos en los municipios que no cuenten con los mismos, conforme lo determine la ley de la materia. El Estado a través de los organismos estatales competentes, podrá asumir transitoriamente, de manera directa o concurrente dicha responsabilidad en los casos en que así lo soliciten los ayuntamientos, previo convenio que se celebre al efecto en términos de la ley de la materia.
 
-*REFORMADO, P.O. 14 JUNIO DE 2024*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO, P.O. 14 JUNIO DE 2024*
 
 Las normas para el diseño y la construcción de las vías públicas, que se deriven de esta Ley, observarán la jerarquía de movilidad, así como los criterios y estándares para el diseño de infraestructura vial a que se refiere la Ley General de Movilidad y Seguridad Vial, y las NORMAS OFICIALES MEXICANAS en materia de diseño de espacio público, y comprenderán cuando menos:
 
@@ -3889,9 +3889,9 @@ En cualquier recinto en que se presenten espectáculos públicos, los administra
 
 Se declaran de utilidad pública e interés social, las acciones, obras e inversiones, que ejecuten los gobiernos estatal y municipales, a efecto de adquirir reservas territoriales que satisfagan las necesidades de suelo urbano para la fundación, conservación, mejoramiento y crecimiento de los centros de población, así como para dar solución al problema de los asentamientos humanos irregulares, seguridad jurídica en la tenencia y protección del patrimonio familiar.
 
-*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
-
 ###### ARTÍCULO 191.
+
+*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
 
 La ejecución de acciones para la obtención de reservas de suelo para desarrollo urbano y la vivienda adecuada y para la regularización de la tenencia de la tierra, deberá atender problemas conexos, como la falta o insuficiencia de infraestructura, equipamiento y servicios públicos y establecer un mayor control catastral y registral de las propiedades.
 
@@ -3957,15 +3957,15 @@ Las zonas de reserva deberán mantenerse inalterables, en tanto no se expidan la
 
 Igualmente, deberán mantenerse inalterables las áreas no urbanizables de los centros de población, durante el término que fije el programa de desarrollo urbano respectivo, que en ningún caso será menor de cinco años.
 
-*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
-
 ###### ARTÍCULO 200.
+
+*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
 
 Corresponde al Gobierno del Estado y a los ayuntamientos, en coordinación con la Federación y con los sectores social y privado, realizar las acciones que agilicen la adquisición o manejo de reservas territoriales para la construcción de vivienda adecuada de interés social, popular y económica y para la ejecución de obras públicas.
 
-*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
-
 ###### ARTÍCULO 201.
+
+*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con las entidades estatales competentes en materia de vivienda y regularización de la tenencia de la tierra urbana, así como los ayuntamientos o sus Institutos Municipales o Metropolitanos de Planeación Urbana, efectuará a través del Instituto Estatal de Planeación cuando éste se encuentre constituido o por sí, los estudios necesarios, a fin de determinar las necesidades que existen en el Estado de suelo urbano y reservas territoriales para ser canalizadas al desarrollo urbano y a la construcción de vivienda adecuada, tomando en cuenta los requerimientos presentes y los del futuro inmediato, los que servirán de base para su adquisición y urbanización. Asimismo, formulará un inventario de terrenos que puedan ser aprovechados en programas de desarrollo urbano, ordenamiento territorial y de vivienda, con base en las condiciones básicas de infraestructura y equipamiento urbano y la posibilidad de introducción de servicios públicos, con el menor costo y tiempo posible.
 
@@ -4739,9 +4739,9 @@ Para la apertura y funcionamiento de cualquier establecimiento en el que se pret
 
 En caso de que no se cuente con el referido equipamiento, infraestructura y demás elementos a que se refiere el párrafo anterior, el promotor podrá gestionarlo o implementarlo a su costa, conforme a lo que disponga la autoridad competente y considerando los estudios técnicos de impacto que arrojen la necesidad de medidas de remediación, mitigación o compensación.
 
-*REFORMADO, P.O. 18 DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 280.
+
+*REFORMADO, P.O. 18 DICIEMBRE DE 2023*
 
 Los estacionamientos de vehículos de los establecimientos comerciales y de servicios serán gratuitos para las personas que adquieran bienes o servicios de dichos establecimientos.
 
@@ -4975,9 +4975,9 @@ Una vez otorgada la licencia de uso de suelo, si se detectara a través del proc
 
 Los ayuntamientos supervisarán e inspeccionarán la ejecución de los proyectos y vigilarán en todo tiempo que las obras públicas, privadas y demás actividades estén de acuerdo con los respectivos lineamientos señalados en la legislación correspondiente, en los programas de desarrollo urbano y ordenamiento del territorio y en las licencias de uso de suelo.
 
-*REFORMADO, P.O. 20 FEBRERO DE 2024*
-
 ###### ARTÍCULO 301.
+
+*REFORMADO, P.O. 20 FEBRERO DE 2024*
 
 El Ayuntamiento respectivo, revocará la licencia de uso de suelo, en los siguientes casos:
 
@@ -6021,9 +6021,9 @@ El área verde en condominios horizontales será el resultado de aplicar el quin
 
 Las áreas verdes que sean donadas a los municipios al interior de los fraccionamientos especiales, serán entregadas en concesión gratuita a la administración de los mismos, con la obligación de conservarlas y únicamente aprovecharlas para ese destino, a fin de incrementar la calidad del ambiente en la zona. Esta obligación y restricción deberá señalarse en la autorización respectiva.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 382.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Los fraccionadores y promotores de fraccionamientos especiales podrán formalizar en escritura pública las donaciones por etapas, previa autorización de la Dirección Municipal. En todos los casos, la escritura pública se llevará a cabo con el Notario Público que autorice la Dirección Municipal, y los gastos y honorarios de escrituración serán cubiertos en su totalidad por los fraccionadores al momento de la firma de las escrituras.
 

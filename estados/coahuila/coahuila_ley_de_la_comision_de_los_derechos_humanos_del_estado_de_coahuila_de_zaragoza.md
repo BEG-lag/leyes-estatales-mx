@@ -126,9 +126,9 @@ La Comisión resolverá con libertad los asuntos de su competencia, sin interfer
 
 La Comisión es un organismo público autónomo frente a cualquier órgano del gobierno federal, estatal y municipal. Por tanto, su competencia no podrá ser vulnerada o restringida por dichos gobiernos.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2009*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2009*
 
 La Comisión podrá promover controversias constitucionales y acciones de inconstitucionalidad locales, en los términos que establece el artículo 158, fracción I, supuesto número 8, y fracción II, supuesto número 1, inciso d, de la Constitución Política del Estado y demás disposiciones aplicables.
 
@@ -220,9 +220,9 @@ II. Contribuir al fortalecimiento de las convicciones humanistas, sociales y dem
 
 III. Coadyuvar al establecimiento de las garantías necesarias para asegurar que los Derechos Humanos de las personas que se encuentren en el territorio del Estado de Coahuila, sean reales, equitativos y efectivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 La Comisión tiene competencia en todo el territorio del Estado, y conocerá de oficio o a petición de parte, de las quejas en contra de actos u omisiones de naturaleza administrativa provenientes de cualquier autoridad o servidor público.
 
@@ -422,9 +422,9 @@ LA PRESIDENCIA DE LA COMISIÓN
 
 Al frente de la Comisión y del Consejo habrá un Presidente que será designado por el Congreso en los términos previstos en esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Para ser designado Presidente se deberán satisfacer los siguientes requisitos:
 
@@ -460,9 +460,9 @@ X. Haber cumplido en todos sus términos, con el procedimiento de designación p
 
 XI. Haber residido en el Estado cuando menos los tres años anteriores a la fecha de la designación, salvo que se haya ausentado por razones de servicio en los gobiernos estatal, federal o municipal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente será elegido por el voto de la mayoría de los legisladores presentes, el período será de seis años y podrá ser ratificado exclusivamente para un segundo período. Para tales efectos, la comisión correspondiente del Congreso del Estado, procederá a realizar una amplia auscultación entre las organizaciones sociales representativas de los distintos sectores de la sociedad, así como entre los organismos públicos y privados promotores o defensores de los derechos humanos e instituciones públicas y privadas de educación superior en el Estado.
 
@@ -474,31 +474,31 @@ Con base en dicha auscultación, la comisión correspondiente del Congreso del E
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2013)
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Quien haya sido designado como Presidente rendirá la protesta de ley ante el Pleno del Congreso, o en sus recesos, ante la Diputación Permanente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Para determinar sobre la ratificación o no del Presidente y de los Consejeros, cuando proceda, el Pleno del Congreso o, en su caso, la Diputación Permanente, veinte días naturales anteriores a la fecha en que concluya el período, designará una comisión de diputados a efecto de que, con base en los informes que ante el Congreso hubiere presentado la Comisión, evalúe el ejercicio de su titular y de los Consejeros.
 
 *DEROGADO, P.O. 12 DE ABRIL DE 2013*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Con base en la propuesta realizada por la comisión a que se refiere el artículo que antecede, el Presidente será ratificado en la fecha en que corresponda, si obtiene el voto de la mayoría los diputados presentes del Congreso.
 
 Serán ratificados los Consejeros que obtengan los votos de la mayoría de los diputados presentes que integran al Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente tendrá las atribuciones siguientes:
 
@@ -588,45 +588,45 @@ XXX. Promover las acciones de inconstitucionalidad local, en contra de leyes de 
 
 XXXI. Las demás que le señalen la presente ley, el reglamento u otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### Artículo 37 Bis.
+
+*ADICIONADO, P.O. 14 DE AGOSTO DE 2020*
 
 Para el nombramiento de las personas que ocupen la titularidad de las Visitadurías, la Dirección General y la Secretaría Técnica, el Presidente o la Presidenta observará el principio de paridad de género; la forma y procedimiento para lograrlo, se establecerá en el Reglamento Interior de la Comisión.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Las ausencias temporales del Presidente sólo podrán durar hasta por 30 días naturales y serán suplidas, de manera interina, por el Visitador General. Si son por más tiempo, el Congreso determinará cuando se considere ausencia definitiva y procederá a la sustitución del Presidente, con observancia de lo dispuesto en esta ley.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente podrá ser destituido y, en su caso, sujeto a responsabilidades, sólo por las causas y mediante los procedimientos que establece el Título Séptimo de la Constitución Política del Estado.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente convocará a los medios de difusión, por lo menos dos veces al año, para dar a conocer las recomendaciones emitidas, los acuerdos de no responsabilidad y las demás acciones derivadas de sus funciones que estime pertinentes.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente presentará anualmente al Pleno del Congreso o ante la Comisión Permanente, un informe sobre las actividades que haya realizado en el período respectivo dentro de los primeros 15 días del mes de diciembre y, además, lo entregará por escrito a los titulares de los Poderes Ejecutivo y Judicial. Dicho informe será difundido en la forma más amplia para conocimiento de la sociedad.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Los informes anuales del Presidente deberán comprender una descripción resumida del número y características de las quejas que se hayan presentado, los efectos del trabajo de conciliación, las investigaciones realizadas, las recomendaciones y los acuerdos de no responsabilidad que se hubiesen formulado, los resultados obtenidos, así como las estadísticas, los programas desarrollados y demás datos que se consideren convenientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Tanto el Congreso como los titulares de los Poderes Ejecutivo y Judicial, podrán formular comentarios y observaciones a los informes de la Comisión, pero no estarán facultados para dirigirle instrucciones específicas.
 
@@ -638,9 +638,9 @@ APARTADO PRIMERO
 
 EL CONSEJO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El Consejo se integrará por seis Consejeros propietarios y seis suplentes, los cuales deberán ser elegidos bajo el principio de paridad de género. Las formulas se integrarán del mismo género, y el Presidente o Presidenta.
 
@@ -648,9 +648,9 @@ El Presidente lo será también del Consejo.
 
 El titular de la Secretaría Técnica, lo será también del Consejo. Participará en las sesiones que éste celebre con voz, pero sin voto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Para ser Consejero, propietario o suplente, se deberán reunir los siguientes requisitos:
 
@@ -672,15 +672,15 @@ VI. No haber sido condenado por delito doloso que amerite pena de prisión de m�
 
 VII. No ser Secretario de Estado, ni Fiscal General del Estado, Fiscal Especializado, Subsecretario o Director en la Administración Pública Federal, Estatal o Municipal, a menos que se separe de su encargo con un año de anticipación al día de su nombramiento.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Las y los Consejeros, propietarios y suplentes, serán designados por el Pleno del Congreso, cuyas fórmulas serán del mismo género. Durarán en su cargo seis años y podrán ser ratificados exclusivamente para un segundo período.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 La designación de las y los Consejeros, se hará por el Congreso del Estado, elegidos por el voto de la mayoría de los legisladores presentes. Para este efecto, la comisión correspondiente del Congreso del Estado, previa auscultación a los sectores sociales, propondrá a las y los candidatos para ocupar el cargo o, en su caso, la ratificación de quienes ocupen el cargo de Consejeras y Consejeros en ese momento.
 
@@ -688,15 +688,15 @@ Con base en la misma propuesta, el Congreso designará a seis consejeras y conse
 
 *DEROGADO, P.O. 14 DE AGOSTO DE 2020*
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
 
 Las personas designadas como Consejeras y Consejeros propietarios y suplentes, rendirán protesta de ley ante el Pleno del Congreso, o en sus recesos, ante la Diputación Permanente.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
 
 Las y los Consejeros propietarios recibirán un estipendio pecuniario por el cumplimiento de las comisiones que se les asignen.
 
@@ -808,9 +808,9 @@ APARTADO SEGUNDO
 
 LAS COMISIONES DEL CONSEJO
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Los Consejeros integrarán las comisiones que se acuerden por los mismos para el análisis, estudio y opinión de los asuntos que se les encomienden. Por tanto, las comisiones del Consejo tendrán por objeto resolver sobre las consultas que se les formulen, así como emitir las opiniones que se les soliciten por el propio Consejo o el Presidente.
 
@@ -828,9 +828,9 @@ Las comisiones del Consejo podrán auxiliarse del personal administrativo, técn
 
 En todo caso, el personal que integre cada una de las comisiones deberá ser profesional y especializado en la materia u objeto de la comisión.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 61 bis.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Cada Comité Regional se integrará a su vez con los integrantes de los Comités Municipales, mismos que serán propuestos por el Presidente para su aprobación por el Consejo Consultivo, previo cumplimiento de los requisitos que se establecen en el Acuerdo que crea los Comités Regionales y los Comités Municipales.
 
@@ -946,9 +946,9 @@ IX. Realizar las acciones que le sean encomendadas, a efecto de supervisar el re
 
 X. Las demás que les señale la presente ley, el reglamento u otros ordenamientos aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente y los Visitadores no podrán ser enjuiciados o reconvenidos, en ningún tiempo ni por ninguna autoridad, con motivo de las opiniones o recomendaciones que emitan en el ejercicio de su función pública.
 
@@ -1080,9 +1080,9 @@ IV. Haber residido en el Estado cuando menos un año anterior a la fecha de la d
 
 V. No haber sido condenado por delito doloso que amerite pena de prisión de más de un año; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime la buena fama en concepto público, inhabilitará para el cargo cualquiera que haya sido la pena.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTICULO 79.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El ejercicio de las funciones del Presidente, de los Visitadores, del Director General, del Secretario Técnico y del titular de la Contraloría, son incompatibles con el desempeño de cualquier otro cargo, empleo o comisión de la federación, del Estado, los municipios o de organismos políticos, sociales o privados, así como con el ejercicio libre de su profesión, exceptuando las actividades académicas y honoríficas.
 
@@ -1150,15 +1150,15 @@ Las personas podrán acceder a los servicios que presta la Comisión sin necesid
 
 ##### SECCIÓN PRIMERA · EL PROCEDIMIENTO
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Para la defensa y promoción de los derechos humanos se observarán los principios de universalidad, interdependencia, indivisibilidad y progresividad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 El procedimiento que se siga ante la Comisión deberá ser breve, sencillo y gratuito; sólo estará sujeto a las mínimas formalidades que se requieran en la investigación de los hechos buscando siempre la conciliación. Se tramitará además, de acuerdo con los principios de inmediatez, concentración y rapidez procurando el contacto directo con quejosos y autoridades, para evitar la dilación de las comunicaciones escritas.
 
@@ -1222,9 +1222,9 @@ Tratándose de personas que no hablen o entiendan correctamente el idioma españ
 
 Será competente para conocer de una queja, la Visitaduría Regional o la Itinerante del lugar en que se cometió el acto o la omisión violatoria de Derechos Humanos.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 En aquellos casos en que se requiera, por la gravedad de la violación a los Derechos Humanos contenida en la queja o, por circunstancias que permitan una mayor eficiencia en la atención de la misma, el Presidente podrá determinar que un procedimiento específico se tramite por la Visitaduría Itinerante, a fin de hacer más expedita su resolución.
 
@@ -1248,9 +1248,9 @@ SUBAPARTADO PRIMERO
 
 LA INTERVENCIÓN DE OFICIO DE LA COMISIÓN
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Cuando por algún medio se haga del conocimiento público un acto u omisión de alguna autoridad o servidor público, estatal o municipal, que se presuma como violación grave de los Derechos Humanos de alguna persona o grupo de ellas, el Presidente instruirá al Visitador o Visitadores que estime necesarios para que, de inmediato, inicien una investigación preliminar.
 
@@ -1356,9 +1356,9 @@ En tal circunstancia, el Visitador correspondiente, de conformidad con la ley de
 
 Las autoridades y servidores públicos que están obligados a proporcionar información y datos a la Comisión, serán responsables penal y administrativamente por los actos u omisiones en que incurran durante y con motivo de la tramitación de quejas ante la Comisión de Derechos Humanos del Estado, para lo cual se estará a lo dispuesto en las disposiciones constitucionales y legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 116.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Cuando sean reiteradas las actitudes u omisiones que impliquen conductas evasivas o de entorpecimiento al cauce normal de las investigaciones, por parte de las autoridades y servidores públicos que deban intervenir o colaborar con los Visitadores, no obstante los requerimientos que éstos les hubieren formulado, el Presidente podrá exigir un informe especial al superior jerárquico de dichas autoridades o servidores públicos que hayan actuado en desacato.
 
@@ -1402,9 +1402,9 @@ SUBAPARTADO SEGUNDO
 
 LA RESOLUCIÓN DEL PROCESO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2013*
 
 Concluida la investigación, en un plazo no mayor a quince días, el Visitador correspondiente, formulará en su caso, un proyecto de recomendación o un acuerdo de no responsabilidad, en el cual se analizarán los hechos, los argumentos y pruebas así como los elementos de convicción y las diligencias practicadas, a fin de determinar si las autoridades o servidores públicos han violado o no los derechos humanos de los afectados.
 
@@ -1420,9 +1420,9 @@ Las conclusiones del expediente, que serán la base de las recomendaciones, esta
 
 En el proyecto de recomendación se señalarán las medidas que procedan para la efectiva restitución a los afectados en sus Derechos Humanos y, en su caso, para la reparación de los daños y perjuicios que se hubiesen ocasionado.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El proyecto de recomendación será presentado al Visitador General para que éste, en un plazo de diez días hábiles, lo turne al Presidente para su consideración final.
 
@@ -1462,9 +1462,9 @@ La Comisión no está obligada a entregar ninguna de sus pruebas a la autoridad 
 
 Las recomendaciones y los acuerdos de no responsabilidad, se referirán a casos concretos; por lo tanto, las autoridades no podrán aplicarlos a otros casos, por analogía o por mayoría de razón.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 133 bis.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 La Comisión podrá denunciar ante el Ministerio Público o la autoridad administrativa que corresponda la reiteración de las conductas cometidas por una misma autoridad o servidor público, que hayan sido materia de una recomendación previa que no hubiese sido aceptada o cumplida.
 
@@ -1476,9 +1476,9 @@ LAS NOTIFICACIONES
 
 La Comisión notificará inmediatamente a los quejosos los resultados de la investigación, la recomendación que haya dirigido a las autoridades o servidores públicos responsables de las violaciones respectivas, la aceptación y la ejecución que se haya dado a la misma, así como, en su caso, el acuerdo de no responsabilidad.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 135.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente deberá publicar en la gaceta que edite, en su totalidad o en forma resumida, las recomendaciones y los acuerdos de no responsabilidad que se emitan. En casos excepcionales, podrá determinar si los mismos sólo deban comunicarse a los interesados, de acuerdo con las circunstancias del propio caso.
 
@@ -1596,9 +1596,9 @@ III. El Presidente, con vista en el proyecto que le sea remitido por el Visitado
 
 LOS CRITERIOS GENERALES
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 Los criterios generales que sean emitidos por el Presidente, serán de observancia obligatoria para sus órganos directivos y ejecutivos.
 
@@ -1624,9 +1624,9 @@ II. Cuando se le expida una nueva disposición constitucional o legal, aplicable
 
 ##### SECCIÓN CUARTA · LA COMPILACIÓN Y SISTEMATIZACIÓN DE LOS CRITERIOS GENERALES
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2013*
 
 El Presidente, por conducto de la Visitaduría General, emitirá las circulares bajo las cuales se glosarán los criterios generales
 

@@ -251,9 +251,9 @@ II.- Los que en forma expresa determine el Ayuntamiento por acuerdo de cabildo o
 
 Queda prohibido instalar establecimientos cuyo giro sea la venta o consumo de bebidas alcohólicas en bienes del dominio público de la Federación, del Estado o del Municipio o edificios de la beneficencia pública, a excepción de aquellos dedicados a espectáculos, eventos culturales o centros de recreación, donde conforme su naturaleza lo autorice el Ayuntamiento respectivo, indicando las modalidades y limitaciones que considere necesarios para esas actividades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2025*
-
 ###### ARTICULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2025*
 
 Para el caso de nuevos establecimientos que se encuentren comprendidos en la fracción I del Artículo 11 de esta Ley, no se otorgará licencia si se encuentran situados a una distancia menor de ciento cincuenta metros a la redonda de escuelas, hospitales, templos, cuarteles, centros de atención de adicciones, centros de reinserción social y hospicios o que se encuentren adyacentes o frente a este tipo de establecimientos o fábricas en que presten sus servicios trabajadores.
 
@@ -387,9 +387,9 @@ VIII.- Cancelación de la licencia, permiso, autorización o empadronamiento mun
 
 Las sanciones señaladas en el artículo anterior no constituyen obligación de la autoridad para aplicarla en forma progresiva, éstas se impondrán sin respetar orden alguno y atendiendo a la gravedad de la falta.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 Cuando el infractor demuestre fehacientemente ser jornalero, obrero, trabajador no asalariado o pensionado, la multa no excederá de una vez el valor diario de la unidad de medida y actualización.
 

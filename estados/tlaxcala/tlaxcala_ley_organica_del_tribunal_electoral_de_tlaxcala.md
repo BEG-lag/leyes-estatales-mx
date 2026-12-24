@@ -911,23 +911,23 @@ XVII. Las demás que le encomiende el Magistrado, el Reglamento y las demás dis
 
 #### CAPÍTULO XIII · DE LA REMUNERACIÓN A LOS INTEGRANTES y AL PERSONAL DEL TRIBUNAL
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 Los Magistrados, el Secretario de Acuerdos y demás personal judicial electoral en el ejercicio efectivo de sus funciones, recibirán durante su encargo, una remuneración irrenunciable, en términos del artículo 127 de la Constitución Federal, que no podrá ser disminuida durante éste y no podrá ser mayor a la recibida por la persona titular del Ejecutivo Federal, conforme a los principios de austeridad y racionalidad en el gasto, incluso las relativas a la conclusión del encargo; asimismo, se deberá observar lo dispuesto en el apartado C del artículo 95 de la Constitución Local.
 
 Para tal efecto, el Órgano de Fiscalización Superior deberá proporcionar la información necesaria al Tribunal para el debido cumplimiento de esta disposición.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 El personal administrativo, en el ejercicio de sus funciones, recibirán durante su encargo una remuneración irrenunciable, en términos del artículo 127 de la Constitución Federal, que no podrá ser disminuida durante éste, y será aprobada por los magistrados con base a la disponibilidad presupuestal.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 El Presidente en el ámbito de sus competencias, podrá proponer otras categorías de personal jurídico para atender las necesidades del Tribunal, de acuerdo con las partidas autorizadas en el presupuesto, quienes recibirán durante su encargo una remuneración irrenunciable, en términos de artículo 127 de la Constitución Federal, que no podrá ser disminuida durante éste, y será aprobada por los magistrados con base a la disponibilidad presupuestal.
 
@@ -1053,9 +1053,9 @@ V. Las demás que les señale esta ley, el Reglamento y demás disposiciones leg
 
 #### CAPÍTULO XIX · DE LA COMISIÓN DE TRANSPARENCIA
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 A la Comisión de Transparencia le corresponderá promover las acciones tendientes al fortalecimiento de la cultura de transparencia.
 
@@ -1161,9 +1161,9 @@ V. Políticas orientadas a erradicar los estereotipos de género.
 
 Los integrantes de la Comisión de Igualdad de género durarán en su encargo un año y serán rotados por otros miembros del Tribunal y rendirán semestralmente un informe al Presidente relativo a las actividades realizadas.
 
-*REFORMADA DENOMINACIÓN, P.O. 26 DE NOVIEMBRE DE 2024*
-
 ### TÍTULO TERCERO · DE LAS DIRECCIONES, ESCUELA, UNIDADES Y PERSONAL ADSCRITO A LA PRESIDENCIA
+
+*REFORMADA DENOMINACIÓN, P.O. 26 DE NOVIEMBRE DE 2024*
 
 #### CAPÍTULO I · DE LA DIRECCIÓN DE ADMINISTRACIÓN
 
@@ -1571,9 +1571,9 @@ La Defensoría Pública Electoral estará a cargo de una o más personas Defenso
 
 Los servicios de la Defensoría Pública serán gratuitos y se proporcionarán a petición de parte. La solicitud de servicio se deberá presentar mediante los canales institucionales que para tal efecto se establezcan en el protocolo de actuación respectivo.
 
-*REFORMADO , P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 98 Quáter.
+
+*REFORMADO , P.O. 02 DE DICIEMBRE DE 2026*
 
 Las personas Defensoras Públicas serán designadas por el pleno del Tribunal Electoral de Tlaxcala, a propuesta del presidente o presidenta y deberán cumplir los requisitos siguientes:
 
@@ -1587,9 +1587,9 @@ IV. Tener como mínimo cinco años de experiencia profesional en materia elector
 
 V. Acreditar que se cuenta con las competencias para brindar los servicios de la Defensoría Pública.
 
-*REFORMADO , P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 98 Quinquies.
+
+*REFORMADO , P.O. 02 DE DICIEMBRE DE 2026*
 
 La o las personas Defensoras Públicas, tendrán las facultades siguientes:
 

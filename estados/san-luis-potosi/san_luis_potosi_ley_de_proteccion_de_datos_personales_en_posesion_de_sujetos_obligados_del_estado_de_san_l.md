@@ -23,9 +23,9 @@ audit_note: 'La Ley General de Protección de Datos Personales en Posesión de S
 
 #### Capítulo Único · De los ámbitos de validez subjetivo, objetivo y territorial de la Ley
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 1º.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2017*
 
 Objeto
 
@@ -199,9 +199,9 @@ III. Se cuente con el consentimiento expreso y por escrito del titular, o de qui
 
 IV. Sean necesarios por razones de seguridad pública, orden público, salud pública o salvaguarda de derechos de terceros.
 
-*REFORMADO, P.O. 14 DE MARZO DE 2023*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADO, P.O. 14 DE MARZO DE 2023*
 
 Tratamiento de datos personales de niñas, niños y adolescentes
 
@@ -231,9 +231,9 @@ La aplicación e interpretación de la presente Ley se realizará conforme a lo 
 
 Supletoriedad
 
-*REFORMADO, P.O. 05 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 05 DE JUNIO DE 2021*
 
 A falta de disposición expresa en la presente Ley, se aplicarán de manera supletoria las disposiciones: del Código de Procedimientos Civiles del Estado de San Luis Potosí; y el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -369,9 +369,9 @@ Obtención del consentimiento cuando los datos personales se recaben indirectame
 
 Cuando el responsable recabe datos personales indirectamente del titular y se requiera de su consentimiento conforme al artículo 19 de la presente Ley, éste no podrá tratar los datos personales hasta que cuente con la manifestación de la voluntad libre, específica e informada del titular, mediante la cual autoriza el tratamiento de los mismos, ya sea tácita o expresa según corresponda.
 
-*REFORMADO, P.O. 14 DE MARZO DE 2023*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 14 DE MARZO DE 2023*
 
 Consentimiento de niñas, niños y adolescentes; estado de interdicción o incapacidad declarada por ley
 
@@ -845,9 +845,9 @@ En cualquier momento, el titular o su representante podrán solicitar al respons
 
 El ejercicio de los derechos ARCO por persona distinta a su titular o a su representante, será posible, excepcionalmente, en aquellos supuestos previstos por disposición legal, o en su caso, por mandato judicial.
 
-*REFORMADO, P.O. 14 DE MARZO DE 2023*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 14 DE MARZO DE 2023*
 
 Ejercicio de derechos ARCO de niñas, niños y adolescentes
 
@@ -1411,9 +1411,9 @@ Cuando persista la negativa de colaboración, la Unidad de Transparencia lo har�
 
 Medidas especiales para grupos vulnerables
 
-*REFORMADO, P.O. 06 DE MARZO DE 2021*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 06 DE MARZO DE 2021*
 
 El responsable respetará, protegerá y garantizará que las personas con algún tipo de discapacidad o grupos vulnerables, puedan ejercer, en igualdad de circunstancias, su derecho a la protección de datos personales, para lo cual deberá promover acuerdos con instituciones públicas especializadas que pudieran auxiliarle en la recepción, trámite y entrega de las respuestas a solicitudes para el ejercicio de los derechos ARCO en lengua indígena, braille o cualquier formato accesible correspondiente, en forma más eficiente.
 

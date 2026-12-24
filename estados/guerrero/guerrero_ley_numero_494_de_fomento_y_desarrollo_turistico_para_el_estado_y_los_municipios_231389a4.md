@@ -94,9 +94,9 @@ g) Las autoridades competentes del Gobierno Federal, en lo que les corresponda;
 
 Quedan incluidos dentro de esta clasificación todas las dependencias, entidades, órganos y organismos de cada Sujeto Obligado.
 
-*REFORMADO, P.O. EDICIÓN No. 29 ALCANCE IV, MARTES 11 DE ABRIL DE 2023*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. EDICIÓN No. 29 ALCANCE IV, MARTES 11 DE ABRIL DE 2023*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -516,9 +516,9 @@ A los Ayuntamientos les corresponderá establecer en su ámbito programas que im
 
 En apego a la Ley Número 817, para las Personas con Discapacidad del Estado de Guerrero, o como en el futuro se le denomine, la Secretaría con el apoyo y en coordinación de las dependencias y entidades federales, estatales y municipales competentes, promoverá la prestación de servicios turísticos con accesibilidad, que tengan por objeto beneficiar a la población con alguna discapacidad.
 
-*REFORMADO PÁRRAFO PRIMERO P.O. No. 29, MARTES 11 DE ABRIL DE 2017*
-
 ###### Artículo 25.
+
+*REFORMADO PÁRRAFO PRIMERO P.O. No. 29, MARTES 11 DE ABRIL DE 2017*
 
 Es obligación de los prestadores de servicios turísticos, hacer que las personas con discapacidad cuenten con los servicios e instalaciones con accesibilidad conforme a la legislación, regulaciones administrativas y Normas Oficiales Mexicanas vigentes.
 
@@ -532,9 +532,9 @@ La Secretaría y los Ayuntamientos, vigilarán que lo dispuesto en este capítul
 
 Las dependencias y entidades de la Administración Pública del Estado y de los Municipios promoverán entre sus trabajadores el turismo social y el accesible.
 
-*ADICIONADO, P.O. EDICIÓN No. 44 ALCANCE II, MARTES 02 DE JUNIO DE 2026*
-
 ###### Artículo 26 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 44 ALCANCE II, MARTES 02 DE JUNIO DE 2026*
 
 Será obligación de las autoridades de la administración pública estatal y municipal, garantizar la protección, equipamiento y mantenimiento de las playas incluyentes en nuestro Estado de Guerrero.
 
@@ -674,9 +674,9 @@ Por su importancia en la generación y derrama de ingresos, la Secretaría, en c
 
 #### CAPÍTULO VIII · Del Alojamiento Turístico Eventual
 
-*REFORMADO, P.O. EDICIÓN No. 29 ALCANCE IV, MARTES 11 DE ABRIL DE 2023*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. EDICIÓN No. 29 ALCANCE IV, MARTES 11 DE ABRIL DE 2023*
 
 Los alojadores turísticos eventuales deberán cumplir con la normatividad en materia de turismo aplicable y contribuir con el impuesto sobre el hospedaje que establece la Ley de Hacienda del Estado de Guerrero.
 
@@ -690,9 +690,9 @@ Los alojadores turísticos eventuales deberán acreditar que cuentan con un segu
 
 Si el servicio es prestado a través de plataformas digitales, bastará acreditar que la persona física o moral se encuentra registrada en una plataforma que ofrece una protección con las mismas características señaladas en el párrafo anterior, en todas las reservaciones activas, para tener por cumplido este requisito.
 
-*REFORMADO, P.O. EDICIÓN No. 29 ALCANCE IV, MARTES 11 DE ABRIL DE 2023*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. EDICIÓN No. 29 ALCANCE IV, MARTES 11 DE ABRIL DE 2023*
 
 43\. Los alojadores turísticos eventuales se inscribirán en el Padrón Estatal de Alojamiento Turístico Eventual, en el formato en línea que determine la Secretaría, debiendo presentar lo siguiente:
 
@@ -1278,9 +1278,9 @@ Los Registros Nacional y Estatal de Turismo, son los catálogos públicos de pre
 
 En términos de la Ley General de Turismo, corresponde al Gobierno del Estado y los Municipios de Guerrero la operación del Registro Nacional de Turismo, en concurrencia y coordinación con la Secretaría de Turismo la cual lo regulará y coordinará. El Registro Estatal de Turismo es potestad del Estado y los Municipios de Guerrero.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 29 ALCANCE IV, 11 DE ABRIL DE 2023*
-
 ###### Artículo 113.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 29 ALCANCE IV, 11 DE ABRIL DE 2023*
 
 La inscripción a los Registros Nacional y Estatal de Turismo será obligatoria para los prestadores de servicios turísticos, quienes deberán proveer a las autoridades competentes la información que determinen las disposiciones reglamentarias correspondientes. El registro Estatal de Turismo se integrará por los Padrones Estatal de Hoteles y Restaurantes; del Tiempo Compartido y la Multipropiedad, y del Alojamiento Turístico Eventual a cargo de la Dirección General de Calidad y Regulación Turística de la Secretaría.
 

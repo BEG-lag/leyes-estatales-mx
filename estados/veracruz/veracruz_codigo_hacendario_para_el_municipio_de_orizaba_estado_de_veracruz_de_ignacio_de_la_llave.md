@@ -1393,9 +1393,9 @@ El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento
 
 A estos descuentos no se podrá adicionar el previsto en el artículo 118 de este Código.
 
-*REFORMADO, PRIMER PÁRRAFO; 10 DE ENERO DE 2014*
-
 ###### Artículo 122.
+
+*REFORMADO, PRIMER PÁRRAFO; 10 DE ENERO DE 2014*
 
 El impuesto anual a pagar no podrá ser menor a 2.5 salarios mínimos, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -4069,9 +4069,9 @@ La Tesorería será responsable de integrar la cuenta pública del Municipio, la
 
 La Tesorería determinará la forma en que se presentarán los informes para la integración de la cuenta pública, para lo cual podrá solicitar a las dependencias y entidades la información complementaria y aclaraciones que considere convenientes.
 
-*REFORMADO, G.O. 8 DE JUNIO DE 2016*
-
 ###### Artículo 382.
+
+*REFORMADO, G.O. 8 DE JUNIO DE 2016*
 
 La Comisión de Hacienda, en coordinación con la Tesorería, someterá a la consideración del Cabildo la cuenta pública municipal del ejercicio inmediato anterior, durante el mes de enero de cada año. Tratándose del último año de la administración municipal, deberán someterla a la consideración del Cabildo durante el mes de diciembre, o bien, hasta el último día del mes de enero.
 
@@ -4691,9 +4691,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 449.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 

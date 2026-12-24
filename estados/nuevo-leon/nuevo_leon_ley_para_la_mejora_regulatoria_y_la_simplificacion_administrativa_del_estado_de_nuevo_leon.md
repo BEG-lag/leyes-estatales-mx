@@ -23,9 +23,9 @@ audit_note: 'La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-20
 
 #### CAPÍTULO ÚNICO · DE LAS DISPOSICIONES GENERALES, OBJETO, ÁMBITO DE APLICACIÓN Y SUJETOS OBLIGADOS
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
 La presente Ley tiene como objetivo crear el Sistema Estatal de Mejora Regulatoria, así como establecer las disposiciones y los principios rectores de mejora regulatoria y simplificación administrativa a las que deben de sujetarse la Administración Pública Estatal, así como las bases generales concernientes a la Administración Pública Municipal, a través de la coordinación de acciones entre las autoridades y los sectores social y privado, procurando el uso de las tecnologías de la información, a fin de permitir el desarrollo económico del Estado, con base en principios de máxima eficacia y transparencia gubernamental.
 
@@ -329,9 +329,9 @@ El Consejo sesionará válidamente con la asistencia de por lo menos la mitad m�
 
 De cada sesión se levantará un acta en la cual se asentará una síntesis de las discusiones y de los acuerdos tomados por el Consejo. Las actas deberán ser firmadas por los miembros del Consejo que hayan asistido a la sesión correspondiente.
 
-*REFORMADO, P.O. 08 DE JUNIO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 08 DE JUNIO DE 2020*
 
 La Comisión es un órgano desconcentrado de la Secretaria de Economía y Trabajo, dotada de autonomía técnica, operativa y de gestión, encargada de implementar la Política Publica en la materia.
 
@@ -803,9 +803,9 @@ Una vez finalizada la Consulta Pública, la Comisión publicará las acciones de
 
 ##### SECCIÓN SEGUNDA · DE LA SIMPLIFICACIÓN DE TRÁMITES
 
-*REFORMADO, P.O. 12 DE ENERO DE 2022*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 12 DE ENERO DE 2022*
 
 Los titulares de los sujetos obligados deberán, mediante acuerdos generales publicados en la Gaceta Municipal o en el Periódico Oficial del Estado, establecer plazos de respuesta menores dentro de los máximos previstos en Leyes o reglamentos y podrán no exigir la presentación de datos y documentos previstos en las disposiciones mencionadas, cuando puedan obtener por otra vía del propio gobierno la información correspondiente. Los titulares de los sujetos obligados a nivel municipal deberán, mediante acuerdos generales o actos de Ayuntamiento, publicados en el Periódico Oficial del Estado, establecer plazos de respuesta menores dentro de los máximos previstos en Leyes o reglamentos y podrán no exigir la presentación de datos y documentos previstos en las disposiciones mencionadas, cuando puedan obtener por otra vía dentro del propio municipio o mediante acuerdos con gobierno del estado la información correspondiente.
 
@@ -903,19 +903,19 @@ VI. Brindar la documentación necesaria para dar el resolutivo final por parte d
 
 VII. Las demás que le sean encomendadas.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
-
 ###### Articulo 66.
+
+*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
 La VUC se someterá a certificación y evaluación al menos cada 3 años a través del Programa de Reconocimiento y Operación de la VUC operado por la COFEMER.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 10 DE JUNIO DE 2022*
-
 ##### SECCIÓN TERCERA · DE LA VENTANILLA ÚNICA DE ATENCIÓN A TRÁMITES CIUDADANOS (VUAT) Y DE LA VENTANILLA ÚNICA MUNICIPAL DE ATENCIÓN A TRÁMITES CIUDADANOS (VUMAT).
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 10 DE JUNIO DE 2022*
 
 ###### Artículo 67.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Se contará con un mecanismo de coordinación para atender en un solo sitio todas las gestiones ciudadanas para la realización de trámites y servicios que no involucren una atención personalizada especializada por parte de las dependencias estatales o municipales y se compondrá de la siguiente forma:
 
@@ -943,9 +943,9 @@ II. Manuales de operaciones de la VUMAT y la VUAT, en los que se describa el pro
 
 III. Resolución por parte de la autoridad en un plazo no mayor de 30 días hábiles
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 El Gobierno Estatal y el Ayuntamiento Municipal previo estudio y análisis, aprobará todos aquellos trámites que puedan ser resueltos desde la VUAT y la VUMAT a fin de simplificar la gestión e interacción del ciudadano con la autoridad municipal, cuyas operaciones deberán regirse bajo los siguientes principios:
 
@@ -965,9 +965,9 @@ V. En la integración de la VUMAT y VUAT se tomará en cuenta la opinión de la 
 
 VI. El Ayuntamiento municipal deberá exigir a la comisión Municipal establecer reportes periódicos de avances e indicadores de la VUMAT para dar seguimiento a la implementación del Programa Anual y evaluar sus resultados, los cuales se harán públicos en los portales del Municipio.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 La VUAT será el principal espacio físico y/o electrónico al que los ciudadanos tendrán acceso para gestionar los trámites ante la autoridad estatal. La VUMAT será el principal espacio físico y/o electrónico al que los ciudadanos tendrán acceso para gestionar los trámites ante la autoridad municipal, y contarán ambas con las siguientes atribuciones:
 
@@ -1175,9 +1175,9 @@ El Poder Judicial del Estado deberá contar con un sistema de gestión de inform
 
 #### CAPÍTULO SEGUNDO · DE LA MEJORA REGULATORIA EN EL PODER LEGISLATIVO
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
 El Poder Legislativo del Estado, contribuirá en el ámbito de su competencia, a la mejora regulatoria y simplificación administrativa en el Estado a través del diseño y ejecución de planes, programas y acciones, al interior de sus instituciones, las que se apegarán, en lo conducente, a las disposiciones y principios de la presente Ley y su Reglamento.
 

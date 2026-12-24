@@ -17,9 +17,9 @@ congress_last_reform: '2023-05-30'
 
 #### CAPÍTULO I · Generalidades
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
 
 La presente Ley es de orden público, interés social y observancia general en el Estado de Aguascalientes, tiene por objeto regular la ubicación, instalación, utilización y operación de videocámaras y sistemas de video vigilancia para grabar y/o captar imágenes con o sin sonido en lugares públicos o en lugares privados de acceso público, así como su posterior tratamiento de manera exclusiva por las instituciones de seguridad pública estatal y municipales, o bien por otras autoridades, en los inmuebles a su disposición o por Prestadores del Servicio de Seguridad Privada.
 
@@ -35,9 +35,9 @@ La Video Vigilancia en vías públicas será función exclusiva de los cuerpos d
 
 En lugares privados con acceso al público, se podrá solicitar a los cuerpos de seguridad pública el servicio de Video Vigilancia.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2022*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2022*
 
 El Estado garantizará y velará por la integridad de las personas que se vean involucradas por la aplicación de esta Ley y su Reglamento, respetando y salvaguardando sus derechos humanos en las fases de grabación, respaldo y uso de las imágenes y sonidos obtenidos, conjunta o separadamente, por las videocámaras y sistemas de video vigilancia de las Instituciones de Seguridad Pública, así como por empresas prestadoras del servicio de seguridad privada. En lo no previsto por la presente Ley, se aplicará supletoriamente la Ley del Procedimiento Administrativo del Estado de Aguascalientes.
 
@@ -343,9 +343,9 @@ La información obtenida por los sistemas de video vigilancia, conforme a los li
 
 Cuando de la investigación de un delito, o alguna controversia de orden civil o administrativo, pueda obtenerse información del material recabado en actividades de video vigilancia, la autoridad jurisdiccional competente podrá solicitar el material correspondiente a las instituciones públicas, empresas de seguridad privada y en general a cualquier particular, quienes tendrán la obligación de remitirla dentro del término de 24 horas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JULIO DE 2015*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JULIO DE 2015*
 
 Al realizarse cualquier grabación cumpliendo los requisitos establecidos en, esta Ley, y si en ella existen elementos útiles para la investigación de un hecho punible, será certificada por el Comité y se pondrá a disposición del Ministerio Público o la autoridad jurisdiccional correspondiente; cuando sean hechos punibles que no se persigan de oficio, se enviará a la Fiscalía General del Estado, o bien, a la Delegación de la Fiscalía General de la República, según corresponda.
 
@@ -393,9 +393,9 @@ No será necesario señalar el lugar específico en que se ubica el equipo de gr
 
 Para los efectos del segundo párrafo del Artículo 6° de la Constitución Política de los Estados Unidos Mexicanos, toda grabación realizada por actividades de Video Vigilancia se entenderá en posesión del Comité, hasta en tanto no sea puesta a disposición de las Autoridades de Procuración y Administración de Justicia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
 
 Toda grabación en la que aparezca una persona identificada o identificable, dada su naturaleza de dato personal será tratada en términos de la Ley General de Protección de Datos Personales y la Ley de Protección de Datos Personales en Posesión de los Sujetos obligados del Estado de Aguascalientes y sus Municipios.
 
@@ -429,9 +429,9 @@ La oposición al tratamiento de sus datos personales será procedente cuando la 
 
 También tendrán derecho a acceder a alguna grabación en los términos de este Capítulo y el Reglamento, las personas que razonablemente consideren que en alguna grabación existen datos referentes a una afectación que hayan sufrido en sus bienes o derechos.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2023*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2023*
 
 El ejercicio de los derechos establecidos en el presente Capítulo, podrá ser negado mediante resolución del Comité, en virtud de los peligros que pudieran derivarse para la Seguridad Pública del Estado y Municipios, así como para la protección de los derechos y libertades de terceros o las necesidades de las investigaciones que se estén realizando.
 

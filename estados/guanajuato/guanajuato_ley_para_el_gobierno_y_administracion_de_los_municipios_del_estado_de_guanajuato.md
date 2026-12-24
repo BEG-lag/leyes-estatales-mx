@@ -337,9 +337,9 @@ VI. Las demás que dispongan las leyes, reglamentos y disposiciones administrati
 
 El municipio libre será gobernado y administrado por un Ayuntamiento cuyas personas integrantes se elegirán por sufragio universal, libre, secreto y directo mediante los principios de mayoría relativa y de representación proporcional, de conformidad con la Constitución del Estado y la Ley de Instituciones y Procedimientos Electorales para el Estado de Guanajuato.
 
-*REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Integración
 
@@ -657,9 +657,9 @@ XI. Las demás que le señalen esta Ley y otras disposiciones legales.
 
 Comisión instaladora
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 30.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 En la última sesión ordinaria del mes inmediato anterior a la fecha de terminación del mandato del Ayuntamiento saliente, se nombrará una comisión plural con los titulares de las regidurías y de la sindicatura, que fungirá como comisión instaladora del Ayuntamiento electo.
 
@@ -737,9 +737,9 @@ Integración total del ayuntamiento
 
 El Ayuntamiento instalado, sin la totalidad de sus integrantes propietarios electos, procederá de inmediato a notificar a los ausentes para que asuman su cargo en un plazo no mayor de quince días hábiles, si no se presentan, transcurrido este plazo, serán llamados sus suplentes, quienes entrarán en ejercicio definitivo.
 
-*REFORMADO, P.O. 29 D EMAYO DEL 2026*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 29 D EMAYO DEL 2026*
 
 Falta absoluta de la persona titular de la presidencia municipal
 
@@ -897,9 +897,9 @@ DEL AYUNTAMIENTO Y SERVIDORAS PÚBLICAS MUNICIPALES
 
 Licencias
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 50.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Las personas titulares de la sindicatura y regidurías podrán solicitar licencias mayores a quince días y hasta por dos meses, para lo cual se llamará a sus suplentes. Al término del plazo de la licencia concedida, la persona con el carácter de propietaria deberá integrarse de inmediato a su cargo.
 
@@ -909,9 +909,9 @@ Para licencias superiores a dos meses, se someterá a aprobación del Ayuntamien
 
 Vacante de las personas titulares de la sindicatura y regidurías
 
-*REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Cuando por causa justificada alguna de las personas titulares de la sindicatura y regidurías dejaren de desempeñar el cargo, éste será cubierto por su suplente. En el caso de las personas titulares de la sindicatura y regidurías y, a falta tanto del propietario como del suplente, se estará a lo que el Congreso del Estado defina.
 
@@ -925,9 +925,9 @@ Asimismo, la persona titular de la presidencia municipal o quien se encuentre de
 
 De la presidencia municipal provisional
 
-*REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 En el caso de falta de la persona titular de la presidencia municipal, por licencia o causa justificada, por más de quince días y hasta por sesenta y cinco días, asumirá el cargo de titular de la presidencia municipal provisional, la persona titular de la sindicatura. En tal caso, se llamará a la persona suplente, quien ocupará el cargo de la sindicatura.
 
@@ -967,9 +967,9 @@ El nombramiento de la persona con el carácter de interino o sustituto podrá re
 
 Renuncia o excusa del cargo
 
-*REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Las personas titulares de la presidencia municipal, sindicatura o regidurías del Ayuntamiento, sólo por causa justificada a juicio del Congreso del Estado o de la Diputación Permanente, en su caso, podrán renunciar o excusarse del cargo.
 
@@ -1071,9 +1071,9 @@ El procedimiento para decretar la revocación del mandato de alguna o algunas de
 
 Suplencia por revocación
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 68.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Decretada la revocación del mandato de cualquiera de las personas titulares de la sindicatura o regidurías, el Ayuntamiento llamará a su suplente, para que rinda la protesta y ocupe el cargo, dentro de las cuarenta y ocho horas siguientes a la notificación de la resolución del Congreso del Estado.
 
@@ -1165,9 +1165,9 @@ IV. El índice y el contenido.
 
 Comisiones
 
-*REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Se entiende por comisión a los órganos internos del Ayuntamiento, conformados por las personas titulares de la sindicatura y regidurías, cuya integración deberá reflejar los principios de pluralidad, proporcionalidad y paridad de género del Ayuntamiento.
 
@@ -1545,9 +1545,9 @@ Se deberá contar para las sesiones públicas con el espacio físico que permita
 
 Quórum para sesionar
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 102.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Las sesiones del Ayuntamiento serán válidas con la asistencia de más de la mitad de la totalidad de las personas integrantes del Ayuntamiento, presidiéndola la persona titular de la presidencia municipal. En su ausencia será suplido por la persona titular de la sindicatura, auxiliado por la persona titular de la Secretaría del Ayuntamiento.
 
@@ -1757,9 +1757,9 @@ XII. Las demás que le señalen esta u otras leyes, reglamentos, bandos municipa
 
 Si el Ayuntamiento lo estimare procedente, solicitará su comparecencia a efecto de que informe de los asuntos materia de su competencia. Por lo que se refiere a casos urgentes, deberá informar inmediatamente de los mismos a la persona titular de la presidencia municipal, quien los hará de conocimiento del Ayuntamiento.
 
-*ARTICULO ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 118 Bis.
+
+*ARTICULO ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Subdelegaciones municipales
 
@@ -2041,9 +2041,9 @@ Las cartas de origen o constancias de identidad se expedirán en atención a los
 
 De las ausencias de la persona titular de la Secretaría de Ayuntamiento
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Las suplencias de la persona titular de la Secretaría de Ayuntamiento, serán reguladas en el reglamento respectivo, cuando sean diversas a lo señalado en el párrafo segundo del artículo 52 de esta Ley.
 
@@ -3197,9 +3197,9 @@ II. Por no iniciar la prestación del servicio público, una vez otorgada la con
 
 Procedimiento de revocación y caducidad de concesión
 
-*PÁRRAFO REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 227.
+
+*PÁRRAFO REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 El procedimiento de revocación y caducidad de las concesiones de servicios públicos se resolverá por el Ayuntamiento, con sujeción a los siguientes:
 
@@ -3375,9 +3375,9 @@ Una vez aprobada la donación por el Ayuntamiento se deberá formalizar en escri
 
 En el caso de la donación, en el acuerdo correspondiente se deberá establecer la cláusula de reversión.
 
-*ARTICULO ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 240 Bis.
+
+*ARTICULO ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Donación de semovientes
 

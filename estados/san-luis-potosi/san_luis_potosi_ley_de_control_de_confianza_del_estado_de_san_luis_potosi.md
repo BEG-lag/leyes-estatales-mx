@@ -161,9 +161,9 @@ VII. Las demás que establezcan las disposiciones normativas aplicables.
 
 VIII. Realizar los procesos de evaluación y expedir la Certificación Estatal de Integridad y Confiabilidad para Postulación Democrática respecto de personas aspirantes a cargos de elección popular, conforme a lo previsto en esta Ley y la legislación electoral aplicable.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 14 BIS.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
 La evaluación de control de confianza aplicada a personas aspirantes a cargos de elección popular, iniciará a petición de parte interesada cuando ésta así lo decida y se realizará conforme a lo señalado en el artículo 6º de esta Ley, así como por los lineamientos que al efecto expida el Centro y se regirá por lo siguiente:
 
@@ -203,9 +203,9 @@ Los servidores públicos e integrantes de las instituciones de seguridad privada
 
 Si de los procesos de evaluación se advierte la existencia de conductas que pudieran ser constitutivas de responsabilidad administrativa o de algún delito, las autoridades competentes de las instituciones a las que esté adscrito el sujeto evaluado deberán presentar las denuncias que correspondan ante las autoridades competentes. El incumplimiento de lo anterior será sancionado con remoción o destitución del cargo, independientemente de otras responsabilidades.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2022*
 
 Una vez que las instituciones de seguridad pública y empresas de seguridad privadas, reciban los resultados de las evaluaciones practicadas a su personal, y cuando en el caso resulte procedente aplicar alguna sanción derivada del resultado de las mismas, atenderán a lo dispuesto en el numeral 11 de la presente Ley, e iniciarán bajo su más estricta responsabilidad los procedimientos administrativos correspondientes, dentro de los siguientes tres meses contados a partir de la recepción de los resultados.
 

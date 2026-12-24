@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 1°.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La presente ley tiene por objeto regular la educación que imparten el Estado, los municipios, los organismos descentralizados y los órganos desconcentrados, así como los particulares. Sus disposiciones son de orden público e interés social.
 
@@ -36,9 +36,9 @@ Toda persona tendrá derecho a recibir educación de calidad en condiciones de e
 
 En el sistema educativo estatal deberá asegurarse la participación activa del educando, así como de todos los involucrados en el proceso educativo, estimulando su iniciativa y su sentido de responsabilidad social, para alcanzar los fines a que se refiere esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 El Estado está obligado a prestar los servicios educativos de calidad para que toda la población pueda cursar la educación preescolar, primaria, secundaria y media superior. Los municipios, en el ámbito de sus atribuciones, podrán ofrecer estos servicios.
 
@@ -48,9 +48,9 @@ Las autoridades educativas buscarán extender los servicios de educación inicia
 
 La educación es un servicio público. Todos los habitantes de Coahuila deberán cursar la educación preescolar, la primaria, la secundaria y la educación media. Es obligación de los padres o tutores hacer que sus hijos o pupilos menores de edad reciban esta educación.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 4°.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 El Estado, además de impartir la educación preescolar, primaria, secundaria y media superior, promoverá y atenderá directamente, mediante sus organismos descentralizados, a través de apoyos financieros o por cualquier otro medio, todos los tipos y modalidades de la educación, incluyendo la educación inicial, especial y superior, indispensable para el desarrollo de la entidad. Asimismo, apoyará la investigación científica y tecnológica y procurará el fortalecimiento y la difusión de la cultura estatal, regional, nacional y universal.
 
@@ -58,9 +58,9 @@ El Estado, además de impartir la educación preescolar, primaria, secundaria y 
 
 La educación que imparta el estado será laica y se mantendrá por completo ajena a cualquier doctrina religiosa o ideología ligada a éstas.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 6°.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los servicios de educación que ofrezca el estado y los municipios serán gratuitos, quedará prohibido el pago de contraprestación alguna que impida o condicione la prestación del servicio educativo a los educandos, podrán aceptarse donativos voluntarios que proporcionen los padres de familia para el mejoramiento de los establecimientos educativos. Dichos donativos no podrán considerarse como contraprestación del servicio.
 
@@ -78,9 +78,9 @@ Las escuelas públicas y privadas en el Estado de Coahuila que establezcan el us
 
 La falta de uniforme escolar no será motivo para impedir o negar el acceso a los servicios educativos a los estudiantes.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.20 DE MARZO DE 2020*
-
 ###### ARTICULO 7°.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.20 DE MARZO DE 2020*
 
 La educación que impartan el Estado, los Municipios, los organismos descentralizados, los órganos desconcentrados y los particulares con autorización o con reconocimiento de validez oficial de estudios tendrá por objeto el pleno desarrollo de la personalidad humana y el fortalecimiento del respeto a los derechos humanos y a las libertades fundamentales; favorecerá la comprensión, la tolerancia y la amistad entre todas las naciones y todos los grupos étnicos o religiosos para el mantenimiento de la paz. Además de los fines y criterios establecidos por el Artículo 3° de la Constitución Política de los Estados Unidos Mexicanos y la Ley General de Educación, los siguientes propósitos:
 
@@ -160,9 +160,9 @@ XIX.- Promover la inclusión, como eje transversal, de la educación ambiental, 
 
 XX.- Promover y apoyar el fortalecimiento de la enseñanza y aprendizaje del idioma inglés en nivel de educación básica, misma que será impartida a través de docentes certificados a fin de garantizar su comprensión y aprendizaje.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.9 DE AGOSTO DE 2016) (ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 7° Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.9 DE AGOSTO DE 2016) (ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 El criterio que orientará a la educación que el Estado y sus organismos descentralizados impartan -así como toda la educación preescolar, la primaria, la secundaria, media superior, la normal y demás para la formación de las y los maestros de educación básica que los particulares impartan-se basará en los resultados del progreso científico; luchará contra la ignorancia y sus causas y efectos, las servidumbres, los fanatismos, los prejuicios, la formación de estereotipos, la discriminación y la violencia especialmente la que se ejerce contra las mujeres, niñas, niños y adolescentes, debiendo implementar políticas públicas de Estado orientadas a la transversalidad de criterios en los tres órdenes de gobierno y:
 
@@ -176,25 +176,25 @@ III. Contribuirá a la mejor convivencia humana, tanto por los elementos que apo
 
 IV. Será de calidad, entendiéndose por ésta la congruencia entre los objetivos, resultados y procesos del sistema educativo, conforme a las dimensiones de eficacia, eficiencia, pertinencia, equidad, impacto y suficiencia.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 8°.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La aplicación y vigilancia del cumplimiento de esta ley, de los reglamentos que de ella emanen y demás disposiciones aplicables corresponderá al Ejecutivo del Estado, a través de la Secretaría de Educación del Estado y a los Ayuntamientos de los municipios en los términos expresamente establecidos en la misma.
 
 Son autoridades en materia de educación a nivel estatal, el Gobernador del Estado y la Secretaría de Educación del Estado, y a nivel municipal los Ayuntamientos, en sus respectivos ámbitos de competencia.
 
-*ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 8° BIS.
+
+*ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 En la Educación Básica y Media Superior el ingreso, la promoción, el reconocimiento y la permanencia de docentes y de personal con funciones de dirección y supervisión, en las instituciones educativas dependientes del Estado y sus organismos descentralizados, así como de los ayuntamientos, se sujetará a lo dispuesto por la Ley General del Servicio Profesional Docente, la Ley General de Educación, la Ley del Instituto Nacional para la Evaluación de la Educación y el presente ordenamiento.
 
 #### CAPITULO II · DE LA DISTRIBUCIÓN DE LA FUNCIÓN SOCIAL EDUCATIVA
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 9°.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Corresponden al Gobierno del Estado, por conducto de su Secretaría de Educación, las siguientes atribuciones:
 
@@ -272,9 +272,9 @@ XXVII.- Capacitar a las y los trabajadores de la educación de todos los niveles
 
 XXVIII.- Las demás que le confiera la presente ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2026) (ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 9º Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2026) (ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 Las autoridades escolares de las instituciones educativas establecidas por el Estado, por sus organismos descentralizados y por los particulares con autorización o con reconocimiento de validez oficial de estudios, además de las que señale la Ley General de Educación, tendrán las obligaciones siguientes:
 
@@ -334,9 +334,9 @@ VI.- Participación en dar mantenimiento y proveer de equipo básico a las escue
 
 #### CAPITULO III · DEL SISTEMA EDUCATIVO ESTATAL
 
-*REFORMADO, P.O.24 DE FEBRERO DE 2012*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O.24 DE FEBRERO DE 2012*
 
 El sistema educativo estatal está constituido por:
 
@@ -382,9 +382,9 @@ V.- La Infraestructura Educativa.
 
 Los trabajadores de apoyo y de asistencia a la educación contribuyen con el desempeño de sus funciones a conseguir los fines del sistema educativo estatal.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.20 DE MARZO DE 2020*
-
 ###### ARTICULO 14.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.20 DE MARZO DE 2020*
 
 El educador es promotor, coordinador y agente corresponsable en el proceso educativo, por tanto, le serán proporcionados los medios que le permitan realizar una función óptima y eficaz, además de los que requiera para el desarrollo pleno de su personalidad, la consciencia de la supremacía del respeto a los derechos humanos y su constante superación profesional.
 
@@ -392,21 +392,21 @@ El educador es promotor, coordinador y agente corresponsable en el proceso educa
 
 Para ejercer la docencia en instituciones establecidas por el Estado, los maestros deberán satisfacer los requisitos que, en su caso, señalen las autoridades competentes y, para la educación básica que comprende los niveles de preescolar, primaria y secundaria en todas sus modalidades, incluyendo la especial y la que imparte en los centros de educación básica para adultos así como educación media superior, deberán observar lo dispuesto por la Ley General del Servicio Profesional Docente.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Las autoridades educativas estatal y las municipales, en la esfera de su competencia, de acuerdo a la normatividad aplicable, definirán los requisitos que deberán satisfacer los trabajadores de la educación para ejercer la docencia y las labores de administración y de apoyo en las instituciones establecidas por el Estado y los municipios, por sus organismos descentralizados y órganos desconcentrados, o por los particulares que hayan obtenido la autorización o reconocimiento de validez oficial de estudios.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 El Estado y los municipios otorgarán un salario profesional a los educadores que se desempeñen dentro de las escuelas de su sostenimiento, que les permita alcanzar un nivel de vida decoroso para ellos y su familia, satisfacer las necesidades sociales, económicas, culturales y recreativas de ellos y su familia; puedan arraigarse en las comunidades en las que laboren y disfrutar de vivienda digna, así como para que, dispongan del tiempo necesario para la preparación de las clases que impartan y para su perfeccionamiento.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Las autoridades educativas, con la participación de la sociedad, otorgarán reconocimientos, distinciones, estímulos y recompensas a los trabajadores de la educación que destaquen en el ejercicio de su labor. Además, establecerán mecanismos de estímulo a la labor docente con base en la evaluación.
 
@@ -416,17 +416,17 @@ El otorgamiento de los reconocimientos, distinciones, estímulos y recompensas q
 
 Asimismo, el Estado y la sociedad promoverán mecanismos que favorezcan el arraigo del docente en la comunidad y su permanencia frente al grupo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado, evaluará periódicamente los procesos administrativos a cargo de los docentes, con el objeto de simplificarlos para evitar cargas innecesarias y buscar un mayor número de horas efectivas de clase.
 
 En las actividades de supervisión las autoridades educativas darán preferencia, respecto de los aspectos administrativos, a los apoyos técnicos, didácticos y demás para el adecuado desempeño de la función docente.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Las autoridades educativas, en el ámbito de su competencia, constituirán el sistema estatal de formación, actualización, capacitación, nivelación y superación profesional y demás acciones que resulten de la aplicación de la Ley General del Servicio Profesional Docente con el propósito de promover un desempeño de calidad en las tareas docentes, de dirección, supervisión y asesoría técnica pedagógica.
 
@@ -442,9 +442,9 @@ El sistema educativo estatal comprenderá los tipos de educación básica, media
 
 #### CAPITULO IV · DE LA EVALUACIÓN DEL SISTEMA Y DEL PROCESO EDUCATIVO
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Corresponde a la autoridad educativa estatal diseñar y aplicar los instrumentos de evaluación que consideren necesarios para garantizar la calidad educativa en el ámbito de su competencia, atendiendo los lineamientos que en ejercicio de sus atribuciones emita el Instituto Nacional para la Evaluación de la Educación y participar en las actividades tendientes a realizar evaluaciones para el ingreso, la promoción, el reconocimiento y la permanencia en el Servicio Profesional Docente, de conformidad con lo dispuesto en la Ley General del Servicio Profesional Docente, la Ley General de Educación y demás disposiciones aplicables.
 
@@ -470,9 +470,9 @@ Las instituciones educativas deberán informar periódicamente a los educandos y
 
 #### CAPITULO V · DE LA EQUIDAD EN LA EDUCACIÓN
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 El estado y los municipios en sus respectivos ámbitos de competencia, definirán las estrategias y mecanismos necesarios para establecer las condiciones que permitan al individuo ejercer plenamente el derecho a la educación de calidad y una mayor calidad educativa a si como el logro de una efectiva igualdad de oportunidades de acceso y permanencia en los servicios educativos.
 
@@ -596,9 +596,9 @@ El estado, con la participación de la sociedad, buscará fuentes alternas de fi
 
 Son de interés social las actividades e inversiones de cualquier tipo que en materia educativa realice el estado, sus organismos descentralizados, los órganos desconcentrados y los particulares.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Las actividades que realice la Secretaría de Educación del Estado orientadas a generar recursos económicos destinados al sector educativo gozarán de la exención de impuestos y derechos estatales y municipales, en lo que no se opongan a lo dispuesto por el Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -608,9 +608,9 @@ Será responsabilidad de las autoridades de la materia vigilar que los derechos 
 
 Asimismo, el estado tendrá las obligaciones que en materia de manejo de recursos federales destinados al sector educativo previene la ley general, y dispondrá lo conducente para su estricta observancia.
 
-*ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 31 Bis.
+
+*ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 Las autoridad educativa, local y municipales, en el ámbito de sus atribuciones, deberán ejecutar programas y acciones tendientes a fortalecer la autonomía de gestión de las escuelas.
 
@@ -646,15 +646,15 @@ IV.- Educación superior, que comprende la licenciatura, la especialidad, la mae
 
 V.- Educación para adultos y formación para el trabajo y la productividad.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Considerando las necesidades educativas de la entidad, la cobertura de los servicios y la naturaleza de los tipos y niveles de educación, la Secretaría de Educación del Estado determinará las modalidades en que han de prestarse dichos servicios, incluyendo la de adultos y la de capacitación para el trabajo.
 
-*ADICIONADO, P.O.12 DE NOVIEMBRE DE 2024*
-
 ###### ARTÍCULO 33 BIS.
+
+*ADICIONADO, P.O.12 DE NOVIEMBRE DE 2024*
 
 El Ejecutivo del Estado, a través de la Secretaría de Educación, podrá celebrar convenios con instituciones educativas públicas o privadas para promover el acceso a la educación básica, media superior y superior de familiares de personas desaparecidas, así como el otorgamiento de becas, de acuerdo con las disposiciones aplicables.
 
@@ -690,9 +690,9 @@ VIII.- Orientar a padres de familia o a los tutores para la educación de sus hi
 
 #### CAPITULO III · DE LA EDUCACIÓN BÁSICA
 
-*REFORMADA, P.O.20 DE DICIEMBRE DE 2019) (REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### Artículo 36.
+
+*REFORMADA, P.O.20 DE DICIEMBRE DE 2019) (REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La educación básica tiene como propósito formar y desarrollar en los educandos las competencias necesarias para favorecer el desarrollo armónico e integral de su personalidad, su comprensión del medio ambiente e incorporación a la vida social.
 
@@ -724,9 +724,9 @@ El trabajador social será la primera instancia que busque la atención de los p
 
 ##### SECCIÓN PRIMERA · DE LA EDUCACIÓN PREESCOLAR
 
-*REFORMADO, P.O.7 DE AGOSTO DE 2012*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O.7 DE AGOSTO DE 2012*
 
 La educación preescolar tendrá como propósito fundamental favorecer el proceso de formación integral y de estructuración de la personalidad del niño, así como propiciar el desarrollo de sus dimensiones físicas, afectivas, intelectuales y sociales. Este nivel de educación constituye requisito previo a la educación primaria.
 
@@ -834,9 +834,9 @@ X.- Inculcar la contribución al desarrollo sostenible por medio de procesos de 
 
 ##### SECCIÓN PRIMERA · DE LA EDUCACIÓN ESPECIAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 La educación especial constituye una área de apoyo psicopedagógico para personas con discapacidad, transitoria o definitiva, así como para aquéllas con capacidades o aptitudes sobresalientes en cualquier nivel de la educación básica, además del adiestramiento y capacitación para el trabajo.
 
@@ -852,9 +852,9 @@ La educación especial tendrá como propósito favorecer la integración de meno
 
 En todos los casos se atenderá a los educandos bajo un modelo de enseñanza adecuado a sus condiciones y necesidades de aprendizaje. Los principios de respeto, equidad, no discriminación, igualdad sustantiva y perspectiva de género deberán ser la base fundamental de este modelo y privilegiar un sistema incluyente para los alumnos.
 
-*REFORMADO, P.O.7 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O.7 DE NOVIEMBRE DE 2017*
 
 El servicio de educación especial, bajo el principio de inclusión, incluirá orientación y programas de capacitación y apoyo a los padres o tutores y a los maestros de las escuelas regulares a las que se integren alumnos con necesidades especiales.
 
@@ -1030,9 +1030,9 @@ XI.- Desarrollar en el futuro docente, una conciencia ecológica para que pueda 
 
 #### CAPITULO VII · DE LA EDUCACIÓN PARA ADULTOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O.15 DE NOVIEMBRE DE 2024*
-
 ###### Articulo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.15 DE NOVIEMBRE DE 2024*
 
 La educación para adultos estará destinada a proporcionar dicho servicio a las personas mayores de 15 años que no hayan cursado o concluido la educación básica. Dicha educación permitirá adquirir, transmitir, acrecentar la cultura, abatir los rezagos sociales y fortalecer la conciencia de unidad entre los diversos sectores de la población. Comprenderá las actividades dirigidas a la alfabetización, de la educación básica y el desarrollo de competencias digitales, la primaria y la secundaria.
 
@@ -1116,9 +1116,9 @@ El cumplimiento de estas finalidades se sujetará, en lo conducente, a los linea
 
 #### CAPITULO X · DE LOS PLANES Y PROGRAMAS DE ESTUDIO
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 64.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 La educación preescolar, primaria, secundaria, media superior, normal y demás para la formación, actualización, capacitación y superación profesional de maestros que se imparta en el Estado, se regularán por los programas de estudio que formule la Secretaría de Educación Pública Federal y de conformidad con lo previsto en la Ley General del Servicio Profesional Docente.
 
@@ -1128,35 +1128,35 @@ Las autoridades educativas locales a través del Consejo Nacional de Participaci
 
 Los planes y programas de estudio a que se refiere este artículo deberán ser publicados en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO, P.O.20 DE DICIEMBRE DE 2019) (REFORMADO, P.O.2 DE AGOSTO DE 2013*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O.20 DE DICIEMBRE DE 2019) (REFORMADO, P.O.2 DE AGOSTO DE 2013*
 
 La autoridad educativa del estado pondrá a consideración y, en su caso, autorización de la autoridad federal, contenidos que permitan que los educandos adquieran un mejor conocimiento de la historia, la geografía, la cultura, igualdad de género, derechos humanos, además los conceptos fundamentales de la ciencia ambiental, el desarrollo sostenible, la prevención del cambio climático, así como de la valoración de la protección y conservación del medio ambiente, como elementos esenciales para el desenvolvimiento armónico e integral del educando; también los elementos básicos de protección civil, mitigación y adaptación ante los efectos que representa el cambio climático y otros fenómenos naturales.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 65 bis.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2013*
 
 La autoridad educativa del estado pondrá a consideración y, en su caso, autorización de la autoridad educativa federal, la aplicación dentro del plan de estudios, contenidos que permitan que los educandos adquieran mayor sensibilidad en los temas relacionados con el desarrollo en los ideales de justicia social, tolerancia, libertad e igualdad, así como el estudio de los derechos humanos contemplados en la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O.20 DE MARZO DE 2020) (REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O.20 DE MARZO DE 2020) (REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La autoridad educativa estatal determinará y formulará planes y programas de estudio de la educación distinta a la preescolar, primaria, secundaria y demás para la formación de maestros, actualización, capacitación y superación profesional, tomando en consideración lo establecido en la Constitución Política de los Estados Unidos Mexicanos, en los tratados internacionales en materia de derechos humanos, así como en los lineamientos generales que expida la autoridad educativa federal.
 
 #### CAPITULO XI · DE LOS CONSEJOS TÉCNICOS DE EDUCACIÓN
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 67.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Se establecen los consejos técnicos escolares que tendrá como objeto identificar, analizar, evaluar y dar seguimiento a situaciones de mejora educativa en beneficio de los estudiantes de su centro escolar a partir de los principios de equidad, permanencia, relevancia, eficiencia y eficacia; procurando la calidad educativa en las escuelas.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los consejos técnicos escolares son órganos colegiados que se integrarán con la participación obligatoria del director, subdirector, docentes frente a grupo, maestros de educación especial, de educación física y de otras especialidades que laboran en el plantel, zona o región, así como por los actores educativos que se encuentran directamente relacionados con los procesos de enseñanza y aprendizaje de los estudiantes de las escuelas de educación básica.
 
@@ -1164,9 +1164,9 @@ Los consejos técnicos escolares son órganos colegiados que se integrarán con 
 
 En el caso de escuelas indígenas o afromexicanas, unitarias y multigrados, estarán conformados por profesores de diversas escuelas y presididos por el supervisor escolar, o bien, se integrarán a partir de mecanismos que correspondan a los contextos específicos del Estado o región y de acuerdo con las disposiciones que emita la Secretaría de Educación del Estado.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 69.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los consejos técnicos escolares, en su ámbito de competencia, tendrán las siguientes atribuciones:
 
@@ -1196,17 +1196,17 @@ XII.- Asegurar que se establezcan relaciones de colaboración y corresponsabilid
 
 XIII.- Las demás que le confieran las disposiciones legales aplicables y la Secretaría de Educación del Estado.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 El Consejo Técnico Escolar sesionará en las fechas establecidas en el calendario escolar vigente y abarcará la totalidad del horario escolar oficial. Además las sesiones del Consejo podrán ser organizadas por Estado, región, zona o escuela, de acuerdo a las disposiciones de la Secretaría de Educación del Estado.
 
 Por ningún motivo los días programados para las sesiones del Consejo se usarán para llevar a cabo actividades sociales, cívicas, festivales o cualquier otra acción que no esté indicada en la normatividad aplicable o por la Secretaria de Educación del Estado.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 71.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los Consejos Técnicos Escolares deberán vincular sus tareas con las de los Consejos Escolares de Participación Social y así mismo, convocar a los padres de familia y a la sociedad para la ejecución de las mismas.
 
@@ -1224,9 +1224,9 @@ El calendario escolar deberá ser publicado en el Periódico Oficial del Gobiern
 
 Los maestros serán debidamente remunerados si la modificación al calendario escolar implica más de doscientos días de clase para los educandos.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 73.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 En días escolares, las horas de trabajo se dedicarán exclusivamente a la práctica docente y a las actividades educativas con los educandos.
 
@@ -1234,9 +1234,9 @@ Las actividades no previstas en los planes y programas de estudio, o bien la sus
 
 #### CAPITULO XIII · DE LA EDUCACION QUE IMPARTAN LOS PARTICULARES
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los particulares podrán impartir educación en todos sus tipos y modalidades. Por lo que concierne a la educación preescolar, primaria, la secundaria, normal y demás para la formación de maestros de educación básica, deberán obtener previamente, en cada caso, la autorización expresa del Estado.
 
@@ -1250,9 +1250,9 @@ Para tal efecto, dichas autoridades deberán aplicar evaluaciones del desempeño
 
 Las autoridades educativas otorgarán la certificación correspondiente a los maestros que obtengan resultados satisfactorios y ofrecerán cursos de capacitación y programas de regularización a los que presenten deficiencias, para lo cual las instituciones particulares otorgarán las facilidades necesarias a su personal.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 75.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado, otorgará previa opinión favorable del Comité Técnico Consultivo del nivel educativo correspondiente, las autorizaciones y reconocimientos de validez oficial de estudios, cuando los solicitantes satisfagan los siguientes requisitos:
 
@@ -1272,21 +1272,21 @@ V.- Cubrir ante las autoridades competentes los derechos que establezcan las ley
 
 VI.- Presentar, para su revisión y en su caso aprobación el Reglamento Interior de la Institución educativa de que se trate.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 El acuerdo que expida la Secretaría de Educación del Estado otorgando o negando la autorización o reconocimiento de validez oficial de estudios deberá expresar el fundamento legal y los motivos que lo sustenten.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 77.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los particulares que impartan servicios educativos deberán mencionar en la documentación que expidan y en la publicidad que hagan, si la institución cuenta o no con la autorización de validez oficial de estudios. Asimismo, indicarán su calidad de incorporados, el número y fecha del acuerdo respectivo, así como la autoridad que lo otorgó.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 78.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado publicará en el Periódico Oficial del Gobierno del Estado una relación de las instituciones a las que hayan concedido autorización o reconocimiento de validez oficial de estudios. Asimismo publicarán, oportunamente y en cada caso, la inclusión o la supresión en dicha lista de las instituciones a las que otorguen, revoquen o retiren las autorizaciones o reconocimientos respectivos.
 
@@ -1326,9 +1326,9 @@ VI.- Otorgar las facilidades necesarias para que la Secretaría de Educación de
 
 La Secretaría de Educación del Estado otorgará la certificación correspondiente a los maestros que obtengan resultados satisfactorios y ofrecerá cursos de capacitación y programas de regularización a los que presenten deficiencias.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 80.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado ordenará la práctica de visitas de inspección y vigilancia a los centros educativos particulares a los que haya otorgado autorización o reconocimiento de validez oficial de estudios, a fin de inspeccionar y vigilar los servicios que presten, respetando en todo momento las garantías y derechos de las personas visitadas. Las visitas podrán ser ordinarias y extraordinarias; las primeras se efectuarán en días y horas hábiles, por lo menos una vez al año y las segundas en cualquier tiempo.
 
@@ -1360,9 +1360,9 @@ X. Nombre y firma de quienes intervinieron en la diligencia incluyendo los de qu
 
 Los particulares que ofrezcan educación inicial y preescolar sin autorización de la Secretaría de Educación Pública del Estado, deberán cumplir con los requisitos establecidos en las fracciones I y II del artículo 75 de esta ley, y facilitar la inspección y vigilancia de la autoridad educativa estatal.
 
-*ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 80 Bis.
+
+*ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 Los visitados a quienes se haya levantado acta de visita de verificación podrán formular observaciones en el acto de la diligencia y ofrecer pruebas en relación a los hechos contenidos en ella, o bien, por escrito, hacer uso de tal derecho dentro del término de cinco días siguientes a la fecha en que se hubiere levantado.
 
@@ -1374,23 +1374,23 @@ En el caso de la educación inicial deberán, además, contar con personal que a
 
 La Secretaría de Educación educativas emitirá la normativa correspondiente para realizar las tareas de inspección y vigilancia.
 
-*ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 80 Ter.
+
+*ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 Respecto a los actos administrativos que con motivo del cumplimiento de esta ley deban ser aplicados a los particulares que hayan obtenido autorización o reconocimiento de validez oficial de estudios y no se encuentren establecidos en la presente Ley, se aplicará de manera supletoria la Ley del Procedimiento Administrativo para el Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 81.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado llevará un control estadístico de los planteles educativos que funcionen en el estado.
 
 Los particulares que presten servicios educativos, se encuentren o no incorporados al sistema educativo estatal, deberán notificar a la autoridad correspondiente el inicio de sus actividades, proporcionarle la información que les solicite, así mismo deberán mencionar tal circunstancia en la documentación que expidan y en la publicidad que realicen.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.20 DE MARZO DE 2020*
-
 ###### ARTICULO 82.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.20 DE MARZO DE 2020*
 
 Las colegiaturas son el cobro de los servicios educativos prestados por las instituciones sostenidas por los particulares; los cuales en ningún caso podrán con motivo del cobro de colegiaturas o cualquier otra contraprestación, derivada de la educación que se imparta en estas instituciones realizar acciones que atenten contra la dignidad y los derechos de los educandos, de manera especial de las niñas, niños y adolescentes, incluyendo la retención de documentos personales, académicos y/o que acrediten la preparación del alumno.
 
@@ -1400,9 +1400,9 @@ El cobro de los adeudos estará sujeto a las leyes de la materia, al igual que l
 
 La adquisición de uniformes y materiales educativos, así como de actividades extraescolares, no podrán condicionar la prestación del servicio público referido en esta Ley.
 
-*ADICIONADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 82 Bis.
+
+*ADICIONADO, P.O.8 DE MARZO DE 2014*
 
 Los particulares solo podrán solicitar la suspensión del servicio por un periodo que no deberá de exceder dos ciclos escolares consecutivos, al superar dicho período la Secretaría de Educación del Estado está facultada para revocar la autorización o retirar el reconocimiento de validez oficial que previamente le haya sido otorgado.
 
@@ -1432,9 +1432,9 @@ Las revalidaciones y equivalencias otorgadas en términos del presente artículo
 
 #### CAPITULO I · DERECHOS Y OBLIGACIONES DE LOS ALUMNOS Y PADRES DE FAMILIA
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 86.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 Los derechos y obligaciones de los educandos, además de los contenidos en la Constitución Política de los Estados Unidos Mexicanos, en la Declaración Universal de los Derechos del Niño, y en los tratados internacionales que el Estado Mexicano haya suscrito en la materia, y demás ordenamientos legales aplicables.
 
@@ -1492,9 +1492,9 @@ XIV. Presentar quejas ante la autoridad correspondiente sobre el desempeño de d
 
 XV. Opinar a través de los Consejos de Participación respecto a las actualizaciones y revisiones de los planes y programas de estudio
 
-*REFORMADO, P.O.7 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O.7 DE AGOSTO DE 2012*
 
 Son obligaciones de quienes ejercen la patria potestad, tutela o representación legal:
 
@@ -1568,17 +1568,17 @@ El director de cada institución educativa será el principal promotor de la ope
 
 Los consejos escolares de participación social se integrarán en la forma prevista por la ley general de la materia.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 93.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La Secretaria de Educación promoverá, de conformidad con los lineamientos que establezca la autoridad educativa federal, la participación de la sociedad en actividades que tengan por objeto fortalecer y elevar la calidad de la educación pública, así como ampliar la cobertura de los servicios educativos.
 
 Los Consejos Escolares de Participación Social, propondrán estímulos y reconocimientos de carácter social a alumnos, maestros, directivos y empleados de la escuela, para ser considerados por los programas de reconocimiento que establece la Ley General del Servicio Profesional Docente y demás programas que al efecto determine la Secretaría de Educación Pública Federal y las autoridades competentes;
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 94.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado, en coordinación con los ayuntamientos de la entidad, establecerá los consejos municipales de participación social, de acuerdo a las disposiciones de la ley federal de la materia y a la reglamentación respectiva, los cuales estarán integrados por:
 
@@ -1596,9 +1596,9 @@ VI. Representantes de organizaciones de la sociedad civil cuyo objeto sea la edu
 
 Los consejos municipales de participación social, además de las atribuciones que les confieren la Ley General de Educación, coadyuvarán con las autoridades municipales en el diagnóstico, el proyecto educativo municipal y demás que se requieran para el desarrollo educativo del municipio.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 95.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 En el Estado de Coahuila de Zaragoza, se constituirá un consejo estatal de participación social como órgano de consulta, orientación y apoyo, el cual estará integrado por:
 
@@ -1634,9 +1634,9 @@ La integración y funciones de los comités municipales de planeación educativa
 
 Los medios de comunicación masiva, en el desarrollo de sus actividades, contribuirán al logro de las finalidades previstas en el artículo 7º de esta ley, conforme a los criterios establecidos en el artículo 8º de la Ley General de Educación.
 
-*REFORMADO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 99.
+
+*REFORMADO, P.O.8 DE MARZO DE 2014*
 
 La Secretaría de Educación del Estado podrá hacer recomendaciones ante las autoridades competentes, en relación a los mensajes que se emitan a través de los medios de comunicación masiva, que sean contrarios a lo dispuesto en el artículo anterior.
 
@@ -1644,9 +1644,9 @@ La Secretaría de Educación del Estado podrá hacer recomendaciones ante las au
 
 El Estado fomentará el establecimiento de medios de comunicación que difundan, en el ámbito educativo, la cultura y las tradiciones del mismo y que sirvan de foro para la expresión de los diferentes sectores de la sociedad.
 
-*ADICIONADO, P.O. 9 DE FEBRERO DE 2007*
-
 #### CAPITULO VI · DEL SERVICIO SOCIAL
+
+*ADICIONADO, P.O. 9 DE FEBRERO DE 2007*
 
 ###### Artículo 100 bis.
 
@@ -1752,9 +1752,9 @@ El retiro de reconocimiento de validez oficial se referirá a los estudios que s
 
 En el caso de autorización, cuando la revocación se dicte durante el ejercicio lectivo, la institución podrá seguir funcionando a juicio y bajo la vigilancia de la autoridad, hasta que aquél concluya.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
-
 ###### ARTICULO 105.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O.8 DE MARZO DE 2014*
 
 Los padres de familia, los educandos mayores de edad, los trabajadores de la educación y, en general, cualquier persona interesada en la tarea educativa, podrá denunciar por escrito ante la Secretaría de Educación del Estado los hechos que considere como infracciones a esta ley.
 

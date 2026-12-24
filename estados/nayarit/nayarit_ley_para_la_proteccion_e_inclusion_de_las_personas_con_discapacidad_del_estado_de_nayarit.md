@@ -19,9 +19,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 1o.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las disposiciones de esta Ley son de orden público e interés social y tienen por finalidad, el establecimiento de medidas y acciones que contribuyan a promover, proteger y asegurar el pleno ejercicio de los derechos humanos y libertades fundamentales de las personas con discapacidad, asegurando su plena inclusión a la sociedad en un marco de respeto, igualdad sustantiva y equiparación de oportunidades para el desarrollo integral de las personas que padecen algún tipo y grado de discapacidad en el Estado de Nayarit.
 
@@ -29,9 +29,9 @@ Las disposiciones de esta Ley son de orden público e interés social y tienen p
 
 Lo anterior de conformidad a lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos; los tratados internacionales en materia de protección de personas con discapacidad de los que el estado mexicano sea parte; la Ley General para la Inclusión de las Personas con Discapacidad; la Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista y la Constitución Política del Estado Libre y Soberano de Nayarit.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 2o.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -71,9 +71,9 @@ IX.- Trastornos Generalizados del Desarrollo. - Conjunto de trastornos caracteri
 
 X.- UMA.- La Unidad de Medida y Actualización considerando su valor diario en términos de la ley reglamentaria del artículo 26, Apartado B, párrafo sexto, de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 3o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Corresponde al Centro de Rehabilitación y Educación Especial, valorar y calificar, por conducto de una Comisión Especial interdisciplinaria, el tipo y grado de discapacidad de las personas a fin de acceder a los diferentes beneficios y servicios que dispone el presente ordenamiento, sin perjuicio de las funciones y atribuciones que corresponda efectuar a otros organismos administrativos, según sea el ámbito competencial.
 
@@ -81,15 +81,15 @@ Corresponde al Centro de Rehabilitación y Educación Especial, valorar y califi
 
 El diagnóstico que emita la comisión señalada deberá comprender los diversos aspectos de la personalidad y las disminuciones de la persona con presunta discapacidad, su entorno familiar y orientación terapéutica, determinando las necesidades, aptitudes y posibilidades de recuperación, así como las disposiciones relativas al seguimiento y revisión.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 El Gobierno del Estado y los Municipios, prestarán por sí o en coordinación con el gobierno federal, los recursos humanos, técnicos y financieros indispensables para el cumplimiento de los fines y ejercicio de los derechos a que se refiere el artículo 6o. del presente ordenamiento, por lo que deberá contemplarse en el Presupuesto de Egresos del Estado las partidas correspondientes para la aplicación de los programas dirigidos a las personas con discapacidad.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 Las instituciones y organismos ejecutores de esta Ley, prestarán atención especial a las instituciones, asociaciones y fundaciones promovidas por las propias personas con discapacidad, sus familiares o sus representantes legales, sin ánimo de lucro, promoviendo políticas públicas basadas en:
 
@@ -121,13 +121,13 @@ XI. La transversalidad, y
 
 XII. Las demás que resulten aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2014*
-
 #### Capítulo II · DE LOS DERECHOS DE LAS PERSONAS CON DISCAPACIDAD
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2014*
 
 ###### Artículo 6o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
 
 La Ley reconoce y protege en favor de las personas con discapacidad los siguientes derechos:
 
@@ -159,9 +159,9 @@ IX.- El acceso a la información, para que en las dependencias que se lleven a c
 
 X. Los demás que establezca esta Ley, acuerden o convengan las autoridades competentes y otros ordenamientos, que garanticen su integridad, dignidad, bienestar y plena integración a la sociedad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 7o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
 
 La prestación de servicios a las personas con discapacidad comprenderá:
 
@@ -241,9 +241,9 @@ IV.- Rehabilitación socioeconómica y laboral; y
 
 V.- Cultura, recreación y deporte.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 En coordinación con otras instituciones o servicios gubernamentales y la iniciativa social o privada, el Estado fomentará y establecerá un sistema estatal de rehabilitación para la población abierta, acercándolo a los usuarios y comunidades mediante la fundación de centros regionales o municipales bajo la dirección del Centro de Rehabilitación y Educación Especial.
 
@@ -255,15 +255,15 @@ En coordinación con otras instituciones o servicios gubernamentales y la inicia
 
 La rehabilitación médico-funcional dirigida a dotar de las condiciones precisas para su recuperación a aquellas personas que presenten una disminución de su capacidad física, sensorial o psíquica, deberá comenzar de forma inmediata a la detección y al diagnóstico de cualquier tipo de anomalía o deficiencia, debiendo continuarse hasta conseguir el máximo de funcionalidad, así como su conservación.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 Los procesos de rehabilitación se complementarán con la prescripción, adaptación y en su caso suministro de aparatos de prótesis y órtesis, así como de otros elementos auxiliares para las personas con discapacidad cuya condición lo amerite.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Los Servicios de Salud de Nayarit y el Sistema para el Desarrollo Integral de la Familia en el Estado de Nayarit, fomentará la formación de profesionales, así como la investigación en materia de rehabilitación médico-funcional, procurando que las personas con discapacidad tengan acceso a los beneficios que de ello se deriven.
 
@@ -277,15 +277,15 @@ Las personas con discapacidad en edad escolar se integrarán al sistema educativ
 
 Las personas mayores de edad con discapacidad que no hayan cursado o concluido la educación básica, serán incorporadas al sistema estatal o nacional de educación para adultos.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 La educación especial será impartida a aquellos que les resulte imposible la integración en el sistema educativo ordinario, comprendiendo los diferentes niveles y grados del sistema de enseñanza, particularmente los considerados obligatorios y gratuitos, encaminados a conseguir la mayor integración social de las personas con discapacidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
 
 La educación especial, en cuanto proceso integrador de diferentes actividades, deberá contar con personal especializado a fin de que se garantice la atención que cada persona con discapacidad requiera y tenderá a la consecución de los siguientes objetivos:
 
@@ -305,9 +305,9 @@ V.- La capacitación de padres o tutores, así como también a los maestros y pe
 
 Los organismos e instituciones de educación del Gobierno del Estado de Nayarit, promoverán programas de estímulos a docentes que atiendan a personas con discapacidad integrados en el sistema educativo general ordinario.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Cuando dentro del sistema educativo regular se detecte la presencia de menores con algún tipo de discapacidad, por los conductos administrativos correspondientes serán canalizados para seguimiento y valoración al Centro de Rehabilitación y Educación Especial, el Sistema para el Desarrollo Integral de la Familia del Estado y/o a los Centros de Educación Especial inmediatos autorizados, y de resultar procedente, reciban la atención terapéutico educacional en los servicios específicos existentes.
 
@@ -317,37 +317,37 @@ Las escuelas de educación regular y especial contarán con las condiciones, mat
 
 #### Capítulo III · ORIENTACIÓN Y TRATAMIENTO PSICOLÓGICO
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 La orientación y tratamiento psicológico se prestará durante las distintas etapas del proceso rehabilitador, y estarán encaminadas a lograr la superación de la situación y el más pleno desarrollo de la personalidad de la persona con discapacidad.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 La orientación y tratamiento psicológico tendrán en cuenta las características personales de la persona con discapacidad, sus motivaciones e intereses, así como los factores familiares y sociales que puedan condicionarle, y estarán dirigidos a optimizar al máximo el uso de sus capacidades potenciales.
 
 #### Capítulo IV · REHABILITACIÓN SOCIOECONÓMICA Y LABORAL, Y DEL EMPLEO
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El Consejo Estatal, el Servicio Estatal de Empleo y el Sistema para el Desarrollo Integral de la Familia del Estado, en coordinación con las dependencias estatales y federales relacionadas con la materia fomentarán las condiciones que propicien la inclusión laboral de las personas con discapacidad, tendiente al logro de su independencia económica para alcanzar un desarrollo pleno y disfrutar de una vida digna e independiente, promoviendo para el caso su integración en el sistema ordinario de trabajo o, bien, la incorporación al sistema productivo en Talleres y Centros Especiales de Empleo.
 
 A este efecto, promoverá la capacitación de las personas con discapacidad con el fin de permitir e incrementar su inserción en el mercado de trabajo.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El Consejo Estatal, el Servicio Estatal de Empleo y el Sistema Estatal para el Desarrollo Integral de la Familia implementarán programas de capacitación dirigidos a las personas con discapacidad se lleven a cabo de acuerdo a las necesidades de éstas y a los requerimientos de la planta laboral o las posibilidades de empleo.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 24 bis.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las personas con discapacidad tienen derecho al trabajo y la capacitación, en términos de igualdad de oportunidades y equidad. Para tales efectos, la Secretaría del Trabajo y Justicia Laboral y demás autoridades competentes establecerán entre otras, las siguientes medidas:
 
@@ -373,31 +373,31 @@ IX. Promover el autoempleo de las personas con discapacidad, y
 
 X. Salvaguardar el ejercicio de los derechos laborales de las personas con discapacidad, incluso para aquellas que adquieran una discapacidad durante el empleo.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 24 ter.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La Secretaría del Trabajo y Justicia Laboral, fomentará convenios con empresas para el desarrollo de estrategias de formación en el trabajo, y para desarrollar programas tendientes a la capacitación y actualización continua de las personas con discapacidad.
 
 Las autoridades estatales y municipales competentes convocarán a las organizaciones no gubernamentales, a los empresarios y sus representantes, los sindicatos y el sector social, para que impulsen programas de capacitación e integración laboral para personas con discapacidad.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Corresponderá al Consejo Estatal, al Servicio Estatal de Empleo, y a la Secretaría del Trabajo y Justicia Laboral, facilitar la relación entre los organismos de capacitación con las empresas y oficinas públicas y privadas, con el objeto de dar colocación en puestos de trabajo a personas con discapacidad.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2022*
 
 Los Poderes Legislativo y Judicial, así como el Poder Ejecutivo y los Ayuntamientos, tanto en su administración centralizada como descentralizada, destinarán por lo menos el 3% de sus respectivas plantas de personal, atendiendo la perspectiva de género, con el objeto de que sean ocupadas por personas con discapacidad, las cuales deberán cumplir con los requerimientos, condiciones y requisitos de acceso que establezca la ley de la propia autoridad.
 
 Esta disposición no podrá, en ningún caso, significar creación de nuevos empleos, cargos o comisiones, ni desplazamiento de personas trabajadoras o servidoras públicas ya contratadas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
 
 El Gobierno del Estado y los Ayuntamientos, en coordinación con la iniciativa privada, promoverán y apoyarán la creación de Talleres Protegidos y Centros Especiales de empleo para las personas que, en razón de su discapacidad, no puedan provisional o definitivamente, ejercer una actividad laboral en el marco del sistema ordinario de trabajo.
 
@@ -413,15 +413,15 @@ Los centros especiales de empleo podrán ser creados por el Gobierno del Estado,
 
 El trabajo que realicen las personas con discapacidad en los centros especiales de empleo, deberá ser productivo y remunerado, adecuado a las características individuales del trabajador, en orden a favorecer su adaptación personal y social y facilitar en su caso, su posterior integración en el mercado ordinario de trabajo.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La Gobernadora o el Gobernador y los Ayuntamientos promoverán el otorgamiento de estímulos fiscales para aquellas personas físicas o morales que contraten personas con discapacidad, así como beneficios adicionales para quienes, en virtud de tales contrataciones, realicen adaptaciones, eliminación de barreras físicas o rediseño de sus áreas de trabajo.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2021*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 30 DE ABRIL DE 2021*
 
 En las dependencias estatales y municipales que se desarrollen programas y acciones que de alguna manera se relacionen con las personas con discapacidad, se emplearán a profesionales con discapacidad cuya educación, rehabilitación y capacitación para el trabajo esté debidamente comprobada, atendiendo lo dispuesto por el artículo 26 de la presente ley.
 
@@ -439,9 +439,9 @@ A este efecto, el Estado adoptará las previsiones necesarias para facilitar el 
 
 Las actividades deportivas se desarrollarán, siempre que sea posible, en las instalaciones y con los medios ordinarios existentes en la comunidad, realizándose por los organismos y autoridades competentes en forma subsidiaria o complementaria la adecuación de instalaciones y servicios específicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2014*
 
 Atención especial se brindará a la formación de asociaciones, clubes, maestros, instructores, programas y escuelas técnicas deportivas especiales para personas con discapacidad; así como a la promoción del uso de lenguaje braille y libro hablado en las bibliotecas públicas de la Entidad.
 
@@ -457,9 +457,9 @@ Las construcciones o modificaciones de los edificios públicos y privados destin
 
 Igual disposición regirá en la planificación y urbanización de las vías, parques y jardines públicos a fin de facilitar el uso, tránsito y desplazamiento en estos espacios por las personas con discapacidad.
 
-*ADICIONADO, P.O. 5 DE JUNIO DE 2019*
-
 ###### Artículo 35 bis.
+
+*ADICIONADO, P.O. 5 DE JUNIO DE 2019*
 
 Las instancias encargadas de autorizar los proyectos para la construcción, remodelación, así como la apertura de espacios destinados a prestar servicios al público procurarán que cuenten con rampas de acceso para las personas en sillas de ruedas, escalones universales fijos y móviles para las personas de talla pequeña y guías o surcos lineales para las personas con discapacidad visual.
 
@@ -475,9 +475,9 @@ III. Sanitarios; y
 
 IV. Los demás bienes y espacios físicos establecidos por esta ley.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Deberán realizarse las adecuaciones de accesibilidad en los edificios que tengan el carácter de históricos, para el disfrute y estudio de las personas con discapacidad.
 
@@ -485,9 +485,9 @@ Deberán realizarse las adecuaciones de accesibilidad en los edificios que tenga
 
 Las autoridades competentes del Estado y Municipios en materia de asentamientos humanos aprobarán las normas urbanísticas y arquitectónicas básicas conteniendo las condiciones a que deberán ajustarse los proyectos, el catálogo de edificios a los que serán de aplicación las mismas y el procedimiento de autorización, fiscalización y, en su caso, sanción.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 Las aceras deben permitir en las esquinas o sitios propicios para el cruce de personas, las facilidades para que las personas con discapacidad que utilicen silla de rueda puedan, en forma independiente y con el máximo de seguridad, descender o ascender de las mismas, por la cual los pavimentos deberán ser resistentes, rugosos y antiderrapantes.
 
@@ -533,25 +533,25 @@ El gobierno municipal podrá realizar convenios de colaboración con centros com
 
 Los edificios que tengan escaleras en su acceso desde la vía pública, deberán contar con un sistema de rampas para dar servicio a las personas con discapacidad, instalándose o adecuándose en su caso pasamanos, barandales o elevadores con las características de seguridad y diseño que disponga la autoridad.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El Poder Ejecutivo del Estado y los Municipios procurarán que en los programas para el desarrollo urbano se establezcan las adecuaciones urbanísticas y arquitectónicas que se requieran conforme a las necesidades de las personas con discapacidad debiéndose contemplar las directrices a que deban someterse los proyectos de construcciones o modificaciones respectivas.
 
 Los proyectos de construcción de zonas urbanas de nueva creación y conjuntos habitacionales que constituyan un complejo arquitectónico, contemplarán las directrices antes señaladas, a fin de que tales inmuebles resulten de fácil acceso para las personas con discapacidad.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Los Ayuntamientos asumirán, en los términos de este ordenamiento y convenios que suscriba con la persona Titular del Poder Ejecutivo del Estado, un programa de supresión de barreras arquitectónicas y vigilarán dentro de su respectiva esfera de competencia, el cumplimiento de las disposiciones contenidas en esta Ley y demás disposiciones legales y reglamentarias aplicables en la materia.
 
 #### Capítulo II · DEL SERVICIO PÚBLICO DE TRANSPORTE
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Sin perjuicio de lo dispuesto en otros ordenamientos legales, las personas con discapacidad tienen derecho a contar con preferencias que les permitan el abordaje, libre desplazamiento y descenso en el transporte.
 
@@ -559,9 +559,9 @@ Sin perjuicio de lo dispuesto en otros ordenamientos legales, las personas con d
 
 La persona Titular del Poder Ejecutivo del Estado, en los términos de la ley de la materia, otorgará concesiones de Transporte especializado a las organizaciones o particulares que satisfagan los requisitos y condiciones que la misma establece, debiendo reunir además, las especificaciones técnicas y especiales que permitan el acceso y uso adecuado a las demás personas.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 Cuando en las poblaciones o localidades del Estado no existan transportes especializados, o existiendo estos, no sean suficientes para cubrir las rutas autorizadas, los concesionarios del servicio público de transporte colectivo de pasajeros, en cada una de las unidades que utilicen, deberán reservar, por lo menos, dos asientos por cada diez de los que disponga el vehículo, a efecto de que en su caso sean utilizados por personas con discapacidad o personas adultas mayores, haciendo en las unidades las adecuaciones necesarias que previo estudio determine la autoridad.
 
@@ -573,17 +573,17 @@ Estos asientos deberán estar situados cerca de la puerta de acceso del vehícul
 
 Dichos espacios podrán ser utilizados por otras personas únicamente cuando no sean requeridos por personas con discapacidad, promoviendo así el respeto al principio de accesibilidad universal.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
 Las autoridades de Tránsito y Transportes del Estado y los Municipios, contribuirán a garantizar el uso adecuado de las zonas preferenciales o exclusivas para estacionamiento de vehículos de servicio público en los que viajen usuarios con personas con discapacidad, tanto en la vía pública como en lugares de acceso público, cuidando que no se afecte gravemente el libre tránsito de peatones y vehículos.
 
 #### Capítulo III · DE LOS PROGRAMAS DE EDUCACIÓN VIAL, CORTESÍA URBANA Y RESPETO A PERSONAS CON DISCAPACIDAD
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 52.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
 
 El Gobierno del Estado, por conducto de los Consejos Estatal y Municipales, las autoridades de Tránsito, del Sistema Estatal para el Desarrollo Integral de la Familia y las instituciones u organismos de Educación y Cultura, diseñará e instrumentará campañas y programas permanentes de educación vial y cortesía urbana, orientados a lograr la aceptación y respeto de los derechos de las personas con discapacidad en su tránsito por la vía pública, lugares de acceso al público, centros de trabajo y demás actividades para evitar la discriminación, indiferencia, abuso y marginación social.
 
@@ -593,21 +593,21 @@ Estos programas y campañas se difundirán de manera amplia por la radio estatal
 
 La Secretaría de Educación Pública promoverá la incorporación de estos contenidos en los diversos ciclos educativos, particularmente en el nivel básico o elemental.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE NOVIEMBRE DE 2018*
-
 ### TITULO QUINTO · DE LA PROTECCIÓN E INCLUSIÓN DE LAS PERSONAS CON DISCAPACIDAD
+
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE NOVIEMBRE DE 2018*
 
 #### Capítulo I · DEL CONSEJO ESTATAL
 
-*REFORMADO, P.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 15 DE NOVIEMBRE DE 2018*
 
 Se crea el Consejo Estatal para la Inclusión de las Personas con Discapacidad, como el órgano deliberativo permanente encargado de promover, impulsar y dar seguimiento a las acciones, estrategias, programas y políticas públicas para la atención, inclusión y desarrollo integral de las personas con discapacidad en el Estado de Nayarit, mediante la coordinación institucional e interinstitucional con los sectores público y privado.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El Consejo Estatal se integrará por las siguientes personas titulares:
 
@@ -657,9 +657,9 @@ Con excepción de la Secretaria o Secretario Ejecutivo, las y los demás integra
 
 Para el cumplimiento de sus atribuciones, el Consejo Estatal contará con el personal de apoyo que requiera y se le asigne en el Presupuesto de Egresos correspondiente.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 54 bis.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 Podrán participar como miembros del Consejo Estatal seis integrantes del Consejo Consultivo los cuales tendrán derecho a voz y voto.
 
@@ -667,9 +667,9 @@ Podrán participar como miembros del Consejo Estatal seis integrantes del Consej
 
 El Consejo Estatal, por conducto de su Presidente y atendiendo a la naturaleza del asunto a tratar, podrá invitar a las personas, instituciones y representantes de las organizaciones de la sociedad civil con conocimiento en materia de discapacidad, para que realicen las aportaciones que consideren oportunas. Asimismo, podrá convocar a los representantes de las dependencias públicas federales, estatales o municipales, que por la importancia de sus atribuciones, resulte necesaria su presencia. De ser el caso, intervendrán con voz pero sin voto.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El Consejo Estatal, sesionará de manera ordinaria tres veces por año, y de manera extraordinaria tantas veces como sea necesario y así lo disponga su Presidenta o Presidente.
 
@@ -723,15 +723,15 @@ XII.- Vigilar que las dependencias en las que se lleven a cabo sesiones o audien
 
 XIII.- Las demás que sean necesarias para la consecución de los fines de su creación.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 56 bis.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La Secretaria o Secretario Ejecutivo tendrá a su cargo la coordinación operativa y representación ejecutiva del Consejo Estatal, debiendo dicha persona ser nombrada y removida por la Gobernadora o el Gobernador del Estado.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 56 ter.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Para ser Secretaria o Secretario Ejecutivo se requiere:
 
@@ -745,9 +745,9 @@ III.- Tener al menos 30 años de edad al día de su designación, y
 
 IV.- Acreditar experiencia en la materia, habiéndose desempeñado destacadamente en actividades profesionales, de servicio público, académicas, en la sociedad civil u otras relacionadas en apoyo de personas con discapacidad.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 56 quáter.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Son atribuciones de la Secretaria o Secretario Ejecutivo las siguientes:
 
@@ -773,15 +773,15 @@ X.- Suscribir, previo acuerdo del Consejo Estatal, convenios, acuerdos de colabo
 
 XI.- Las demás que le sean asignadas por el Consejo Estatal, que sean necesarias para el cumplimiento de sus funciones, o que le establezcan otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2006*
-
 #### Capítulo II · DEL CONSEJO CONSULTIVO PARA LAS
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2006*
 
 PERSONAS CON DISCAPACIDAD
 
-*ADICIONADO (ANTES ARTÍCULO 56 BIS], P.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 56 quinquies.
+
+*ADICIONADO (ANTES ARTÍCULO 56 BIS], P.O. 15 DE NOVIEMBRE DE 2018*
 
 El Consejo Consultivo es un órgano de asesoría y consulta, de carácter honorífico, que tendrá por objeto proponer y opinar sobre los programas o acciones que se emprendan a favor de las personas con discapacidad, así como recabar propuestas y presentarlas al Consejo Estatal.
 
@@ -797,9 +797,9 @@ De igual manera, el Consejo Consultivo se integrará por la o el Presidente de l
 
 El Consejo Consultivo será presidido por una persona representante electa de entre sus personas miembros.
 
-*REFORMADA SU NUMERACION [N. DE E. ANTES CAPITULO II], P.O. 22 DE DICIEMBRE DE 2006*
-
 #### Capítulo III · DEL CUERPO DE PROCURADORES Y DE LOS COMITÉS MUNICIPALES DE PERSONAS CON DISCAPACIDAD
+
+*REFORMADA SU NUMERACION [N. DE E. ANTES CAPITULO II], P.O. 22 DE DICIEMBRE DE 2006*
 
 ###### Artículo 57.
 
@@ -817,35 +817,35 @@ En cada Municipio del Estado se establecerá y organizará un Comité de persona
 
 En dichos Comités, además de la representación de las personas con discapacidad deberán figurar los sectores social y privado, el Sistema Municipal para el Desarrollo Integral de la Familia correspondiente y el Presidente Municipal, quien presidirá y coordinará las actividades del Comité respectivo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2014*
-
 #### Capítulo IV · DE LAS PERSONAS CON DISCAPACIDAD DE CUSTODIA
 
-*REFORMADO, P.O. 28 DE MAYO DE 2014*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2014*
 
 ###### Artículo 59.
 
-Son personas con discapacidad de custodia, aquellas personas que por secuelas irreversibles de un padecimiento vascular-cerebral, degenerativo o similares, se encuentra incapacitado para realizar sus actividades básicas cotidianas, tales como comunicarse, alimentarse y desplazarse voluntariamente, dependiendo necesariamente de la ayuda de otra persona para subsistir.
+*REFORMADO, P.O. 28 DE MAYO DE 2014*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
+Son personas con discapacidad de custodia, aquellas personas que por secuelas irreversibles de un padecimiento vascular-cerebral, degenerativo o similares, se encuentra incapacitado para realizar sus actividades básicas cotidianas, tales como comunicarse, alimentarse y desplazarse voluntariamente, dependiendo necesariamente de la ayuda de otra persona para subsistir.
 
 ###### Artículo 60.
 
-Es obligación de las instituciones de salud, públicas y privadas, informar al Consejo Estatal y al Sistema Estatal para el Desarrollo Integral de la Familia el establecimiento del estado de discapacidad que ocurra en una persona, haciendo señalamiento específico de que se trata de custodia, a efecto de que se inscriba con tal carácter en el registro estatal de la discapacidad.
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2006*
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
+Es obligación de las instituciones de salud, públicas y privadas, informar al Consejo Estatal y al Sistema Estatal para el Desarrollo Integral de la Familia el establecimiento del estado de discapacidad que ocurra en una persona, haciendo señalamiento específico de que se trata de custodia, a efecto de que se inscriba con tal carácter en el registro estatal de la discapacidad.
 
 ###### Artículo 61.
 
-Recibido el aviso a que se refiere el artículo anterior, la persona Titular del Sistema Estatal para el Desarrollo Integral de la Familia, dictará las medidas de evaluación y seguimiento correspondientes con la participación de las y los especialistas del Centro de Rehabilitación y Educación Especial, prestando además la asesoría jurídica conducente a su tutela y curatela en los casos y términos previstos por el Código Civil.
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
-*REFORMADA SU NUMERACION [N. DE E. ANTES CAPITULO IV], P.O. 22 DE DICIEMBRE DE 2006*
+Recibido el aviso a que se refiere el artículo anterior, la persona Titular del Sistema Estatal para el Desarrollo Integral de la Familia, dictará las medidas de evaluación y seguimiento correspondientes con la participación de las y los especialistas del Centro de Rehabilitación y Educación Especial, prestando además la asesoría jurídica conducente a su tutela y curatela en los casos y términos previstos por el Código Civil.
 
 #### Capítulo V · DEL REGISTRO ESTATAL DE PERSONAS CON DISCAPACIDAD
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
+*REFORMADA SU NUMERACION [N. DE E. ANTES CAPITULO IV], P.O. 22 DE DICIEMBRE DE 2006*
 
 ###### Artículo 62.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
 
 El Consejo Estatal llevará el Registro de Personas con discapacidad, donde se asentará la información que reciba de los ayuntamientos, instituciones de salud, o recabe directamente; o le sea proporcionada mediante convenio que signe con otras instituciones, públicas y privadas.
 
@@ -885,9 +885,9 @@ Es obligación de las personas con discapacidad y de sus familiares, proporciona
 
 Las oficinas municipales encargadas de obras públicas o desarrollo urbano se abstendrán de extender licencias de construcción, o de autorizar la realización de obras en la vía pública, así como de otorgar permisos o concesiones para el aprovechamiento de dicha vía o cualesquiera otros bienes de uso común o destinados a un servicio público, si en los planos o proyectos que a sus consideración se sometan no se observan con estricto rigor la disposiciones de esta Ley.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La Gobernadora o el Gobernador del Estado o la entidad que corresponda se abstendrán de dar trámite a las solicitudes de otorgamiento de concesión o permiso para la prestación del servicio público de transporte colectivo de pasajeros, si el solicitante no acredita que los vehículos con los cuales se prestará no cumplen con las especificaciones técnicas y disposiciones que sobre el particular establece el presente ordenamiento.
 
@@ -917,21 +917,21 @@ V.- Cancelación de la correspondiente concesión o permiso; y
 
 VI.- Clausura temporal o definitiva de centros recreativos, deportivos o de espectáculos públicos.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Son autoridades competentes para conocer y resolver acerca de las infracciones que se cometan en contravención a lo dispuesto por esta ley, dentro de sus respectivos ámbitos o esferas de competencia, las Presidentas y los Presidentes Municipales y la Gobernadora o Gobernador Constitucional de la Entidad.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 A la persona servidora pública del Estado o municipios que sin fundamento alguno niegue a una persona con discapacidad el acceso a los servicios, o no cumpla dentro del ámbito de su competencia con las obligaciones que esta ley les impone, será sancionado, según sea la culpa, en los términos y bajo los procedimientos que establece la Ley de Responsabilidades Administrativas del Estado de Nayarit.
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE DICIEMBRE DE 2006*
 
 El Consejo Estatal en coordinación con el Sistema Estatal para el Desarrollo Integral de la Familia, pondrá en conocimiento de los superiores jerárquicos competentes los actos u omisiones en que incurran los servidores públicos del Estado y los municipios para el efecto de la aplicación de las sanciones que conforme a esta u otras leyes deban imponerse.
 
@@ -939,9 +939,9 @@ La autoridad jerárquicamente superior a su vez, informará al Titular sobre las
 
 #### Capítulo II · DE LOS RECURSOS
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
 
 Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá interponerse el recurso administrativo de inconformidad o el juicio ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 

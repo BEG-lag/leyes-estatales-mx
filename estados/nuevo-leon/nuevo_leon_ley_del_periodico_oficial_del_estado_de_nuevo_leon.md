@@ -55,9 +55,9 @@ El Periódico Oficial será editado con un tiraje suficiente de ejemplares para 
 
 #### CAPITULO II · DE LA DIRECCION DEL PERIODICO OFICIAL
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2004*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2004*
 
 La Secretaría General de Gobierno es la Dependencia del Poder Ejecutivo encargada de dirigir y ordenar la edición y publicación del Periódico Oficial del Estado de Nuevo León, así como de la organización y administración de la Imprenta de Gobierno.
 
@@ -127,9 +127,9 @@ El Gobernador del Estado, ordenará al Responsable del Periódico Oficial, la pu
 
 El Responsable del Periódico Oficial instruirá lo necesario a fin de que se publiquen los documentos a que se refiere el artículo 10 de esta Ley.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2021*
-
 ###### Artículo 12 Bis.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2021*
 
 La publicación de las leyes y decretos, aprobados por el Congreso del Estado, deberá de realizarse en un plazo no mayor de 20 días naturales, a partir de su recepción.
 
@@ -153,9 +153,9 @@ Para los efectos de la venta del Periódico Oficial, la autoridad competente fij
 
 Para proceder a la publicación de los documentos a que se refiere el artículo 10 de esta Ley, deberán pagarse los derechos que establezca la Ley de Hacienda del Estado.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2004*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2004*
 
 Todos los documentos que deban ser publicados deberán presentarse por los interesados en la Unidad Administrativa de la Secretaría General de Gobierno que sea responsable del Periódico Oficial del Estado, en original o copia certificada, a más tardar a las 18:00 del día anterior al en que deba realizarse la publicación. Sólo en casos de urgencia y a petición expresa de los interesados el titular de la unidad administrativa responsable del Periódico Oficial del Estado podrá habilitar un período adicional para la recepción de documentos.
 
@@ -181,31 +181,31 @@ Cuando durante la impresión, se cometan errores que afecten el contenido del ma
 
 Cuando el contenido del documento original publicado, contenga errores insertos en el mismo, el Responsable, previa solicitud de parte interesada, y en su caso el pago de derechos respectivos publicará una Fe de Erratas, en la que conste la subsanación del error.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE MARZO DE 2021*
-
 #### CAPITULO V · DEL PERIÓDICO OFICIAL DEL ESTADO EN FORMATO ELECTRÓNICO
 
-*ADICIONADO, P.O. 10 DE MARZO DE 2021*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE MARZO DE 2021*
 
 ###### Artículo 22.
 
-El Periódico Oficial del Estado tendrá una versión electrónica que se difundirá vía internet, en el portal del Ejecutivo del Estado o en su propio portal.
-
 *ADICIONADO, P.O. 10 DE MARZO DE 2021*
+
+El Periódico Oficial del Estado tendrá una versión electrónica que se difundirá vía internet, en el portal del Ejecutivo del Estado o en su propio portal.
 
 ###### Artículo 23.
 
-La versión electrónica del Periódico Oficial del Estado, tendrá la misma validez que la edición impresa.
-
 *ADICIONADO, P.O. 10 DE MARZO DE 2021*
+
+La versión electrónica del Periódico Oficial del Estado, tendrá la misma validez que la edición impresa.
 
 ###### Artículo 24.
 
-El Periódico Oficial del Estado en formato electrónico, deberá ser reproducido en el portal de internet, el mismo día al que corresponda la edición respectiva y al momento en que se realice la edición impresa.
-
 *ADICIONADO, P.O. 10 DE MARZO DE 2021*
 
+El Periódico Oficial del Estado en formato electrónico, deberá ser reproducido en el portal de internet, el mismo día al que corresponda la edición respectiva y al momento en que se realice la edición impresa.
+
 ###### Artículo 25.
+
+*ADICIONADO, P.O. 10 DE MARZO DE 2021*
 
 El Periódico Oficial del Estado en formato electrónico, deberá ser idéntico al de la edición impresa.
 

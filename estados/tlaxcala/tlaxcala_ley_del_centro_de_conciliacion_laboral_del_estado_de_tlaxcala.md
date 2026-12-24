@@ -35,9 +35,9 @@ El Centro de Conciliación Laboral del Estado de Tlaxcala, tiene por objeto ofre
 
 El Centro de Conciliación Laboral del Estado de Tlaxcala tendrá su domicilio legal en la Ciudad de Tlaxcala y podrá establecer oficinas en el territorio del Estado para el cumplimiento de su objeto, de conformidad con la suficiencia presupuestaria.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
 
 El Centro contará con las personas servidoras públicas que requiera para el cumplimiento de sus funciones y sus atribuciones estarán contenidas en su Reglamento Interior.
 
@@ -49,9 +49,9 @@ Las relaciones laborales entre el Centro y su personal se regirán por lo dispue
 
 Se considerarán trabajadores de confianza todos los servidores públicos de mandos superiores, mandos medios, de enlace y apoyo técnico, personal operativo, conciliadores, notificadores y demás que señalen la Ley Laboral de los Servidores Públicos del Estado de Tlaxcala y sus Municipios.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 16 DE MARZO DE 2023*
 
 Para los efectos de esta Ley, debe entenderse por:
 
@@ -155,9 +155,9 @@ I. La Junta de Gobierno, y
 
 II. La Dirección General.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
 
 La Junta de Gobierno se integrará de la forma siguiente:
 
@@ -187,9 +187,9 @@ Los suplentes de la Junta de Gobierno, serán designados por los miembros propie
 
 Los integrantes de la Junta de Gobierno y, en su caso, sus suplentes tendrán derecho a voz y voto.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 16 DE MARZO DE 2023*
 
 A las sesiones de la Junta de Gobierno podrán asistir el Director General, los invitados y el titular del Órgano Interno, con voz, pero sin voto.
 
@@ -199,9 +199,9 @@ A solicitud de los integrantes de la Junta de Gobierno, en las sesiones podrán 
 
 Las personas que sean designadas para integrar la Junta de Gobierno no percibirán retribución o compensación por su participación, ya que esta función es de carácter honorífico.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 16 DE MARZO DE 2023*
 
 La Junta de Gobierno llevará a cabo sesiones que podrán ser:
 
@@ -219,9 +219,9 @@ La Junta de Gobierno sesionará válidamente contando con la presencia de la may
 
 Las resoluciones se aprobarán por mayoría de votos de las personas integrantes presentes, teniendo el Presidente, voto de calidad, para el caso de empate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
 
 Las sesiones se celebrarán en el lugar o modalidad que acuerde la Junta de Gobierno a propuesta del Presidente, salvo que, por causas justificadas, en la convocatoria correspondiente, se señale lugar distinto al acordado para la celebración de la sesión.
 
@@ -311,9 +311,9 @@ VIII. No ser fedatario público, salvo que solicite licencia, y
 
 IX. No haber ocupado cargo en algún partido político, ni ejercido un cargo de elección popular o sido candidato a alguno, en los tres años anteriores a la designación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
 
 El Director General, desempeñará su cargo por seis años y podrá ser ratificado por una sola ocasión, hasta por un periodo igual. No podrá tener otro empleo, cargo o comisión, con excepción de aquellos en que actúe en representación del Centro, en actividades docentes, científicas, culturales o de beneficencia y de los no remunerados.
 
@@ -363,9 +363,9 @@ XVIII. Las demás dispuestas por la Ley Federal del Trabajo, la Ley Orgánica de
 
 #### CAPÍTULO V · DE LA VIGILANCIA Y CONTROL DEL CENTRO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2023*
 
 El Centro contará con un Órgano Interno, cuyo titular será designado por la Secretaría de la Función Pública y podrá ser removido por la misma cuando medien causas graves atribuibles al incumplimiento de sus funciones. Este órgano estará adscrito jerárquica, técnica y funcionalmente a la mencionada dependencia, y tendrá a su cargo las funciones relativas al control y vigilancia de la gestión pública del Centro de Conciliación, conforme a lo dispuesto por la normatividad aplicable y los lineamientos que emita la Secretaría de la Función Pública.
 

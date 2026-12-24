@@ -69,9 +69,9 @@ Además de los requisitos que se establecen en el Artículo anterior, la persona
 
 Por lo que antes se refiere a los títulos de licenciatura, y grados de maestría y doctorado, se deberá cursar previamente la instrucción primaria, secundaria y el bachillerato o su equivalente, para obtener el grado de licenciado y con éste el de maestro; para concluir con el doctorado.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 10.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 Los títulos profesionales, en su modalidad física o versión digital, que se otorguen, deberán registrarse ante la autoridad educativa del Estado, para ejercer legalmente una profesión, mediante la expedición de una cédula profesional.
 

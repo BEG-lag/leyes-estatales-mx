@@ -205,9 +205,9 @@ II. Las Ponencias.
 
 ##### SECCIÓN SEGUNDA · DEL PLENO
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 El Pleno será el órgano máximo y estará conformado por la totalidad de las Magistraturas electas por el voto de la ciudadanía para integrar el Tribunal, en su caso, por quienes los suplan legalmente; y estará facultado para expedir su Reglamento Interno, los manuales de organización y los acuerdos generales para el debido funcionamiento del Tribunal.
 
@@ -293,15 +293,15 @@ III. Establecer, modificar y suspender los precedentes del Pleno Jurisdiccional,
 
 IV. Resolver las contradicciones de criterios, sustentados por las Ponencias, según sea el caso, determinando cuál de ellos debe prevalecer, lo cual constituirá precedente por contradicción, y V. Las señaladas en las demás leyes como de su exclusiva competencia.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 La Presidencia se renovará cada tres años, siguiendo un sistema de rotación determinado por el número de votos obtenidos por cada candidatura en la elección correspondiente. Iniciará el primer periodo de la Presidencia la magistratura que haya alcanzado la mayor votación; en los periodos subsecuentes, la Presidencia corresponderá, de manera rotativa, a las demás magistraturas según el orden descendente de votación obtenido en el proceso electoral.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 La ausencia de la persona titular de la Presidencia del Tribunal será suplida por la Magistratura que haya obtenido el segundo lugar en la votación respectiva. Si la ausencia de la persona titular de la Presidencia del Tribunal es menor a seis meses, la Magistratura que asuma la suplencia ejercerá el cargo de manera interina; si dicha ausencia excede tal plazo, se ejercerá la titularidad de la Presidencia por el periodo de tres años.
 
@@ -399,9 +399,9 @@ I. Del Juicio de Nulidad instituido en la Ley de Responsabilidad Patrimonial del
 
 ##### SECCIÓN PRIMERA · DE LAS MAGISTRATURAS Y SUS ATRIBUCIONES
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Las Magistraturas integrantes del Tribunal, serán electas por el voto libre, directo y secreto de la ciudadanía y sus titulares podrán ser removidos en los términos establecidos en la Constitución Local.
 
@@ -413,9 +413,9 @@ La ausencia temporal por excusa o recusación de una Magistratura será cubierta
 
 *DEROGADO, P.O. 29 DE AGOSTO DE 2025*
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Para ser Magistrada o Magistrado, se requiere cumplir con los requisitos establecidos por el artículo 83 de la Constitución Local, así como acreditar experiencia profesional de al menos tres años en materia de derecho administrativo y fiscal.
 
@@ -423,9 +423,9 @@ Las Magistraturas percibirán una remuneración adecuada e irrenunciable, la cua
 
 La duración del cargo de las Magistraturas estará sujeta a la temporalidad que establezca la Constitución Local.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados ejercerán su cargo por un periodo de nueve años y podrán ser reelectos por un único periodo más. Las y los Magistrados solamente podrán ser removidos de sus cargos por las causas graves siguientes:
 
@@ -989,9 +989,9 @@ Toda licencia deberá concederse por escrito, en la que se hará constar la cali
 
 Ningún servidor público podrá renunciar a la licencia que le hubiere sido concedida, cuando ya haya sido designado quien deba sustituirlo interinamente.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Las ausencias temporales de las Magistradas y Magistrados que no excedan de un mes, serán suplidas por el Secretario de Estudio y Cuenta adscrito a la Ponencia que corresponda, quien practicará las diligencias urgentes y dictará las providencias de mero trámite. El Pleno conocerá de las licencias temporales de las Magistraturas hasta por un período de un mes.
 
@@ -999,9 +999,9 @@ Las licencias que excedan de un mes deberán justificarse y podrán concederse s
 
 Cuando la falta de Magistradas o Magistrados de este Tribunal excediere de un mes sin licencia o dicha falta se deba a su defunción, renuncia o cualquier causa de separación definitiva, ocupará la vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección para ese cargo; en caso de declinación o imposibilidad, seguirá en orden de prelación la persona que haya obtenido mayor votación. El Congreso tomará protesta a la persona sustituta para desempeñarse por el periodo que reste al encargo.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Las renuncias de las Magistradas y Magistrados, procederán únicamente por causas graves; serán aprobadas por mayoría de los miembros presentes del Congreso o, en sus recesos, por la Comisión Permanente.
 

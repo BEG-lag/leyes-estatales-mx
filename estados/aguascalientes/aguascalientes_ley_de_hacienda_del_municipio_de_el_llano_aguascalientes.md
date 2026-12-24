@@ -239,9 +239,9 @@ Son sujetos de este impuesto las personas físicas o morales que adquieran inmue
 
 ##### SECCION TERCERA · De la Responsabilidad Solidaria
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 El valor del inmueble será el que resulte mayor entre el valor de adquisición o el valor catastral del mismo, disminuido con el valor que se tome como base para calcular el impuesto a que se refiere esta Ley en su última adquisición, siempre que la misma se hubiera efectuado dentro de los tres años anteriores a la adquisición por la que se calcula el impuesto.
 
@@ -277,17 +277,17 @@ Cuando con motivo de la adquisición, el adquirente asuma la obligación de paga
 
 En la constitución, adquisición o extinción del usufructo o de la nuda propiedad y en la adquisición de bienes en remate, no se tomará en cuenta el precio que se hubiere pactado, sino el del avalúo a que se refiere este artículo.
 
-*N. DE E. DE CONFORMIDAD CON EL DECRETO NUMERO 194, SE DEROGA EL PRESENTE ARTICULO; SIN EMBARGO, ES DE OBSERVAR QUE EL PRECEPTO NO EXISTIO EN EL TEXTO ORIGINAL; MOTIVO POR EL CUAL SE DEJA A CONSIDERACIÓN DEL USUARIO.*
-
 ###### ARTICULO 22 BIS.
+
+*N. DE E. DE CONFORMIDAD CON EL DECRETO NUMERO 194, SE DEROGA EL PRESENTE ARTICULO; SIN EMBARGO, ES DE OBSERVAR QUE EL PRECEPTO NO EXISTIO EN EL TEXTO ORIGINAL; MOTIVO POR EL CUAL SE DEJA A CONSIDERACIÓN DEL USUARIO.*
 
 (DEROGADO, P.O. 4 DE JUNIO DE 1995) (sic)
 
 ##### SECCION CUARTA · De la Base
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Será base para el pago de impuesto, el avalúo para efectos fiscales, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere realizado dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo podrá ser a elección del adquirente:
 
@@ -339,9 +339,9 @@ El pago de este impuesto se hará dentro del plazo de treinta días, contados a 
 
 El fideicomiso de bienes inmuebles se equipara para los efectos de pago de este impuesto, al de un transmisión patrimonial.
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 El pago del impuesto deberá hacerse dentro de los quince días siguientes a aquél en el que se realice cualquiera de los supuestos que a continuación se señalan:
 
@@ -461,9 +461,9 @@ Es objeto de este impuesto el incremento del valor y mejoría de la propiedad in
 
 ##### SECCION SEGUNDA · De los Sujetos
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 No se pagará el impuesto establecido en esta Ley:
 

@@ -103,9 +103,9 @@ XXV. Tratados: A los Tratados Internacionales de los que el Estado Mexicano sea 
 
 XXVI. Víctimas: Aquellas a las que hace referencia la Ley General de Víctimas y la Ley de Víctimas del Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2024*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2024*
 
 Las acciones, medidas y procedimientos establecidos en esta Ley serán diseñados, implementados y evaluados aplicando los siguientes principios:
 
@@ -163,9 +163,9 @@ XIV. Independencia e imparcialidad: Las entidades encargadas de la búsqueda deb
 
 XV. Perspectiva de género: En todas las diligencias que se realicen para la búsqueda de la Persona Desaparecida y No Localizada, así como para investigar y juzgar los delitos previstos en la Ley General, deberá garantizarse una actuación libre de prejuicios, estereotipos y de cualquier otro elemento que, por cuestiones específicas de sexo, género, identidad u orientación sexual de las personas, propicien situaciones de desventaja, discriminación o violencia.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2024*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2024*
 
 En todo lo no previsto en la presente Ley, supletoriamente serán aplicables las disposiciones establecidas en la Ley General, el Código Nacional de Procedimientos Penales, el Código Penal Federal, el Código Civil del Estado de Aguascalientes, el Código de Procedimientos Civiles del Estado de Aguascalientes, la Ley General de Víctimas, la Ley de Víctimas del Estado de Aguascalientes y los Tratados Internacionales de los que el Estado Mexicano sea parte.
 
@@ -255,9 +255,9 @@ Todas las autoridades, en el ámbito de sus competencias, están obligadas a col
 
 La Comisión deberá de coordinarse con la Comisión Nacional de Búsqueda y las demás autoridades involucradas conforme a sus correspondientes facultades y competencias.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2022*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2022*
 
 La Comisión estará a cargo de una persona titular a quien se denominará Comisionado de la Comisión Estatal de Búsqueda del Estado de Aguascalientes, quien será nombrado y removido por la persona titular del Poder Ejecutivo a propuesta de la Secretaria General de Gobierno. En este nombramiento debe garantizarse el respeto a los principios que prevé esta Ley, especialmente los de enfoque transversal de género, diferencial y de no discriminación.
 
@@ -313,19 +313,19 @@ Además de las áreas anteriores, la Comisión Local, contara con la estructura 
 
 La Comisión contará con un Consejo Estatal Ciudadano, como un órgano de apoyo y tendrá las atribuciones que establezca el decreto administrativo que al efecto expida el Poder Ejecutivo.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 24 DE JULIO DE 2023*
-
 #### CAPÍTULO PRIMERO BIS · Del Consejo Estatal Ciudadano; (sic)
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 24 DE JULIO DE 2023*
 
 ###### ARTÍCULO 26 BIS.
 
-El Consejo Ciudadano es un órgano ciudadano de consulta de la Comisión en materia de búsqueda de personas.
-
 *ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
+El Consejo Ciudadano es un órgano ciudadano de consulta de la Comisión en materia de búsqueda de personas.
+
 ###### ARTÍCULO 26 TER.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 El Consejo Ciudadano está integrado por:
 
@@ -337,9 +337,9 @@ III. Dos representantes de organizaciones de la sociedad civil defensoras de der
 
 Las personas integrantes a que se refieren las fracciones anteriores deben ser nombrados por el Congreso del Estado previa consulta pública con las organizaciones de familiares, de las organizaciones defensoras de los derechos humanos, de los grupos organizados de víctimas y de las personas expertas en la materia de esta Ley, garantizando en todo momento el principio de paridad de género.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
-
 ###### ARTÍCULO 26 QUÁTER.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 Las personas que integren el Consejo Ciudadano:
 
@@ -351,21 +351,21 @@ III. Elegirán, de entre sus miembros a la persona que coordine los trabajos de 
 
 IV. Emitirán las reglas de funcionamiento en las que se determinarán los requisitos y procedimientos para nombrar a la persona titular de la Secretaría Técnica, la convocatoria a sus sesiones bimestrales y contenidos del orden del día de cada sesión.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
-
 ###### ARTÍCULO 26 QUINQUIES.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 Las recomendaciones, propuestas y opiniones del Consejo Ciudadano deberán ser comunicadas a la Comisión y podrán ser consideradas para la toma de decisiones. Quien formando parte de la Comisión determine no adoptar las recomendaciones que formule el Consejo Ciudadano, deberá explicar las razones para ello.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
-
 ###### ARTÍCULO 26 SEXIES.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 La Comisión proporcionará al Consejo Ciudadano las facilidades necesarias para el desempeño de sus funciones.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
-
 ###### ARTÍCULO 26 SEPTIES.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 El Consejo Ciudadano tiene las funciones siguientes:
 
@@ -389,15 +389,15 @@ IX. Elaborar, aprobar y modificar la Guía de procedimientos del Comité de Eval
 
 X. Las demás que señale el Reglamento.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
-
 ###### ARTÍCULO 26 OCTIES.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 Las decisiones que el Consejo Ciudadano adopte son públicas, en apego a la legislación de transparencia y protección de datos personales.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2023*
-
 ###### ARTÍCULO 26 NONIES.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
 El Consejo Ciudadano integrará de entre sus miembros un Comité para la evaluación y seguimiento de las acciones emprendidas por la Comisión, que tendrá las siguientes atribuciones:
 
@@ -509,9 +509,9 @@ Dichas autoridades estarán obligadas a procesar y proporcionar la información 
 
 #### CAPÍTULO QUINTO · Derechos de las Víctimas
 
-*REFORMADO, P.O. 8 DE ENERO DE 2024*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2024*
 
 Las Víctimas directas de los delitos de desaparición forzada de personas y desaparición cometida por particulares, así como sus Familiares tendrán los derechos señalados en los artículos 137, 138, 139, y 150 a 152 de la Ley General, así como aquellos reconocidos en la Ley General de Víctimas y la Ley de Víctimas del Estado de Aguascalientes y demás ordenamientos aplicables.
 
@@ -669,9 +669,9 @@ XIII. Los demás aplicables que estén previstos en la legislación en materia c
 
 Para todos los efectos la persona declarada como ausente por desaparición será considerada como viva.
 
-[N. DE E. DEL ANÁLISIS AL PRESENTE ORDENAMIENTO, SE ADVIERTE QUE EL CONTENIDO DE ESTE ARTÍCULO ES SIMILAR AL DEL ÚLTIMO PARRAFO DEL ARTÍCULO 57]
-
 ###### ARTÍCULO 58.
+
+[N. DE E. DEL ANÁLISIS AL PRESENTE ORDENAMIENTO, SE ADVIERTE QUE EL CONTENIDO DE ESTE ARTÍCULO ES SIMILAR AL DEL ÚLTIMO PARRAFO DEL ARTÍCULO 57]
 
 Para todos los efectos legales la persona declarada como ausente por desaparición será considerada como viva.
 

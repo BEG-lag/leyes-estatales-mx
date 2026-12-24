@@ -136,9 +136,9 @@ X. Cualquier otra medida conducente al fomento para la creación de libros y la 
 
 Para el ejercicio de las atribuciones anteriores preferentemente deberá considerar la opinión y propuestas que en su caso plantee el Consejo Nacional de Fomento para el Libro y la Lectura, la Secretaría de Educación Pública Federal y el Consejo Nacional para la Cultura y las Artes.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2014*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 29 DE MARZO DE 2014*
 
 Los SEPEN dentro del ámbito de su respectiva competencia y en coordinación con la Secretaría de Educación, coadyuvará al cumplimiento de la presente ley.
 
@@ -478,9 +478,9 @@ El Consejo Nayarita y los Consejos Municipales preverán lo necesario para la ob
 
 En lo no previsto por esta ley, se aplicará supletoriamente la Ley General de Educación, la Ley de Educación del Estado de Nayarit y la Ley de Fomento a la Cultura y el Arte para el Estado de Nayarit.
 
-*ADICIONADO, P.O. 29 DE MARZO DE 2014*
-
 #### Capítulo Noveno · Sistema Estatal de Bibliotecas
+
+*ADICIONADO, P.O. 29 DE MARZO DE 2014*
 
 ###### Artículo 42.
 

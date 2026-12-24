@@ -17,9 +17,9 @@ congress_last_reform: '2015-07-27'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 1º.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
 El Instituto Estatal de Seguridad Pública es un organismo público descentralizado del Gobierno del Estado con personalidad jurídica y patrimonio propios, con domicilio en la ciudad de Aguascalientes.
 
@@ -31,9 +31,9 @@ Su objeto es el reclutamiento, la selección y la preparación profesional de lo
 
 El Instituto Estatal de Seguridad Pública a través de sus actividades académicas buscará la excelencia del personal de las instituciones de seguridad pública reforzando valores como: honestidad, responsabilidad, servicio, lealtad institucional, disciplina y respeto a los derechos de las personas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
-
 #### CAPITULO II · Del Instituto Estatal de Seguridad Pública
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
 
 ###### ARTICULO 3º.
 
@@ -63,9 +63,9 @@ V.- Coordinarse con la Academia Nacional de Seguridad Pública, las Academias Re
 
 VI.- Fomentar una cultura de prevención del delito a través de las diferentes dependencias de los tres niveles de gobierno, que tengan funciones de seguridad pública o educativas y vinculándose con organizaciones sociales.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 4º.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
 La representación del Instituto Estatal de Seguridad Pública y el trámite y resolución de los asuntos de su competencia, corresponden originariamente al Director General, quien podrá delegar cualquiera de sus facultades a los titulares de las Unidades Administrativas que a continuación se señalan, excepto aquellas que por disposición legal deba ejercer directamente:
 
@@ -89,9 +89,9 @@ IX.- Area del Cuerpo de Alumnos.
 
 Las Direcciones Académica y Administrativa, suplirán en sus ausencias temporales al Director General, quienes tendrán las atribuciones, funciones y obligaciones que el Director General asigne o de conformidad a lo establecido en el Reglamento Interior.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
-
 #### CAPITULO III · Del Patrimonio del Instituto Estatal de Seguridad Pública
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
 
 ###### ARTICULO 5º.
 
@@ -107,9 +107,9 @@ III.- Toda clase de bienes que adquiera el Instituto Estatal de Seguridad Públi
 
 #### CAPITULO IV · De los Organos de Gobierno
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 6º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
 
 El Instituto Estatal de Seguridad Pública contará con los siguientes órganos de Gobierno:
 
@@ -123,9 +123,9 @@ III.- Un Consejo Técnico Consultivo.
 
 IV.- Una Comisión de Honor y Justicia; quien tendrá la estructura y funciones que al efecto establezca el Reglamento respectivo.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 7º.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
 La Junta de Gobierno es el máximo órgano de Gobierno del Instituto Estatal de Seguridad Pública y estará integrada por un Presidente, un Secretario Ejecutivo y diez vocales.
 
@@ -173,9 +173,9 @@ La Junta de Gobierno sesionará por lo menos trimestralmente y podrá celebrar s
 
 La Junta de Gobierno sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros y siempre que la mayoría de los asistentes sean representantes de la Administración Pública Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
 
 Corresponde a la Junta de Gobierno:
 
@@ -219,9 +219,9 @@ XII.- Las demás atribuciones establecidas en la presente Ley, en el Reglamento 
 
 #### CAPITULO V · Del Director General
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
 El Director General del Instituto Estatal de Seguridad Pública será nombrado por la Junta de Gobierno de entre la terna que proponga el titular del Poder Ejecutivo del Estado.
 
@@ -239,9 +239,9 @@ III.- Poseer Título de Licenciatura o Postgrado; y
 
 IV.- No encontrarse en alguno de los impedimentos para ser miembro de la Junta de Gobierno que señalan las fracciones II, III, IV y V del Artículo 12 de la Ley para el Control de Entidades Paraestatales vigente en el Estado, con relación al artículo 8º de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
 
 El Director General del Instituto Estatal de Seguridad Pública, tendrá las siguientes atribuciones y facultades:
 
@@ -365,9 +365,9 @@ XXIX.- Delegar cualquiera de sus facultades a los titulares de las áreas admini
 
 XXX.- Las demás facultades o atribuciones que para el buen funcionamiento de la institución le otorgue la Junta de Gobierno y otras disposiciones legales.
 
-*ADICIONADO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 13 BIS.
+
+*ADICIONADO, P.O. 1 DE MARZO DE 2004*
 
 Las sanciones y medidas disciplinarias a que se refiere la fracción XXIV del artículo que antecede, en lo que se refiere a los alumnos, son las siguientes:
 
@@ -389,9 +389,9 @@ El servidor público o personal docente que imponga cualquier sanción o medida 
 
 #### CAPITULO VI · Del Consejo Técnico Consultivo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2004*
 
 El Director General del Instituto Estatal de Seguridad Pública, contará con el auxilio de un Consejo Técnico Consultivo, el cual estará integrado por los siguientes miembros:
 
@@ -471,55 +471,55 @@ III.- Proponer los planes de estudio y programas de enseñanza del Instituto Est
 
 IV.- Las demás que le confiera el Reglamento Interior o el Director General del Instituto Estatal de Seguridad Pública.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
-
 #### CAPITULO VII · Del Régimen Educativo del Instituto Estatal de Seguridad Pública
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
 
 ###### ARTICULO 16.
 
-El Instituto Estatal de Seguridad Pública apoyará a las instituciones de Seguridad Pública con los exámenes psicológicos, médico-clínico, físico-atlético y de conocimientos para los aspirantes a ingresar a las citadas instituciones.
-
 *REFORMADO, P.O. 1 DE MARZO DE 2004*
+
+El Instituto Estatal de Seguridad Pública apoyará a las instituciones de Seguridad Pública con los exámenes psicológicos, médico-clínico, físico-atlético y de conocimientos para los aspirantes a ingresar a las citadas instituciones.
 
 ###### ARTICULO 17.
 
-Para ingresar al Instituto Estatal de Seguridad Pública, es necesario cubrir los requisitos establecidos para cada puesto de acuerdo con los perfiles determinados y los que apruebe la Junta de Gobierno.
-
 *REFORMADO, P.O. 1 DE MARZO DE 2004*
+
+Para ingresar al Instituto Estatal de Seguridad Pública, es necesario cubrir los requisitos establecidos para cada puesto de acuerdo con los perfiles determinados y los que apruebe la Junta de Gobierno.
 
 ###### ARTICULO 18.
 
-El aspirante seleccionado como alumno interno gozará de una beca y de los apoyos necesarios para su preparación académica durante el período de formación de conformidad con el presupuesto que le sea asignado al Instituto Estatal de Seguridad Pública para tal efecto.
-
 *REFORMADO, P.O. 1 DE MARZO DE 2004*
+
+El aspirante seleccionado como alumno interno gozará de una beca y de los apoyos necesarios para su preparación académica durante el período de formación de conformidad con el presupuesto que le sea asignado al Instituto Estatal de Seguridad Pública para tal efecto.
 
 ###### ARTICULO 19.
 
-Los egresados del Instituto Estatal de Seguridad Pública de Aguascalientes o de otras instituciones similares en el país que acrediten fehacientemente que cuentan con los conocimientos necesarios ante este Instituto, tendrán preferencia para ocupar alguna plaza laboral en las Instituciones de Seguridad Pública en el Estado.
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
+Los egresados del Instituto Estatal de Seguridad Pública de Aguascalientes o de otras instituciones similares en el país que acrediten fehacientemente que cuentan con los conocimientos necesarios ante este Instituto, tendrán preferencia para ocupar alguna plaza laboral en las Instituciones de Seguridad Pública en el Estado.
 
 #### CAPITULO VIII · Del Régimen Laboral
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE MARZO DE 2004*
 
 ###### ARTICULO 20.
 
-Las relaciones laborales entre el Instituto Estatal de Seguridad Pública y sus trabajadores, se regirán por el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios y Organismos Descentralizados.
-
 *REFORMADO, P.O. 1 DE MARZO DE 2004*
 
+Las relaciones laborales entre el Instituto Estatal de Seguridad Pública y sus trabajadores, se regirán por el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios y Organismos Descentralizados.
+
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
 Los participantes en las actividades académicas del Instituto de Estatal de Seguridad Pública, en su calidad de docentes y aquellos que tienen calidad de alumnos, no tendrán relación laboral alguna con dicho Instituto, salvo disposición legal, convenio o contrato en contrario.
 
 #### CAPITULO IX · Del Organo de Vigilancia
 
-*REFORMADO, P.O. 1 DE MARZO DE 2004*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2004*
 
 El órgano de vigilancia del Instituto Estatal de Seguridad Pública estará a cargo del Comisario Público Propietario y el suplente, designados por la Contraloría General del Estado.
 

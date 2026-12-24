@@ -69,9 +69,9 @@ e).-El uso de todos los aparatos a que se refiere el artículo 2º de esta Ley, 
 
 f).- El uso de los mismos aparatos con el propósito de substituir frases injuriosas.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 5º.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 La vigilancia sobre el cumplimiento de las disposiciones contenidas en los artículos anteriores, queda a cargo, principalmente, del personal de Tránsito y Policía Vial o en su defecto del personal que designen los ayuntamientos quien deberá levantar las infracciones correspondientes.
 
@@ -87,9 +87,9 @@ I.-En las instalaciones industriales, que se encuentren dentro de la zona urbana
 
 II.-Las referidas instalaciones quedarán sujetas a todas las disposiciones generales que sobre zonificación se adopten.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 8º.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 La coordinación sobre el cumplimiento de las reglas anteriores, queda a cargo de la Procuraduría de Medio Ambiente del Estado, quien emitirá los lineamientos y dictará las medidas correspondientes.
 
@@ -169,21 +169,21 @@ V. En caso de rotura o violencia del sello de que trata el artículo 9º en su f
 
 VI. La licencia que se hubiera expedido, en el caso de que habla la fracción IV, del artículo 9º, quedará sin efecto, y se ordenará el retiro del aparato de que se trate. Si no obstante sigue funcionando, se impondrá al infractor una multa de 50 Unidades de Medida y Actualización (UMA) vigentes al momento de la infracción.
 
-*DEROGADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 17.
+
+*DEROGADO, G.O. 23 DE AGOSTO DE 2018*
 
 Derogado.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 Cuando el infractor sea persona de notoria insolvencia, la multa se conmutará por el arresto correspondiente de 72 horas.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 Todos los ayuntamientos deberán reglamentar y hacer cumplir esta Ley a través de sus áreas encargadas en materia medio ambiental.
 

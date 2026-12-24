@@ -221,9 +221,9 @@ VIII. El Registro de grupos voluntarios, y
 
 IX. El registro de agentes consultores capacitadores.
 
-*REFORMADO P.O. 10 DE MARZO DE 2020*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 10 DE MARZO DE 2020*
 
 El titular del Poder Ejecutivo del Estado; y los presidentes municipales, tendrán la responsabilidad en el ámbito de sus competencias, respecto a la integración y funcionamiento de sus sistemas de protección civil, y se asegurarán de que se constituyan y operen los consejos y coordinaciones; asimismo, para que éstas últimas se constituyan como organismos desconcentrados, con autonomía administrativa, financiera, de operación y gestión; además, de publicar, difundir periódicamente y tener a disposición de la sociedad en general, de manera impresa y por internet, todos los documentos que se señalan en el artículo 10 de este ordenamiento, excepto los programas internos privados.
 
@@ -261,9 +261,9 @@ En el caso de asentamientos humanos ya establecidos en zonas de alto riesgo, la 
 
 #### Capítulo III · De los Programas y Brigadas Internas de Protección Civil
 
-*REFORMADO EN EL P.O. DEL EDO. EL 11 DE JULIO DE 2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 11 DE JULIO DE 2025*
 
 Los inmuebles o instalaciones, fijas y móviles, de los sectores público, privado y social que, por su naturaleza o uso, reciban una afluencia constante o masiva de personas, deberán contar con un Programa Interno de Protección Civil.
 
@@ -575,13 +575,13 @@ III. Los titulares de las dependencias federales y estatales, grupos voluntarios
 
 ### TITULO QUINTO · DE LA CULTURA Y DE LA PARTICIPACIÓN PRIVADA Y SOCIAL
 
-*DENOMINACION REFORMADA EN EL P.O. DEL EDO. EL 11 DE JULIO DE 2025*
-
 #### Capítulo I · Difusión de la Cultura en la Gestión Integral de Riesgos y de Protección Civil
 
-*REFORMADO EN EL P.O DEL EDO. EL 11 DE JULIO DE 2025*
+*DENOMINACION REFORMADA EN EL P.O. DEL EDO. EL 11 DE JULIO DE 2025*
 
 ###### ARTÍCULO 42.
+
+*REFORMADO EN EL P.O DEL EDO. EL 11 DE JULIO DE 2025*
 
 El Sistema Estatal impulsará el fortalecimiento de la cultura de Gestión Integral de Riesgos y Protección Civil que convoque y sume el interés de la población, así como su participación individual y colectiva con un enfoque intercultural y de equidad de género.
 
@@ -685,33 +685,33 @@ VIII. Integrarse a través de su representante al Centro Estatal de Comando de O
 
 IX. Las demás que las autoridades competentes u otras disposiciones legales les impongan.
 
-*REFORMADO P.O. 10 DE MARZO DE 2018*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO P.O. 10 DE MARZO DE 2018*
 
 Para que las personas, dependencias públicas o empresas, denominadas agentes consultores capacitadores, puedan ejercer la actividad de asesoría; capacitación; evaluación; elaboración de programas internos de protección civil; continuidad de operaciones; y estudios de vulnerabilidad y riesgos en materia de protección civil, deberán contar con el registro expedido por la Coordinación Estatal, de acuerdo con los lineamientos establecidos en el Reglamento de esta Ley.
 
 El registro será obligatorio y permitirá a los agentes consultores capacitadores referidos en el párrafo anterior; emitir la carta de corresponsabilidad que se requiera para la aprobación de los programas internos y especiales de protección civil.
 
-*ADICIONADO P.O. 10 DE MARZO DE 2018) (sic*
-
 ###### ARTÍCULO 52 BIS.
 
+*ADICIONADO P.O. 10 DE MARZO DE 2018) (sic*
+
 A fin de evitar conflicto de interés real o potencial, así como tráfico de influencias; ningún servidor público o persona que forme de los consejos de protección civil nacional, estatal y municipal, así como los familiares directos de los empleados de los gobiernos referidos, no podrán obtener el registro como agentes consultores capacitadores.
+
+###### ARTÍCULO 52 TER.
 
 *ADICIONADO P.O. 30 DE AGOSTO DE 2018) (sic*
 
 *REFORMADO P.O. 18 DE NOVIEMBRE DE 2021*
 
-###### ARTÍCULO 52 TER.
-
 De los ingresos obtenidos por el concepto de asistencia social establecido en la Ley de Hacienda del Estado, el Ejecutivo del Estado, en base a su suficiencia presupuestal podrá destinar recursos a instituciones públicas y privadas dedicadas a atender emergencias y situaciones de desastre, siempre y cuando cumplan los requisitos aplicables de los artículos 66 y 67 de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí.
+
+###### ARTICULO 52 QUATER.
 
 *ADICIONADO P.O. 10 DE MARZO DE 2018*
 
 *REFORMADO P.O. 18 DE NOVIEMBRE DE 2021*
-
-###### ARTICULO 52 QUATER.
 
 La Coordinación Estatal de Protección Civil publicará en el Periódico Oficial del Estado “Plan de San Luis”, la lista de agentes consultores capacitadores que haya registrado para ejercer actividades de asesoría y capacitación en la materia; y además informará a las unidades municipales de protección civil los datos de los agentes con domicilio en su territorio. Por cada registro se cobrará el derecho previsto en la Ley de Hacienda del Estado.
 
@@ -919,9 +919,9 @@ Previo a la realización de eventos públicos y de concentración masiva, deber�
 
 Así mismo las coordinaciones a que se refiere este artículo, podrán promover ante las autoridades competentes, la ejecución de alguna o algunas de las medidas de seguridad que se establezcan en otros ordenamientos.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 04 DE JULIO DE 2025*
-
 ###### ARTÍCULO 65 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 04 DE JULIO DE 2025*
 
 La autoridad que haya llevado a cabo la verificación, además del acta correspondiente, deberá colocar en el exterior del inmueble, instalación o equipo verificados, una calcomanía en la que se indique por lo menos, la fecha de verificación, si se cumplieron todos los estándares de seguridad o bien, si de la misma resultaron observaciones y las medidas de seguridad en su caso dictadas.
 
@@ -977,9 +977,9 @@ En caso de reincidir en las conductas a que alude el artículo que precede, ser�
 
 Los actos o resoluciones que dicten o ejecuten las autoridades en materia de protección civil con apoyo en la presente Ley, podrán impugnarse mediante el juicio de nulidad ante el Tribunal de lo Contencioso Administrativo del Estado.
 
-*ADICIONADO P.O. 16 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 69.
+
+*ADICIONADO P.O. 16 DE DICIEMBRE DE 2022*
 
 Cuando las autoridades, funcionarios en materia de protección civil, y el personal autorizado por las coordinaciones Estatal o municipales incumplan las obligaciones a su cargo, con independencia de las sanciones penales que procedan, se les instaurará procedimiento de responsabilidad de acuerdo con la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 

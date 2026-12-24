@@ -161,9 +161,9 @@ Cuando la solicitud de expropiación recaiga en bienes de ausentes, menores o in
 
 ##### SECCION TERCERA · De las Notificaciones
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Las notificaciones y citaciones se realizarán a más tardar el día siguiente de la fecha en que se dicte la resolución correspondiente.
 
@@ -173,9 +173,9 @@ Cuando deban hacerse en el territorio del Estado las llevarán a cabo el persona
 
 Las notificaciones se realizarán personalmente, por cédula o por edictos, de conformidad con lo que se establece en los siguientes artículos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2011*
 
 La primera notificación se hará personalmente al titular de los derechos o a su representante, en su domicilio. Requiriéndosele para que en un plazo de cinco días hábiles, señale domicilio en el territorio del Estado de Aguascalientes en donde deberán hacerse las subsecuentes notificaciones, apercibiéndosele que de no hacerlo las notificaciones se realizarán mediante publicación en el Periódico Oficial del Estado.
 
@@ -219,9 +219,9 @@ En el propio acuerdo se ordenará realizar la anotación preventiva en el folio 
 
 La división y traslación de los bienes afectables no producirán efectos cuando se inscriban en el Registro Público de la Propiedad y del Comercio, con posterioridad a la anotación preventiva mencionada en el Artículo anterior.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Los titulares de derechos reales sobre un bien objeto de expropiación, ocupación o limitación, deberán ser oídos en el procedimiento respectivo, para tal efecto deben ser notificados del inicio del procedimiento y de sus consecuencias; contarán con la oportunidad de ofrecer y desahogar pruebas en que se finque su defensa; con la oportunidad de alegar e igualmente tendrán derecho a que se emita una resolución que dirima las cuestiones debatidas.
 
@@ -233,9 +233,9 @@ Las acciones personales que se deduzcan o hayan deducido con relación a los bie
 
 Los titulares de derechos reales sobre un bien objeto de expropiación, ocupación o limitación, deberán ser oídos en el procedimiento respectivo.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Una vez integrado el expediente, se citará a los titulares de derechos sobre los bienes a expropiarse, a una audiencia que se celebrará dentro de los cinco días hábiles siguientes a la notificación, en la que se recibirán las pruebas que ofrezcan, así como los alegatos que por escrito presenten.
 
@@ -269,9 +269,9 @@ VII. El tiempo máximo en el que se deberá destinar el bien expropiado a la cau
 
 VIII. La orden de publicación del decreto expropiatorio en el Periódico Oficial del Estado y de la notificación personal al afectado y por oficio al solicitante.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 La declaratoria correspondiente deberá publicarse en el Periódico Oficial del Estado e inscribirse en el Registro Público de la Propiedad y del Comercio, cuando se trate de inmuebles.
 
@@ -279,9 +279,9 @@ La declaratoria correspondiente deberá publicarse en el Periódico Oficial del 
 
 La declaratoria de expropiación deberá ser notificada al propietario, poseedor o causahabiente del bien afectado; sólo en el caso de que se ignore el domicilio de éste, la notificación se hará mediante publicación por tres veces de un extracto del decreto, de tres en tres días en un periódico de mayor circulación en el Estado.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Una vez dictada la resolución que ordene la expropiación de un bien y establecido el monto de la indemnización, si a juicio del Titular del Poder Ejecutivo fuere urgente su ocupación, podrá ordenar que se haga de una manera provisional.
 
@@ -333,35 +333,35 @@ La indemnización se pagará en la forma y términos que se establezcan en el de
 
 El monto de la indemnización será la cantidad que como valor comercial tenga el predio al momento de ser expropiado.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Para determinar el valor del inmueble afectado se seguirán las siguientes reglas:
 
 En la audiencia a la que se refiere la Sección Quinta del Capítulo IV de esta Ley, cada uno de los titulares de los derechos y el titular del Poder Ejecutivo designarán al corredor público de su intención, que deberá aceptar y protestar el cargo de valuador en la misma audiencia comprometiéndose a presentar dentro de las 72 horas siguientes a la audiencia, el testimonio que contenga el avalúo comercial del inmueble objeto de expropiación.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 El titular del Poder Ejecutivo determinará tomando en cuenta los avalúos, en su caso, a través de la obtención de la media aritmética entre las cantidades que se establezcan en los dictámenes presentados, el monto de la indemnización.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Se tendrá por conforme con el avalúo del perito contrario a cualquiera que no haga designación de valuador, al que no cumpla con los requisitos del Artículo 37, o al que no exhiba el testimonio con el avaló (sic) en el término señalado.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 El valor comercial determinado por el Poder Ejecutivo en los términos del Artículo 38 de esta Ley, podrá controvertirse ante la Sala Administrativa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 40 A.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
 
 La demanda deberá que promoverse ante la Sala Administrativa, en el plazo de cinco días hábiles contados a partir de que se notifique la declaratoria de expropiación en los términos del Artículo 29 de esta Ley.
 
@@ -385,9 +385,9 @@ Una vez admitida la demanda, la Sala Administrativa, dará vista a la autoridad 
 
 En caso de que el avalúo comercial de la parte actora no se presente en el término fijado se sobreseerá el procedimiento quedando firme el monto de la indemnización impugnada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 40 B.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
 
 Presentado el avalúo comercial de la parte actora resolverá la Sala Administrativa prudencialmente y en definitiva si se designa un corredor público tercero en discordia, o bien si se decreta como monto de la indemnización el que represente una mayor indemnización cuantitativamente, lo que deberá de hacer fundado y motivado cuidadosamente su fallo.
 
@@ -403,15 +403,15 @@ Emitido el tercer avalúo decretará la Sala Administrativa el valor definitivo 
 
 Cada parte retribuirá a su corredor y el pago del corredor tercero en discordia quedará a cargo de la autoridad que solicitó la expropiación.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 40 C.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 Contra las resoluciones de la Sala Administrativa en este procedimiento no procederá recurso alguno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 40 D.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
 
 El procedimiento tramitado ante la Sala Administrativa para impugnar el monto de la indemnización, no suspenderá los efectos del decreto de expropiación.
 
@@ -419,15 +419,15 @@ El procedimiento tramitado ante la Sala Administrativa para impugnar el monto de
 
 El titular de los derechos reales afectados por el procedimiento de expropiación tendrá el derecho de recibir el monto de la indemnización determinada por el Ejecutivo, aún y cuando decida ejercitar la acción de impugnación de dicho monto, teniendo el derecho de recibir la diferencia en caso de que el fallo le resulte favorable.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 40 E.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Por la especialidad de la materia de la presente ley, y por ser de interés general, en contra del procedimiento, de la determinación de utilidad pública y del decreto de expropiación no procederá el recurso establecido en la Ley del Procedimiento Administrativo para el Estado de Aguascalientes, ni el juicio de nulidad establecido en la Ley del Procedimiento Contencioso Administrativo para el Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 40 F.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2011*
 
 La Secretaría de Gobierno procederá a ocupar de inmediato los bienes materia de expropiación, una vez que se haya publicado el decreto expropiatorio.
 
@@ -455,15 +455,15 @@ II. Los hechos en que se sustente; y
 
 III. Las pruebas que se ofrezcan para acreditar el incumplimiento del decreto expropiatorio, con excepción de la confesional de posiciones de los titulares de las dependencias públicas.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 La reversión deberá promoverse ante la autoridad expropiante y la resolución que la niegue podrá impugnarse ante la Sala Administrativa.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 Si la resolución de la Sala Administrativa es favorable al propietario, éste deberá restituir a quien corresponda, el importe de la indemnización que se le hubiere pagado y se cancelará la inscripción del decreto expropiatorio en el Registro Público de la Propiedad, tratándose de inmuebles.
 

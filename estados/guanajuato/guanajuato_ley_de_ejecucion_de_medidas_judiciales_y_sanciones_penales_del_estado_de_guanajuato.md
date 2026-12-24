@@ -343,9 +343,9 @@ III. Abstención de viajar al extranjero.
 
 Secretaría de Finanzas, Inversión y Administración
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2013*
 
 Corresponde a la Secretaría de Finanzas, Inversión y Administración, el auxilio en la ejecución:
 
@@ -355,9 +355,9 @@ II. Durante la fase de cumplimiento de sentencia firme, de las consecuencias apl
 
 EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2015*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2015*
 
 Secretaría de Educación
 
@@ -365,9 +365,9 @@ Corresponde a la Secretaría de Educación, durante el proceso penal, el auxilio
 
 EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2015*
-
 ###### Artículo 24 Bis.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2015*
 
 Secretaría de Innovación, Ciencia y Educación Superior
 
@@ -417,9 +417,9 @@ Corresponde a la Secretaría de Desarrollo Económico Sustentable, durante el pr
 
 Instituciones policiales del estado y de los municipios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2013*
 
 Corresponde a las Instituciones policiales, dependientes de la Secretaría y de los municipios, el auxilio en la ejecución:
 
@@ -663,9 +663,9 @@ Garantía prendaria
 
 La garantía prendaria deberá recaer sobre bienes muebles enajenables propiedad del garante y podrá formalizarse documentalmente ante el Juez de Control correspondiente. En este tipo de garantía sólo será admisible la entrega jurídica de los bienes; en su caso, el Ministerio Público y el que tenga derecho a la reparación del daño podrán oponerse a la constitución de la garantía prendaria, dentro de los tres días siguientes de haber sido notificados personalmente. La garantía será otorgada en forma de prenda por el inculpado o por un tercero. El valor de los bienes otorgados en prenda deberá ser por lo menos dos tantos más del monto fijado por institución autorizada o por perito fiscal certificado.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Fianza Personal
 
@@ -867,9 +867,9 @@ I. Tendrá lugar desde las dieciocho horas del día domingo hasta las dieciocho 
 
 II. En su cumplimiento quedará sujeto a las disposiciones previstas en las fracciones II, III IV y V del artículo 69 de esta Ley.
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2012*
-
 ###### Artículo 70 Bis.
+
+*ADICIONADO, P.O. 10 DE AGOSTO DE 2012*
 
 Excepción a los horarios de reclusión
 
@@ -1731,9 +1731,9 @@ En todo Centro y Centro de Prevención y Reinserción Social se fomentara el int
 
 EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2015*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2015*
 
 Programas educativos de los tipos medio superior y superior
 

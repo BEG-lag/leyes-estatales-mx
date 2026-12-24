@@ -81,9 +81,9 @@ V.- Destinarán por un plazo de cinco a diez años los inmuebles materia del est
 
 VI.- Aceptarán la asesoría técnica en materia agropecuaria por parte del Gobierno del Estado, tendiente al incremento de la productividad de su explotación.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría de Desarrollo Económico y la Secretaría de Finanzas y Tesorería General del Estado, analizarán las solicitudes que se formulen, emitirán conjuntamente la resolución que corresponda, firmada por sus titulares.
 

@@ -110,9 +110,9 @@ III. Son actos cooperativos relativos, aquellos cuyo fin sea participar en el me
 
 IV. Son actos accesorios o conexos aquellos que se deriven de otros actos cooperativos, siempre que las partes que los generen pacten expresamente someterlos a las prevenciones que establece esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado, a través de la Secretaría de Economía y Turismo, elaborará anualmente programas en la materia.
 
@@ -234,15 +234,15 @@ El reglamento de la presente Ley regulará la organización y el funcionamiento 
 
 Las autoridades podrán celebrar convenios de todo tipo con instituciones autorizadas legalmente para la capacitación académica o técnica los integrantes del movimiento cooperativo.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado, a través de la Secretaría de Economía y Turismo, fomentará la formación y capacitación de las personas que se desempeñen como administradores, promotores o gestores de cooperativas, a fin de lograr el óptimo aprovechamiento en la coordinación del esfuerzo en común.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 De manera coordinada, las Secretarías de Economía y Turismo y la de Educación y Universidades públicas del Estado propiciarán la inclusión en los planes de estudio a la solidaridad, la ayuda mutua y la orientación práctica para la generación de recursos propios como principios y valores cooperativos, así como de las actividades cooperativas.
 

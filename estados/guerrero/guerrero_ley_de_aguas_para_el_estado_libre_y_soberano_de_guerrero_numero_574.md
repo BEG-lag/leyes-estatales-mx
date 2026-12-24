@@ -150,9 +150,9 @@ XLI.- USUARIO: La persona física o moral a la que se le presta los servicios p�
 
 La Comisión de Agua Potable, Alcantarillado y Saneamiento del Estado de Guerrero es un Organismo Público Descentralizado, con personalidad jurídica y patrimonio propios; tiene a su cargo las atribuciones que le confiere la presente Ley relacionadas con la ejecución, operación, regulación y fiscalización de los servicios públicos.
 
-*ADICIONADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 4 BIS.
+
+*ADICIONADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 . . . La Comisión, además tiene el ejercicio de las facultades y el despacho de los asuntos que le competen en términos del artículo 6 de la Ley de Aguas para el Estado Libre y Soberano de Guerrero número 574, y podrá asesorar a los ayuntamientos que lo soliciten en materia de supervisión y verificación de obra en materia hidráulica que estos realicen.
 
@@ -272,9 +272,9 @@ XLVII.- Emitir resoluciones de los actos administrativos y fiscales que conozca 
 
 XLVIII.- Las demás que le confieran esta Ley y otros ordenamientos aplicables; así como las que en materia de agua le sean transferidas por la Federación al Gobierno del Estado, conforme a los convenios de colaboración o de coordinación que al efecto se celebren.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 El Consejo de Administración es el Órgano de Gobierno de la Comisión, que será presidido por el titular del Ejecutivo del Estado, quien designará a un suplente con todas las facultades y estará integrado además por los titulares de:
 
@@ -304,9 +304,9 @@ Asimismo podrá designar de entre los individuos de prestigio, hasta tres miembr
 
 Los cargos en el Consejo de administración serán honoríficos por lo que no recibirán emolumentos o compensación alguna.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Las juntas del Consejo de Administración podrán ser:
 
@@ -400,15 +400,15 @@ VII.- Analizar y emitir propuestas y sugerencias sobre los Programas de Agua Pot
 
 VIII.- Las demás que le señale el Reglamento Interior de la Comisión.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 El director General de la comisión, será nombrado y removido por el Gobernador del Estado.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 El nombramiento del Director General de la Comisión, deberá recaer en personas que reúnan además de los requisitos que establece el artículo 18 de la ley número 690 de Entidades Paraestatales del Estado de Guerrero, los siguientes:
 
@@ -472,15 +472,15 @@ VII.- Los demás bienes y derechos que adquiera por cualquier título legal.
 
 #### CAPITULO III · DE LA VIGILANCIA Y CONTROL DE LA COMISION
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 La vigilancia y el control de la Comisión, compete a la Secretaría de Contraloría y Transparencia Gubernamental y son ejercidas por el Comisario Público.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 El Comisario Público, será nombrado y removido por el Secretario de Contraloría y Transparencia Gubernamental.
 
@@ -848,9 +848,9 @@ Se podrá invitar a las sesiones del Consejo de Administración, con voz pero si
 
 El Consejero representante del Consejo Consultivo del Organismo Operador, durará en el encargo 4 años con posibilidades de ser reelecto una única vez, por otro periodo igual por acuerdo del Consejo de Administración.
 
-*ADICIONADO, P.O. No. 93, DE FECHA MARTES 18 DE NOVIEMBRE DE 2008*
-
 ###### ARTICULO 47 BIS.
+
+*ADICIONADO, P.O. No. 93, DE FECHA MARTES 18 DE NOVIEMBRE DE 2008*
 
 El Consejo de Administración, de los Organismos Operadores municipales en los que la población del Municipio sea mayor a 100,000 habitantes, se integrará conforme a los términos y procedimientos que establezca esta Ley, su reglamento y el reglamento interno de los Organismos Operadores.
 
@@ -960,9 +960,9 @@ XVII.- Autorizar por el voto de las dos terceras partes de los consejeros presen
 
 XVIII.- Las demás aplicables del artículo 10 de la presente Ley.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 93, DE FECHA MARTES 18 DE NOVIEMBRE DE 2008*
-
 ###### ARTICULO 51.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 93, DE FECHA MARTES 18 DE NOVIEMBRE DE 2008*
 
 Deberán crearse por cada Organismo Operador Municipal, un Consejo Consultivo del Organismo Operador Municipal, que se integrará con representantes de los usuarios de los servicios públicos de agua potable alcantarillado y saneamiento del Municipio y sesionará en la forma que se señale en el instrumento de creación y la reglamentación interna del Organismo Operador.
 
@@ -1180,9 +1180,9 @@ Por cada representante propietario se nombrará al respectivo suplente.
 
 Se podrá invitar a las sesiones del Consejo de Administración, con voz pero sin voto a representantes de las dependencias federales, estatales o municipales; así como a un representante de los usuarios domésticos, comerciales, industriales y de servicios, cuando se trate algún asunto que por su competencia deban de conocer.
 
-*ADICIONADO, P.O. No. 93, DE FECHA MARTES 18 DE NOVIEMBRE DE 2008*
-
 ###### ARTICULO 67 BIS.
+
+*ADICIONADO, P.O. No. 93, DE FECHA MARTES 18 DE NOVIEMBRE DE 2008*
 
 El Consejo de Administración del Organismo Operador Intermunicipal, en los que la población de los Municipios en su conjunto sea mayor a 100.000 habitantes, se integrará por:
 
@@ -1254,9 +1254,9 @@ El Director del Organismo Operador Intermunicipal tendrá las mismas atribucione
 
 #### CAPITULO VII · DE LA VIGILANCIA Y CONTROL DE LOS ORGANISMOS OPERADORES INTERMUNICIPALES
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Los Organismos Operadores Intermunicipales contarán con un Comisario Público, el cual será designado por la Secretaría de Contraloría y Transparencia Gubernamental y desempeñará las funciones que le asigne por ésta secretaría.
 
@@ -2132,9 +2132,9 @@ III.- Las condiciones económicas del infractor; y
 
 IV.- La reincidencia.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Las multas serán equivalentes en días del valor diario de la Unidad de Medida y Actualización, donde se cometan las infracciones previstas en el artículo 169 de esta Ley, conforme a lo siguiente:
 
@@ -2226,9 +2226,9 @@ VI.- Incumplir con lo establecido en el segundo párrafo del artículo 114 de es
 
 VII.- Cualquier otra infracción a esta Ley o a su Reglamento que no esté expresamente prevista.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Las infracciones a que se refiere el artículo anterior, serán sancionadas por la Comisión o el Ayuntamiento respectivo, con multas equivalentes del valor diario de la Unidad de Medida y Actualización, donde se cometan dichas infracciones, conforme a lo siguiente:
 
@@ -2250,9 +2250,9 @@ Las multas que se señalan en el artículo anterior tienen carácter fiscal, su 
 
 La Comisión o el Ayuntamiento respectivo notificarán al presunto infractor de los hechos motivo del procedimiento y le otorgará un plazo de diez días hábiles para que presente las pruebas y manifieste por escrito lo que a su derecho convenga. Transcurrido dicho plazo, la autoridad competente dictará la resolución que corresponda, en un plazo no mayor de treinta días hábiles.
 
-*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Las violaciones a la presente Ley cometidas por los servidores públicos serán sancionadas cuando así proceda, dependiendo de la gravedad de las mismas por su superior jerárquico, o en su caso, por la Secretaría de Contraloría y Transparencia Gubernamental, de acuerdo a lo previsto en la Ley número 695 de Responsabilidades de los Servidores Públicos del Estado y los Municipios de Guerrero.
 

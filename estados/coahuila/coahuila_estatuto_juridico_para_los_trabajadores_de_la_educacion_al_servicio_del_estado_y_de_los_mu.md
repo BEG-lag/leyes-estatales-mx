@@ -44,9 +44,9 @@ VI.- Plantilla: Recurso o capital humano autorizado por las autoridades correspo
 
 VII.- Titular de la Secretaría: El Secretario de Educación y representante de la Secretaría en términos de lo dispuesto por su Reglamento Interior.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 Salvo los requisitos previstos en el presente Estatuto, queda prohibido restringir las oportunidades de acceso, permanencia y ascenso de trabajo, así como limitar el ingreso a los programas de capacitación y formación profesional por razones de origen étnico o nacional, el género, la edad, la situación de discapacidad, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
@@ -518,9 +518,9 @@ R).- Las vacantes temporales de plazas no docentes y las de aquellos no contempl
 
 S).- El procedimiento para resolver las permutas de empleos, así como las inconformidades de los trabajadores afectados por trámites o movimientos escalafonarios, será previsto en las normatividad correspondiente.
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 38 Bis.
+
+*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2019*
 
 Los beneficiarios del trabajador que tenga la calidad de persona desaparecida de conformidad con la ley de la materia, durante los cinco meses siguientes a la fecha de la presentación de la denuncia, reporte o queja de su desaparición, conservarán el derecho a recibir la asistencia médica, de maternidad, quirúrgica, farmacéutica y hospitalaria que sea necesaria, en términos de las disposiciones aplicables., salvo que las leyes dispongan lo contrario.
 
@@ -560,9 +560,9 @@ IV.- Cuando el trabajador esté sujeto a proceso ante el Tribunal de Conciliaci�
 
 #### CAPÍTULO SEGUNDO · DE LA TERMINACIÓN DE LOS EFECTOS DEL NOMBRAMIENTO DE LOS TRABAJADORES
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2025*
 
 Ninguna persona trabajadora de la Educación considerado de base o temporal, podrá ser cesada ni despedida sino por justa causa. En consecuencia, el nombramiento de dichas personas trabajadoras sólo dejará de surtir efectos sin responsabilidad para el Estado, en los siguientes casos:
 
@@ -956,9 +956,9 @@ En el procedimiento ante el Tribunal de Conciliación y Arbitraje no se requiere
 
 El procedimiento para resolver las controversias que se sometan al Tribunal de Conciliación y Arbitraje, se reducirá: a la presentación de la demanda respectiva que deberá hacerse por escrito o verbalmente por medio de comparecencia; a la contestación, que podrá hacerse en cualquiera de las dos formas señaladas; y a una sola audiencia en la que se recibirán las pruebas y alegatos de las partes, y se pronunciará resolución, salvo cuando a juicio del propio Tribunal se requiera la práctica de otras diligencias, en cuyo caso se ordenará que se lleven a cabo, y, una vez desahogadas, se dictará laudo.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 85 BIS.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2014*
 
 El procedimiento ante el Tribunal se inicia a instancia de parte, es público, gratuito e inmediato; por lo cual se deben tomar las medidas conducentes encaminadas a lograr la mayor economía del tiempo, concentración y sencillez en el proceso.
 

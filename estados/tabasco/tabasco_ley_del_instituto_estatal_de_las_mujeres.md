@@ -17,9 +17,9 @@ congress_last_reform: '2019-04-26'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
-
 ###### Artículo 1.
+
+*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
 
 La presente ley es de orden público y de observancia general en todo el Estado de Tabasco, y tiene por objeto la igualdad de género e igualdad de derechos y oportunidades entre hombres y mujeres, en los términos de las disposiciones constitucionales y secundarias vigentes.
 
@@ -385,9 +385,9 @@ El Instituto, en la aplicación del erario, queda sometido estrictamente a las l
 
 #### CAPITULO VII · DE LA COLABORACIÓN DE LOS PODERES ESTATALES
 
-*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
-
 ###### Artículo 23.
+
+*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
 
 El Instituto solicitará a las y los titulares de las dependencias y entidades de la administración pública estatal y de los órganos de procuración e impartición de justicia y del representante legal del poder legislativo, la información pertinente en materia de igualdad de género y de las mujeres, así como su colaboración dentro de las vías de su competencia, en la elaboración, ejecución y seguimiento del Programa para la Igualdad de Oportunidades y no Discriminación contra las Mujeres.
 
@@ -425,9 +425,9 @@ II. De confianza.
 
 Serán considerados trabajadores de confianza: la Directora General, Directores, Sub-Directores, Jefes de Departamento, Administradores y aquellos otros cargos que con tal carácter determine la ley de la materia, en general todo aquel que realice funciones de dirección, inspección, investigación, supervisión, vigilancia, fiscalización y manejo de valores.
 
-*REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
-
 ###### Artículo 28.
+
+*REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
 
 Las relaciones laborales entre el Instituto y sus trabajadores, se regirán por el apartado "B" del artículo 123, de la Constitución Política de los Estados Unidos Mexicanos, por la Ley de los Trabajadores al Servicio del Estado de Tabasco, en su caso por las condiciones generales de trabajo y demás disposiciones que emita el Consejo Directivo. Para estos efectos, se entenderá como titular de la Entidad Pública a la Directora General del Instituto. La misma, tratándose del cumplimiento de la Ley General de Responsabilidades Administrativas, tendrá las obligaciones que le correspondan como superior jerárquico.
 

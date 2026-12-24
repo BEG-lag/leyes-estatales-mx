@@ -81,9 +81,9 @@ Hasta que se dicte sentencia condenatoria, ninguna autoridad pública podrá pre
 
 En caso de declararse la sustracción de la acción penal de un imputado se admitirá la publicación de los datos indispensables para su aprehensión por orden judicial.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
-
 ###### Artículo 7.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
 
 Principio de igualdad entre mujeres y hombres y no discriminación.
 
@@ -95,9 +95,9 @@ En el ejercicio de los derechos y garantías de las víctimas y en todos los pro
 
 Los jueces deberán preservar el principio de igualdad procesal y allanar los obstáculos que impidan su vigencia o lo debiliten.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
-
 ###### Artículo 8.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
 
 Principio de imparcialidad y deber de resolver. Incorporación de la perspectiva de género en las resoluciones.
 
@@ -191,9 +191,9 @@ El juez de oficio o a petición de parte podrá declarar desierta la defensa cua
 
 En los casos de violencia contra las mujeres, estas deberán contar con abogado defensor o asesor jurídico con conocimientos en materia de género, derechos humanos de las mujeres, incorporación de la perspectiva de género y acceso a la justicia penal para mujeres.
 
-(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
-
 ###### Artículo 15 bis.
+
+(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
 
 La Debida diligencia.
 
@@ -201,9 +201,9 @@ El Estado deberá realizar todas las actuaciones necesarias para lograr el objet
 
 El Estado deberá procurar el acceso real y efectivo de las víctimas a las medidas reguladas por el presente Código, realizar prioritariamente acciones encaminadas al fortalecimiento de sus derechos, contribuir a su recuperación como sujetos en ejercicio pleno de sus derechos y deberes, así como evaluar permanentemente el impacto de las acciones que se implementen a favor de las víctimas.
 
-(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
-
 ###### Artículo 15 Ter.
+
+(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
 
 Las pruebas en casos de violencia contra las mujeres.
 
@@ -545,9 +545,9 @@ Si el fiscal del ministerio público no comparece o se aleja de la audiencia, se
 
 El fiscal sustituto o el abogado defensor, podrán solicitar al tribunal que aplace el inicio de la audiencia, o su continuación, por un plazo razonable para la adecuada preparación de su intervención. El tribunal resolverá considerando la complejidad del caso, las circunstancias del abandono del ministerio público y las posibilidades de aplazamiento.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
-
 ###### Artículo 48.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
 
 Libertad de la persona imputada y protección de la víctima.
 
@@ -851,9 +851,9 @@ Los requerimientos dirigidos a jueces o autoridades extranjeras se efectuarán p
 
 No obstante, en casos de urgencia podrán dirigirse comunicaciones a cualquier autoridad judicial o administrativa extranjera, anticipando el exhorto o la contestación a un requerimiento, sin perjuicio de que, con posterioridad se formalice la gestión, según lo previsto en el párrafo anterior.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
-
 ###### Artículo 78.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
 
 Exhortos de otras jurisdicciones.
 
@@ -885,9 +885,9 @@ b) Que contengan los elementos necesarios para asegurar la defensa y el ejercici
 
 c) Que adviertan suficientemente al imputado, a la víctima u ofendido, según el caso, cuando el ejercicio de un derecho esté sujeto a plazo o condición.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
-
 ###### Artículo 81.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
 
 Regla general sobre notificaciones.
 
@@ -1177,9 +1177,9 @@ v) Las mujeres víctimas de violencia serán asistidas en todo tiempo por intér
 
 La víctima y los ofendidos serán informados sobre sus derechos, cuando realicen la denuncia o en su primera intervención en el proceso.
 
-(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
-
 ###### Artículo 105 Bis.
+
+(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
 
 De la atención integral desde la perspectiva de género.
 
@@ -1203,17 +1203,17 @@ f) Centro de Justicia para Mujeres.
 
 g) Cualquier otra que brinde servicios de atención a víctimas con perspectiva de género.
 
-(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
-
 ###### Artículo 105 Ter.
+
+(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
 
 De la atención médica.
 
 Para la debida atención médica, en el caso donde se presenta algún tipo o modalidad de violencia contra las mujeres, deben seguirse los protocolos, lineamientos, normas oficiales mexicanas, o cualquier otro instrumento administrativo especializado que será solicitado por el Ministerio Público a la institución de salud.
 
-(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
-
 ###### Artículo 105 Quater.
+
+(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
 
 Suspensión de diligencia por atención a víctima.
 
@@ -1633,9 +1633,9 @@ La intervención por sí misma, como actor civil, no exime del deber de declarar
 
 Demanda de reparación del daño La acción para obtener la reparación del daño podrá dirigirse, contra el imputado y contra la persona que, según las leyes, responda objetivamente por los daños y perjuicios que el imputado hubiera causado con el hecho punible.
 
-(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
-
 ###### Artículo 150 Bis.
+
+(ADICIÓN PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).
 
 Resarcimiento y reparación del daño en los delitos de feminicidio.
 
@@ -2313,9 +2313,9 @@ En el caso de flagrancia, cualquier persona podrá practicar la detención e imp
 
 El ministerio público deberá dejar sin efecto la detención cuando no pretenda solicitar prisión preventiva, sin perjuicio de que pueda fijarle una caución a fin de garantizar su comparecencia ante el juez.
 
-*Reforma publicada en el P.O. numero 370 de fecha 17 de mayo de 2012*
-
 ###### Artículo 213.
+
+*Reforma publicada en el P.O. numero 370 de fecha 17 de mayo de 2012*
 
 Caso urgente.
 

@@ -261,27 +261,27 @@ IV. Sustituir conforme a sus disposiciones internas, las ausencias del comisiona
 
 V. Las demás que les sean conferidas en el Estatuto Interior.
 
-*Reformado P.O. 6915 Suplemento C, 13-Dic-2008*
-
 #### CAPÍTULO IV · DE LA CONCILIACIÓN Y ARBITRAJE
 
-*Adicionada P.O. 6915 Suplemento C, 13-Dic-2008*
+*Reformado P.O. 6915 Suplemento C, 13-Dic-2008*
 
 ##### SECCIÓN I · DE LA CONCILIACIÓN
+
+*Adicionada P.O. 6915 Suplemento C, 13-Dic-2008*
 
 ###### Artículo 12.
 
 Las disposiciones de la presente ley se aplicarán a la conciliación y arbitraje derivados de la prestación de servicios en el área de la salud de índole pública, privada y social.
 
-*Reformado P.O. 6915 Suplemento C, 13-Dic-2008*
-
 ###### Artículo 13.
+
+*Reformado P.O. 6915 Suplemento C, 13-Dic-2008*
 
 La formulación de quejas, así como los procedimientos que se sigan ante la CECAMET, no afectará el ejercicio de otros derechos o medios de defensa de los que dispongan los usuarios o prestadores de servicios médicos conforme a las leyes, ni interrumpirá el término de prescripción, sin embargo si se emite el convenio conciliatorio o laudo arbitral que pongan fin a la controversia, se estará a lo dispuesto en la fracción XIV del artículo 7 de esta ley.
 
-*Reformado P.O. 6915 Suplemento C, 13-Dic-2008*
-
 ###### Artículo 14.
+
+*Reformado P.O. 6915 Suplemento C, 13-Dic-2008*
 
 La CECAMET atenderá las inconformidades relacionadas con la prestación de servicios de atención médica cuando se aduzca la mala práctica, negativa del servicio o cualquier otra que constituya una atención médica inadecuada, dentro de las cuales estarán contempladas, juntas o separadas las contenidas en los incisos m, n, y o del artículo 3 de esta ley; al efecto, estará facultada para solicitar la información relacionada, a las partes y a terceros; realizar las investigaciones administrativas necesarias; de oficio o a petición de parte; solicitar el auxilio de las autoridades jurisdiccionales, de procuración de justicia, administrativas y de los prestadores de servicios médicos, así como para adoptar las medidas necesarias para la protección de la salud de los pacientes.
 
@@ -505,9 +505,9 @@ El personal que labore en la CECAMET, con exclusión de los Consejeros, que por 
 
 La remuneración del personal que preste sus servicios en el CECAMET, será conforme a las partidas establecidas en el Presupuesto anual de Egresos del Estado aprobado.
 
-*REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
-
 ###### Artículo 48.
+
+*REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
 
 Las relaciones laborales entre la CECAMET y sus trabajadores, se regirán por el apartado "B" del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, por la Ley de los Trabajadores al Servicio del Estado de Tabasco, en su caso por las condiciones generales de trabajo y demás disposiciones que emita el Consejo.
 

@@ -77,9 +77,9 @@ VI. El equilibrio de los factores de la producción, que proteja y promueva el e
 
 VII.- La perspectiva de género, para garantizar la igualdad sustantiva entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo.
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 3.
+
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -161,17 +161,19 @@ XVIII Bis. Sistema Estatal de Planeación Democrática: Se constituye por la par
 
 XIX. Valor Público: Generación de las condiciones orientadas a que todos los miembros de la sociedad disfruten de oportunidades para una vida digna, empleo y bienestar, así como garantizar el acceso a dichas oportunidades.
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 4.
+
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 Es responsabilidad del Poder Ejecutivo del Estado conducir la Planeación del Desarrollo de la entidad con la participación de los grupos sociales, incorporando los resultados de las evaluaciones que realice el Consejo Estatal de Evaluación, de conformidad con lo dispuesto en la presente Ley.
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 5.
 
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
+
 Es responsabilidad de los Ayuntamientos conducir la Planeación del Desarrollo de los municipios con la participación de los grupos sociales, considerando los resultados de las evaluaciones que realice el Consejo Estatal de Evaluación, de conformidad con lo dispuesto en la presente Ley.
+
+###### Artículo 6.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
@@ -180,8 +182,6 @@ Es responsabilidad de los Ayuntamientos conducir la Planeación del Desarrollo d
 *Reformada P.O. 7942 Spto. B 17-Oct-18*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 6.
 
 La persona titular del Poder Ejecutivo del Estado de Tabasco remitirá al Congreso Local para su aprobación el PLED y para su conocimiento, los Programas Sectoriales y Especiales, así como los Programas Operativos Anuales que de éstos se deriven, dentro de los plazos que fijen las leyes.
 
@@ -189,19 +189,19 @@ La persona titular del Poder Ejecutivo del Estado de Tabasco remitirá al Congre
 
 *Adicionada P.O. 7942 Spto. B 17-Oct-18 Durante la ejecución y revisión del PLED, el Congreso podrá formular las observaciones que estime pertinentes, en ejercicio de sus atribuciones constitucionales.*
 
+###### Artículo 7.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7942 Spto. B 17-Oct-18*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
-###### Artículo 7.
-
 Los Planes Municipales de Desarrollo, una vez aprobados por el Cabildo respectivo, serán remitidos por la persona titular del Ayuntamiento ante el Congreso del Estado para su conocimiento, además de los Programas Operativos Anuales que de aquellos se deriven, dentro de los plazos que fije esta Ley.
 
-*Reformada P.O. 7998 01-Mayo-19*
-
 ###### Artículo 8.
+
+*Reformada P.O. 7998 01-Mayo-19*
 
 La persona titular del Poder Ejecutivo del Estado de Tabasco, al informar anualmente ante el Congreso sobre el estado general que guarda la Administración Pública del Estado, hará mención expresa de las decisiones adoptadas para la ejecución del PLED y de los demás programas que de él se deriven.
 
@@ -209,21 +209,21 @@ La persona titular del Poder Ejecutivo del Estado de Tabasco, al informar anualm
 
 El contenido de las cuentas anuales de la Hacienda Pública Estatal y de los municipios deberá relacionarse, en lo conducente, con la información a que alude el párrafo anterior. Esto con el objeto de permitir a la Cámara de Diputados el análisis de las cuentas, de acuerdo con los fines y prioridades de la planeación estatal.
 
+###### Artículo 9.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7998 01-Mayo-19*
 
-###### Artículo 9.
-
 La persona titular del Poder Ejecutivo del Estado de Tabasco al enviar a la Cámara de Diputados las iniciativas de Leyes de Ingresos y los proyectos de presupuestos de Egresos del Estado, informará sobre el contenido general de estos documentos y de su relación con el Programa Operativo Anual, que conforme a lo previsto en el artículo 34 de esta Ley, deberá elaborarse para la ejecución del PLED.
+
+###### Artículo 10.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7998 01-Mayo-19*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 10.
 
 Las personas titulares de las dependencias de la Administración Pública Estatal, a solicitud del Congreso, darán cuenta del estado que guardan sus respectivos ramos, informarán del avance y grado de cumplimiento de los objetivos y prioridades fijados en el PLED vigente, que por razón de su competencia les corresponda, así como de los resultados de las acciones previstas. También informarán sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica y social de acuerdo con dichos objetivos y prioridades.
 
@@ -233,23 +233,25 @@ En su caso, explicarán las desviaciones ocurridas y las medidas que se adopten 
 
 Reformada P.O. 7998 01-Mayo-19 Las personas servidoras públicas titulares de las entidades paraestatales, a través de las personas titulares de las dependencias que sean citadas por el Congreso del Estado para que informen cuando se discuta una Ley o se estudie un negocio concerniente a sus respectivos ramos o actividades, señalarán las relaciones que hubiere entre el proyecto de Ley o Negocio de que se trate y de los objetivos de la planeación estatal, relativos a la dependencia o entidades a su cargo.
 
+###### Artículo 11.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 11.
 
 Los entes públicos de la Administración Pública Centralizada deberán planear y conducir sus actividades con perspectiva intercultural, de género y de respeto a los derechos humanos, con la finalidad de impulsar la igualdad sustantiva y la inclusión de grupos en situación de vulnerabilidad, atendiendo los objetivos y prioridades del PLED, así como de los programas sectoriales, especiales, regionales e institucionales, que de él se deriven.
 
 *Reformada P.O. 7998 01-Mayo-19 Lo dispuesto en el párrafo anterior será aplicable a las Entidades de la Administración Pública Paraestatal. A este efecto, las personas titulares de las dependencias proveerán lo conducente en el ejercicio de las atribuciones que, como coordinadores de sector, les confiera la Ley.*
 
+###### Artículo 12.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7998 01-Mayo-19*
 
-###### Artículo 12.
-
 Los proyectos de iniciativas de Leyes y los Reglamentos, Decretos y Acuerdos que formule el Ejecutivo Estatal, señalarán las relaciones que, en su caso, existan entre el proyecto de que se trate y el PLED y los programas que de él se deriven.
+
+###### Artículo 13.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
@@ -261,39 +263,37 @@ Los proyectos de iniciativas de Leyes y los Reglamentos, Decretos y Acuerdos que
 
 *Reformado P.O. 6901 Spto. I 25-oct-08*
 
-###### Artículo 13.
-
 En caso de duda sobre la interpretación de las disposiciones de esta Ley se estará a lo que resuelva el Ejecutivo Estatal, por conducto de la Secretaría.
 
 #### CAPITULO SEGUNDO · SISTEMA ESTATAL DE PLANEACION DEMOCRATICA
 
+###### Artículo 14.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 14.
 
 La Planeación del Desarrollo se llevará a cabo por los entes públicos preferentemente, a través de las unidades de planeación, en los términos de esta Ley, en congruencia con lo establecido en las leyes federales en la materia.
 
 Las dependencias y entidades de la administración pública estatal y los Municipios, formarán parte del sistema a través de las unidades administrativas que tengan asignadas las funciones de planeación dentro de las propias dependencias.
 
+###### Artículo 15.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
-###### Artículo 15.
-
 Las disposiciones reglamentarias de esta Ley establecerán las normas de organización y funcionamiento de la Planeación Democrática y Deliberativa y el proceso de planeación a que deberán sujetarse las actividades conducentes a la formulación, instrumentación, control y evaluación de los planes y programas a que se refiere esta Ley.
-
-*Adicionada P.O. 8746 Spto. N 01-Julio-2026*
 
 ###### Artículo 15 Bis.
 
-El COPLADET es el rector de la planeación de la Administración Pública del Estado, encargado de promover y coadyuvar en la formulación, actualización, instrumentación y evaluación del PLED, buscando compatibilizar, a nivel local, los esfuerzos que realicen los Gobiernos Federal, Estatal y Municipales, tanto en el proceso de planeación, programación, presupuestación, ejecución, seguimiento y evaluación, de obras y la prestación de servicios públicos, propiciando la colaboración de los diversos sectores de la sociedad, así como la coordinación de las políticas públicas para el desarrollo del estado entre los órdenes de gobierno y la sociedad.
-
 *Adicionada P.O. 8746 Spto. N 01-Julio-2026*
 
+El COPLADET es el rector de la planeación de la Administración Pública del Estado, encargado de promover y coadyuvar en la formulación, actualización, instrumentación y evaluación del PLED, buscando compatibilizar, a nivel local, los esfuerzos que realicen los Gobiernos Federal, Estatal y Municipales, tanto en el proceso de planeación, programación, presupuestación, ejecución, seguimiento y evaluación, de obras y la prestación de servicios públicos, propiciando la colaboración de los diversos sectores de la sociedad, así como la coordinación de las políticas públicas para el desarrollo del estado entre los órdenes de gobierno y la sociedad.
+
 ###### Artículo 15 Ter.
+
+*Adicionada P.O. 8746 Spto. N 01-Julio-2026*
 
 El COPLADET, para el adecuado cumplimiento de sus atribuciones, se integrará de la siguiente manera:
 
@@ -313,6 +313,8 @@ VII. Las personas titulares de las presidencias municipales; y
 
 VIII. Las personas representantes de sindicatos, colegios de profesionistas y organizaciones empresariales mayoritarias en el Estado.
 
+###### Artículo 16.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7998 01-Mayo-19*
@@ -322,8 +324,6 @@ VIII. Las personas representantes de sindicatos, colegios de profesionistas y or
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 *Reformado P.O. 6901 Spto. I 25-oct-08*
-
-###### Artículo 16.
 
 La Secretaría, con la participación de los entes públicos de la Administración Pública Federal, Estatal y Municipal, integradas en el COPLADET, tendrá las siguientes atribuciones:
 
@@ -399,13 +399,13 @@ XIII. Se deroga.
 
 XIV. Se deroga.
 
+###### Artículo 16 Bis.
+
 *Reformado en su totalidad P.O. 7998 01-Mayo-19*
 
 *REFORMADO P.O. 7379 Spto. B 25-MAYO-2013*
 
 *Adicionada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 16 Bis.
 
 La Secretaría en el marco del proceso de planeación del desarrollo estatal tendrá las atribuciones siguientes:
 
@@ -421,13 +421,13 @@ V. Considerar los efectos de la política crediticia adoptada para el logro de l
 
 VI. Adecuar y diseñar un sistema de contabilidad, congruente con los objetivos y prioridades del PLED y de los programas que de él se deriven, de conformidad con los criterios de contabilidad gubernamental.
 
+###### Artículo 16 Ter.
+
 *Adicionado en su totalidad P.O. 7998 01-Mayo-19*
 
 *DEROGADO P.O. 7379 Spto. B 25-MAYO-2013*
 
 *Adicionada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 16 Ter.
 
 El Consejo Estatal de Evaluación es un órgano colegiado responsable de administrar el Sistema Estatal de Evaluación del Desempeño, el cual está integrado por:
 
@@ -473,9 +473,9 @@ El Consejo Estatal de Evaluación sesionará de manera ordinaria cuando menos do
 
 Se deroga.
 
-*Adicionado en su totalidad P.O. 7998 01-Mayo-19*
-
 ###### Artículo 16 Quáter.
+
+*Adicionado en su totalidad P.O. 7998 01-Mayo-19*
 
 El Consejo Estatal de Evaluación tendrá las atribuciones siguientes:
 
@@ -511,6 +511,8 @@ XI. Publicar los resultados de las evaluaciones; y
 
 XII. Las demás que señalen las disposiciones aplicables.
 
+###### Artículo 17.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
@@ -522,8 +524,6 @@ XII. Las demás que señalen las disposiciones aplicables.
 *Reformado P.O.6917 Spto. B 20-dic-2008*
 
 *Reformado P.O. 6901 Spto. I 25-oct-08*
-
-###### Artículo 17.
 
 Los lineamientos que emita el Consejo Estatal de Evaluación serán de sujeción obligatoria para los Entes Públicos y deberán observarse en la elaboración del anteproyecto de presupuesto de egresos en el ámbito de sus respectivas competencias. Para lo cual los entes públicos harán llegar al Consejo Estatal de Evaluación sus propuestas de Matriz de Indicadores para Resultados a más tardar el último día hábil de junio de cada año, para posteriormente registrar sus indicadores de desempeño y metas en el Sistema Estatal de Evaluación del Desempeño.
 
@@ -577,21 +577,21 @@ V. Asegurar la congruencia del programa institucional con el programa sectorial 
 
 VI. Verificar periódicamente la relación que guarden sus actividades así como los resultados de su ejecución con los objetivos y prioridades del programa institucional.
 
+###### Artículo 20.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
-###### Artículo 20.
-
 La Secretaría Anticorrupción y Buen Gobierno deberá ejercer el control y vigilancia del cumplimiento de los objetivos y prioridades del PLED y de los programas que de él se deriven, disponiendo las medidas necesarias para su corrección, conforme a las facultades y procedimientos que las leyes le señalan, en el seno del subcomité correspondiente.
+
+###### Artículo 21.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
-
-###### Artículo 21.
 
 La persona titular del Poder Ejecutivo del Estado de Tabasco, podrá establecer comisiones intersecretariales para la atención de las actividades de la Planeación Estatal que deben desarrollar conjuntamente varias dependencias.
 
@@ -603,17 +603,17 @@ Las Entidades de la Administración Pública Paraestatal podrán integrarse a di
 
 #### CAPITULO TERCERO · PARTICIPACION SOCIAL EN LA PLANEACION
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 22.
 
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
+
 Dentro de la Planeación del Desarrollo se buscará preferentemente la participación de los diversos grupos sociales, con el propósito de que la población exprese sus opiniones para la elaboración, actualización y ejecución del PLED, de los Planes Municipales y de los programas a que se refiere esta Ley.
+
+###### Artículo 23.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 23.
 
 Las organizaciones representativas de las personas obreras, campesinas y grupos populares; de las instituciones académicas, profesionales y de investigación; de los organismos empresariales; y de otras agrupaciones sociales, participarán como órganos de consulta permanente en la Planeación del Desarrollo, relacionados con su actividad, a través de foros de consulta popular que al efecto se convoquen. Asimismo, participarán en los mismos foros las Diputadas y Diputados del Congreso Local.
 
@@ -621,13 +621,13 @@ Las organizaciones representativas de las personas obreras, campesinas y grupos 
 
 #### CAPITULO CUARTO · PLANES Y PROGRAMAS
 
+###### Artículo 24.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7942 Spto. B 17-Oct-18*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 24.
 
 La persona titular del Poder Ejecutivo del Estado de Tabasco enviará al Congreso del Estado el PLED en un plazo de siete meses contados a partir de la fecha de inicio del periodo constitucional correspondiente. Su vigencia no excederá del periodo de 6 años; sin embargo, podrá contener consideraciones y proyecciones de hasta 25 años para los programas plurianuales que requieran ese tiempo para su consolidación.
 
@@ -637,13 +637,13 @@ La persona titular del Poder Ejecutivo del Estado de Tabasco enviará al Congres
 
 *Adicionado P.O. 7942 Spto. B 17-Oct-18 En el marco del Sistema Nacional de Planeación Democrática, el PLED deberá guardar congruencia y permitir la adecuada coordinación con el Plan Nacional de Desarrollo.*
 
+###### Artículo 25.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7942 Spto. B 17-Oct-18*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 25.
 
 Cada persona titular de la Presidencia Municipal que resulte electa en los comicios generales en que se elija a la persona titular del Poder Ejecutivo del Estado de Tabasco, elaborará el Plan Municipal de Desarrollo en un plazo no mayor de ocho meses contado a partir de su toma de posesión y lo someterá a la aprobación del respectivo Cabildo, quien lo aprobará, en su caso, dentro de los quince días posteriores a su entrega.
 
@@ -657,21 +657,21 @@ Adicionado P.O. 7942 Spto. B 17-Oct-18 Las personas titulares de las presidencia
 
 *Adicionado P.O. 7942 Spto. B 17-Oct-18 En el marco del Sistema Nacional de Planeación Democrática, el Plan Municipal de Desarrollo deberá guardar congruencia y permitir la adecuada coordinación con el PLED y el Plan Nacional de Desarrollo.*
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 26.
+
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 El PLED, sobre el diagnóstico que se elabore, precisará la misión, visión, objetivos generales, estrategias, líneas de acción, metas y prioridades del desarrollo integral del Estado, contendrá previsiones sobre los recursos que serán asignados a tales fines; determinará los instrumentos y responsables de su ejecución, establecerá los lineamientos de política de carácter global, sectorial y municipal; sus previsiones se referirán al conjunto de la actividad económica y social y regirá el contenido de los programas que se generen.
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 27.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 Los Planes Municipales de Desarrollo precisarán los objetivos generales, estrategias y prioridades del desarrollo integral del Municipio, contendrán previsiones sobre los recursos que serán asignados a tales fines; determinarán los instrumentos y responsables de su ejecución establecerán los lineamientos de política de carácter global, sectorial y de servicios municipales, sus previsiones se referirán al conjunto de los programas operativos anuales, siempre en concordancia con el PLED y con el Plan Nacional de Desarrollo.
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 28.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 La denominación de PLED queda reservada, exclusivamente, para el Plan Estatal de Desarrollo; y la denominación de Plan para referirse a los Planes Municipales de Desarrollo, y en su caso, al PLED.
 
@@ -679,15 +679,15 @@ La denominación de PLED queda reservada, exclusivamente, para el Plan Estatal d
 
 *Adicionado P.O. 7942 Spto. B 17-Oct-18 El PLED y los Planes Municipales de Desarrollo deberán Publicarse en el Periódico Oficial del Estado, dentro de los 10 días naturales siguientes a su aprobación.*
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 29.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 El PLED y los Planes Municipales de Desarrollo indicarán los programas sectoriales, municipales, regionales y especiales que deban ser elaborados conforme a este capítulo. Estos programas observarán congruencia con el Plan Nacional, el PLED y los Planes Municipales, y su vigencia no excederá del periodo Constitucional de la gestión Gubernamental en que se aprueben, aunque sus previsiones y proyecciones, como se ha señalado en artículos anteriores, se refieran a un plazo mayor.
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 30.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 Los programas sectoriales se sujetarán a las previsiones contenidas en el PLED y tomarán en cuenta las contenidas en los Planes Municipales. Especificarán los objetivos, prioridades y políticas que regirán el desempeño de las actividades del sector administrativo de que se trate. Asimismo, contendrán estimaciones de recursos y terminaciones sobre instrumentos y responsables de su ejecución.
 
@@ -695,27 +695,29 @@ Los programas sectoriales se sujetarán a las previsiones contenidas en el PLED 
 
 Los programas institucionales que deban elaborar las entidades paraestatales y paramunicipales, se sujetarán a las previsiones contenidas en los Planes y en el programa sectorial correspondiente. Las entidades al elaborar sus programas institucionales se ajustarán, en lo conducente, a la Ley que regule su organización y funcionamiento.
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 32.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 Los programas regionales se referirán a las zonas que se consideren prioritarias o estratégicas, tanto en lo que atañe al Municipio como al Estado, en función de los objetivos generales fijados en el PLED o Plan Municipal.
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 33.
+
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 Los programas especiales se referirán a las prioridades del desarrollo integral del Estado fijados en el PLED o a las actividades relacionadas con dos o más Entes Públicos del mismo sector o de diferente sector en razón de la transversalidad y complementariedad de las acciones.
 
-*Reformada P.O. 7216 Spto. J 02-Nov-11*
-
 ###### Artículo 34.
+
+*Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 Los Entes Públicos encargados de la ejecución del PLED, y de los programas de desarrollo municipal, así como de los programas sectoriales, institucionales y especiales, elaborarán programas operativos anuales sectorizados que incluirán los aspectos programáticos y de congruencia con el PLED. Estos programas operativos anuales regirán durante el año respectivo las actividades de la Administración Pública en su conjunto y servirán de base para la integración de los anteproyectos de presupuestos de egresos que los propios Entes Públicos deberán elaborar conforme a la legislación aplicable.
 
 ###### Artículo 35.
 
 Los planes y programas a que se refieren los artículos anteriores, especificarán las acciones que serán objeto de coordinación entre los gobernantes de los municipios del Estado y de la Federación, así como de inducción o concertación con los grupos sociales interesados.
+
+###### Artículo 36.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
@@ -726,8 +728,6 @@ Los planes y programas a que se refieren los artículos anteriores, especificar�
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
 *Reformado P.O. 6901 Spto. I 25-oct-08*
-
-###### Artículo 36.
 
 El PLED y los programas sectoriales y especiales deberán ser presentados por la Secretaría en el seno del COPLADET y sometidos a la consideración y aprobación de la persona titular del Poder Ejecutivo del Estado de Tabasco.
 
@@ -751,25 +751,25 @@ Los programas institucionales deberán ser sometidos por el órgano de Gobierno 
 
 Una vez aprobados los programas sectoriales, especiales, regionales e institucionales, deberán ser publicados en el Periódico Oficial del Estado.
 
+###### Artículo 37.
+
 *Reformado P.O. 7998 01-Mayo-19*
 
 *REFORMADO P.O. 16 DE JUNIO DE 1999*
 
-###### Artículo 37.
-
 Los Programas Operativos Anuales del Poder Ejecutivo y demás Programas que de ellos se deriven, una vez aprobados, deberán publicarse en el Periódico Oficial del Estado y se difundirán, a través de los medios de comunicación impresos que se consideren idóneos. El Programa Operativo Anual y demás Programas de inicio de un periodo constitucional se publicarán dentro de los primeros seis meses y posteriormente dentro de los noventa días del inicio de cada ejercicio fiscal anual. Asimismo, se publicarán de manera trimestral las adecuaciones o ajustes a dichos programas, por las Dependencias, Órganos y Entidades de la Administración Pública Estatal, en los ramos de sus respectivas competencias.
-
-*REFORMADO P.O. 16 DE JUNIO DE 1999*
 
 ###### Artículo 38.
 
+*REFORMADO P.O. 16 DE JUNIO DE 1999*
+
 Los Programas Operativos Anuales Municipales y demás programas que de ellos se deriven, una vez aprobados por los Ayuntamientos, serán publicados en el Periódico Oficial del Estado y difundidos en sus respectivas demarcaciones territoriales, por los medios de comunicación impresos que se consideren idóneos, dentro de los primeros noventa días de cada ejercicio fiscal anual, asimismo, se publicarán de manera trimestral las adecuaciones y ajustes de dichos programas, para hacerlos del conocimiento general de la población.
+
+###### Artículo 39.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 39.
 
 El PLED y los programas que de él se deriven, serán revisados anualmente respecto de sus avances y cumplimiento de los objetivos, estrategias y líneas de acción; sus resultados deberán ser publicados en el portal del Gobierno del Estado de Tabasco y al concluirse el tercer año de administración del Poder Ejecutivo, los resultados de las revisiones y en su caso, las adecuaciones consecuentes al PLED y a los programas que de él se deriven, previa su aprobación por parte de la persona titular del Poder Ejecutivo de Tabasco, se publicarán en el Periódico Oficial del Estado.
 
@@ -777,33 +777,33 @@ El PLED y los programas que de él se deriven, serán revisados anualmente respe
 
 *Reformado P.O. 7998 01-Mayo-19 Los planes municipales y los programas que de ellos se deriven, deberán ser revisados respecto de sus avances y cumplimiento de objetivos, estrategias y líneas de acción de forma anual y, en su caso, las adecuaciones consecuentes, previa aprobación de la persona titular de la presidencia municipal, se publicarán en el portal del ayuntamiento y en el Periódico Oficial del Estado.*
 
+###### Artículo 40.
+
 *Reformado P.O. 7998 01-Mayo-19*
 
 *Reformado P.O. 7942 Spto. B 17-Oct-18*
 
-###### Artículo 40.
-
 Una vez aprobados por la autoridad correspondiente el PLED y los Programas que de él se deriven, serán obligatorios para las dependencias y órganos de la Administración Pública Estatal, en el ámbito de sus respectivas competencias.
-
-*Reformado P.O. 7998 01-Mayo-19*
 
 ###### Artículo 41.
 
-Conforme a las disposiciones legales que resulten aplicables, la obligatoriedad del PLED y de los programas que de él se deriven, será extensiva a las entidades paraestatales. Para estos efectos, los titulares de las dependencias en el ejercicio de las atribuciones de coordinadores de sector que les confiera la Ley, proveerán lo conducente ante los órganos de gobierno y administración de las propias entidades.
-
-*Reformada P.O. 8746 Spto. N 01-Julio-2026*
-
 *Reformado P.O. 7998 01-Mayo-19*
+
+Conforme a las disposiciones legales que resulten aplicables, la obligatoriedad del PLED y de los programas que de él se deriven, será extensiva a las entidades paraestatales. Para estos efectos, los titulares de las dependencias en el ejercicio de las atribuciones de coordinadores de sector que les confiera la Ley, proveerán lo conducente ante los órganos de gobierno y administración de las propias entidades.
 
 ###### Artículo 42.
 
-La ejecución del PLED y los programas podrán concertarse, conforme a esta Ley, con las representaciones de los grupos sociales interesados o con los particulares, promoviendo la participación equilibrada de mujeres y hombres.
-
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
 
+La ejecución del PLED y los programas podrán concertarse, conforme a esta Ley, con las representaciones de los grupos sociales interesados o con los particulares, promoviendo la participación equilibrada de mujeres y hombres.
+
 ###### Artículo 43.
+
+*Reformada P.O. 8746 Spto. N 01-Julio-2026*
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 Mediante el ejercicio de las atribuciones que le confiere la Ley, la persona titular del Poder Ejecutivo del Estado de Tabasco inducirá las acciones de los particulares y en general del conjunto de la población, a fin de propiciar la consecución de los objetivos y prioridades del PLED y de los programas que de él se deriven.
 
@@ -819,11 +819,11 @@ La ejecución de los planes municipales y de los programas que de ellos se deriv
 
 Mediante el ejercicio de las atribuciones que les confieren la Ley, los Ayuntamientos inducirán las acciones de los particulares y en general, del conjunto de la población, a fin de propiciar la consecución de los objetivos y prioridades de los planes y de los programas.
 
+###### Artículo 47.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
-
-###### Artículo 47.
 
 La coordinación en la ejecución del Plan Nacional de Desarrollo, del PLED, de los planes municipales y de los programas que de ellos se deriven deberán proponerse por la persona titular del Poder Ejecutivo del Estado de Tabasco a los Gobiernos Federal y Municipal, a través de convenios de desarrollo.
 
@@ -833,11 +833,11 @@ La coordinación en la ejecución del Plan Nacional de Desarrollo, del PLED, de 
 
 El ejecutivo estatal podrá convenir con los gobiernos de la federación y de los municipios, satisfaciendo las formalidades que en cada caso procedan, la coordinación que se requiera, a efecto de que dichos gobiernos participen en la planeación estatal del desarrollo o coadyuven, en el ámbito de sus respectivas jurisdicciones, a la consecución de los objetivos de la planeación general; para que los planes nacionales, estatales y municipales tengan congruencia entre sí y para que los programas operativos de los diferentes ámbitos de Gobierno guarden la debida coordinación.
 
+###### Artículo 49.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
-
-###### Artículo 49.
 
 Para los efectos del artículo anterior, la persona titular del Poder Ejecutivo del Estado de Tabasco podrá convenir con los gobiernos de la federación y de los municipios:
 
@@ -871,23 +871,23 @@ Para este efecto, la Secretaría en el seno del COPLADET, propondrá los procedi
 
 En la celebración de los convenios a que se refiere este capítulo, el ejecutivo estatal definirá la participación de los órganos de la Administración Pública centralizada y organismos paraestatales que actúen en la entidad, en las actividades de planeación que realicen los respectivos gobiernos de los municipios.
 
+###### Artículo 51.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
-###### Artículo 51.
-
 La persona titular del Poder Ejecutivo del Estado de Tabasco ordenará la publicación, en el Periódico Oficial del Estado, de los convenios que se suscriban con los Ayuntamientos, los gobiernos de las entidades federativas o con la Federación que requieran aprobación del Congreso del Estado.
 
 #### CAPITULO SEXTO · CONCERTACION E INDUCCION
 
+###### Artículo 52.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
-
-###### Artículo 52.
 
 La persona titular del Poder Ejecutivo del Estado de Tabasco, por sí o a través de sus dependencias integradas en el COPLADET, podrá concertar la realización de las acciones previstas en el PLED y los programas que de él se deriven, con las representaciones de los grupos sociales o con los particulares interesados.
 
@@ -903,15 +903,17 @@ Los contratos y convenios que se celebren conforme a este capítulo se considera
 
 Las controversias que se susciten con motivo de la interpretación y cumplimiento de estos contratos y convenios, serán resueltos por los tribunales estatales competentes.
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 56.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 Los proyectos de presupuestos de Egresos del Estado; los programas y presupuestos de las entidades paraestatales no integrados en los proyectos mencionados; las iniciativas de las Leyes de Ingresos, los actos que los Entes Públicos realicen para inducir acciones de los sectores de la sociedad y la aplicación de los instrumentos de política económica y social, deberán ser congruentes con los objetivos y prioridades de los planes y programas a que se refiere esta Ley.
 
 *Reformado P.O. 7998 01-Mayo-19 El propio Ejecutivo del Estado y las entidades paraestatales observan dichos objetivos y prioridades en la concertación de acciones previstas en el PLED y de los programas que de él se deriven, con las representaciones de los grupos sociales o con los particulares interesados.*
 
 Los ayuntamientos y las entidades paramunicipales observarán asimismo dichos objetivos y prioridades en la concertación de acciones previstas en los planes municipales y en los Programas que de ellos se derivan, con las representaciones de los grupos sociales o con los particulares interesados.
+
+###### Artículo 56 Bis.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
@@ -920,8 +922,6 @@ Los ayuntamientos y las entidades paramunicipales observarán asimismo dichos ob
 *REFORMADO P.O. 7379 Spto. B 25-MAYO-2013*
 
 *Adicionada P.O. 7216 Spto. J 02-Nov-11*
-
-###### Artículo 56 Bis.
 
 Los anteproyectos de presupuestos de egresos de los entes públicos en el ámbito de su competencia, deberán sujetarse a los criterios de política financiera que emita la Secretaría, así como a la estructura programática aprobada por la Coordinación General de Vinculación con el COPLADET y demás autoridades competentes, la cual deberá contener como mínimo:
 
@@ -933,9 +933,9 @@ II.- Los elementos, que comprenderán la misión, visión, objetivos, metas con 
 
 *Reformado P.O. 7998 01-Mayo-19 La estructura programática deberá ser sencilla y facilitar tanto el análisis del Presupuesto de Egresos como la vinculación de la programación con el PLED y los programas que de él se deriven; debiendo incluirse indicadores de desempeño con sus metas anuales en los términos de las disposiciones aplicables.*
 
-*Reformado P.O. 7998 01-Mayo-19*
-
 ###### Artículo 57.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 Las políticas que normen el ejercicio de las atribuciones que las leyes confieran al ejecutivo para fomentar, promover, regular, restringir, orientar, prohibir y, en general, inducir acciones de los particulares en materia económica y social, se ajustarán a los objetivos y prioridades del PLED y de los Programas.
 
@@ -945,21 +945,21 @@ Las políticas que normen el ejercicio de las atribuciones que las Leyes confier
 
 #### CAPITULO SEPTIMO · RESPONSABILIDADES
 
+###### Artículo 59.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
 
 *Reformado P.O. 7942 Spto. B 17-Oct-18*
 
-###### Artículo 59.
-
 A las personas servidoras públicas de la Administración Pública Estatal, que en el ejercicio de sus funciones contravengan las disposiciones de esta Ley, las que de ella se deriven, o los objetivos y prioridades del PLED y de los programas que de él se desprendan, se les impondrán las medidas disciplinarias de apercibimiento o amonestación. Si la gravedad de la infracción lo ameritara, se procederá de conformidad con la Ley General de Responsabilidades Administrativas.
+
+###### Artículo 60.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7942 Spto. B 17-Oct-18*
-
-###### Artículo 60.
 
 A las personas servidoras públicas de la Administración Pública Municipal que en el ejercicio de sus funciones contravengan las disposiciones de esta Ley, las que de ella se derivan o los objetivos y prioridades de los planes municipales y de los programas que de ellos se desprendan, quedarán sujetos a los procedimientos y sanciones que se deriven de la Ley General de Responsabilidades Administrativas.
 
@@ -967,11 +967,11 @@ A las personas servidoras públicas de la Administración Pública Municipal que
 
 Las responsabilidades a que se refiere la presente Ley son independientes de las de orden civil, penal u oficial que puedan derivarse de los mismos hechos.
 
+###### Artículo 62.
+
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformado P.O. 7998 01-Mayo-19*
-
-###### Artículo 62.
 
 En los convenios de coordinación que suscriba la persona titular del Poder Ejecutivo del Estado de Tabasco con el Gobierno Federal y con las entidades municipales, propondrá la inclusión de una cláusula en que se prevean medidas que sancionen el incumplimiento del propio convenio y de los acuerdos que del mismo se deriven.
 

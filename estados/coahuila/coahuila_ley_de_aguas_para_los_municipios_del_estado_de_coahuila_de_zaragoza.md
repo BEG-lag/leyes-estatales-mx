@@ -202,9 +202,9 @@ V.- La interconexión de los sistemas de agua potable, drenaje y alcantarillado.
 
 Las fuentes de abastecimiento de agua potable, cuando se trate del uso de aguas de propiedad de la nación, serán determinadas por la dependencia federal a quien legalmente competa dicha atribución, con sujeción a los ordenamientos jurídicos relativos. Los organismos operadores deberán solicitar a dicha dependencia las asignaciones respectivas y la asesoría técnica y profesional que requieran para su adecuada explotación.
 
-*FE DE ERRATAS, P.O. 1 DE MAYO DE 2009*
-
 ###### ARTÍCULO 10.
+
+*FE DE ERRATAS, P.O. 1 DE MAYO DE 2009*
 
 Al establecerse los servicios de agua potable, drenaje, alcantarillado tratamiento, reuso y disposición de aguas residuales, en los lugares que carezcan de ellos, se notificará dicha circunstancia a los interesados mediante los medios de comunicación que se dispongan, así como la página de Internet del Municipio, a efecto de que procedan a realizar los actos necesarios para conectarse a dicho servicio, así como a sujetarse a las disposiciones de esta Ley.
 
@@ -810,9 +810,9 @@ En ningún caso, las tarifas que apliquen los operadores del servicio a los albe
 
 Los órganos operadores municipales estarán obligados a realizar políticas públicas a favor de la población en movilidad vulnerable, para hacer disponible el agua potable en lugares públicos, salubres y adecuados, para garantizar el derecho al agua como condición vital de vida digna para asegurar la movilidad libre, segura y humanitaria.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 Una vez determinadas las tarifas respectivas, estás deberán incluirse en la Iniciativa de Leyes de Ingresos Municipales, para su vigencia y obligatoriedad de acuerdo con el artículo 28 del Código Financiero para los Municipios del Estado de Coahuila de Zaragoza y demás disposiciones aplicables, asimismo se publicarán en las Gacetas Municipales, páginas de Internet de los municipios y de los organismos operadores, y a falta de éstas, en lugar visible de las oficinas del Palacio Municipal y en las que ocupen los organismos operadores. El área de cultura del agua, como parte de sus funciones, dará a conocer también dichas tarifas.
 
@@ -820,9 +820,9 @@ Una vez determinadas las tarifas respectivas, estás deberán incluirse en la In
 
 El consumo de agua se cobrará aplicando las tarifas al volumen consumido que indiquen los aparatos medidores. En caso de no existir éstos, el organismo operador estimará el volumen, que en ningún caso será inferior al mínimo establecido, al que se le aplicará la tarifa correspondiente. Los organismos operadores, en atención a la realidad social y económica de cada municipio, deberán promover la instalación de aparatos medidores.
 
-*REFORMADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2021*
 
 Las tarifas se revisarán cuando se consideren insuficientes para cubrir los costos y gastos de la correcta operación y conservación de los servicios del sistema y en todo caso, cada año, a partir de la fecha en que se hubieren puesto en vigor, siguiendo el mismo procedimiento de su implantación. En atención a ello, y salvo lo previsto para el caso de los adultos mayores y pensionados, así como de las a las organizaciones no gubernamentales legalmente constituidas como personas defensoras de los derechos de las personas migrantes, desplazadas o cualquier otra en condición de movilidad vulnerable, no habrá descuento alguno en las tarifas de agua potable.
 
@@ -926,9 +926,9 @@ Corresponde a los organismo operador, la facultad de investigar, declarar y sanc
 
 La negativa de los propietarios, poseedores o sus representantes a permitir la investigación o el no proporcionar los elementos para su práctica, se considerarán como resistencia a la misma.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 Si además de la infracción se cometiera un delito, los sistemas denunciarán los hechos a la Fiscalía General del Estado, sin perjuicio de aplicar las sanciones administrativas que procedan.
 

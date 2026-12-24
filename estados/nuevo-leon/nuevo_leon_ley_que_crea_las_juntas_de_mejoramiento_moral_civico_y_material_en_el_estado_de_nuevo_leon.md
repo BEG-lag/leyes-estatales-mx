@@ -32,9 +32,9 @@ III.- (DEROGADA POR EL ARTICULO NOVENO TRANSITORIO DE LA LEY DE PLANIFICACION DE
 
 En las ciudades populares se crearán comités por sectores, barrios, colonias, etc., a juicio del C. Gobernador del Estado, y con los mismos fines y modalidades que la Junta de Mejoramiento Moral, Cívico y Material del Municipio, la que coordinará las labores de los diferentes Comités y procurará que no queden sectores, colonias o zonas sin el organismo correspondiente.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1984*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1984*
 
 Para la integración de las Juntas a que esta Ley se refiere, en cada Municipio el Presidente Municipal y un representante del C. Gobernador del Estado, convocarán a las personas residentes en la localidad y que más se hayan caracterizado por su honradez, moralidad y actividades en obras de beneficio colectivo, sin distinción alguna por razón de opinión, ideología, religión o edad, sexo o nacionalidad.
 

@@ -820,17 +820,17 @@ Para lograr una fiscalización objetiva, las Entidades deberán remitir a la Aud
 
 La Auditoría Superior podrá formular requerimientos a las Entidades. Para efectos de la planeación de la fiscalización, otorgará un término de tres a cinco días hábiles improrrogables a partir de la recepción del mismo; para el desarrollo de la fiscalización, será de tres a quince días hábiles, pudiéndose ampliar a petición de parte, por causa debidamente justificada, lo que no podrá exceder en ningún caso la mitad del plazo previsto originalmente.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2021*
-
 ###### Artículo 48 Bis.
+
+*ADICIONADO, P.O. 2 DE JULIO DE 2021*
 
 Para los procesos de fiscalización, la Auditoría Superior podrá solicitar información y documentación, de manera física o por medios electrónicos o digitales, mediante el uso de firma electrónica, sello digital de tiempo y correo electrónico institucional, que serán obligatorios para las entidades fiscalizadas.
 
 La Auditoría Superior emitirá la normatividad secundaria aplicable a los procesos de fiscalización por medios electrónicos o digitales, así como la normatividad relativa a los protocolos de seguridad que para tal efecto se implementen. La información y documentación así obtenida, tendrá para todos los efectos legales, pleno valor probatorio.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2021*
-
 ###### Artículo 48 Ter.
+
+*ADICIONADO, P.O. 2 DE JULIO DE 2021*
 
 Los procesos de fiscalización a que hace referencia esta Ley, a juicio de la Auditoría Superior, se podrán realizar de manera presencial o por medios digitales o electrónicos. Ello incluirá las audiencias y comparecencias que podrán llevarse a cabo a distancia o por vía remota a través de medios electrónicos.
 
@@ -840,9 +840,9 @@ Por su parte, las entidades fiscalizadas presentarán solicitudes o darán atenc
 
 Los procesos de fiscalización que se realicen a través del sistema informático constarán en expedientes digitales o electrónicos.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2021*
-
 ###### Artículo 48 Quater.
+
+*ADICIONADO, P.O. 2 DE JULIO DE 2021*
 
 Las disposiciones relativas a la auditoría presencial le serán aplicables en lo conducente a la auditoría realizada a través de medios digitales o electrónicos, sin perjuicio de que de manera particular se esté a lo siguiente:
 
@@ -1068,9 +1068,9 @@ Para los efectos de lo previsto en el artículo 133 de la Constitución del Esta
 
 Las denuncias podrán presentarse indistintamente ante la Comisión o ante la Auditoría Superior.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2021*
-
 ###### Artículo 72 Bis.
+
+*ADICIONADO, P.O. 2 DE JULIO DE 2021*
 
 Las denuncias podrán presentarse por escrito físico o a través de medios electrónicos o digitales autorizados para tal efecto por estas instancias. En este último caso, la respuesta al denunciante se realizará por estos medios de conformidad con las disposiciones aplicables.
 
@@ -1198,9 +1198,9 @@ Los plazos a los que se refiere el presente artículo se computarán en días na
 
 Las fianzas o cauciones que deban entregar los servidores públicos garantizarán la responsabilidad en el desempeño de su empleo, encargo o comisión.
 
-*REFORMADO PRIMER PÀRRAFO, P.O. 28 DE JULIO DE 2020*
-
 ###### Artículo 88.
+
+*REFORMADO PRIMER PÀRRAFO, P.O. 28 DE JULIO DE 2020*
 
 Los servidores públicos que deberán garantizar su responsabilidad mediante fianza o caución serán:
 
@@ -1214,9 +1214,9 @@ II. A nivel estatal: los titulares de las dependencias de la administración pú
 
 La vigencia de la fianza o caución no será menor al proceso de fiscalización previsto en la Ley y sólo podrá ser cancelado al momento en que la Auditoría Superior emita la liberación correspondiente sobre lo afianzado.
 
-*REFORMADO, P.O. 28 DE JULIO DE 2020*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2020*
 
 Los lineamientos sobre las fianzas o cauciones garantizarán que el monto de éstas sea racional y justificado, debiendo ser aprobados bajo el siguiente procedimiento:
 
@@ -1244,9 +1244,9 @@ III. Agotado el término señalado, la Comisión Inspectora de la Auditoría Sup
 
 IV. Se ordenará su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo.
 
-*REFORMADO, P.O. 28 DE JULIO DE 2020*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2020*
 
 Las fianzas o cauciones que se fijen a los servidores públicos establecidos en la presente Ley, deberán atender a su función de recaudación, manejo, custodia o autorización de recursos públicos. El monto de las fianzas o cauciones no podrá ser mayor al cinco por ciento del presupuesto total de la respectiva Entidad. Para lo cual, la Auditoría se deberá basar en estudios actualizados, apegados a la realidad social y económica, en materia estatal y municipal.
 

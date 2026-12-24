@@ -19,9 +19,9 @@ congress_last_reform: '2026-09-19'
 
 #### CAPÍTULO I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 1.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 La presente Ley es de orden público, y tiene por objeto reglamentar los artículos 36, fracciones VII, X, XII, XXIV y XXXIX, 41, 51, fracción VII, 65, fracciones V, VI y VII, 66, 73, 75 y 76 de la Constitución Política del Estado Libre y Soberano de Tabasco, en materia de programación, presupuestación, aprobación, ejercicio, control y evaluación de los ingresos y egresos públicos. Lo anterior, de conformidad con los criterios generales de responsabilidad hacendaria y financiera establecidos para todos los entes públicos locales y municipales en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, para el manejo sostenible de sus finanzas públicas.
 
@@ -37,9 +37,9 @@ Los ejecutores de gasto cumplirán las disposiciones de esta Ley aun en la admin
 
 El Órgano Superior de Fiscalización del Estado fiscalizará el estricto cumplimiento de las disposiciones de esta Ley por parte de los ejecutores de gasto, conforme a las atribuciones que le confieren la Constitución Política del Estado Libre y Soberano de Tabasco, la Ley de Fiscalización Superior del Estado de Tabasco y demás ordenamientos aplicables.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 2.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Para efectos de esta Ley, además de los conceptos del glosario establecido en el artículo 2 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, se entenderá por:
 
@@ -225,11 +225,11 @@ Salvo referencias específicas, las hechas en la presente Ley al Gobierno Estata
 
 Los Municipios quedan exceptuados de lo previsto en el párrafo anterior en el ejercicio de las atribuciones y obligaciones que la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Tabasco y demás ordenamientos jurídicos aplicables le confieren exclusivamente al Gobierno Estatal.
 
+###### Artículo 4.
+
 *Reformado P.O. 8769 Spto. G 19-Sep-2026*
 
 *Reformado P.O. 7989 Spto. B 30-Marzo-2019*
-
-###### Artículo 4.
 
 La interpretación de esta Ley para efectos administrativos corresponde a la Secretaría y a la Secretaría Anticorrupción, así como a sus equivalentes en los Municipios, en el ámbito de sus respectivas atribuciones.
 
@@ -281,9 +281,9 @@ Los ejecutores de gasto contarán con una unidad de administración, encargada d
 
 En el caso de los Municipios, a las Direcciones de Finanzas, Programación y Administración, así como a la Unidad de Evaluación del Desempeño, les corresponderá atender lo previsto en el párrafo anterior, en el ámbito de sus respectivas competencias.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 6.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 La autonomía presupuestaria otorgada a los Municipios a través de la Constitución Política de los Estados Unidos Mexicanos para administrar libremente su hacienda, se realizará sin perjuicio de que en el ejercicio de sus recursos los Municipios se apegarán a lo dispuesto en la Ley de Disciplina Financiera, así como en esta Ley y su Reglamento.
 
@@ -309,11 +309,11 @@ f) Llevar la contabilidad y elaborar sus informes conforme a lo previsto en esta
 
 El margen de autonomía presupuestaria de dependencias y entidades se sujetará estrictamente a lo dispuesto en esta Ley, su Reglamento y, en su caso, a las disposiciones específicas contenidas en las leyes o decretos de su creación.
 
+###### Artículo 7.
+
 *Reformada P.O. 7998 01-Mayo-19*
 
 *Reformado P.O. 7989 Spto. B 30-Marzo-2019*
-
-###### Artículo 7.
 
 El Ejecutivo, por conducto de la Secretaría, estará a cargo de la programación, presupuestación y control presupuestario del gasto público correspondiente a las dependencias y entidades.
 
@@ -385,13 +385,13 @@ Los ejecutores de gasto deberán generar comprobantes contables digitales por in
 
 Los Municipios, los Poderes Legislativo y Judicial, los órganos autónomos y demás entes públicos, por conducto de sus respectivas unidades de administración, deberán celebrar convenios con la Secretaría para la utilización de los equipos y sistemas electrónicos a que se refiere este artículo.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 #### CAPÍTULO II · De las Reglas de Disciplina Financiera, del Balance Presupuestario Sostenible y de los Principios de Responsabilidad Hacendaria, para el Gobierno del Estado
 
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 ###### Artículo 13.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Las iniciativas de Ley de Ingresos y de Presupuesto de Egresos del Estado, se elaborarán conforme a lo establecido en esta Ley, en la Ley de Disciplina Financiera, la Ley General de Contabilidad Gubernamental y las normas que para tal efecto emita el Consejo Nacional de Armonización Contable, con base en objetivos y parámetros cuantificables de política económica, acompañados de sus correspondientes indicadores del desempeño, los cuales deberán ser congruentes con el Plan de Desarrollo y los programas que derivan del mismo, e incluirán cuando menos lo siguiente:
 
@@ -427,9 +427,9 @@ VI. Un estudio actuarial de las pensiones de los trabajadores al servicio del Es
 
 La Ley de Ingresos y el Presupuesto General de Egresos del estado de Tabasco, deberán ser congruentes con los Criterios Generales de Política Económica y las estimaciones de las participaciones y transferencias federales etiquetadas que se incluyan no deberán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente.
 
-*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 14.
+
+*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 El gasto total propuesto por el Ejecutivo en el proyecto de Presupuesto de Egresos, aquél que apruebe el Congreso del Estado y, en su caso, los Ayuntamientos, y el que se ejerza en el año fiscal, deberá contribuir a un Balance Presupuestario Sostenible.
 
@@ -449,9 +449,9 @@ En caso de que el Congreso del Estado modifique la Ley de Ingresos y el Presupue
 
 Sólo se podrá incurrir en un Balance presupuestario de recursos disponibles negativo cuando se presenten las circunstancias o condiciones previstas expresamente en el artículo 7 de la Ley de Disciplina Financiera.
 
-*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 14-A.
+
+*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
 
 La Iniciativa de Decreto de Presupuesto de Egresos del Estado deberá prever recursos para, en su caso, atender a la población afectada y los daños causados a la infraestructura pública estatal por la ocurrencia de desastres naturales, así como para llevar a cabo acciones para prevenir y mitigar su impacto a las finanzas estatales. El cálculo del monto de los recursos y su integración al fideicomiso público correspondiente serán realizados conforme a lo señalado en el artículo 9 de la ley de Disciplina Financiera
 
@@ -459,9 +459,9 @@ Los recursos aportados serán destinados, en primer término, para financiar las
 
 Conforme a lo dispuesto por el tercer párrafo del artículo 9 de la Ley de Disciplina Financiera, el Ejecutivo podrá utilizar el remanente que le corresponda al Estado de Tabasco para acciones de prevención y mitigación, los cuales podrán ser aplicados para financiar la contraparte del Estado de los proyectos preventivos, conforme a lo establecido en las reglas de operación del Fondo para la Prevención de Desastres Naturales.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 15.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 A toda propuesta de aumento o creación de gasto del Presupuesto de Egresos, deberá agregarse la correspondiente iniciativa de ingreso o compensarse con reducciones en otras previsiones de gasto.
 
@@ -479,9 +479,9 @@ En el ámbito municipal, su órgano competente realizará una evaluación del im
 
 La aprobación y ejecución de nuevas obligaciones financieras derivadas de la legislación local, se realizará en el marco del principio de balance presupuestario sostenible, por lo cual, se sujetarán a la capacidad financiera de la Entidad Federativa.
 
-*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 16.
+
+*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 Una vez aprobado el Presupuesto de Egresos, para el ejercicio del gasto, el Ejecutivo, por conducto de la Secretaría y de las dependencias que resulten competentes, deberá observar lo siguiente:
 
@@ -509,9 +509,9 @@ La información señalada en el párrafo anterior deberá hacerse pública a tra
 
 VIII. Una vez concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. En el caso de las Transferencias federales etiquetadas se estará a lo dispuesto en el artículo 17 de la Ley de Disciplina Financiera.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 17.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los Poderes Legislativo y Judicial y los órganos autónomos, cumpliendo en lo conducente con lo señalado en el artículo anterior, podrán autorizar erogaciones adicionales a las aprobadas en sus respectivos presupuestos, con cargo a los ingresos excedentes que en su caso generen, siempre y cuando:
 
@@ -521,9 +521,9 @@ I. Registren ante la Secretaría dichos ingresos en los conceptos correspondient
 
 II. Informen a la Secretaría sobre la obtención y la aplicación de los ingresos excedentes, para efectos de la integración de los informes trimestrales y la Cuenta Pública.
 
-*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 17-A.
+
+*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los Ingresos excedentes derivados de Ingresos de libre disposición con que cuente el Estado de Tabasco, deberán ser destinados a los siguientes conceptos:
 
@@ -537,9 +537,9 @@ b) La creación de un fondo cuyo objetivo sea compensar la caída de Ingresos de
 
 Los Ingresos excedentes derivados de Ingresos de libre disposición podrán destinarse a los rubros mencionados en el presente artículo, sin limitación alguna, siempre y cuando el Estado de Tabasco se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas que se establece en la Ley de Disciplina Financiera.
 
-*Reformado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 18.
+
+*Reformado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
 
 En caso de que durante el ejercicio fiscal disminuyan los ingresos previstos en la Ley de Ingresos, el Ejecutivo, por conducto de la Secretaría, a efecto de cumplir con el principio de sostenibilidad del Balance presupuestario y del Balance presupuestario de recursos disponibles, deberá aplicar ajustes al Presupuesto de Egresos en los rubros de gasto en el siguiente orden:
 
@@ -583,13 +583,13 @@ También se publicará en el Periódico Oficial del Estado el calendario mensual
 
 Los subejercicios de los presupuestos de las dependencias y entidades que resulten, deberán subsanarse en un plazo máximo de 45 días naturales. En caso contrario dichos recursos se reasignarán a los programas que determine el Ejecutivo, por conducto de la Secretaría, prioritariamente programas de carácter social y de inversión en infraestructura, de conformidad con el Presupuesto de Egresos, así como al fondo de jubilaciones y pensiones. De lo anterior se reportará con oportunidad en los informes trimestrales y la Cuenta Pública.
 
-*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
-
 #### CAPÍTULO III · Del Balance Presupuestario Sostenible y la Responsabilidad Hacendaria de los Municipios del Estado de Tabasco
 
 *Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
 
 ###### Artículo 21-A.
+
+*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
 
 Las iniciativas de las Leyes de Ingresos y los proyectos de Presupuestos de Egresos de los Municipios del Estado de Tabasco se deberán elaborar conforme a lo establecido en la Ley de Disciplina Financiera, en esta Ley, en la Ley General de Contabilidad Gubernamental y en las normas que emita el Consejo Nacional de Armonización Contable, con base en objetivos, parámetros cuantificables e indicadores del desempeño Dichas iniciativas deberán ser congruentes con el Plan Estatal de Desarrollo y el Plan Municipal de Desarrollo que corresponda, así como con los programas derivados de los mismos; e incluirán cuando menos objetivos anuales, estrategias y metas.
 
@@ -609,9 +609,9 @@ IV. Un estudio actuarial de las pensiones de sus trabajadores, el cual como mín
 
 Las proyecciones y resultados a que se refieren las fracciones I y III, respectivamente, comprenderán sólo un año para el caso de los Municipios con una población menor a 200,000 habitantes, de acuerdo con el último censo o conteo de población que publique el Instituto Nacional de Estadística y Geografía. Dichos Municipios contarán con el apoyo técnico de la Secretaría, para cumplir lo previsto en este artículo.
 
-*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 21 B.
+
+*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
 
 El Gasto total propuesto al Ayuntamiento del Municipio en el proyecto de Presupuesto de Egresos, el aprobado y el que se ejerza en el año fiscal, deberán contribuir al Balance presupuestario sostenible.
 
@@ -619,15 +619,15 @@ El Ayuntamiento del Municipio deberá generar Balances presupuestarios sostenibl
 
 En los casos y circunstancias excepcionales a que se refiere el artículo 7 la Ley de Disciplina Financiera, el Congreso del Estado podrá aprobar un Balance presupuestario de recursos disponibles negativo para el Municipio que lo requiera. Para tal efecto, el Director de Finanzas municipal, será responsable de cumplir lo previsto en el artículo 6, párrafo tercero al quinto, de esta Ley.
 
-*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 21-C.
+
+*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los recursos para cubrir los adeudos del ejercicio fiscal anterior, previstos en el proyecto de Presupuesto de Egresos de cada Municipio, podrán ser hasta por el 2.5 por ciento de sus Ingresos totales.
 
-*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 21-D.
+
+*Adicionado en su totalidade P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los Municipios y sus Entes Públicos deberán observar las disposiciones establecidas en los artículos 8, 10, 11, 14, 15 y 17 de la Ley de Disciplina Financiera.
 
@@ -741,9 +741,9 @@ Las asignaciones de recursos de los ejercicios fiscales subsecuentes a la aproba
 
 Se deroga.
 
-*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 30.
+
+*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 En materia de servicios personales, los entes públicos del Estado, según sus competencias, observarán lo siguiente:
 
@@ -765,17 +765,17 @@ b) Las previsiones salariales y económicas para cubrir los incrementos salarial
 
 Una vez aprobada la asignación global de servicios personales en el Presupuesto de Egresos, ésta no podrá incrementarse.
 
-*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 30-A.
+
+*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 La Iniciativa de Presupuestos de Egresos deberá contemplar las previsiones de gasto, necesarias para hacer frente a los compromisos de pago que se deriven de los contratos de Asociación Público- Privada celebrados o por celebrarse durante el siguiente ejercicio fiscal.
 
 Para el caso de Asociaciones Público Privadas con recursos federales, se observará lo dispuesto en el artículo 11, segundo párrafo, de la Ley de Disciplina Financiera.
 
-*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 30-B.
+
+*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los recursos para cubrir adeudos del ejercicio fiscal anterior, previstos en la Iniciativa de Presupuesto de Egresos, podrán ser hasta por el 2 por ciento de los Ingresos totales considerados para el Estado en la Ley de Ingresos.
 
@@ -819,19 +819,19 @@ Las dependencias y entidades podrán obtener la autorización a que se refiere e
 
 En el proyecto de Presupuesto de Egresos deberán incluirse las previsiones para constituir reservas que permitan llevar a cabo acciones preventivas o atender oportunamente los daños ocasionados por fenómenos naturales.
 
+###### Artículo 34.
+
 *Reformado P.O. 8769 Spto. G 19-Sep-2026*
 
 *Reformado P.O. 7989 Spto. B 30-Marzo-2019*
-
-###### Artículo 34.
 
 El ejercicio de recursos destinados a comunicación social le corresponderá a la Oficina de la Gubernatura, debiendo prever lo dispuesto en el artículo 18 de esta Ley y demás disposiciones aplicables.
 
 #### CAPÍTULO II · De la Ley de Ingresos y el Presupuesto de Egresos
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 35.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 La Ley de Ingresos y el Presupuesto de Egresos serán los que apruebe el Congreso del Estado, o en su caso, los Ayuntamientos, con aplicación durante el periodo de un año, a partir del 1 de enero de cada ejercicio fiscal. Incluirán lo señalado en los artículos 5 de la Ley de Disciplina Financiera y 13 de esta Ley, además de lo establecido en el presente Capítulo.
 
@@ -997,9 +997,9 @@ Los ejecutores de gasto podrán solicitar a la Secretaría recursos que les perm
 
 El Reglamento establecerá los plazos para regularizar la ministración de recursos, los cuales deberán ser incluidos en los acuerdos correspondientes, así como los requisitos para prorrogarlos, sin exceder del día 30 de noviembre de cada ejercicio fiscal, salvo en los casos de excepción. La regularización derivada de estos acuerdos no podrá exceder en ningún caso del último día hábil de la gestión constitucional para la que hayan sido electos, en caso de la Administración Pública Estatal de seis años y de la Administración Pública Municipal de tres años.
 
-*Reformado P.O. 7853 Suplemento E, 9-Dic-2017*
-
 ###### Artículo 43.
+
+*Reformado P.O. 7853 Suplemento E, 9-Dic-2017*
 
 Los ejecutores de gasto, con cargo a sus respectivos presupuestos y de conformidad con las disposiciones generales aplicables, deberán cubrir las contribuciones federales, estatales y municipales correspondientes, así como las obligaciones de cualquier índole que se deriven de resoluciones definitivas emitidas por autoridad competente, siempre que éstas no puedan revocarse o modificarse a través de algún medio de defensa ordinario o extraordinario.
 
@@ -1171,9 +1171,9 @@ El Gobierno Estatal y los Municipios sólo otorgarán aquellas garantías previs
 
 #### CAPÍTULO III · De las Adecuaciones Presupuestarias
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 53.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los ejecutores de gasto deberán sujetarse a los montos autorizados en el Presupuesto de Egresos, salvo que se realicen adecuaciones presupuestarias en los términos que señala este Capítulo y los artículos 16, 17, 17-A y 18 de esta Ley.
 
@@ -1239,9 +1239,9 @@ VII. Estrategias para enajenar aquellos bienes improductivos u obsoletos, ocioso
 
 Los ahorros generados como resultado de la aplicación de dichas medidas deberán destinarse, en los términos de las disposiciones generales aplicables, en primer lugar, a corregir desviaciones del Balance presupuestario de recursos disponibles negativo y, en segundo lugar, a los programas prioritarios del ejecutor de gasto que los genere.
 
-*Reformado P.O. 8769 Spto. G 19-Sep-2026*
-
 ###### Artículo 57.
+
+*Reformado P.O. 8769 Spto. G 19-Sep-2026*
 
 Los ejecutores de gasto podrán realizar contrataciones de prestación de servicios de asesoría, consultoría, estudios e investigaciones, en el caso de las dependencias y entidades, previa autorización de la Secretaría, siempre y cuando:
 
@@ -1323,9 +1323,9 @@ XII. Las condiciones de trabajo, los beneficios económicos y las demás prestac
 
 Los titulares de las entidades, independientemente del régimen laboral que las regule, serán responsables de realizar los actos necesarios y la negociación que sea procedente, durante los procesos de revisión de las condiciones generales de trabajo o de los contratos colectivos de trabajo, así como durante las revisiones de salario anuales, para que los servidores públicos de confianza al servicio de las entidades queden expresamente excluidos del beneficio de las prestaciones aplicables al personal de base, en los términos del artículo 184 de la Ley Federal del Trabajo, en aplicación directa o supletoria según se trate, con excepción de las de seguridad social y protección al salario.
 
-*Reformado P.O. 8769 Spto. G 19-Sep-2026*
-
 ###### Artículo 61.
+
+*Reformado P.O. 8769 Spto. G 19-Sep-2026*
 
 La Secretaría emitirá el manual de percepciones de los servidores públicos de las dependencias y entidades, el cual incluirá el tabulador de percepciones ordinarias y las reglas para su aplicación, conforme a las percepciones autorizadas en el Presupuesto de Egresos. Los Poderes Legislativo y Judicial y los órganos autónomos, por conducto de sus respectivas unidades de administración, emitirán sus manuales de remuneraciones incluyendo el tabulador y las reglas correspondientes, conforme a lo señalado anteriormente.
 
@@ -1379,9 +1379,9 @@ La Secretaría aplicará los mecanismos de administración de los recursos human
 
 Los Poderes Legislativo y Judicial y los órganos autónomos, por conducto de sus respectivas unidades de administración, convendrán con la Secretaría la manera de coordinarse en el registro del personal de dichos ejecutores de gasto, a efecto de presentarle la información correspondiente.
 
-*Reformado P.O. 8769 Spto. G 19-Sep-2026*
-
 ###### Artículo 66.
+
+*Reformado P.O. 8769 Spto. G 19-Sep-2026*
 
 Salvo lo previsto en las leyes, el Ejecutivo, por conducto de la Secretaría, determinará en forma expresa y general los casos en que proceda aceptar la compatibilidad para el desempeño de dos o más empleos o comisiones con cargo a los presupuestos de las dependencias y entidades, sin perjuicio del estricto cumplimiento de las tareas, horarios y jornadas de trabajo que correspondan. En todo caso, los interesados podrán optar por el empleo o comisión que les convenga.
 
@@ -1499,11 +1499,11 @@ Las dependencias y entidades que soliciten y, en su caso, ejerzan donativos prov
 
 #### CAPÍTULO I · De la Información y Transparencia
 
+###### Artículo 77.
+
 *Reformado P.O. 8769 Spto. G 19-Sep-2026*
 
 *Reformado P.O. 7989 Spto. B 30-Marzo-2019*
-
-###### Artículo 77.
 
 Los ejecutores de gasto deberán remitir al Congreso del Estado la información que éste les solicite en relación con sus respectivos presupuestos, en los términos de las disposiciones generales aplicables. También estarán obligados a proporcionar a la Secretaría, a la Secretaría Anticorrupción, al Órgano Superior de Fiscalización y, en su caso, a la Secretaría de Anticorrupción y Buen Gobierno Federal y a la Auditoría Superior de la Federación, la información que éstas requieran, en los términos de las disposiciones generales aplicables.
 
@@ -1553,17 +1553,17 @@ La Secretaría, o en el ámbito municipal su órgano competente, presentará al 
 
 La información que la Secretaría y los Ayuntamientos proporcionen al Congreso del Estado deberá ser completa y oportuna. En caso de incumplimiento procederán las responsabilidades que correspondan.
 
-*Reformado P.O. 7989 Spto. B 30-Marzo-2019*
-
 ###### Artículo 79.
+
+*Reformado P.O. 7989 Spto. B 30-Marzo-2019*
 
 La información de la cartera de programas y proyectos de inversión, así como la relativa a los análisis costo – beneficio, se pondrá a disposición del público en general a través de medios electrónicos, con excepción de aquélla que, por su naturaleza, se considere como reservada. En todo caso, se observarán las disposiciones contenidas en la Ley General de Transparencia y Acceso a la Información Pública y la Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco.
 
 #### CAPÍTULO II · De la Evaluación
 
-*Reformada P.O. 7998 01-Mayo-19*
-
 ###### Artículo 80.
+
+*Reformada P.O. 7998 01-Mayo-19*
 
 La Secretaría realizará semestralmente la evaluación económica de los ingresos y egresos en función de los calendarios de presupuesto de las dependencias y entidades. Las metas de los programas aprobados serán analizadas y evaluadas por las Comisiones Ordinarias del Congreso del Estado.
 
@@ -1619,9 +1619,9 @@ Los resultados a los que se refiere este artículo deberán ser considerados par
 
 #### CAPÍTULO ÚNICO
 
-*Reformado P.O. 7989 Spto. B 30-Marzo-2019*
-
 ###### Artículo 82.
+
+*Reformado P.O. 7989 Spto. B 30-Marzo-2019*
 
 Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la presente Ley, su Reglamento y demás disposiciones generales en la materia, serán sancionados de conformidad con lo previsto en la Ley General de Responsabilidades Administrativas y demás disposiciones aplicables en términos del Título Séptimo de la Constitución Política del Estado Libre y Soberano de Tabasco.
 

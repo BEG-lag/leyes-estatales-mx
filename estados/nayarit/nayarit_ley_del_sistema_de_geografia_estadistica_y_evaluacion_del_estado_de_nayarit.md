@@ -119,19 +119,19 @@ XX. Unidades: Las dependencias y entidades que integran la Administración Públ
 
 #### Capítulo II · Autoridades en Materia de Información Estadística y Geográfica
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
-
 ##### Sección Primera · Del Instituto
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
 
 ###### Artículo 4.
 
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
+
 Para los efectos de esta ley, el Instituto es la autoridad encargada de su aplicación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Instituto tendrá las siguientes atribuciones:
 
@@ -275,13 +275,13 @@ El Comité establecerá un calendario de sesiones, celebrando cuando menos dos s
 
 El desahogo de la sesiones se sujetará a lo dispuesto en el reglamento de esta ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
-
 ##### Sección Tercera · De las Unidades del Sistema de Geografía, Estadística y Evaluación
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
 
 ###### Artículo 12.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 Las Unidades, así como otras instituciones académicas o particulares invitadas, se integrarán al Sistema a través del Instituto, bajo los principios y normas que para tales fines establece esta ley y su reglamento.
 
@@ -329,13 +329,13 @@ XI. Realizar estudios e investigaciones especiales que se le encomienden, con la
 
 XII. Impulsar el desarrollo, la sistematización y fortalecimiento de la generación de registros administrativos en las dependencias de Gobierno del Estado, con base a una metodología científicamente sustentada, que permita obtener información ligada y para el monitoreo periódico de indicadores estratégicos y de gestión.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
-
 #### Capítulo III · Sistema de Geografía, Estadística y Evaluación y Subsistemas Estatales de Información
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
 
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Sistema de Geografía, Estadística y Evaluación es el conjunto de Unidades organizadas a través de los Subsistemas, coordinadas por el Instituto mediante la Red Estatal de Información, con el propósito de producir y difundir la información geográfica, estadística y de evaluación estatal.
 
@@ -391,15 +391,15 @@ III. Gobernanza, y
 
 IV. Territorio.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Subsistema Estatal de Información Social se integrará por los indicadores básicos de temas relacionados con población y dinámica demográfica, salud, educación, empleo, distribución del ingreso, pobreza y vivienda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Instituto deberá integrar y/o generar, con la colaboración de las unidades, los indicadores y los diagnósticos de los temas a que se refiere el artículo anterior, a partir de la estadística oficial que se obtenga de:
 
@@ -417,15 +417,15 @@ IV. Las encuestas sociodemográficas que éste promueva, y
 
 V. La generada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social, el Consejo Nacional de Población y por el Sistema Nacional.
 
-*REFORMADO [REPUBLICADO], P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO [REPUBLICADO], P.O. 15 DE OCTUBRE DE 2020*
 
 El Subsistema Estatal de Información Económica se integrará por los indicadores básicos de temas relacionados con el sistema de cuentas nacionales; precios, empleo e inversión, ciencia y tecnología, así como información de las finanzas estatales y municipales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Subsistema Estatal de Información del Territorio, se integrará por la siguiente información:
 
@@ -439,9 +439,9 @@ III. Urbano: Desarrollo urbano, catastro, ordenamiento territorial, patrimonio h
 
 A la información de este subsistema se le denominará infraestructura de datos espaciales del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Instituto integrará los datos a que se refiere el artículo anterior a partir de la información proveniente de:
 
@@ -459,9 +459,9 @@ VI. El sistema de planeación del desarrollo urbano, y
 
 VII. Los inventarios de infraestructura carretera y obra de edificación.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Subsistema Estatal de Gobernanza, se integrará por los indicadores básicos de temas relacionados, entre otros, con la transparencia y rendición de cuentas, indicadores de gestión gubernamental, índices delictivos, averiguaciones previas, protección civil y estadísticas judiciales.
 
@@ -473,9 +473,9 @@ Las Unidades que participarán en los trabajos de cada subsistema serán determi
 
 El Comité podrá acordar la creación de otros subsistemas que considere necesarios para el adecuado funcionamiento del Sistema.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
-
 #### Capítulo IV · Programa Estatal de Geografía, Estadística y Evaluación
+
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE OCTUBRE DE 2020*
 
 ###### Artículo 25.
 
@@ -547,9 +547,9 @@ V. El plazo para proporcionar la información, que deberá fijarse conforme a la
 
 Las anteriores previsiones deberán aparecer en los cuestionarios y documentos que formulen las Unidades para recopilar datos o se harán del conocimiento de los informantes al captar la información estadística o geográfica.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Instituto podrá efectuar inspecciones para verificar la autenticidad de la información cuando los datos proporcionados sean incongruentes, incompletos o inconsistentes, siempre y cuando se lleve a cabo con el objeto de verificar las obligaciones que establezca esta ley.
 
@@ -573,21 +573,21 @@ En los casos en que las Unidades en materia de producción catastral no cuenten 
 
 #### Capítulo VII · Servicio al Público de Información Estadística y Geográfica
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Instituto será el responsable de prestar el servicio público de información geográfica, estadística y de evaluación, poniendo a disposición de los usuarios, el acervo de información, de conformidad con las disposiciones previstas en esta ley.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 El servicio al público de información será otorgado por el Instituto, sin perjuicio de que las propias Unidades puedan dar a conocer la información que generen, observando las previsiones de la presente ley.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 El Instituto pondrá la información a que refiere esta ley a disposición de los usuarios en el sitio de internet y en los centros de consulta que para tal efecto se establezcan.
 
@@ -697,9 +697,9 @@ II. Cien hasta quinientas veces de la UMA para la establecida en la fracción II
 
 III. Cuatrocientas hasta setecientas veces de la UMA para la establecida en la fracción I.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Para efectos de cuantificación de las multas, se tomará en cuenta el equivalente al monto diario vigente de la UMA al momento de cometerse la infracción.
 
@@ -713,9 +713,9 @@ Las resoluciones que impongan sanciones económicas se comunicarán a la Secreta
 
 #### Capítulo IX · Recurso Administrativo de Inconformidad
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2020*
 
 Los actos que dicte el Instituto podrán ser impugnados de acuerdo al recurso de inconformidad contemplado en la Ley de Justicia y Procedimientos Administrativos del Estado Nayarit.
 

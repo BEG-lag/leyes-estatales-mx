@@ -309,15 +309,15 @@ Las instituciones no podrán aceptar o repudiar las herencias o legados que les 
 
 #### Capítulo V · Donativos hechos a Instituciones de Beneficencia Privada.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 47.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Los donativos que se hagan a las instituciones de beneficencia privada, deberán informarse inmediatamente a la Subdirección, cuando la suma mensual exceda a 1000 Unidades de Medida y Actualización vigente.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 En caso que los donativos no excedan mensualmente el monto expresado en Unidades de Medida y Actualización que refiere el artículo anterior, las instituciones de beneficencia privada presentarán trimestralmente a la Subdirección, informe pormenorizado de todos los donativos recibidos, cuya comprobación deberá reunir los requisitos establecidos en las leyes fiscales.
 

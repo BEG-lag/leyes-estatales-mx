@@ -52,9 +52,9 @@ XI. Sistema: Sistema Estatal de Cultura Física y Deporte, y,
 
 XII. Sistemas Municipales: Sistemas Municipales de Cultura Física y Deporte.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2014*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2014*
 
 Para los efectos de la aplicación de la presente Ley, se consideran definiciones básicas las siguientes:
 
@@ -130,15 +130,15 @@ El Gobierno del Estado y los Ayuntamientos deberán considerar en sus respectivo
 
 Las Dependencias y Entidades de la administración pública estatal y municipal, en el ámbito de sus respectivas competencias, deberán apoyar al Instituto.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ### Título Segundo · De los Derechos y Deberes de las personas Deportistas
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 #### Capítulo I · De los Derechos
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Son derechos de las personas deportistas:
 
@@ -180,9 +180,9 @@ XIII. Ejercer los medios de defensa previstos en esta Ley para la protección de
 
 #### Capítulo II · De los Deberes
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Son deberes de las personas deportistas:
 
@@ -324,9 +324,9 @@ Para efectos del párrafo anterior, se considerarán los principios de respeto, 
 
 ##### Sección Primera · La Junta de Gobierno
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 El Instituto contará con una Junta de Gobierno que será el órgano rector de su funcionamiento y una persona titular de la Dirección General.
 
@@ -428,13 +428,13 @@ VI. Expedir el Reglamento Interior y los manuales administrativos del Instituto,
 
 VII. Las demás que le otorgue esta Ley.
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2026*
-
 ##### Sección Segunda · De la Persona Titular de la Dirección General
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
+*REFORMADA, P.O. 27 DE ABRIL DE 2026*
 
 ###### Artículo 19.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La persona titular de la Dirección General será designada y removida libremente por la persona titular del Poder Ejecutivo, debiendo reunir para su nombramiento los siguientes requisitos:
 
@@ -448,9 +448,9 @@ III. Tener residencia mínima de cinco años en el estado; y
 
 IV. Acreditar tener conocimiento en la materia.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La persona titular de la Dirección General del Instituto tendrá las siguientes facultades y obligaciones:
 
@@ -496,9 +496,9 @@ Se consideran Organismos Deportivos toda agrupación de personas físicas o mora
 
 Las personas físicas y morales podrán agruparse libremente para formar algún Organismo Deportivo de los reconocidos en esta Ley, debiendo el Instituto tutelar este derecho y estimular las acciones de organización y promoción desarrolladas por dichos entes a fin de asegurar el acceso de la población a la práctica de la cultura física y el deporte.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2025*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2025*
 
 Los Organismos Deportivos, podrán promover en el ámbito de su competencia, el deporte inclusivo, la participación en los Juegos Nacionales Populares en las disciplinas de Artes Marciales, Boxeo y Futbol 6x6, en su vertiente popular, y demás ramas deportivas.
 
@@ -802,9 +802,9 @@ Todas las instalaciones deportivas oficiales deberán contar con un área espec�
 
 La autoridad competente podrá autorizar el uso de las instalaciones deportivas oficiales para eventos de índole distinta a la deportiva o recreativa siempre y cuando se garantice la conservación del estado físico de éstas, fijando además un porcentaje sobre el boletaje vendido, mismo que se destinará para el fomento de la cultura física y el deporte.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 El estado y los municipios tienen el deber de garantizar el libre acceso de las personas al uso de las instalaciones deportivas y vigilar que en ellas prevalezca la sana y pacífica convivencia, previniendo el consumo de bebidas alcohólicas y sustancias tóxicas.
 
@@ -812,9 +812,9 @@ El estado y los municipios tienen el deber de garantizar el libre acceso de las 
 
 #### Capítulo I · Prevenciones Generales
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Corresponde al Instituto y a las dependencias del sector público otorgar y promover en el ámbito de sus respectivas competencias, los apoyos, estímulos y reconocimientos para las personas deportistas, técnicas y organismos deportivos ajustándose a lo dispuesto en la presente Ley y su Reglamento.
 
@@ -838,15 +838,15 @@ VI. Propiciar con las universidades la participación en los programas deportivo
 
 VII. Realizar cualquier actividad que contribuya al desarrollo de las competencias y eventos oficiales que de acuerdo con esta Ley corresponda al Instituto.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Las personas candidatas a obtener estímulos, apoyos y reconocimientos deberán estar inscritas en el Registro Estatal y afiliadas a la Asociación Deportiva estatal que corresponda y satisfacer los requisitos que se establezcan en el Reglamento de la presente Ley.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Las personas beneficiarias de los estímulos y apoyos a que se refiere la presente Ley tendrán las siguientes obligaciones:
 
@@ -888,9 +888,9 @@ V. Material deportivo; y
 
 VI. Apoyo económico.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 En el otorgamiento de los estímulos y apoyos a que se refiere este capítulo se deberá garantizar que se beneficie en la medida de lo posible al mayor número de personas deportistas y Organismos Deportivos observando el principio de igualdad sustantiva y la perspectiva de género, para ello deberán considerarse los méritos realizados y la necesidad del apoyo.
 
@@ -904,15 +904,15 @@ Los estímulos y apoyos a que se refiere el presente capítulo se otorgarán con
 
 #### Capítulo IV · Del Premio Estatal del Deporte
 
-*REFORMADO, P. O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 68.
+
+*REFORMADO, P. O. 27 DE ABRIL DE 2026*
 
 Se instituye el Premio Estatal del Deporte, mismo que será entregado anualmente por la persona titular del Poder Ejecutivo del Estado, como un reconocimiento a las personas deportistas, entrenadoras, instructoras, técnicas, juzgadoras y el personal de arbitraje del ámbito deportivo que por sus méritos y logros contribuyan y destaquen en el desarrollo del deporte en la entidad.
 
-*REFORMADO, P. O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADO, P. O. 27 DE ABRIL DE 2026*
 
 Los estímulos a que se harán acreedoras las personas ganadoras del Premio Estatal del Deporte se especificarán en la convocatoria respectiva, debiendo consistir, por lo menos, en un premio económico y su reconocimiento público.
 
@@ -930,9 +930,9 @@ El Salón de la Fama del Deporte Nayarita tiene como finalidad reconocer a quien
 
 El Instituto tendrá a su cargo la administración, control y vigilancia del Salón de la Fama.
 
-*REFORMADO, P. O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADO, P. O. 27 DE ABRIL DE 2026*
 
 Los Organismos Deportivos reconocidos por esta Ley, así como la ciudadanía en general, podrán proponer en su disciplina respectiva y previo cumplimiento de los requisitos que al efecto establezca el Reglamento de la presente Ley, a quienes por sus méritos o trayectoria en el deporte lo merezcan.
 
@@ -942,17 +942,17 @@ Cuando se trate de personas que no cuenten con la calidad de nayaritas, deberán
 
 #### Capítulo I · Del Servicio Médico
 
-*FE DE ERRATAS, P.O. 3 DE AGOSTO DE 2010*
-
 ###### Artículo 74.
+
+*FE DE ERRATAS, P.O. 3 DE AGOSTO DE 2010*
 
 El Centro de Medicina Deportiva y Ciencias Aplicables del Estado de Nayarit es una dependencia de los Servicios de Salud de Nayarit, con el fin de dar atención, tratamiento médico especializado y procesos de rehabilitación de lesiones ocasionadas con motivo de prácticas y competencias deportivas.
 
 La integración y funcionamiento del Centro de Medicina se establecerá en el Reglamento correspondiente.
 
-*REFORMADO, P. O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 75.
+
+*REFORMADO, P. O. 27 DE ABRIL DE 2026*
 
 Toda persona deportista organizada que practique alguna actividad incluida en el Sistema tendrá derecho a recibir atención médica gratuita tanto para la prevención como para el tratamiento y rehabilitación de lesiones sufridas con motivo de su participación en competencias oficiales, asimismo tendrá derecho a que se le proporcionen los medicamentos que requiera para su tratamiento de conformidad con la disponibilidad presupuestaria y atendiendo a las políticas y modalidades que al efecto establezca el propio centro.
 
@@ -974,9 +974,9 @@ Los Organismos Deportivos están obligados a prestar los servicios médicos a la
 
 El Instituto promoverá en coordinación con las instituciones públicas y privadas del sector salud, programas preventivos para enfermedades y lesiones derivadas de la práctica deportiva y enfermedad crónica degenerativa, así como para la formación y actualización de especialistas en medicina deportiva y ciencias aplicables y para la investigación científica.
 
-*REFORMADO, P. O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 78.
+
+*REFORMADO, P. O. 27 DE ABRIL DE 2026*
 
 El Instituto coordinará y concertará convenios con los organismos públicos o privados, a efecto de que las personas deportistas integrantes de clubes, ligas y asociaciones que participen en competencias de campeonatos estatales o nacionales, en cualquiera de sus disciplinas, puedan contar con seguro de vida y de gastos médicos durante el período en que se desarrollen los eventos.
 
@@ -984,9 +984,9 @@ El Instituto coordinará y concertará convenios con los organismos públicos o 
 
 ##### Sección Primera · Del Comité Antidopaje
 
-*REFORMADO, P. O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 79.
+
+*REFORMADO, P. O. 27 DE ABRIL DE 2026*
 
 El Comité Antidopaje del Estado de Nayarit tiene por objeto conocer los resultados, controversias e irregularidades que surjan de los controles de dopaje dentro y fuera de competición a que sean sometidas las personas deportistas en el estado. Dicho Comité se integrará conforme a lo siguiente:
 
@@ -1036,15 +1036,15 @@ Queda prohibido el uso y consumo de sustancias farmacológicas que aumenten arti
 
 El Comité y el Sistema en el ámbito de sus respectivas competencias, con la participación de los sectores social y privado velarán por la aplicación de la Convención Internacional Contra el Dopaje en el Deporte y demás instrumentos internacionales que resulten aplicables.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Se entenderá por dopaje en el deporte, cuando las personas deportistas ingieran sustancias farmacológicas prohibidas que figuren en la lista que emita la CONADE.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 El Comité podrá emitir fallo de dopaje positivo cuando la persona deportista declare por escrito, indicando la sustancia o método de dopaje utilizado o bien cuando del análisis practicado se revele tal circunstancia.
 
@@ -1052,9 +1052,9 @@ El Comité podrá emitir fallo de dopaje positivo cuando la persona deportista d
 
 La persona deportista tendrá derecho a recurrir el fallo del Comité solicitando un nuevo análisis.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Cuando una persona deportista haya dado positivo en la prueba que al efecto se le hubiese practicado, el Comité le deberá notificar personalmente; de igual forma se deberá hacer del conocimiento a la Asociación Deportiva en la cual se encuentre afiliada y al Instituto a fin de que imponga la sanción correspondiente.
 
@@ -1064,9 +1064,9 @@ En competencias o eventos oficiales que se realicen en el estado el Comité debe
 
 El Comité deberá hacer del conocimiento de los deportistas del procedimiento que se seguirá para seleccionar a quienes deberán someterse al análisis de detección de dopaje, mismo que deberá apegarse a las normas que al efecto dicte la CONADE.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Todas las personas deportistas que integren las preselecciones y selecciones estatales, deberán someterse a los controles para la detección del uso de sustancias prohibidas y métodos no reglamentarios a fin de poder participar en competiciones nacionales e internacionales o por lo menos en tres ocasiones al año, pudiendo ser éstas dentro o fuera de competición y de acuerdo a lo que se establezca en el reglamento de la presente Ley.
 
@@ -1086,9 +1086,9 @@ III. En la segunda ocasión perderá definitivamente sus derechos como deportist
 
 Las sanciones señaladas en el presente artículo se aplicarán independientemente de la responsabilidad civil o penal a que haya lugar.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Las personas que integran el cuerpo técnico como entrenadoras, auxiliares, preparadoras físicas, metodólogas, encargadas de laboratorio, profesionales y técnicas en medicina y ciencias aplicables al deporte, así como personas directivas y administradoras que tengan responsabilidad en caso positivo de dopaje, serán cesadas de forma inmediata de sus cargos inhabilitándolas para ejercer su profesión en el ámbito deportivo en el estado hasta por cinco años.
 
@@ -1096,15 +1096,15 @@ Las personas que integran el cuerpo técnico como entrenadoras, auxiliares, prep
 
 #### Capítulo I · De la Comisión Estatal de Apelación y Arbitraje Deportivo
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La Comisión Estatal de Apelación y Arbitraje Deportivo es el organismo competente para substanciar el recurso de apelación y fungir como árbitro en las controversias que pudieran suscitarse entre personas deportistas, entrenadoras, juzgadoras, personal de arbitraje, directivas, Organismos Deportivos y demás personas involucradas.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La Comisión estará integrada por una persona Presidenta, una persona Secretaria y tres personas Vocales, mismas que serán nombradas por quien ejerce la titularidad del Poder Ejecutivo Estatal a propuesta del Sistema, desempeñando su encargo con carácter honorífico.
 
@@ -1114,33 +1114,33 @@ Los nombramientos deben recaer preferentemente en personas con Licenciatura en D
 
 Los miembros de la Comisión durarán en su encargo tres años, pudiendo ser ratificados por única vez para un periodo igual.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Las personas integrantes de la Comisión no deberán ostentar o desempeñar ningún cargo como directivo de algún Organismo Deportivo reconocido por esta Ley.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Para que las sesiones de la Comisión tengan validez se requerirá la presencia de la mitad más uno de sus miembros y las resoluciones se tomarán por mayoría de votos de las y los presentes, en caso de empate, quien ejerza la Presidencia tendrá voto de calidad.
 
 Las resoluciones definitivas emitidas por la Comisión no admitirán recurso alguno en el ámbito deportivo.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La persona titular del Poder Ejecutivo Estatal expedirá las normas reglamentarias necesarias para la integración y funcionamiento de la Comisión.
 
-*ADICIONADO, P.O. 19 DE MARZO DE 2014*
-
 #### Capítulo II · De la Prevención de la Violencia en el Deporte
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE 2014*
+*ADICIONADO, P.O. 19 DE MARZO DE 2014*
 
 ###### Artículo 94 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE 2014*
 
 Las disposiciones previstas en este capítulo, serán aplicables a todos los eventos deportivos y buscarán promover las medidas preventivas necesarias para erradicar la violencia, así como reducir los riesgos al momento de la práctica de actividades físicas, recreativas o deportivas.
 
@@ -1150,9 +1150,9 @@ El Instituto, podrá asesorar en la materia, dentro del ámbito de su competenci
 
 El funcionamiento, integración y organización de la Comisión Especial de Nayarit estará a lo establecido en el Reglamento de la Ley General de Cultura Física y Deporte en materia de violencia en el deporte. Esta Comisión será presidida por la persona titular de la Dirección General del Instituto Nayarita de Cultura Física y Deporte, misma que será el vínculo para la ejecución de los acuerdos, políticas y acciones que determine la Comisión Especial.
 
-*ADICIONADO, P.O. 19 DE MARZO DE 2014*
-
 ###### Artículo 94 Ter.
+
+*ADICIONADO, P.O. 19 DE MARZO DE 2014*
 
 Para efectos de esta Ley, de manera enunciativa y no limitativa se entienden por actos o conductas violentas o que incitan a la misma en el deporte, las siguientes:
 
@@ -1174,9 +1174,9 @@ VI. La facilitación de medios técnicos, económicos, materiales o tecnológico
 
 VII. Las que establezca la presente Ley, su reglamento y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 19 DE MARZO DE 2014*
-
 ###### Artículo 94 Quáter.
+
+*ADICIONADO, P.O. 19 DE MARZO DE 2014*
 
 El instituto en materia de prevención de la violencia en el deporte, tendrá las atribuciones siguientes:
 
@@ -1200,9 +1200,9 @@ VI. Brindar asesoría a quien lo solicite, en materia de prevención de la viole
 
 VII. Las que establezca la presente Ley, su reglamento y demás ordenamientos aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 94 Quinquies.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE NOVIEMBRE DE 2014*
 
 Dentro de los lineamientos que emite el Instituto a que se refiere el artículo anterior, deberán regularse en lo concerniente al acceso a los eventos deportivos, de manera enunciativa, las siguientes medidas:
 
@@ -1216,9 +1216,9 @@ IV. El establecimiento de espacios determinados, de modo permanente o transitori
 
 V. El ingreso de bebidas alcohólicas, estupefacientes, psicotrópicos, estimulantes o sustancias análogas; así como de personas que se encuentren bajo los efectos de las mismas.
 
-*REFORMADO PRIMER PÁRRAFO Y DENOMINACIÓN, P.O. 8 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 94 Sexies.
+
+*REFORMADO PRIMER PÁRRAFO Y DENOMINACIÓN, P.O. 8 DE NOVIEMBRE DE 2014*
 
 Toda persona en calidad de asistente o espectador que acuda a la celebración de un evento deportivo, deberá:
 
@@ -1228,9 +1228,9 @@ I. Acatar las disposiciones normativas relacionadas con la celebración de event
 
 II. Cumplir con las indicaciones señaladas por el organizador, mismas que deberán contener las causas por las que se pueda impedir su entrada a las instalaciones donde se llevará a cabo dicho espectáculo. Con estricto respeto a las disposiciones y procedimientos previstos en las leyes u ordenamientos en materia de responsabilidades administrativas, civiles y penales aplicables de carácter federal, estatal, del Distrito Federal y municipal, los asistentes o espectadores que cometan actos que generen violencia u otras acciones sancionables al interior o en las inmediaciones de los espacios destinados a la realización de la cultura física, el deporte y en las que se celebren eventos deportivos en cualquiera de sus modalidades, serán sujetos a la aplicación de la sanción correspondiente conforme a los ordenamientos referidos por la autoridad competente.
 
-*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 94 Septies.
+
+*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2014*
 
 La coordinación y colaboración entre el Estado y los municipios de la entidad, en lo concerniente a la seguridad pública y la prevención del delito en los eventos deportivos masivos o con fines de espectáculo se ejecutará sin perjuicio de lo dispuesto por la Ley General del Sistema Nacional de Seguridad Pública y la Ley del Sistema Estatal de Seguridad Pública, ésta será subsidiaria y se sujetará a lo siguiente:
 
@@ -1274,21 +1274,21 @@ VIII. Las autoridades de seguridad pública tanto estatales como municipales cap
 
 Para los efectos de este artículo se considera que el evento deportivo concluye hasta que el recinto se encuentre desalojado y las personas asistentes se hayan retirado de las inmediaciones.
 
-*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 94 Octies.
+
+*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2014*
 
 Para la celebración de eventos deportivos masivos o con fines de espectáculo, las instalaciones en que pretendan realizarse, independientemente del origen de los fondos con que hayan sido construidas, deberán contar con el equipamiento de seguridad pública y de protección civil, así como elaborar el programa interno de protección civil en los términos de lo señalado en el artículo 43 Bis de la Ley de Protección Civil para el Estado de Nayarit.
 
-*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 94 Nonies.
+
+*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2014*
 
 La Comisión Especial de Nayarit emitirá un programa anual de trabajo para la prevención de la violencia en el deporte, para ello podrá consultar a las autoridades en materia de seguridad, así como a las asociaciones y sociedades deportivas.
 
-*REFORMADA SU NUMERACIÓN, P.O. 19 DE MARZO DE 2014*
-
 #### Capítulo III · De las Sanciones por Infracción a esta Ley
+
+*REFORMADA SU NUMERACIÓN, P.O. 19 DE MARZO DE 2014*
 
 ##### Sección Primera · De las infracciones y Sanciones
 
@@ -1328,9 +1328,9 @@ VII. Multa de diez a noventa veces la UMA, y
 
 VIII. Suspensión de uno a cinco años del acceso a eventos deportivos masivos o con fines de espectáculo.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Habrá lugar a la amonestación cuando la infracción cometida no se considere grave, exhortando por escrito a la persona infractora para que enmiende la falta o en su caso no la vuelva a cometer, y apercibiéndole de que en caso de reincidencia se le aplicará alguna de las sanciones establecidas en el artículo anterior.
 
@@ -1384,9 +1384,9 @@ II. Cuando habiendo mediado amonestación por una infracción anterior, se reinc
 
 III. Cuando la persona directiva transgreda las disposiciones de los estatutos y reglamentos deportivos que regulan a la disciplina en que participa dicho organismo.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 101 Bis.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 A las y los aficionados, asistentes o espectadores en general, sin perjuicio de las sanciones penales o civiles, se aplicarán en su caso las penas establecidas en las fracciones I, VI, VII y VIII del artículo 96.
 
@@ -1406,9 +1406,9 @@ V. La reincidencia.
 
 ##### Sección Segunda · De la Substanciación del Procedimiento
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 El Instituto cuando tenga conocimiento de algún hecho o falta que pueda constituir una infracción a las disposiciones de esta Ley y demás disposiciones que de ella emanen, iniciará el procedimiento respectivo para determinar la responsabilidad o no de la persona involucrada y aplicar en su caso la sanción que corresponda.
 
@@ -1432,9 +1432,9 @@ El Instituto tendrá las más amplias facultades de allegarse los elementos de c
 
 Lo no previsto en la presente sección se suplirá con las disposiciones de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 
-*REFORMADA SU NUMERACIÓN, P.O. 19 DE MARZO DE 2014*
-
 #### Capítulo IV · De las Sanciones por Infracción a Estatutos y Reglamentos Deportivos
+
+*REFORMADA SU NUMERACIÓN, P.O. 19 DE MARZO DE 2014*
 
 ###### Artículo 106.
 
@@ -1470,9 +1470,9 @@ II. Ante los Institutos Municipales, cuando la resolución recurrida la haya dic
 
 Contra la resolución que recaiga al recurso de inconformidad, procede el recurso de apelación ante la Comisión.
 
-*REFORMADA SU NUMERACIÓN, P.O. 19 DE MARZO DE 2014*
-
 #### Capítulo V · De los Recursos
+
+*REFORMADA SU NUMERACIÓN, P.O. 19 DE MARZO DE 2014*
 
 ##### Sección Primera · Del Recurso de Inconformidad
 
@@ -1578,9 +1578,9 @@ Los Sistemas Municipales se integran por las autoridades municipales, organismos
 
 Los Sistemas Municipales coordinarán sus actividades para aplicar las políticas, planes y programas que en materia de cultura física y deporte se adopten por el Sistema.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 En tanto los municipios del estado no creen su respectivo Instituto Municipal, las disposiciones de la presente Ley en la que se contemplen atribuciones o se establezcan deberes a cargo de aquél, las desempeñará la persona titular de la Presidencia Municipal, o a través de la unidad administrativa que ésta determine.
 

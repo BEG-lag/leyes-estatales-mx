@@ -26,15 +26,15 @@ pending_reforms:
 
 #### CAPITULO ÚNICO · Disposiciones Generales
 
-*REFORMADO P.O. 04 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO P.O. 04 DE DICIEMBRE DE 2020*
 
 La presente Ley es de observancia general y obligatoria en el Estado de San Luis Potosí, y rige las relaciones de trabajo de los poderes, Legislativo; Ejecutivo; y Judicial y de los municipios, así como de los organismos públicos descentralizados, órganos jurisdiccionales, tribunales constitucionalmente autónomos y empresas de participación estatal o municipal con sus trabajadores.
 
-*REFORMADO P.O. 14 DE ENERO DE 2014*
-
 ###### ARTICULO 2o.
+
+*REFORMADO P.O. 14 DE ENERO DE 2014*
 
 El trabajo es un derecho y un deber social, y ha de efectuarse en condiciones de equidad e igualdad entre mujeres y hombres, que aseguren la integridad física y mental, así como un nivel económico decoroso para las personas trabajadoras y su familia, en un marco de libertad y dignidad, no discriminación y libre de violencia.
 
@@ -58,15 +58,15 @@ En lo no previsto en este ordenamiento, se aplicarán supletoriamente y, en su o
 
 Al aplicarse supletoriamente la Ley Federal del Trabajo, tanto las funciones correspondientes al secretario instructor, como las destinadas al juez, serán de la competencia del Pleno del Tribunal, salvo lo expresamente dispuesto en la presente Ley.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 5°.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
 
 Para efectos de la presente ley, se entenderán por instituciones públicas de gobierno, a los Poderes Legislativo, Ejecutivo y Judicial, a los municipios, organismos públicos descentralizados, órganos jurisdiccionales, tribunales constitucionalmente autónomos, y empresas de participación estatal y municipal.
 
-*ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 06 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 5 Bis.
+
+*ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 06 DE ABRIL DE 2021*
 
 Para los efectos de esta Ley se entiende por:
 
@@ -176,9 +176,9 @@ VII.- Cuando existan causas imputables al trabajador, que hagan imposible que co
 
 Por ser de interés público y social promover y vigilar la capacitación y el adiestramiento de los trabajadores, las instituciones públicas de gobierno deberán establecer centros de capacitación y adiestramiento para los trabajadores, donde celebren cursos para que éstos actualicen y perfeccionen sus conocimientos, aptitudes y habilidades que les permitan una mayor eficiencia y eficacia en el desempeño de sus labores.
 
-*REFORMADO P.O. DEL EDO. EL 14 DE ABRIL DE 2016*
-
 ###### ARTICULO 19.
+
+*REFORMADO P.O. DEL EDO. EL 14 DE ABRIL DE 2016*
 
 La capacitación y el adiestramiento se impartirán a los trabajadores en las oficinas de las instituciones públicas de gobierno o fuera de ellas, pudiendo ser en el interior del Estado o en cualquier otro lugar del país, por lo menos una vez al año, conforme al reglamento de capacitación y adiestramiento respectivo.
 
@@ -228,9 +228,9 @@ VII. El libre acceso y desplazamiento de las personas en general, así como tamb
 
 VIII.- Las que fueran necesarias a fin de obtener más seguridad y eficacia en el trabajo.
 
-*FRACCION REFORMADA EN EL P.O. DEL EDO EL 22 DE MAYO DE 2014*
-
 ###### ARTICULO 23.
+
+*FRACCION REFORMADA EN EL P.O. DEL EDO EL 22 DE MAYO DE 2014*
 
 Deberán ser consultadas la Secretaría de Finanzas y las tesorerías municipales correspondientes, para la fijación de las condiciones generales de trabajo que impliquen erogación con cargos a los gobiernos estatal y municipal.
 
@@ -304,9 +304,9 @@ Estos permisos o licencias en ningún momento podrán juntarse con otros similar
 
 Los trabajadores que obtengan licencias sin goce de sueldo, no perderán derechos escalafonarios ni de antigüedad, durante el tiempo que el interesado desempeñe un cargo de elección popular o de representación del Estado. Para conceder los permisos o licencias, es requisito que el trabajador lo solicite por escrito.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 03 DE ENERO DE 2025*
-
 ###### ARTÍCULO 35 Bis.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 03 DE ENERO DE 2025*
 
 Las personas trabajadoras tendrán derecho a un día con goce de sueldo, para realizarse exámenes médicos para la detección y prevención del cáncer; previa solicitud y aprobación del área de adscripción correspondiente; debiendo presentar el certificado médico o documento que lo acredite.
 
@@ -328,11 +328,11 @@ Durante la lactancia, las madres trabajadoras dispondrán de dos descansos extra
 
 En caso de que las hijas o hijos hayan nacido con cualquier tipo de discapacidad o requieran atención médica hospitalaria, el descanso podrá ser de hasta dos meses y medio posteriores al parto, previa presentación del certificado médico correspondiente.
 
+###### ARTÍCULO 36. Bis.
+
 *REFORMADO EN EL P.O. DEL 26 DE MARZO DE 2020*
 
 *ADICIONADO EN EL P.O. DEL EDO. EL 07 DE MAYO DE 2013*
-
-###### ARTÍCULO 36. Bis.
 
 Otorgar un permiso de paternidad de cinco días laborables con goce de sueldo, a los hombres trabajadores, por el nacimiento de sus hijos; y de igual manera en el caso de adopción.
 
@@ -418,9 +418,9 @@ Se entiende por escalafón, el sistema organizado en cada institución pública 
 
 Tienen derecho a participar en los concursos para ser ascendidos, todos los trabajadores de base con un mínimo de seis meses en la plaza inmediata inferior.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 48.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
 
 En cada institución pública de gobierno se expedirá un reglamento de escalafón, el cual se formulará, de común acuerdo por los representantes legales de los poderes del Estado, de los municipios, organismos públicos descentralizados, órganos jurisdiccionales, tribunales constitucionalmente autónomos, empresas de participación estatal o municipal y con el sindicato correspondiente.
 
@@ -646,9 +646,9 @@ XIII.- Mediante engaños, presentando documentos o testimonios falsos o cualquie
 
 XIV.- Realice actos u omisiones cuya gravedad y consecuencias sean análogas a las causales anteriores en lo que al servicio se refiere.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 29 DE JULIO DE 2019*
-
 ###### ARTÍCULO 56.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 29 DE JULIO DE 2019*
 
 Cuando el trabajador incurra en cualquiera de las causales de cese previstas en esta Ley, el servidor público facultado por los ordenamientos de la institución pública de que se trate, citará al trabajador, así como a su representante sindical, por lo menos con veinticuatro horas de anticipación al levantamiento del acta administrativa. El servidor público facultado procederá a la realización del acta administrativa, en la que se oirá en defensa al trabajador y dándosele intervención a su representación sindical. Se asentarán en el acta los hechos con la mayor precisión, tomándosele la declaración al afectado, escuchando a los testigos de cargo y descargo, y se recibirán además las demás pruebas pertinentes dentro del plazo improrrogable de tres días hábiles; firmándose cada una de las actuaciones con dos testigos de asistencia.
 
@@ -660,9 +660,9 @@ El acta a que se refiere el artículo anterior, no se invalida si alguno de los 
 
 Todo cese deberá efectuarse por causa justificada precedida de investigación y éste no podrá darse si el trabajador se encuentra incapacitado, de vacaciones, con permiso o licencia. En estos casos el término para llevar a cabo la investigación o imponer la sanción, empezará a correr hasta que el trabajador se encuentre nuevamente en servicio.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 07 DE MAYO DE 2013*
-
 ###### ARTICULO 59.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 07 DE MAYO DE 2013*
 
 El trabajador que se considere cesado injustamente, podrá demandar ante el Tribunal Estatal de Conciliación y Arbitraje, la reinstalación en el cargo o puesto que tenía con todos sus derechos anteriores, y en las mismas condiciones en que las que se desempeñara, o la indemnización equivalente a tres meses de sueldo, y los salarios caídos desde la fecha del cese y hasta por un período máximo de doce meses, a razón del que corresponda a la fecha en que se realice el pago.
 
@@ -720,9 +720,9 @@ VI.- Recibir perjuicio en sus herramientas o útiles de trabajo, causados por la
 
 VII.- Las que sean análogas a las fracciones anteriores e igualmente graves y de consecuencias semejantes, en lo que al trabajo se refiere.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 26 DE JULIO DE 2018*
-
 ###### ARTICULO 63.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 26 DE JULIO DE 2018*
 
 El trabajador podrá separarse del servicio dentro del término de treinta días contados a partir de la fecha en que se dé cualquiera de las causas mencionadas en el artículo anterior, teniendo derecho al pago de una indemnización conforme al artículo 61 de esta Ley, así como de las prestaciones que le correspondan conforme a la ley.
 
@@ -764,9 +764,9 @@ Los trabajadores al servicio de las instituciones públicas de gobierno, tendrá
 
 Sindicato es la asociación de trabajadores al servicio de las instituciones públicas, constituido para el estudio, mejoramiento y defensa de sus intereses comunes.
 
-*ADICIONADO CON LAS FRACCIONES QUE LO INTEGRAN EN P.O. EL 25 DE MARZO DE 2026*
-
 ###### ARTICULO 70 Bis.
+
+*ADICIONADO CON LAS FRACCIONES QUE LO INTEGRAN EN P.O. EL 25 DE MARZO DE 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 
@@ -998,9 +998,9 @@ Antes de la suspensión de labores, cuando una huelga es declarada procedente, a
 
 #### CAPITULO I · Del Tribunal Estatal de Conciliación y Arbitraje
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 102.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
 
 El Tribunal Estatal de Conciliación y Arbitraje es un órgano con personalidad jurídica y patrimonio propios, autónomo en el dictado de sus fallos y con facultad jurisdiccional para resolver las controversias entre las instituciones públicas del Gobierno del Estado, ayuntamientos, organismos públicos descentralizados, órganos jurisdiccionales, tribunales constitucionalmente autónomos, y empresas de participación estatal constituidas conforme a la ley, con sus trabajadores, derivados de las relaciones de trabajo y, en su caso, de los conflictos colectivos. Tendrá su residencia en la capital del Estado.
 
@@ -1030,11 +1030,11 @@ III.- (DEROGADA P.O. 12 DE NOVIEMBRE DE 2019) y
 
 IV. Ser licenciado en derecho o abogado; en el caso del Presidente del Tribunal con una experiencia de cinco años en el ejercicio de una de estas profesiones.
 
-*DEROGADO P.O. 22 DE JUNIO DE 2021*
-
-*DEROGADO P.O. 22 DE JUNIO DE 2021*
-
 ###### ARTICULO 106.
+
+*DEROGADO P.O. 22 DE JUNIO DE 2021*
+
+*DEROGADO P.O. 22 DE JUNIO DE 2021*
 
 Es competencia del tribunal en pleno:
 
@@ -1110,9 +1110,9 @@ La persona o personas afectadas por una sanción impuesta, podrán acudir ante e
 
 #### CAPITULO UNICO
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 12 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 112.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 12 DE OCTUBRE DE 2010*
 
 Prescriben en un año los derechos de los trabajadores derivados de la relación de trabajo o del nombramiento; con excepción de los casos previstos en los artículos 113 y 113 BIS de esta Ley.
 
@@ -1130,11 +1130,11 @@ IV.- La facultad de las autoridades para cesar a los trabajadores, tomando en cu
 
 V.- El derecho para impugnar las resoluciones que establezcan sanciones impuestas por los titulares de las entidades o dependencias, cuando no amerite cese.
 
+###### ARTICULO 113 BIS.
+
 *ADICIONADO P.O. 12 DE OCTUBRE DE 2010*
 
 *REFORMADO P.O. 22 DE MARZO DE 2014*
-
-###### ARTICULO 113 BIS.
 
 Las acciones de los trabajadores para exigir la reinstalación en su trabajo, o la indemnización que la ley concede para el caso de despido o suspensión injustificados, prescriben en dos meses; término contado a partir del momento en que sea notificado el trabajador; o sea despedido o suspendido de su trabajo.
 
@@ -1206,11 +1206,11 @@ En la demanda se ofrecerán y acompañarán las pruebas de que se disponga y los
 
 En lo referente a las fracciones I y II de este artículo, el actor, además de los datos como nombre oficial de la vialidad, numeración oficial que le corresponda y colonia o fraccionamiento, podrá proporcionar datos complementarios que faciliten la identificación del domicilio como lo son, código postal de conformidad con las asignaciones del Servicio Postal Mexicano, y descripción de la ubicación, es decir, las calles entre las que se localiza el domicilio.
 
+###### ARTÍCULO 120.
+
 *REFORMADO P.O. 30 DE DICIEMBRE DE 2019*
 
 *REFORMADO P.O. 24 DE MARZO DE 2020*
-
-###### ARTÍCULO 120.
 
 Dentro de las setenta y dos horas siguientes a la presentación de la demanda, el tribunal dictará auto de radicación señalando fecha y hora de la audiencia de conciliación, demanda y excepciones, ofrecimiento y admisión de pruebas, ordenando emplazar a la parte demandada, corriéndole traslado con las copias simples de la demanda, documentos anexos y del acuerdo de radicación, apercibiéndola que de no contestar la demanda se le tendrá por contestada en sentido afirmativo, salvo prueba en contrario.
 
@@ -1232,9 +1232,9 @@ III.- Si las partes llegan a un acuerdo, el convenio respectivo aprobado y sanci
 
 IV.- Si las partes no llegan a ningún acuerdo, se les tendrá por inconformes pasando a la etapa de demanda y excepciones.
 
-*ARTICULO REFORMADO EN EL .P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 123.
+
+*ARTICULO REFORMADO EN EL .P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
 
 La etapa de demanda y excepciones se desarrollará conforme a las normas siguientes:
 
@@ -1256,9 +1256,9 @@ VI. Si el demandado reconviene al actor, éste procederá a contestar de inmedia
 
 VII. Al concluir el periodo de demanda y excepciones, se continuará con la etapa de ofrecimiento y admisión de pruebas. Si las partes están de acuerdo con los hechos y la controversia queda reducida a un punto de derecho, se declarará cerrada la instrucción turnándose los autos a resolución.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 124.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
 
 La etapa de ofrecimiento y admisión de pruebas se desarrollará conforme a las reglas siguientes:
 
@@ -1270,15 +1270,15 @@ II. Las partes podrán ofrecer nuevas pruebas, siempre que se relacionen con las
 
 III. Concluido el ofrecimiento, el tribunal resolverá en la audiencia respectiva sobre las pruebas que admita o deseche.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 125.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
 
 Concluida la etapa de ofrecimiento y admisión de pruebas solamente se admitirán las que se refieren a hechos supervenientes.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 126.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
 
 El Tribunal Estatal de Conciliación y Arbitraje eximirá de la carga de la prueba al trabajador, cuando por otros medios esté en posibilidad de llegar al conocimiento de los hechos y para tal efecto requerirá a la institución pública de gobierno respectiva para que exhiba los documentos que obren en su poder, bajo el apercibimiento de que de no presentarlos, se presumirán ciertos los hechos alegados por el trabajador. En todo caso, corresponderá a la institución pública de gobierno probar su dicho cuando exista controversia sobre:
 
@@ -1306,21 +1306,21 @@ XI. Pago de las primas, dominical, vacacional y de antigüedad, y
 
 XII. Monto y pago del salario.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 127.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
 
 Todas las instituciones públicas, aún ajenas al procedimiento, que tengan conocimiento de los hechos o tengan documentos en su poder que puedan contribuir al esclarecimiento de la verdad, están obligadas a aportarlos cuando sean requeridas por el Tribunal Estatal de Conciliación y Arbitraje.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 128.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 22 DE JUNIO DE 2019*
 
 Tanto las autoridades administrativas como las judiciales, dentro de la esfera de su jurisdicción, están obligadas a auxiliar al Tribunal Estatal de Conciliación y Arbitraje para hacer respetar y cumplir sus determinaciones, cuando fueren requeridas para tal fin.
 
-*ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 129.
+
+*ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2020*
 
 Las audiencias se celebrarán en el local del Tribunal, salvo los casos establecidos en esta Ley y sus supletorias, de las cuales se levantará acta circunstanciada que deberán firmar los integrantes del Pleno, ante la fe del secretario general de acuerdos, y por quienes hayan intervenido en ella si quieren y pueden hacerlo.
 
@@ -1388,11 +1388,11 @@ Al ejecutarse el laudo, el Presidente del tribunal despachará auto con efectos 
 
 Salvo en los casos que señala el artículo 60 de esta ley, las instituciones públicas no podrán negarse a reinstalar al trabajador, si han sido condenadas a hacerlo mediante laudo ejecutorio.
 
+###### ARTÍCULO 140.
+
 *REFORMADO P.O. 25 DE FEBRERO DE 2014*
 
 *REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 140.
 
 En caso de incumplimiento a resoluciones del Tribunal Estatal de Conciliación y Arbitraje, el Presidente del mismo impondrá la sanción siguiente: multa de hasta sesenta veces el valor diario de la unidad de medida y actualización vigente. Impuesta la sanción anterior, si se continúa en la negativa para cumplirla, se procederá en los términos de la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 
@@ -1508,11 +1508,11 @@ V.- Si en la casa, local u oficina designados para hacer la notificación se neg
 
 En todos los casos señalados anteriormente el actuario levantará razón en el acta, señalando con claridad los elementos de convicción en que se apoye.
 
+###### ARTÍCULO 154.
+
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
 
 *REFORMADO P.O. 22 DE MAYO DE 2021*
-
-###### ARTÍCULO 154.
 
 Las siguientes notificaciones personales se harán al interesado o persona autorizada, si concurre al local del Tribunal, o en el domicilio que hubiere designado y si no estuviere presente, se le dejará copia de la resolución y cédula; si la casa o local estuvieren cerrados, el actuario fijará en la puerta de entrada copia de la resolución respectiva y de la cédula de notificación, de todo lo cual asentará razón en autos.
 
@@ -1528,9 +1528,9 @@ I.- Las personales, el día y hora en que se practiquen contándose de momento a
 
 II.- Las demás notificaciones, al día siguiente al de su publicación en los estrados del tribunal.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 17 DE MARZO DE 2020*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 17 DE MARZO DE 2020*
 
 Las notificaciones deberán verificarse en días y horas hábiles, cuando menos con dos días de anticipación del día y hora en que debe efectuarse la diligencia.
 
@@ -1560,9 +1560,9 @@ Si en autos consta que una persona se manifiesta sabedora de una resolución, la
 
 Se entiende por días hábiles, todos los del año, excepto sábados y domingos, descansos obligatorios y aquellos en que el Tribunal Estatal de Conciliación y Arbitraje suspenda sus labores.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 09 DE DICIEMBRE DE 2021*
-
 ###### ARTICULO 162.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 09 DE DICIEMBRE DE 2021*
 
 Son horas hábiles las comprendidas entre las ocho y las dieciocho horas del día, pero en materia de huelga son hábiles todos los días y las horas.
 
@@ -1660,15 +1660,15 @@ II.- La comparecencia física de las personas por medio de la fuerza pública; y
 
 III.- El arresto hasta por treinta y seis horas.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 02 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 177.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 02 DE OCTUBRE DE 2018*
 
 El Presidente del tribunal podrá castigar las infracciones a esta ley, que no tengan señalada otra sanción, con multa de hasta quince veces el valor diario de la unidad de medida y actualización vigente, pero si se trata del trabajador, se estará a lo dispuesto por el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*ARTICULO REFORMADO P.O. DEL EDO. DEL 22 DE MAYO DE 2014*
-
 ###### ARTICULO 178.
+
+*ARTICULO REFORMADO P.O. DEL EDO. DEL 22 DE MAYO DE 2014*
 
 Para hacer efectivas las multas, deberá girarse oficio al titular de la Secretaria de Finanzas del Estado. Cumplimentada la multa, la oficina recaudadora rendirá informe al tribunal con los datos correspondientes que acrediten su recepción.
 
@@ -1760,9 +1760,9 @@ III.- La nulidad; y
 
 IV.- La acumulación.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 05 DE ABRIL DE 2014*
-
 ###### ARTICULO 192.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 05 DE ABRIL DE 2014*
 
 Cuando se promueva algún incidente durante la celebración de una audiencia o diligencia, se substanciará y resolverá de plano oyendo a las partes, y se continuará el procedimiento de inmediato.
 

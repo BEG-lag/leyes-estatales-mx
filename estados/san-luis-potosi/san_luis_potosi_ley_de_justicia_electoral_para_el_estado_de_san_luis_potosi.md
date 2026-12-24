@@ -577,9 +577,9 @@ Durante el proceso electoral, en la etapa de resultados y declaraciones de valid
 
 ##### Sección Segunda · De la Legitimación
 
-*REFORMADO EN EL P.O. DEL 19 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO EN EL P.O. DEL 19 DE DICIEMBRE DE 2024*
 
 Podrán interponer el recurso de revocación, los representantes de los partidos políticos que estuvieran acreditados ante el organismo respectivo, las personas candidatas a juzgadoras del Poder Judicial del Estado, o bien, aquéllos quienes cuenten con un interés jurídico, por causarle agravio la resolución o acto a impugnar.
 
@@ -755,9 +755,9 @@ En caso de nulidad de la elección, se convocará a una elección extraordinaria
 
 VI. Las demás que señale la presente Ley y la Ley Electoral.
 
-*REFORMADO EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
 
 Las nulidades establecidas en este capítulo podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección de ayuntamientos; la elección para Gobernador del Estado; o la elección de personas juzgadoras del Poder Judicial del Estado. Para la impugnación de la elección de diputados o regidores por el principio de representación proporcional, se estará a lo dispuesto por la parte aplicable de las fracciones II y III del artículo 58 de esta Ley.
 
@@ -911,9 +911,9 @@ El Tribunal, podrá modificar el acta o las actas de cómputo respectivas en la 
 
 Cuando en la sección de ejecución, por efecto de la acumulación de las sentencias de los distintos juicios, se actualicen los supuestos de nulidad de elección de diputado o integrantes de ayuntamientos previstos en esta Ley, el Tribunal decretará lo conducente, aun cuando no se haya solicitado en ninguno de los juicios resueltos individualmente.
 
-*REFORMADO EN EL P.O. DEL EDO, EL 19 DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO EN EL P.O. DEL EDO, EL 19 DICIEMBRE DE 2024*
 
 Los juicios de nulidad electoral de las elecciones de diputaciones e integrantes de ayuntamientos deberán quedar resueltos los días, quince, y treinta de agosto, respectivamente; los relativos a la elección de Gobernador del Estado, y de personas juzgadoras del Poder Judicial del Estado, a más tardar el veinticinco de agosto, todas fechas del año de la elección que corresponda.
 

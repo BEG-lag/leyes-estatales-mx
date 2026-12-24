@@ -62,9 +62,9 @@ La ubicación de los nuevos fraccionamientos, su zonificación interna, destino 
 
 La autorización específica para cada caso se sujetará a los usos, destinos, reservas y previsiones derivadas de los programas municipales de ordenamiento territorial y desarrollo urbano aplicables.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Los propietarios o promoventes de las acciones urbanísticas referidas en la presente Ley, previo pago de derechos establecidos en la Ley de Ingresos respectiva, deberán solicitar la emisión del Dictamen de Impacto Urbano, Ambiental y de Movilidad, a fin de gestionar adecuadamente las autorizaciones emitidas por las autoridades competentes.
 
@@ -214,9 +214,9 @@ IV. El IPLANAY, y
 
 V. Los Ayuntamientos y las autoridades ejecutoras en materia de la Ley que de ellos dependen.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 De conformidad con el Sistema Constitucional Concurrente de Asentamientos Humanos y Urbanización, las atribuciones que en su ámbito competencial correspondan al Titular del Poder Ejecutivo en materia de fraccionamientos, divisiones, subdivisiones, segregaciones, fusiones, lotificaciones, relotificaciones y modificaciones de inmuebles, serán ejercidas a través del IPLANAY y por la Secretaría en el ámbito de sus competencias, salvo las que deba ejercer directamente el Ejecutivo por disposición expresa de éste u otros ordenamientos jurídicos.
 
@@ -242,9 +242,9 @@ VII. Celebrar acuerdos de coordinación con la Federación, los estados y los mu
 
 VIII. Las demás que le otorgue esta Ley y otras disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La Secretaría, previa opinión técnica del IPLANAY y/o de la Secretaría de Movilidad, emitirá el dictamen de impacto urbano, ambiental y de movilidad, en términos de lo previsto por las Leyes Generales y locales en la materia y de conformidad con su ámbito competencial.
 
@@ -326,9 +326,9 @@ XIX. Promover las acciones judiciales o administrativas que procedan en contra d
 
 XX. Las demás que les señale esta Ley y demás ordenamientos aplicables a la materia.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 Los Ayuntamientos tendrán facultades para supervisar la ejecución de las obras y acciones de urbanización que se lleven a cabo en el Estado, cuya construcción se rija por esta Ley, y en su caso suspenderlas en los casos siguientes:
 
@@ -384,9 +384,9 @@ Siendo los Ayuntamientos por conducto de las autoridades ejecutoras en materia d
 
 Además de la normativa municipal aplicable deberán considerar lo establecido en la presente Ley y su Reglamento, así como en la Ley Estatal del Equilibrio Ecológico y Protección al Ambiente del Estado de Nayarit, la Ley de Asentamientos Humanos, y los Programas de Desarrollo Urbano y/o Ambiental vigentes en el área motivo de la solicitud, para establecer los lineamientos a que deberán sujetarse, considerando la dimensión resultante del predio, el uso al que se destinará y los servicios específicos existentes. Asimismo, se requerirá de la factibilidad correspondiente en relación a la dotación de servicios públicos.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Las solicitudes de divisiones, subdivisiones, fusiones, segregaciones, lotificaciones y relotificaciones de predios que superen los criterios de bajo impacto definidos en el artículo anterior, serán manejadas como fraccionamientos.
 
@@ -484,25 +484,25 @@ En caso de no cumplirse con los requisitos establecidos, se concederá al intere
 
 #### CAPÍTULO SEGUNDO · DE LOS FRACCIONAMIENTOS
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Ningún fraccionamiento podrá llevarse a cabo, sin que previamente se cuente con Dictamen de Impacto Urbano, Ambiental y de Movilidad expedido por la Secretaría, conforme al ámbito competencial establecido en las Leyes Generales y locales en la materia.
 
 El Dictamen señalado en el párrafo anterior, se llevará a cabo mediante el procedimiento que al efecto se señale en el Reglamento de la presente Ley y en los Lineamientos Técnicos que emitan conjuntamente la Secretaría, la Secretaría de Movilidad y el IPLANAY.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 El Dictamen de Impacto Urbano, Ambiental y de Movilidad establecerá las condiciones o requisitos que tendrán que cumplirse para autorizar el proyecto u obra de que se trate, en particular aquellos que aseguren que los impactos negativos se impidan, mitiguen o compensen, así como los costos que la obra pueda generar sobre las redes de infraestructura, equipamiento o servicios públicos, al medio ambiente, en la movilidad y seguridad vial, que sean sufragados por el promovente.
 
 Las condicionantes o requisitos que se establezcan, podrán ser, económicos, ambientales o funcionales. El promovente deberá garantizar las obligaciones que resulten a su cargo, como resultado del Dictamen de Impacto Urbano, Ambiental y de Movilidad.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 28 Ter.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 Una vez concluida la evaluación de impacto urbano, ambiental y de movilidad, la Secretaría, en el ámbito de sus competencias, de manera fundada y motivada podrá:
 
@@ -518,9 +518,9 @@ b) Exista falsedad en la información proporcionada por los promoventes, respect
 
 El dictamen de la Secretaría sólo se referirá a los aspectos en materia urbana, ambiental y/o de movilidad de las acciones urbanísticas de que se trate.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Las especificaciones técnicas del proyecto, las acciones de urbanización y las construcciones en los fraccionamientos, deberán ajustarse a lo dispuesto en esta Ley y su Reglamento, la Ley de Asentamientos Humanos, en los programas de desarrollo urbano, Normas Oficiales Mexicanas, reglamento en materia de construcción, Lineamientos Técnicos, reglamentos aplicables, y demás leyes relativas a la materia.
 
@@ -764,9 +764,9 @@ Los Programas de ordenamiento territorial y desarrollo urbano pueden definir sec
 
 #### CAPÍTULO QUINTO · DE LAS ÁREAS DE DONACIÓN, SERVICIOS Y DE USO COMÚN
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 El fraccionador tendrá la obligación de ceder a título de donación al municipio, las superficies que se destinarán exclusivamente para jardines, parques, plazas públicas y equipamiento básico o cualquier fin público, que así lo determine la autoridad municipal. Por lo que, dichos terrenos, tendrán el carácter de inembargables e imprescriptibles, teniendo en lo sucesivo únicamente el destino para servicios públicos.
 
@@ -1116,21 +1116,21 @@ Las certificaciones serán elaboradas por la persona responsable expresamente pa
 
 Las autoridades competentes para aplicar esta Ley, de conformidad con sus atribuciones; crearán y mantendrán un archivo donde resguardarán y almacenarán todos los documentos físicos o electrónicos de la documentación relacionada con las opiniones técnicas, estudios, dictámenes y autorizaciones urbanísticas a que se refiere este ordenamiento, pudiendo hacer uso de respaldos y medios electrónicos debidamente autorizados.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La autorización de fraccionamiento a que se refiere la presente Ley, sólo podrá ser otorgada por los Ayuntamientos por conducto de las áreas correspondientes, previa verificación de los requisitos previstos en los artículos 23 y 84 de la presente Ley, según sea el caso.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Para obtener la autorización a que se refiere el artículo anterior, el promovente deberá aportar toda la documentación y demás requisitos que para tal fin establece la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, la presente Ley y su Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2024*
 
 La solicitud para obtener autorización de fraccionamiento se formulará por escrito ante el Ayuntamiento correspondiente y deberá de acompañarse de los siguientes documentos:
 
@@ -1170,9 +1170,9 @@ XIV. Copia certificada del acta constitutiva, tratándose de persona moral, debi
 
 XV. Las demás que establezca el Reglamento.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Recibida la solicitud y los documentos respectivos, la autoridad municipal competente revisará si han sido entregados todos los documentos correspondientes, requiriendo al promovente, en su caso en un plazo que no será superior a diez días hábiles. El promovente contará con treinta días para proveer la información faltante, durante el cual no se dará trámite a la solicitud. En caso de no presentarla, la solicitud se tendrá por no presentada.
 
@@ -1184,27 +1184,27 @@ DEROGADO, P.O. 8 DE ABRIL DE 2024
 
 DEROGADO, P.O. 8 DE ABRIL DE 2024
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La autoridad municipal competente, una vez analizada la información y cumplidos los requisitos establecidos en los artículos 23 y 84 de esta Ley, dará inicio a la revisión y estudio del expediente relativo a la autorización de fraccionamiento, previo pago de derechos establecido en la Ley de Ingresos respectiva para el ejercicio fiscal que corresponda, debiendo emitir el sentido de la autorización en un plazo que no exceda de 45 días hábiles, de conformidad con el reglamento municipal respectivo.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La autorización de fraccionamiento, se hará saber al promovente indicándole, de manera fundada y motivada, si el proyecto cuya autorización fue solicitada, es aprobado en sus términos, o su autorización ha sido denegada.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La autorización de fraccionamientos tendrá una vigencia de tres años a partir de la fecha de expedición.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Queda estrictamente prohibido y será causa de responsabilidad de los servidores públicos que tengan a su cargo la recepción y revisión de expedientes relativos a fraccionamientos en su ámbito de competencias, recibir expedientes incompletos o solicitudes condicionadas al cumplimiento posterior de requisitos por parte del promovente.
 
@@ -1212,9 +1212,9 @@ Queda estrictamente prohibido y será causa de responsabilidad de los servidores
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 92.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2024*
 
 Para la autorización de un fraccionamiento, el promovente deberá presentar ante el Ayuntamiento en que estén situados los terrenos que se pretenden urbanizar, la solicitud por escrito en la que se expresará el tipo de fraccionamiento proyectado y deberá acompañar los siguientes documentos:
 
@@ -1300,9 +1300,9 @@ IV. Alcances y, en su caso, restricciones del proyecto ejecutivo de lotificació
 
 V. Relación de planos y proyectos, así como memoria descriptiva de la lotificación, aprobados y que forman parte de la autorización, los cuales deberán estar debidamente firmados y sellados de autorizados.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La autoridad municipal publicará la autorización en la gaceta municipal respectiva, asimismo mandará a publicar en el Periódico Oficial, Órgano del Gobierno del Estado, dentro de los sesenta días siguientes a la autorización de un fraccionamiento, la licencia definitiva de éste en versión abreviada.
 
@@ -1310,9 +1310,9 @@ La autoridad municipal publicará la autorización en la gaceta municipal respec
 
 El costo de la publicación de esta autorización correrá por cuenta del fraccionador, quien además estará obligado a difundirla dos veces, con un intervalo de cinco días, en cualquiera de los periódicos de mayor circulación en el Estado.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La autoridad municipal para los efectos correspondientes hará del conocimiento de la Secretaría, de la Dirección General de Catastro y Registro Público, y de las direcciones de catastro municipal, las licencias de fraccionamiento definitivas que autorice.
 
@@ -1578,9 +1578,9 @@ Será obligación del propietario o comprador de un terreno en fraccionamiento i
 
 #### CAPÍTULO TERCERO · DEL MUNICIPIO
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 El Municipio tomará las medidas necesarias para el aprovechamiento del terreno donado por el fraccionador, programando la construcción de obras para servicios públicos y sociales que hubieren sido previstos, respetando la característica jurídica de que tales predios son inembargables e imprescriptibles.
 
@@ -1600,9 +1600,9 @@ El Municipio deberá observar y respetar, las disposiciones señaladas en la pre
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Las autoridades competentes para aplicar esta Ley, de conformidad con sus atribuciones; tendrán la facultad de ordenar visitas de verificación a las obras, mejoras y a las condicionantes que al efecto se hubieran establecido en la autorización del Dictamen de Impacto Urbano, Ambiental y de Movilidad correspondiente, con la finalidad de verificar que se cumplan con las disposiciones previstas en esta Ley y su Reglamento.
 
@@ -1622,9 +1622,9 @@ DEROGADO, P.O. 8 DE ABRIL DE 2024
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 138.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2024*
 
 Para los efectos de esta Ley, las autoridades competentes para aplicar esta Ley, de conformidad con sus atribuciones, podrán ejecutar las siguientes medidas de seguridad:
 
@@ -1704,9 +1704,9 @@ Las resoluciones que dicten las Autoridades competentes con base en lo dispuesto
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 Los acuerdos o resoluciones dictadas por el Estado o los Ayuntamientos por conducto de sus áreas correspondientes en su ámbito competencial, en materia de fraccionamientos, subdivisión, fusión, relotificación, o cualquier otro tipo de desarrollo inmobiliario, podrán ser impugnados, por quien o quienes consideren haber sido afectados en sus intereses, mediante el recurso de inconformidad que establece la Ley de Justicia y Procedimientos Administrativos para el Estado de Nayarit.
 

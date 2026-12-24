@@ -362,9 +362,9 @@ Asimismo, para la emisión de dictámenes solicitados por las autoridades, deber
 
 El Psicoterapeuta, debe ser psicólogo con cédula profesional y con estudios de postgrado en psicoterapia, realizados en instituciones que cuenten con validez oficial.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2021*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2021*
 
 Los servicios de consulta en salud mental que proporcione la Secretaría serán de manera permanente y continua en todos los centros de salud en comunidades de primer y segundo nivel en el Estado.
 
@@ -398,15 +398,15 @@ Los servicios de salud mental de la Secretaría darán seguimiento a los usuario
 
 La Secretaría establecerá una red estatal que integre la atención a la salud mental en establecimientos de primer y segundo nivel de atención a fin de abatir la brecha de atención brindando servicios de salud mental en igualdad de situación con las prestaciones de salud general. Para ello capacitará a médicos generales a fin de brindar atención de primer contacto y seguimiento a los usuarios.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2021*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2021*
 
 La Secretaría contará con profesionistas del área de psicología clínica para que laboren en los centros de salud locales de primer y segundo nivel en el Estado. Los cursos que proporcione la Secretaría en cumplimiento del presente artículo tienen como objeto el acercamiento de los servicios de psicología clínica como primer contacto en salud mental.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2021*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2021*
 
 Los profesionistas especializados en el área de psicología clínica deberán contar con el registro correspondiente en la Secretaría, a fin de garantizar la capacitación continua del personal que la integra y brindar un seguimiento adecuado a los usuarios de los servicios. El reglamento establecerá los lineamientos para efectos del presente artículo.
 
@@ -456,9 +456,9 @@ IV. Sensibilizar a la sociedad sobre los trastornos mentales y las alternativas 
 
 La Secretaría procurará dar prioridad en la atención especializada a la niñez, adolescencia, juventud, mujeres en condiciones de embarazo, puerperio o en menopausia, adultos mayores y personas que se encuentran en situación de calle, de emergencia o desastre.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado y los Gobiernos Municipales, a través de los Sistemas de Desarrollo Integral de la Familia elaborarán y ejecutarán programas conjuntos de asistencia a las personas en situación de calle que presenten trastornos mentales o discapacidades intelectuales o psicosociales procurando en lo máximo posible su inclusión en la sociedad. La Secretaría será coadyuvante con la atención médica a este sector vulnerable.
 
@@ -618,9 +618,9 @@ Para efectos del presente Capítulo, el internamiento es el ingreso de una perso
 
 Los centros para la prevención, tratamiento y formación de personal para el control de las adicciones, tienen como propósito la prevención, orientación, desintoxicación, deshabituación y reinserción de la persona, con el fin de mejorar la calidad de vida individual, familiar y social de la población, y su organización y funcionamiento deberá estar conforme al Reglamento que al respecto se emita.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 57.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2017*
 
 El internamiento de personas con padecimientos mentales, se debe ajustar a principios éticos, sociales, científicos y legales, así como a criterios contemplados en la presente Ley, la Ley General de Salud, la Norma Oficial Mexicana para la prestación de Servicios de Salud en Unidades de Atención Integral Hospitalaria Médico-Psiquiátrica y demás normatividad aplicable.
 

@@ -215,9 +215,9 @@ XIV. Proporcionalidad: Los sujetos obligados solo deberán tratar los datos pers
 
 El uso de la Plataforma Única de Identidad y demás sistemas tecnológicos para la búsqueda, localización e identificación de personas deberá regirse por los principios de licitud, proporcionalidad, necesidad, finalidad y responsabilidad en el acceso y uso de la información.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 6.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 En todo lo no previsto en la Ley General o en la presente Ley, se estará a lo dispuesto en el numeral 6 de la Ley General en materia de supletoriedad.
 
@@ -365,9 +365,9 @@ Las instancias y las personas que integran el Sistema Estatal están obligadas, 
 
 El Sistema Estatal sesionará válidamente con la presencia de la mayoría de sus integrantes y sus resoluciones deben ser tomadas por mayoría de votos. En caso de empate, el presidente tendrá voto de calidad.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 27.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Las sesiones del Sistema Estatal deben celebrarse de manera ordinaria, por lo menos, cada seis meses, por instrucción de la persona que lo presida, mediante convocatoria de la Secretaría Ejecutiva del Sistema Estatal, y de manera extraordinaria cuantas veces sea necesario a propuesta de un tercio de sus integrantes.
 
@@ -917,9 +917,9 @@ a) Los procedimientos de búsqueda permanente que se lleven a cabo para buscar p
 
 b) Realizar las diligencias pertinentes para la exhumación de los restos en los lugares que se presume pudieran estar cuando se sospeche que la Víctima ha sido privada de la vida, conforme a los estándares internacionales, siendo derecho de los Familiares solicitar la participación de peritos especializados independientes, en términos de las disposiciones legales aplicables. En la generación de los criterios y metodología específicos, se tomarán en cuenta las sentencias y resoluciones nacionales e internacionales en materia de búsqueda e investigación de los casos de desaparición forzada.
 
-*ADICIONADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 53 Bis.
+
+*ADICIONADO P.O. 8666 24-SEP-2025*
 
 La Fiscalía Estatal, por conducto de la Fiscalía Especializada, deberá enviar mensualmente al Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública un informe que contenga:
 
@@ -933,9 +933,9 @@ IV. Acciones emprendidas para su búsqueda e identificación; y
 
 V. Cualquier otra información que sea relevante para el seguimiento y cumplimiento de los objetivos previstos en esta Ley.
 
-*ADICIONADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 53 Ter.
+
+*ADICIONADO P.O. 8666 24-SEP-2025*
 
 La Fiscalía Estatal de forma obligatoria deberá incorporar y actualizar permanentemente, a la Base Nacional de Carpetas de Investigación, las carpetas de investigación, averiguaciones previas y los expedientes materia de esta Ley, de conformidad con las disposiciones que para tal efecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
 
@@ -963,9 +963,9 @@ IX. Cualquier otra información que sea relevante para el seguimiento y cumplimi
 
 En el supuesto previsto en el artículo 46 de la presente Ley, la Fiscalía Especializada debe continuar sin interrupción la investigación de los delitos previstos en la Ley General, en términos de lo que establezca el Protocolo Homologado de Investigación y el Código Nacional de Procedimientos Penales.
 
-*ADICIONADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 54 Bis.
+
+*ADICIONADO P.O. 8666 24-SEP-2025*
 
 En la investigación de los delitos previstos en esta Ley, el ingreso del Ministerio Público a un lugar cerrado podrá realizarse sin autorización Judicial debiendo dar cumplimiento a lo previsto en el artículo 290 del Código Nacional de Procedimientos Penales.
 
@@ -1099,9 +1099,9 @@ La Comisión Estatal de Búsqueda debe actualizar constantemente el expediente d
 
 Los Familiares y sus representantes tienen acceso de manera íntegra al expediente de búsqueda de conformidad con las disposiciones legales aplicables.
 
-*ADICIONADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 66 Bis.
+
+*ADICIONADO P.O. 8666 24-SEP-2025*
 
 La autoridad competente que reciba una Noticia, Reporte o denuncia por la desaparición o no localización de una persona deberá, sin dilación alguna:
 
@@ -1123,9 +1123,9 @@ En el caso de la presentación de una denuncia, el Fiscal del Ministerio Públic
 
 En todos los casos, de manera inmediata y sin dilación alguna, al momento de la presentación de la denuncia se iniciará una investigación y se le asignará el número de carpeta correspondiente.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 68.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Cuando la Comisión Estatal de Búsqueda tenga Noticia o Reporte de una Persona Desaparecida o No Localizada, iniciará la búsqueda de inmediato e informará sin dilación a la fiscalía competente.
 
@@ -1333,9 +1333,9 @@ Cuando la autoridad competente genere un registro le asignará un folio único q
 
 Asimismo, se deben incorporar toda la información novedosa que resulte de las diligencias de búsqueda o investigación.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 83.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Los datos obtenidos inicialmente a través de la denuncia, Reporte o Noticia deberán asentarse en el Registro Nacional y Registro Estatal de manera inmediata y actualizarse en tiempo real.
 
@@ -1411,9 +1411,9 @@ Ninguna autoridad podrá ordenar la inhumación en fosas comunes de cadáveres o
 
 ##### SECCIÓN TERCERA · DEL BANCO ESTATAL DE DATOS FORENSES
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 91.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 La operación y funcionamiento del Banco Estatal de Datos Forenses se hará de conformidad con la Ley General, y se conforma con las bases de datos del registro estatal forense, incluidos los de información genética, los cuales deben estar interconectados con las herramientas de búsqueda e identificación previstas en dicha Ley General, la presente Ley y demás disposiciones, por lo que deberá ser actualizado en tiempo real por personal designado y capacitado para ello. El incumplimiento de la actualización dará lugar a las responsabilidades administrativas correspondientes.
 
@@ -1487,9 +1487,9 @@ Cuando las investigaciones revelen la identidad del cadáver o los restos de la 
 
 En caso de emergencia sanitaria o desastres, se adoptarán las medidas que establezca la Secretaría de Salud del Estado.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 100.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Las autoridades señaladas en la presente Ley deben recabar, ingresar y actualizar las muestras necesarias para ingresar los datos al Registro Estatal de Personas Fallecidas, con el propósito de la identificación de un cadáver o resto humano antes de inhumarlo, a partir de los procedimientos establecidos por el protocolo homologado aplicable que deberá integrar las diversas ciencias y disciplinas que se utilizan para la identificación forense.
 
@@ -1571,15 +1571,15 @@ La elaboración, contenido y operación del Programa Nacional de Búsqueda y Loc
 
 #### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 108.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 La Comisión Ejecutiva Estatal debe proporcionar en el ámbito de sus atribuciones, medidas de ayuda, asistencia y atención, por sí mismas o en coordinación con otras instituciones competentes, en los términos de la Ley General, la Ley General de Víctimas y la Ley de Atención a Víctimas del Estado de Tabasco.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 109.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Las Víctimas directas de los delitos de desaparición forzada de personas y desaparición cometida por particulares tendrán, además de los derechos a la verdad, memoria, al acceso a la justicia, a la reparación del daño, a las garantías de no repetición y a aquellos contenidos en otros ordenamientos legales, los siguientes:
 
@@ -1629,9 +1629,9 @@ XII. Acceder a los programas y servicios especializados que las autoridades comp
 
 #### CAPÍTULO II · DE LAS MEDIDAS DE AYUDA, ASISTENCIA Y ATENCIÓN
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 111.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Los Familiares a partir del momento en que tengan conocimiento de la desaparición, y lo hagan del conocimiento de la autoridad competente, pueden solicitar y tienen derecho a recibir de inmediato y sin restricción alguna, las medidas de ayuda, asistencia y atención previstas en los Títulos Segundo, Tercero y Cuarto de la Ley General de Víctimas, y las correspondientes en la Ley de Atención a Víctimas del Estado de Tabasco y demás disposiciones aplicables.
 
@@ -1725,17 +1725,17 @@ Si la persona declarada ausente es encontrada sin vida, sus Familiares pueden so
 
 #### CAPÍTULO IV · DE LAS MEDIDAS DE REPARACIÓN INTEGRAL A LAS VÍCTIMAS
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 121.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Las Víctimas de los delitos establecidos en la Ley General, relacionados con el objeto de la presente Ley, tienen derecho a ser reparadas integralmente conforme a las medidas de restitución, rehabilitación, compensación, satisfacción y medidas de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica, en términos de la Ley de Atención a Víctimas del Estado de Tabasco.
 
 El derecho para que la víctima solicite la reparación integral es imprescriptible.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 122.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 La reparación integral a las Víctimas de los delitos establecidos en la Ley General comprenderá, además de lo establecido en la Ley de Atención a Víctimas del Estado de Tabasco, en la jurisprudencia de la Corte Interamericana de Derechos Humanos, y en normas del derecho internacional, los elementos siguientes:
 
@@ -1761,9 +1761,9 @@ El Estado es responsable de asegurar la reparación integral a las Víctimas por
 
 El Estado compensará de forma subsidiaria el daño causado a las Víctimas de desaparición cometida por particulares en los términos establecidos en la Ley de Atención a Víctimas del Estado de Tabasco.
 
-*ADICIONADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 123 Bis.
+
+*ADICIONADO P.O. 8666 24-SEP-2025*
 
 El Estado establecerá, en el ámbito de sus competencias, acciones de bienestar integral, con énfasis para hijos e hijas de personas desaparecidas.
 
@@ -1775,9 +1775,9 @@ La Fiscalía Especializada en el ámbito de su competencia, debe establecer prog
 
 También deberán otorgar el apoyo pericial, policial y de otras fuerzas de seguridad a las organizaciones de Familiares y a Familiares en las tareas de búsqueda de personas desaparecidas en campo, garantizando todas las medidas de protección a su integridad física.
 
-*ADICIONADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 124 Bis.
+
+*ADICIONADO P.O. 8666 24-SEP-2025*
 
 Los Protocolos contendrán planes de seguridad y protección para las familias.
 
@@ -1865,9 +1865,9 @@ El Sistema Estatal a través de la Secretaría de Gobierno y con la participaci�
 
 #### CAPÍTULO II · DE LA PROGRAMACIÓN
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 136.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 Los programas de prevención a que se refiere el presente Título deben incluir metas e indicadores a efecto de evaluar las capacitaciones y procesos de sensibilización impartidos a servidores públicos, sector privado y población general.
 
@@ -1881,9 +1881,9 @@ El Estado y sus municipios están obligados a remitir anualmente al Centro Nacio
 
 La Comisión Estatal de Búsqueda, la Fiscalía Especializada y la autoridad municipal que el titular de cada Ayuntamiento del Estado determine, deben establecer programas obligatorios de capacitación en materia de derechos humanos, enfocados a los principios referidos en el artículo 5 de esta Ley, para servidores públicos de las Instituciones de Seguridad Pública involucrados en la búsqueda y acciones previstas en este ordenamiento, con la finalidad de prevenir la comisión de los delitos.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 139.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 La Fiscalía Estatal y las Instituciones de Seguridad Pública, con el apoyo de la Comisión Estatal de Búsqueda y en su caso de la Comisión Nacional de Búsqueda, deben capacitar en el ámbito de sus competencias a los fiscales del Ministerio Público, y al personal de investigación, policial, pericial y demás personal para el desarrollo de las funciones, los cuales serán acorde a los objetivos señalados en el artículo 48 de esta Ley, conforme a los más altos estándares internacionales, respecto de las técnicas de búsqueda, investigación y análisis de pruebas de los delitos a que se refiere la Ley General y demás disposiciones aplicables, con pleno respeto a los derechos humanos y con enfoque psicosocial.
 
@@ -1895,9 +1895,9 @@ Las Instituciones de Seguridad Pública estatal y municipales, seleccionarán de
 
 El número de integrantes que conformarán los Grupos de Búsqueda, será determinado conforme a los lineamientos que emita la Comisión Nacional de Búsqueda, en términos de la Ley General, tomando en cuenta las cifras de los índices del delito de desaparición forzada de personas y la cometida por particulares, así como de Personas No Localizadas que existan dentro del Estado.
 
-*REFORMADO P.O. 8666 24-SEP-2025*
-
 ###### Artículo 142.
+
+*REFORMADO P.O. 8666 24-SEP-2025*
 
 La Fiscalía Estatal y las Instituciones de Seguridad Pública estatal y municipales, deben brindar formación continua, así como certificar a su personal en las competencias y habilidades necesarias para dar cumplimiento a lo previsto en la presente Ley.
 

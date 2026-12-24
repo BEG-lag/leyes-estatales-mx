@@ -127,9 +127,9 @@ IV. Por el manejo indebido de fondos y recursos públicos.
 
 Lo anterior, sin perjuicio de la responsabilidad política que se consigna en los términos del artículo 110 de la Constitución Política de los Estados Unidos Mexicanos; en este caso, recibidas las constancias que el Congreso Federal remita al Congreso del Estado, se impondrán las sanciones correspondientes aprobadas por el voto de cuando menos las dos terceras partes de la Legislatura del Estado, aplicando para ello las disposiciones conducentes de la Ley Federal de Responsabilidades de los Servidores Públicos.
 
-*ARTICULO REFORMADO, P.O. 20 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 9°.
+
+*ARTICULO REFORMADO, P.O. 20 DE AGOSTO DE 2019*
 
 Es procedente el juicio político cuando los actos u omisiones de los servidores públicos a que se refieren las fracciones II a X del artículo 7º de esta Ley, redunden en perjuicio de los intereses públicos fundamentales, o de su buen despacho.
 
@@ -229,9 +229,9 @@ V. Por alguna otra causa manifiesta.
 
 Recibida la denuncia por la oficialía mayor del Congreso, la turnará a más tardar el día hábil siguiente al en que la reciba, a la Secretaría de la Directiva del Congreso, la que citará al denunciante para el efecto de que la ratifique en un término de tres días, contados desde la fecha en que se da por recibida la citación; si el interesado no se presenta a ratificar, la denuncia será archivada.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 20.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
 
 Una vez ratificado el escrito, la Secretaría del Congreso lo turnará con la documentación correspondiente a las comisiones de, Gobernación; y Primera de Justicia, quienes actuarán unidas como Comisión Instructora.
 
@@ -239,9 +239,9 @@ Recibida la denuncia por las citadas comisiones revisarán de oficio si se actua
 
 Si las comisiones encuentran que la denuncia no encuadra en las causas de procedencia de juicio político que establece esta Ley, de manera fundada y motivada desecharán la misma, lo que se notificará al promovente. Contra esta resolución no existe recurso alguno.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2020*
 
 Si la denuncia es procedente, la Comisión Instructora, para mejor proveer, en su caso, requerirá personalmente al denunciante, para que, en un término de cinco días hábiles, aclare o complemente la denuncia si ésta fuere vaga o imprecisa. En caso de que el denunciante no diere cumplimiento al requerimiento dentro del término legal concedido, se procederá a su desechamiento en términos del artículo 17 de esta Ley.
 
@@ -265,9 +265,9 @@ El dictamen de procedencia que realice la Comisión Instructora, será entregado
 
 Los plazos correrán independientemente de que el Congreso se encuentre en período ordinario de sesiones o en receso.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2020*
 
 Cuando alguna de las comisiones, Instructora, o Jurisdiccional, o el Congreso, deban realizar una diligencia en la que se requiera la presencia del procesado si es juicio político, se le fijará un término de tres días hábiles para que comparezca o conteste por escrito a los requerimientos que se le hagan; bajo apercibimiento legal de que, si se abstiene de comparecer o de informar por escrito, se entenderá que contesta en sentido afirmativo.
 
@@ -313,9 +313,9 @@ Dictada la resolución definitiva en el procedimiento, los documentos y expedien
 
 No podrán votar en ningún caso los diputados que hubiesen presentado la imputación contra el servidor público; tampoco aquéllos que hayan aceptado el cargo de defensor, aun cuando lo renuncien después de haber comenzado a ejercer el cargo.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 32.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
 
 Para todo lo no previsto en esta Ley respecto a discusiones y votaciones, se observarán, en lo conducente, las reglas que establecen, la Constitución Política del Estado; la Ley Orgánica del Poder Legislativo del Estado; y el Reglamento del Congreso del Estado de San Luis Potosí, para discusión y votación de las leyes.
 
@@ -341,9 +341,9 @@ En la apreciación y valoración de las pruebas, se observarán las disposicione
 
 ##### Sección Tercera · Procedimiento Jurisdiccional
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
-
 ###### ARTÍCULO 37.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
 
 El Congreso substanciará el procedimiento de juicio político consignado en la presente Ley por conducto de la Comisión Jurisdiccional creada al efecto, la cual estará integrada en términos de la Ley Orgánica del Poder Legislativo, y el Reglamento del Congreso del Estado de San Luis Potosí.
 

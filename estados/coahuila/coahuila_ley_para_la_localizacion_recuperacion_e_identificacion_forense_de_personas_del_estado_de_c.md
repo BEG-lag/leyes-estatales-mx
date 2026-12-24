@@ -362,9 +362,9 @@ La atención psicosocial en los procesos de búsqueda, identificación e informa
 
 Además, todo el personal de instituciones públicas que participe en tareas de atención a familiares de personas desaparecidas, o en la búsqueda y localización de personas, así como los equipos legales y forenses que participen en la búsqueda de personas desaparecidas e investigación forense de aquellas, aplicarán conocimientos psicosociales básicos para responder a las necesidades de los familiares de las víctimas, ajustando los enfoques y procedimientos a las particularidades generacionales, étnicas, de género o de cualquier otro tipo para cada caso y atendiendo al contexto específico. Para esto las instituciones de gobierno garantizarán la capacitación del personal que realice o pueda llegar a realizar estas tareas.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Medidas de protección
 
@@ -1228,9 +1228,9 @@ La Coordinación General de Análisis de Información y de Inteligencia Patrimon
 
 Cuando de estos informes se desprenda una posible localización en el que existan fosas clandestinas o un área en el que pudieran encontrarse restos humanos, se procederá al resguardo del área, se recopilará toda la información disponible y se procederá a la elaboración de un plan de exhumación e identificación para el lugar de conformidad con el artículo 74 y siguientes de la presente ley.
 
-*REFORMADO LA DENOMINACIÓN, P.O. 25 DE JUNIO DE 2019*
-
 ##### SECCIÓN VII · ACTUACIÓN PARA LA IDENTIFICACIÓN DE RESTOS CONSERVADOS BAJO EL RESGUARDO DE LA FISCALÍA
+
+*REFORMADO LA DENOMINACIÓN, P.O. 25 DE JUNIO DE 2019*
 
 ###### Artículo 85.
 

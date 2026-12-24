@@ -167,9 +167,9 @@ XXVIII. Transporte público: Aquel vehículo individual o colectivo que circule 
 
 XXIX. Verificador Sanitario: Persona facultada por la autoridad competente para realizar funciones de vigilancia y actos tendientes a lograr el cumplimiento de esta Ley, sus reglamentos y demás disposiciones aplicables.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 La aplicación y vigilancia del cumplimiento de esta Ley corresponderá al Gobierno del Estado de Colima a través de la Secretaría de Salud del Estado de Colima, Dirección Estatal de Seguridad Pública y Ayuntamientos en sus respectivos ámbitos de competencia, salvo tratándose de aquellas facultades que haya de ejercer directamente el C. Gobernador, en los términos de la Ley Orgánica de la Administración Pública y demás normas aplicables.
 
@@ -193,9 +193,9 @@ VI. Las organizaciones de la sociedad civil cuyo campo de acción tenga que ver 
 
 En el procedimiento de verificación, impugnaciones y sanciones será aplicable la Ley de lo Contencioso Administrativo para el Estado de Colima.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 7.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Son supletorias del presente ordenamiento las disposiciones de la Ley General de Salud, la Ley de Salud del Estado de Colima y las demás disposiciones aplicables.
 
@@ -251,9 +251,9 @@ VII. Imponer las sanciones correspondientes en caso de que se compruebe infracci
 
 VIII. Ejercer las demás atribuciones que determine la presente Ley y sus disposiciones reglamentarias.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 10.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Corresponde a la Secretaría:
 
@@ -355,9 +355,9 @@ VIII. Imponer las sanciones correspondientes en caso de que se compruebe infracc
 
 IX. Ejercer las demás atribuciones que determine la presente Ley y sus disposiciones reglamentarias.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Corresponde a los Juzgados Cívicos:
 
@@ -381,9 +381,9 @@ CONSUMO Y PROTECCIÓN CONTRA LA EXPOSICIÓN AL HUMO DE TABACO
 
 #### Capítulo Primero · Prohibiciones
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 14.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En el Estado de Colima queda prohibido a cualquier persona consumir o tener encendido cualquier producto del tabaco y nicotina en los espacios 100 por ciento libres de humo de tabaco y emisiones, en los espacios cerrados, los lugares de trabajo, el transporte público, espacios de concurrencia colectiva, las escuelas públicas y privadas en todos los niveles educativos y en cualquier otro lugar con acceso al público que en forma expresa lo establezca la Secretaría.
 
@@ -391,21 +391,21 @@ En el Estado de Colima queda prohibido a cualquier persona consumir o tener ence
 
 En dichos lugares se fijará en el interior y en el exterior los letreros, logotipos y emblemas que establezca la Secretaría.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 15.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En lugares con acceso al público en forma libre o restringida, lugares de trabajo con o sin atención al público, públicos o privados, podrán existir zonas exclusivamente para fumar, las cuales deberán ubicarse solamente en espacios al aire libre de conformidad con las disposiciones que establezca la Secretaría.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 16.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 El propietario, administrador o responsable de un espacio 100 por ciento libre de humo de tabaco y emisiones, estará obligado a hacer respetar los ambientes libres de humo de tabaco establecidos en los artículos anteriores.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En todos los espacios 100 por ciento libres de humo de tabaco y emisiones, y en las zonas exclusivamente para fumar, se colocarán en un lugar visible letreros que indiquen claramente su naturaleza, debiéndose incluir un número telefónico para la denuncia por incumplimiento a esta Ley, sus reglamentos y demás disposiciones aplicables.
 
@@ -415,21 +415,21 @@ En todos los espacios 100 por ciento libres de humo de tabaco y emisiones, y en 
 
 Publicidad, Promoción y Patrocinio
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Queda prohibido realizar toda forma de publicidad, promoción y patrocinio de los productos elaborados con tabaco, en forma directa o indirecta, a través de cualquier medio de difusión o comunicación que pretenda posicionar los elementos de la marca de éstos, que fomente la compra, el consumo o preferencia por parte de la población.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 19.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Se prohíbe emplear incentivos que fomenten la compra de productos del tabaco y no podrá distribuirse, venderse u obsequiarse, directa o indirectamente, ningún artículo promocional que muestre el nombre o logotipo de productos del tabaco.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Las publicaciones de comunicaciones internas para la distribución entre los empleados de la industria tabacalera no serán consideradas publicidad o promoción para efectos de esta Ley.
 
@@ -469,9 +469,9 @@ La responsabilidad de los propietarios, poseedores o administradores, a que se r
 
 Las personas físicas que violen lo previsto en este capítulo, después de ser conminadas a modificar su conducta, cuando no lo hicieren podrán ser puestas a disposición de la autoridad mencionada, por cualquier elemento de la Policía Preventiva de la Dirección Estatal de Seguridad Pública y serán sujetos de una sanción administrativa de acuerdo a lo establecido en el artículo 43 de la presente Ley.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 23.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Los propietarios, poseedores o responsables de los vehículos a que se refiere el artículo 14, deberán fijar, en el interior y exterior de los mismos, letreros, logotipos o emblemas que indiquen la prohibición de fumar, en caso de que algún pasajero se niegue a cumplir con la prohibición, se deberá dar aviso a la policía preventiva, a efecto de que sea remitido con el Juez Cívico.
 
@@ -479,39 +479,39 @@ Los propietarios, poseedores o responsables de los vehículos a que se refiere e
 
 Los conductores de los vehículos que no acaten las disposiciones del presente ordenamiento, deberán ser reportados inmediatamente a la Dirección General de Tránsito y Vialidad de Colima, para que ésta implemente las correcciones disciplinarias correspondientes, sin perjuicio de las sanciones que establece esta Ley.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Los integrantes de las asociaciones de padres de familia de las escuelas e institutos de educación, sean públicos o privados, podrán vigilar, de manera individual o colectiva, que se cumpla con la prohibición de fumar en las aulas, bibliotecas, auditorios y demás instalaciones a la que deban acudir los alumnos, y el personal docente de las respectivas instituciones educativas, pudiendo dar aviso a elementos de Seguridad Pública, para que estos sean quienes pongan a disposición del Juzgado Cívico, a la persona o personas que incumplan con este ordenamiento.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 25.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En los locales cerrados y establecimientos en los que se expenden alimentos y bebidas para su consumo en el lugar, los propietarios, poseedores o responsables de la negociación deberán informar a los asistentes, que son espacios 100 porciento libres de humo de tabaco y emisiones a través de anuncios en áreas visibles.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En las oficinas o instalaciones de las Entidades Públicas Estatales y Municipales y Organismos Descentralizados en la entidad, estará estrictamente prohibido fumar.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Las personas físicas que no sean servidores públicos, y que no respeten las disposiciones de la presente Ley cuando se encuentren en un edificio público, y después de ser conminadas a modificar su conducta o abandonar el lugar, cuando no lo hicieren podrán ser puestas de inmediato a disposición del Juzgado Cívico, por cualquier elemento de la Policía Preventiva Estatal o Municipal. Y cuando sean servidores públicos se comunicarán a su inmediato superior para que lo conmine a respetar la presente ley.
 
-*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Los Entes Públicos, instruirán a los titulares de las dependencias, unidades administrativas, órganos, entidades y cualquier autoridad de estas áreas a fin de que en sus oficinas, sanitarios, bodegas o cualquier otra instalación, sean colocados los señalamientos que determine la Secretaría, que indiquen la prohibición de fumar.
 
-*CAPÍTULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 #### Capítulo Cuarto · Comercio, Distribución, Venta y Suministro de los Productos del Tabaco
+
+*CAPÍTULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 *ARTÍCULO COMPLETO REFORMADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
@@ -631,21 +631,21 @@ III. La labor de los verificadores en ejercicio de sus funciones, así como la d
 
 Las acciones de vigilancia sanitaria que lleven a cabo las autoridades competentes para efecto de verificar el cumplimiento de lo dispuesto en esta Ley, sus reglamentos y demás disposiciones aplicables, se realizarán de conformidad con los procedimientos establecidos en la Ley General de Salud.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 39.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Cualquier persona podrá presentar ante la autoridad correspondiente una denuncia en caso de que observe el incumplimiento de cualquiera de las obligaciones establecidas en esta Ley, sus reglamentos y demás disposiciones aplicables.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 40.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 La autoridad competente salvaguardará la identidad e integridad del ciudadano denunciante.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 41.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 La Secretaría pondrá en operación una línea telefónica de acceso gratuito para que los ciudadanos puedan efectuar denuncias, quejas y sugerencias sobre los espacios 100 por ciento libres de humo de tabaco y emisiones, así como el incumplimiento de esta Ley, sus reglamentos y demás disposiciones aplicables.
 
@@ -655,15 +655,15 @@ MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025)
 
 ### TITULO QUINTO · DE LAS SANCIONES
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 42.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 El incumplimiento a los preceptos de esta Ley, sus reglamentos y demás disposiciones que emanen de ella, serán sancionados administrativamente por las autoridades sanitarias, sin perjuicio de las penas que correspondan cuando sean constitutivas de delitos; así como aquellas que se establezcan en las diversas disposiciones legales en cuanto al ámbito de competencia de las autoridades que intervienen en la aplicación de la presente Ley.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 43.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Las sanciones administrativas que aplica la Secretaría podrán ser:
 
@@ -675,9 +675,9 @@ III. Clausura temporal o definitiva, que podrá ser parcial o total; y
 
 IV. Arresto hasta por treinta y seis horas.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 44.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Al imponer una sanción, la autoridad sanitaria fundará y motivará la resolución, tomando en cuenta:
 
@@ -691,9 +691,9 @@ IV. La calidad de reincidente del infractor; y
 
 V. El beneficio obtenido por el infractor como resultado de la infracción.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 45.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Se sancionará con multa:
 
@@ -705,33 +705,33 @@ III. De ciento cincuenta hasta trecientas Unidades de Medida y Actualización (U
 
 IV. Las infracciones no previstas en este capítulo serán sancionadas con multa equivalente hasta trecientas Unidades de Medida y Actualización (UMAS) vigente en la zona económica de que se trate.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 46.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En caso de reincidencia se duplicará el monto de la multa que corresponda. Para los efectos de este capítulo se entiende por reincidencia, que el infractor incumpla la misma disposición de esta Ley o sus reglamentos dos o más veces dentro del periodo de un año, contado a partir de la fecha en que se le hubiera notificado la sanción inmediata anterior.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 47.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Procederá la clausura temporal o definitiva, parcial o total según la gravedad de la infracción y las características de la actividad o establecimiento.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 48.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Se sancionará con arresto hasta por 36 horas de acuerdo con lo estipulado en la Ley de Salud del Estado de Colima, ordenamiento de aplicación supletoria a esta Ley.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 49.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 Cuando con motivo de la aplicación de esta Ley, se desprenda la posible comisión de uno o varios delitos, la autoridad correspondiente formulará la denuncia o querella ante el Ministerio Público sin perjuicio de la sanción administrativa que proceda.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
-
 ###### Artículo 50.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 169, P.O. 102, 18 OCTUBRE 2025*
 
 En todo lo relativo a los procedimientos para la aplicación de medidas de seguridad y sanciones, los recursos de inconformidad y prescripción, se aplicará lo establecido en las disposiciones de la Ley de Salud del Estado de Colima.
 

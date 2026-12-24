@@ -19,15 +19,15 @@ congress_last_reform: '2026-12-10'
 
 #### CAPÍTULO I
 
-*REFORMADAO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 1.
+
+*REFORMADAO, G.O. 10 DE DICIEMBRE DE 2026*
 
 Las disposiciones de la presente Ley son de orden público e interés social y tienen por objeto regular las actividades inherentes a los asesores inmobiliarios en el Estado de Veracruz de Ignacio de la Llave, así como establecer las bases para la integración, operación y actualización del Padrón Estatal de Asesores Inmobiliarios.
 
-*REFORMADAO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 2.
+
+*REFORMADAO, G.O. 10 DE DICIEMBRE DE 2026*
 
 Para efectos de la interpretación y aplicación de la presente Ley, se entenderá por:
 
@@ -167,9 +167,9 @@ Para cualquier operación inmobiliaria, los Asesores deberán exhibir su licenci
 
 Queda prohibido para el Asesor revelar la identidad de otros interesados, resguardando sus datos conforme a la ley en la materia.
 
-*REFORMADO; G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 11.
+
+*REFORMADO; G.O. 10 DE DICIEMBRE DE 2026*
 
 Los honorarios derivados de la prestación de servicios inmobiliarios únicamente podrán cobrarse cuando el asesor inmobiliario cuente con licencia estatal vigente y exista contrato celebrado por escrito entre las partes.
 
@@ -181,17 +181,17 @@ La contraprestación por los servicios inmobiliarios podrá pactarse libremente 
 
 DE LOS DERECHOS Y OBLIGACIONES DE LOS INTERMEDIADOS
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE DICIEMBRE DE 2026*
 
 Los intermediados tendrán derecho a recibir toda la información sobre la operación inmobiliaria por parte del Asesor y podrán consultar a cualquier especialista que los asesore sobre el bien inmueble.
 
 Antes de concluir la operación inmobiliaria, el intermediado deberá conocer las características y defectos del bien raíz, así como las facilidades o dificultades que pueden existir, las afectaciones que pudieran limitar el uso o goce del bien sobre el que desee operar.
 
-*REFORMADO; G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 13.
+
+*REFORMADO; G.O. 10 DE DICIEMBRE DE 2026*
 
 El intermediado deberá retribuir al Asesor por sus servicios en los términos convenidos, cumpliendo con lo establecido en las disposiciones fiscales vigentes.
 
@@ -199,9 +199,9 @@ El intermediado deberá retribuir al Asesor por sus servicios en los términos c
 
 #### CAPÍTULO I · ATRIBUCIONES DE LA SECRETARÍA
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 14.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE DICIEMBRE DE 2026*
 
 Corresponderá a la Secretaría la interpretación, aplicación y estricta observancia de esta Ley y su Reglamento bajo las siguientes atribuciones:
 
@@ -423,9 +423,9 @@ Los inspectores de la Secretaría tienen prohibido recibir alguna remuneración 
 
 #### CAPÍTULO II · DE LAS INFRACCIONES Y SANCIONES
 
-*REFORMADO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 26.
+
+*REFORMADO, G.O. 10 DE DICIEMBRE DE 2026*
 
 El incumplimiento de las disposiciones de esta Ley y de su reglamento por parte de los Asesores Inmobiliarios con licencia dará lugar, previo procedimiento establecido por la Dirección de Asuntos Jurídicos de la Secretaría, a las siguientes sanciones:
 
@@ -435,9 +435,9 @@ II. Suspensión de la licencia respectiva e inscripción en el Padrón; y
 
 III. Revocación de la licencia respectiva y de la inscripción en el Padrón.
 
-*REFORMADO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 10 DE DICIEMBRE DE 2026*
 
 La Secretaría podrá imponer multas o negar la expedición de la licencia en los casos siguientes:
 
@@ -445,9 +445,9 @@ I. De cincuenta a cien veces el valor diario de la Unidad de Medida y Actualizac
 
 II. De cien a trescientas veces el valor diario de la Unidad de Medida y Actualización vigente a quien perciba la diferencia entre el precio final de una operación y el monto neto acordado con el intermediado, sin que dicho diferencial haya sido pactado de manera expresa y por escrito en los términos del artículo 11 de esta Ley, o sin haber informado al intermediado el precio final de la operación.
 
-*ADICIONADO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO, G.O. 10 DE DICIEMBRE DE 2026*
 
 La Secretaría podrá suspender la licencia de los asesores inmobiliarios en los casos siguientes:
 
@@ -457,9 +457,9 @@ II. Por un periodo de hasta dos años, a quien ceda, preste, rente o permita el 
 
 III. Por el tiempo que subsista la medida cautelar de suspensión temporal en el ejercicio de la actividad profesional o laboral que, en términos del Código Nacional de Procedimientos Penales, imponga una autoridad judicial al asesor inmobiliario. La Secretaría hará efectiva la suspensión en el Padrón a partir de que se le notifique la resolución correspondiente.
 
-*ADICIONADO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 27 Ter.
+
+*ADICIONADO, G.O. 10 DE DICIEMBRE DE 2026*
 
 La Secretaría podrá revocar la licencia al asesor inmobiliario que:
 
@@ -475,9 +475,9 @@ V. Ejerza actividades inmobiliarias durante el periodo de suspensión; y
 
 VI. Sea condenado mediante sentencia firme por delito doloso de carácter patrimonial, incluidos el fraude y la administración fraudulenta, por falsificación de documentos o por operaciones con recursos de procedencia ilícita.
 
-*REFORMADO, G.O. 10 DE DICIEMBRE DE 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, G.O. 10 DE DICIEMBRE DE 2026*
 
 Serán acreedores a las sanciones previstas en el artículo 26 de la presente Ley, quienes incurran en cualquiera de las siguientes conductas:
 

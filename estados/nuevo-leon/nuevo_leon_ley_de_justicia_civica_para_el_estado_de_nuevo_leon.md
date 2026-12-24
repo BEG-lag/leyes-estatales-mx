@@ -821,9 +821,9 @@ Cada Centro de Detención Municipal adscrito al Juzgado Cívico tendrá, al meno
 
 Como medida de seguridad y con el objeto de salvaguardar la integridad y los derechos humanos de los detenidos internados en el Centro de Detención Municipal, deberá contarse con cámaras de videograbación.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO QUINTO · DEL CATALOGO DE FALTAS INFRACCIONES O FALTAS ADMINISTRATIVAS Y SANCIONES
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 #### CAPÍTULO PRIMERO · DEL CATALOGO DE FALTAS O INFRACCIONES ADMINISTRATIVAS
 
@@ -951,9 +951,9 @@ El trabajo en favor de la comunidad, incluyendo las medidas para mejorar la conv
 
 El trabajo comunitario se podrá realizar en el lugar de residencia del infractor y no deberá ser humillante o degradante.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO SEXTO · DE LAS MEDIDAS CÍVICAS PARA MEJORAR LA CONVIVENCIA COTIDIANA Y PORTAFOLIO DE SOLUCIONES
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 #### CAPÍTULO PRIMERO · DE LAS MEDIDAS CÍVICAS PARA MEJORAR
 
@@ -1015,9 +1015,9 @@ El Consejo de Justicia Cívica definirá las reglas y bases de colaboración par
 
 Para la implementación del Portafolio de Soluciones se orientarán programas y acciones para la reconstrucción del tejido social, cuyo propósito será la configuración de vínculos sociales e institucionales que favorezcan la cohesión y la reproducción de la vida social bajo componentes de seguridad comunitaria para transformar los conflictos y crear procesos de cambio constructivo que reduzcan la violencia e incrementen la justicia en la interacción directa y en las estructuras sociales, y respondan a los problemas sociales.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO SEPTIMO · DEL PROCEDIMIENTO ESPECIAL PARA NIÑAS, NIÑOS Y ADOLESCENTES EN JUSTICIA CÍVICA
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 #### CAPÍTULO PRIMERO · DE LAS REGLAS GENERALES Y ESPECIALIZACIÓN
 
@@ -1133,9 +1133,9 @@ VI. Informes rendidos al Juez Cívico, a través de las áreas de apoyo y de pre
 
 VII. Todos aquellos informes o reportes que se determinen a través de la colaboración interinstitucional y multidisciplinaria.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO OCTAVO · DE LOS MECANISMOS ALTERNATIVOS PARA LA SOLUCIÓN DE CONTROVERSIAS Y LA JUSTICIA RESTAURATIVA
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 #### CAPÍTULO PRIMERO · DE LA APLICACIÓN DE MASC EN JUSTICIA CÍVICA
 
@@ -1259,9 +1259,9 @@ IV. La aplicación de los mecanismos alternativos para la solución de controver
 
 V. La aceptación de los términos por las partes.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO NOVENO · DEL CONSEJO DE JUSTICIA CÍVICA
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 Y LA PARTICIPACIÓN COMUNITARIA
 
@@ -1377,9 +1377,9 @@ El Consejo de Justicia Cívica a través de la participación de las institucion
 
 Los municipios en conjunto con las instituciones de prevención social del delito, inclusión e igualdad social y salud definirán las acciones de coordinación interinstitucional para programas de atención y tratamiento de adicciones.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO DÉCIMO · DEL SISTEMA DE GESTIÓN, INFORMACIÓN Y ESTADÍSTICA
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 DE JUSTICIA CÍVICA
 
@@ -1443,9 +1443,9 @@ XIII. Los demás datos que determinen las autoridades competentes.
 
 El registro deberá realizarse sin demérito de que la autoridad que efectúe la detención cumpla con la obligación de emitir su respectivo informe policial y demás informes al que se refiere el Código Nacional de Procedimientos Penales. La actualización de la información del registro que lleven a cabo las autoridades deberá sujetarse a lo establecido en el artículo 23 de la Ley Nacional del Registro de Detenciones.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2026*
-
 ### TÍTULO DÉCIMO PRIMERO
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2026*
 
 #### CAPÍTULO PRIMERO · DEL OBSERVATORIO METROPOLITANO DE JUSTICIA CÍVICA
 

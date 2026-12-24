@@ -19,9 +19,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 1o.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La presente Ley es de orden público e interés social y tiene por objeto la protección de la salud, así como establecer las bases y modalidades para el acceso a los servicios de salud proporcionados por el Estado y la concurrencia de este y sus municipios en materia de salubridad local, en los términos del Artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos y de la Ley General de Salud; sus disposiciones son de observancia general en el Estado de Nayarit y se interpretarán y aplicarán conforme a los principios de universalidad, interdependencia, indivisibilidad y progresividad de los derechos humanos, con perspectiva de género, enfoque de igualdad sustantiva, interseccionalidad, interculturalidad y no discriminación, a fin de garantizar el acceso efectivo al derecho a la protección de la salud.
 
@@ -67,9 +67,9 @@ II.- Los Servicios de Salud de Nayarit; y
 
 III.- Los Ayuntamientos en el ámbito de su respectiva competencia.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 4o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Corresponde a los Servicios de Salud de Nayarit:
 
@@ -255,9 +255,9 @@ XI.- Diseñar y ejecutar políticas públicas, que propicien la alimentación nu
 
 XII.- Acorde a las demás disposiciones legales aplicables, promover la creación de programas de atención integral para la atención de las víctimas y victimarios de violencia sexual, familiar, acoso y violencia escolar, en coordinación con las autoridades educativas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 7o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 La Coordinación del Sistema Estatal de Salud estará a cargo de la Secretaría de Salud y de los Servicios de Salud de Nayarit, correspondiéndole lo siguiente:
 
@@ -325,9 +325,9 @@ XX.- Promover la observancia y cumplimiento de las Normas Oficiales Mexicanas en
 
 XXI.- Las demás atribuciones afines a las anteriores que se requieran para el cumplimiento de los objetivos del Sistema Estatal de Salud, así como las que determinen las disposiciones generales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MARZO DE 2021*
-
 ###### ARTÍCULO 8o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MARZO DE 2021*
 
 Los Servicios de Salud de Nayarit, promoverán la participación, en el Sistema Estatal de Salud, de los prestadores de servicios de salud de los sectores público, social y privado; así como de sus trabajadores y de los usuarios de los mismos, en los términos de las disposiciones que al efecto se expidan.
 
@@ -339,9 +339,9 @@ Así como la participación de sus trabajadores en el proceso escalafonario, de 
 
 En coordinación con las autoridades estatales competentes operará los convenios de coordinación que celebre la persona titular del Poder Ejecutivo del Estado con la Federación, para garantizar la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados a las personas sin seguridad social.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 9o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 La concertación de acciones entre los Servicios de Salud de Nayarit y los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:
 
@@ -359,9 +359,9 @@ IV.- Expresión de las demás estipulaciones que de común acuerdo establezcan l
 
 La competencia de las autoridades sanitarias de la planeación, regulación, organización y funcionamiento del sistema estatal de salud, se regirá por las disposiciones de esta ley y demás normas generales aplicables.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 El Gobierno del Estado, con la participación que corresponda al Instituto de Planeación del Estado de Nayarit, elaborará el programa estatal de salud, tomando en cuenta las prioridades y los Servicios Estatales de Salud.
 
@@ -507,9 +507,9 @@ II.- De salud pública, y;
 
 III.- De asistencia social.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Conforme a las prioridades del Sistema Estatal de Salud y a los convenios de coordinación, se garantizará la extensión progresiva, universal, cuantitativa y cualitativa de los servicios de salud, particularmente para la atención integral de la población que se encuentra en el país que no cuenta con seguridad social, así como a los grupos sociales en situación de vulnerabilidad.
 
@@ -545,15 +545,15 @@ XIII.- DEROGADA, P.O. 19 DE JULIO DE 2022
 
 XIV.- DEROGADA, P.O. 19 DE JULIO DE 2022
 
-*REFORMADO, P.O. 18 DE MARZO DE 2021*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2021*
 
 Para la organización y administración de los servicios de salud, se definirán los criterios de regionalización y de escalonamiento de los servicios para lograr progresivamente la universalización del acceso a servicios de salud integrales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MARZO DE 2021*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MARZO DE 2021*
 
 Para los efectos del derecho a la protección de la salud se consideran servicios básicos de salud los referentes a:
 
@@ -603,9 +603,9 @@ XI.- La atención médica a las personas adultas mayores en áreas de salud geri
 
 XII.- Las demás que establezcan esta ley o disposiciones legales aplicables.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2021*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2021*
 
 El Gobierno del Estado, de conformidad con las disposiciones legales aplicables, participará en la aplicación del Compendio Nacional de Insumos para la Salud, por parte de las instituciones que presten servicios de salud en la Entidad.
 
@@ -627,9 +627,9 @@ DEROGADO. P.O. 19 DE JULIO DE 2022
 
 #### CAPITULO II · ATENCIÓN MÉDICA
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Se entiende por atención médica el conjunto de servicios que se proporcionan a las personas, con el fin de proteger, promover y restaurar su salud bajo un enfoque de perspectiva de género, interculturalidad e igualdad sustantiva.
 
@@ -657,9 +657,9 @@ IV.- Paliativas, que incluyen el cuidado integral para preservar la calidad de v
 
 #### CAPÍTULO III · PRESTADORES DE SERVICIOS DE SALUD
 
-*REFORMADO PRIMER PÁRRAFO, 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, 19 DE JULIO DE 2022*
 
 Para los efectos de esta Ley, los servicios de salud, atendiendo a los prestadores de los mismos, se clasifican en:
 
@@ -673,9 +673,9 @@ III.- Servicios sociales y privados sea cual fuera la forma en que se contraten,
 
 IV.- Otros que se presten de conformidad con lo que establezca el gobierno del Estado.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Son servicios públicos a la población en general, los que se presten en los establecimientos públicos de salud, a las personas que se encuentren en el Estado sin seguridad social que así lo requieran, seguidos por criterios de universalidad, igualdad sustantiva e inclusión y de gratuidad al momento de requerir los servicios de salud, medicamentos y demás insumos asociados.
 
@@ -691,9 +691,9 @@ Para la determinación de las cuotas de recuperación se tomarán en cuenta el c
 
 Las cuotas de recuperación se fundarán en principios de solidaridad social y guardarán relación con los ingresos de las personas usuarias, debiéndose eximir del pago cuando éstas carezcan de recursos para cubrirlas, o residan en las zonas de menor desarrollo económico y social, con énfasis en niñas, niños, adolescentes y mujeres en situación de pobreza, conforme a las disposiciones del Gobierno del Estado.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Son servicios a personas derechohabientes, los prestados por las instituciones a que se refiere la fracción II del Artículo 34 de esta Ley a las personas que cotizan o a las que hubieren cotizado en las mismas conforme a sus leyes y a sus beneficiarios, los que con sus propios recursos o por el encargo de la persona Titular del Poder Ejecutivo Estatal, preste dicha institución a otros grupos de personas usuarias.
 
@@ -701,33 +701,33 @@ Son servicios a personas derechohabientes, los prestados por las instituciones a
 
 Dichos servicios, en los términos de esta Ley y sin perjuicio de lo que prevenga la Ley General de Salud y demás disposiciones en la materia, comprenderán la atención médica, la atención materno-infantil, la planificación familiar, la salud mental, la promoción de la formación de recursos humanos, la salud ocupacional y la prevención y control de enfermedades no transmisibles, sindemias y accidentes.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Los servicios de salud que presten las entidades públicas estatales y empresas privadas a sus personas empleadas y beneficiarias de los mismos, con recursos propios o mediante la contratación de seguros individuales o colectivos, se regirán por las convenciones entre personas prestadoras y usuarias, sin perjuicio de lo que establezcan las disposiciones de esta Ley y demás normas aplicables a las instituciones de salud respectivas.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas trabajadoras de los establecimientos estatales de salud podrán participar en la gestión de los mismos, de conformidad con las disposiciones generales aplicables, podrán opinar y emitir sugerencias tendientes al mejoramiento de los servicios de salud.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 El Gobierno del Estado y los municipios podrán convenir con las instituciones federales de seguridad social, la prestación de servicios de salud para sus personas trabajadoras.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 El Gobierno del Estado y la Secretaría de Salud del Gobierno Federal, en el ámbito de sus respectivas competencias y en coordinación con las autoridades educativas, vigilarán el ejercicio de las personas profesionistas, personal técnico y personal auxiliar de la salud en la prestación de los servicios respectivos.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Los Servicios de Salud de Nayarit coadyuvarán con las autoridades educativas competentes para la promoción y fomento de la constitución de colegios, asociaciones y organizaciones de profesionistas, personal técnico y personal auxiliar de la salud; asimismo, estimularán su participación en el Sistema Estatal de Salud, como instancias éticas del ejercicio profesional, promotoras de la superación permanente de sus personas integrantes, así como consultoras de las autoridades sanitarias, cuando éstas lo requieran.
 
@@ -739,9 +739,9 @@ LA PARTICIPACIÓN DE LA COMUNIDAD
 
 Para los efectos de esta ley, se considera usuario de servicios de salud a toda persona que requiera y obtenga los que presten los sectores públicos, social y privado, en las condiciones y conforme a las bases que para cada modalidad se establezcan en esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2021*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2021*
 
 Los usuarios tendrán los siguientes derechos:
 
@@ -773,9 +773,9 @@ XIII.- No cubrir ningún tipo de cuotas de recuperación o cualquier otro costo 
 
 XIV.- Presentar quejas ante el servicio estatal de salud por la falta o inadecuada prestación de servicios establecidos en este Ley, así como recibir información acerca de los procedimientos, plazos y formas en que se atenderán las quejas y consultas.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2021*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2021*
 
 Los usuarios de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados tendrán las siguientes obligaciones:
 
@@ -797,9 +797,9 @@ VIII.- Hacer uso responsable de los servicios de salud, y
 
 IX.- Proporcionar de manera fidedigna la información necesaria para documentar su incorporación a los servicios gratuitos de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit establecerán los procedimientos para regular las modalidades de acceso a los servicios públicos de la población en general y los servicios sociales privados, en el Estado.
 
@@ -837,9 +837,9 @@ VI.- Información a las autoridades competentes de las irregularidades o deficie
 
 VII.- Otras actividades que coadyuven a la protección de la salud.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Los Servicios de Salud de Nayarit y demás instituciones de salud estatales, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de maltrato infantil, de la violencia intrafamiliar, de enfermedades, accidentes, de prevención de la discapacidad y de rehabilitación de personas con discapacidad, así como en los cuidados paliativos.
 
@@ -859,9 +859,9 @@ La acción popular podrá ejercitarse por cualquier persona, bastando para darle
 
 #### CAPÍTULO V · ATENCIÓN MATERNO-INFANTIL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
 
 La protección materno-infantil y la promoción de la salud materna, abarca las etapas que inician en el embarazo, parto, post-parto o puerperio, en razón de la condición de vulnerabilidad en que se encuentra la mujer y el producto.
 
@@ -909,9 +909,9 @@ IX.- La detección, diagnóstico, tratamiento y control de la diabetes mellitus 
 
 X.- La atención de la niñez y su vigilancia durante el crecimiento y desarrollo, y promoción de la integración y del bienestar familiar.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 56 BIS.
+
+*ADICIONADO, P.O. 19 DE JULIO DE 2022*
 
 Toda mujer embarazada, tiene derecho a obtener servicios de salud en los términos a que se refiere el Capítulo IV del Título Tercero de esta Ley y con estricto respeto de sus derechos humanos.
 
@@ -953,9 +953,9 @@ VI.- Acciones de diagnóstico y atención temprana de la displasia en el desarro
 
 VII.- Acciones para respetar, garantizar y proteger el ejercicio de las parteras tradicionales, en condiciones de dignidad y acorde con sus métodos y prácticas curativas, así como el uso de sus recursos bioculturales.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 59 BIS.
+
+*ADICIONADO, P.O. 19 DE JULIO DE 2022*
 
 Los Servicios de Salud de Nayarit, impulsarán la participación de los sectores social y privado, así como de la sociedad en general, para el fortalecimiento de los servicios de salud en materia de atención materno-infantil. Para tal efecto, promoverá la creación de redes de apoyo a la salud materno-infantil en el ámbito estatal, con la finalidad de facilitar el acceso a las mujeres embarazadas a información relativa a la prestación de servicios de atención medica en esta materia, y en su caso, brindarles apoyo para el acceso a ellos.
 
@@ -981,21 +981,21 @@ V.- Los programas de prevención de maltrato infantil y de la violencia intrafam
 
 VI.- Las demás que coadyuven a la salud materno-infantil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2022*
 
 En materia de higiene escolar, las autoridades educativas y sanitarias estatales establecerán acciones de coordinación para la aplicación de las normas oficiales mexicanas que se dicten en términos de lo dispuesto por la Ley General de Salud, para proteger la salud del educando y de la comunidad escolar, así como establecer acciones que promuevan una alimentación nutritiva y la realización de actividad física.
 
 Las prestaciones de servicios de salud a los escolares se efectuará de conformidad con las bases de coordinación que establezcan entre las autoridades sanitarias estatales y educativas competentes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 17 DE MARZO DE 2012*
-
 #### CAPÍTULO VI · SERVICIOS DE SALUD SEXUAL, SALUD REPRODUCTIVA Y PLANIFICACIÓN FAMILIAR
 
-*REFORMADO, P.O. 17 DE MARZO DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE MARZO DE 2012*
 
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2012*
 
 La salud sexual, la salud reproductiva y la planificación familiar tienen carácter prioritario. En sus actividades se deben incluir políticas y programas integrales en materia de educación sexual, derechos reproductivos, paternidad y maternidad responsable, así como prevención de infecciones de transmisión sexual, especialmente dirigidas a los adolescentes y jóvenes. Asimismo, para disminuir el riesgo productivo se deberá informar a la mujer y al hombre sobre la inconveniencia del embarazo antes de los 20 años o bien después de los 35 años de edad, así como la conveniencia de espaciar los embarazos y reducir su número; todo ello, mediante una correcta información anticonceptiva, la cual debe ser oportuna, eficaz y completa a la pareja.
 
@@ -1007,9 +1007,9 @@ Los servicios que se presten en la materia constituyen un medio para procurar la
 
 Quienes practiquen esterilización o cualquier otro método anticonceptivo sin la voluntad del o de la paciente o ejerzan presión para que éste la admita serán sancionados conforme a las disposiciones de esta Ley, independientemente de la responsabilidad penal en que incurra.
 
-*REFORMADO, P.O. 17 DE MARZO DE 2012*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2012*
 
 Los servicios de salud sexual, salud reproductiva y planificación familiar comprenden:
 
@@ -1049,9 +1049,9 @@ VIII.- La recopilación, sistematización y actualización de la información ne
 
 Los Comités de Salud a que se refiere el Artículo 53 de esta ley, promoverán que en las poblaciones y comunidades semiurbanas y rurales en el Estado se impartan pláticas de orientación en materia de planificación familiar y educación sexual, las instituciones de salud y educativas brindarán al efecto el apoyo necesario.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno del Estado, coadyuvará con los Servicios de Salud de Nayarit, en las acciones del Programa Nacional de Planificación Familiar que formule del Consejo Nacional de Población y del Programa de Planificación Familiar del Sector Salud y cuidará que se incorporen en los programas estatales de salud.
 
@@ -1061,9 +1061,9 @@ Para efectos del párrafo anterior, el Gobierno del Estado, en coordinación con
 
 #### CAPITULO VII · SALUD MENTAL
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 La salud mental, se define como el bienestar psíquico que experimenta de manera consciente una persona como resultado de su buen funcionamiento en los aspectos cognoscitivos, afectivos y conductuales, que le permiten el despliegue óptimo de sus potencialidades individuales para la convivencia, el trabajo y la recreación, de manera que pueda contribuir a su comunidad.
 
@@ -1071,9 +1071,9 @@ Toda persona que habite o transite en el estado de Nayarit, independientemente d
 
 El Gobierno del Estado, las dependencias e instituciones públicas y sociales en el ámbito de sus respectivas competencias, tienen la obligación de garantizar el cumplimiento de este derecho, mediante una política transversal, con respeto a los derechos humanos y con un enfoque de género.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 66 BIS.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 La familia desempeña una función esencial en el desarrollo de las potencialidades de las personas con trastornos mentales y del comportamiento, para ello procurará:
 
@@ -1085,15 +1085,15 @@ III. Participar en actividades culturales, recreativas, deportivas y de esparcim
 
 Corresponde a la Secretaría de Salud del Estado, promover debida asistencia, asesoría, orientación, capacitación y adiestramiento necesario para enfrentar dicha enfermedad mental.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2013*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2013*
 
 La prevención y atención de las enfermedades mentales tendrá carácter prioritario y se basará en el conocimiento de los factores que la afectan, especialmente en las causas que originen las alteraciones de la conducta, los métodos de prevención y control de las enfermedades mentales, así como otros aspectos relacionados con la salud mental, otorgando mayor prioridad a aquellos desequilibrios provocados por la violencia intrafamiliar en mujeres y menores de edad.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 Se consideran trastornos mentales en particular, aquellas afecciones psicopatológicas que presentan las personas y que requieren una atención prioritaria derivado del grado de peligrosidad para la vida del paciente, de terceros o de la propiedad.
 
@@ -1103,21 +1103,21 @@ I. La rehabilitación psiquiátrica de enfermos mentales crónicos, deficientes 
 
 II. La organización, operación y supervisión de instituciones dedicadas al estudio, tratamiento y rehabilitación de enfermos mentales.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 68 BIS.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 El Gobierno, a través de la Secretaría podrá elaborar acciones para la promoción, prevención, diagnóstico oportuno, tratamiento y rehabilitación de las enfermedades mentales, a través de mecanismos de coordinación con el Gobierno Federal, sensibilizar a la sociedad sobre los trastornos mentales y las alternativas para la solución de sus problemas.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 68 TER.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 Derivado de los trastornos mentales, que presentan los diversos sectores de la sociedad y en virtud de que requieren cada uno de ellos atención especializada, los tipos de atención en salud mental que proporcione la Secretaría buscarán dar prioridad a la niñez, adolescencia, juventud, mujeres en condiciones de embarazo y puerperio, menopausia, adultos mayores, hombres con afecciones mentales y personas que se encuentran en situación de calle, de emergencia o desastre.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 68 QUATER.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 En el ámbito de su competencia y sin menoscabo de las demás que se encuentren estipuladas en esta Ley y demás ordenamientos legales, corresponde a la Secretaría:
 
@@ -1133,9 +1133,9 @@ IV. Las demás acciones que contribuyan a la promoción del fomento de la salud 
 
 Los servicios en materia de salud mental y adicciones, deberán privilegiar la atención integral, interdisciplinaria, intercultural, intersectorial, participativa, libre de violencias, con enfoque en igualdad sustantiva, perspectiva de género y no discriminación.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 Para la prevención y promoción de la salud mental, los Servicios de Salud de Nayarit, así como los organismos o centros de atención en la materia, en coordinación con las autoridades competentes, fomentarán:
 
@@ -1153,17 +1153,17 @@ VI. La instrumentación de acciones de participación en redes sociales de Inter
 
 VII. Las demás acciones que directa o indirectamente contribuyan al fomento de la salud mental de la población.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2013*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2013*
 
 Los padres, tutores o quienes ejerzan la patria potestad de menores, los responsables de su guarda, las autoridades educativas y cualquier persona que esté en contacto de los mismos, procurarán la atención inmediata de los menores que presenten alteraciones de conducta que permitan suponer la existencia de enfermedades mentales.
 
 A tal efecto, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de enfermos mentales.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 70 BIS.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 Además de los derechos a que se refiere la Ley General de Salud y los Tratados Internacionales las personas con trastornos mentales y del comportamiento tendrán derecho:
 
@@ -1207,33 +1207,33 @@ XVI. A recibir un trato digno y con respeto a sus derechos humanos, por parte de
 
 XVII. A que no se divulgue a terceros por alguno de los medios de comunicación existentes, la atención brindada por el personal de salud mental en las diversas instituciones que presten el servicio, cuando no medie su autorización expresa, salvo disposición contraria en esta y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 4 DE MAYO DE 2013*
-
 ###### ARTÍCULO 70 TER.
+
+*ADICIONADO, P.O. 4 DE MAYO DE 2013*
 
 El internamiento de personas con trastornos mentales y del comportamiento, como último recurso terapéutico, se ajustará a principios éticos, sociales, de respeto a los derechos humanos y a los requisitos que determine la Secretaría de Salud por conducto de los Servicios de Salud de Nayarit y demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 70 QUATER.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2019*
 
 La atención médica que proporcionen los prestadores de servicio de salud mental deberá incluir la prevención, promoción, protección y procurará restaurar al máximo posible la salud física y mental a través del tratamiento, rehabilitación o referencia a instancias especializadas, así como información de medidas médicas alternativas si el caso lo requiere y cuando sea solicitado.
 
 La Secretaría establecerá mecanismos gratuitos de asesoría, orientación y atención especializada para los tipos de trastornos mentales y del comportamiento, procurando ofrecer mecanismos remotos de recepción a través de una línea pública de atención telefónica y por medios electrónicos.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 14 DE NOVIEMBRE DE 2007*
-
 #### CAPÍTULO VIII · LA BIOÉTICA
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 14 DE NOVIEMBRE DE 2007*
 
 ###### ARTÍCULO 70-A.
 
-Los Servicios de Salud de Nayarit, promoverán la creación de una cultura bioética en el estado, que fomente en la sociedad, una actitud de reflexión, deliberación y discusión respetuosa multidisciplinaria y multisectorial de los temas vinculados con la vida en general, la salud humana y ambiental, además de desarrollar en relación a ella normas éticas para la atención, investigación y docencia.
-
 *ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
 
+Los Servicios de Salud de Nayarit, promoverán la creación de una cultura bioética en el estado, que fomente en la sociedad, una actitud de reflexión, deliberación y discusión respetuosa multidisciplinaria y multisectorial de los temas vinculados con la vida en general, la salud humana y ambiental, además de desarrollar en relación a ella normas éticas para la atención, investigación y docencia.
+
 ###### ARTÍCULO 70-B.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
 
 La Bioética tiene como sustento fundacional, el respeto a:
 
@@ -1243,9 +1243,9 @@ II.- La dignidad de la persona humana y sus derechos intrínsecos; y
 
 III.- La salud ambiental.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
-
 ###### ARTÍCULO 70-C.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
 
 Los Servicios de Salud de Nayarit, crearán la Comisión de Bioética, la cual desarrollara las siguientes tareas:
 
@@ -1271,29 +1271,29 @@ X.- Recabar información y documentación que facilite sus propósitos e integra
 
 XI.- Las demás que se le asignen.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
-
 ###### ARTÍCULO 70-D.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2007*
 
 Los Servicios de Salud de Nayarit, a través de la Comisión Estatal de Bioética, podrán convocar a las instituciones públicas y privadas que considere pertinentes, a formar parte de la misma.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 2 DE NOVIEMBRE DE 2013*
-
 #### CAPÍTULO IX · DONACIÓN Y TRASPLANTE DE TEJIDOS,
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 2 DE NOVIEMBRE DE 2013*
 
 CÉLULAS Y ÓRGANOS
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-E.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 La Secretaría de Salud de la entidad, concurrirá con las autoridades federales en la materia a efecto de coadyuvar en los objetivos del Sistema Nacional de Trasplantes, así como en las diversas acciones y actividades que se deriven del Programa Nacional de Trasplantes.
 
 Asimismo, las autoridades sanitarias estatales procurarán el apoyo y coordinación con el Centro Nacional de Trasplantes, el Centro Estatal de Trasplantes de Nayarit y los Centros de las demás entidades federativas, las instituciones de educación superior a través de sus escuelas y facultades de medicina, los colegios y las academias legalmente reconocidos de medicina, cirugía y ciencias y las instituciones de salud públicas, sociales y privadas con autorización legal y capacidad técnica para realizar, conforme a los procedimientos jurídicos y protocolos médicos vigentes, la disposición de órganos y tejidos con fines terapéuticos.
 
-*REFORMADO, 21 DE MAYO DE 2014*
-
 ###### ARTÍCULO 70-F.
+
+*REFORMADO, 21 DE MAYO DE 2014*
 
 La promoción de la cultura de donación órganos y tejidos entre la población del Estado será de interés público, como forma esencialmente humanista y de solidaridad entre los individuos, en virtud de que representa una alternativa para recobrar la salud de las personas.
 
@@ -1301,9 +1301,9 @@ La Secretaría de Salud de la entidad dentro del ámbito de su competencia, debe
 
 La Secretaría de Salud de la entidad, dentro del ámbito de su competencia podrá coadyuvar al cumplimiento de las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células progenitoras hematopoyéticas, como la obtención, procesamiento y distribución de dichas células.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-G.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 La Secretaría de Salud de la entidad implementará mecanismos eficaces para:
 
@@ -1313,33 +1313,33 @@ II. Promover que los establecimientos que realicen procesos de donación y de tr
 
 III. Colaborar en la vigilancia sanitaria de los trasplantes, fomentando la coordinación entre las autoridades sanitarias a que se refiere esta Ley.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-H.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 Las autoridades estatales que intervengan en los diversos procedimientos de la disposición de órganos y tejidos de seres humanos con fines terapéuticos, actuarán con la debida diligencia que ameritan estos casos y auxiliarán en el ágil desahogo de los trámites que deben cubrirse de conformidad a la Ley General de Salud.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-I.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 El proceso de obtención de órganos y tejidos de donantes que hayan perdido la vida, será documentado respetando en todo momento lo estipulado por la Ley General de Salud y su reglamento en la materia.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-J.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 En el proceso de donación de órganos y tejidos intervendrá la Secretaría de Salud del Estado, a través del Centro Estatal de Trasplantes de conformidad a lo estipulado de acuerdo a la Ley General de Salud y el reglamento interno en la materia.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-K.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 El Centro Estatal de Trasplantes, será un organismo dependiente de la Secretaría de Salud de Nayarit, que tendrá a su cargo coordinar, promover y consolidar la cultura de donación de órganos y tejidos de seres humanos con fines terapéuticos. Se integrará y funcionará de conformidad con su Reglamento interno, respetando en todo momento lo estipulado por la Ley General de Salud.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-L.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 El Centro Estatal de Trasplantes, tendrá a su cargo las atribuciones siguientes:
 
@@ -1363,47 +1363,47 @@ IX. Implementar un sistema de información con respecto al Programa Nayarita de 
 
 X. Las demás que le señale su reglamento.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-M.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 El Centro Estatal de Trasplantes estará obligado a proporcionar información amplia y suficiente sobre la asignación de órganos y tejidos cuando sea requerida por la autoridad competente.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-N.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 El Centro Estatal de Trasplantes implementará un Registro Estatal de Trasplantes, regulado por el reglamento interno en la materia, el cual integrará la información de las donaciones, trasplantes y lista de pacientes en espera de un órgano o tejido cadavérico, a través de un control que contendrá los datos de los donadores debidamente relacionados con los de los trasplantados. Dicha información será catalogada de carácter confidencial.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-Ñ.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 Para los efectos de esta Ley se designarán como instituciones educativas las que se dediquen a la investigación o docencia y para lo cual utilicen órganos, tejidos y sus derivados, productos y cadáveres de seres humanos incluyendo los de embriones y fetos.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-O.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 La investigación y docencia clínica en materia de trasplante sólo podrá hacerse en los términos del artículo 346 de la Ley General de Salud, cuando la información que se busque no pueda obtenerse por otro método, y deberá estar fundamentada en la experimentación previa realizada en animales, en laboratorios o en otros hechos científicos.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-P.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 La investigación y docencia clínica en materia de trasplante, sólo podrá realizarse por profesionales y en instituciones médicas que cuenten con autorización expresa y bajo la vigilancia de la Secretaría de Salud del Estado.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-Q.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 La docencia e investigación en materia de trasplantes con cadáveres sólo podrá hacerse en las escuelas y facultades de medicina o en instituciones médicas donde se imparta enseñanza en esta materia.
 
 Las instituciones educativas manifestarán a la Secretaría de Salud del Estado de sus necesidades de cadáveres e informarán sobre los que se encuentren en su poder, a efecto de que ésta determine la forma de distribución de los existentes.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 70-R.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
 Lo no determinado en los anteriores preceptos, estará sujeto a lo estipulado en el Título Décimo Cuarto de la Ley General de Salud.
 
@@ -1411,9 +1411,9 @@ Lo no determinado en los anteriores preceptos, estará sujeto a lo estipulado en
 
 #### CAPÍTULO I · PROFESIONALES TÉCNICOS Y AUXILIARES
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 En el Estado, el ejercicio de las profesiones de las actividades técnicas y auxiliares de las especialidades, maestrías y doctorados, para la salud, estará sujeto a:
 
@@ -1425,9 +1425,9 @@ III.- Los convenios que al efecto se suscriban entre el gobierno del Estado y la
 
 IV.- Las disposiciones de esta ley y demás normas jurídicas aplicables.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Para el ejercicio de actividades profesionales en el campo de la medicina, farmacia, odontología, veterinaria, biología, bacteriología, enfermería, terapia física, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología, y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o diplomas de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
@@ -1531,9 +1531,9 @@ VI.- A la producción nacional de insumos para la salud.
 
 En todo caso la investigación se llevará a cabo con absoluto respeto a los derechos humanos.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit, apoyará y estimulará la promoción, constitución y el funcionamiento de establecimientos destinados a la investigación para la salud.
 
@@ -1575,9 +1575,9 @@ En cualquier tratamiento de una persona enferma, el médico podrá utilizar nuev
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE JULIO DE 2022*
 
 Los Servicios de Salud de Nayarit, en su ámbito de competencias y de conformidad con la Ley del Sistema Nacional de Información Estadística y Geográfica y la Ley del Sistema de Geografía, Estadística y Evaluación del Estado de Nayarit, captará, producirá y procesará la información necesaria para el proceso de planeación, programación, presupuestación y control de los sistemas nacional y estatal de salud, así como sobre el estado y evolución de la salud pública de la entidad.
 
@@ -1665,9 +1665,9 @@ IV.- Prevenir a las personas, sobre todo a los jefes de familia, hombres o mujer
 
 V.- Que los usuarios reciban información, suficiente, clara, oportuna y veraz respecto a la rehabilitación del padecimiento que enfrentan, fomentando la inserción biopsicosocial.
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 3 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 3 DE JUNIO DE 2019*
 
 Las autoridades sanitarias estatales en coordinación con las autoridades federales competentes, formularán, propondrán y desarrollarán programas de educación para la salud, los cuales deberán ser difundidos en los medios masivos de comunicación que actúen en el ámbito del Estado, procurando optimizar los recursos y alcanzar una cobertura total en la población.
 
@@ -1681,9 +1681,9 @@ La educación ambiental, se integrará a los programas de enseñanza preescolar,
 
 El Gobierno del Estado, formulará y desarrollará programas de nutrición estatales, promoviendo la participación de los mismos de las unidades estatales del sector salud, cuyas actividades se relacionen con la nutrición y la disponibilidad de alimentos, así como de los sectores social y privados.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 En los programas a que se refiere el artículo anterior, se promoverá la alimentación nutritiva y deberán considerar las necesidades nutricionales de la población. Por lo que, se propondrán acciones para reducir la malnutrición y promover el consumo de alimentos adecuados a las necesidades nutricionales de la población; y evitar otros elementos que representen un riesgo potencial para la salud. Asimismo, se incorporarán acciones que promuevan el consumo de alimentos de producción regional, y procurará, al efecto, la participación de las organizaciones campesinas, ganaderas, cooperativas y otras organizaciones sociales cuyas actividades se relacionan con la producción de alimentos.
 
@@ -1697,21 +1697,21 @@ Las Autoridades Sanitarias del Estado establecerán las normas, tomarán las med
 
 Las personas que intervengan en el abastecimiento de agua no podrán suprimir la dotación de servicios de agua potable y avenamiento de los edificios habitados, excepto en los casos que determinen las disposiciones generales aplicables.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Queda prohibida la descarga de aguas residuales sin el tratamiento para satisfacer los criterios sanitarios que establezcan los Servicios de Salud de Nayarit, mediante las normas ecológicas que emitan las autoridades federales competentes, con el propósito de fijar las condiciones particulares de descarga, el tratamiento y uso de aguas residuales; así como de residuos peligrosos que conlleven riesgos para la salud pública, a cuerpos de agua que se destinen para uso o consumo humano.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit, en coordinación con las Autoridades Federales y Municipales competentes y con la Autoridad Estatal encargada de la administración del distrito de riego, orientará a la población para evitar la contaminación de aguas de presas, pluviales, lagos y otras que se utilicen para riego o para uso doméstico, originada por plaguicidas, substancias tóxicas y desperdicios o basura.
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE JULIO DE 2022*
 
 En el ámbito de su competencia Estatal, corresponde a los Servicios de Salud en Nayarit:
 
@@ -1731,9 +1731,9 @@ IV.- Formular programas para la atención y control de los efectos nocivos del a
 
 V.- Disponer y verificar que se cuente con información toxicológica actualizada, en la que se establezcan las medidas de respuesta al impacto en la salud originado por el uso de sustancias tóxicas o peligrosas.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Los Servicios de Salud en Nayarit, se coordinarán con las dependencias federales, para la prestación de los servicios a que se refiere este capítulo.
 
@@ -1741,21 +1741,19 @@ Los Servicios de Salud en Nayarit, se coordinarán con las dependencias federale
 
 #### CAPÍTULO V · SALUD OCUPACIONAL
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit, tendrá a su cargo el control sanitario de los establecimientos en los que se desarrollen actividades ocupacionales, para el cumplimiento de los requisitos que en cada caso deberá reunir de conformidad con lo que establezcan los reglamentos respectivos.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno del Estado, en coordinación con las dependencias y entidades federales competentes, desarrollará y difundirá la investigación multidisciplinaria que permita prevenir y controlar las enfermedades y accidentes ocupacionales, así como estudios para adecuar los instrumentos y equipo de trabajo a las características de las personas.
 
 Para estos efectos, se vigilará que en todos los centros de trabajo, fábricas, escuelas, centros comerciales e instituciones, etc., cuenten con la estructura y funcionamiento de la Comisión Mixta de Seguridad e Higiene en el Trabajo.
-
-*ADICIONADO, P.O. 25 DE MAYO DE 2012*
 
 #### CAPÍTULO VI · CAMPAÑAS PERMANENTES DE INFORMACIÓN Y SENSIBILIZACIÓN
 
@@ -1763,11 +1761,13 @@ Para estos efectos, se vigilará que en todos los centros de trabajo, fábricas,
 
 ###### ARTÍCULO 105 bis.
 
-El Ejecutivo del Estado coadyuvará con la Secretaría de Salud Federal, en la ejecución del Programa Nacional para la Prevención y Tratamiento de la Farmacodependencia, mismo que será obligatorio en todos los establecimientos de los sectores público, privado y social que realicen actividades preventivas, de tratamiento y de control de las adicciones y la farmacodependencia.
-
 *ADICIONADO, P.O. 25 DE MAYO DE 2012*
 
+El Ejecutivo del Estado coadyuvará con la Secretaría de Salud Federal, en la ejecución del Programa Nacional para la Prevención y Tratamiento de la Farmacodependencia, mismo que será obligatorio en todos los establecimientos de los sectores público, privado y social que realicen actividades preventivas, de tratamiento y de control de las adicciones y la farmacodependencia.
+
 ###### ARTÍCULO 105 ter.
+
+*ADICIONADO, P.O. 25 DE MAYO DE 2012*
 
 De conformidad con el Programa Nacional para la Prevención y Tratamiento de la Farmacodependencia, corresponde al Ejecutivo Estatal:
 
@@ -1775,9 +1775,9 @@ Promover y llevar a cabo campañas permanentes de información y orientación al
 
 Proporcionar información y brindar la atención médica y los tratamientos que se requieran a las personas que consuman estupefacientes y psicotrópicos.
 
-*ADICIONADO, P.O. 25 DE MAYO DE 2012*
-
 ###### ARTÍCULO 105 quater.
+
+*ADICIONADO, P.O. 25 DE MAYO DE 2012*
 
 Las campañas de información y sensibilización que reciba la población, deberán estar basadas en estudios científicos y alertar de manera adecuada sobre los efectos y daños físicos y psicológicos del consumo de estupefacientes y psicotrópicos.
 
@@ -1799,9 +1799,9 @@ III.- Coadyuvar en la aplicación de programas y actividades que establezca la S
 
 #### CAPÍTULO II · ENFERMEDADES TRANSMISIBLES
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 11 DE JULIO DE 2015*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 11 DE JULIO DE 2015*
 
 El Gobierno del Estado, en coordinación con las autoridades federales y estatales, elaborarán programas o campañas temporales o permanentes, para la prevención, control o erradicación, en su caso, de aquellas enfermedades transmisibles que constituyan un problema real o potencial para la protección de la salud de la población en general.
 
@@ -1905,9 +1905,9 @@ Los profesionales, técnicos y auxiliares de la salud, al tener conocimiento de 
 
 Los trabajadores de la salud del Gobierno de esta entidad federativa y de los municipios, así como los de otras instituciones autorizadas por las Autoridades Sanitarias del Estado, por necesidades técnicas de los programas específicos de prevención y control de enfermedades y por situaciones que pongan en peligro la salud de la población, podrán acceder al interior de todo tipo de local o casa habitación para el cumplimiento de actividades encomendadas a su responsabilidad, para cuyo fin deberán estar debidamente acreditadas por alguna de las autoridades sanitarias competentes, en los términos de las disposiciones aplicables
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 114 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2018*
 
 Los propietarios o poseedores de un local, casa habitación o lotes baldíos están obligados a conservar las condiciones de saneamiento básico de los mismos a fin de garantizar la salud pública.
 
@@ -1939,15 +1939,15 @@ Las autoridades sanitarias determinarán los casos en que se deba proceder a la 
 
 #### CAPÍTULO III · ENFERMEDADES NO TRANSMISIBLES
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Las autoridades sanitarias del Estado, realizarán actividades de prevención y control de las enfermedades no transmisibles y sindemias que las propias autoridades sanitarias determinen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2022*
 
 El ejercicio de la acción de prevención y control de las enfermedades no transmisibles y sindemias, comprenderá una o más de las siguientes medidas, según el caso de que se trate:
 
@@ -1973,17 +1973,17 @@ V.- La difusión permanente de las dietas, hábitos alimenticios y procedimiento
 
 VI.- Las demás que sean necesarias para la prevención, tratamiento y control de los padecimientos que se presenten en la población.
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 122 bis.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2019*
 
 La Secretaría de Salud implementará programas de educación, prevención, información, socialización y detección de cáncer de mama y cervicouterino de manera permanente en los hospitales y clínicas del sector salud, de tal forma que garantice la realización de exámenes de detección de cáncer de mama y cervicouterino, de manera gratuita, por lo menos una vez al año.
 
 En las localidades donde no exista clínica del sector público, la Secretaría de Salud del Estado deberá celebrar convenios de colaboración con los Ayuntamientos, clínicas particulares o patrocinadoras del sector privado, para que se realice el servicio gratuito de exámenes para la detección de cáncer de mama y cervicouterino.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 122 TER.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 Los Servicios de Salud de Nayarit, establecerán las bases y políticas necesarias para generar las condiciones óptimas de detección y atención, para las personas con diabetes mellitus tipo 1.
 
@@ -1991,9 +1991,9 @@ Se promoverá la creación de un programa que implemente campañas de informaci�
 
 En la realización de las actividades preventivas, de tratamiento y control de la diabetes, y para asegurar el pleno cumplimiento de los derechos de las niñas, niños y adolescentes que establece la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los cuales nuestro país forme parte, la Ley General de Salud, esta Ley y demás disposiciones, podrán participar las diferentes organizaciones en materia de derechos humanos.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 123.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Los profesionales, técnicos y auxiliares de la salud deberán rendir los informes que la autoridad sanitaria requiera acerca de las enfermedades no transmisibles y sindemias, en los términos de los reglamentos que al efecto se expidan.
 
@@ -2023,9 +2023,9 @@ Para la mayor eficacia de las acciones a que se refiere este artículo, se crear
 
 Dicho consejo se coordinará con el consejo nacional para la prevención de accidentes, dentro del marco de los sistemas nacional y estatal de salud.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE JULIO DE 2022*
-
 ### TÍTULO NOVENO · ASISTENCIA SOCIAL, PREVENCIÓN DE LA DISCAPACIDAD Y
+
+*REFORMADA SU DENOMINACION, P.O. 19 DE JULIO DE 2022*
 
 REHABILITACIÓN DE LAS PERSONAS CON DISCAPACIDAD
 
@@ -2069,15 +2069,15 @@ IX.- La prestación de servicios funerarios.
 
 Para fomentar el desarrollo de programas públicos de asistencia social, el Gobierno del Estado, promoverá la canalización de recursos y de apoyo técnico. Asimismo, procurará destinar los apoyos necesarios a los programas de asistencia social, públicos y privados para fomentar su aplicación.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los menores, los adultos mayores y las madres de familia en estado de desamparo, tienen derecho a recibir los servicios asistenciales que necesiten en cualquier establecimiento público dependiente del Estado al que sean remitidos para su atención, sin perjuicio de la intervención que corresponda a otras autoridades competentes.
 
-*REFORMADA, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 130.
+
+*REFORMADA, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los integrantes del Sistema Estatal de Salud deberán dar atención preferente e inmediata a mujeres, menores y adultos mayores sometidos a cualquier forma de maltrato que ponga en peligro su salud física y mental. Asimismo, darán esa atención a quienes hayan sido sujetos pasivos de la comisión de delitos que atenten contra la integridad física y mental o el normal desarrollo psicosexual y psicosomático de las personas.
 
@@ -2087,9 +2087,9 @@ El gobierno del Estado contará con un organismo que se denominará sistema para
 
 Las atribuciones y funciones se regirán por las disposiciones legales que para tal efecto se expidan.
 
-*REFORMADA, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 132.
+
+*REFORMADA, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno del Estado y los Municipios promoverán la creación de establecimientos en los que se dé atención a personas con padecimientos mentales, a niños desprotegidos, adultos mayores desamparados y víctimas de la violencia intrafamiliar.
 
@@ -2135,15 +2135,15 @@ Los servicios y acciones que presten y realicen las instituciones de asistencia 
 
 Las autoridades sanitarias del Estado y las educativas, en el ámbito de sus respectivas competencias, colaboraran para proporcionar atención rehabilitatoria, cuando así se requiera.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 143.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Los Servicios de Salud de Nayarit, en coordinación con otras instituciones públicas, promoverá en los lugares en que se presten servicios públicos se dispongan facilidades para las personas con discapacidad.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2022*
 
 Para los efectos de esta Ley, se entiende por discapacidad a la consecuencia de la presencia de una deficiencia o limitación en una persona, que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás.
 
@@ -2151,9 +2151,9 @@ Para los efectos de esta Ley, se entiende por discapacidad a la consecuencia de 
 
 Para los efectos de esta Ley, se entiende por invalidez la limitación en la capacidad de una persona para realizar por si misma actividades necesarias para el desempeño físico, mental, social, ocupacional y económico como consecuencia de una insuficiencia somática, psicológica o social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2022*
 
 La atención en materia de prevención de la discapacidad y rehabilitación de las personas con discapacidad comprende:
 
@@ -2181,21 +2181,21 @@ VII.- La promoción de la educación y capacitación para el trabajo, así como 
 
 Los servicios de rehabilitación que proporcionen los establecimientos del sector salud del Estado, estarán vinculados sistemáticamente a los de rehabilitación y asistencia social que preste el organismo a que se refiere el Artículo 131 de esta Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno del Estado a través del organismo a que se refiere el artículo 131 de esta Ley y en coordinación con las dependencias y entidades federales, promoverá el establecimiento de centros y servicios de rehabilitación somática, psicológica, social y ocupacional para las personas que sufran cualquier tipo de discapacidad; así como acciones que faciliten la disponibilidad y adaptación de prótesis, órtesis y ayudas funcionales.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 149.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El organismo del gobierno estatal previsto en el artículo 131 de esta Ley, tendrá entre sus objetivos operar establecimientos de rehabilitación, realizar estudios e investigaciones en materia de discapacidad y participar en programas de rehabilitación y educación especial.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2022*
-
 ###### ARTÍCULO 149 BIS.
+
+*ADICIONADO, P.O. 19 DE JULIO DE 2022*
 
 El Gobierno del Estado y los Municipios, en coordinación con otras instituciones públicas, promoverán que en los lugares en que se presten servicios públicos, se dispongan facilidades para las personas con discapacidad.
 
@@ -2235,9 +2235,9 @@ IV.- Efectos del abuso de bebidas alcohólicas en los ámbitos familiar, social,
 
 #### CAPÍTULO II · PROGRAMA CONTRA EL TABAQUISMO
 
-*REFORMADO EL PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO EL PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno del Estado se coordinará con las autoridades de salud para la ejecución en el Estado del programa contra el tabaquismo, que comprenderá entre otras, las siguientes acciones:
 
@@ -2265,9 +2265,9 @@ II.- La educación a la familia para prevenir el consumo de tabaco por parte de 
 
 #### CAPÍTULO III · PROGRAMA CONTRA LA FARMACODEPENDENCIA
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno por conducto de los Servicios de Salud de Nayarit, llevará a efecto un programa contra la farmacodependencia, a través de las siguientes acciones:
 
@@ -2279,9 +2279,9 @@ II.- En colaboración con las autoridades educativas competentes realizar en los
 
 III.- La educación e instrucción de la familia y a la comunidad sobre la forma de reconocer los síntomas de la farmacodependencia y adoptar las medidas oportunas para su prevención y tratamiento.
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 25 DE MAYO DE 2012*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 25 DE MAYO DE 2012*
 
 El gobierno del Estado y los municipios, para evitar y prevenir el consumo de estupefacientes y psicotrópicos, se ajustarán a lo siguiente:
 
@@ -2301,17 +2301,17 @@ IV.- Promoverán y llevarán a cabo campañas permanentes de información y orie
 
 A los establecimientos que vendan o utilicen substancias inhalantes con efectos psicotrópicos que no se ajusten al control que dispongan el gobierno estatal y los municipios, así como a los responsables de los mismos, se les aplicarán las sanciones administrativas que correspondan en lo términos de esta Ley.
 
-*ADICIONADO CON EL CAPITULO Y ARTICULO QUE LO INTEGRAN, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ### TÍTULO DÉCIMO PRIMERO · CONDUCTAS DAÑINAS A LA SALUD
 
-*REFORMADO CON EL ARTICULO QUE LO INTEGRA, P.O. 8 DE NOVIEMBRE DE 2000*
+*ADICIONADO CON EL CAPITULO Y ARTICULO QUE LO INTEGRAN, P.O. 8 DE NOVIEMBRE DE 2000*
 
 #### CAPÍTULO ÚNICO · PROGRAMAS DE INTEGRACIÓN FAMILIAR CONTRA CONDUCTAS DAÑINAS
 
-*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2000*
+*REFORMADO CON EL ARTICULO QUE LO INTEGRA, P.O. 8 DE NOVIEMBRE DE 2000*
 
 ###### ARTÍCULO 155 BIS.
+
+*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El Gobierno del Estado, a través de los Servicios de Salud de Nayarit, y los Municipios coordinarán la ejecución de medidas contra la violencia intrafamiliar con el fin de:
 
@@ -2319,9 +2319,9 @@ I.- Capacitar a sus servidores públicos para tratar a víctimas de dicha violen
 
 II.- Organizar campañas educativas tendientes a erradicar la violencia intrafamiliar.
 
-*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ### TÍTULO DÉCIMO SEGUNDO · SALUBRIDAD LOCAL
+
+*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
 
 #### CAPÍTULO I · DISPOSICIONES COMUNES
 
@@ -2329,15 +2329,15 @@ II.- Organizar campañas educativas tendientes a erradicar la violencia intrafam
 
 Compete al gobierno del Estado y a los municipios, en el ámbito de sus respectivas competencias, en los términos de esta ley, de las demás disposiciones legales aplicables y de los convenios que celebren en la materia, el control sanitario de las materias a que se refiere el Artículo 4o. Apartado B de esta Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Para los efectos de este título, se entiende por control sanitario, el conjunto de acciones de orientaciones, educación, muestreo, verificación y en su caso, aplicación de medidas de seguridad y sanciones, que ejercen los Servicios de Salud en Nayarit con la participación de los productores, comercializadoras de consumidores, en base a lo que establecen las normas y otras disposiciones aplicables.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 158.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit, emitirá las normas a que quedara sujeto el control sanitario de las materias de salubridad local.
 
@@ -2393,9 +2393,9 @@ C) Procesos utilizados y línea o líneas de producto.
 
 Todo cambio de propietario de un establecimiento, de razón social o denominación, cesión de derechos de productos, o la fabricación de nuevas líneas de productos deberá ser comunicado a la autoridad sanitaria competente en un plazo no mayor de treinta días hábiles a partir de la fecha en que se hubiese realizado, sujetándose al cumplimiento de las normas que al efecto se expidan.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 161.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Nayarit, publicará en el periódico oficial órgano de gobierno del Estado, las normas en materia de salubridad local que se expidan y en caso de ser necesario las resoluciones que dicte sobre otorgamiento y revocación de las autorizaciones sanitarias, así como la notificaciones de las resoluciones administrativas que dispone esta Ley y en su caso de que subsistan las autorizaciones sanitarias en materia local.
 
@@ -2633,9 +2633,9 @@ Las condiciones y requisitos sanitarios que deban reunir los establecimientos a 
 
 #### CAPITULO IX · PROSTITUCIÓN
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 206.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Para los efectos de esta ley se entiende por prostitución la práctica de la actividad sexual ejercida a cambio de una remuneración en dinero o en especie.
 
@@ -2673,9 +2673,9 @@ Para los efectos de Ley, se entiende por reclusorio o centro de readaptación so
 
 Los reclusorios estarán sujetos al control sanitario del gobierno del Estado, de conformidad con las disposiciones que se señalan en esta ley y demás disposiciones generales aplicables.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 215.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los reclusorios o centros de readaptación social deberán contar, además de lo previsto por las disposiciones legales aplicables y las normas correspondientes, con baños de regadera y un consultorio médico, que cuente con el equipo necesario para la atención de aquellos casos de enfermedad de los internos y que no sea requerido el traslado de éstos a un hospital.
 
@@ -2695,9 +2695,9 @@ Para los efectos de esta Ley, se entiende por baño público, el establecimiento
 
 Para abrir al servicio público estos establecimientos, deberán sujetarse a las disposiciones reglamentarias y las normas correspondientes
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 219.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 La actividad de estos establecimientos estará sujeta a lo dispuesto por esta Ley, otras disposiciones legales aplicables y las normas en materia de salubridad local correspondientes que dicten los Servicios de Salud de Nayarit.
 
@@ -2811,39 +2811,39 @@ Los propietarios de los animales a que se refiere el artículo anterior, estará
 
 Las autoridades sanitarias, mantendrán campañas permanentes de orientación a la población, enfocadas a la vacunación y control de animales domésticos, susceptibles de contraer la rabia.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 #### CAPÍTULO XIX · ESTABLECIMIENTOS DEDICADOS A LA CIRUGÍA
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 PLÁSTICA, ESTÉTICA Y RECONSTRUCTIVA
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 236 BIS.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 La cirugía plástica, estética y reconstructiva, relacionada con cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo, o con efectos antienvejecimiento, deberá efectuarse en establecimientos o unidades médicas con licencia sanitaria vigente, atendidos por especialistas en cirugía plástica, estética y reconstructiva certificados de conformidad con la Ley General de Salud.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 236 TER.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 Las sociedades, asociaciones, colegios o federaciones de especialistas dedicados a la cirugía plástica, estética y reconstructiva, deberán poner a disposición de los Servicios de Salud de Nayarit, un listado que contenga los nombres y datos de los profesionistas que lleven a cabo procedimientos médico-quirúrgicos certificados, referidos en este capítulo, y será de conocimiento público sus certificados o títulos de especialización vigentes, así como el o los procedimientos médico-quirúrgicos que lleven a cabo.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 236 QUÁTER.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 El funcionamiento de los establecimientos señalados en este capítulo deberá apegarse a lo establecido en la Ley General de Salud y su reglamento, las Normas Oficiales Mexicanas que se encuentren vigentes y sean aplicables, relativas a las características mínimas de infraestructura y equipamiento de hospitales y consultorios de atención médica especializada, las normas técnicas correspondientes y lo que establezca esta ley y su reglamento. Corresponde a la autoridad sanitaria ejercer el control de los establecimientos a que se refiere este capítulo, conforme a las disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 236 QUINQUIES.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 La oferta de los servicios que se haga a través de medios informativos, ya sean impresos, electrónicos u otros, por profesionistas que ejerzan cirugía plástica, estética o reconstructiva; así como, los establecimientos o unidades médicas en que se practiquen dichas cirugías, deberán prever y contener con claridad en su publicidad la institución que les expidió el título, certificado, diploma y en su caso, el número de su cédula profesional, emitidas por las autoridades oficialmente reconocidas. Para el cumplimiento de esta disposición se observará lo establecido en la Ley General de Salud, esta Ley y las demás disposiciones en la materia.
 
-*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ### TÍTULO DÉCIMO TERCERO · AUTORIZACIONES Y CERTIFICADOS
+
+*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
 
 #### CAPÍTULO I · AUTORIZACIONES
 
@@ -2859,15 +2859,15 @@ Las autorizaciones sanitarias tendrán el carácter de licencias, permisos y avi
 
 Las autorizaciones sanitarias serán otorgadas por tiempo indeterminado, con las excepciones que establezca esta Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 239.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Las autoridades sanitarias del Estado, expedirán las autorizaciones respectivas cuando el solicitante hubiere satisfecho los requisitos que señalen las normas aplicables y cubierto, en su caso, los derechos que establezca la legislación fiscal aplicable.
 
-*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 239 BIS.
+
+*ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Las autorizaciones sanitarias expedidas por la Secretaría de Salud o los Servicios de Salud de Nayarit por tiempo determinado, podrán prorrogarse de conformidad con las disposiciones generales aplicables.
 
@@ -2879,9 +2879,9 @@ Sólo procederá la prórroga cuando sigan cumpliendo los requisitos que señale
 
 Los establecimientos que prestan servicios de Asistencia Social, no requerirán para su funcionamiento de autorización sanitaria, y serán sujetos del control y vigilancia sanitaria, así como de los requisitos que establezcan las disposiciones reglamentarias y las normas que se expidan.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 241.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los obligados a tener licencia sanitaria deberán exhibirla en lugar visible del establecimiento respectivo.
 
@@ -2983,9 +2983,9 @@ IV.- De muerte fetal, y
 
 V.- Los demás que determine la Ley General de Salud.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2015*
-
 ###### ARTÍCULO 253 BIS.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2015*
 
 El certificado de nacimiento se expedirá para cada nacido vivo una vez comprobado el hecho. Para tales efectos, se entenderá por nacido vivo, al producto de la concepción expulsado o extraído de forma completa del cuerpo de su madre, independientemente de la duración del embarazo, que después de dicha separación respire o dé cualquier otra señal de vida como frecuencia cardiaca, pulsaciones de cordón umbilical o movimientos efectivos de los músculos de contracción voluntaria, tanto si se ha cortado o no el cordón umbilical y esté o no desprendida la placenta.
 
@@ -2993,9 +2993,9 @@ El certificado de nacimiento se expedirá para cada nacido vivo una vez comproba
 
 El certificado de nacimiento será expedido por profesionales de la medicina, parteras tradicionales con reconocimiento comunitario o personas autorizadas para ello por la autoridad sanitaria competente.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2015*
-
 ###### ARTÍCULO 253 Ter.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2015*
 
 El certificado de nacimiento será requerido por las autoridades del Registro Civil a quienes pretendan declarar el nacimiento de una persona.
 
@@ -3003,9 +3003,9 @@ El certificado de nacimiento será requerido por las autoridades del Registro Ci
 
 El certificado médico prenupcial será requerido por las autoridades del registro civil a quienes pretendan contraer matrimonios con las excepciones que establezcan las disposiciones generales aplicables.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 255.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los certificados de defunción y de muerte fetal serán expedidos, una vez comprobado el fallecimiento y determinadas sus causas, por profesionales de la medicina o personas autorizadas por la Secretaría de Salud de Nayarit.
 
@@ -3015,15 +3015,15 @@ Los certificados a que se refiere este Título, se extenderán en los modelos ap
 
 Las autoridades judiciales o administrativas sólo admitirán como válidos los certificados que se ajusten a lo dispuesto en el párrafo anterior.
 
-*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ### TÍTULO DÉCIMO CUARTO · VIGILANCIA SANITARIA
+
+*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 257.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Corresponde a la Secretaría de Salud por conducto de los Servicios de Salud de Nayarit y a los Ayuntamientos, en el ámbito de sus respectivas competencias, la vigilancia del cumplimiento de esta ley y demás disposiciones reglamentarias que se dicten con base en ella.
 
@@ -3131,9 +3131,9 @@ Los procedimientos penales y, en su caso, la ejecución de las penas y medidas d
 
 El Ministerio Público o la autoridad judicial del conocimiento, en su caso, tan pronto identifiquen que una persona relacionada con un procedimiento es farmacodependiente, deberá informar de inmediato y, en su caso, dar intervención a la Secretaría, para los efectos del tratamiento que corresponda.
 
-*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ### TÍTULO DÉCIMO QUINTO · MEDIDAS DE SEGURIDAD SANITARIAS Y SANCIONES
+
+*REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
 
 #### CAPÍTULO I · MEDIDAS DE SEGURIDAD SANITARIA
 
@@ -3201,17 +3201,17 @@ III.- Si existiere peligro de invasión de dichos padecimientos en el Estado.
 
 El Gobierno del Estado podrá ordenar o proceder a la vacunación de animales que puedan constituirse en transmisores de enfermedades al hombre o que pongan en riesgo su salud, en coordinación, en su caso, con las dependencias encargadas de la sanidad animal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 277.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit y los Municipios, ejecutarán las medidas necesarias para la destrucción o control de insectos u otra fauna transmisora y nociva, cuando estos constituyan un peligro grave para la salud de las personas.
 
 En todo caso, se dará a las dependencias encargadas de la sanidad animal la intervención que corresponda.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 278.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Los Servicios de Salud de Nayarit y los Ayuntamientos en el ámbito de sus respectivas competencias podrán ordenar inmediata suspensión de trabajos o servicios o la prohibición de actos de uso, cuando de continuar aquellos, se ponga en peligro la salud de las personas.
 
@@ -3221,9 +3221,9 @@ La suspensión de trabajos o servicios será temporal, podrá ser total o parcia
 
 Durante la suspensión se podrá permitir el acceso de las personas que tengan encomendada la corrección de las irregularidades que la motivaron.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 280.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 El aseguramiento de objetos, productos o sustancias, tendrá lugar cuando se presuma que pueden ser nocivos para la salud de las personas o carezcan de los requisitos esenciales que establezcan en las disposiciones legales aplicables, los Servicios de Salud de Nayarit y los Municipios podrán retenerlos o dejarlos en depósito hasta en tanto se determine previo dictamen, su destino.
 
@@ -3271,29 +3271,29 @@ III.- Las condiciones socio-económicas del infractor, y
 
 IV.- La calidad de reincidente del infractor.
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 285.
+
+*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2018*
 
 La Autoridad Municipal Sancionará con multa hasta veinte veces la UMA, la violación de las disposiciones contenidas en los artículos 48, 49, 74, 91, 109, 110, 111, 114 bis primer párrafo,123, 160, 255, 256 y 257 de la presente Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 286.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Se sancionará con multa de diez hasta cien veces de la UMA, la violación a las disposiciones contenidas en los artículos 101, 113 y 119 de esta Ley.
 
 La violación de las disposiciones contenidas en los artículos 264 y 279 de esta Ley, se sancionará con multa de cincuenta hasta quinientas veces de la UMA.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 287.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Se sancionará con multa de doscientas a dos mil veces de la UMA, la violación de las disposiciones contenidas en los artículos 62, 87, 88 y 100 de esta Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 288.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa hasta por quinientas veces de la UMA, atendiendo a las reglas de calificación que se establecen en el artículo 285 de esta Ley.
 
@@ -3333,9 +3333,9 @@ II.- A la persona que en rebeldía se niegue a cumplir los requerimientos y disp
 
 SEGURIDAD Y SANCIONES
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 294.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Para los efectos de esta Ley, el ejercicio de las facultades discrecionales por parte de la Secretaría de Salud del Estado y por conducto de los Servicios de Salud, se ejecutarán a los siguientes criterios:
 
@@ -3377,9 +3377,9 @@ X.- Jerarquía; y
 
 XI.- Buena fe.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 296.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 La Secretaría de Salud del Estado por conducto de los Servicios de Salud y los Municipios con base en los resultados de la visita o del informe de verificación a que se refiere el artículo 265 de esta Ley podrán citar (sic) las medidas para corregir las irregularidades que se hubieran encontrado en los establecimientos a que se refiere la fracción XVIII, Apartado "A", del Artículo 4, así como los establecimientos y servicios que se enumeran en las diversas fracciones del Apartado "B" de dicho precepto, notificándolas por escrito y en forma personal al interesado y dándole un plazo de treinta días para su corrección.
 
@@ -3387,9 +3387,9 @@ La Secretaría de Salud del Estado por conducto de los Servicios de Salud y los 
 
 Las autoridades sanitarias competentes harán uso de las medidas legales necesarias, incluyendo el auxilio de la fuerza pública, para lograr la ejecución de las sanciones y medidas de seguridad que procedan.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
-
 ###### ARTÍCULO 298.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2000*
 
 Derivado de las irregularidades sanitarias que reporte el acta o informe de verificación, la autoridad sanitaria competente notificará personalmente al interesado dándole a conocer que cuenta con un plazo de cinco días hábiles contados a partir del día siguiente de su notificación, para que manifieste por escrito lo que a su derecho convenga y ofrezca las pruebas que estima procedentes en relación a los hechos asentados en el acta o informe de verificación según sea el caso.
 
@@ -3415,9 +3415,9 @@ Cuando el contenido de un acta de verificación se desprenda la posible comisió
 
 #### CAPÍTULO IV · RECURSO DE INCONFORMIDAD
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
-
 ###### ARTÍCULO 304.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
 
 Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá interponerse el recurso administrativo de inconformidad o el juicio ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 

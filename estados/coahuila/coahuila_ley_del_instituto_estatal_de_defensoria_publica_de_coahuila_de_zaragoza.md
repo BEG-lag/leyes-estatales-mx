@@ -1078,9 +1078,9 @@ Procedimiento de investigación
 
 El procedimiento de investigación de conductas que se imputen a los servidores públicos adscritos al Instituto y el procedimiento para la aplicación de sanciones administrativas se desarrollarán en términos de la Ley Orgánica del Poder Judicial del Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O.9 DE ABRIL DE 2019*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O.9 DE ABRIL DE 2019*
 
 Denuncia
 

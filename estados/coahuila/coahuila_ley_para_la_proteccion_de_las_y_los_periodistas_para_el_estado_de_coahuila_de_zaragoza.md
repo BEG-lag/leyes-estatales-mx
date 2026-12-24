@@ -114,9 +114,9 @@ De la Unidad Auxiliar
 
 La Unidad Auxiliar o receptora, es el órgano técnico y auxiliar de la Comisión, para la recepción de las solicitudes de Medidas de Protección, la cual de manera inmediata podrá emitir las medidas de protección y auxiliará al beneficiario a fin de que presente la correspondiente denuncia ante la autoridad competente, por el delito que corresponda.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 La Unidad Auxiliar se integrará por cinco personas expertas en materia de evaluación de riesgos y protección, una de ellas deberá serlo en la defensa de derechos humanos, otra del ejercicio del periodismo y libertad de expresión, así mismo un representante del Sistema Estatal de Seguridad Pública, otro de la Fiscalía General del Estado y uno más de Secretaria de Gobierno, todos ellos con atribuciones para la implementación de las Medidas Urgentes de Protección.
 

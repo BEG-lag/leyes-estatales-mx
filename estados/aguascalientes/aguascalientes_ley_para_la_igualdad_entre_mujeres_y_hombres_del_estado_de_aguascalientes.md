@@ -83,9 +83,9 @@ IX.- Igualdad Salarial: Remuneración igual por un trabajo de igual valor, sin d
 
 X.- Los demás establecidos en la Constitución Política de los Estados Unidos Mexicanos, los instrumentos internacionales ratificados por el Estado Mexicano, la legislación federal, y la Constitución Política del Estado de Aguascalientes; relativos a la materia.
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 4° A.
+
+*ADICIONADO, P.O. 8 DE MAYO DE 2023*
 
 La interpretación de esta Ley será conforme con los principios de universalidad, interdependencia, indivisibilidad, complementariedad, integralidad, progresividad y no regresividad, así como favoreciendo en todo tiempo la protección más amplia para las personas, debiendo siempre de optar por la regla de preferencia interpretativa más protectora y garantista, dejando de aplicar aquellas normas que menoscaben derechos y garantías.
 
@@ -241,9 +241,9 @@ II.- Efectuar investigaciones y diagnósticos en temas de derechos y de la aplic
 
 III.- Impulsar y guiar la transversalización de presupuestos públicos con perspectiva de género en la administración pública del Estado y sus municipios, respectivamente.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
 
 Los Entes Públicos, en el ámbito de sus competencias, velarán por la eliminación de los estereotipos que fomentan la discriminación y las violencias contra las mujeres.
 
@@ -267,13 +267,13 @@ IV.- Crear las Unidades de Género conforme a lo dispuesto en la presente Ley, p
 
 V.- Observar la integración del principio de igualdad de trato y de oportunidades en el conjunto de las políticas económicas, laborales y sociales, con el fin de evitar la segregación laboral. Así como, eliminar las diferencias remuneratorias por medio del impulso de políticas y prácticas equitativas de salarios entre ambos sexos por un trabajo de igual valor, de acuerdo con lo establecido en el artículo 23 de la presente Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE MAYO DE 2022*
-
 #### CAPÍTULO II · ÁMBITO EDUCATIVO, CIENCIA Y TECNOLOGÍA
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE MAYO DE 2022*
 
 ###### Artículo 14.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 El Estado, conforme a la Ley de Educación del Estado de Aguascalientes, garantizará un igual derecho a la educación de mujeres y hombres a través de la integración activa, en los objetivos y en las actuaciones educativas, de la Igualdad de Trato y Oportunidades entre mujeres y hombres, evitando que se produzcan desigualdades.
 
@@ -347,15 +347,15 @@ El Estado, conforme a la Ley de Cultura Física y Deporte del Estado de Aguascal
 
 #### CAPÍTULO VI · ÁMBITO RURAL
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2026*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2026*
 
 El Estado, conforme a la Ley para el Desarrollo Pecuario del Estado de Aguascalientes y la Ley para el Desarrollo Agrícola del Estado de Aguascalientes, promoverá actividades rurales, que favorezcan la efectiva igualdad de oportunidades entre mujeres y hombres, así como el uso, goce y disfrute de la tierra, su participación en el desarrollo rural y en sus beneficios.
 
-*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
-
 ###### Artículo 21 Bis.
+
+*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
 
 Los Entes Públicos, deberán promover la igualdad de participación de mujeres y hombres en programas, consejos, comités o asociaciones sociales para la práctica de actividades que favorezcan el desarrollo rural, agrícola, pecuario rural y/o comunitario.
 
@@ -445,9 +445,9 @@ VII.- Las demás que la Ley y otros ordenamientos aplicables confieren.
 
 #### CAPÍTULO VIII · ÁMBITO POLÍTICO
 
-*REFORMADO, P.O. 21 DE MARZO DE 2022*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2022*
 
 El Estado, conforme al Código Electoral para el Estado de Aguascalientes, propondrá los mecanismos de participación equitativa entre mujeres y hombres en la toma de decisiones en todos los ámbitos de la vida pública, buscando en todo momento fortalecer las estructuras en las diferentes áreas de gobierno estatal y municipal de manera igualitaria; fomentando la prevención, atención y erradicación de violencia política contra las mujeres.
 
@@ -513,19 +513,19 @@ V.- Generar los mecanismos necesarios para garantizar que la política en materi
 
 VI.- Promover campañas de concientización para mujeres y hombres sobre su participación equitativa en la vida familiar y en la atención de las personas dependientes de ellos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE MAYO DE 2023*
-
 #### CAPÍTULO X · LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA PARITARIA DE LAS MUJERES Y LOS HOMBRES
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE MAYO DE 2023*
 
 ###### Artículo 31 A.
 
-La política estatal propondrá los mecanismos de operación adecuados para la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas.
-
 *ADICIONADO, P.O. 8 DE MAYO DE 2023*
 
+La política estatal propondrá los mecanismos de operación adecuados para la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas.
+
 ###### Artículo 31 B.
+
+*ADICIONADO, P.O. 8 DE MAYO DE 2023*
 
 Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes, en el ámbito de su competencia, desarrollaran las siguientes acciones:
 
@@ -557,13 +557,13 @@ En términos del Artículo anterior, los Entes Públicos, en el ámbito de su co
 
 #### CAPÍTULO II · EL PODER EJECUTIVO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 3 DE JUNIO DE 2024*
-
 ##### Sección Primera · La persona titular del Poder Ejecutivo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE JUNIO DE 2024*
 
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
 
 La persona titular del poder ejecutivo tendrá las siguientes facultades:
 
@@ -609,9 +609,9 @@ XI.- Los demás que esta Ley y otros ordenamientos aplicables le confieren.
 
 ##### Sección Segunda · El Instituto Aguascalentense de las Mujeres
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2024*
 
 El IAM tendrá las siguientes facultades:
 
@@ -725,19 +725,19 @@ IV.- Impulsar acciones concretas para la participación igualitaria de mujeres y
 
 V.- Las demás que la Ley y otros ordenamientos aplicables le confieren.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 9 DE DICIEMBRE DE 2022*
-
 #### CAPÍTULO VII · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA PARITARIA DE LAS MUJERES Y HOMBRES
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 9 DE DICIEMBRE DE 2022*
 
 ###### Artículo 41 Bis.
 
-La Política Estatal propondrá los mecanismos de operación adecuados para la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas
-
 *ADICIONADO, P.O. 9 DE DICIEMBRE DE 2022*
 
+La Política Estatal propondrá los mecanismos de operación adecuados para la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas
+
 ###### Artículo 41 Ter.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2022*
 
 Para efecto de lo previsto en el artículo anterior, las autoridades correspondientes desarrollaran, en el ámbito de sus competencias, las siguientes acciones:
 
@@ -855,9 +855,9 @@ XV.- Las demás que se requieran para el cumplimiento de los objetivos del Siste
 
 #### CAPÍTULO II · EL PROGRAMA PARA LA IGUALDAD
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2024*
 
 El programa para la Igualdad será elaborado por el IAM, considerando las necesidades del Estado, así como las particularidades de la desigualdad en cada Municipio.
 
@@ -901,15 +901,15 @@ IX.- Lo demás establecido en el Título Segundo de la presente Ley y demás ord
 
 X.- Diseño, implementación, ejecución y evaluación de políticas públicas y medidas para fortalecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres, para eliminar la brecha de género, en especial la salarial en los sectores público, privado y social.
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 45 Bis.
+
+*ADICIONADO, P.O. 3 DE JUNIO DE 2024*
 
 El informe anual del Poder Ejecutivo deberán contener el estado que guarda la ejecución del Programa para la Igualdad, así como las demás acciones relativas al cumplimiento de lo establecido en la presente Ley.
 
-*ADICIONADA, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### Artículo 45 Ter.
+
+*ADICIONADA, P.O. 26 DE OCTUBRE DE 2026*
 
 Para los efectos de lo previsto en el artículo 45, las autoridades administrativas y jurisdiccionales laborales correspondientes en coordinación con el Instituto Aguascalentense de las Mujeres garantizarán el principio de igualdad sustantiva entre mujeres y hombres en el ámbito del empleo, así como el derecho fundamental a la no discriminación de aquellas en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual previa la celebración de los Convenios con las autoridades Federales, desarrollarán las siguientes acciones:
 

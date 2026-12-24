@@ -16,15 +16,15 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O.06 DE NOVIEMBRE DE 2026) (REFORMADO, P.O. 26 DE JUNIO DE 2012*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O.06 DE NOVIEMBRE DE 2026) (REFORMADO, P.O. 26 DE JUNIO DE 2012*
 
 La presente ley es de orden público e interés social y tiene por objeto establecer las políticas, bases y lineamientos generales para promover dentro del territorio del Estado de Coahuila de Zaragoza el acceso a las personas, principalmente a aquellas que se encuentren en situación de vulnerabilidad, a una vivienda adecuada; así como establecer y regular la política estatal de vivienda, y los programas sectoriales que de ésta se deriven.
 
-*REFORMADO, P.O.06 DE NOVIEMBRE DE 2026) (REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O.06 DE NOVIEMBRE DE 2026) (REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2021*
 
 Se considerará vivienda adecuada la que cuente con los siguientes elementos:
 
@@ -42,9 +42,9 @@ VI. Seguridad en la tenencia: Es la condición que garantiza que los ocupantes d
 
 VII. Ubicación: Es la condición que establece que la vivienda debe encontrarse en un lugar cercano a oportunidades de empleo, servicios de salud, escuelas, centros de cuidado infantil y otras instalaciones sociales, además de estar fuera de zonas de riesgo.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2018) (REFORMADO, P.O. 17 DE MARZO DE 2017*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2018) (REFORMADO, P.O. 17 DE MARZO DE 2017*
 
 En lo no previsto por esta ley y demás disposiciones que de ella se deriven, serán de aplicación supletoria la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Coahuila de Zaragoza; la Ley de Planeación para el Desarrollo del Estado de Coahuila de Zaragoza; la Ley de Población y Desarrollo Municipal para el Estado de Coahuila de Zaragoza; la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza, las disposiciones del derecho común y demás disposiciones que resulten aplicables y no se contrapongan al presente ordenamiento.
 
@@ -52,9 +52,9 @@ En lo no previsto por esta ley y demás disposiciones que de ella se deriven, se
 
 La vivienda es un sector prioritario para el desarrollo económico y la integración social del Estado. El Gobierno del Estado y los municipios, impulsarán y organizarán las actividades inherentes en la materia con la participación de los sectores social y privado, de conformidad con las disposiciones de esta ley.
 
-*REFORMADO, P.O.06 DE NOVIEMBRE DE 2026) (REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O.06 DE NOVIEMBRE DE 2026) (REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
 
 La aplicación de las disposiciones previstas en esta ley deberá observar y cumplir con los principios de igualdad social, para que todas las personas, principalmente aquellas que se encuentren en estado de marginación o vulnerabilidad tengan acceso a una vivienda adecuada, sin importar razones de género, edad, capacidades, estado civil, ideología, raza, idioma, religión, origen y cualquier otra condición de naturaleza similar.
 
@@ -768,9 +768,9 @@ Cuando se trate de suelo de origen ejidal o comunal, la promoción de su incorpo
 
 #### CAPÍTULO DÉCIMO SEGUNDO · DE LA COMISIÓN ESTATAL DE VIVIENDA
 
-*REFORMADO PRIMER PÁRRAFO P.O. 26 DE NOVIEMBRE DE 2021) (REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO PRIMER PÁRRAFO P.O. 26 DE NOVIEMBRE DE 2021) (REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Se crea la Comisión Estatal de Vivienda como un organismo público descentralizado de la administración pública estatal, de servicio social, con personalidad jurídica y patrimonio propios, sectorizado a la Secretaría de Vivienda y Ordenamiento Territorial y tendrá por objeto proponer, promover y aplicar las políticas y lineamientos generales que en materia de vivienda se implementen en el Estado.
 
@@ -790,9 +790,9 @@ IV. Promover y suscribir convenios, acuerdos, bases de coordinación y demás in
 
 V. Las demás que la presente ley y otras disposiciones aplicables le otorguen.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 El patrimonio de la Comisión se integrará con los siguientes bienes:
 
@@ -808,9 +808,9 @@ V. Los rendimientos, frutos, productos y aprovechamientos que obtenga de sus ope
 
 VI. Los demás que adquiera por cualquier título.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 Para su funcionamiento, la Comisión contará con una Junta de Gobierno que será su máxima autoridad, y se integrará de la siguiente manera:
 
@@ -864,15 +864,15 @@ La calidad de las personas suplentes designadas se acreditará mediante el ofici
 
 Quienes integren la Junta de Gobierno, tanto propietarios como suplentes, antes de tomar posesión de su cargo deberán rendir protesta en los mismos términos de lo dispuesto en el artículo 17 de la Ley Orgánica de la Administración Pública del Estado de Coahuila de Zaragoza. Todos los cargos de la Junta de Gobierno de la Comisión como entidad paraestatal a que se refiere el presente artículo serán honoríficos, por lo que sus titulares no recibirán emolumento alguno por su desempeño.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 La Comisión contará con una Dirección General y dispondrá de las unidades administrativas y recursos humanos, financieros y materiales que sean autorizados por la Junta de Gobierno y que se contengan en su Reglamento Interior, de conformidad con el presupuesto que para tal efecto se designe.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### ARTÍCULO 66 BIS.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 Son atribuciones indelegables de la Junta de Gobierno de la Comisión, las siguientes:
 
@@ -918,9 +918,9 @@ XVIII. Vigilar la aplicación correcta de los recursos ordinarios y extraordinar
 
 XIX. Las demás que le otorguen otras disposiciones aplicables.
 
-*REFORMADA PRIMER PÁRRAFO P.O. 26 DE NOVIEMBRE DE 2021) (ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 66 TER.
+
+*REFORMADA PRIMER PÁRRAFO P.O. 26 DE NOVIEMBRE DE 2021) (ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 La Junta de Gobierno deberá celebrar sesiones ordinarias trimestralmente.
 
@@ -930,9 +930,9 @@ Los integrantes de la Junta de Gobierno participarán en las sesiones a que se r
 
 En las sesiones de la Junta de Gobierno podrá asistir el Ejecutivo del Estado, a quien le corresponderá, en su caso, presidir la sesión con todas las atribuciones de quien sea titular de la Presidencia, quien participará como vocal.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 66 QUÁTER.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 Quien sea titular de la Dirección General tendrá las siguientes atribuciones y obligaciones:
 
@@ -976,9 +976,9 @@ XV. Certificar los documentos, archivos, trámites y/o expedientes, que se encue
 
 XVI. Las demás que señalen las disposiciones que le sean aplicables.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 66 QUINQUIES.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 Quien sea titular de la Dirección General de la Comisión, en lo que concierne a su representación legal, independientemente de las atribuciones que se le otorguen en otras disposiciones, tendrá las siguientes:
 
@@ -992,15 +992,15 @@ III. Las demás que le sean encomendadas por la Junta de Gobierno y las que se s
 
 Quien sea titular de la Dirección General, ejercerá las atribuciones a que se refiere este artículo, bajo su más estricta responsabilidad, informando siempre de ello a la Junta de Gobierno.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 66 SEXTIES.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 Las relaciones de trabajo entre el personal y la Comisión se regirán por las disposiciones de su reglamento interior del trabajo y en todo lo no previsto por éste, por la Ley Federal del Trabajo.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 66 SEPTIES.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 Las demás disposiciones aplicables al funcionamiento de la Comisión y de las Unidades Administrativas que la integran, serán establecidas en el Reglamento Interior que al efecto se expida.
 
@@ -1024,9 +1024,9 @@ IV. Las pruebas que en su caso ofrezca el denunciante.
 
 La denuncia se tramitará y resolverá de conformidad con lo establecido en el Reglamento de esta Ley.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2018*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2018*
 
 Los servidores públicos del Estado y municipios que realicen acciones con motivo de la materia que regula esta ley y que a través de ellas, utilicen indebidamente su posición, para beneficiarse o favorecer a terceros, serán sancionados conforme a lo dispuesto por la Ley General de Responsabilidades Administrativas, sin perjuicio de las acciones civiles o penales que, en su caso, procedan.
 

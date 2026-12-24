@@ -19,11 +19,11 @@ congress_last_reform: '2026-04-16'
 
 #### Capítulo Único
 
+###### ARTÍCULO 1º.
+
 *REFORMADO, P.O. 11 DE JUNIO DE 2013*
 
 *REFORMADO, P.O. 15 DE MARZO DE 2017*
-
-###### ARTÍCULO 1º.
 
 Esta Ley es de orden público, interés social y de observancia general en el territorio del Estado de San Luis Potosí; y tiene por objeto:
 
@@ -35,6 +35,8 @@ III. Integrar el Sistema Estatal de Seguridad Pública, que contribuirá con el 
 
 IV. Establecer las bases mínimas a que estarán sujetas las instituciones de seguridad pública estatal y municipal.
 
+###### ARTÍCULO 2°.
+
 *REFORMADO, P.O. 15 DE MARZO DE 2017*
 
 *REFORMADO, P.O. 24 DE MAYO DE 2018*
@@ -43,23 +45,21 @@ IV. Establecer las bases mínimas a que estarán sujetas las instituciones de se
 
 *REFORMADO, P.O. 13 DE MAYO DE 2022*
 
-###### ARTÍCULO 2°.
-
 La seguridad pública es una función a cargo del Estado y los municipios, que tiene como fines salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas; así como contribuir a generación y preservación del orden público, la paz social, la prevención, investigación y persecución de los delitos, la sanción de las infracciones administrativas, además de la reinserción social de las personas privadas de la libertad y el apoyo a los órganos jurisdiccionales y aquellos encargados de la supervisión de libertades en términos de esta Ley, de la Ley Nacional de Ejecución Penal, y del Código Nacional de Procedimientos Penales.
 
 El Gobierno Estatal y los municipios en coordinación con la Federación, desarrollarán políticas en materia de prevención social del delito con carácter integral, sobre las causas que generan la comisión de éstos y conductas antisociales, así como programas y acciones para fomentar en la sociedad valores culturales y cívicos, que induzcan el respeto a la legalidad y a la protección de las víctimas.
 
 Además de los fines que estipula el párrafo primero de este artículo, la seguridad pública tiene como propósito hacer efectiva la seguridad ciudadana prevista en las leyes respectivas.
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
-
 ###### ARTÍCULO 2º BIS.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 Las instituciones de seguridad pública serán de carácter civil, disciplinado y profesional; se regirán por los principios de legalidad, objetividad, eficiencia, honradez y respeto a los derechos humanos previstos en la Constitución Federal. Deberán fomentar la participación ciudadana y rendir cuentas en términos de ley y demás normas aplicables.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 2° TER.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2022*
 
 La seguridad ciudadana es un proceso articulado, coordinado e impulsado por el Gobierno del Estado, en coordinación con el Gobierno Federal, en colaboración con los ayuntamientos y en proximidad permanente con la ciudadanía, con el fin de resguardar la libertad, los derechos humanos, la legalidad, el orden público y las garantías de las personas, por medio del fortalecimiento del Estado de Derecho, la prevención de los delitos, la promoción y el respeto de los derechos humanos y la erradicación de la violencia.
 
@@ -85,33 +85,33 @@ IX. Preservar la convivencia y el fomento de la cohesión social, y
 
 X. Apoyar en las tareas que se les encomienden que tengan fundamento legal y que formen parte del fortalecimiento del Estado de Derecho.
 
+###### ARTÍCULO 2° QUATER.
+
 *ADICIONADO, P.O. 13 DE MAYO DE 2022*
 
 *REFORMADO, P.O. 08 DE SEPTIEMBRE DE 2023*
-
-###### ARTÍCULO 2° QUATER.
 
 Las acciones emprendidas en materia de Seguridad Ciudadana, tendrán como eje central a la persona y sus derechos humanos, observando y respetando el ejercicio de los derechos de ciudadanía con perspectiva de género, las libertades y los derechos fundamentales, así como el fomento de una cultura de paz.
 
 La actuación de los elementos que conformen la Secretaría de Seguridad y Protección Ciudadana se ejecutará en cumplimiento de la Ley que Establece los Principios para el Uso de la Fuerza Pública del Estado y se llevarán a cabo observando la legislación aplicable en materias de derechos humanos, principio pro persona, y cultura de la legalidad.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 2° QUINQUE.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2022*
 
 Para el cumplimiento de los objetivos de prevención, el gobierno estatal y los municipios en coordinación con la Federación, desarrollarán políticas en materia de prevención social del delito con carácter integral, que impacten sobre las causas que generan la comisión de éstos y conductas antisociales, así como programas y acciones para fomentar en la sociedad valores culturales y cívicos, que induzcan el respeto a la legalidad y a la protección de las víctimas.
 
 Las acciones de seguridad ciudadana se realizarán en términos de esta Ley, de la Ley Nacional de Ejecución Penal, y del Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2018*
-
 ###### ARTICULO 3°.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2018*
 
 La función de seguridad pública se realizará en los diversos ámbitos de competencia por conducto de las instituciones policiales, de la fiscalía General del Estado, de las instancias encargadas de aplicar las infracciones administrativas, de la supervisión de medidas cautelares, de suspensión condicional del procedimiento, de los responsables de la prisión preventiva y ejecución de penas, de las autoridades competentes en materia de justicia para adolescentes, así como por las demás autoridades que, en razón de sus atribuciones, deban contribuir directa o indirectamente al objeto de esta Ley.
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
-
 ###### ARTÍCULO 3º BIS.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 Cuando no exista disposición expresa en la materia en esta Ley, se aplicará supletoriamente, la Ley General; y los lineamientos generales y específicos que dicten los consejos Nacional y Estatal de Seguridad Pública. Sólo cuando no se encuentre regulada la materia o la acción en la Ley o en los lineamientos generales, las resoluciones o los acuerdos de que se trate se ejecutarán mediante convenios generales y específicos entre las partes integrantes del Sistema Estatal, siempre que no se opongan a los fines de esta Ley.
 
@@ -313,9 +313,9 @@ IX. Representar al Estado ante el Consejo Nacional, y
 
 X. Las demás que le confieren esta Ley y los ordenamientos legales aplicables.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 El Secretario de Seguridad y Protección Ciudadana será designado por el Gobernador del Estado y debe cumplir los siguientes requisitos:
 
@@ -423,9 +423,9 @@ XVII. Fomentar entre el personal a su cargo el ejercicio de sus funciones con es
 
 XVIII. Las demás que le señalen las disposiciones jurídicas y reglamentos aplicables.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 14 BIS.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
 
 El titular de la Secretaría, además de las atribuciones señaladas en el artículo anterior, en materia de movilidad y seguridad vial, tiene las siguientes atribuciones:
 
@@ -441,6 +441,8 @@ V. Colaborar, en el marco de sus competencias, con las autoridades competentes d
 
 VI. Las demás previstas para el cumplimiento de la presente Ley y la Ley General de Movilidad y Seguridad Vial.
 
+###### ARTÍCULO 15.
+
 *REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
@@ -448,11 +450,11 @@ VI. Las demás previstas para el cumplimiento de la presente Ley y la Ley Genera
 *REFORMADO, P.O. 20 DE AGOSTO DE 2018*
 
 *REFORMADO, P.O. 13 DE MAYO DE 2022*
-
-###### ARTÍCULO 15.
 
 Las atribuciones del Fiscal General del Estado; el Director; el Director General de Prevención y Reinserción Social; el Coordinador Especializado en Justicia Penal para Adolescentes; y el Director General de Métodos de Investigación, estarán previstas en su propia ley o reglamentos.
 
+###### ARTÍCULO 16.
+
 *REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
@@ -460,8 +462,6 @@ Las atribuciones del Fiscal General del Estado; el Director; el Director General
 *REFORMADO, P.O. 20 DE AGOSTO DE 2018*
 
 *REFORMADO, P.O. 13 DE MAYO DE 2022*
-
-###### ARTÍCULO 16.
 
 El Secretario; el Fiscal General del Estado; el Director; el Director General de Prevención y Reinserción Social; el Coordinador Especializado en Justicia Penal para Adolescentes; y el Director General de Métodos de Investigación, serán los encargados, en vía de coordinación, de ejecutar las disposiciones que el Poder Ejecutivo del Estado dicte en cumplimiento de este Ordenamiento
 
@@ -531,15 +531,15 @@ IX. Ejercer las demás facultades que le confieren esta Ley y los ordenamientos 
 
 El secretario del ayuntamiento, y los titulares de las instituciones de seguridad pública municipal, tendrán las atribuciones que señalen los ordenamientos legales aplicables; y serán los encargados de ejecutar las disposiciones que en uso de sus facultades dicten los ayuntamientos, a través de su presidente municipal, en acatamiento a esta Ley.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2024*
 
 Los presidentes municipales deberán proporcionar al Ejecutivo, por conducto de la Dirección, la información y documentación de su personal, vehículos, armamento y equipos policíacos con que cuenten, así como los requeridos para registrar e incluir su armamento en la licencia oficial colectiva para la portación de armas de fuego.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 En los términos que establece esta Ley y el reglamento respectivo, la policía preventiva estará al mando del presidente municipal, así como del titular de dicha corporación, quien tendrá las atribuciones señaladas en los reglamentos correspondientes.
 
@@ -551,9 +551,9 @@ Lo anterior podrá realizarse de manera coordinada con los cuerpos policiacos re
 
 #### Capítulo I · De su Clasificación
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 Los cuerpos de seguridad pública son los siguientes:
 
@@ -621,9 +621,9 @@ Los cuerpos de seguridad serán objeto de evaluación constante para conocer con
 
 #### Capítulo II · De sus Atribuciones
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 Son atribuciones operativas de la Guardia Civil:
 
@@ -767,6 +767,8 @@ Estas deberán llevar en el reverso la firma del titular de los respectivos cuer
 
 Los servidores públicos a que se refiere este artículo incurrirán en responsabilidad, cuando expidan credenciales a personas que no pertenezcan a las instituciones de seguridad pública.
 
+###### ARTÍCULO 35.
+
 *REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
 
 *REFORMADO, P.O. 10 DE DICIEMBRE DE 2016*
@@ -778,8 +780,6 @@ Los servidores públicos a que se refiere este artículo incurrirán en responsa
 *REFORMADO, P.O. 13 DE ENERO DE 2020*
 
 *REFORMADO, P.O. 13 DE MAYO DE 2022*
-
-###### ARTÍCULO 35.
 
 Las autoridades de seguridad pública del Estado dictarán las medidas conducentes, para brindar la protección necesaria a los siguientes servidores públicos estatales: Gobernador del Estado; Fiscal General; Secretario General de Gobierno; Secretario de Seguridad y Protección Ciudadana; titular de la Guardia Civil Estatal; Director General de Prevención y Reinserción Social y el Director General de Métodos de Investigación.
 
@@ -797,13 +797,13 @@ Los cuerpos de seguridad pública estarán sujetos a la licencia oficial colecti
 
 Tratándose de la licencia oficial colectiva concedida a la Dirección General de la Policía Investigadora del Estado, ésta permanece bajo la titularidad del Procurador General de Justicia del Estado.
 
-*DEROGADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
-
 ### TITULO QUINTO · DEL USO DE LA FUERZA PÚBLICA
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
+*DEROGADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 #### Capítulo Único
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 ###### ARTICULO 38.
 
@@ -829,9 +829,9 @@ La coordinación de las instituciones de seguridad pública tiene como objeto fu
 
 En el ámbito de sus atribuciones, las instituciones de seguridad pública del Estado y de los municipios deberán priorizar la prevención, investigación y persecución del delito de extorsión, en términos de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO P.O. DEL 13 DE ENERO DE 2026*
-
 ###### ARTICULO 41 BIS.
+
+*ADICIONADO P.O. DEL 13 DE ENERO DE 2026*
 
 Centro Estatal de Atención a Denuncias por el Delito de Extorsión.
 
@@ -863,9 +863,9 @@ V. Promover el uso de medios tecnológicos para la recepción y seguimiento de d
 
 VI. Las demás que establezcan otras disposiciones legales aplicables.
 
-*ADICIONADO P.O. DEL 13 DE ENERO DE 2026*
-
 ###### ARTICULO 41 TER.
+
+*ADICIONADO P.O. DEL 13 DE ENERO DE 2026*
 
 Estrategia Estatal para prevenir y combatir el delito de extorsión.
 
@@ -1181,9 +1181,9 @@ XXIII. Realizar las demás acciones que sean necesarias para incrementar la efic
 
 XXIV. Concientizar a la población sobre el uso responsable de los servicios de emergencia, y las leyes aplicables a su mal uso.
 
-*REFORMADO, P.O. 15 DE MARZO DE 2017*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 15 DE MARZO DE 2017*
 
 La coordinación de los cuerpos de seguridad pública en caso de siniestro y accidentes, se establecerá de acuerdo a lo que previene la Ley del Sistema de Protección Civil del Estado de San Luis Potosí.
 
@@ -1215,9 +1215,9 @@ El personal de confianza de las unidades administrativas, incluso sus titulares,
 
 Todos los servidores públicos de las instituciones de seguridad pública se considerarán trabajadores de confianza, los efectos de su nombramiento se podrán dar por terminados en cualquier momento, de conformidad con las disposiciones aplicables, y en caso de que no acrediten las evaluaciones de control de confianza.
 
-*REFORMADO, P.O. 01 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 01 DE ABRIL DE 2022*
 
 Los integrantes de las instituciones de seguridad pública podrán ser separados de su cargo si no cumplen con los requisitos de las leyes vigentes, que en el momento de la separación señalen para permanecer en dichas Instituciones, sin que en ningún caso proceda su reinstalación al servicio.
 
@@ -1225,9 +1225,9 @@ Los integrantes de las instituciones de seguridad pública podrán ser separados
 
 En caso de que la autoridad jurisdiccional resolviere que la separación, remoción, baja, cese o cualquier forma de terminación del servicio fue injustificada, las instituciones de seguridad pública deberán pagar a los cuerpos de seguridad pública, una indemnización de tres meses de salario y veinte días por cada año de servicio, y demás prestaciones a que tenga derecho, entendidas éstas como el sueldo base, así como los beneficios, recompensas, estipendios, asignaciones, gratificaciones, premios, retribuciones, subvenciones, haberes, dietas, compensaciones, o cualquier otro concepto que percibía el servidor público por la prestación de su servicio, hasta por un periodo máximo de seis meses.
 
-*REFORMADO, P.O. 03 DE MARZO DE 2020*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 03 DE MARZO DE 2020*
 
 Las autoridades y los elementos de seguridad pública, estatales y municipales, por sí o de manera coordinada, podrán establecer fondos de apoyo para en casos emergentes o de muerte de los elementos, auxiliar económicamente a los propios elementos o a sus familias, cuyos porcentajes de aportación y su administración serán establecidos en el Reglamento correspondiente.
 
@@ -1339,9 +1339,9 @@ XLVIII. Entregar inmediatamente al causar baja del servicio, el arma de fuego, c
 
 XLIX. Las demás que señalen las leyes y reglamentos respectivos.
 
-*ADICIONADO, P.O. 27 DE SEPTIEMBRE DE 2014*
-
 ###### ARTICULO 56 BIS.
+
+*ADICIONADO, P.O. 27 DE SEPTIEMBRE DE 2014*
 
 En el caso de los elementos de seguridad pública que sean habilitados como Policía Investigadora, o como Policía Procesal, además de las obligaciones contenidas en el artículo 56 de esta ley, tendrán en su caso, las siguientes:
 
@@ -1395,9 +1395,9 @@ XVIII. Incorporar a las bases de datos criminalísticos, la información que pue
 
 XIX. Las demás que se deriven del Código Nacional de Procedimientos Penales, y de la Ley Nacional de Ejecución Penal, o cualquier otra disposición relacionada.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2017*
-
 ###### ARTÍCULO 56 TER.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2017*
 
 Además de las obligaciones establecidas en los artículos 56 y 56 Bis, de este Ordenamiento, los elementos de seguridad pública que intervengan en la detención de alguna persona adolescente, deberán:
 
@@ -1703,9 +1703,9 @@ Las instituciones de seguridad pública se sujetarán al Programa Rector de Prof
 
 Los planes de estudio para la profesionalización se integrarán por el conjunto de contenidos teóricos y prácticos estructurados en unidades didácticas de enseñanza y aprendizaje, que estarán comprendidos en el programa rector en los que se incluyan, entre otros, talleres de resolución de casos.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 La Secretaría de Seguridad y Protección Ciudadana, contará con la Academia, que tendrá por objeto la preparación de los aspirantes a integrar los cuerpos de seguridad, así como la actualización y profesionalización del personal de las instituciones de seguridad, y la capacitación de docentes e investigadores en materia de seguridad.
 
@@ -1719,9 +1719,9 @@ Los ayuntamientos y la policía urbana, bancaria e industrial podrán contar con
 
 Los aspirantes que ingresen a las instituciones de seguridad pública, deberán contar con el certificado y registro correspondientes, de conformidad con lo establecido por la ley de la materia.
 
-*REFORMADO, P.O. 08 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO, P.O. 08 DE NOVIEMBRE DE 2019*
 
 El Gobierno del Estado debe contar con su Centro de Evaluación y Control de Confianza, el cual estará certificado de conformidad a la Ley General del Sistema de Seguridad Pública, y la presente Ley; en dicho centro se aplican las evaluaciones integrales de psicología, entorno social y económico, médico, toxicológico, y de polígrafo o diferenciado, al personal de seguridad pública. Su titular dependerá del Ejecutivo y será nombrado o removido por el Ejecutivo del Estado.
 
@@ -1841,19 +1841,19 @@ El servicio de llamadas de emergencia 911; y el servicio de denuncia anónima 08
 
 El sistema de información sobre seguridad pública se integrará entre otros, con los siguientes registros: de personal de seguridad pública; de armamento y equipo; de informe policial homologado; estadísticas sobre seguridad; administrativo de detenciones; y de las empresas de seguridad privada.
 
+###### ARTÍCULO 93 BIS.
+
 *ADICIONADO, P.O. 24 DE MAYO DE 2018*
 
 *REFORMADA, P.O. 08 DE JUNIO DE 2022*
-
-###### ARTÍCULO 93 BIS.
 
 Se clasifica como reservada la información contenida en todas y cada una de las bases de datos del sistema, y la información contenida en ellos, en materia de detenciones, información criminal, personal de seguridad pública, personal y equipo de los servicios de seguridad privada, armamento y equipo, vehículos, huellas dactilares, teléfonos celulares, medidas cautelares, soluciones alternas y formas de terminación anticipada, sentenciados, y las demás necesarias para la operación del Sistema.
 
 #### Capítulo II · Del Informe Policial Homologado
 
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
-
 ###### ARTICULO 94.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
 
 Los elementos de seguridad pública que realicen detenciones, deberán dar aviso administrativo de inmediato al Centro Nacional de Información, de la detención, a través de la captura del Informe Policial Homologado, de conformidad con lo dispuesto por la Ley General del Sistema de Seguridad Pública; informe que debe contener de acuerdo con dicho ordenamiento los siguientes datos:
 
@@ -1979,9 +1979,9 @@ La infracción a esta disposición se sancionará en términos de la normativida
 
 #### Capítulo IV · Del Registro de Armamento y Equipo
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2024*
 
 Además de cumplir con las disposiciones contenidas en otras leyes, las autoridades competentes deberán manifestar y mantener permanentemente actualizado el Registro de Armamento y Equipo, el cual incluirá:
 
@@ -1995,9 +1995,9 @@ En el caso de que los integrantes de las instituciones de seguridad pública ase
 
 #### Capítulo V · Del Sistema Único de Información Criminal
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2018*
 
 El Sistema Único de Información Criminal se integrará, entre otros, con los datos de: vehículos robados y recuperados; mandamientos judiciales; registro de procesados, sentenciados y liberados.
 
@@ -2011,9 +2011,9 @@ Las instituciones de seguridad pública deberán consultar en sus actividades, s
 
 Las instituciones de seguridad pública actualizarán permanentemente la información relativa a, investigaciones, procedimientos penales, órdenes de aprehensión, procesos penales, sentencias o ejecución de penas.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 107.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
 La Fiscalía General del Estado podrá reservarse la información que ponga en riesgo alguna investigación, conforme a las disposiciones aplicables, pero la proporcionará al Sistema Único de Información Criminal, inmediatamente después que deje de existir tal condición.
 
@@ -2029,13 +2029,13 @@ La base de datos deberá contar, por lo menos, con reporte de la ficha de identi
 
 El Estado y los ayuntamientos establecerán los instrumentos para constituir un sistema de información en materia de seguridad pública y criminalística. Se integrará, para este efecto, una base común de datos aportados por las áreas encargadas e invocadas en materia de seguridad pública, entre otras fuentes, y en virtud de la coordinación, se comunicará la información necesaria a las áreas competentes, así como al Sistema Nacional de Seguridad Pública, para facilitar las labores de planeación que correspondan.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 24 DE MAYO DE 2018*
-
 #### Capítulo VI · “Del Registro de Medidas Cautelares, Soluciones Alternas, y Formas de Terminación Anticipada”
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2018*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 24 DE MAYO DE 2018*
 
 ###### ARTICULO 110 BIS.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2018*
 
 Las autoridades competentes estatales y municipales participarán en el mantenimiento permanente y actualización del Registro Nacional de Medidas Cautelares y Soluciones Alternas y de Terminación Anticipada, el cual incluirá por lo menos lo siguiente:
 
@@ -2129,11 +2129,11 @@ XI. Daños causados al material y equipo, y
 
 XII. Grado de instrucción del presunto infractor.
 
+###### ARTÍCULO 117.
+
 *REFORMADO, P.O. 01 DE ABRIL DE 2022*
 
 *REFORMADO, P.O. 13 DE MAYO DE 2022*
-
-###### ARTÍCULO 117.
 
 En caso de que los órganos jurisdiccionales determinen que la resolución por la que se impone la remoción es injustificada, en ningún caso procederá la reincorporación o reinstalación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiese promovido de conformidad con el artículo 123, Apartado B, fracción XIII, de la Constitución Política de los Estados Unidos Mexicanos. El Tribunal Estatal de Justicia Administrativa en ningún caso ordenará la reincorporación de los integrantes de las instituciones de seguridad pública. Tal circunstancia será inscrita en el Registro Nacional correspondiente.
 
@@ -2343,9 +2343,9 @@ La prescripción sólo se interrumpirá al notificarse al presunto infractor, el
 
 El término para que opere la prescripción se suspenderá cuando alguna autoridad competente ordene la suspensión del procedimiento disciplinario, y se reanudará cuando la suspensión cese en sus efectos, reanudándose el cómputo del término.
 
-*REFORMADO, P.O. 05 DE MARZO DE 2020*
-
 ###### ARTÍCULO 130.
+
+*REFORMADO, P.O. 05 DE MARZO DE 2020*
 
 Las resoluciones por las que se impongan sanciones disciplinarias no admiten recurso alguno; pero podrán ser impugnadas ante el Tribunal Estatal de Justicia Administrativa del Estado de San Luis Potosí, en los términos establecidos por el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -2517,13 +2517,13 @@ IV. Otros servicios relacionados con sus atribuciones.
 
 La dependencia fijará la forma y número de efectivos en que dichos servicios sean prestados, siempre y cuando las necesidades del servicio lo permitan; los derechos que se causen serán enterados en las cajas de las oficinas recaudadoras de la Secretaría de Finanzas de Gobierno del Estado o, en su caso, en la tesorería del municipio correspondiente.
 
-*DEROGADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
-
 ### TITULO DECIMO CUARTO · DE LOS SERVICIOS DE SEGURIDAD PRIVADA
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
+*DEROGADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 #### Capitulo Único
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 ###### ARTICULO 147.
 
@@ -2537,15 +2537,15 @@ La dependencia fijará la forma y número de efectivos en que dichos servicios s
 
 (DEROGADO, P.O. 15 DE MARZO DE 2017)
 
+### TITULO DECIMO QUINTO · DE LA VIDEOVIGILANCIA PÚBLICA
+
 *ADICIONADO CON EL CAPITULO Y ARTICULOS QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2015*
 
-### TITULO DECIMO QUINTO · DE LA VIDEOVIGILANCIA PÚBLICA
+###### ARTÍCULO 150.
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 *REFORMADO, P.O. 03 DE JULIO DE 2018*
-
-###### ARTÍCULO 150.
 
 Para los efectos de este título de esta Ley se entiende por:
 
@@ -2583,15 +2583,15 @@ XV. Video vigilancia pública: las actividades orientadas a la capacitación, tr
 
 XVI. Unidad de monitoreo: se refiere al área de funcionamiento y operación de los sistemas de video vigilancia, integrada en un C4 y/o C5i2 que convive con el CALLE y los procesos de inteligencia policial para contribuir a los objetivos del Sistema Nacional de Seguridad Pública, en coordinación con las autoridades municipales.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 150 BIS.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 La planeación, diseño, implementación y operación de los sistemas de video vigilancia que en materia de seguridad pública refiere este título, estarán sujetos en la medida de sus condiciones presupuestales a la norma técnica para estandarizar sus características técnicas y de interoperabilidad, emitida por el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública, a través del Centro Nacional de Información.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 151.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Quienes realicen actividades de vidovigilancia pública deberán observar los siguientes principios rectores:
 
@@ -2645,15 +2645,15 @@ II. Captar, almacenar o procesar imágenes o sonidos del espacio público, cuand
 
 III. Utilizar la información obtenida con fines comerciales, político electorales, propagandísticos, o distintos en cualquier modo a los fines que esta Ley autoriza; debiéndose evitar y sancionar todo abuso, intromisión indebida o empleo de la información con fines ilícitos, discriminatorios, o contrarios a la dignidad, imagen, honra, privacidad e intimidad de las personas.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 153.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Cuando mediante el uso de los dispositivos de videovigilancia, se detecte la posible comisión de algún delito, quien lo haga, deberá reportarlo inmediatamente a las autoridades competentes; registrándolo en su bitácora de servicio, y resguardando la videograbación hasta por un año contado a partir del suceso.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 154.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Las instituciones de seguridad pública del Estado y municipios podrán instalar y operar dispositivos fijos o móviles de videovigilancia pública tales como, cámaras, radares, lectores de matrículas u otros para detectar y acreditar hechos que constituyan infracciones a las normas de tránsito, y apoyarse en esa evidencia para imponer las sanciones que procedan, conforme a las disposiciones constitucionales, legales y reglamentarias aplicables.
 
@@ -2661,9 +2661,9 @@ Las instituciones de seguridad pública del Estado y municipios podrán instalar
 
 De igual forma, podrán instalar dispositivos de videograbación en los vehículos operativos de las corporaciones de seguridad pública y en los propios elementos de seguridad pública, ello con el fin de dejar registro de la actividad desplegada en el ejercicio de sus funciones.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 155.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Las imágenes y sonidos captados a través de los sistemas de videovigilancia pública, deberán ser conservados para su posible consulta, cuando menos por treinta días naturales.
 
@@ -2671,9 +2671,9 @@ Se excluyen de esta disposición los archivos de imagen y sonido requeridos por 
 
 Se excluyen también de esta disposición, las grabaciones de video que se realicen con motivo del desahogo de audiencias orales del juicio, diligencias probatorias u otros actos procesales, en cuyo caso, corresponderá a la autoridad judicial disponer las condiciones de conservación, y depuración de los archivos de imagen y sonido.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 156.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Las entidades públicas que tengan bajo su cargo las siguientes instalaciones o servicios, en la medida de sus condiciones presupuestales, procurarán contar con sistemas de videovigilancia pública para su monitoreo:
 
@@ -2699,17 +2699,17 @@ VIII. Las demás de carácter estatal o municipal que ordene el Consejo Estatal 
 
 Los entes a que se refiere este artículo, en coordinación con la Secretaría de Seguridad y Protección Ciudadana, procurarán la unificación u homologación tecnológica de sus sistemas y dispositivos de video vigilancia entre sí.
 
-*ADICIONADA, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 156 BIS.
 
+*ADICIONADA, P.O. 03 DE JULIO DE 2018*
+
 En la planeación, diseño, implementación y operación de los sistemas de video vigilancia, se tomarán en cuenta los principios de equilibrio democrático, racionalidad, evaluación, proporcionalidad, integralidad de las medidas de prevención y contención del delito, y transparencia.
+
+###### ARTÍCULO 157.
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 *REFORMADA, P.O. 03 DE JULIO DE 2018*
-
-###### ARTÍCULO 157.
 
 Para la ubicación de los dispositivos de video vigilancia pública por parte de las instituciones de seguridad pública, se tomarán como base los criterios previstos en la norma técnica referida en el artículo 150 Bis de esta Ley, y además a los siguientes:
 
@@ -2721,9 +2721,9 @@ III. La protección del patrimonio, histórico, artístico, científico y cultur
 
 IV. La vigilancia de instalaciones estratégicas para la seguridad nacional, en coadyuvancia con las autoridades federales competentes.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 158.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Tratándose de videovigilancia con videocámaras instaladas por prestadores de servicio de seguridad privada, la determinación sobre su ubicación quedará bajo su propia responsabilidad, pero deberá de observarse lo dispuesto en este título, y las siguientes restricciones:
 
@@ -2733,35 +2733,35 @@ II. Solo podrán orientarse hacia el espacio público y la parte de la vía que 
 
 III. Bajo ninguna circunstancia podrán enfocarse directamente, temporal o permanentemente, hacia edificios o instalaciones al servicio de las instituciones de seguridad pública, como oficinas o módulos de policía, agencias del Ministerio Público, o centros de readaptación social.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 159.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Las instituciones de seguridad pública del Estado y municipios de San Luis Potosí, podrán convenir entre sí, con autoridades federales o de otras entidades federativas, y con los prestadores de servicios de seguridad privada, la utilización conjunta de dispositivos de videovigilancia, para la realización de los fines inherentes a esta Ley.
 
 Dichos convenios, cuando sean celebrados entre autoridades, deberán publicarse en el Periódico Oficial o similar que corresponda, salvo que contuvieran información confidencial o reservada, en cuyo caso, se elaborará y difundirá una versión pública extractada.
 
+###### ARTÍCULO 160.
+
 *ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 *REFORMADA, P.O. 03 DE JULIO DE 2018*
-
-###### ARTÍCULO 160.
 
 El Registro Estatal de Dispositivos de Video Vigilancia estará a cargo de la Secretaría de Seguridad Pública del Estado, a través del C4 y/o C5i2, o de quien ésta indique, la que llevará constancia de las instituciones de seguridad pública, y de los prestadores de servicios de seguridad privada, que realicen actividades de video vigilancia pública dentro del territorio del Estado, conforme a las disposiciones de esta Ley.
 
 Asimismo, de la ubicación de las Zonas sujetas a videovigilancia pública por parte de las instituciones de seguridad pública; los convenios que en materia de videovigilancia pública se celebren en los términos del presente Ordenamiento; y los demás que determine el Reglamento de esta ley.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 161.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Los servidores públicos que tengan a su cargo la captura, almacenamiento y análisis de la información captada mediante los sistemas de videovigilancia pública, deberán otorgar por escrito un compromiso de confidencialidad que observarán en todo tiempo, aún después de que hayan cesado en el cargo. Tales constancias se remitirán al Registro para su inscripción.
 
 La disposición anterior es aplicable, indistintamente, al personal de las instituciones de seguridad pública que utilice dispositivos móviles de videovigilancia.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 162.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 En el manejo de archivos de imagen y sonido captados a través de los sistemas de videovigilancia pública, se observará una secuencia documental de resguardo denominada cadena de custodia, integrada por todas aquellas medidas necesarias para garantizar la autenticidad de las grabaciones, y evitar que sean alteradas, ocultadas o destruidas ilegalmente o sin dejar constancia de ello.
 
@@ -2769,9 +2769,9 @@ Al momento de copiar una grabación, se levantará constancia de ello en la cade
 
 La entrega de archivos a las autoridades judiciales y administrativas estará exenta de este requisito, siempre que en el oficio de entrega se especifiquen las mismas características.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 163.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Las grabaciones deben mantenerse en lugar seguro y protegido, sin acceso a personas no autorizadas para su manejo.
 
@@ -2781,9 +2781,9 @@ Las grabaciones deben mantenerse en lugar seguro y protegido, sin acceso a perso
 
 Toda grabación captada mediante los sistemas de videovigilancia pública que esta Ley regula, en la que aparezca una persona identificada o identificable, se considerará como dato personal, y será manejada bajo el régimen legal de confidencialidad.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 165.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Sin perjuicio de lo anterior, toda persona, acreditando su interés jurídico y por conducto de la autoridad competente, podrá:
 
@@ -2795,11 +2795,11 @@ III. Obtener copia de dichos archivos y/o solicitar su destrucción, salvo en el
 
 Para cumplir con lo anterior, el interesado, además, deberá indicar a la institución de seguridad pública de que se trate, la fecha, hora y lugar aproximados en que supone, se hubiere captado dicha información, así como las circunstancias específicas que fueren de su interés consultar, a efecto de facilitar su localización.
 
+###### ARTÍCULO 166.
+
 *ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 *REFORMADA, P.O. 03 DE JULIO DE 2018*
-
-###### ARTÍCULO 166.
 
 La información captada mediante el uso de dispositivos de video vigilancia pública, independientemente de su clasificación, deberá ser puesta a disposición de las autoridades judiciales y ministeriales de carácter federal o estatal que la requieran, bastando que en su solicitud indiquen el número de carpeta de investigación o proceso en que se actúe, y el nombre de la autoridad requirente.
 
@@ -2811,27 +2811,29 @@ II. La prevención y gestión de emergencias ante fenómenos perturbadores, quí
 
 III. La operación de servicios de inteligencia en materia de seguridad nacional.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 167.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 Los prestadores de servicios de seguridad privada, personas físicas o morales que cuenten con sistemas de videovigilancia, podrán, exclusivamente con fines de seguridad, solicitar su enlace con los sistemas que operen las instituciones de seguridad pública, a efecto de que éstas tengan acceso directo a las imágenes captadas por aquellos y puedan reaccionar oportunamente ante cualquier incidente o emergencia. En este caso, los particulares enlazados no tendrán acceso a las imágenes de las instituciones de seguridad pública.
 
 Para efecto de lo anterior, deberán contar con sistema de videovigilancia propio y su registro de autorización actualizado; asimismo, acreditar que tiene la infraestructura software y hardware que garantice la conectividad; además, que cuenta con las instalaciones de monitoreo y el personal necesario y capacitado para llevar a cabo las tareas de cabina o centro de vigilancia. Adicionalmente deberá celebrar el convenio de colaboración respectivo, y acreditar que cuenta con el consentimiento expreso del propietario o poseedor de las áreas privadas de uso público que sean materia de vigilancia.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2015*
-
 ###### ARTICULO 168.
 
+*ADICIONADO, P.O. 23 DE MAYO DE 2015*
+
 Cuando se cometan infracciones al presente capítulo por parte del personal de las instituciones públicas que tengan a su cargo la captura, almacenamiento y análisis de la información captada mediante los sistemas de videovigilancia, se turnará su investigación a la Comisión de Honor y Justicia o, en su caso, al órgano de control interno, quienes aplicarán las sanciones correspondientes.
+
+###### ARTÍCULO 169.
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
 *REFORMADA, P.O. 03 DE JULIO DE 2018*
 
-###### ARTÍCULO 169.
-
 Cuando se cometan infracciones a este capítulo por parte de particulares y prestadores de servicios de seguridad privada que tengan a su cargo la captura, almacenamiento y análisis de la información captada mediante los sistemas de video vigilancia pública, se aplicarán los procedimientos y sanciones contenidas en su propia normatividad, así como en las disposiciones normativas vigentes en el Estado.
+
+###### ARTÍCULO 170.
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2015*
 
@@ -2839,21 +2841,19 @@ Cuando se cometan infracciones a este capítulo por parte de particulares y pres
 
 *REFORMADO, P.O. 13 DE MAYO DE 2022*
 
-###### ARTÍCULO 170.
-
 Las sanciones establecidas en el presente capítulo, serán independientes de las que resulten por la comisión de delitos contenidos en la legislación penal o civil, del orden estatal y/o federal o la que resulte de la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí
-
-*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 ### TITULO DECIMO SEXTO · DEL PROGRAMA ESTATAL DE SEGURIDAD PÚBLICA
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
+*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 #### Capítulo Único
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 ###### ARTÍCULO 171.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 El programa estatal es el instrumento programático en materia de seguridad pública. Será elaborado por la Secretaría en los términos previstos por la Ley de Planeación del Estado y Municipios de San Luis Potosí, mismo que revisará y aprobará el Consejo Estatal, dentro del mes siguiente a su presentación.
 
@@ -2863,9 +2863,9 @@ El programa estatal es el instrumento programático en materia de seguridad púb
 
 El programa estatal deberá de estar de acuerdo con los planes Nacional y Estatal de Desarrollo, con los instrumentos programáticos nacionales equivalentes establecidos en la Ley General, y con los objetivos y metas convenidos, tanto en el marco del sistema nacional como del sistema estatal.
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
-
 ###### ARTÍCULO 173.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 Para la elaboración y actualización del programa estatal deberá tomar en cuenta la opinión y planteamientos que hagan:
 
@@ -2875,9 +2875,9 @@ II. Los consejos que en materia de seguridad pública prevea esta Ley, y
 
 III. Cualquier otra instancia y persona interesada en el tema.
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
-
 ###### ARTÍCULO 174.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 El Programa Estatal deberá prever lo siguiente:
 
@@ -2895,17 +2895,17 @@ VI. Las instancias responsables de su ejecución, y
 
 VII. Las demás que se requieran para su debido cumplimiento.
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
-
 ###### ARTÍCULO 175.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 El programa estatal deberá actualizarse cada año, de acuerdo con la realidad en la materia que prevalezca en la Entidad.
 
 El Programa estatal y su actualización deberán publicarse en el Periódico Oficial del Estado.
 
-*ADICIONADO, P.O. 14 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 175 BIS.
+
+*ADICIONADO, P.O. 14 DE OCTUBRE DE 2022*
 
 El programa estatal deberá considerar la adquisición, instalación y operación de equipos que permitan bloquear o anular de manera permanente, las señales de telefonía celular, de radiocomunicación, o de trasmisión de voz, datos o imagen, en el perímetro de centros de reinserción social, establecimientos penitenciarios o centros de internamiento para menores, cualquiera que sea su denominación.
 
@@ -2925,29 +2925,29 @@ Las personas directoras de los centros penitenciarios, deberán tomar las medida
 
 El incumplimiento de estas obligaciones se considerará falta administrativa grave, sin perjuicio de las responsabilidades penales correspondientes.
 
-*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
-
 ### TÍTULO DÉCIMO SÉPTIMO · DE LAS INSTALACIONES ESTRATÉGICAS
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
+*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 #### Capítulo Único
 
-*ADICIONADO, P.O. 15 DE MARZO DE 2017*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 15 DE MARZO DE 2017*
 
 ###### ARTÍCULO 176.
 
-Para efectos de esta Ley se consideran instalaciones estratégicas, a los espacios, construcciones, muebles, equipo y demás bienes, destinados al funcionamiento, mantenimiento y operación de las actividades consideradas como estratégicas por la Constitución Federal, así como de aquellas que tiendan a mantener la integridad, estabilidad y permanencia del Estado Mexicano, en términos de la Ley de Seguridad Nacional.
-
 *ADICIONADO, P.O. 15 DE MARZO DE 2017*
+
+Para efectos de esta Ley se consideran instalaciones estratégicas, a los espacios, construcciones, muebles, equipo y demás bienes, destinados al funcionamiento, mantenimiento y operación de las actividades consideradas como estratégicas por la Constitución Federal, así como de aquellas que tiendan a mantener la integridad, estabilidad y permanencia del Estado Mexicano, en términos de la Ley de Seguridad Nacional.
 
 ###### ARTÍCULO 177.
 
-Las instituciones de seguridad pública coadyuvaran con las instancias de seguridad federales, en la protección y desarrollo de las acciones necesarias para la vigilancia de las instalaciones estratégicas, para garantizar su integridad y operación, de conformidad con los acuerdos generales que al efecto se dicten.
-
 *ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
+Las instituciones de seguridad pública coadyuvaran con las instancias de seguridad federales, en la protección y desarrollo de las acciones necesarias para la vigilancia de las instalaciones estratégicas, para garantizar su integridad y operación, de conformidad con los acuerdos generales que al efecto se dicten.
+
 ###### ARTÍCULO 178.
+
+*ADICIONADO, P.O. 15 DE MARZO DE 2017*
 
 Las instituciones de seguridad pública están obligadas a ejecutar los acuerdos del Consejo Nacional, respecto del bloqueo de las señales de telefonía celular en las instalaciones estratégicas.
 

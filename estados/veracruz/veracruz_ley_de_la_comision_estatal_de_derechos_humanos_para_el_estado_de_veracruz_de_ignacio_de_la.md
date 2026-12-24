@@ -27,9 +27,9 @@ Se aplicará asimismo cuando el peticionario o quejoso se encuentre fuera del Es
 
 Para los efectos de esta Ley se entiende por derechos humanos el conjunto de expectativas de protección y no lesión inherentes a la naturaleza y dignidad de la persona, adscritas por el ordenamiento jurídico, que el estado debe respetar, proteger, promover y garantizar, cuya realización efectiva resulta indispensable para el desarrollo integral del individuo que vive en una sociedad jurídicamente organizada, que están reconocidos y garantizados en la Constitución Política de los Estados Unidos Mexicanos, en los Convenios y Tratados Internacionales, suscritos y ratificados por el Estado Mexicano y en la Constitución Política del Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, SEGUNDO PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026*
 
 La Comisión Estatal de Derechos Humanos es un Organismo Autónomo de Estado, con personalidad jurídica y patrimonio propios, goza de autonomía técnica y presupuestal y de gestión; y sólo puede ser fiscalizada en términos de lo preceptuado por la Constitución Política Local.
 
@@ -105,9 +105,9 @@ XVI. Formular y dar seguimiento a informes temáticos sobre la situación de der
 
 XVII. Las demás que otorguen la Constitución Política Local, esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 3 DE JULIO DE 2020*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 3 DE JULIO DE 2020*
 
 La Comisión no es competente para conocer de asuntos electorales, agrarios y jurisdiccionales en cuanto al fondo. Tampoco lo será respecto de consultas que formulen las autoridades, los particulares u otras entidades sobre interpretación de disposiciones constitucionales y legales, ni en aquellos casos en que se pueda comprometer o vulnerar su autonomía moral.
 
@@ -117,9 +117,9 @@ Para los efectos de esta Ley y de su Reglamento son asuntos jurisdiccionales en 
 
 Todos las demás resoluciones o actos de autoridades podrán ser reclamados ante la Comisión.
 
-*REFORMADO, PRIMER PÁRRAFO; 13 DE OVIEMBRE DE 2026*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, PRIMER PÁRRAFO; 13 DE OVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión Estatal de Derechos Humanos es la representante legal de ésta y le corresponden las facultades siguientes:
 
@@ -281,31 +281,31 @@ Las atribuciones señaladas en este artículo se ejercerán, tratándose de muje
 
 La Comisión deberá visitar cada una de las instalaciones físicas del sistema penitenciario del Estado y Municipios, por lo menos tres veces al año, sin aviso previo a las autoridades responsables de las mismas.
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 Las atribuciones contenidas en los artículos 4, 7, 8, 9, 10 y 11 de la presente Ley, serán ejercidas, conjunta o separadamente, por la persona que ocupe la Presidencia de la Comisión, los visitadores, directores y delegados de la misma, de acuerdo con lo establecido en esta Ley y demás disposiciones aplicables.
 
 #### CAPÍTULO SEGUNDO · BASES DE ORGANIZACIÓN
 
-((REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026)
-
 ###### ARTÍCULO 13.
+
+((REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026)
 
 La Comisión Estatal de Derechos Humanos se integra con una Presidencia, un Consejo Consultivo, una Secretaría Técnica del Consejo Consultivo, un Órgano Interno de Control, denominado Contraloría Interna, una Secretaría Ejecutiva, Visitaduría Generales, Visitaduría Adjuntas, Visitaduría Auxiliares, direcciones, jefaturas de departamento, delegaciones, y el personal técnico y administrativo necesario para el ejercicio de sus atribuciones.
 
 El Reglamento establecerá la estructura orgánica, los requisitos para la designación de los titulares de cada una de las áreas y las facultades de éstos, con excepción de las que corresponden a la Presidencia, al Consejo Consultivo y a la Contraloría Interna.
 
-*REFORMADO, 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión será superior jerárquico de todo el personal que presta sus servicios en la Comisión Estatal de Derechos Humanos, en los términos señalados en el Reglamento Interno.
 
-*REFORMADO, PRIMER PÁRRAFO; 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, PRIMER PÁRRAFO; 13 DE NOVIEMBRE DE 2026*
 
 El nombramiento de la persona que ocupe la Presidencia de la Comisión Estatal de Derechos Humanos se hará mediante decreto expedido por el H. Congreso del Estado; para ello deberá contarse con la aprobación de las dos terceras partes de sus integrantes.
 
@@ -329,9 +329,9 @@ V. Después de siete días de haber concluido el periodo de comparecencias de la
 
 VI. En caso de que ninguno de los integrantes de la terna contenida en el dictamen señalado en la fracción anterior obtenga la mayoría de votos que exige la Constitución Política del Estado, la Comisión de Derechos Humanos y Atención a Grupos Vulnerables deberá emitir, en un plazo perentorio de cinco días posteriores a la sesión correspondiente, un nuevo dictamen, que contendrá igualmente una terna de aspirantes al cargo, de la que no podrán formar parte las personas propuestas originalmente.
 
-*REFORMADO, 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, 13 DE NOVIEMBRE DE 2026*
 
 Para su designación, la persona que ocupe la Presidencia de la Comisión Estatal de Derechos Humanos, deberá reunir los siguientes requisitos:
 
@@ -343,31 +343,31 @@ III. Poseer, al día del nombramiento, título de licenciado en Derecho expedido
 
 IV. Gozar de buena reputación, y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza, u otro que lastime su buena fama, lo inhabilitará para el cargo, cualquiera que haya sido la pena.
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión Estatal de Derechos Humanos durará en sus funciones cinco años, y podrá ser designada, exclusivamente, para un segundo período.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 01 DE ABRIL DE 2010*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 01 DE ABRIL DE 2010*
 
 El Consejo Consultivo de la Comisión estará integrado por diez ciudadanos o ciudadanas, cuidando que ningún género sea representado en proporción superior al cincuenta por ciento. Los integrantes del Consejo Consultivo deberán gozar de reconocido prestigio y probidad dentro de la sociedad del Estado, por su labor en la promoción, estudio o difusión de los derechos humanos; deberán, además, estar en pleno ejercicio de sus derechos, ser veracruzanos con residencia en la entidad durante los dos años anteriores al día de la designación; o mexicanos por nacimiento, con residencia mínima de cinco años en el Estado.
 
 Los Consejeros durarán en sus funciones cinco años y podrán ser designados, exclusivamente, para un segundo período.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión, lo es también del Consejo Consultivo.
 
 Con excepción de éste, el cargo de consejero es honorífico.
 
-*REFORMADO, G.O. 01 DE ABRIL DE 2010*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, G.O. 01 DE ABRIL DE 2010*
 
 El nombramiento de los Consejeros se hará mediante decreto del Congreso del Estado y, en los recesos de éste, por la Diputación Permanente.
 
@@ -439,9 +439,9 @@ IV. Gozar de buena reputación, y no haber sido condenado por delito que amerite
 
 El titular de la Contraloría Interna, el cual tendrá un nivel jerárquico equivalente, como mínimo, al de Director General, será nombrado por el Congreso del Estado mediante convocatoria pública, con el voto de las dos terceras partes de los diputados presentes, por un período de cinco años y podrá ser reelecto hasta por un período.
 
-*ADICIONADO, G.O. 9 DE OCTUBRE DE 2018*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, G.O. 9 DE OCTUBRE DE 2018*
 
 Para su funcionamiento, la Contraloría Interna contará con las siguientes áreas:
 
@@ -461,9 +461,9 @@ V. Las demás necesarias para el desempeño de sus funciones que expresamente le
 
 Las Subdirecciones estarán bajo la responsabilidad del Contralor Interno y contarán con el personal que resulte necesario para el desarrollo de sus funciones; los servidores públicos de las mismas serán designados y removidos libremente por el Contralor Interno, con base en los requerimientos del servicio y a los criterios que aquél determine dentro del margen de la unidad presupuestal anual solicitada y asignada. Asimismo, el reglamento respectivo establecerá las atribuciones que correspondan a cada subdirección.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 9 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 9 DE OCTUBRE DE 2018*
 
 La Contraloría Interna, que contará con autonomía técnica y de gestión, tendrá las siguientes atribuciones:
 
@@ -575,25 +575,25 @@ V. Todos los ingresos que reciba por cualquier concepto, bienes, derechos y obli
 
 #### CAPÍTULO QUINTO · DE LOS PROCEDIMIENTOS
 
-*REFORMADO, G.O. 01 DE ABRIL DE 2010*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, G.O. 01 DE ABRIL DE 2010*
 
 Los procedimientos que se sigan ante la Comisión Estatal de Derechos Humanos serán breves y sencillos. Se procurará observar las formalidades esenciales del procedimiento y se seguirán, además, de acuerdo con los principios de objetividad, profesionalismo, igualdad, inmediatez, concentración, rapidez y transparencia.
 
 #### CAPÍTULO SEXTO · DE LAS RESPONSABILIDADES
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión Estatal de Derechos Humanos será responsable en los términos que se indican en el Título Quinto, Capítulo Primero de la Constitución Política del Estado.
 
 Los demás servidores públicos que presten sus servicios en la Comisión Estatal serán responsables de las funciones que tengan a su cargo, así como de las infracciones en que incurran conforme a las prescripciones establecidas en el Reglamento Interno.
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión, los visitadores, los directores y delegados, no podrán ser sujetos de responsabilidad alguna por las opiniones o recomendaciones que formulen, o por los actos que realicen en el ejercicio de las facultades que les asigna esta Ley, su Reglamento y demás disposiciones aplicables.
 
@@ -607,9 +607,9 @@ Las autoridades y servidores públicos estatales y municipales involucrados en a
 
 Serán responsables penal y administrativamente por los actos u omisiones en que incurran durante o con motivo de la tramitación de quejas, conforme a las disposiciones aplicables.
 
-*ADICIONADO, G.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, G.O. 26 DE ENERO DE 2021*
 
 En los casos en que las autoridades o los servidores públicos a que se refiere el artículo anterior incumplan las peticiones de la Comisión o entorpezcan las investigaciones, la presidencia de ésta rendirá un informe al Congreso del Estado, por conducto de la Comisión Permanente de Derechos Humanos y Atención a Grupos Vulnerables, así como a las autoridades competentes, sobre los probables delitos o faltas que hubieren cometido las autoridades o servidores públicos, con el propósito de que se les apliquen, en su caso, en términos de las leyes respectivas, los procedimientos y las sanciones correspondientes.
 
@@ -625,15 +625,15 @@ Los servidores públicos que prestan sus servicios a la Comisión Estatal sólo 
 
 #### CAPÍTULO NOVENO · DE LOS FUNCIONARIOS
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión, los visitadores generales, adjuntos y auxiliares, la contraloría exclusivamente en los términos de la fracción XXIV del artículo 23 de esta ley, directores, delegados y titulares de unidad, en el ejercicio de sus facultades y funciones, tienen fe pública.
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 La persona que ocupe la Presidencia de la Comisión, los visitadores, directores y delegados podrán plantear la inmediata solución de una queja cuando la naturaleza de ésta lo permita, por el medio que se estime conducente, siguiendo los lineamientos establecidos en el Reglamento Interno.
 
@@ -645,15 +645,15 @@ El personal de la Comisión Estatal guardará la confidencialidad de la informac
 
 Para la expedición de copias literales, fotocopias certificadas o simples a quienes las soliciten, la Comisión observará el procedimiento establecido en su Reglamento Interno a quienes sean parte del expediente y en los demás casos, se sujetará a lo previsto en la Ley de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2026*
 
 Todo el personal de la Comisión, tiene el deber de rendir la declaración de situación patrimonial, inicial, de modificación o de conclusión ante la Contraloría Interna de esta Comisión en la forma prevista por la Ley aplicable.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2026*
 
 Todo el personal que labora al servicio de la Comisión Estatal de Derechos Humanos está obligado, en su caso, a realizar la entrega en forma personal, de todos los bienes, valores o recursos económicos que les hayan sido confiados, así como de los expedientes y documentos que estén bajo su responsabilidad al concluir sus funciones.
 

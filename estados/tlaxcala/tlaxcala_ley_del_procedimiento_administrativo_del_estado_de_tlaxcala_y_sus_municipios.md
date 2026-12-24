@@ -23,9 +23,9 @@ congress_last_reform: '2023-10-03'
 
 Las disposiciones de la presente Ley regirán en el Estado de Tlaxcala en los asuntos de carácter administrativo, que se tramiten ante las dependencias y entidades públicas estatales y municipales y los órganos públicos autónomos.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Las disposiciones de este ordenamiento no son aplicables en los procedimientos jurisdiccionales y legislativos ni en las materias financiera, laboral, electoral, así como las relativas al Ministerio Público en ejercicio de sus funciones.
 
@@ -53,9 +53,9 @@ Las autoridades administrativas, únicamente pueden ejercer las facultades y atr
 
 Las autoridades administrativas están obligadas a recibir las solicitudes o peticiones que sean de forma escrita y respetuosa que les presenten los particulares y por ningún motivo pueden negar su recepción, aún cuando presuntamente sean improcedentes; así mismo, deben dar respuesta fundada y motivada, en los términos que se establecen en el presente ordenamiento y demás aplicables según la materia.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Cuando un servidor público se niegue a recibir la solicitud o petición a que se refiere el párrafo anterior, el particular podrá acudir ante el Tribunal de Justicia Administrativa y consignar la solicitud, asentando, bajo protesta de decir verdad, la negativa del servidor; el Tribunal de Justicia Administrativa enviará la solicitud a la autoridad destinataria para que la tenga por recibida, desde la fecha de presentación ante el Tribunal.
 
@@ -63,9 +63,9 @@ Cuando un servidor público se niegue a recibir la solicitud o petición a que s
 
 #### Capítulo Primero · De los Actos Administrativos
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 9.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 El acto administrativo, es la declaración unilateral de la voluntad dictada por las autoridades administrativas, en ejercicio de su potestad pública, que crea, declara, reconoce, modifica, transmite o extingue, derechos u obligaciones de los particulares o gobiernos estatal o municipales.
 
@@ -155,9 +155,9 @@ La autoridad administrativa que emita el acto afectado de nulidad relativa, pued
 
 La nulidad absoluta o relativa puede ser invocada por el particular a través del recurso de revisión establecido en esta Ley.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 La nulidad absoluta o relativa puede ser demandada ante el Tribunal de Justicia Administrativa.
 
@@ -215,9 +215,9 @@ Cuando la autoridad hubiera requerido al promovente la presentación de algún d
 
 #### Capítulo Primero · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
 
 Las promociones y actuaciones del procedimiento administrativo se deben presentar o realizar en forma escrita y en idioma español, ya sea de manera física o por los medios electrónicos establecidos para tales efectos. Cuando un acto procedimental se practique de manera oral, la autoridad administrativa deberá documentar inmediatamente su desarrollo.
 
@@ -263,9 +263,9 @@ Para documentar el procedimiento administrativo puede utilizarse cualquier medio
 
 En las actuaciones se deben escribir con número y letra las fechas y cantidades. No deben emplearse abreviaturas ni enmendar las frases equivocadas, los errores deben salvarse con toda precisión sobreponiendo una línea delgada de forma tal que permita la lectura.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
 
 Toda promoción debe contener la firma autógrafa, autenticador digital, firma electrónica o equivalente o cualquier otro medio que identifique fehacientemente al interesado que la formule, requisito sin el cual no se le dará curso.
 
@@ -277,9 +277,9 @@ Si el interesado niega la firma o el contenido del escrito, se reusa (sic) a con
 
 Los menores de edad, los sujetos a interdicción, las sucesiones, las quiebras y las personas jurídicas, deben actuar por medio de sus representantes en los términos de la legislación aplicable.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 32.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 12 DE ABRIL DE 2018*
 
 Cuando una solicitud o promoción se formule por dos o más personas, deben designar un representante común de entre ellas. Si no se hace el nombramiento, la autoridad administrativa o el Tribunal de Justicia Administrativa considerarán como representante común a la persona mencionada en primer término.
 
@@ -313,9 +313,9 @@ IV. Denuncia de particulares.
 
 El procedimiento a petición de parte, debe ser promovido por persona física o jurídica pública o privada, que invoque un derecho subjetivo o un interés legítimo.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Las promociones de carácter administrativo que se realicen, deben presentarse ante las unidades administrativas de la autoridad administrativa a que vayan dirigidas o en su caso por cualquier medio previsto por la Ley o Reglamento aplicable, de manera escrita, físicamente o por medio los medios electrónicos establecidos para tales efectos.
 
@@ -331,9 +331,9 @@ Cuando por el cumplimiento de los términos se imponga una carga procesal al par
 
 Cuando un escrito sea presentado ante un órgano incompetente, éste debe remitir el expediente en un término máximo de cinco días hábiles a la autoridad competente, notificándole este hecho en el mismo término al promovente.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Las autoridades administrativas ante las cuales se substancien procedimientos administrativos, establecerán un sistema de identificación físico o digital, según sea el caso, de los expedientes que comprenda, entre otros datos, los relativos al número progresivo, al año y la clave de la materia que corresponda; constarán en un registro que resguardará la autoridad para el adecuado control de los asuntos. Así mismo, se deben guardar las constancias de notificación en los asuntos, los acuses de recibo y todos los documentos necesarios para acreditar la realización de las diligencias.
 
@@ -675,9 +675,9 @@ II. El fundamento legal en que se apoye, y
 
 III. El recurso que proceda para su reclamación, órgano ante el cual tiene que interponerse y el término para hacer valer dicho recurso, por parte del particular.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Las notificaciones hechas en contravención a lo establecido en este Capítulo, afectan al procedimiento de nulidad relativa; el interesado podrá impugnarlas mediante el recurso de revisión si la notificación proviene de la autoridad administrativa o a través de incidente cuando provenga del Tribunal de Justicia Administrativa.
 
@@ -867,9 +867,9 @@ Las resoluciones que pongan fin al procedimiento deben resolver todas y cada una
 
 Todo interesado puede renunciar al procedimiento administrativo que promueva, cuando sólo afecte a sus intereses; en caso de que existan varios interesados, el desistimiento sólo operará respecto de quien lo formule.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 La renuncia debe ser presentada por escrito, físicamente o por los medios electrónicos establecidos para tal efecto; ya sea por el interesado o su representante legal; y para que produzca efectos jurídicos, tiene que ser ratificada por comparecencia presencial o virtual ante la autoridad competente que conozca del procedimiento. Dicha ratificación debe efectuarse dentro de los tres días hábiles siguientes a la presentación del desistimiento.
 
@@ -971,9 +971,9 @@ La tramitación de la declaración de caducidad o prescripción no constituye re
 
 #### Capítulo Primero · Del Recurso de Revisión
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Los actos o resoluciones que emanen de una autoridad administrativa en el desempeño de sus atribuciones, que los interesados estimen antijurídicos, infundados o faltos de motivación, pueden ser impugnados mediante el recurso de revisión, que debe hacer valer por escrito, físicamente o por medios electrónicos dentro de los quince días hábiles contados a partir del día siguiente de su notificación o del que tengan conocimiento del acto o resolución de que se trate.
 
@@ -997,15 +997,15 @@ IV. Contra las resoluciones de las autoridades administrativas que pongan fin al
 
 V. Contra las resoluciones dictadas por la Contraloría General o por los Órganos Internos de Control al resolver el recurso de revocación previsto en la Ley General de Responsabilidades Administrativas.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 El recurso de revisión debe interponerse ante El Tribunal de Justicia Administrativa, dentro del término de quince días hábiles contados a partir del día siguiente al en que la resolución se notifique o se haga del conocimiento del o los interesados; conforme a las disposiciones establecidas en la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 127.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
 
 El recurso de revisión debe presentarse por escrito, físicamente o por los medios electrónicos establecidos para tales efectos, firmado por el afectado o por su representante debidamente acreditado de manera autógrafa o por medio de los mecanismos autenticadores, firma digital o mecanismo de identificación digital. El escrito debe indicar:
 
@@ -1049,9 +1049,9 @@ III. No se ocasionen daños o perjuicios a terceros, a menos que éstos sean gar
 
 IV. Se otorgue garantía suficiente en caso de que así lo acuerde la autoridad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 130.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
 
 Una vez presentado el escrito, la autoridad administrativa debe acordar por escrito, físicamente o a través de los medios electrónicos establecidos para ese efecto, la admisión del recurso en un término no mayor de cinco días hábiles, debiendo admitir las pruebas presentadas y declarará desahogadas aquéllas que por su naturaleza así lo permitan.
 
@@ -1063,9 +1063,9 @@ En un término de diez días hábiles, contados a partir de la admisión del rec
 
 En caso contrario, se abrirá un periodo probatorio de cinco días hábiles para desahogar aquellas pruebas que así lo requieran. Al término de este periodo se debe dictar la resolución correspondiente.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 En contra de la resolución que resuelve el recurso de revisión interpuesto ante el Tribunal de Justicia Administrativa no habrá recurso ordinario alguno.
 
@@ -1079,9 +1079,9 @@ El recurso de inconformidad procede en contra de multas impuestas por las autori
 
 Será optativo para el particular agotar el recurso de inconformidad o promover el juicio de nulidad ante el Tribunal de Justicia Administrativa.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 El particular puede interponer dentro de los tres días hábiles contados a partir de la fecha en que se le notifique el acto impugnado, el recurso de inconformidad, el cual debe presentarse ante la misma autoridad que impuso la multa, quien la remitirá al Tribunal de Justicia Administrativa junto con el expediente donde consten los actos impugnados acompañándolos de un informe justificado, dentro de los cinco días hábiles siguientes a la fecha de interposición del recurso.
 
@@ -1099,9 +1099,9 @@ El recurso debe admitirse al momento de su presentación, debiendo la autoridad 
 
 En dicha audiencia se oirá en defensa al interesado y se desahogarán las pruebas ofrecidas. A solicitud del particular la autoridad puede desahogar la audiencia en ese mismo momento.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 El Tribunal de Justicia Administrativa tiene un término de cinco días hábiles, a partir de la celebración de la audiencia, para dictar la resolución que corresponda, misma que debe ser notificada personalmente al interesado en los términos de la presente Ley, contra esta resolución no procederá recurso alguno.
 
@@ -1109,9 +1109,9 @@ El Tribunal de Justicia Administrativa tiene un término de cinco días hábiles
 
 #### Capítulo Unico · De la Ejecución de los Actos Administrativos
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Los actos y acuerdos de las autoridades a que se refiere esta Ley y del Tribunal de Justicia Administrativa son inmediatamente ejecutivos, salvo lo previsto para el caso de la interposición de un recurso que suspenda la ejecución de un acto.
 
@@ -1143,13 +1143,13 @@ El importe de los gastos y perjuicios se debe exigir del modo dispuesto en el Ar
 
 La administración puede imponer multas reiteradas por periodos suficientes para cumplir lo ordenado, en la forma y cuantía que las Leyes determinen.
 
-*DEROGADO CON EL CAPÍTULO Y ARTÍCULO QUE LO INTEGRAN, POR ARTÍCULO TERCERO TRANSITORIO DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE TLAXCALA Y SUS MUNICIPIOS, P.O. 29 DE MAYO DE 2013*
-
 ### TITULO NOVENO · DE LA MEJORA REGULATORIA
 
-*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, POR ARTÍCULO TERCERO TRANSITORIO DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE TLAXCALA Y SUS MUNICIPIOS, P.O. 29 DE MAYO DE 2013*
+*DEROGADO CON EL CAPÍTULO Y ARTÍCULO QUE LO INTEGRAN, POR ARTÍCULO TERCERO TRANSITORIO DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE TLAXCALA Y SUS MUNICIPIOS, P.O. 29 DE MAYO DE 2013*
 
 #### Capítulo Unico · De la Mejora Regulatoria
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, POR ARTÍCULO TERCERO TRANSITORIO DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE TLAXCALA Y SUS MUNICIPIOS, P.O. 29 DE MAYO DE 2013*
 
 ###### Artículo 145.
 

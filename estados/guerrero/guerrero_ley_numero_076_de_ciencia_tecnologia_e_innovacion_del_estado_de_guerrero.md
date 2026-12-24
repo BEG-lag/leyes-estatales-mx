@@ -420,9 +420,9 @@ V. Promover la creación y consolidación de los programas de posgrado de alto n
 
 ##### SECCIÓN II · DEL SISTEMA ESTATAL DE INVESTIGADORES
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 Se crea el Sistema Estatal de Investigadoras e Investigadores, que tendrá como objetivos:
 
@@ -434,15 +434,15 @@ III. Facilitar a las investigadoras y a los investigadores la obtención de los 
 
 IV. Apoyar la integración de grupos de investigadores en la entidad, que participen en el proceso de generación de conocimientos científicos y tecnológicos, hasta su aplicación en la planta productiva de bienes y servicios de las instituciones de los sectores público, social y privado.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 Podrán formar parte del Sistema Estatal de Investigadoras e Investigadores todas aquellas personas investigadoras reconocidas por el Consejo, cuya labor científica y/o tecnológica cumpla con lo estipulado en el Reglamento del Sistema Estatal de Investigadoras e Investigadores y las bases que para el otorgamiento de los reconocimientos se emitan.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 El COCYTIEG será el encargado de operar el Sistema Estatal de Investigadoras e Investigadores, y vigilará su funcionamiento, garantizando en el proceso de instrumentación los principios de igualdad sustantiva, perspectiva de género, de no discriminación, de transparencia y legalidad, involucrando en el proceso de dictaminación a investigadoras, investigadores, académicas y académicos de reconocido prestigio, de los sectores público, social y privado.
 
@@ -540,9 +540,9 @@ Los apoyos a que se refiere el artículo anterior se otorgarán por un tiempo de
 
 La investigación científica y tecnológica que el COCYTIEG apoye, buscará contribuir significativamente a desarrollar un sistema de educación y de capacitación de alta calidad.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 Con el objeto de integrar la investigación y la educación, los centros de investigación y las instituciones de educación superior, media superior y básica, promoverán, a través de sus ordenamientos internos, que sus académicas y académicos de carrera, profesoras, profesores, investigadoras e investigadores, participen en actividades de enseñanza frente a grupo, tutoreo de estudiantes, investigación o aplicación innovadora del conocimiento.
 
@@ -678,9 +678,9 @@ V. Órgano de vigilancia.
 
 La administración del COCYTIEG estará a cargo de la Junta Directiva y del Director General, que gozarán de plena autonomía de gestión en los términos de la Ley Número 690 de Entidades Paraestatales del Estado de Guerrero.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 La máxima autoridad del Consejo será la Junta Directiva, la cual estará integrada por veintiún integrantes permanentes, quienes serán:
 
@@ -722,9 +722,9 @@ Los cargos de las personas integrantes de la Junta Directiva del COCYTIEG, será
 
 La Gobernadora o el Gobernador del Estado, en su carácter de Presidenta o Presidente de la Junta Directiva, podrá invitar a las sesiones de ésta a personas expertas en el área de investigación científica y desarrollo e innovación tecnológica.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 La Directora o el Director General del Consejo asistirá a las sesiones de la Junta Directiva contando únicamente con voz, pero sin voto y hará las veces de Secretario Técnico.
 
@@ -772,15 +772,15 @@ XV. Las demás que se establezcan en las leyes aplicables.
 
 La Junta Directiva realizará juntas en forma ordinaria cuatro veces al año y en forma extraordinaria cuantas veces se requiera.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 La Directora o el Director General del Consejo será designado por la Gobernadora o el Gobernador del Estado, de una terna presentada por la Junta Directiva; su remoción será facultad de la persona titular del Poder Ejecutivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.38 ALCANCE I, 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.38 ALCANCE I, 12 DE MAYO DE 2026*
 
 La Directora o el Director General del COCYTIEG deberá reunir los siguientes requisitos:
 
@@ -792,9 +792,9 @@ III. Ser persona de reconocida solvencia moral y prestigio profesional;
 
 IV. Tener experiencia acreditable en el área de investigación científica, por lo menos cinco años.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.38 ALCANCE I, 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.38 ALCANCE I, 12 DE MAYO DE 2026*
 
 Son atribuciones de la Directora o Director General del Consejo:
 
@@ -858,9 +858,9 @@ XXII. Las demás que prevea la presente Ley.
 
 El Director para el cumplimiento de la presente Ley y el logro de los objetivos planteados para el Consejo, contará con el apoyo académico y administrativo necesario, cuyo organigrama se establecerá en el Reglamento Interno.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 El Consejo Académico estará integrado por:
 
@@ -870,9 +870,9 @@ II. Una Consejera o un Consejero Académico de cada una de las áreas de ciencia
 
 Las personas integrantes del Consejo Académico durarán en su cargo tres años, pudiendo ser ratificados por un segundo periodo. Para volver a participar como integrante del Consejo Académico, deberá transcurrir por lo menos un periodo de tres años.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 El Consejo Académico se reunirá de manera ordinaria cada tres meses. Se podrá convocar a sesiones extraordinarias en razón de que exista algún asunto que así lo amerite, a juicio de la Coordinadora o del Coordinador o cuando lo soliciten por escrito una tercera parte del total de sus integrantes.
 
@@ -880,9 +880,9 @@ Las sesiones se convocarán con una anticipación mínima de cuarenta y ocho hor
 
 Corresponde a la Coordinadora o al Coordinador suscribir la convocatoria a las sesiones del Consejo Académico, proponiendo para tal efecto el orden del día, así como levantar las actas respectivas.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 El Consejo Académico sesionará válidamente con la asistencia de la mitad más uno de sus integrantes y sus resoluciones se tomarán por mayoría simple de los integrantes presentes. En caso de empate, la Coordinadora o el Coordinador tendrá voto de calidad.
 
@@ -918,15 +918,15 @@ X. Informar periódica y oportunamente a la Junta Directiva sobre los avances en
 
 XI. Las demás que le confiera la Junta Directiva.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 Las Comisiones Técnicas, estarán integradas por investigadoras e investigadores radicados en la Entidad, de reconocido prestigio y experiencia en el área de ciencia y tecnología correspondiente. Dicha integración se realizará mediante convocatoria emitida por la Junta Directiva del COCYTIEG, a la comunidad científica y tecnológica
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 Las Comisiones Técnicas serán renovadas o ratificadas previamente a la reestructuración del Consejo Académico y estarán conformadas por no menos de tres y no más de ocho integrantes.
 
@@ -944,9 +944,9 @@ IV. Constituir uno de los enlaces del COCYTIEG con las comunidades científicas 
 
 V. Las demás que le determine el Consejo Académico conforme a sus atribuciones.
 
-*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 
 Para ser integrante de las Comisiones Técnicas del COCYTIEG se requiere:
 

@@ -23,9 +23,9 @@ La presente Ley tiene por objeto regular la organización, funcionamiento y cont
 
 Las relaciones del Ejecutivo del Estado o de sus dependencias con las entidades paraestatales, en cuanto unidades auxiliares de la administración pública estatal, se sujetarán en primer término, a lo establecido en esta Ley y sus disposiciones reglamentarias y sólo en lo no previsto a otras disposiciones según la materia que corresponda.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 Son entidades paraestatales las que se mencionan en el artículo 46 de la Ley Orgánica de la Administración Pública del Estado.
 
@@ -43,9 +43,9 @@ Todas las entidades paraestatales del Gobierno del Estado de Michoacán de Ocamp
 
 Corresponde a los titulares de las dependencias del Ejecutivo, establecer políticas de desarrollo para las entidades del sector correspondiente, coordinar la programación y presupuestación, de conformidad, en su caso, con las asignaciones sectoriales de gasto y financiamiento previamente establecidas y autorizadas, conocer la operación y evaluar los resultados de las entidades paraestatales y las demás atribuciones que les conceda la ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### ARTICULO 6o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 18 DE JULIO DE 2017*
 
 La Secretaría de Finanzas y Administración y la Secretaría de Contraloría, tendrán miembros en los órganos de gobierno y en su caso, en los comités técnicos de las entidades paraestatales. También participarán las otras dependencias y entidades en la medida en que tengan relación con el objetivo de la entidad paraestatal de que se trate, con excepción de la Secretaría Ejecutiva del Sistema Estatal Anticorrupción la cual estará integrada conforme a lo que señala la ley respectiva.
 
@@ -63,15 +63,15 @@ Las entidades paraestatales deberán proporcionar la información y datos que le
 
 Para el cumplimiento de lo anteriormente establecido, la Secretaría de Finanzas y Administración junto con las Coordinaciones de Planeación para el Desarrollo y de Contraloría, harán compatibles los requerimientos de información que se demanden a las dependencias y entidades paraestatales.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 Las entidades paraestatales gozarán de autonomía técnica y de gestión para el cabal cumplimiento de sus objetivos y metas señaladas en sus programas. Al efecto, contarán con una administración ágil, eficaz y eficiente y se sujetarán a los sistemas de control establecidos en la presente Ley y a los demás, que se relacionen con la administración pública estatal, en lo que no se opongan a ésta.
 
-*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 9o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
 
 La Coordinación de Planeación para el Desarrollo, llevará un padrón de las entidades paraestatales que se creen o extingan.
 
@@ -121,9 +121,9 @@ El Reglamento Interior deberá inscribirse en el Registro Público de Organismos
 
 En la extinción de los organismos, deberán observarse las mismas formalidades establecidas para su creación, debiendo la ley o decreto respectivo, fijar la forma y términos de su extinción y liquidación.
 
-*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 13.
+
+*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
 
 Cuando un organismo descentralizado creado por el Ejecutivo, deje de cumplir sus fines o su funcionamiento no resulte ya conveniente, desde el punto de vista de la economía del Estado o del interés público, la Coordinación de Planeación para el Desarrollo atendiendo a la opinión de la dependencia coordinadora del sector que corresponda, propondrá al Ejecutivo del Estado la disolución, liquidación o extinción de aquel.
 
@@ -133,9 +133,9 @@ Asimismo, podrá proponer su fusión cuando su actividad combinada redunde en un
 
 La administración de los organismos descentralizados estará a cargo de un órgano de gobierno, que podrá ser una junta de gobierno o su equivalente y un Director General.
 
-*REFORMADO PRIMER PARRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### ARTICULO 15.
+
+*REFORMADO PRIMER PARRAFO, P.O. 18 DE JULIO DE 2017*
 
 El Órgano de Gobierno se integrará conforme a lo que establezca el respectivo instrumento de creación. Será presidido por el Gobernador del Estado, o por la persona que éste designe y asimismo, se integrará con un representante de la Secretaría de Contraloría, uno de la Secretaría de Finanzas y Administración y los representantes de las dependencias vinculadas con sus objetivos. Deberá procurarse que los miembros del órgano de gobierno pertenezcan a la Administración Pública Estatal, con excepción de la Secretaría Ejecutiva del Sistema Estatal Anticorrupción la cual estará integrada y presidida conforme a lo que señala la ley respectiva.
 
@@ -163,9 +163,9 @@ El órgano de gobierno se reunirá con la periodicidad que se señale en el inst
 
 El propio órgano de gobierno sesionará válidamente, con la asistencia de por lo menos la mitad más uno de sus miembros. Las resoluciones se tomarán por mayoría de los miembros presentes, teniendo el Presidente voto de calidad para el caso de empate.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El Director General será designado por el Gobernador del Estado, a propuesta del Coordinador de Sector, con excepción del Secretario Técnico de la Secretaría Ejecutiva del Sistema Estatal Anticorrupción quien será nombrado conforme a la ley de la materia.
 
@@ -203,9 +203,9 @@ II. Presentar a consideración y aprobación en su caso, del órgano de gobierno
 
 Para acreditar la personalidad y facultades según el caso, de los miembros del órgano de gobierno, del Secretario, del Director General y de los Apoderados Generales de los organismos descentralizados, bastará una copia certificada de su nombramiento o una certificación de la inscripción del mandato en el Registro Público de Organismos Descentralizados del Estado.
 
-*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 22.
+
+*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
 
 Los organismos descentralizados deberán inscribirse y registrarse en el Registro Público de Organismos Descentralizados que llevará la Coordinación de Planeación para el Desarrollo.
 
@@ -259,17 +259,17 @@ Las empresas en que participe de manera mayoritaria el Gobierno del Estado o una
 
 La organización, administración y vigilancia de las empresas de participación estatal mayoritaria, sin perjuicio de lo dispuesto en la legislación aplicable, deberán sujetarse a los términos que se consignan en este ordenamiento.
 
-*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 28.
+
+*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
 
 Cuando alguna empresa de participación estatal mayoritaria no cumpla con el objeto a que se contrae el artículo 26 de esta Ley, y ya no resulte conveniente conservarla como entidad paraestatal, desde el punto de vista de la economía del Estado, o del interés público, la Coordinación de Planeación para el Desarrollo, atendiendo la opinión del Enlace y la dependencia coordinadora del sector que corresponda, propondrá al Ejecutivo del Estado, la enajenación de la participación estatal o en su caso, su disolución o liquidación.
 
 En los casos que se acuerde la enajenación en igualdad de condiciones y respetando los términos de las leyes y de los estatutos correspondientes, los trabajadores organizados de la empresa, tendrán preferencia para adquirir los títulos representativos del capital de los que sea titular el Gobierno del Estado.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 El Ejecutivo del Estado, por conducto de la Coordinación de Contraloría y de las dependencias coordinadoras del sector, designará los servidores públicos que deban ejercer las facultades que impliquen la titularidad de las acciones o partes sociales que integren el capital social de las empresas de participación estatal mayoritarias.
 
@@ -309,35 +309,35 @@ La dependencia coordinadora del sector que corresponda, en lo que no se oponga a
 
 #### CAPITULO IV · DE LOS FIDEICOMISOS PUBLICOS
 
-*REFORMADO, P.O. 12 DE MARZO DE 2007*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2007*
 
 Los fideicomisos públicos sujetos a la presente Ley, son aquellos que el Gobierno del Estado o alguna de las entidades paraestatales constituyen con el propósito de auxiliar al Ejecutivo Estatal en las atribuciones del Estado para impulsar las áreas prioritarias del desarrollo y que cuenten con una estructura orgánica análoga a las otras entidades y que tengan comités técnicos.
 
 No serán fideicomisos públicos y por lo tanto no les será aplicable la presente Ley, aquellos fideicomisos que, de conformidad con lo previsto en las demás leyes estatales, no formen parte de la Administración Pública del Estado o Municipal.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2007*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2007*
 
 Los Comités Técnicos y los Directores Generales de los fideicomisos públicos que se establezcan en términos del primer párrafo del artículo 36 de la presente Ley, se sujetarán en cuanto a su integración, facultades y funcionamiento, a las disposiciones que en el Capítulo V de esta Ley, se establecen para los órganos de gobierno y para los Directores Generales, en cuanto sea compatible a su naturaleza.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 El Ejecutivo del Estado, a través de la Secretaría de Finanzas y Administración, será el fideicomitente único de la Administración Pública Paraestatal quien cuidará que en los contratos que se celebren para constituir fideicomisos públicos en términos del primer párrafo del artículo 36 de la presente Ley, queden precisados los derechos y acciones que corresponda ejercitar al fiduciario sobre los bienes fideicomitidos, las limitaciones que establezcan o que se deriven de derechos de terceros, así como los derechos que el fideicomitente se reserve y las facultades que fije en su caso, el Comité Técnico, el cual deberá existir obligadamente en los fideicomisos públicos a que se refiere el primer párrafo del artículo 36 de esta Ley.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2007*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2007*
 
 Las instituciones fiduciarias, a través del Delegado Fiduciario General, dentro de los seis meses siguientes a la constitución o modificación de los fideicomisos públicos a que se refiere el primer párrafo del artículo 36 de esta Ley, deberán someter a la dependencia encargada de la coordinación del sector al que pertenezcan, los proyectos de estructura administrativa o las modificaciones que se requieran.
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MARZO DE 2007*
-
 ###### ARTICULO 40.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MARZO DE 2007*
 
 Cuando por virtud de la naturaleza, especialización u otras circunstancias de los fideicomisos públicos a que se refiere el primer párrafo del artículo 36 de esta Ley, la institución fiduciaria requiera informes y controles especiales, de común acuerdo con la dependencia coordinadora de sector, instruirán al Delegado Fiduciario para:
 
@@ -351,9 +351,9 @@ IV. Presentar a la fiduciaria la información contable requerida para precisar l
 
 V. Cumplir con los demás requerimientos que de común acuerdo con la coordinadora de sector, le fije la fiduciaria.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2007*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2007*
 
 En los contratos de los fideicomisos públicos a que se refiere el primer párrafo del artículo 36 de la presente Ley, se deberán precisar las facultades especiales si las hubiere, que en adición a las que establece el Capítulo V de esta Ley, determine el Ejecutivo del Estado para el Comité Técnico, indicando en todo caso, cuáles asuntos requieren de la aprobación del mismo, para el ejercicio de acciones y derechos que correspondan al fiduciario, entendiéndose que las facultades del citado cuerpo colegiado, constituyen limitaciones para la institución fiduciaria.
 
@@ -361,9 +361,9 @@ La institución fiduciaria correspondiente deberá abstenerse de cumplir las res
 
 Cuando para el cumplimiento de la encomienda fiduciaria, se requiera la realización de actos urgentes, cuya omisión pueda causar notoriamente perjuicios al fideicomiso público de que se trate, si no es posible reunir al Comité Técnico por cualquier circunstancia, la institución fiduciaria correspondiente procederá a consultar al Gobierno del Estado, a través del coordinador de sector, quedando facultada para ejecutar aquellos actos que ésta autorice.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2007*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2007*
 
 En los contratos constitutivos de fideicomisos públicos a que se refiere el primer párrafo del artículo 36 de esta Ley, se deberá reservar al Gobierno Estatal, la facultad expresa de revocarlos, sin perjuicio de los derechos que correspondan a los fideicomisarios, o a terceros, salvo que se trate de fideicomisos constituidos por mandato de la ley o que la naturaleza de sus fines no lo permitan.
 
@@ -397,9 +397,9 @@ El programa institucional de la entidad paraestatal, se elaborará en los térmi
 
 Los presupuestos de las entidades paraestatales se formularán a partir de sus programas anuales, los que deberán contener la descripción detallada de objetivos, metas y unidades responsables de su ejecución y los elementos que permitan la evaluación sistemática de sus programas.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 En la formulación de sus presupuestos, la entidad paraestatal se sujetará a los lineamientos generales que en materia de gastos establezca la Coordinación de Planeación para el Desarrollo, así como a los lineamientos específicos que define la Coordinación de Sector. En el caso de compromisos derivados de compra o suministros que excedan el período anual del presupuesto, éste deberá contener la referencia precisa de esos compromisos con el objeto de contar con la perspectiva del desembolso a plazos mayores de un año.
 
@@ -509,9 +509,9 @@ XIV. Las que señalen las otras leyes, reglamentos, decretos, acuerdos y demás 
 
 #### CAPITULO VI · DEL CONTROL Y EVALUACION
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 El órgano de vigilancia de los organismos descentralizados, estará integrado por un Comisario Público Propietario y un Suplente, designados por la Coordinación de Contraloría.
 
@@ -527,9 +527,9 @@ II. Los Directores Generales, definirán las políticas de instrumentación de l
 
 III. Los demás servidores públicos del organismo, responderán dentro del ámbito de sus competencias, sobre el funcionamiento adecuado del sistema que controle las operaciones a su cargo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 59.
+
+*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
 
 Los órganos internos de control, serán parte integrante de la estructura del organismo descentralizado, sus acciones tendrán por objeto apoyar la función directiva y promover el mejoramiento de gestión del organismo; desarrollarán sus funciones conforme a los lineamientos que emita la Coordinación de Contraloría, de acuerdo con las siguientes bases:
 
@@ -539,9 +539,9 @@ II. Realizarán sus actividades de acuerdo a las reglas y bases que les permitan
 
 III. Examinarán y evaluarán sistemas, mecanismos y procedimientos de control; efectuarán revisiones y auditorías; vigilarán que el manejo y la aplicación de los recursos públicos se efectúe conforme a las disposiciones aplicables; presentarán al Director General, al órgano de gobierno y a las demás instancias internas de decisión, los informes resultantes de las auditorías, exámenes y evaluaciones realizados.
 
-*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 60.
+
+*REFORMADO PRIMER PARRAFO, P.O. 1 DE MARZO DE 2011*
 
 Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los órganos de control interno y contará con los comisarios públicos que designe la Coordinación de Contraloría, en los términos de los precedentes artículos de esta Ley.
 
@@ -551,9 +551,9 @@ Los fideicomisos públicos a que se refiere el artículo 40 de esta Ley, se ajus
 
 La dependencia coordinadora del sector, a través de su titular o representante, mediante su participación en los órganos de gobierno o consejo de administración de las paraestatales, podrá recomendar las medidas adicionales que estime pertinentes, sobre las acciones tomadas en materia de control.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2011*
-
 ###### ARTICULO 62.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2011*
 
 La Coordinación de Contraloría, podrá realizar visitas y auditorías a las entidades paraestatales, cualquiera que sea su naturaleza, a fin de supervisar el adecuado funcionamiento del sistema de control, el cumplimiento de las responsabilidades a cargo de cada uno de los niveles de la administración mencionados en el artículo 57 y en su caso, promover lo necesario para corregir las deficiencias u omisiones en que se hubiere incurrido.
 

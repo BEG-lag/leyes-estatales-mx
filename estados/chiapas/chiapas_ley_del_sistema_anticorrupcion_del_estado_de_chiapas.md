@@ -23,9 +23,9 @@ congress_last_reform: '2021-12-31'
 
 La presente Ley es de orden público, de observancia general en el territorio del Estado de Chiapas, y tiene por objeto establecer las bases de coordinación entre las autoridades de todos los Entes Públicos de la Entidad, para la integración, organización y funcionamiento del Sistema Anticorrupción del Estado de Chiapas, con el fin de prevenir, y sancionar las faltas administrativas, y los hechos de corrupción, así como investigar la fiscalización y control de recursos públicos, de conformidad con lo que establece la Constitución Política de los Estados Unidos Mexicanos, la Ley General del Sistema Nacional Anticorrupción, la Constitución Política del Estado de Chiapas, y demás disposiciones legales aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 095 DE FECHA 01 DE ABRIL DE 2020, DECRETO 204*
-
 ###### Artículo 2.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 095 DE FECHA 01 DE ABRIL DE 2020, DECRETO 204*
 
 El Sistema Anticorrupción del Estado de Chiapas, establecerá con los Entes Públicos, acciones que generen confianza a la población en general para fomentar una cultura de responsabilidad, participación ciudadana, transparencia, rendición de cuentas y acciones en el combate a la corrupción en la Entidad, constituyendo los objetivos siguientes para:
 
@@ -77,9 +77,9 @@ XI. Ley: A la Ley del Sistema Anticorrupción del Estado de Chiapas.
 
 #### Capítulo II · Principios que rigen el Servicio Público
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 095 DE FECHA 01 DE ABRIL DE 2020, DECRETO 204*
-
 ###### Artículo 4.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 095 DE FECHA 01 DE ABRIL DE 2020, DECRETO 204*
 
 Las disposiciones de la presente Ley, serán aplicables a los servidores públicos, quienes en el desempeño de sus funciones, se regirán bajo los siguientes principios rectores del servicio público: legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, eficiencia, eficacia, equidad, transparencia, rendición de cuentas, economía, integridad y competencia por mérito.
 
@@ -527,71 +527,71 @@ Participación en el Sistema Nacional de Fiscalización
 
 #### Capítulo Único · De su integración y funcionamiento
 
-*Reforma publicada en el P.O. Núm. 202, de fecha 31 de diciembre de 2021*
-
 ###### Artículo 35.
+
+*Reforma publicada en el P.O. Núm. 202, de fecha 31 de diciembre de 2021*
 
 El Órgano de Fiscalización Superior del Congreso del Estado y la Secretaría de la Honestidad y Función Pública, en términos de la Ley General del Sistema Nacional Anticorrupción, deberán colaborar en su correcta organización, funcionamiento, fortalecimiento y cumplir con las obligaciones y directrices que la citada Ley señale.
 
 Cuando sean elegidos para formar parte del Comité Rector del Sistema Nacional de Fiscalización, el Órgano de Fiscalización Superior del Congreso del Estado y la Secretaría de la Honestidad y Función Pública, asumirán las funciones y atribuciones que la Ley General del Sistema Nacional Anticorrupción señale.
 
-(Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
-
 ###### Artículo 36.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 37.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 38.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 39.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 40.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 41.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 42.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 43.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
+
+Se deroga.
 
 ###### Artículo 44.
 
-Se deroga.
-
 (Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
 
+Se deroga.
+
 ###### Artículo 45.
+
+(Se Deroga mediante P.O. Núm. 202, de fecha 31 de diciembre de 2021)
 
 Se deroga
 

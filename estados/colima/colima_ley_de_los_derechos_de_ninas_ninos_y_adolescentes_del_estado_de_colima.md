@@ -19,9 +19,9 @@ congress_last_reform: '2015-04-18'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 1º.
+
+*REFORMADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La presente Ley es de orden público, interés social y observancia general en el territorio del Estado de Colima, tiene su fundamento en el párrafo sexto del artículo 4º de la Constitución Política de los Estados Unidos Mexicanos, en los tratados internacionales firmados y ratificados por México especialmente en la Convención sobre los Derechos del Niño, así como en la Ley General de los Derechos de Niñas, Niños y Adolescentes y, en los artículos 1° y 3º de la Constitución Política del Estado Libre y Soberano de Colima, por lo que es reglamentaria en materia de derechos de niñas, niños y adolescentes.
 
@@ -595,9 +595,9 @@ III. Se tomará en consideración el grado de parentesco; la relación de afinid
 
 IV. Se procurará no separar a hermanas y hermanos, pero si hubiere necesidad de ello, se establecerán medidas para que mantengan vínculos de convivencia, contacto y comunicación permanente.
 
-*ADICIONADO DECRETO 377, P.O. 75, 25 NOVIEMBRE 2017*
-
 ###### Artículo 30 Bis.
+
+*ADICIONADO DECRETO 377, P.O. 75, 25 NOVIEMBRE 2017*
 
 Las niñas, niños y adolescentes acogidos en Centros de Asistencia Social públicos o privados, serán considerados expósitos o abandonados de manera total, una vez que hayan transcurrido sesenta días naturales sin que se reclamen derechos sobre ellos o se tenga información que permita conocer su origen. El término de sesenta días naturales correrá a partir de la fecha en que las niñas, niños y adolescentes ingresen al Centro de Asistencia Social Público o Privado. Se considera expósito a la niña, niño o adolescente que es colocado en una situación de desamparo por quienes conforme a la ley tengan la patria potestad de los mismos. Cuando la situación de desamparo se refiera a una niña, niño o adolecente cuyo origen se desconoce, se considerará abandonado.
 
@@ -613,9 +613,9 @@ Cuando se verifique cualquier tipo de violación a los derechos de niñas, niño
 
 Los procedimientos de adopción se desahogarán de conformidad a lo dispuesto en el Código Civil y Código de Procedimientos Civiles, ambos del Estado de Colima y demás legislación aplicable.
 
-*REFORMADO DECRETO 377, P.O. 75, 25 NOVIEMBRE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO DECRETO 377, P.O. 75, 25 NOVIEMBRE 2017*
 
 Corresponde al DIF Estatal, así como a los DIF Municipales, en coordinación con la Procuraduría de Protección, en el ámbito de sus respectivas competencias:
 
@@ -755,31 +755,31 @@ Las niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sa
 
 Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, la obligación primordial de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades del Estado, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas correspondientes.
 
-*ADICIONADO DECRETO 154, P.O. 58, SUP. 3, 10 SEPTIEMBRE 2016*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO DECRETO 154, P.O. 58, SUP. 3, 10 SEPTIEMBRE 2016*
 
 La edad mínima para contraer una relación conyugal, será a los 18 años de edad cumplidos, en ningún caso podrá dispensarse lo dispuesto en este artículo.
 
-*CAPITULO ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 483, P.O. 69, 04 SEPTIEMBRE 2021*
-
 #### CAPÍTULO VIII BIS · GARANTÍAS MÍNIMAS DE PROTECCIÓN DE LOS DERECHOS DE NIÑAS Y NIÑOS, HIJOS DE MUJERES Y HOMBRES PRIVADOS DE LA LIBERTAD.
 
-*ADICIONADO DECRETO 483, P.O. 69, 04 SEPTIEMBRE 2021*
+*CAPITULO ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 483, P.O. 69, 04 SEPTIEMBRE 2021*
 
 ###### Artículo 47 Ter.
 
-Las hijas y los hijos de mujeres privadas y hombres privados de su libertad tienen los mismos derechos que el resto de las niñas, niños y adolescentes, reconocidos por la Constitución y por los tratados internacionales de los que México sea parte.
-
 *ADICIONADO DECRETO 483, P.O. 69, 04 SEPTIEMBRE 2021*
+
+Las hijas y los hijos de mujeres privadas y hombres privados de su libertad tienen los mismos derechos que el resto de las niñas, niños y adolescentes, reconocidos por la Constitución y por los tratados internacionales de los que México sea parte.
 
 ###### Artículo 47 Quáter.
 
-Las autoridades penitenciarias en coordinación con las autoridades competentes de la materia de que se trate garantizarán a las hijas y los hijos de mujeres y hombres privados de su libertad el goce y disfrute de sus derechos, en los términos de lo previsto en la Ley Nacional de Ejecución Penal, atendiendo a los estándares constitucionales e internacionales en la materia.
-
 *ADICIONADO DECRETO 483, P.O. 69, 04 SEPTIEMBRE 2021*
 
+Las autoridades penitenciarias en coordinación con las autoridades competentes de la materia de que se trate garantizarán a las hijas y los hijos de mujeres y hombres privados de su libertad el goce y disfrute de sus derechos, en los términos de lo previsto en la Ley Nacional de Ejecución Penal, atendiendo a los estándares constitucionales e internacionales en la materia.
+
 ###### Artículo 47 Quinquies.
+
+*ADICIONADO DECRETO 483, P.O. 69, 04 SEPTIEMBRE 2021*
 
 Para garantizar la protección de los derechos de niñas y niños, hijos de mujeres y hombres privados de su libertad, las autoridades se apegarán a los siguientes principios y acciones, además de lo previsto en la presente Ley, velando por el interés superior de las niñas y los niños:
 
@@ -843,9 +843,9 @@ Las autoridades del Estado, con relación a lo dispuesto por el presente artícu
 
 Las autoridades del Estado y de los Municipios están obligadas a implementar medidas especiales para prevenir, sancionar y reparar las conductas previstas en este artículo para niñas, niños y adolescentes con discapacidad.
 
-*ARTÍCULO ADICIONADO, DECRETO 243, P.O. 11, 07 FEBRERO 2026*
-
 ###### Artículo 49 Bis.
+
+*ARTÍCULO ADICIONADO, DECRETO 243, P.O. 11, 07 FEBRERO 2026*
 
 Las autoridades estatales y municipales, en el ámbito de sus competencias, garantizarán el derecho de niñas, niños y adolescentes a estar protegidos contra la violencia digital, como parte de las medidas para promover el uso seguro de las tecnologías de la información y comunicación. Para tal efecto, dichas autoridades deberán diseñar, implementar y evaluar programas específicos orientados a la prevención y atención de la violencia digital contra niñas, niños y adolescentes.
 
@@ -1057,9 +1057,9 @@ En caso contrario, se estará a lo dispuesto en el Capítulo Único del Título 
 
 Las autoridades educativas del Estado, deberán adoptar medidas necesarias para garantizar la protección de los derechos de niñas, niños y adolescentes.
 
-*ADICIONADO DECRETO 190, P.O. 80, SUPL. NÚM. 1, 03 DICIEMBRE 2022*
-
 ###### Artículo 58 Bis.
+
+*ADICIONADO DECRETO 190, P.O. 80, SUPL. NÚM. 1, 03 DICIEMBRE 2022*
 
 Las niñas, niños y adolescentes indígenas y afromexicanas tienen derecho a una educación con un enfoque intercultural y plurilingüe, que valore sus lenguas maternas y sus culturas. Dicha educación se basará en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas; y contribuirá al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas nacionales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.
 
@@ -1439,9 +1439,9 @@ Para garantizar de forma prioritaria la asistencia social y protección consular
 
 En ningún caso una situación migratoria irregular de niña, niño o adolescente, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
 
-*ADICIONADO DECRETO 575, P.O. 76, SUP. 3, 20 OCTUBRE 2018*
-
 #### CAPÍTULO XXI · DEL DERECHO AL ACCESO A LAS TECNOLOGÍAS
+
+*ADICIONADO DECRETO 575, P.O. 76, SUP. 3, 20 OCTUBRE 2018*
 
 DE INFORMACIÓN Y COMUNICACIÓN
 
@@ -1457,9 +1457,9 @@ El Estado y los Municipios garantizarán a las niñas, niños y adolescentes su 
 
 Las niñas, niños y adolescentes tienen derecho al acceso y uso seguro del internet, como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento y no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones legales aplicables.
 
-*ADICIONADO CAPITULO INCLUYENDO ARTÍCULOS DECRETO 453, P.O. 29 MAYO 2021*
-
 #### CAPITULO XXII · DERECHO A UNA ALIMENTACIÓN SALUDABLE
+
+*ADICIONADO CAPITULO INCLUYENDO ARTÍCULOS DECRETO 453, P.O. 29 MAYO 2021*
 
 ###### Artículo 100 Bis 3.
 
@@ -1489,9 +1489,9 @@ TUTELA O GUARDA Y CUSTODIA DE NIÑAS, NIÑOS Y ADOLESCENTES
 
 Las autoridades del Estado y de los Municipios, en el ámbito de sus respectivas competencias están obligadas a proporcionar asistencia médica, psicológica y atención preventiva integrada a la salud, así como un traductor o intérprete en caso de ser necesario, asesoría jurídica y orientación social a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes o personas que los tengan bajo su responsabilidad, en cuanto a las obligaciones que establecen esta Ley y demás disposiciones aplicables.
 
-*REFORMADO DECRETO 464, P.O. 53, 22 JUNIO 2024*
-
 ###### Artículo 102.
+
+*REFORMADO DECRETO 464, P.O. 53, 22 JUNIO 2024*
 
 Son obligaciones de quienes ejercen la patria potestad, tutela o guarda y custodia, así como de las demás personas que por razón de sus funciones o actividades tengan bajo su cuidado niñas, niños o adolescentes, en proporción a su responsabilidad y, cuando sean instituciones públicas, conforme a su ámbito de competencia, las siguientes:
 
@@ -1967,9 +1967,9 @@ Para el mejor cumplimiento de sus funciones, el Sistema Estatal de Protección p
 
 El Reglamento de la presente Ley determinará las atribuciones especiales de cada una de las personas que funjan como miembros del Sistema Estatal de Protección.
 
-*REFORMADO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 125.
+
+*REFORMADO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La coordinación operativa del Sistema Estatal de Protección recaerá en un órgano administrativo desconcentrado de la Secretaría General de Gobierno, que ejercerá las funciones de Secretaría Ejecutiva.
 
@@ -2007,9 +2007,9 @@ XIV. Coordinar, con las Secretarías Ejecutivas de los Sistemas Municipales la a
 
 XV. Las demás que le encomiende el Presidente o el Sistema Estatal de Protección.
 
-*REFORMADO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 126.
+
+*REFORMADO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La persona titular de la Secretaría Ejecutiva será nombrada y removida libremente por la Presidencia del Sistema Estatal de Protección y deberá cumplir con los siguientes requisitos:
 
@@ -2045,13 +2045,13 @@ Los Ayuntamientos contarán con un programa de atención y con un área o servid
 
 La instancia a que se refiere el presente artículo coordinará a los servidores públicos municipales, cuando en la operación, verificación y supervisión de las funciones y servicios que les corresponden, detecten casos de violación a los derechos contenidos en la presente Ley, a efecto de que se dé vista a la Procuraduría de Protección de forma inmediata.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO III · DEL DIF ESTATAL Y LOS DIF MUNICIPALES
 
-*ADICIONADO 575, P.O. 76, 20 OCTUBRE 2018*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 ###### Artículo 129.
+
+*ADICIONADO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Corresponden al Estado y a los Ayuntamientos, a través de la Procuraduría de Protección y las Procuradurías Municipales, en coordinación con el DIF Estatal y los DIF Municipales, las siguientes atribuciones, sin perjuicio de lo previsto en las disposiciones legales aplicables:
 
@@ -2067,15 +2067,15 @@ V. Prestar apoyo mutuo, colaboración técnica y administrativa en las materias 
 
 VI. Las demás establecidas en otras disposiciones legales, relativas a la protección y restitución de derechos de las niñas, niños y adolescentes conforme al ámbito de su competencia.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO IV · DE LA PROCURADURÍA DE PROTECCIÓN DE NIÑAS,
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 NIÑOS Y ADOLESCENTES
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 130.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Para una efectiva protección y restitución de los derechos de niñas, niños y adolescentes, el Estado contará con la Procuraduría de Protección de Niñas, Niños y Adolescentes, como un organismo público descentralizado de la Administración Pública Estatal, con personalidad jurídica, patrimonio propio y autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objetivos y fines, sectorizado a la Secretaría General de Gobierno.
 
@@ -2083,23 +2083,23 @@ La Procuraduría de Protección es la institución única, indivisible y de buen
 
 La protección integral, a la que se refiere este artículo, abarcará como mínimo la atención médica y psicológica de niñas, niños y adolescentes, el seguimiento de sus actividades académicas y entorno social y cultural, y la inclusión, en su caso, de quienes ejerzan la patria potestad, tutela o guarda y custodia en las medidas de rehabilitación y asistencia.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 131.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Procuraduría de Protección tendrá legitimación procesal para ejercer ante la autoridad judicial competente las acciones pertinentes para proteger los derechos de niñas, niños y adolescentes, actuando de manera directa por conducto de la persona que funja como su titular en el Estado o a través de las y los profesionistas a quienes se les deleguen funciones para representar al organismo, cuya acreditación se realizará mediante simple oficio suscrito por el o la titular de la Procuraduría de Protección.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 132.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las actuaciones de la Procuraduría de Protección, son de interés público, por lo que, en el ejercicio de las mismas, podrá solicitar el auxilio de las autoridades de los tres órdenes de gobierno, las cuales estarán obligadas a proporcionarlo de conformidad con las disposiciones aplicables.
 
 Para la debida determinación, ejecución y seguimiento de las medidas de protección integral y de restitución de los derechos de las niñas, niños y adolescentes, la Procuraduría de Protección se coordinará con las autoridades administrativas de asistencia social, de los servicios de salud, de educación, de protección social, de cultura, deporte y con todas aquellas con las que sea necesario para de manera conjunta, garantizar los derechos de las niñas, niños y adolescentes.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 133.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El patrimonio de la Procuraduría de Protección, se constituirá por:
 
@@ -2113,15 +2113,15 @@ IV. Las donaciones, legados y herencias que se hicieran a su favor; y
 
 V. Todos los demás bienes que adquiera por cualquier otro medio legal.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 134.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El objetivo general de la Procuraduría de Protección es el de promover, proteger y restituir los derechos de las niñas, niños y adolescentes, a fin de contribuir a la mejora de las condiciones para el ejercicio y vigencia de dichos derechos en el Estado de Colima, de conformidad con la Constitución, los Tratados, la presente Ley, su Reglamento y demás disposiciones aplicables, observando los principios de universalidad, interdependencia, indivisibilidad y progresividad.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 135.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Los objetivos específicos de la Procuraduría de Protección son:
 
@@ -2133,9 +2133,9 @@ III. Prevenir la vulneración o restricción de los derechos de las niñas, niñ
 
 IV. Fortalecer las capacidades en las niñas, niños y adolescentes, como titulares de derechos.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 136.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las atribuciones de la Procuraduría de Protección son las siguientes:
 
@@ -2195,17 +2195,17 @@ XXVII. Asumir la Secretaría Técnica del Consejo Técnico de Adopciones del DIF
 
 XXVIII. Las demás que se deriven de la presente Ley o le sean conferidas por otras disposiciones aplicables.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 137.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las actuaciones practicadas por el Procurador o Procuradora y los titulares de las Subprocuradurías Regionales y Procuradurías Municipales, en ejercicio de sus facultades, tendrán el valor que se le otorga a los testimonios investidos de fe pública.
 
 El personal de la Procuraduría de Protección está obligado a guardar absoluta discreción y reserva acerca de los asuntos que en ella se traten.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 138.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Los servicios que presta la Procuraduría de Protección serán gratuitos, a excepción de los trámites o servicios que por disposición de ley tengan costo para los beneficiarios, y en sus procedimientos prevalecerán los principios del interés superior de la niñez, de protección a la familia, de protección de datos personales, de publicidad, de oralidad, de economía procesal, de inmediatez y de solución anticipada de conflictos.
 
@@ -2213,9 +2213,9 @@ Para los efectos de este artículo, el principio de publicidad se refiere a la d
 
 El personal de la Procuraduría de Protección desempeñará su labor con honradez y probidad y deberá guardar absoluta discreción y reserva de los asuntos que conozca con motivo de sus actividades como trabajadoras o trabajadores.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 139.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Procuraduría de Protección estará integrada por:
 
@@ -2275,9 +2275,9 @@ Adicionalmente, la Procuraduría de Protección podrá contar con las unidades a
 
 Las unidades, órganos e instancias que integran la estructura orgánica de la Procuraduría de Protección, de conformidad con sus atribuciones y facultades previstas en esta Ley, Reglamento y demás disposiciones legales aplicables, contarán con profesionistas en derecho, trabajo social y psicología, así como con el demás personal que se requiera para el ejercicio de sus atribuciones.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 140.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El Consejo Directivo, tiene como objetivo de facilitar la coordinación con los integrantes del mismo y supervisar el funcionamiento de la Procuraduría de Protección, por lo que tendrá las atribuciones siguientes:
 
@@ -2323,23 +2323,23 @@ XX. Integrar a propuesta del titular de la Procuraduría de Protección, las com
 
 XXI. Las demás que establezca esta Ley y su Reglamento, que sean necesarias para el ejercicio de las facultades anteriores.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 141.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El Consejo Directivo podrá integrar Comités Técnicos para el estudio y propuesta de mecanismos de coordinación interinstitucional en la atención de las tareas de protección y restitución de los derechos de niñas, niños y adolescentes que realicen la Procuraduría de Protección, o las instituciones integrantes del Sistema. Los Comités estarán formados por los representantes que al efecto designen las dependencias y entidades competentes.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 142.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El Consejo Directivo celebrará las sesiones ordinarias y extraordinarias que se requieran de conformidad con el Reglamento.
 
 En cuanto a la forma y términos en que operará el Consejo, así como las facultades de quienes lo integran, se estará a lo dispuesto en el Reglamento y demás disposiciones legales aplicables.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 143.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El titular de la Procuraduría de Protección cumplirá con las atribuciones señaladas en el artículo 136 y, ejercerá las facultades siguientes:
 
@@ -2369,17 +2369,17 @@ XII. Promover la coordinación operativa de las Procuradurías Municipales y las
 
 XIII. Las demás que se deriven de esta Ley y su Reglamento, demás disposiciones legales aplicables, así como las que le gire el Consejo.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 144.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El titular de la Procuraduría de Protección podrá cumplir con las atribuciones y ejercer sus facultades de manera directa o, para la mejor atención y despacho de los asuntos de su competencia, podrá delegarlas por conducto de quienes funjan como titulares de las áreas de apoyo previstas por esta Ley en los incisos b), c), d), e), f), g), h), i) y j) del artículo 139 fracción II y, en su caso, por los demás servidores públicos señalados en el Reglamento Interior, quienes estarán facultados para representar jurídicamente a la Procuraduría de Protección en cualquier procedimiento jurisdiccional o administrativo en que ésta intervenga, excepto cuando se trate de atribuciones indelegables de su titular.
 
 En los casos en que las leyes exijan la ratificación de determinada actuación jurisdiccional o administrativa, se entenderán ratificadas por el titular de la Procuraduría de Protección, todas las actuaciones que se desahoguen por los titulares de las áreas de apoyo previstas por esta Ley y su Reglamento.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 145.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Son requisitos de elegibilidad para ser titular de la Procuraduría de Protección los siguientes:
 
@@ -2393,21 +2393,21 @@ IV. No haber sido sentenciado por delito doloso o inhabilitado como servidor pú
 
 El titular de la Procuraduría de Protección será nombrado y removido libremente por el titular del Poder Ejecutivo del Estado, a propuesta del Consejo Directivo.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 146.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Procuraduría de Protección contará con un Órgano Interno de Control encargado de promover y fortalecer su buen funcionamiento, mediante la inspección, vigilancia, evaluación, fiscalización y control interno, por lo que ejercerá las facultades de prevención, corrección, investigación y, en su caso sanción, en materia de actos u omisiones que pudieran constituir responsabilidades administrativas, en términos del artículo 109 de la Constitución Federal y su correlativo de la Constitución del Estado.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 147.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La persona encargada del Órgano Interno de Control será nombrada y, en su caso, removida por la Contraloría General del Estado, de conformidad con la Ley Orgánica de la Administración Pública del Estado.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 148.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Aparte de las atribuciones previstas en las disposiciones legales aplicables, quien funja como titular del Órgano Interno de Control, tendrá las atribuciones siguientes:
 
@@ -2429,15 +2429,15 @@ VIII. Tener a su cargo la Unidad de Transparencia; y
 
 IX. Las demás que le correspondan conforme a las disposiciones legales aplicables.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 149.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 En el supuesto de que el Órgano Interno de Control tenga conocimiento de hechos u omisiones que pudieran ser constitutivos de una falta administrativa, deberá de investigar, substanciar y, en su caso, sancionar directamente o tramitar la sanción que corresponda, ante el Tribunal de Justicia Administrativa del Estado, de conformidad con la Ley General de Responsabilidades Administrativas y, la Ley de Justicia Administrativa del Estado de Colima.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 150.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las personas a quienes refiere esta Ley en su artículo 139, fracción II, incisos b), c) d), e), f), g), h), i), y j) serán nombradas y removidas por el Consejo Directivo, a propuesta de la persona titular de la Procuraduría de Protección y, deberán satisfacer como mínimo los siguientes requisitos:
 
@@ -2449,19 +2449,19 @@ III. Tener experiencia mínima de seis años en materia de procuración de justi
 
 IV. No haber sido sentenciado por delito doloso o inhabilitado como servidor público.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO V · DEL PERSONAL ENCARGADO DE LA REPRESENTACIÓN Y RESTITUCIÓN DE DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 ###### Artículo 151.
 
-El personal encargado de la representación y restitución de derechos, de niños, niñas y adolescentes, dependientes de la Procuraduría de Protección, tienen a su cargo la función de promover, proteger y defender los derechos humanos reconocidos en nuestro sistema jurídico.
-
 *ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
+El personal encargado de la representación y restitución de derechos, de niños, niñas y adolescentes, dependientes de la Procuraduría de Protección, tienen a su cargo la función de promover, proteger y defender los derechos humanos reconocidos en nuestro sistema jurídico.
+
 ###### Artículo 152.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Para ser encargado de la representación y restitución de derechos, de niñas, niños y adolescentes se requiere:
 
@@ -2481,9 +2481,9 @@ VII. Acreditar conocimientos suficientes en la promoción, protección y defensa
 
 VIII. Los demás requisitos que establezca la Procuraduría de Protección.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 153.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Son facultades de los encargados de la representación y restitución de derechos, de niños, niñas y adolescentes:
 
@@ -2505,31 +2505,31 @@ VIII. Realizar las citaciones y entrevistas que sean necesarias para valorar las
 
 IX. Las demás que tengan como propósito la promoción, defensa y protección de los derechos humanos de niños, niñas y adolescentes.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 154.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Los servicios brindados por los encargados de la representación y restitución de derechos serán gratuitos, quedando prohibida la participación de gestores e intermediarios.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 155.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Todas las personas, las dependencias y entidades estatales y municipales y las organizaciones de la sociedad civil están obligadas a colaborar con los encargados de la representación y restitución de derechos, de niños, niñas y adolescentes cuando sean requeridos, previo mandamiento escrito debidamente fundado y motivado.
 
 Todo aquel que desobedezca u obstaculice el ejercicio de las facultades de los encargados de la representación y restitución de derechos, de niños, niñas y adolescentes serán sujetos de sanción administrativa o penal, según corresponda en cada caso concreto.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO VI · MEDIDAS DE PROTECCIÓN ESPECIAL Y
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 MEDIDAS URGENTES DE PROTECCIÓN ESPECIAL
 
 DE LAS NIÑAS, NIÑOS Y ADOLESCENTES
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 156.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El Estado a través de la presente Ley, regulará las medidas de protección especial y las medidas urgentes de protección especial, definiéndolas como aquellas actitudes y decisiones susceptibles de implementación, por los órganos del Estado, a manera de mecanismos jurídico administrativos, tendentes a hacer efectivo el cuidado y protección de las niñas, niños y adolescentes que se encuentren en situaciones de vulnerabilidad por circunstancias específicas de carácter socioeconómico, alimentario, psicológico, físico y discapacidad, identidad cultural, origen étnico o nacional, situación migratoria o apátrida, o bien relacionadas con aspectos de género, preferencia sexual, creencias religiosas o prácticas culturales, u otros que restrinjan o limiten el ejercicio de sus derechos. El objetivo primordial de las medidas de protección, consiste en posibilitar el acceso a los servicios del Estado a las niñas, niños y adolescentes, a quienes se les hayan vulnerado sus derechos de niñez, para lograr en cada caso su restitución.
 
@@ -2579,55 +2579,55 @@ Dentro de las 24 horas siguientes a la imposición de la medida urgente de prote
 
 Para la imposición de las medidas urgentes de protección, el titular de la Procuraduría de Protección podrá solicitar el auxilio de las instituciones policiales competentes.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 157.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La imposición de las medidas de protección a que se refiere este capítulo, tendrá una duración máxima de sesenta días naturales, prorrogables hasta por treinta días más.
 
 Cuando hubiere desaparecido la causa que dio origen a la medida decretada, se podrá solicitar a la autoridad que la determinó que la deje sin efectos.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 158.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 De conformidad con el artículo 118 de esta Ley, la Procuraduría de Protección o, sus Subprocuradurías Regionales, podrán solicitar a las autoridades competentes, la imposición de las medidas de protección especial y de aquellas con carácter urgente.
 
 Las Procuradurías Municipales también podrán solicitar las medidas de protección especial y, aquellas con carácter de urgente, salvo la señalada en la fracción II, inciso a), del artículo 156 de esta Ley.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 159.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Cuando exista un riesgo inminente contra la vida, la integridad personal o la libertad de niñas, niños y adolescentes, la Procuraduría de Protección o sus Subprocuradurías Regionales y las Procuradurías Municipales, de conformidad con lo previsto en la Ley General, esta Ley y su Reglamento, podrán solicitar la imposición de medidas urgentes de protección especial a la Fiscalía General o, a la Delegación de la Procuraduría General de la República correspondientes, las cuales deberán decretarlas dentro de las tres horas siguientes a la recepción de la solicitud, dando aviso de inmediato al órgano jurisdiccional competente, que deberá pronunciarse sobre la procedencia, modificación o cancelación de los efectos de la medida que se encuentre vigente, dentro de las veinticuatro horas siguientes a la imposición de la misma.
 
 Las medidas urgentes de protección especial, podrán ser sustituidas, modificadas o revocadas por la autoridad que las dictó, conforme al procedimiento establecido en el Reglamento y demás disposiciones legales aplicables.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 160.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 En términos de esta Ley y su Reglamento, el titular de la Procuraduría de Protección o de sus Subprocuradurías Regionales podrán, fundada y motivadamente, bajo su más estricta responsabilidad, ordenar la aplicación de medidas urgentes de protección especial, cuando exista riesgo inminente contra la vida, integridad personal o la libertad de niñas, niños o adolescentes, dando aviso de inmediato a la Fiscalía General o, en su caso, a la Delegación de la Procuraduría General de la República y al órgano jurisdiccional competente, los cuales deberán pronunciarse sobre la procedencia, modificación o cancelación de los efectos de la medida urgente de protección especial que se encuentre vigente, dentro de las veinticuatro horas siguientes a la imposición de la misma.
 
 En el supuesto de que el órgano jurisdiccional determine la cancelación de alguna medida urgente de protección especial ordenada por la Procuraduría de Protección o, de sus Subprocuradurías Regionales, la misma será revocada, una vez que surta efectos la notificación de la determinación judicial respectiva y, procederá a solicitar a la autoridad encargada de su ejecución, que se restituyan las cosas al estado en que se encontraban, previo a la aplicación de la medida en cuestión.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 161.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Una vez dictadas las medidas de protección especial y, en respeto a los derechos de participación, seguridad jurídica y debido proceso, se informará a las niñas, niños y adolescentes involucrados, respecto al estado y situación legal en el caso concreto, mediante el uso de lenguaje claro, sencillo y comprensible, acorde a su edad, desarrollo cognoscitivo y demás circunstancias particulares.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 162.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El titular de la Procuraduría de Protección podrá solicitar la imposición de las medidas de protección especial y, ordenar aquellas con carácter urgente, en todo el Estado de Colima. Los titulares de las Subprocuradurías Regionales y de las Procuradurías Municipales están facultados para solicitar la imposición de las referidas medidas urgentes, en el ámbito territorial al que se circunscribe su competencia, con la salvedad prevista en esta Ley.
 
 En caso de concurrencia, resolverá la autoridad que haya prevenido primero en el conocimiento de los hechos, que motivaron la imposición de las medidas de protección especial en un caso concreto.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 163.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las autoridades competentes podrán imponer una o más medidas especiales de protección especial o, de aquellas con carácter urgente, conforme a los criterios de razonabilidad y, en su caso, al principio de progresividad, en términos de los tratados internacionales firmados y ratificados por el Estado Mexicano, la Constitución Federal y esta Ley, justificando la procedencia de las referidas medidas, en los hechos y fundamentos de derecho aplicables, de acuerdo a las particularidades del caso concreto, a fin, proteger la seguridad e integridad personal de la niña, niño o adolescente involucrado y, de restituirle en el goce y ejercicio de sus derechos.
 
@@ -2637,9 +2637,9 @@ En caso de incumplimiento de las medidas urgentes de protección especial, el ti
 
 Las Subprocuradurías Regionales y las Procuradurías Municipales se encargarán del seguimiento a las medidas especiales de protección impuestas por la autoridad competente, revisarán su aplicación y evaluarán la efectividad durante su vigencia, en relación con la finalidad que se tuvo al momento de decretarlas.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 164.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Procuraduría de Protección o sus Subprocuradurías Regionales podrán, a petición de las Procuradurías Municipales, la Fiscalía General, de las autoridades en los tres órdenes de gobierno o de los particulares, ejercer la facultad de atracción para conocer de casos relacionados con los derechos de las niñas, niños y adolescentes que revistan de características especiales, entendiéndose como tales, a aquellos que por la naturaleza de los hechos se consideren de interés o trascendencia.
 
@@ -2647,31 +2647,29 @@ La facultad de atracción es de naturaleza discrecional y será ejercida caso po
 
 Para la sustanciación a las peticiones de medidas de protección especial, se estará a lo dispuesto en la presente Ley y su Reglamento.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 165.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Procuraduría de Protección por si o a través de los Defensores representantes y de restitución de derechos de niñas, niños y adolescentes podrá girar citatorios, realizar investigaciones e implementar las acciones necesarias para constatar los hechos denunciados, detectados o recibidos, para lo cual se apoyará del cuerpo especializado de seguridad pública y/o de las autoridades competentes.
 
 La Procuraduría deberá levantar acta circunstanciada de las diligencias que lleve a cabo para la investigación de cada uno de los casos, y recabará las pruebas fehacientes que fueren necesarias para dar cumplimiento a lo dispuesto en esta Ley.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 166.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Una vez que se tenga información sobre un posible riesgo, amenaza, afectación restricción o vulneración de los derechos de un niño, niña, o adolescente, se podrá solicitar al personal del cuerpo especializado de seguridad pública que realicen la investigación que sea necesaria para diagnosticar la situación de sus derechos.
 
 Así mismo, cuando sea necesario, se solicitará a los departamentos de trabajo social y psicología la práctica de los exámenes que se estimen necesarios.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 167.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El Estado, a través de los encargados de los centros de asistencia social, con que el DIF cuente para ello, ejercerá la guarda y custodia de niños, niñas y adolescentes en los centros de asistencia pública o privada, así como con familias de acogimiento pre–adoptivas que determine para tal efecto, privilegiando cuando esto sea posible que los hermanos queden juntos, en tanto no se resuelva en definitiva la situación jurídica.
 
 El personal de la Procuraduría realizará visitas periódicas a los lugares a que se refiere el párrafo que antecede, a efecto de vigilar la atención y cuidados que se brinden a niños, niñas y adolescentes, pudiendo llevar a cabo las acciones conducentes a su protección y salvaguarda.
-
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 #### CAPÍTULO VII · DEL CUERPO ESPECIALIZADO DE SEGURIDAD PÚBLICA
 
@@ -2679,17 +2677,19 @@ El personal de la Procuraduría realizará visitas periódicas a los lugares a q
 
 ###### Artículo 168.
 
-Para el cumplimiento de sus atribuciones, la Procuraduría de Protección se apoyará en un Cuerpo Especializado de Seguridad Pública, como área adscrita, cuyo objetivo consta en prevenir e investigar las afectaciones por restricción o vulneración de los derechos a niñas, niños y adolescentes.
-
 *ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
+Para el cumplimiento de sus atribuciones, la Procuraduría de Protección se apoyará en un Cuerpo Especializado de Seguridad Pública, como área adscrita, cuyo objetivo consta en prevenir e investigar las afectaciones por restricción o vulneración de los derechos a niñas, niños y adolescentes.
 
 ###### Artículo 169.
 
-Las personas que integren el Cuerpo Especializado de Seguridad Pública actuarán bajo el mando directo del Procurador o Procuradora de Protección y bajo la coordinación del Consejo Estatal de Seguridad Pública del Estado de Colima, de conformidad con las disposiciones legales aplicables.
-
 *ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
+Las personas que integren el Cuerpo Especializado de Seguridad Pública actuarán bajo el mando directo del Procurador o Procuradora de Protección y bajo la coordinación del Consejo Estatal de Seguridad Pública del Estado de Colima, de conformidad con las disposiciones legales aplicables.
+
 ###### Artículo 170.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Los requisitos de ingreso y permanencia para quienes integren el Cuerpo Especializado de Seguridad Pública, serán los mismos que se establecen en el artículo 65 de la Ley del Servicio Profesional de Carrera en Procuración de Justicia, con la salvedad que refiere al grado de estudios y la especialización para el tratamiento de hechos relacionados con restricción o vulneración de derechos de niñas, niños y adolescentes, para lo cual será necesario:
 
@@ -2697,41 +2697,41 @@ I. Contar con título y cédula profesional, que acredite haber concluido la lic
 
 II. Haber cursado y aprobado el curso de especialización respectivo.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 171.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las personas que integren el Cuerpo Especializado de Seguridad Pública serán nombrados y removidos de conformidad con las disposiciones del servicio profesional de carrera en materia de Seguridad Pública y Procuración de Justicia del Estado de Colima y demás disposiciones aplicables, siempre que se encuentren dentro de dicho régimen, en caso contrario podrán ser nombrados y removidos libremente por la persona Titular de la Procuraduría de Protección.
 
 El Centro de Profesionalización, Acreditación, Certificación y Carrera dependiente de la Fiscalía General del Estado, así como el Instituto Superior de Estudios de Seguridad Pública del Estado de la Secretaría de Seguridad Pública, serán los responsables de establecer y operar el Servicio Profesional de Carrera Policial de la Procuraduría de Protección, para lo cual se tomarán las medidas o celebrarán los convenios de colaboración que sean necesarios.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 172.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La persona que funja como titular de la Procuraduría de Protección, planeará y determinará la distribución y organización del personal especializado de seguridad pública a su cargo.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO VIII · DE LA RESTITUCIÓN DE LOS DERECHOS
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 DE NIÑAS, NIÑOS Y ADOLESCENTES
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 173.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 De conformidad con esta Ley y su Reglamento, la Procuraduría de Protección, sus Subprocuradurías Regionales y las Procuradurías Municipales se encargarán, de acuerdo a su competencia, de la determinación, coordinación y seguimiento a las medidas de protección especial, a fin de garantizar la restitución de los derechos vulnerados o restringidos de las niñas, niños y adolescentes.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 174.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La restitución de derechos tiene como objetivo proteger y restituir de manera integral los derechos vulnerados o restringidos de las niñas, niños y adolescentes, mediante el apoyo y colaboración coordinada de las autoridades de los tres órdenes de gobierno, en la implementación de las medidas de protección especial necesarias para la ejecución y seguimiento del Plan de Restitución, conforme a las características del caso concreto.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 175.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 En términos de esta Ley, cualquier persona que tenga conocimiento de hechos que vulneren, restrinjan o pongan en peligro derechos de niñas, niños y adolescentes, anónimamente o de manera personal, por escrito, vía telefónica o por correo electrónico tendrá la obligación de denunciar ante la Procuraduría de Protección, sus Subprocuradurías Regionales o, las Procuradurías Municipales; debiendo proporcionar como mínimo, la información siguiente:
 
@@ -2745,9 +2745,9 @@ IV. Descripción de los hechos que constituyen la posible vulneración, o restri
 
 V. Domicilio o descripción del lugar donde ocurren los hechos.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 176.
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Para la protección y restitución integral de los derechos de niñas, niños y adolescentes, la Procuraduría de Protección, sus Subprocuradurías Regionales o, las Procuradurías Municipales, solicitarán la colaboración y apoyo de los tres órdenes de gobierno y del sector social y privado, conforme a lo siguiente:
 
@@ -2767,9 +2767,9 @@ VII. Dar seguimiento a cada una de las medidas y acciones señaladas en el plan 
 
 Para efectos de este artículo, la Procuraduría de Protección, sus Subprocuradurías Regionales y las Procuradurías Municipales se sujetarán al procedimiento establecido en el Reglamento respectivo y en las disposiciones legales aplicables.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO IX · DE LA ATENCIÓN A NIÑAS, NIÑOS Y ADOLESCENTES
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 A QUIENES SE LES ATRIBUYA LA COMISIÓN O PARTICIPACIÓN
 
@@ -2779,37 +2779,37 @@ DE UN HECHO SEÑALADO COMO DELITO EN LA LEY PENAL
 
 De conformidad con la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, la Procuraduría de Protección, sus Subprocuradurías Regionales y las Procuradurías Municipales, intervendrán en aquellos casos en los que la autoridad competente advierta el posible riesgo, vulneración o restricción de los derechos de las niñas o niños menores de doce años de edad, a quienes se les atribuya la comisión o participación de un hecho señalado como delito en las leyes penales.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO X · DE LOS MEDIOS ALTERNOS DE SOLUCIÓN DE CONTROVERSIAS
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 ###### Artículo 178.
 
-En términos de la Ley de Justicia Alternativa del Estado de Colima y la Ley de Justicia Penal Restaurativa del Estado de Colima, a fin de colaborar al fomento de la convivencia armónica y una cultura de paz social, la Procuraduría de Protección, con el apoyo del Centro Estatal de Solución Alternativa de Conflictos del Poder Judicial y de la Dirección de Soluciones Alternas de la Fiscalía General o, mediante el propio personal debidamente certificado, brindará el servicio de solución de conflictos en materia familiar donde se vean involucrados derechos vulnerados o restringidos de niñas, niños y adolescentes, con la aplicación de medios alternos de mediación y conciliación, previo o complementariamente a los procedimientos jurisdiccionales, solucionando las controversias priorizando el diálogo conforme a procedimientos basados en la oralidad, la economía procesal, la confidencialidad y, a los principios de no obligatoriedad, imparcialidad, buena fe y equidad entre las partes.
-
 *ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
+En términos de la Ley de Justicia Alternativa del Estado de Colima y la Ley de Justicia Penal Restaurativa del Estado de Colima, a fin de colaborar al fomento de la convivencia armónica y una cultura de paz social, la Procuraduría de Protección, con el apoyo del Centro Estatal de Solución Alternativa de Conflictos del Poder Judicial y de la Dirección de Soluciones Alternas de la Fiscalía General o, mediante el propio personal debidamente certificado, brindará el servicio de solución de conflictos en materia familiar donde se vean involucrados derechos vulnerados o restringidos de niñas, niños y adolescentes, con la aplicación de medios alternos de mediación y conciliación, previo o complementariamente a los procedimientos jurisdiccionales, solucionando las controversias priorizando el diálogo conforme a procedimientos basados en la oralidad, la economía procesal, la confidencialidad y, a los principios de no obligatoriedad, imparcialidad, buena fe y equidad entre las partes.
 
 ###### Artículo 179.
 
-La Procuraduría de Protección aplicará los medios alternos de solución de controversias, apegándose a los procedimientos y restricciones previstas en la normatividad de la materia y demás disposiciones aplicables, conforme al principio del interés superior de las niñas, niños y adolescentes y, el respeto a su derecho de participación, conforme a la edad, nivel cognoscitivo y grado de madurez.
-
 *ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
+La Procuraduría de Protección aplicará los medios alternos de solución de controversias, apegándose a los procedimientos y restricciones previstas en la normatividad de la materia y demás disposiciones aplicables, conforme al principio del interés superior de las niñas, niños y adolescentes y, el respeto a su derecho de participación, conforme a la edad, nivel cognoscitivo y grado de madurez.
 
 ###### Artículo 180.
 
-Las actuaciones que tengan lugar en la Procuraduría de Protección, relativas a la aplicación de medios alternos de solución de controversias, serán confidenciales y no podrán ser utilizadas como medio de prueba en otros procedimientos administrativos o jurisdiccionales, excepción hecha de los acuerdos y resoluciones que se adopten. Asimismo, las personas que se desempeñen como mediadores o conciliadores, no podrán ser compelidos a declarar como testigos.
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+Las actuaciones que tengan lugar en la Procuraduría de Protección, relativas a la aplicación de medios alternos de solución de controversias, serán confidenciales y no podrán ser utilizadas como medio de prueba en otros procedimientos administrativos o jurisdiccionales, excepción hecha de los acuerdos y resoluciones que se adopten. Asimismo, las personas que se desempeñen como mediadores o conciliadores, no podrán ser compelidos a declarar como testigos.
 
 #### CAPÍTULO XI · DE LA PARTICIPACIÓN DE LA PROCURADURÍA
 
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
 DE PROTECCIÓN EN LOS PROCESOS DE ADOPCIÓN
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 181.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 En el proceso administrativo de adopción, la Procuraduría de Protección deberá integrar el expediente técnico de adopción conforme el procedimiento establecido para el efecto y cumpliendo con los requisitos previstos en esta Ley, su reglamento y demás disposiciones legales aplicables.
 
@@ -2817,9 +2817,9 @@ La Procuraduría de Protección iniciará de manera inmediata el juicio de adopc
 
 Una vez concluido el procedimiento judicial, la Procuraduría de Protección realizará el seguimiento que establece la legislación civil aplicable, con la finalidad de verificar que el niño, niña o adolescente, ha logrado su integración plena a su nuevo núcleo familiar, de conformidad con el procedimiento al que se refiere el reglamento de esta Ley.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 182.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Procuraduría de Protección llevará a cabo el registro de los procesos de adopción que promueva ante las autoridades jurisdiccionales competentes, con el objeto de conservar la información correspondiente a los orígenes de la niña, niño o adolescente adoptado, incluyendo la identidad de su madre y padre, su historia médica y de su familia. Además, conservará los datos de identificación del proceso, incluyendo la autoridad jurisdiccional que autorizó la adopción, así como la información correspondiente de la madre y padre adoptivos. La información obtenida tendrá el carácter de confidencial y sólo será proporcionada en los siguientes supuestos:
 
@@ -2827,15 +2827,15 @@ I. Para cumplir los fines previstos por el Código Civil para el Estado de Colim
 
 II. Cuando sea solicitada vía oficio por las diversas autoridades administrativas competentes en el tema de adopciones, con el único fin de llevar a cabo su registro, control y estadística.
 
-*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO XII · DE LAS AUTORIDADES DE PRIMER CONTACTO
+
+*ADICIONADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Y PROCURADURÍAS MUNICIPALES
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 183.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Los Municipios contarán Autoridades de Primer Contacto y Procuradurías Municipales cuya adscripción orgánica y naturaleza jurídica será determinada por el Ayuntamiento con consentimiento del respectivo Cabildo, en términos de la presente Ley y las disposiciones legales aplicables, a fin de permitir la desconcentración regional de los servicios de la Procuraduría de Protección y se logre la mayor presencia y cobertura posible en los municipios del Estado.
 
@@ -2843,9 +2843,9 @@ La persona que funja como titular de la Presidencia Municipal, actuando en cará
 
 La persona que funja como titular de la Procuraduría de Protección, nombrará en términos de esta Ley a quien funja como titular de la Procuraduría Municipal.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 184.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Para el cumplimiento de sus atribuciones, las Procuradurías Municipales, contarán con la estructura siguiente como mínimo:
 
@@ -2855,9 +2855,9 @@ II. Áreas de Protección y Restitución de Derechos de Niñas, Niños y Adolesc
 
 III. Áreas de Trabajo Social y Psicología.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 185.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 En coordinación con la Procuraduría de Protección y, en el ámbito de su competencia, son atribuciones de las Procuradurías Municipales, las siguientes:
 
@@ -2889,9 +2889,9 @@ XI. Solicitar a la autoridad competente la imposición de las medidas de apremio
 
 XII. Las demás que se deriven de la presente Ley o le sean conferidas por otras disposiciones aplicables.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 186.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Son requisitos de elegibilidad para ser titular de la Procuraduría Municipal los siguientes:
 
@@ -2903,25 +2903,25 @@ III. Contar con al menos cinco años de experiencia en materia de procuración d
 
 IV. No haber sido sentenciado por delito doloso o inhabilitado para el servicio público.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 187.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Respecto a la forma y términos en que se llevará a cabo la coordinación operativa entre la Procuraduría de Protección y las Procuradurías Municipales, se estará a lo dispuesto en el Reglamento Interior de la Procuraduría de Protección y demás disposiciones legales aplicables.
 
-*REFORMADO Y REUBICADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO XIII · DE LOS ORGANISMOS DE PROTECCIÓN DE LOS DERECHOS HUMANOS
 
-*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+*REFORMADO Y REUBICADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 ###### Artículo 188.
 
+*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
 La Comisión de Derechos Humanos del Estado de Colima, en la medida de sus posibilidades, deberá establecer una Visitaduría para los derechos de la niñez y la adolescencia, con personal especializado, a fin de que funja como un área especializada encargada, conforme al ámbito de su competencia, de la protección efectiva, observancia, promoción, estudio y divulgación de los derechos de las niñas, niños y adolescentes, con base al principio del interés superior de la niñez y adolescencia.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 189.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 La Visitaduría tendrá las atribuciones siguientes:
 
@@ -2949,37 +2949,37 @@ XI. Preparar y publicar opiniones, recomendaciones e informes, ya sea a petició
 
 XII. Las demás que se establezcan en la Ley Orgánica de la Comisión de los Derechos Humanos del Estado de Colima y su Reglamento Interno.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 190.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El titular de la Visitaduría será nombrado por el Consejo Consultivo de la Comisión de Derechos Humanos del Estado de Colima, de conformidad con los requisitos previstos para el efecto en la Ley Orgánica de la Comisión de Derechos Humanos del Estado de Colima.
 
-*REFORMADO Y REUBICADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPÍTULO XIV · DEL PROGRAMA ESTATAL
 
-*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+*REFORMADO Y REUBICADO DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 ###### Artículo 191.
 
-Las autoridades del Estado y de los Municipios, en el ámbito de sus respectivas competencias, a través del Sistema Estatal de Protección, así como los sectores privado y social, participarán en la elaboración y ejecución del Programa, el cual deberá ser acorde con el Plan Nacional de Desarrollo, el Programa Nacional y con la presente Ley.
-
 *REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
+Las autoridades del Estado y de los Municipios, en el ámbito de sus respectivas competencias, a través del Sistema Estatal de Protección, así como los sectores privado y social, participarán en la elaboración y ejecución del Programa, el cual deberá ser acorde con el Plan Nacional de Desarrollo, el Programa Nacional y con la presente Ley.
 
 ###### Artículo 192.
 
-El Programa preverá acciones de mediano y largo alcance, indicando los objetivos, estrategias y líneas de acción prioritarias, observando en todo momento lo dispuesto por el Programa Nacional.
-
 *REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
+
+El Programa preverá acciones de mediano y largo alcance, indicando los objetivos, estrategias y líneas de acción prioritarias, observando en todo momento lo dispuesto por el Programa Nacional.
 
 ###### Artículo 193.
 
-El Programa deberá incluir mecanismos transparentes que permitan su evaluación y seguimiento, así como de participación ciudadana y será publicado en el Periódico Oficial "El Estado de Colima".
-
 *REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
+El Programa deberá incluir mecanismos transparentes que permitan su evaluación y seguimiento, así como de participación ciudadana y será publicado en el Periódico Oficial "El Estado de Colima".
+
 ###### Artículo 194.
+
+*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 El Sistema Estatal de Protección y Municipales, contarán con órganos consultivos de apoyo, en los que participarán las autoridades competentes y representantes de los sectores social y privado, para la implementación y aplicación de los programas.
 
@@ -2987,15 +2987,15 @@ El Sistema Estatal de Protección y Municipales, contarán con órganos consulti
 
 #### CAPÍTULO ÚNICO · DE LAS INFRACCIONES Y SANCIONES ADMINISTRATIVAS
 
-*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 195.
+
+*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 En cuanto a las infracciones y sanciones que resulten aplicables en el ámbito de sus respectivas competencias y, los procedimientos para su imposición e impugnación, así como las autoridades competentes respectivas, se estará a lo dispuesto por el Título Cuarto de la Constitución Federal, la Ley General de Responsabilidades Administrativas, la Constitución Política del Estado y la Ley de Justicia Administrativa del Estado de Colima.
 
-*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 196.
+
+*REFORMADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Quienes se desempeñen en el servicio público estatal o municipal, o cualquier persona que realice un empleo, cargo o comisión en ambos órdenes de gobierno y, que con motivo del ejercicio de sus facultades, funciones o actividades, incurran en uno o varios de los supuestos señalados como infracciones en la presente Ley y su Reglamento, serán responsables de toda acción indebida u omisión en el ejercicio de su actividad, haciéndose acreedores a las sanciones administrativas y de otra índole que correspondan, de conformidad con las disposiciones legales aplicables.
 
@@ -3013,9 +3013,9 @@ V. Las demás contravenciones a lo dispuesto en esta Ley y su Reglamento, que po
 
 No se considerarán como negación al ejercicio de un derecho, las molestias que sean consecuencia de sanciones legales, que sean inherentes o incidentales a éstas o, derivadas de un acto legítimo de autoridad.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 197.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Las madres, padres, tutores, cuidadores, adulto significativo o cualquier otra persona que infrinja de modo alguno las disposiciones de esta ley, incumpla con las obligaciones establecidas en la Ley General respecto de quienes ejercen la patria potestad, tutela o guarda y custodia de niños, niñas y adolescentes, la Procuraduría de Protección, con independencia de las sanciones que prevean otras leyes, podrá promover ante la autoridad competente la imposición de las sanciones correspondientes o, en caso de estimarlo pertinente, la persona que funja como su titular, determinará en el ámbito de su competencia, la aplicación de las medidas de apremio, conforme al procedimiento previsto en el Reglamento Interior de la Procuraduría de Protección de Niñas, Niños y Adolescentes, siendo las siguientes:
 
@@ -3031,9 +3031,9 @@ V. Tratándose de servidores públicos, la sanción será desde la amonestación
 
 VI. Las demás que al efecto establezca la Ley de Procedimiento Administrativo del Estado de Colima y sus Municipios para el Estado de Colima.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 198.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Se considerará como reincidente a la persona que:
 
@@ -3045,9 +3045,9 @@ III. Que entre el inicio del procedimiento y, la resolución que haya causado es
 
 El titular de la Procuraduría de Protección, para efecto de hacer cumplir sus determinaciones, podrá solicitar el auxilio y colaboración de las instituciones policiales competentes.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 199.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Para la determinación de la sanción, las autoridades competentes deberán considerar:
 
@@ -3061,9 +3061,9 @@ IV. La condición económica de la persona a quien se le aplicará la sanción; 
 
 V. La reincidencia.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 200.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Serán autoridades competentes para conocer de las infracciones a la presente Ley, las siguientes:
 
@@ -3087,15 +3087,15 @@ d. El Tribunal de Justicia Administrativa del Estado de Colima.
 
 III. Fuera de los supuestos señalados en las dos fracciones previas, será competente la Procuraduría de Protección.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 201.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Contra las sanciones que las autoridades competentes impongan en cumplimiento de esta Ley, se podrá comparecer ante el Tribunal de Justicia Administrativa del Estado de Colima, conforme a las disposiciones legales aplicables a la materia.
 
-*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 202.
+
+*ADICIONADO, DECRETO 575, P.O. 76, 20 OCTUBRE 2018*
 
 Para los efectos de este Título, a falta de disposición expresa y en lo que no contravenga a esta Ley, se aplicará supletoriamente la Ley de Procedimiento Administrativo del Estado de Colima y sus Municipios.
 

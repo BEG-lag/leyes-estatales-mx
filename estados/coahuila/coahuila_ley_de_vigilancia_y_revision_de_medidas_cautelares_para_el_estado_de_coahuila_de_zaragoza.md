@@ -138,9 +138,9 @@ Cuando el juez de control dicte sentencia condenatoria en procedimiento abreviad
 
 Cuando el juez de control dicte sentencia condenatoria en procedimiento abreviado, el juez de ejecución penal correspondiente tendrá a su cargo las controversias que puedan surgir durante la ejecución de las penas o medidas de seguridad impuestas en la resolución, de conformidad con lo previsto en la Ley Nacional de Ejecución Penal.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 De la Secretaría.
 
@@ -752,9 +752,9 @@ III. Determinación, con base en un dictamen técnico debidamente justificado, s
 
 IV. Informar a la autoridad competente sobre el cumplimiento, incumplimiento o cualquier irregularidad detectada en relación con la ejecución o vigilancia de las medidas cautelares cuya aplicación o vigilancia les hubiere sido encomendada.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Secretaría de Seguridad Pública.
 

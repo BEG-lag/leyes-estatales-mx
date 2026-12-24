@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. No. 21 ALCANCE I, DE FECHA VIERNES 14 DE MARZO DE 2014*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO P.O. No. 21 ALCANCE I, DE FECHA VIERNES 14 DE MARZO DE 2014*
 
 Esta Ley tiene por objeto la integración de los servicios educativos que prestan los diferentes subsistemas y modalidades que atiende el Gobierno del Estado, integración que estará bajo la coordinación, control, supervisión y evaluación de la Secretaría de Educación Guerrero, de conformidad con lo dispuesto en los artículos 3 de la Constitución Política de los Estados Unidos Mexicanos, 108 y 109 de la Constitución Política del Estado Libre y Soberano de Guerrero, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley del Instituto Nacional para la Evaluación de la Educación, la Ley de Educación del Estado de Guerrero núm. 158, la Ley Orgánica de la Administración Pública del Estado de Guerrero número 433, el Acuerdo Nacional para la Modernización de la Educación Básica y en los Acuerdos de Coordinación celebrados con el Gobierno Federal y demás disposiciones relativas a la materia.
 
@@ -44,9 +44,9 @@ III.- Aprobar su Reglamento Interior y el Reglamento de las Condiciones Generale
 
 #### CAPITULO II · DE LA ORGANIZACION Y COMPETENCIA DE LA SECRETARIA DE EDUCACION GUERRERO
 
-*ARTÍCULO REFORMADO P.O. No. 83 ALCANCE I, DE FECHA 14 DE OCTUBRE DE 2005*
-
 ###### ARTICULO 4.
+
+*ARTÍCULO REFORMADO P.O. No. 83 ALCANCE I, DE FECHA 14 DE OCTUBRE DE 2005*
 
 La Secretaría de Educación Guerrero, para el estudio, planeación y despacho de los asuntos de su competencia, contará con las Unidades, Organos y Areas Administrativas y el personal que señale su Reglamento Interior.
 
@@ -96,15 +96,15 @@ Corresponderá a la Secretaría de Finanzas y Administración del Gobierno del E
 
 #### CAPITULO IV · DE LAS RELACIONES LABORALES
 
-*REFORMADO P.O. P.O. No. 21 ALCANCE I, DE FECHA VIERNES 14 DE MARZO DE 2014*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO P.O. P.O. No. 21 ALCANCE I, DE FECHA VIERNES 14 DE MARZO DE 2014*
 
 La Secretaría de Educación Guerrero, será la titular de las relaciones laborales con los trabajadores adscritos a sus planteles Educativos y Unidades Administrativas de conformidad con lo dispuesto por el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, la Constitución Política del Estado Libre y Soberano de Guerrero, la Ley de Trabajo de los Servidores Públicos del Estado número 248, la Ley Número 912 de Seguridad Social de los Servidores Públicos del Estado de Guerrero y demás ordenamientos aplicables en lo que corresponda, en los Convenios y Acuerdos de Coordinación suscritos entre los Poderes Ejecutivos Federal y Estatal, así como con los Sindicatos Nacional de Trabajadores de la Educación, Único de Servidores Públicos del Estado de Guerrero y demás organizaciones sindicales debidamente reconocidas por la autoridad educativa, conforme a las disposiciones legales aplicables, así como las demás organizaciones Sindicales de nivel medio superior debidamente acreditadas y legitimados ante los Organismos Públicos Descentralizados y establecimientos Públicos de Bienestar Social, que no contravengan las disposiciones de la Ley General del Servicio Profesional Docente.
 
-*REFORMADO P.O. P.O. No. 21 ALCANCE I, DE FECHA VIERNES 14 DE MARZO DE 2014*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. P.O. No. 21 ALCANCE I, DE FECHA VIERNES 14 DE MARZO DE 2014*
 
 Las relaciones laborales entre la Secretaría de Educación Guerrero y sus trabajadores, se regirán por lo dispuesto en la Ley de Trabajo de los Servidores Públicos del Estado de Guerrero número 248, por los Convenios y Acuerdos suscritos con el Gobierno Federal y el Sindicato Nacional de Trabajadores de la Educación que no contravengan las disposiciones de la Ley General del Servicio Profesional Docente y demás disposiciones legales aplicables a la materia.
 

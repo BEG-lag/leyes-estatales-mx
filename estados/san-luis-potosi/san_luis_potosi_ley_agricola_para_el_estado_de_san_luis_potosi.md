@@ -477,9 +477,9 @@ Los programas que deriven del cumplimiento de esta Ley, tendrán la vigencia que
 
 #### Capitulo II · Programa Sectorial para el Desarrollo Agrícola Sustentable del Estado
 
-*REFORMADO P.O. 14 DE MARZO DE 2023*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO P.O. 14 DE MARZO DE 2023*
 
 La SEDARH fomentará una agricultura sustentable de riego y de temporal, fomentando la incorporación de tecnologías de ambiente controlado, de conservación y orgánicas, así como la tecnificación de riego.
 
@@ -587,9 +587,9 @@ La SEDARH, en coordinación con las instituciones y centros de investigación, f
 
 La SEDARH con el apoyo de entidades estatales, federales, y organismos auxiliares supervisará y vigilará a las personas físicas o jurídicas colectivas, públicas o privadas en el adecuado manejo de obras y prácticas de suelo que lleven a cabo, en concordancia con esta Ley y demás disposiciones legales aplicables.
 
-*REFORMADO P.O. DEL EDO. EL 14 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO P.O. DEL EDO. EL 14 DE OCTUBRE DE 2025*
 
 Los productores que realicen obras y prácticas de manejo y conservación de suelo y agua, las prácticas de rehabilitación, las zonas con menor desarrollo económico y social, así como los proyectos productivos que empleen tecnologías de mitigación y adaptación a los efectos del cambio climático tendrán prioridad en los programas que para el caso se establezcan.
 
@@ -823,9 +823,9 @@ III. Respaldar a los productores y organizaciones agrícolas en la comercializac
 
 Los comités directivos de las organizaciones agrícolas serán los órganos de comunicación entre el productor agrícola asociado, las instituciones financieras y las que se funden con recursos de los mismos productores agrícolas, para todo lo relacionado con la obtención y aplicación de créditos. El solicitante presentará a la organización agrícola a la que pertenezca su petición por escrito, la que deberá contener los requisitos que determine la institución financiera que corresponda.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 03 DE JULIO DE 2025*
-
 ###### ARTÍCULO 79 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 03 DE JULIO DE 2025*
 
 El Poder Ejecutivo del estado a través de la SEDARH, realizará campañas de difusión e información sobre los programas que otorguen apoyos a la agricultura, tanto de carácter estatal, municipal, federal, al igual que aquellos ofrecidos por organismos internacionales.
 

@@ -519,15 +519,15 @@ Los Ayuntamientos en coordinación con el Instituto, impulsarán a los jóvenes 
 
 Los Ayuntamientos, crearán una Unidad Municipal de Atención a la Juventud, que sirva de enlace entre el consejo consultivo y los ayuntamientos.
 
-*REFORMADO P.O. EXTRAORDINARIO 78 14-FEB-2013*
-
 ### TÍTULO CUARTO · DEL INSTITUTO DE LA JUVENTUD DE TABASCO
+
+*REFORMADO P.O. EXTRAORDINARIO 78 14-FEB-2013*
 
 #### CAPÍTULO I · DEL INSTITUTO
 
-*REFORMADO P.O. EXTRAORDINARIO 78 14-FEB-2013*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO P.O. EXTRAORDINARIO 78 14-FEB-2013*
 
 La organización, objetivos, funciones y metas del Órgano Desconcentrado de la Secretaría de Educación denominado Instituto de la Juventud de Tabasco, serán las definidas en el Acuerdo de Creación del mismo expedido por el Gobernador, así como por lo señalado en la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco, el Reglamento Interior que regula al propio Instituto y las demás disposiciones legales aplicables.
 

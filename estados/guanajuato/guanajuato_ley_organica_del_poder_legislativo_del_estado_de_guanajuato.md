@@ -1219,9 +1219,9 @@ El Pleno podrá acordar la constitución de comisiones legislativas especiales, 
 
 Cuando se haya agotado el objeto de una comisión legislativa especial o al final de la Legislatura, la Presidencia de dicha comisión informará a la Mesa Directiva, la cual comunicará al Pleno para que determine su extinción.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
-
 ###### Artículo 104.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DEL 2026*
 
 Las Comisiones legislativas permanentes serán colegiadas y se integrarán con cinco personas diputadas, excepto la de Gobernación y Puntos Constitucionales que estará integrada por siete, procurando que reflejen la proporcionalidad y pluralidad de la conformación del Congreso del Estado y garantizando en todo momento los principios de paridad de género, igualdad sustantiva y perspectiva de género en su integración y funcionamiento.
 
@@ -1659,9 +1659,9 @@ La Convención Legislativa de Seguridad Pública y Prevención Social de la Viol
 
 La persona titular del Instituto de Investigaciones Legislativas fungirá como Secretaría Técnica.
 
-*CAPITULO ADICIONADO CON LOS ARTÍCULOS Y LAS SECCIONES QUE LO INTEGRAN, P.O. 29 DE MAYO DEL 2026*
-
 #### Capítulo IX · Procedimiento para la Integración de Candidaturas
+
+*CAPITULO ADICIONADO CON LOS ARTÍCULOS Y LAS SECCIONES QUE LO INTEGRAN, P.O. 29 DE MAYO DEL 2026*
 
 del Poder Judicial del Estado
 
@@ -2023,9 +2023,9 @@ No se publicarán las discusiones y documentos relacionados con las sesiones pri
 
 Lo anterior se aplicará en lo conducente a las Comisiones legislativas.
 
-*FE DE ERRATAS , P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 159.
+
+*FE DE ERRATAS , P.O. 25 DE JUNIO DE 2025*
 
 Los asuntos generales que se presenten en sesión ordinaria no podrán exceder de cinco minutos; en caso de contener alguna iniciativa, acuerdo o proposición estas no serán sometidas a discusión ni votación o turnadas a Comisión legislativa, en todo caso se enlistarán en el orden del día de la siguiente sesión ordinaria, para que, en el caso de las últimas informar sobre el turno.
 

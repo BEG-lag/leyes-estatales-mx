@@ -107,9 +107,9 @@ III. El Director General, y
 
 IV. El Comisario.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 En las situaciones de orden legal no previstas en el presente ordenamiento, se aplicaran de manera supletoria la Ley de Desarrollo Urbano del Estado de Nuevo León, los ordenamientos estatales y los ordenamientos federales que regulen lo referente a la vivienda.
 
@@ -333,9 +333,9 @@ XVI. Las demás que establezca esta Ley, otros ordenamientos legales y el Reglam
 
 ##### SECCIÓN QUINTA · DEL COMISARIO
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Articulo 18.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Para llevar a cabo las labores de vigilancia de la operación del organismo, habrá un Comisario designado y removido por el Ejecutivo Estatal a propuesta de la Controlaría y Transparencia Gubernamental, en los temimos de la ley de Administración Financiera para el Estado de Nuevo León y demás legislación aplicable.
 
@@ -397,9 +397,9 @@ Los bienes, recursos y derechos que integran el patrimonio del Instituto estará
 
 La gestión del Instituto queda sometida a las reglas de contabilidad, presupuesto y gasto público aplicables a la Administración Pública Estatal, de conformidad con lo establecido por la Ley de Administración Financiera para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales del Organismo con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 

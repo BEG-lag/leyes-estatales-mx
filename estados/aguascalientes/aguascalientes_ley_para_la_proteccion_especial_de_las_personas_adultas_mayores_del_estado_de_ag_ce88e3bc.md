@@ -17,13 +17,13 @@ congress_last_reform: '2026-11-30'
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O 23 DE JUNIO DE 2026*
-
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
+*REFORMADO, P.O 23 DE JUNIO DE 2026*
 
 ###### ARTÍCULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 La presente Ley es de orden público e interés social; sus disposiciones son de observancia obligatoria en el territorio del Estado y tiene por objeto promover, proteger y asegurar el reconocimiento y el pleno goce y ejercicio, en condiciones de igualdad, de todos los derechos humanos y libertades fundamentales de la persona adulta mayor.
 
@@ -167,9 +167,9 @@ XXIX. Previsión: Conjunto de acciones y programas dirigidos preferentemente a p
 
 XXX. Vejez: Construcción social de la última etapa del curso de vida.
 
-*ADICIONADO, P.O. 6 DE ENERO DE 2025*
-
 ###### ARTÍCULO 2° BIS.
+
+*ADICIONADO, P.O. 6 DE ENERO DE 2025*
 
 Los tipos de violencia contra las Personas Adultas Mayores son:
 
@@ -251,9 +251,9 @@ XII. Igualdad Sustantiva: Es el acceso al mismo trato y oportunidades para el re
 
 #### CAPÍTULO II · De los Derechos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 La presente Ley reconoce como derechos de las personas adultas mayores, independientemente de los señalados en otros ordenamientos legales, de manera enunciativa y no limitativa, los siguientes:
 
@@ -465,9 +465,9 @@ A. Las personas adultas mayores tienen derecho al uso y goce de su patrimonio pe
 
 #### CAPÍTULO I · De la Familia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2022*
 
 Se reconoce a la familia como la institución fundamental en la que debe tener lugar la protección y desarrollo de la persona adulta mayor. La familia deberá respetar, fomentar y velar por el ejercicio pleno de los derechos de las personas adultas mayores.
 
@@ -475,15 +475,15 @@ Se reconoce a la familia como la institución fundamental en la que debe tener l
 
 La familia de la persona adulta mayor deberá cumplir su función social; por tanto, de manera constante y permanente deberá velar por cada una de las personas adultas mayores que formen parte de ella, siendo responsable de mantener y preservar su calidad de vida, así como proporcionar los satisfactores necesarios para su cuidado, atención y desarrollo integral.
 
-*ADICIONADO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 6 A.
+
+*ADICIONADO, P.O. 18 DE ABRIL DE 2022*
 
 El lugar idóneo para una persona adulta mayor es su hogar. Sólo en caso de prescripción médica, decisión personal o por falta de las condiciones propicias del lugar en donde vive, los familiares o cónyuge de la persona adulta mayor podrán solicitar su ingreso a alguna institución asistencial pública o privada, dedicada a la atención y cuidado de las personas adultas mayores.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2022*
 
 La familia de la persona adulta mayor, con independencia de las que establezcan otras disposiciones legales, tendrá las obligaciones siguientes:
 
@@ -535,17 +535,17 @@ XI. Asistir, ayudar y amparar a las personas adultas mayores en la carencia o en
 
 XII. Atender las necesidades psico-emocionales de la persona adulta mayor, ya sea que esta se encuentre en su domicilio, en el domicilio familiar o en alguna institución pública o privada, casa hogar, albergue, residencia o cualquier otro centro de atención para las personas adultas mayores, a efecto de mantener los lazos familiares.
 
-*REFORMADO, P.O. 2 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO, P.O. 2 DE ABRIL DE 2018*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado, deberá instituir acciones y programas de previsión, prevención y provisión para que la familia participe en la atención de las personas adultas mayores y dar preferencia a las que están en situación de riesgo o desamparo.
 
 #### CAPÍTULO II · De la Sociedad
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2022*
 
 Las personas adultas mayores no podrán ser socialmente discriminadas o marginadas en ningún espacio público o privado por razón de su origen étnico, nacionalidad, género, edad, discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias, estado civil o cualquier otra circunstancia, calidad o condición.
 
@@ -553,15 +553,15 @@ Las personas adultas mayores no podrán ser socialmente discriminadas o marginad
 
 Cualquier miembro de la sociedad tiene el deber de auxiliar y apoyar a las personas adultas mayores en casos de necesidad o emergencia, tenga o no parentesco con ellas.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde a la sociedad formar grupos de apoyo y asistencia social que, en coordinación con las autoridades federales, estatales y municipales o de manera independiente, colaboren en el mejoramiento de las condiciones de vida de las personas adultas mayores y particularmente promuevan la igualdad en el acceso al empleo, eliminando cualquier forma de discriminación.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2022*
 
 Es un deber de la sociedad propiciar la participación de las personas adultas mayores en la vida social, reconociendo y estimulando la formación de asociaciones, consejos y organismos, con funciones de apoyo, asesoría y gestión en cuestiones comunitarias, particularmente en las relacionadas con las personas adultas mayores.
 
@@ -573,9 +573,9 @@ Los organismos públicos y los privados no lucrativos dedicados a la atención d
 
 Corresponde a los grupos de la sociedad civil organizada en materia de atención a las personas adultas mayores, participar de manera coordinada y concertada con las autoridades competentes.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2022*
 
 Todo establecimiento que proporcione bienes o servicios al público en general deberán habilitar personal capacitado y contar con la infraestructura, mobiliario y equipo adecuados para facilitar el acceso y desplazamiento de las personas adultas mayores, brindándole un trato digno y estancia cómoda, dándole preferencia en su atención.
 
@@ -583,9 +583,9 @@ Todo establecimiento que proporcione bienes o servicios al público en general d
 
 #### CAPÍTULO I · Del Ejecutivo del Estado
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Las Dependencias y Entidades integrantes de la Administración Pública Estatal y Municipales, se constituyen en promotoras de los derechos que les consagra esta Ley a las personas adultas mayores, así como de las políticas públicas que impulsen su calidad de vida digna y saludable, con un enfoque de derechos humanos, además de tener la obligación de promover y difundir lo contenido en la presente Ley.
 
@@ -645,9 +645,9 @@ XIV. Crear los mecanismos o instancias correspondientes para el cumplimiento de 
 
 #### CAPÍTULO II · De la Secretaría de Desarrollo Social
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Corresponde a la Secretaría de Desarrollo Social en materia de personas Adultas Mayores:
 
@@ -721,13 +721,13 @@ XXI. Proponer al Instituto la celebración de convenios ante las instancias corr
 
 XXII. Las demás que le confiera las Leyes y Reglamentos de la materia.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO II BIS · Del Instituto Aguascalentense de las Personas Adultas Mayores
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 17 BIS.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Corresponde al Instituto, además de lo establecido en la Ley del Instituto Aguascalentense de las Personas Adultas Mayores, lo siguiente:
 
@@ -771,13 +771,13 @@ XVI. Establecer convenios ante las instancias correspondientes para que en los e
 
 XVII. Las demás que le confiera las Leyes y Reglamentos de la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE AGOSTO DE 2010*
-
 #### CAPÍTULO III · De los Municipios
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE AGOSTO DE 2010*
 
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Corresponde a los Ayuntamientos:
 
@@ -905,9 +905,9 @@ IV. Las demás que le confiera el Ejecutivo del Estado y las Leyes y Reglamentos
 
 #### CAPÍTULO VI · Del Instituto de Educación de Aguascalientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde al Instituto de Educación de Aguascalientes, en materia de personas adultas mayores:
 
@@ -945,9 +945,9 @@ IX. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos 
 
 #### CAPÍTULO VII · Del Instituto Cultural de Aguascalientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde al Instituto Cultural de Aguascalientes, en materia de las personas adultas mayores:
 
@@ -975,9 +975,9 @@ VI. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos 
 
 #### CAPÍTULO VIII · De la Dirección General del Trabajo del Estado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde a la Dirección General del Trabajo del Estado, en materia de las personas adultas mayores:
 
@@ -1003,13 +1003,13 @@ VI. Vigilar que en todo momento, se hagan valer y respetar los derechos de las p
 
 VII. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos de la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE MAYO DE 2023*
-
 #### CAPÍTULO IX · De la Secretaría de Desarrollo Económico, Ciencia y Tecnología
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE MAYO DE 2023*
 
 ###### ARTÍCULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde a la Secretaría de Desarrollo Económico, Ciencia y Tecnología, en materia de personas adultas mayores:
 
@@ -1029,13 +1029,13 @@ V. Implementar programas ocupacionales y de promoción al autoempleo que les per
 
 VI. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos de la materia.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE MARZO DE 2021*
-
 #### CAPÍTULO IX BIS · De la Secretaría de la Familia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE MARZO DE 2021*
 
 ###### ARTÍCULO 24 A.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde a la Secretaría de la Familia, en materia de personas adultas mayores:
 
@@ -1059,13 +1059,13 @@ IV. Fomentar la inclusión, aceptación y participación de las personas adultas
 
 V. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos de la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO X · Del Instituto de Vivienda Social y Ordenamiento de la Propiedad del Estado de Aguascalientes
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE DICIEMBRE DE 2025*
 
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2025*
 
 Corresponde al Instituto de Vivienda Social y Ordenamiento de la Propiedad del Estado de Aguascalientes en materia de personas adultas mayores:
 
@@ -1089,9 +1089,9 @@ V. Las demás que le confiera esta Ley y demás disposiciones jurídicas aplicab
 
 #### CAPÍTULO XI · Del Sistema para el Desarrollo Integral de la Familia del Estado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde al Sistema para el Desarrollo Integral de la Familia del Estado en materia de personas adultas mayores:
 
@@ -1131,9 +1131,9 @@ IX. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos 
 
 #### CAPÍTULO XII · Del Instituto del Deporte del Estado de Aguascalientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde al Instituto del Deporte del Estado de Aguascalientes, en materia de personas adultas mayores:
 
@@ -1165,9 +1165,9 @@ VII. Las demás qué le confiera el Ejecutivo del Estado, las Leyes y Reglamento
 
 #### CAPÍTULO XIII · De la Comisión para el Desarrollo Agropecuario del Estado de Aguascalientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde a la Comisión para el Desarrollo Agropecuario del Estado de Aguascalientes en materia de personas adultas mayores:
 
@@ -1183,9 +1183,9 @@ III. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos
 
 #### CAPÍTULO XIV · De la Secretaría de Finanzas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Corresponde a la Secretaría de Finanzas del Estado en materia de personas adultas mayores:
 
@@ -1193,13 +1193,13 @@ I. Instituir acciones y programas de estímulos fiscales entre los Sectores prod
 
 II. Las demás que le confiera el Ejecutivo del Estado, las Leyes y Reglamentos de la materia.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 2 DE ABRIL DE 2018*
-
 #### CAPÍTULO XV · De las Dependencias y Entidades del Gobierno del Estado de Aguascalientes
 
-*ADICIONADO, P.O. 2 DE ABRIL DE 2018*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 2 DE ABRIL DE 2018*
 
 ###### ARTÍCULO 29 A.
+
+*ADICIONADO, P.O. 2 DE ABRIL DE 2018*
 
 Corresponden a las dependencias y entidades del Gobierno del Estado de Aguascalientes, de manera enunciativa más no limitativa, en materia de personas adultas mayores las siguientes facultades:
 
@@ -1225,17 +1225,17 @@ VII. Coadyuvar con la Secretaría de la Familia en el fomento, promoción e impu
 
 VIII. Las demás que le confiera el Ejecutivo del Estado, las leyes y reglamentos de la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ENERO DE 2024*
-
 ### TÍTULO QUINTO · DEL CONSEJO ESTATAL DE SALUD PARA LA ATENCIÓN DE LA PERSONA ADULTA MAYOR
 
 *REFORMADA SU DENOMINACIÓN, P.O. 15 DE ENERO DE 2024*
 
 #### CAPÍTULO ÚNICO · Del Consejo Estatal de Salud para la Atención de la Persona Adulta Mayor
 
-*REFORMADO, P.O. 15 DE ENERO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ENERO DE 2024*
 
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2024*
 
 El Consejo Estatal de Salud para la Atención de la Persona Adulta Mayor es un cuerpo colegiado de consulta, asesoría y evaluación de acciones y programas de concertación, coordinación, planeación y promoción necesarias para favorecer su plena integración y desarrollo de las personas adultas mayores.
 
@@ -1293,9 +1293,9 @@ C) Tres representantes de los organismos sociales que se hayan destacado por su 
 
 El Presidente del Consejo podrá invitar a los servidores públicos que por sus funciones sea conveniente que asistan a las sesiones del Consejo en calidad de invitados especiales, así como cualquier otra persona que por su conocimiento, prestigio, experiencia o cualquier otra cualidad, se considere que pueda ser convocado a las sesiones del Consejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 El Consejo tendrá las funciones siguientes en materia de personas adultas mayores:
 
@@ -1381,13 +1381,13 @@ V. Asesorar al Consejo en los temas de su competencia; y
 
 VI. Cumplir las encomiendas resultado de los acuerdos del Consejo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ENERO DE 2024*
-
 ### TÍTULO SEXTO · DE LA ASISTENCIA SOCIAL
 
-*REFORMADA SU NUMERACIÓN, P.O. 22 DE NOVIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ENERO DE 2024*
 
 #### CAPÍTULO I · De la Asistencia Social
+
+*REFORMADA SU NUMERACIÓN, P.O. 22 DE NOVIEMBRE DE 2021*
 
 ###### ARTÍCULO 37.
 
@@ -1413,9 +1413,9 @@ VII. Expedir resumen del expediente en caso de que sea solicitado por sus famili
 
 VIII. Rendir un informe mensual al Consejo Estatal de Salud para la atención de la persona adulta mayor.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2024*
 
 Todas las instituciones públicas, privadas y sociales que presten asistencia a las personas adultas mayores, deberán contar con personal que posea, aptitud y conocimientos orientados a las necesidades y requerimientos de atención de éstos.
 
@@ -1427,43 +1427,43 @@ Así mismo, deberán implementarse mecanismos que, durante el tiempo de espera, 
 
 Las instituciones públicas y privadas, casas hogar, albergues, residencias de día o cualquier otro centro de atención a las personas adultas mayores, deberán ajustar su funcionamiento a lo dispuesto por las Normas Oficiales Mexicanas y los reglamentos que se expidan para este efecto.
 
-*ADICIONADO, P.O. 2 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 38 A.
+
+*ADICIONADO, P.O. 2 DE ABRIL DE 2018*
 
 La atención preferencial, es un beneficio que sólo podrá otorgarse para realizar trámites personales. Es intransferible, y las personas adultas mayores deberán presentar una identificación oficial vigente.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE NOVIEMBRE DE 2021*
-
 #### CAPÍTULO II · De la protección a la economía de las personas adultas mayores
 
-*ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2021*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE NOVIEMBRE DE 2021*
 
 ###### ARTÍCULO 38 B.
 
-Las administraciones públicas del Estado y de los municipios, a través de las dependencias o entidades competentes, incorporarán a las personas adultas mayores a los programas de asistencia alimentaria que operen, cuando estas no cuenten con los medios para su subsistencia o sus familiares no puedan proporcionárselos.
-
 *ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2021*
+
+Las administraciones públicas del Estado y de los municipios, a través de las dependencias o entidades competentes, incorporarán a las personas adultas mayores a los programas de asistencia alimentaria que operen, cuando estas no cuenten con los medios para su subsistencia o sus familiares no puedan proporcionárselos.
 
 ###### ARTÍCULO 38 C.
 
-Las administraciones públicas del Estado y de los municipios, a través de las dependencias o entidades competentes, promoverán la celebración de convenios con la iniciativa privada, a fin de qué se instrumenten campañas de promociones y descuentos en bienes y servicios que beneficien a las personas adultas mayores.
-
 *ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2021*
+
+Las administraciones públicas del Estado y de los municipios, a través de las dependencias o entidades competentes, promoverán la celebración de convenios con la iniciativa privada, a fin de qué se instrumenten campañas de promociones y descuentos en bienes y servicios que beneficien a las personas adultas mayores.
 
 ###### ARTÍCULO 38 D.
 
-Las administraciones públicas del Estado y de los municipios, a través de las dependencias o entidades competentes, promoverán las facilidades administrativas en el pago de derechos por los servicios que otorgan cuando el usuario de estos sea una persona adulta mayor.
-
 *ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2021*
+
+Las administraciones públicas del Estado y de los municipios, a través de las dependencias o entidades competentes, promoverán las facilidades administrativas en el pago de derechos por los servicios que otorgan cuando el usuario de estos sea una persona adulta mayor.
 
 ###### ARTÍCULO 38 E.
 
-El Estado deberá priorizar la atención de las personas adultas mayores que no cuenten con recursos para su sostenimiento.
-
 *ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2021*
 
+El Estado deberá priorizar la atención de las personas adultas mayores que no cuenten con recursos para su sostenimiento.
+
 ###### ARTÍCULO 38 F.
+
+*ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2021*
 
 El Estado deberá establecer programas de apoyo económico de manera periódica, para las personas adultas mayores en circunstancia de pobreza, vulnerabilidad o marginalidad, que estén excluidas de un régimen de seguridad social y no cuenten con otra clase de apoyo gubernamental o esquema de pensión, priorizando la atención de los solicitantes conforme a sus circunstancias de vulnerabilidad o marginalidad.
 
@@ -1505,9 +1505,9 @@ I. Amonestación; y
 
 II. Multa de 30 a 180 días de salario percibido por el infractor. Si se tratase de jornalero, obrero o no asalariado, la multa será de un día de su jornal, salario o ingreso diario; la que podrá ser triplicada en caso de reincidencia.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La aplicación de las sanciones estará debidamente fundada y motivada y será independiente de la aplicación de otras sanciones de índole civil o penal a que hubiere lugar. Tratándose de amonestación, el encargado de realizarla será el titular del Instituto, quien también podrá solicitar el arresto administrativo a la autoridad competente.
 
@@ -1535,39 +1535,39 @@ El incumplimiento a las funciones y atribuciones que establece la presente Ley, 
 
 #### CAPÍTULO III · Del Procedimiento
 
-*REFORMADO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2024*
 
 Corresponderá al Instituto, realizar las investigaciones que estén dirigidas a conocer de los casos, de abandono, desamparo, marginación, abuso, explotación, violencia y discriminación, que afecten a las personas adultas mayores, ejecutando las medidas necesarias para su adecuada protección.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Toda persona que tenga conocimiento de que una persona adulta mayor se encuentra en cualquiera de los casos mencionados en el Artículo que precede, deberá comunicarlo en forma inmediata al Instituto, sin perjuicio del derecho que le corresponde a la persona afectada, de hacerlo personalmente.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Instituto, a petición de parte o de oficio, conocerá de los casos a que se refiere el Artículo 44 de esta Ley. A partir del conocimiento o de la detección, el Instituto, dispondrá de un plazo no mayor de cinco días para realizar las investigaciones pertinentes.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para determinar si la persona adulta mayor ha sido víctima de abandono, desamparo, marginación, abuso, explotación, violencia o discriminación, el Instituto se auxiliará, en su caso, con la práctica de los exámenes médicos y/o psicológicos necesarios.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para la investigación de los casos anteriores, el Instituto realizará todas las acciones conducentes para el esclarecimiento del caso y solicitará, cuando lo considere, necesario y bajo su responsabilidad, el auxilió de la fuerza pública para garantizar la seguridad en la práctica de sus diligencias.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 En caso de oposición de particulares para que se ejecute una medida de protección a una persona adulta mayor o de investigación de un posible caso de abandono, abuso, explotación, violencia o discriminación, el Instituto aplicará las sanciones contempladas en la presente Ley.
 
@@ -1575,27 +1575,27 @@ En caso de oposición de particulares para que se ejecute una medida de protecci
 
 Efectuada la investigación, si resultaren ciertos los hechos denunciados, el presunto infractor será citado para que en un plazo no mayor de diez días, contados a partir del día siguiente a aquél en que le sea notificada la denuncia, comparezca a contestar por escrito lo que a su derecho convenga, ofreciendo las pruebas que estime convenientes y formulando sus alegatos, la notificación se le hará en forma personal, por medio de un oficio, en el que se indicará la infracción que se le impute y los actos constitutivos de la misma.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Transcurrido el término señalado en el Artículo anterior, si el presunto infractor hubiese ofrecido pruebas, el Instituto fijará un plazo que no excederá de diez días para que las mismas sean recibidas o perfeccionadas.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Concluido el período de recepción de pruebas, en el supuesto de que el presunto responsable no comparezca o no ofrezca las pruebas, el Instituto emitirá resolución en un término no mayor de diez días, determinando sí procede o no la tutela de la persona adulta mayor y la aplicación de la sanción que corresponda al presunto responsable, de acuerdo a lo establecido en los Artículos 39 y 40 de la presente Ley.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Como medida de protección, se podre separar preventivamente a la persona adulta mayor de su hogar cuando, a criterio del Instituto, existan motivos fundados que hagan presumir un peligro inmediato e inminente a su salud o seguridad.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2024*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2024*
 
 Para los efectos del Artículo anterior, el Instituto podrá canalizar a las personas adultas mayores a los establecimientos de asistencia social a que se hace referencia en esta Ley, hasta en tanto se resuelva la situación que origino la ejecución de esta medida. Si el caso lo amerita, dará inmediata vista al Ministerio Público para su intervención legal.
 

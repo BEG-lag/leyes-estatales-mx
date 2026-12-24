@@ -29,9 +29,9 @@ Las personas que de conformidad con la ley no estén obligadas a pagar contribuc
 
 Cuando en este Código se mencione a "la Tesorería", se entenderá que se refiere a la Tesorería Municipal; cuando se mencione a "Organismos", se entenderá que se refiere a los organismos operadores municipales para la prestación del servicio de agua potable, alcantarillado y saneamiento y cuando se mencione a "la Ley", se referirá a la Ley de Hacienda Municipal del Estado de Michoacán.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
-
 ###### ARTICULO 3°.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
 
 Son contribuciones las cantidades que en dinero deben enterar las personas físicas y morales, al Municipio, para cubrir el gasto público, las que se clasifican en: Impuestos, Derechos, Contribuciones de mejoras y se definen como sigue:
 
@@ -65,9 +65,9 @@ Créditos Fiscales son las prestaciones económicas que tiene derecho a percibir
 
 La recaudación proveniente de todos los ingresos del Municipio, aún cuando se destinen a un fin específico, se hará por la Tesorería, excepto la correspondiente a la prestación del servicio de agua potable, alcantarillado y saneamiento, que se hará por los organismos.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 8º.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2009*
 
 Los créditos o deudas entre los gobiernos Estatal y Municipal, así como de sus organismos descentralizados o empresas de participación estatal, se podrán compensar previo acuerdo que celebren, de conformidad con los términos establecidos en la Ley de Hacienda del Estado de Michoacán de Ocampo.
 
@@ -109,9 +109,9 @@ II.- El manifestado para efectos catastrales; y
 
 III.- A falta de los señalados en las fracciones anteriores, el lugar donde se realice el hecho generador de la obligación fiscal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2009*
 
 En los plazos fijados en días, no se contarán los sábados, los domingos, ni el primero de enero, 5 de febrero, 21 de marzo, 1° y 5 de mayo, el día en que corresponda al cambio del Titular del Poder Ejecutivo del Estado, 16 y 30 de septiembre, así como el día en que el Gobernador del Estado dé lectura al Informe de Gobierno correspondiente, 19 de octubre, 1° y 20 de noviembre, 1° de diciembre de cada seis años, cuando corresponda el cambio de Titular del Poder Ejecutivo Federal y el 25 de diciembre.
 
@@ -167,9 +167,9 @@ IV.- La indemnización a que se refiere el sexto párrafo del artículo 20 de es
 
 Cuando el contribuyente interponga algún medio de defensa legal, impugnando alguno de los conceptos señalados en el párrafo anterior, el orden señalado no será aplicable respecto del concepto impugnado y garantizado.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
-
 ###### ARTICULO 19-A.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
 
 El monto de las contribuciones, así como de las devoluciones a cargo del Fisco Municipal derivados de pagos indebidos de las mismas, se actualizará por el transcurso del tiempo y con motivo de los cambios de precios en el País, para lo cual se aplicará el factor de actualización a las cantidades que se deben actualizar. Dicho factor se obtendrá dividiendo el Indice Nacional de Precios al Consumidor del mes anterior al más reciente del período, entre el citado Indice correspondiente al mes anterior al más antiguo de dicho período.
 
@@ -177,9 +177,9 @@ Las contribuciones, así como las devoluciones a cargo del Fisco Municipal, no s
 
 En los casos en que el Indice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo, no se haya dado a conocer por el Banco de México, la actualización de que se trate se realizará aplicando el último índice mensual publicado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1999*
-
 ###### ARTICULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1999*
 
 Cuando no se cubran las contribuciones en la fecha o dentro del plazo fijado por Ley de Hacienda Municipal del Estado de Michoacán, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe, debiéndose pagar además recargos por concepto de indemnización al Fisco Municipal u organismos descentralizados por falta de pago oportuno. Dichos recargos se calcularán aplicando al monto de las contribuciones actualizadas por el período a que se refiere este párrafo, la tasa que fije anualmente la Ley de Ingresos para los Municipios del Estado de Michoacán de Ocampo.
 
@@ -355,9 +355,9 @@ VI.- Tramitar y resolver los recursos e inconformidades que ante ellos se interp
 
 VII.- Las demás que les correspondan conforme a este Código y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 30.
+
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 2009*
 
 La Tesorería y los organismos a solicitud de los contribuyentes, podrá autorizar el pago a plazos, ya sea diferido o en parcialidades, de las contribuciones omitidas y sus accesorios, sin que dicho plazo exceda de 24 meses, de conformidad con lo siguiente:
 
@@ -579,9 +579,9 @@ II.- Diez días contados a partir del siguiente a aquél en que se le notificó 
 
 Los plazos a que se refiere este artículo se podrán ampliar por las autoridades fiscales hasta por quince días más, cuando se trate de informes cuyo contenido sea difícil de proporcionar o de difícil obtención, previa solicitud del contribuyente visitado.
 
-*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 47.
+
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 2009*
 
 Las autoridades fiscales municipales, podrán determinar presuntivamente, los ingresos y el valor de los actos o actividades por los que deban pagar contribuciones, cuando:
 
@@ -595,9 +595,9 @@ II. No presenten la documentación comprobatoria de más del 3% de alguno de los
 
 La determinación presuntiva a que se refiere este artículo, procederá independientemente de las sanciones a que haya lugar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2009*
 
 Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, las autoridades fiscales municipales calcularán los ingresos brutos de los contribuyentes, el valor de los actos o actividades, por los que deban pagar contribuciones, sobre los que proceda el pago de contribuciones, para el ejercicio de que se trate, indistintamente con cualquiera de los siguientes procedimientos:
 
@@ -621,9 +621,9 @@ IV. Con otra información obtenida por las autoridades fiscales municipales en e
 
 V. Utilizando medios indirectos de la investigación económica o de cualquier otra clase.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2009*
 
 Para la comprobación de los ingresos, del valor de los actos o actividades, por los que deban pagar contribuciones, las autoridades fiscales presumirán, salvo prueba en contrario:
 
@@ -645,9 +645,9 @@ También se presumirá que los depósitos que efectúen en un Ejercicio Fiscal e
 
 IV. Que son ingresos y valor de actos o actividades de la empresa por los que se deben pagar contribuciones, los depósitos hechos en cuenta de cheques personal de los gerentes, administradores o terceros, cuando efectúen pagos de deudas de la empresa con cheques de dicha cuenta o depositen en la misma, cantidades que correspondan a la empresa.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 49-A.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2009*
 
 Siempre que los contribuyentes se coloquen en alguna de las causales de determinación presuntiva a que se refiere el artículo 47 de este Código, y no puedan comprobar por el período objeto de revisión sus ingresos, el valor de los actos o actividades, así como las remuneraciones por los que deban pagar contribuciones, se presumirá que son iguales al resultado de alguna de las siguientes operaciones:
 
@@ -657,9 +657,9 @@ II. Si la documentación del contribuyente no permite reconstruir las operacione
 
 Al ingreso o valor de los actos o actividades por los que deban pagar contribuciones, estimados presuntivamente por alguno de los procedimientos anteriores, se le aplicará la tasa o tarifa que corresponda.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 49-B.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2009*
 
 Para comprobar los ingresos, el valor de los actos o actividades, por los que deban pagar contribuciones los contribuyentes, las autoridades fiscales presumirán, salvo prueba en contrario, que la información o documentos de terceros relacionados con el contribuyente, corresponden a operaciones realizadas por éste, cuando:
 
@@ -721,9 +721,9 @@ Cuando sean varios los responsables, cada uno deberá pagar el total de la multa
 
 Los Servidores Públicos municipales que en ejercicio de sus funciones conozcan de hechos u omisiones que entrañen o puedan entrañar infracción a las disposiciones fiscales municipales, lo comunicarán a la autoridad fiscal municipal competente para no incurrir en responsabilidad, dentro de los quince días siguientes a la fecha en que tengan conocimiento de tales hechos u omisiones.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 No se impondrán multas cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones fiscales, o cuando se haya incurrido en infracción por causa de fuerza mayor o caso fortuito. Se considera que el cumplimiento no es espontáneo en el caso de que:
 
@@ -821,9 +821,9 @@ I.- Colaborar a la alteración de cuentas o asentar datos falsos en los document
 
 II.- Ser cómplice en cualquier forma no prevista, en la comisión de infracciones a las leyes fiscales municipales.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 A quien cometa cualquiera de las infracciones señaladas en el artículo anterior, se le impondrá multa del equivalente de 200 a 300 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -897,21 +897,21 @@ II. Por lo que se refiere al Impuesto sobre adquisición de inmuebles, a las com
 
 Es infracción relacionada con los derechos por suministro de agua potable, alcantarillado y saneamiento, independientemente de las que se cometan por infracción a las disposiciones administrativas, no efectuar el pago dentro del plazo que establezcan las disposiciones respectivas.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 72.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 A quienes cometan la infracción señalada en el artículo anterior, se aplicará una multa equivalente de 1 a 2 veces el valor diario de la Unidad de Medida y Actualización, cuando el periodo de pago sea bimestral y del 50 % de 1 o 2 veces de dicha Unidad, según sea el caso, cuando el periodo de pago sea mensual. Por periodo omitido.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
-
 ###### ARTICULO 72-A.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
 
 Son infracciones relacionadas con los derechos por la expedición y renovación o refrendo anual de licencias para establecimientos que expendan bebidas alcohólicas al público en general y por la colocación de anuncios publicitarios, no contar con la licencia respectiva y no efectuar la renovación o refrendo en el plazo que señale la Ley de Ingresos para los Municipios del Estado de Michoacán de Ocampo.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
-
 ###### ARTICULO 72-B.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
 
 A quienes cometan las infracciones señaladas en el artículo anterior, se impondrán las multas siguientes:
 
@@ -1043,9 +1043,9 @@ II.- Prisión de tres días a tres años en el caso de las fracciones V y VI del
 
 La determinación de la cantidad a que se refiere el artículo anterior en su fracción I, se hará tomando en cuenta lo defraudado o lo que se intentó defraudar dentro de un mismo período fiscal, aún cuando se trate de diferentes acciones y omisiones de las previstas con anterioridad y aunque la defraudación haya versado sobre contribuciones diferentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Se impondrá sanción de tres meses a tres años de prisión, al depositario o interventor designado por las autoridades fiscales municipales que, en perjuicio del Fisco Municipal, disponga para sí o para otro del bien depositado, de sus productos o de las garantías que de cualquier crédito fiscal se hubieren constituido, si el valor de lo dispuesto no excede de 500 veces el valor diario de la Unidad de Medida y Actualización; cuando exceda, la sanción será de tres a nueve años de prisión.
 
@@ -1281,9 +1281,9 @@ Tratándose de actos relativos al procedimiento administrativo de ejecución, el
 
 Si las notificaciones se refieren a requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se causarán a cargo de quien incurrió en el incumplimiento los honorarios que establezca este Código.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Cuando se deje sin efecto una notificación practicada ilegalmente, se impondrá al notificador una multa de diez veces el valor diario de la Unidad de Medida y Actualización.
 

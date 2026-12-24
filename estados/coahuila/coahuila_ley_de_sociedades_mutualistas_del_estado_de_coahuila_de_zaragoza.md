@@ -46,9 +46,9 @@ XI.- Prohibición expresa de intervenir o tratar asuntos políticos o religiosos
 
 XII.- Causas de disolución de la Sociedad y manera de practicar la liquidación.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Aprobada la constitución de la Sociedad y nombrada su primera Junta Directiva, se acordará la protocolización del acta constitutiva, así como de los Estatutos, en caso de que también se hubieran aprobado; en el concepto de que tanto aquélla como éstos se registrarán en el Libro de Registro de Sociedades Mutualistas, que deberán llevar las oficinas del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza.
 

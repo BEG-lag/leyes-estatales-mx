@@ -913,9 +913,9 @@ XXVII.- En ningún proceso de tratamiento se permitirán grabaciones de audio, v
 
 XXVIII.- Notificar mensualmente al SISVEA, mediante el llenado de cuestionarios, sobre consumo de drogas para cada usuario de nuevo ingreso registrado, siempre respetando el anonimato de la persona usuaria.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 64 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Los centros de atención de adicciones deberán garantizar que la admisión de usuarios no exceda su capacidad instalada y operativa, la cual será determinada en función de su infraestructura, recursos humanos, equipamiento y condiciones de habitabilidad, de acuerdo con los lineamientos establecidos por la autoridad competente. Para ello, el ISSEA deberá realizar evaluaciones periódicas que acrediten su capacidad de atención efectiva, asegurando que cada usuario reciba tratamiento adecuado y digno.
 
@@ -973,9 +973,9 @@ El ingreso obligatorio se lleva a cabo cuando lo solicita la autoridad legal com
 
 Tratándose de una persona menor de 16 años, sólo se le ingresará cuando existan programas y espacios adecuados e independientes, de acuerdo con la edad y sexo, de lo contrario deberá ser referida a los centros encargados de la atención a personas menores;
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 70 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Dentro de los quince días hábiles de ingresada la persona usuaria del servicio y de manera constante según sus necesidades, será evaluada por el equipo de salud del establecimiento; el médico certificará la evolución y asentará en la historia clínica su valoración sobre la continuidad de tratamiento residencial o no residencial.
 
@@ -1169,9 +1169,9 @@ La Comisión dará seguimiento de los programas, estrategias y acciones que real
 
 Las acciones en materia de seguimiento y evaluación deben orientarse hacia la estructura, proceso, resultado e impacto de los programas de prevención, tratamiento, rehabilitación, participación comunitaria, enseñanza, capacitación e investigación sobre el consumo perjudicial de sustancias psicoactivas.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2025*
 
 El ISSEA diseñará mecanismos para que los establecimientos especializados en atención a las adicciones integren un reporte trimestral de sus actividades, el cual por lo menos deberá contener el número de las personas internadas, las causas de su internamiento, el avance que tengan en su rehabilitación y el promedio de personas que se atienden en función del personal contratado.
 
@@ -1181,9 +1181,9 @@ El ISSEA diseñará mecanismos para que los establecimientos especializados en a
 
 Para establecer las sanciones de conformidad con la presente Ley y la normatividad aplicable, el ISSEA fundamentará y motivará sus resoluciones considerando para su individualización, lo establecido en el artículo 418 de la Ley General, así como en las disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 91 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Los representantes legales de los centros de atención de adicciones, serán responsables de las omisiones administrativas que se cometan por la prestación de los servicios, sin que ello impida que pueda fincarse cualquier tipo de responsabilidad respecto de los trabajadores del centro.
 
@@ -1225,9 +1225,9 @@ VII.- Por presentar alguna condición física o de salud de los usuarios que no 
 
 VIII.- Por no contar con un tratamiento adecuado de acuerdo a la población existente en el centro de Atención de adicciones.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 93 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 En la imposición de las medidas de seguridad señaladas en el artículo anterior, se apercibirá al centro para que, de manera inmediata, inicie los trámites pertinentes a fin de regularizar su operación.
 
@@ -1273,9 +1273,9 @@ III.- Cuando se haga caso omiso a un acuerdo de requerimiento con apercibimiento
 
 IV.- Por suministrar sustancias prohibidas durante el tratamiento a los usuarios.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 96 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 El ISSEA podrá imponer una multa de 100 a 1000 veces el valor diario de la Unidad de Medida y Actualización, cuando el Centro de Atención de Adicciones no cuente con el registro como institución especializada ante el CONADIC.
 

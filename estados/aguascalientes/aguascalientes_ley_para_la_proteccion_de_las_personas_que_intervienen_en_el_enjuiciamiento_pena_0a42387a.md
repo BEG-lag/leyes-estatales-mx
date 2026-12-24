@@ -131,9 +131,9 @@ VI.- Las personas que hayan aportado datos útiles para la investigación del he
 
 VII.- Los parientes o allegados de cualquiera de los sujetos mencionados en las fracciones anteriores, si se acredita que se encuentran en una situación de riesgo real e inminente derivada del proceso penal.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2015*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2015*
 
 Para que una persona pueda ser sujeto del régimen de protección, se requiere de una situación de riesgo derivada de su participación en el juicio penal.
 

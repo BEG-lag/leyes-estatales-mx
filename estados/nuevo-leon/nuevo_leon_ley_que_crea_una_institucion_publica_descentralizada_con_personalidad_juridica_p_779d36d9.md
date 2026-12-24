@@ -19,9 +19,9 @@ congress_last_reform: '2023-01-24'
 
 Se crea una institución pública descentralizada con personalidad jurídica propia y con domicilio en la Ciudad de Monterrey, que se denominará "SERVICIOS DE AGUA Y DRENAJE DE MONTERREY".
 
-*REFORMADO, P.O. 16 DE AGOSTO DEL 2000*
-
 ###### ARTICULO 2.
+
+*REFORMADO, P.O. 16 DE AGOSTO DEL 2000*
 
 La Institución tendrá por objeto prestar los servicios públicos de agua potable, no potable, residual tratada y agua negra, saneamiento de las aguas residuales y drenajes sanitario y pluvial a los habitantes del Estado de Nuevo León, conforme a las disposiciones de esta Ley, de la Ley de Agua Potable y Saneamiento para el Estado de Nuevo León, Ley de Hacienda para los Municipios de Nuevo León, sus reglamentos y demás disposiciones legales aplicables. Para tal efecto, realizará la operación, mantenimiento y administración de las fuentes de abasto de agua subterránea y superficial, así como de las redes de conducción y distribución de las aguas, quedando facultado para la formalización de los actos jurídicos necesarios para la consecución de su objeto, así mismo, impulsar y desarrollar la investigación para el aprovechamiento de todo subproducto que se genere en los procesos de potabilización, tratamiento y saneamiento de las aguas residuales. La Institución y los municipios podrán convenir su participación en el desarrollo de los servicios públicos indicados.
 
@@ -53,17 +53,17 @@ Los bienes y derechos a que se refiere este artículo pasarán a formar el patri
 
 Los bienes y derechos que integran el patrimonio de la institución estarán afectos a los fines de la misma, entre los cuales, se considera también la posibilidad de afectarlos como garantía y fuente de pago para créditos obtenidos con destino a ampliar o mejorar los sistemas de agua y drenaje. En consecuencia, será nulo cualquier acto o contrato que los distraiga de su objeto.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2014*
-
 ###### ARTICULO 5.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2014*
 
 El Gobierno de la Institución estará a cargo de un Consejo de Administración compuesto por el Titular del Poder Ejecutivo del Estado o quien éste designe, que lo presidirá, y siete miembros más, que serán designados de la siguiente forma: uno por el Titular del Poder Ejecutivo del Estado; un Diputado Local, representante del Poder Legislativo, que será designado por el Pleno del Congreso del Estado, un representante de los Municipios del Estado que lo designará el Ayuntamiento de Monterrey; uno por los usuarios de los servicios de agua y drenaje; uno por la Cámara Nacional de Comercio, Servicios y Turismo de Monterrey; uno por la Cámara de Propietarios de Bienes Raíces del Estado de Nuevo León, A.C. y uno por la Cámara de la Industria de la Transformación de Nuevo León. Por cada miembro propietario deberá designarse un suplente.
 
 La administración de la Institución estará a cargo de un Director General que será nombrado y removido por el Titular del Ejecutivo del Estado, quien también designará y removerá al Secretario Técnico, cuyas funciones le serán asignadas por el Consejo de Administración.
 
-*ADICIONADO, P.O. 16 DE AGOSTO DEL 2000*
-
 ###### ARTICULO 5 Bis.
+
+*ADICIONADO, P.O. 16 DE AGOSTO DEL 2000*
 
 El Director General de la Institución tendrá las siguientes facultades:
 
@@ -103,17 +103,17 @@ Los consejeros desempeñarán su cargo honoríficamente, es decir sin retribuci�
 
 (DEROGADO, P.O. 16 DE AGOSTO DEL 2000)
 
-*REFORMADO, P.O. 10 DE MAYO DE 2006*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2006*
 
 El Consejo de Administración se reunirá por lo menos cada dos meses y cuantas veces fuera convocado por el Presidente, o a petición de dos consejeros. El Consejo funcionará legalmente con la asistencia de la mitad más uno de los consejeros y sus resoluciones serán válidas cuando fueren adoptadas por el voto de la mayoría de los presentes.
 
 En caso de empate, el Presidente del Consejo tendrá voto de calidad para deducir la cuestión.
 
-*REFORMADO PRIMER PARRAFO, P.O. 16 DE AGOSTO DEL 2000*
-
 ###### ARTICULO 9.
+
+*REFORMADO PRIMER PARRAFO, P.O. 16 DE AGOSTO DEL 2000*
 
 El Consejo de Administración, para el cumplimiento de los fines de la Institución, tendrá las más amplias facultades para pleitos y cobranzas, de dominio, administración, administración en materia laboral colectiva e individual y para actos de poder cambiario, en los términos de los artículos 2448 del Código Civil para el Estado de Nuevo León, 2554 del Código Civil para el Distrito Federal, 11, 523, 692, 875 y 876 de la Ley Federal del Trabajo y 1, 2 y 9 de la Ley General de Títulos y Operaciones de Crédito. Estando facultado para delegar las mismas, sin que por ello se consideren sustituidas o restringidas, pero requerirá la autorización del Ejecutivo del Estado para:
 
@@ -145,21 +145,21 @@ La institución estará exenta del pago de cualquier clase de impuesto y derecho
 
 Serán inembargables los bienes de la institución afectados directamente a la prestación del servicio público de agua y drenaje exceptuando el caso de que el embargo procediera para hacer efectiva una garantía hipotecaria.
 
-*REFORMADO, P.O. 16 DE AGOSTO DEL 2000*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 16 DE AGOSTO DEL 2000*
 
 La administración y operación de los servicios de agua potable y saneamiento a cargo de la Institución comprende la regulación, captación, conducción, desalación, desinfección, potabilización, almacenamiento y distribución del agua por los medios que se consideren técnicamente adecuados, así como la colección, conducción, desalojo, tratamiento y aprovechamiento de aguas residuales o aguas negras crudas, el de las aguas residuales tratadas y las aguas no potables distintas a estas, para su uso y reuso, en los términos de las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 1995*
-
 ###### ARTICULO 15o.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 1995*
 
 El Ejecutivo del Estado queda autorizado para dictar las medidas o acuerdos conducentes a la coordinación de las actividades de la Institución con las de otra u otras Instituciones o comisiones cuyo objeto se relacione con la captación, conducción y suministro de los servicios de agua, drenaje y saneamiento en el Estado.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 1970*
-
 ###### ARTICULO 16o.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 1970*
 
 Los adeudos procedentes de la prestación de los servicios de agua y drenaje tendrán el carácter de créditos fiscales; para hacerlos efectivos la Tesorería General del Estado auxiliará a la Institución aplicando la facultad económico-coactiva.
 
@@ -173,9 +173,9 @@ La institución podrá regular el consumo de agua de los usuarios cuando por cau
 
 Sin menoscabo de lo anterior, la Institución dentro de los costos de operación, deberá incluir la realización de campañas permanentes que realizará de forma masiva, directa y especializada, en torno al cuidado del agua y al uso adecuado del drenaje sanitario, que serán consideradas de interés público y actualizadas anualmente.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 1977*
-
 ###### ARTICULO 18o.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 1977*
 
 Se declaran obligatorios y de utilidad pública los servicios de agua y drenaje. En consecuencia,
 

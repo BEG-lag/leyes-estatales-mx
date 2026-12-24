@@ -59,9 +59,9 @@ XII. impulsar el desarrollo social desde las localidades, colonias y barrios, co
 
 XIII. Impulsar la incorporación de la igualdad de género, la protección de las familias, las mujeres, las y los jóvenes, y de los grupos en desventaja, en especial niñas, niños y adolescentes, personas con discapacidad, personas con enfermedades terminales, indígenas y adultos mayores, en los programas de desarrollo social a cargo de Gobierno del Estado.
 
-*REFORMADO P.O. 22 DE JULIO DE 2010*
-
 ###### ARTICULO 2.
+
+*REFORMADO P.O. 22 DE JULIO DE 2010*
 
 La aplicación de la presente Ley corresponde a las dependencias, organismos y entidades del Ejecutivo del Estado, y de los municipios, de conformidad con sus respectivos ámbitos de competencia; así como al Poder Legislativo del Estado, de acuerdo a sus atribuciones que le competen.
 
@@ -69,15 +69,15 @@ La aplicación de la presente Ley corresponde a las dependencias, organismos y e
 
 En todo, lo no previsto por esta Ley, se aplicará supletoriamente la Ley de Planeación del Estado y Municipios de San Luis Potosí.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
 
 Queda prohibida toda práctica discriminatoria en la prestación de los bienes y servicios contenidos en los programas para el desarrollo social, y en los programas sociales.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
 
 Los principios de la política de desarrollo social, que constituyen el marco en el cual deberá planearse, ejecutarse, monitorearse, evaluarse, y dar seguimiento a los programas y acciones en materia de desarrollo social de la administración pública estatal, y municipal, son:
 
@@ -183,9 +183,9 @@ XXIV. Sistema Estatal: el Sistema Estatal de Desarrollo Social.
 
 #### CAPITULO I · Del Sistema Estatal de Desarrollo Social
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
 
 El Sistema Estatal de Desarrollo Social es un mecanismo de coordinación interinstitucional y concertación social; y será el órgano rector del desarrollo social del Estado en el diseño, planeación, ejecución, monitoreo, evaluación y seguimiento de las políticas y programas de la materia.
 
@@ -311,9 +311,9 @@ XV. Informar a la sociedad sobre los avances en torno al desarrollo social, y el
 
 Los acuerdos del Sistema Estatal serán obligatorios para las dependencias, entidades y organismos del Ejecutivo Estatal.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
 
 El Sistema Estatal sesionará de manera ordinaria cuando menos dos veces al año; y de forma extraordinaria cuando resulte necesario para el cumplimiento de sus atribuciones.
 
@@ -367,9 +367,9 @@ XIII. Hacer de conocimiento de las autoridades correspondientes, cuando se detec
 
 XIV. Las demás que le asigne el Sistema para el cumplimiento de sus atribuciones.
 
-*REFORMADO P.O. DEL 08 DE MAYO DE 2026*
-
 ###### ARTICULO 13.
+
+*REFORMADO P.O. DEL 08 DE MAYO DE 2026*
 
 El Gobierno del Estado y los municipios implementarán políticas compensatorias y asistenciales, así como oportunidades de desarrollo productivo e ingreso en beneficio de las personas, familias, grupos sociales y, en su caso, pueblos y comunidades indígenas y afromexicanas, en situación de vulnerabilidad, a través de programas sociales, destinando los recursos necesarios y estableciendo metas cuantificables, conforme a la normatividad aplicable.
 
@@ -493,9 +493,9 @@ I. Participar y beneficiarse de los programas de desarrollo social conforme a lo
 
 II. Recibir apoyos a través de acciones tendientes a disminuir su desventaja.
 
-*REFORMADA P.O. DEL 08 DE MAYO DE 2026*
-
 ###### ARTICULO 19.
+
+*REFORMADA P.O. DEL 08 DE MAYO DE 2026*
 
 Son derechos de las y los beneficiarios de los programas sociales los siguientes:
 
@@ -539,9 +539,9 @@ Cuando los beneficiarios proporcionen información general y socioeconómica fal
 
 El Gobierno del Estado, a través del Sistema Estatal, y los municipios, en sus ámbitos de competencia, integrarán los padrones de beneficiarios, y complementarán los derivados de los programas sociales federales.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
 
 Los padrones de beneficiarios serán integrados por la Secretaría Ejecutiva con base en los lineamientos normativos que la misma emita, y serán actualizados cada año de acuerdo a modificaciones del marco legal y/o de políticas públicas.
 
@@ -573,9 +573,9 @@ El Sistema Estatal deberá aprobar al inicio de cada periodo de la administraci�
 
 El Programa Estatal será el instrumento rector de la política de desarrollo social de la Entidad, y tendrá por objeto, concretar los objetivos establecidos en la materia en el Plan Estatal de Desarrollo.
 
-*ADICIONADO P.O. 29 DE MARZO DE 2011*
-
 ###### ARTICULO 25 BIS.
+
+*ADICIONADO P.O. 29 DE MARZO DE 2011*
 
 El presupuesto para el desarrollo social, programas sociales, y combate a la pobreza, no podrá ser inferior, en términos reales, al del año fiscal anterior.
 
@@ -617,13 +617,13 @@ El Programa Estatal deberá publicarse en el Periódico Oficial del Estado, dent
 
 Asimismo, de manera anual el Gobierno del Estado deberá hacer públicos los avances de la política social, contenida en el Programa Estatal.
 
+###### ARTÍCULO 28 BIS.
+
 *ADICIONADO P.O. 20 DE OCTUBRE DE 2011*
 
 *REFORMADO P.O. 05 DE AGOSTO DE 2014*
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
-###### ARTÍCULO 28 BIS.
 
 Los programas sociales derivados de los objetivos del Programa Estatal de Desarrollo Social, deberán contar con reglas de operación que establecerán como mínimo:
 
@@ -641,9 +641,9 @@ VI. Los requisitos de acceso al programa.
 
 Las reglas de operación se publicarán anualmente en la página de internet de la dependencia o municipio.
 
-*ADICIONADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 28 TER.
+
+*ADICIONADO P.O. 27 DE DICIEMBRE DE 2014*
 
 Se deberán elaborar los programas sociales correspondientes a la carencia que se atiende, con el siguiente contenido:
 
@@ -659,25 +659,25 @@ Se podrán proponer nuevos programas sociales acordes con los cambios en la orie
 
 Para el efecto se deberán emitir criterios que sirvan de base para la creación de programas sociales nuevos, que refieran información de su pertinencia y justificación y cumplir con las disposiciones del artículo anterior.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Los municipios deberán formular y aprobar como parte de su Plan Municipal de Desarrollo, un Programa Municipal de Desarrollo Social, en congruencia con los lineamientos de política social del Programa Estatal y que incluya, en lo que les sea aplicable, lo señalado en los artículos 27 y 28 BIS de la presente Ley, y considerando la normatividad que para el efecto señale la Ley de Planeación.
 
-*ADICIONADO P.O. 22 DE JULIO DE 2010*
-
 ###### ARTICULO 29 BIS.
+
+*ADICIONADO P.O. 22 DE JULIO DE 2010*
 
 La publicidad y la información relativa a los programas de desarrollo social deberán incluir la siguiente leyenda: “Este programa es público, ajeno a cualquier partido político. Queda prohibido el uso para fines distintos al desarrollo social”.
 
 #### CAPITULO II · Del Desarrollo Local
 
+###### ARTICULO 30.
+
 *REFORMADO P.O. 22 DE JULIO DE 2010*
 
 *REFORMADO P.O. DEL 07 DE ENERO DE 2026*
-
-###### ARTICULO 30.
 
 El Sistema Estatal revisará y definirá anualmente, las localidades sujetas a atención prioritaria por sus condiciones de rezago social, e informará al Poder Legislativo sobre su modificación para los efectos de asignaciones del Presupuesto de Egresos del Estado. La Secretaría Ejecutiva proporcionará la información que permita al Sistema Estatal definir las localidades, teniendo como referente los resultados de medición de pobreza, marginación y desarrollo humano que publiquen el CONAPO, el INEGI, y el programa de Naciones Unidas para el Desarrollo, así como la medición de los indicadores respectivos que realice la Secretaría Ejecutiva.
 
@@ -689,9 +689,9 @@ Los programas estatales y municipales de desarrollo social, deberán contener l�
 
 Para la ejecución de programas sociales de desarrollo local, el Gobierno del Estado y los municipios asignarán los recursos humanos, técnicos y financieros necesarios, para lograr el fortalecimiento de las capacidades de las personas y las familias que conforman estas localidades; así como para fortalecer su infraestructura social y productiva.
 
-*ADICIONADAO P.O. DEL 22 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 32 BIS.
+
+*ADICIONADAO P.O. DEL 22 DE OCTUBRE DE 2025*
 
 Los municipios que, implementen programas sociales con al menos dos ejercicios fiscales de operación continua, podrán registrarlos como Programas Prioritarios Municipales ante el Sistema Estatal de Desarrollo Social. Dicho registro deberá ser renovado de manera anual.
 
@@ -703,9 +703,9 @@ El registro otorgará reconocimiento formal, prioridad en el ejercicio del gasto
 
 La Secretaría de Desarrollo Social del Estado establecerá los lineamientos técnicos para dicho registro y evaluación, en coordinación con los ayuntamientos interesados.
 
-*REFORMADO P.O. DEL 09 DE JUNIO DE 2026*
-
 ###### ARTICULO 33.
+
+*REFORMADO P.O. DEL 09 DE JUNIO DE 2026*
 
 Las acciones del Sistema Estatal, y las de los municipios, en las localidades de atención prioritaria, en concordancia con la Ley General de Desarrollo Social y con la Política Nacional de Desarrollo Social, tendrán como objeto:
 
@@ -745,17 +745,17 @@ II. Externa: la que realizan los organismos evaluadores independientes a solicit
 
 En ambos casos, la evaluación incluirá la opinión de los beneficiarios y deberá darse a conocer al Sistema Estatal, a través de la Secretaría Ejecutiva.
 
-*REFORMADO EN P.O. DEL 07 DE ENERO DE 2026*
-
 ###### ARTICULO 37.
 
+*REFORMADO EN P.O. DEL 07 DE ENERO DE 2026*
+
 La Secretaría Ejecutiva dará seguimiento a los estudios relativos a la marginación, rezago social, pobreza y desarrollo humano, realizados por el CONAPO, el INEGI, y el Programa para las Naciones Unidas para el Desarrollo, e informará, respectivamente, al Sistema Estatal y a cada ayuntamiento, sobre los resultados y el lugar que ocupa el Estado y su municipio en el contexto nacional.
+
+###### ARTÍCULO 38.
 
 *REFORMADO P.O. 22 DE JULIO DE 2010*
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
-###### ARTÍCULO 38.
 
 Las dependencias del Sistema Estatal elaborarán un programa anual de evaluación de sus programas sociales. Las evaluaciones de manera invariable incluirán indicadores de resultados y de gestión para medir su cobertura, calidad e impacto de los programas sociales.
 
@@ -763,21 +763,21 @@ Las dependencias del Sistema Estatal elaborarán un programa anual de evaluació
 
 La evaluación tendrá como propósito revisar sistemáticamente los resultados en el cumplimiento de los objetivos de los programas sociales, proyectos y acciones de política social, para corregirlos, modificarlos, adicionarlos, reorientarlos, en su caso, suspenderlos total o parcialmente, o proponer programas sociales nuevos.
 
-*ADICIONADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 38 BIS.
+
+*ADICIONADO P.O. 27 DE DICIEMBRE DE 2014*
 
 Las dependencias del Sistema Estatal darán seguimiento a las recomendaciones derivadas de las evaluaciones, para retroalimentar el proceso de planeación y operación de sus programas, y establecer condiciones de mejora continua, que fortalezcan la toma de decisiones.
 
-*REFORMADO EN P.O. DEL 07 DE ENERO DE 2026*
-
 ###### ARTICULO 39.
+
+*REFORMADO EN P.O. DEL 07 DE ENERO DE 2026*
 
 El Sistema Estatal en función a lo que establece la ley, utilizará la información que genere el INEGI, el CONAPO y otras instituciones competentes en la materia, para definir y medir la pobreza.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2014*
 
 El Estado y los municipios deberán hacer públicos en sus respectivos portales de internet, los resultados de las evaluaciones, y los resultados de las recomendaciones aplicadas.
 
@@ -797,9 +797,9 @@ La Secretaría Ejecutiva instrumentará los mecanismos para la participación e 
 
 Los ayuntamientos establecerán mecanismos propios para incluir la participación de los beneficiarios y de la sociedad, en las acciones y programas sociales que contemple su programa de desarrollo social municipal, conforme a lo establecido en esta Ley.
 
-*ADICIONADO P.O. DEL 09 DE JUNIO DE 2026*
-
 ###### ARTICULO 43 BIS.
+
+*ADICIONADO P.O. DEL 09 DE JUNIO DE 2026*
 
 Con la finalidad de impulsar el combate a la pobreza y la desigualdad social los ayuntamientos podrán celebrar convenios de colaboración con el Instituto de Capacitación para el Trabajo del Estado, a fin de diseñar e implementar programas de capacitación con perspectiva de género, garantizando así la participación e integración de las mujeres en el mercado laboral a través de la enseñanza de oficios productivos asegurando una mejor calidad y expectativas de vida personal, familiar, social y laboral.
 
@@ -829,15 +829,15 @@ Las contralorías internas de las dependencias y entidades del Poder Ejecutivo y
 
 #### CAPITULO III · De la Denuncia Popular
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2014*
-
 ###### ARTICULO 47.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2014*
 
 La denuncia popular es la facultad individual o colectiva de recurrir ante el órgano competente, a interponer queja o denuncia derivada de actos administrativos de gobierno que atenten en contra de los beneficiarios de la presente Ley.
 
-*ADICIONADO P.O. 05 DE AGOSTO DE 2014*
-
 ###### ARTICULO 47 BIS.
+
+*ADICIONADO P.O. 05 DE AGOSTO DE 2014*
 
 Toda persona u organización de la sociedad civil podrá presentar ante las contralorías internas de las dependencias estatales o municipales, según corresponda, las denuncias por hechos, actos u omisiones producidas por incumplimiento de los programas sociales, y que atenten en contra de los beneficiarios de esta Ley.
 
@@ -845,9 +845,9 @@ Asimismo, podrán presentar denuncia ante la Contraloría General del Estado o a
 
 La revisión e investigación de estas denuncias se hará, preferentemente, a través de la Contraloría Social.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2014*
-
 ###### ARTICULO 48.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2014*
 
 La denuncia podrá presentarse por cualquier persona u organización civil, por escrito, y deberá cumplir los requisitos siguientes:
 

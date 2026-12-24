@@ -117,9 +117,9 @@ Las obras públicas y servicios que se realicen con cargo total o parcial a fond
 
 Será responsabilidad de las Dependencias y Entidades mantener adecuada y satisfactoriamente aseguradas las obras públicas a partir del momento de su recepción.
 
-*ADICIONADO DECRETO 508, P.O. 33, SUP. 1, 27 JUNIO 2015*
-
 ###### Artículo 6° Bis.
+
+*ADICIONADO DECRETO 508, P.O. 33, SUP. 1, 27 JUNIO 2015*
 
 Se prohíbe que en las placas inaugurales o de identificación de las obras públicas y los servicios relacionados con las mismas, que realicen las dependencias estatales, municipales, los organismos descentralizados o las empresas de participación estatal, se incluyan los nombres de políticos, familiares o servidores públicos que se encuentren en ejercicio de sus funciones hasta después de 5 años de concluir la misma y no haber sido sancionado por actos de corrupción.
 
@@ -411,9 +411,9 @@ XI. Determinación, en su caso, del porcentaje de contenido nacional; y
 
 XII. Los demás requisitos generales que deberán cumplir los interesados, según las características, complejidad y magnitud de los trabajos.
 
-*REFORMADO DECRETO 352, P.O. 62, 04 OCTUBRE 2023*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO DECRETO 352, P.O. 62, 04 OCTUBRE 2023*
 
 Las convocatorias se publicarán a través del Sistema Electrónico de Compras Públicas y un resumen de la misma en el Periódico Oficial y adicionalmente en su página en Internet.
 

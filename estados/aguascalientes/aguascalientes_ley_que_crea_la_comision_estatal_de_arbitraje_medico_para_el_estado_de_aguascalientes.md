@@ -81,9 +81,9 @@ e).- El Presidente en funciones de la Asociación, Barra o Colegio de Abogados d
 
 f).- Un representante del Centro de Ciencias Biomédicas de la Universidad Autónoma de Aguascalientes, quien durará en el cargo cuatro años.
 
-*REFORMADO PRIMER PARRAFO, P.O. 9 DE FEBRERO DE 2009*
-
 ###### ARTICULO 8o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 9 DE FEBRERO DE 2009*
 
 El Comisionado, el Sub - Comisionado Jurídico y el Sub - Comisionado Médico, tendrán cargo con carácter retributivo, serán nombrados y removidos libremente por el Gobernador del Estado, y deberán reunir los siguientes requisitos:
 
@@ -199,9 +199,9 @@ XVII.- Establecer las políticas conforme a las cuales la COESAMED emitirá los 
 
 XVIII.- Las demás que otras disposiciones legales le confieran.
 
-*REFORMADO PRIMER PARRAFO, P.O. 9 DE FEBRERO DE 2009*
-
 ###### ARTICULO 13.
+
+*REFORMADO PRIMER PARRAFO, P.O. 9 DE FEBRERO DE 2009*
 
 Son facultades y obligaciones del Sub - Comisionado Jurídico:
 
@@ -213,9 +213,9 @@ III.- Será encargado de recibir y dar trámite ante el Comisionado y el Consejo
 
 IV.- Las demás que le sean conferidas en el Reglamento Interno.
 
-*ADICIONADO, P.O. 9 DE FEBRERO DE 2009*
-
 ###### ARTICULO 13 BIS.
+
+*ADICIONADO, P.O. 9 DE FEBRERO DE 2009*
 
 Son facultades y obligaciones del Sub - Comisionado Médico:
 

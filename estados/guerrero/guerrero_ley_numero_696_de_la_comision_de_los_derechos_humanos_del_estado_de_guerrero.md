@@ -22,9 +22,9 @@ audit_date: '2026-12-19'
 
 Las disposiciones de esta ley en materia de derechos humanos son de orden público, interés social y observancia general en el estado de Guerrero, en los términos establecidos por el apartado “B” de los artículos 102 de la Constitución Política de los Estados Unidos Mexicanos, 116, 117,118 y 119 de la Constitución Política del Estado Libre y Soberano de Guerrero.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El objeto de la presente ley es establecer las bases para la protección, promoción, defensa y difusión de los derechos humanos que ampara el orden jurídico mexicano y los tratados internacionales de los que el Estado Mexicano sea parte. Así como supervisar que las autoridades y las y los servidores públicos estatales y municipales, en el ámbito de sus respectivas competencias, cumplan con la obligación de promover, respetar, proteger y garantizar los derechos humanos.
 
@@ -36,9 +36,9 @@ Para la defensa y promoción de los derechos humanos se observarán los principi
 
 En el ejercicio de su actividad, la Comisión deberá interpretar los derechos humanos en la forma más beneficiosa para las personas, conforme a lo dispuesto en la Constitución Política Federal, Local y los Tratados Internacionales en la materia.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas integrantes de la Comisión, deberán observar como principios rectores de su actuación los de certeza, legalidad, imparcialidad, objetividad, eficiencia, racionalidad presupuestaria, profesionalismo, responsabilidad, transparencia, rendición de cuentas, así como aquellos principios consustanciales a su específica función.
 
@@ -48,9 +48,9 @@ La Comisión de los Derechos Humanos del Estado de Guerrero, en adelante “La C
 
 Su residencia y domicilio legal será en la Ciudad de Chilpancingo, capital del estado de Guerrero.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La Comisión tendrá competencia y ejercerá su función mediante la investigación de quejas en contra de actos u omisiones de naturaleza administrativa, presentadas por la probable violación de derechos humanos y la formulación de recomendaciones públicas, denuncias y quejas, cuando estás fueren imputadas a autoridades y las y los servidores públicos de carácter estatal y municipal, con las excepciones previstas en el artículo 17 de esta ley.
 
@@ -266,17 +266,17 @@ MARTES 30 DE ABRIL DE 2024)
 
 La persona titular de la Presidencia durará en su encargo cuatro años, con posibilidad de ser reelecto por una sola vez, observándose el mismo procedimiento para la designación inicial.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Presidencia durará en su encargo cuatro años, con posibilidad de ser reelecto (SIC) por una sola vez, observándose el mismo procedimiento para la designación inicial.
 
 Quien en su calidad de la o el Presidente de la Comisión desee ser ratificado para un segundo periodo, deberá manifestar su interés por escrito al H. Congreso del Estado, a efecto de ser considerado en los mismos términos de los demás participantes. Dicha manifestación de interés deberá presentarse antes de que concluya el periodo de inscripción de candidaturas que haya determinado la convocatoria respectiva.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona aspirante a presidir la Comisión deberá reunir para su designación los siguientes requisitos:
 
@@ -302,9 +302,9 @@ IX. No haber sido dirigente de algún partido político, ni postulado para cargo
 
 El nombramiento de la o el Presidente de la Comisión deberá recaer preferentemente en aquella persona que se haya caracterizado por su eficiencia, probidad, honorabilidad, especialización y profesionalismo.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Para la elección de la persona titular de la Presidencia de la Comisión, se seguirá el procedimiento de consulta pública siguiente:
 
@@ -330,23 +330,23 @@ VII. Posteriormente la Comisión de Gobierno formulará dentro del plazo de diez
 
 VIII. El Pleno del H. Congreso del Estado conocerá la propuesta de nombramiento y, en su caso, procederá a su discusión y aprobación
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Presidencia será designada por las dos terceras partes del total de los miembros integrantes del H. Congreso del Estado.
 
 En caso de que ninguna candidatura obtenga la votación requerida, en una primera ronda, se someterá a votación de nueva cuenta la terna.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Presidencia de la Comisión rendirá protesta constitucional de su cargo ante el Pleno del H. Congreso del Estado.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Presidencia de la Comisión tendrá las siguientes facultades:
 
@@ -412,15 +412,15 @@ XXVIII. Emitir la normatividad necesaria para el funcionamiento de la Comisión;
 
 XXIX. Las demás que le sean conferidas por otras disposiciones legales o reglamentarias que sean afines a las anteriores.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La o el presidente y demás integrantes de la Comisión tendrán fe pública en sus actuaciones para certificar documentos, declaraciones y hechos en los procedimientos de investigación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Presidencia de la Comisión podrá imponer las siguientes sanciones a las y los servidores públicos que dolosamente o por grave negligencia no proporcionen la información que le solicite sobre las quejas que en materia de derechos humanos presenten los ciudadanos:
 
@@ -444,9 +444,9 @@ Para impugnar las sanciones anteriores, el servidor público podrá acudir al Tr
 
 El Consejo será la autoridad carácter consultivo en las cuestiones técnicas, operativas y en lo relativo a la planeación y evaluación de sus labores.
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 35 ALCANCE II, 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 35 ALCANCE II, 30 DE ABRIL DE 2024*
 
 El Consejo Consultivo sólo podrá actuar conjuntamente y se integrará por cinco integrantes de la siguiente manera:
 
@@ -472,17 +472,17 @@ h. Una persona representante de una Organización No Gubernamental que busque la
 
 El Consejo Consultivo se auxiliará para el desarrollo de sus funciones de la persona titular de la Secretaría Técnica de la Comisión.
 
-*REFORMADO PRIMER PÁRRFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO PRIMER PÁRRFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Durarán las y los consejeros en su encargo cuatro años, con posibilidad de ser reelectos por una sola vez, observándose el mismo procedimiento para la designación inicial.
 
 Quien en su calidad de integrante del Consejo Consultivo de la Comisión desee ser ratificado para un segundo periodo, deberá manifestar su interés por escrito al H. Congreso del Estado, a efecto de ser considerado en los mismos términos de los demás participantes. Dicha manifestación de interés deberá presentarse antes de que concluya el periodo de inscripción de candidaturas que haya determinado la convocatoria respectiva.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas integrantes del Consejo Consultivo deberán reunir para su designación los siguientes requisitos:
 
@@ -510,9 +510,9 @@ IX. No ser ministro de ningún culto religioso.
 
 Los nombramientos de los integrantes del Consejo Consultivo deberán recaer, preferentemente en aquellas personas que se hayan caracterizado por su eficiencia, probidad, honorabilidad, especialización y profesionalismo.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Para la elección de las personas integrantes del Consejo Consultivo de la Comisión, se seguirá el procedimiento siguiente:
 
@@ -534,33 +534,33 @@ VII. Posteriormente la Comisión de Gobierno formulará dentro del plazo de diez
 
 VIII. El Pleno del H. Congreso del Estado, conocerá la propuesta de nombramientos y, en su caso, procederá a su discusión y aprobación.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El procedimiento de nombramiento de las personas integrantes del Consejo Consultivo deberá respetar los principios de transparencia, máxima publicidad, pluralismo, equilibrio geográfico, generacional y étnico, acceso a los cargos en condiciones de igualdad e idoneidad de los aspirantes y paridad.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas integrantes del Consejo Consultivo serán nombradas y designadas por las dos terceras partes del total de los integrantes del H. Congreso del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas integrantes del Consejo Consultivo de la Comisión rendirán protesta constitucional de su cargo ante el Pleno del H. Congreso del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El cargo de Consejera o Consejero será honorifico; y por lo tanto, su desempeño no implicará relación laboral alguna, ni devengará salario o estipendio de ninguna naturaleza, a excepción de la persona titular de la Presidencia, y solo recibirán gastos a comprobar para el cumplimiento de las comisiones que se les asignen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El Consejo Consultivo de la Comisión funcionará en sesiones ordinarias y extraordinarias y tomarán sus decisiones por unanimidad o mayoría de votos de sus miembros presentes, y en caso de empate será la persona titular de la Presidencia quien tendrá el voto de calidad.
 
@@ -610,15 +610,15 @@ XV. Las demás que le sean conferidas en otras disposiciones legales y reglament
 
 ##### SECCIÓN TERCERA · DE LA SECRETARIA TÉCNICA
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La Secretaría Técnica es el área de apoyo que bajo las directrices que instruya la persona titular de la Presidencia, le auxiliará en la conducción institucional, dando seguimiento y evaluando las tareas programáticas, lineamientos y políticas generales a los que habrán de sujetarse las actividades sustantivas y administrativas de la Comisión
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Secretaría Técnica será designada por el Consejo Consultivo de la Comisión a propuesta de la o el Presidente; y deberá reunir para desempeñar el cargo, los siguientes requisitos:
 
@@ -638,9 +638,9 @@ V. Contar con tres años de ejercicio profesional cuando menos;
 
 VI. Gozar de buena reputación y haberse conducido en el ejercicio de su profesión con un constante respeto por la observancia de los derechos humanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Secretaría Técnica tendrá las atribuciones siguientes:
 
@@ -716,15 +716,15 @@ MARTES 30 DE ABRIL DE 2024)
 
 ##### SECCIÓN CUARTA · DE LAS VISITADURÍAS GENERALES ESPECIALIZADAS POR MATERIA
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La Comisión contará para su funcionamiento con el número de Visitadurías Generales especializadas por materia, de conformidad con sus posibilidades presupuestales tendrán a su cargo la tramitación de los procedimientos de investigación que se inicien de oficio o mediante queja.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las Visitadurías Generales, serán designadas por el Consejo Consultivo de la Comisión, a propuesta de la Presidencia y el nombramiento de las personas titulares atenderá al principio de paridad; y deberán reunir para desempeñar el cargo, los siguientes requisitos:
 
@@ -744,9 +744,9 @@ V. Contar con tres años de ejercicio profesional cuando menos;
 
 VI. Gozar de buena reputación y haberse conducido en el ejercicio de su profesión con un constante respeto por la observancia de los derechos humanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas titulares de las Visitadurías Generales tendrán en general las siguientes atribuciones:
 
@@ -794,9 +794,9 @@ XVII. Llevar a cabo visitas a centros hospitalarios, educativos, de rehabilitaci
 
 XVIII. Las que le confiera el reglamento interno que se desprenda de esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Cuando se requiera realizar acciones de investigación para estar en aptitud de emitir resoluciones, la persona titular de la Visitaduría General contará con las facultades siguientes:
 
@@ -814,9 +814,9 @@ VI. Entrevistar a los testigos presenciales sobre los hechos motivo de la invest
 
 VII. Todas las demás necesarias para la debida investigación.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las Visitadurías Generales podrán tener asignados asuntos especiales que les encomiende la persona titular de la Presidencia.
 
@@ -832,9 +832,9 @@ ABRIL DE 2024)
 
 #### CAPITULO V · DE LAS Y LOS SERVIDORES PÚBLICOS INTEGRANTES DE LA COMISIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas integrantes de la Comisión, a excepción de aquellos cuyo nombramiento es honorifico, recibirán una remuneración digna y adecuada, acorde a la naturaleza de su encargo. Podrá ser aumentada justificadamente, pero no procederá su disminución, durante el periodo para el que fueron designados.
 
@@ -844,21 +844,21 @@ En relación con el ejercicio de su encargo, no podrán formar parte de ningún 
 
 Quedan exceptuadas las actividades docentes y los cargos honoríficos en asociaciones científicas, culturales o de beneficencia, siempre y cuando no sean remuneradas y no comprometan su imparcialidad o desempeño profesional.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas integrantes de la Comisión, no podrán ser perseguidos o reconvenidos por las opiniones emitidas en el ejercicio de su función, ni por el sentido de sus informes, observaciones, recomendaciones, votos o resoluciones.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas titulares de la Presidencia y de las Consejerías de la Comisión gozarán de inmunidad constitucional, que podrá ser suspendida y confirmada mediante declaración de procedencia del H. Congreso del Estado
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 35 ALCANCE II, 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 35 ALCANCE II, 30 DE ABRIL DE 2024*
 
 Tratándose de ausencias temporales de la persona titular de la Presidencia, serán suplidas por la persona que ocupe la Visitaduría General que designe el Consejo Consultivo, quien permanecerá en calidad de encargado de despacho.
 
@@ -882,15 +882,15 @@ Se establecerá un sistema del Servicio Profesional de Carrera a efecto de garan
 
 Para tal efecto, se expedirán los lineamientos que sean aplicables a los supuestos antes referidos, a través su reglamento específico que elaborará la Presidencia de la Comisión, y que deberá ser aprobado por el Consejo Consultivo, mismos que deberán hacerse del conocimiento público mediante su publicación en el Periódico Oficial del Estado y demás mecanismos de difusión de la institución.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Con excepción de las personas titulares de las unidades administrativas, el Personal adscrito a la Comisión, gozará de los beneficios del Servicio Civil de Carrera en los términos de esta ley y su reglamentación interna.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las y los servidores públicos terminarán su carrera dentro de la Comisión por cualquiera de las siguientes formas:
 
@@ -910,17 +910,17 @@ Procederá el retiro forzoso e improrrogable de los integrantes de la Comisión,
 
 En caso de retiro forzoso o voluntario, enfermedad o vejez, tendrán derecho a un haber de retiro por los servicios prestados al estado, en los términos de la Constitución Política Local y demás disposiciones legales aplicables.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las y los servidores públicos de la Comisión podrán excusarse y ser recusados en los asuntos que intervengan, cuando incurran en ellos una o más de las causas que motivan las excusas de los magistrados y jueces. La excusa y la recusación deberán ser calificadas en definitiva por la persona titular de la Presidencia y su trámite se definirá en el reglamento interno.
 
 Para el caso de la persona titular de la Presidencia, esta no podrá ser recusada y será el Consejo Consultivo quien calificará las excusas que someta a su consideración.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de las Presidencia y aquellas que ocupen las Consejerías, solo podrán ser removidas con la misma votación requerida para su nombramiento, previa audiencia del servidor público, por las siguientes causas graves:
 
@@ -946,9 +946,9 @@ VIERNES 26 DE JULIO DE 2019)
 
 #### CAPÍTULO VI · DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63 BIS.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El Órgano Interno de Control es un órgano dotado de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones. Tendrá a su cargo prevenir, corregir, investigar y calificar actos u omisiones que pudieran constituir responsabilidades administrativas de servidores públicos de la Comisión y de particulares vinculados con faltas graves; para sancionar aquellas distintas a las que son competencia del Tribunal de Justicia Administrativa del Estado de Guerrero; revisar el ingreso, egreso, manejo, custodia, aplicación de recursos públicos estatales; así como presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía de Combate a la Corrupción del Estado de Guerrero.
 
@@ -996,15 +996,15 @@ XVII. Presentar a la Comisión los informes previo y anual de resultados de su g
 
 XVIII. Presentar a la Comisión los informes respecto de los expedientes relativos a las faltas administrativas y, en su caso, sobre la imposición de sanciones en materia de responsabilidades administrativas, y XIX. Las demás que le confieran otros ordenamientos.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63 QUÁTER.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona Titular del Órgano Interno de Control será designada por las dos terceras partes de los miembros presentes del Congreso del Estado, conforme al procedimiento establecido en la Ley Orgánica del Poder Legislativo del Estado de Guerrero, Número 231.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63 QUINQUIES.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular del Órgano Interno de Control deberá reunir los siguientes requisitos:
 
@@ -1032,9 +1032,9 @@ La Comisión deberá poner en conocimiento de las autoridades superiores compete
 
 La Comisión solicitará al Órgano Interno de Control correspondiente, en cualquier caso, el inicio del procedimiento de responsabilidades que de conformidad con lo previsto en la Ley Número 465 de Responsabilidades Administrativas del Estado de Guerrero deba instruirse en contra del servidor público respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63 SEPTIES.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular del Órgano Interno de Control durará en su encargo cuatro años y podrá ser designada por un periodo inmediato posterior al que se haya desempeñado, previa postulación y cumpliendo los requisitos previstos en esta Ley y el procedimiento establecido en la Ley Orgánica del Poder Legislativo del Estado de Guerrero, Número 231.
 
@@ -1044,25 +1044,25 @@ Tendrá un nivel jerárquico igual al de un Director General o su equivalente en
 
 La persona titular del Órgano Interno de Control deberá rendir informe semestral y anual de actividades a la Comisión, del cual marcará copia al Congreso del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63 OCTIES.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular del Órgano Interno de Control de la Comisión será sujeta de responsabilidad en términos de la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero; y podrá ser sancionado de conformidad con el procedimiento previsto en la normatividad aplicable.
 
 Tratándose de los demás servidores públicos adscritos al Órgano Interno de Control de la Comisión serán sancionados por la o el titular del Órgano Interno de Control, o la persona servidora pública en quien delegue la facultad, en términos de la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 63 NONIES.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El Órgano Interno de Control deberá inscribir y mantener actualizada la información correspondiente del Sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal; de todas las personas servidoras públicas de la Comisión, de conformidad con la Ley Número 464 del Sistema Estatal Anticorrupción y la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
 La persona titular del Órgano Interno de Control se abstendrá de desempeñar cualquier otro empleo, trabajo o comisión públicos o privados, con excepción de los cargos docentes.
 
-(SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019)
-
 #### CAPITULO VII · DEL PROCEDIMIENTO
+
+(SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019)
 
 ##### SECCIÓN PRIMERA · GENERALIDADES
 
@@ -1134,9 +1134,9 @@ Presentada la queja o denuncia en los términos requeridos por esta ley y su reg
 
 Cuando la queja sea notoriamente improcedente, debe ser desechada mediante acuerdo fundado y motivado.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Desde el momento que se admita la queja o denuncia, la persona titular de la Visitaduría General o personal técnico auxiliar podrán ponerse en contacto inmediato con las personas quejosas o denunciantes y con las personas servidoras públicas o autoridad señalada como responsable de la presunta violación de los derechos humanos, dándoles a conocer la mediación y conciliación como medios alternativos de solución de controversias para intentar lograr una solución pronta al conflicto planteado entre la autoridad y el particular
 
@@ -1150,9 +1150,9 @@ La mediación y la conciliación son medios alternativos, auxiliares y complemen
 
 La mediación y la conciliación son voluntarias, por lo que no pueden ser impuestas a persona alguna.
 
-*REFORMADO, P.O. EDICIÓN No. 55 ALCANCE II, VIERNES 10 DE JULIO DE 2026) D-556*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. EDICIÓN No. 55 ALCANCE II, VIERNES 10 DE JULIO DE 2026) D-556*
 
 En cualquier momento y siempre que se trate de presuntas violaciones a derechos humanos, la Comisión deberá procurar la mediación y la conciliación entre las partes, excepto cuando se trate de violaciones graves a los derechos humanos y crímenes de lesa humanidad.
 
@@ -1202,15 +1202,15 @@ Durante los procedimientos, la Comisión podrá solicitar los informes que consi
 
 Recibidos o no los informes dentro del término señalado, se abrirá término probatorio, cuya duración determinará la Comisión teniendo en cuenta la gravedad del caso y la dificultad para allegarse de las distintas probanzas.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas interesadas podrán ofrecer toda clase de pruebas y la Comisión podrá recabarlas de oficio, siempre que no fueren contrarias ni a la moral, ni al derecho.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Visitaduría General cuenta con la más amplia facultad para admitir o desechar las pruebas que le sean ofrecidas, atendiendo a la naturaleza del asunto.
 
@@ -1218,15 +1218,15 @@ La persona titular de la Visitaduría General cuenta con la más amplia facultad
 
 Durante el periodo probatorio, las partes podrán formular las consideraciones y razonamientos que conforme a derecho y a sus intereses correspondan.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las pruebas serán valoradas por la Visitaduría General, de acuerdo con los principios de la lógica, la sana critica, la experiencia y la legalidad, a fin de que puedan producir convicción sobre los hechos materia de la queja o denuncia.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Concluido el término probatorio y de investigación, la Visitaduría formulará el proyecto de resolución, en el que se analicen los hechos reclamados, los informes de las autoridades, los resultados de las investigaciones practicadas en su caso, y la valorización de pruebas que hubieren sido ofrecidas a efecto de determinar, si en su opinión, se cometió o no una violación a los derechos humanos.
 
@@ -1234,9 +1234,9 @@ De no comprobarse la violación de derechos humanos se dictará el acuerdo respe
 
 (REFORMADO TERCER PÁRRAFO P.O. EDICIÓN No. 55 ALCANCE II, VIERNES 10 DE JULIO DE 2026) D-556 Se señalarán las medidas que procedan para la efectiva restitución, compensación, satisfacción, y reparación integral de los daños que se hubieren producido en base a los estándares y elementos establecidos en la Ley General de Victimas y otras normas aplicables, tomando en cuenta las manifestaciones de las personas víctimas.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El proyecto de resolución deberá someterse a consideración de la persona titular de la Presidencia y será dado a conocer a la autoridad responsable que en opinión de la Comisión, hubiere cometido violaciones a los derechos humanos, sin perjuicio de presentar la denuncia penal correspondiente en los casos en que exista un delito.
 
@@ -1274,15 +1274,15 @@ Las medidas precautorias o cautelares tienen por objeto conservar o restituir a 
 
 Las medidas precautorias o cautelares proceden cuando las presuntas violaciones se consideren graves, resulte difícil o imposible la reparación del daño causado o la restitución al agraviado en el goce de sus derechos humanos.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las personas titulares de la Presidencia o las Visitadurías, de oficio o a petición de parte, harán un análisis y valoración del asunto y podrán solicitar por cualquier medio a las autoridades o servidores públicos, adopten las medidas precautorias o cautelares que estime necesarias, así como solicitar su modificación, cuando sean insuficientes o cambien las situaciones que las justificaron.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las autoridades o servidores públicos a quienes se haya solicitado una medida precautoria o cautelar deberán comunicar a la Comisión, dentro del plazo fijado por la persona titular de la Visitaduría, que no podrá ser mayor de tres días, si dicha medida ha sido aceptada, informando las acciones realizadas para tal fin y agregando la documentación que lo sustente.
 
@@ -1292,21 +1292,21 @@ Una vez aceptadas las medidas a que se refiere este capítulo, las autoridades o
 
 ##### SECCIÓN OCTAVA · DE LOS RECURSOS
 
-*DEROGADO, P.O. No. 96 ALCANCE I, DE FECHA VIERNES 01 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 100.
 
-Derogado.
-
 *DEROGADO, P.O. No. 96 ALCANCE I, DE FECHA VIERNES 01 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### ARTÍCULO 101.
 
-Derogado.
-
 *DEROGADO, P.O. No. 96 ALCANCE I, DE FECHA VIERNES 01 DE DICIEMBRE DE 2017*
 
+Derogado.
+
 ###### ARTÍCULO 102.
+
+*DEROGADO, P.O. No. 96 ALCANCE I, DE FECHA VIERNES 01 DE DICIEMBRE DE 2017*
 
 Derogado.
 
@@ -1314,15 +1314,15 @@ Derogado.
 
 En contra de las resoluciones definitivas o de los informes definitivos de las autoridades sobre el cumplimiento de las recomendaciones; así como por omisiones o inacción de la Comisión, los quejosos pueden interponer los recursos de impugnación o de queja, que se sustancian ante la Comisión Nacional de los Derechos Humanos en los términos de su ley y reglamento interno.
 
-(SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019)
-
 #### CAPÍTULO VIII · DE LA DESAPARICIÓN FORZADA DE PERSONAS
+
+(SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019)
 
 ##### SECCIÓN PRIMERA · DE SU DEFINICIÓN Y LEGITIMACIÓN
 
-*ARTICULO REFORMADO, P.O. No. 68 ALCANCE I, MARTES 25 DE AGOSTO DE 2015*
-
 ###### ARTÍCULO 104.
+
+*ARTICULO REFORMADO, P.O. No. 68 ALCANCE I, MARTES 25 DE AGOSTO DE 2015*
 
 Para los efectos de esta ley, se considera desaparición forzada, lo previsto en el artículo II de la Convención Interamericana sobre Desaparición Forzada.
 
@@ -1332,15 +1332,15 @@ Podrán presentar denuncia o queja sobre la desaparición forzada de una persona
 
 ##### SECCIÓN SEGUNDA · DE LA VISITADURÍA GENERAL ESPECIALIZADA EN LA INVESTIGACIÓN DE DESAPARICIÓN FORZADA DE PERSONAS
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Para conocer de los hechos, en los términos de las disposiciones anteriores, la Comisión actuará a través de la Visitaduría General especializada de la misma.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La Visitaduría General tendrá las siguientes atribuciones:
 
@@ -1364,9 +1364,9 @@ VI. Brindar apoyo logístico en las búsquedas in situ, cuando así lo soliciten
 
 ##### SECCIÓN TERCERA · DEL PROCEDIMIENTO PARA LA INVESTIGACIÓN DE DESAPARICIÓN FORZADA DE PERSONAS
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Una vez presentada y recibida cualquier denuncia o queja de desaparición forzada de una persona, se seguirá el siguiente procedimiento:
 
@@ -1398,27 +1398,27 @@ X. Podrá solicitar a la Fiscalía General del Estado, y a otras instituciones l
 
 XI. Las acciones que a su juicio resulten pertinentes, las que disponga la persona titular de la Presidencia de la Comisión, sean impuestas por esta ley y su reglamento interno.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Si como resultado del desahogo del procedimiento a que refiere el artículo anterior, la Comisión concluyera fehacientemente con datos que lleven a definir el paradero o destino de la persona desaparecida forzadamente, se informará de inmediato a los interesados y si también se presumiera la comisión de algún delito o delitos, la persona titular der (sic) la Visitaduría General promoverá o iniciará ante el Ministerio Público, la averiguación previa respectiva para la investigación y esclarecimiento de los hechos.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Si además, hubiere elementos para identificar a los presuntos responsables de los hechos, la persona titular de la Visitaduría General realizará ante el Ministerio Público, las promociones legales para que se lleve a cabo su persecución y sanción, en los términos de la ley vigente, según se trate de homicidio, tortura, lesiones, privación ilegal de la libertad o cualquier otra conducta ilícita.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Las acciones, trámites, acuerdos y resoluciones que la Comisión y la persona titular Visitaduría General tomen y realicen en esta materia, no tendrán efectos jurídicos sobre las determinaciones que realice el Ministerio Público en la averiguación previa, o las resoluciones que el órgano jurisdiccional competente en su caso emita; ni sobre declaraciones de ausencia o presunción de muerte, pues no tendrán más valor que las de meras probanzas, mismas que las leyes penales o civiles les otorguen y quedarán a la valoración de la autoridad administrativa o jurisdiccional que conozca del asunto.
 
-(SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019)
-
 #### CAPÍTULO IX · DE LA VIGILANCIA DE LAS CORPORACIONES POLICIALES
+
+(SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019)
 
 ###### ARTÍCULO 112.
 
@@ -1432,9 +1432,9 @@ Todos los miembros de las corporaciones policiales del estado, deberán cumplir 
 
 Bajo ninguna circunstancia se dará de alta en las corporaciones policiales del estado, a quien cuente con antecedentes penales.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 La persona titular de la Visitaduría General, tendrá las siguientes atribuciones en esta materia:
 
@@ -1466,15 +1466,15 @@ El Poder Ejecutivo dispondrá la creación y operación del Sistema Estatal del 
 
 A ninguna persona podrá incorporarse al servicio policial del estado, sin la previa consulta y aprobación de este sistema.
 
-*ADICIONADO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019*
-
 #### CAPITULO X · DEL RECURSO EXTRAORDINARIO DE EXHIBICIÓN DE PERSONAS
+
+*ADICIONADO, P.O. No. 60 DE FECHA VIERNES 26 DE JULIO DE 2019*
 
 ##### SECCIÓN ÚNICA · DEL OBJETO Y PROCEDIMIENTO
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El recurso de exhibición de persona, tendrá el carácter de extraordinario y consiste en que cualquier persona, incluso un menor de edad, solicite ante la Comisión, a efecto de que la persona titular de una Visitaduría en su compañía, se constituya ante la autoridad o servidor público estatal o municipal que sea señalada como responsable de tener privada de su libertad a una persona, a fin de que la presente a la vista y se pueda constatar su estado físico e integridad personal, debiendo la autoridad o servidor público, justificar la detención de quien se trate, garantizando la preservación de la vida y la salud física y emocional de la misma.
 
@@ -1482,29 +1482,29 @@ El recurso de exhibición de persona, tendrá el carácter de extraordinario y c
 
 Este recurso se hará valer en cualquier momento, incluso de manera oral, cuando esté en riesgo la vida y la salud tanto física como emocional de una persona.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 El Visitador que conozca del Recurso de Exhibición de Persona, resolverá de inmediato su procedencia y ésta será inatacable.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Recibida la solicitud, la persona titular de la Visitaduría se trasladará personalmente al sitio en donde se denuncie está detenida una persona, a fin de dar cumplimiento a su resolución y al efecto se hará acompañar del solicitante o de quien conozca al detenido, para que establezca la identidad del presentado, así como el estado físico y emocional en que se encuentre, o se concluya que no se localizó en dicho lugar.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 123.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Para los efectos de la diligencia anterior, acudirá asistido de los peritos, personal técnico o profesional que considere necesarios a fin de certificar el estado físico y emocional en que se encuentra una persona.
 
 La persona titular de la Visitaduría podrá solicitar ante la autoridad o servidor público, se le permita el acceso a las instalaciones, incluyendo celdas, separos, vehículos o demás lugares que a su juicio deban ser inspeccionados con el objeto de cerciorarse de la presencia o no de la persona buscada.
 
-*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO, P.O. EDICIÓN No. 35 ALCANCE II, MARTES 30 DE ABRIL DE 2024*
 
 Si la autoridad señalada como responsable exhibiera a la persona, la persona titular de la Visitaduría de la Comisión solicitará que se ponga a disposición de la autoridad competente en los términos legales, además de pedir su no incomunicación y que se decreten las medidas cautelares necesarias tendientes a garantizar su vida, integridad física y psicológica..
 

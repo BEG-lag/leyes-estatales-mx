@@ -1223,9 +1223,9 @@ Todos los integrantes del Consejo Consultivo de Movilidad, tendrán voz y voto e
 
 #### CAPÍTULO ÚNICO · DE LOS OBSERVATORIOS DE MOVILIDAD Y SEGURIDAD VIAL
 
-*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
-
 ###### Artículo 41 Bis.
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
@@ -1567,9 +1567,9 @@ La Secretaría determinará un sistema de indicadores de Movilidad del Estado pa
 
 #### CAPÍTULO II BIS · DE LA BASE DE DATOS SOBRE MOVILIDAD
 
-*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
-
 ###### Artículo 54 Bis.
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 

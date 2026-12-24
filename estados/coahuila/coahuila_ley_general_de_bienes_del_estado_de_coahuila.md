@@ -52,9 +52,9 @@ III.- Los bienes que hayan formado parte de una corporación pública creada por
 
 IV.- Los demás inmuebles y muebles que por cualquier título traslativo de dominio, adquiera el Estado, y que no estén comprendidos en el artículo 2o. de esta Ley.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
 
 Los bienes a que se refiere el artículo anterior, así como los que formen parte de los bienes del dominio privado de los municipios, pasarán a formar parte del dominio público cuando sean destinados al uso común, a un servicio público o a alguna de las actividades que se equiparán a los servicios públicos o de hecho que se utilicen para esos fines.
 
@@ -208,9 +208,9 @@ IX.- Cualesquiera otros adquiridos por procedimientos de derecho público.
 
 Se equiparan a los bienes especificados en el artículo anterior, los predios o edificios afectados mediante decreto a actividades de interés social a cargo de asociaciones o instituciones privadas que no persigan propósito de lucro.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 Los bienes a que se refiere la fracción VII del artículo 20 de esta ley, siempre que no se trate de bienes inalienables, podrán gravarse por acuerdo del Gobernador del Estado y con autorización expresa de la Legislatura local, cuando sea conveniente para el mejor financiamiento de las obras o servicios a cargo de la institución propietaria. Podrán igualmente emitirse bonos u obligaciones que se regirán por las disposiciones aplicables, previa aprobación del Congreso del Estado.
 
@@ -222,9 +222,9 @@ Otorgada la autorización a que se refiere el párrafo anterior, los bienes qued
 
 Tratándose de los bienes inmuebles que constituyan el patrimonio de entidades paramunicipales, siempre que no se trate de bienes del dominio público, podrán gravarse por acuerdo de las dos terceras partes de los miembros del ayuntamiento, conforme a lo previsto en este artículo y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2010*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2010*
 
 Si una dependencia del Poder Ejecutivo estimare conveniente la adquisición de un inmueble para destinarlo a servicio público o para uso común, lo comunicará a las autoridades que tengan a su cargo la administración del patrimonio del Estado las que, previo acuerdo del C. Gobernador, hará las gestiones necesarias y el arreglo de los términos de la compra hasta ultimarlos, llegando al otorgamiento, registro y archivo de los documentos respectivos.
 
@@ -256,9 +256,9 @@ Para destinar un inmueble del dominio privado de los municipios a determinado se
 
 No pierden su carácter de bienes destinados a un servicio público los que, estándolo de hecho o por derecho, fueren aprovechados temporalmente en todo o en parte para otro objeto que no se pueda considerar como servicio público, mientras no se dicte la declaración correspondiente en la forma prevista por el artículo anterior.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 Los inmuebles destinados a un servicio público serán asignados a la dependencia que tenga a su cargo dicho servicio, pero siempre estarán bajo la dependencia y control del Ejecutivo del Estado o de la Secretaría de Finanzas.
 
@@ -278,9 +278,9 @@ Estará a cargo de las dependencias o instituciones que tengan destinados a su s
 
 #### CAPITULO III · DE LOS BIENES DEL DOMINIO PRIVADO.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La adquisición, posesión, conservación, administración y enajenación de los inmuebles de dominio privado del Estado y demás actos jurídicos que los afecten, incluso el conocimiento y resolución de todos los asuntos referentes a contratos u ocupaciones de que sean objeto, corresponde por regla general y a falta de prevención en contrario al Ejecutivo del Estado o a la Secretaría de Finanzas.
 
@@ -332,9 +332,9 @@ La enajenación de los bienes inmuebles de dominio privado del Estado se hará e
 
 La subasta se hará sobre la base del avalúo que practique la sucursal o agencia del Banco de México, S. A. o en su defecto, cualquiera de los Bancos de la localidad. En caso de que ninguna institución de crédito pueda practicar el avalúo, servirá de base el que mande practicar la Secretaría General de Gobierno.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La subasta se practicará el día y hora señalados por el Ejecutivo del Estado a través de la Secretaría de Finanzas y se ajustará a las disposiciones relativas a remates administrativos. Estas serán también aplicables para determinar la deducción que deba hacerse en cada almoneda, si no hubiere postores en la anterior, o si las posturas no fueren admisibles. La aprobación del remate corresponderá al Gobernador del Estado.
 
@@ -344,9 +344,9 @@ Ninguna venta de inmuebles podrá hacerse fijando para el pago total del precio 
 
 El Congreso del Estado podrá, si a su juicio concurren circunstancias especiales que así lo ameriten, variar o suprimir los requisitos, a que se refiere este artículo, precisando la supresión o variación correspondiente al otorgar la autorización prevista en el artículo 36 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JUNIO DE 2010*
-
 ###### ARTICULO 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JUNIO DE 2010*
 
 Los compradores de predios propiedad del Estado y sus causahabientes, no pueden hipotecarlos ni constituir sobre ellos derechos reales en favor de terceros, ni tienen facultad para derribar las construcciones, mientras no esté pagado íntegramente el precio.
 
@@ -374,9 +374,9 @@ En el caso de que los inmuebles sean propiedad municipal se requerirá, cuando e
 
 Los actos o contratos que tengan relación con los inmuebles de la propiedad del Estado y que para su validez, o por acuerdo entre las partes, requieran la intervención de Notario Público, serán pasados ante la fe del que designe libremente el Ejecutivo del Estado.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
-
 ###### ARTÍCULO 45 BIS.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
 
 No se requerirá intervención de notario en los casos siguientes:
 
@@ -408,9 +408,9 @@ La clasificación y sistemas de inventario tanto de los muebles del dominio púb
 
 El Gobernador del Estado, tomando en cuenta el valor, la utilidad, la naturaleza o las demás circunstancias propias de los bienes, podrá determinar cuáles muebles no deban ser considerados del dominio público, dictando al efecto los acuerdos correspondientes.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La adquisición y enajenación de los bienes muebles propiedad del Estado, corresponde a la Secretaría de Finanzas, con las salvedades que en beneficio de la atención más oportuna de los servicios públicos procedan a juicio del Gobernador del Estado.
 
@@ -424,9 +424,9 @@ Los muebles del dominio público del Estado serán inalineables, imprescriptible
 
 Acordada la destrucción de un mueble inútil para el servicio, se desafectará del mismo, se dará de baja en el inventario y podrá donarse por acuerdo del C. Gobernador del Estado a personas indigentes.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 Cuando alguno o algunos bienes muebles propiedad del Estado no sean adecuados para prestar el servicio al que hayan sido destinados, previa autorización del C. Gobernador, la Secretaría de Finanzas acordará cuál debe ser su mejor aprovechamiento, destino final o venta en remate. Si se trata de explosivos, armamento o bienes de manejo peligroso, su destrucción, venta o uso se hará de acuerdo con las leyes aplicables al caso.
 
@@ -438,21 +438,21 @@ El Gobierno del Estado, en casos especiales, podrá donar determinados bienes mu
 
 #### CAPITULO V · DEL REGISTRO DE LA PROPIEDAD ESTATAL.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 1977*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 1977*
 
 Los bienes de dominio del poder público del Estado se inscribirán en el Registro Público de la Propiedad.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
 
 Los bienes de dominio del poder público del Estado se inscribirán en el Registro Público.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 1977*
-
 ###### ARTICULO 55.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 1977*
 
 Se inscribirán en el Registro Público de la Propiedad:
 
@@ -478,15 +478,15 @@ VII.- Los demás títulos que, conforme a la Ley, deban ser registrados;
 
 VIII.- Los actos jurídicos que no requieren intervención de notario previstos en el artículo 45 BIS de esta Ley.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 1977*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 1977*
 
 Los actos relativos a la constitución, transmisión, modificación, gravamen y extinción del derecho de propiedad y de los demás derechos reales sobre bienes inmuebles del Estado de Coahuila; y la inscripción de los demás actos, documentos, contratos, resoluciones y diligencias judiciales a que se refiere el artículo anterior, sólo se inscribirán a petición del Estado, o de la persona física o moral que tenga interés legítimo en asegurar el derecho que se va a inscribir.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 1977*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 1977*
 
 En las inscripciones del Registro Público de la Propiedad relativas a los bienes del Estado se expresará la procedencia de éstos, su naturaleza, ubicación y linderos, el nombre del inmueble si lo tuviere, su valor y las servidumbres que reporte tanto activas como pasivas, así como sus referencias en relación con los expedientes respectivos.
 
@@ -512,15 +512,15 @@ En la cancelación de las inscripciones se asentarán los datos necesarios, a fi
 
 (DEROGADO, P.O. 8 DE ABRIL DE 1977)
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
-
 #### CAPÍTULO V BIS · DE LOS PROCEDIMIENTOS DE INCORPORACIÓN Y RECUPERACIÓN
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
 
 DE BIENES AL PATRIMONIO DEL ESTADO
 
-*ADICIONADA CON SUS ARTÍCULADOS, P.O. 13 DE JUNIO DE 2014*
-
 ##### SECCIÓN I · DE LA DECLARATORIA DE INCORPORACIÓN DE BIENES
+
+*ADICIONADA CON SUS ARTÍCULADOS, P.O. 13 DE JUNIO DE 2014*
 
 AL PATRIMONIO DEL ESTADO
 
@@ -552,9 +552,9 @@ En caso de que alguna persona manifestara oposición al procedimiento administra
 
 En caso afirmativo, la Coordinación General de Patrimonio, se abstendrá de continuar con dicho procedimiento y tomará razón de tal situación, dando por terminado el mismo. Con el expediente respectivo lo hará del conocimiento del titular de la Secretaría de Finanzas, a efecto de que ejercite las acciones necesarias ante los tribunales competentes para obtener el título de propiedad del inmueble a favor del Estado, de conformidad con las disposiciones del Código Procesal Civil para el Estado de Coahuila de Zaragoza.
 
-*ADICIONADA CON SUS ARTÍCULADOS, P.O. 13 DE JUNIO DE 2014*
-
 ##### SECCIÓN II · DEL PROCEDIMIENTO DE RECUPERACIÓN ADMINISTRATIVA
+
+*ADICIONADA CON SUS ARTÍCULADOS, P.O. 13 DE JUNIO DE 2014*
 
 ###### ARTICULO 61 F.
 
@@ -598,15 +598,15 @@ La misma pena se impondrá a quien, a sabiendas de que un bien pertenece al domi
 
 En los casos a que se refieren los dos artículos precedentes, sin perjuicio de la intervención de las autoridades a quienes corresponda perseguir y sancionar los delitos cometidos, la autoridad administrativa podrá recuperar, directamente, la tenencia material de los bienes de que se trate.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
-
 ###### ARTÍCULO 65.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
 
 Los actos, negocios jurídicos, convenios y contratos que se realicen con violación de lo dispuesto por este capítulo, serán nulos de pleno derecho, sin perjuicio de las responsabilidades de carácter administrativo, civil o penal en que incurran los servidores públicos y notarios públicos que intervengan en estos actos.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
-
 ###### ARTÍCULO 66.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2014*
 
 En todo lo no previsto en la presente ley, se aplicará supletoriamente lo señalado en la Ley del Procedimiento Administrativo para el Estado de Coahuila de Zaragoza.
 

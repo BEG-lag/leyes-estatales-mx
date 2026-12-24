@@ -87,9 +87,9 @@ Esta lista es enunciativa más no limitativa. En los instrumentos por medio de l
 
 Serán considerados servidores públicos de base, los no incluidos en el artículo anterior, siempre y cuando, las funciones o materia de trabajo sea de carácter permanente y que la plaza que ocupen sea de base, los que después de seis meses de nombrados, sin nota desfavorable en su expediente, el nombramiento será considerado como definitivo, con independencia del tipo de nombramiento expedido.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
 
 Serán servidores públicos eventuales o por tiempo determinado, aquellos que ocupen una plaza vacante de manera temporal y por tiempo determinado, o cuando así lo establezca el contrato respectivo, condicionado a la realización o actuación de una o varias funciones, representaciones de una obra o tiempo determinado, y podrá ser de base o de confianza.
 
@@ -97,9 +97,9 @@ Serán servidores públicos eventuales o por tiempo determinado, aquellos que oc
 
 El señalamiento de una obra determinada puede únicamente estipularse cuando lo exija su naturaleza.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 En todo lo no previsto por esta ley o por sus disposiciones, se aplicarán de manera supletoria el artículo 123, apartado B, de la Constitución Política de los Estados Unidos Mexicanos, los tratados celebrados y aprobados en términos del artículo 133 de la referida Constitución Federal, la Ley Federal de los Trabajadores al Servicio del Estado, la Ley Federal del Trabajo y los principios generales del derecho y de justicia social que deriven del mismo, la jurisprudencia, la costumbre y la equidad.
 
@@ -125,9 +125,9 @@ IV. Carácter del nombramiento;
 
 V. Duración de la jornada de trabajo y los días de descanso semanales, sueldo y demás prestaciones que deberá percibir el servidor público, fecha y lugar donde se expide el nombramiento, cargo, nombre y firma autógrafa del funcionario competente que lo expide y del servidor público nombrado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
 
 Los poderes públicos, los municipios o ayuntamientos, deberán expedir condiciones generales de trabajo, en los cuales establecerán los derechos y obligaciones de unos y otros. Serán consideradas condiciones nulas de pleno derecho y no obligarán a las partes, aun cuando las admitieren expresamente, las que estipulen:
 
@@ -189,9 +189,9 @@ En ningún caso el cambio de titular, de un poder o de un municipio o ayuntamien
 
 Jornada de trabajo, es el tiempo durante el cual el servidor público, está a disposición de los poderes públicos, municipios o ayuntamientos, para la realización de las labores contratadas, y la misma podrá ser, diurna, nocturna o mixta.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 La duración de la jornada diurna será de siete horas, la nocturna de seis horas y la mixta de seis horas con treinta minutos. Pudiendo ser esta jornada acumulada semanalmente de la manera siguiente:
 
@@ -201,9 +201,9 @@ b) Nocturna: 30 horas semanales, y
 
 c) Mixta: 32.5 horas semanales.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 Será considerada jornada diurna, la comprendida entre las seis y hasta las veinte horas. Nocturna, la comprendida entre las veinte horas a las seis horas. Jornada mixta, aquella que comprenda periodos de ambas jornadas, siempre y cuando no exceda el periodo nocturno de tres horas y media, si comprende más se tomará como jornada nocturna.
 
@@ -221,9 +221,9 @@ Solo se considera jornada extraordinaria, la que se ordene por escrito por parte
 
 Por cada cinco días de trabajo, el servidor público disfrutará de dos días de descanso, cuando menos, con goce de salario integro. Cuando el mismo tenga una falta de asistencia se disminuirá proporcionalmente el pago de los días de descanso semanal.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Se considerarán días de descanso obligatorio, con sueldo íntegro: el primero de enero; el primer lunes de febrero en conmemoración del cinco de febrero; el tercer lunes de marzo en conmemoración del veintiuno de marzo; primero de mayo; siete de mayo (que se instituye como el día del burócrata); el dieciséis de septiembre; el uno y dos de noviembre y el tercer lunes del mismo mes en conmemoración del veinte de noviembre; el primero ·de diciembre de cada seis años, cuando corresponda a la transmisión de Poder Ejecutivo Federal; el veinticinco de diciembre y los que determinen las leyes electorales federales y locales, para el caso emitir el sufragio. Además de los días que señale el· Congreso del Estado en el calendario oficial respectivo.
 
@@ -231,9 +231,9 @@ Se considerarán días de descanso obligatorio, con sueldo íntegro: el primero 
 
 Los servidores públicos que laboren eventualmente por cualquier motivo los días sábados y domingos de cada semana, con descanso de otros días de la misma, tendrán el derecho al pago de una prima del veinticinco por ciento del sueldo de los días ordinarios de trabajo, únicamente por lo que hace a sábados y domingos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
 
 Los servidores públicos del sexo femenino, en estado de gravidez, disfrutarán de licencia con goce de sueldo íntegro, de la forma siguiente: treinta días antes de la fecha probable del parto y sesenta días después de este de preferencia, en total noventa días, previa certificación médica de la Institución de Seguridad Social correspondiente.
 
@@ -247,23 +247,23 @@ Durante la lactancia tendrán derecho a elegir entre contar con dos descansos ex
 
 *DEROGADO CUARTO PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2019*
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 22 BIS.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
 Los hombres trabajadores a los que se refiere esta Ley, gozarán de una licencia de paternidad, la cual se otorgará previa presentación del certificado médico correspondiente, con motivo del nacimiento de su hijo y/o hija, el cual consistirá en un plazo de cuarenta y cinco días naturales con goce de sueldo, dicha licencia empezará a contar a partir del día del parto.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 22 TER.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
 La Licencia por adopción se otorgará con goce de sueldo, a los padres y madres que en forma individual o en pareja, se le conceda la adopción de la niña o niño.
 
 Las licencias se concederán por el término de cuarenta y cinco días naturales, posteriores al día en que cause ejecutoria la resolución que decrete la adopción.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 22 QUATER.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2019*
 
 La licencia para cuidados de la salud se otorgará con goce de sueldo, por cinco y hasta diez días hábiles, a los servidores públicos que tengas (sic) hijas e hijos menores de doce años, para que se ocupen de cuidarlos durante la enfermedad, cuando el caso así lo amerite, previo dictamen de los médicos autorizados por los poderes públicos, municipios o ayuntamiento y la consecuente vigilancia médica.
 
@@ -315,9 +315,9 @@ Los sueldos deben ser uniformes, es decir, para trabajo igual sueldo igual, para
 
 Su otorgamiento por parte de los poderes públicos, municipio o ayuntamiento, no podrá ser disminuido durante la vigencia del presupuesto de egresos a que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
 
 Los servidores públicos tendrán derecho a un aguinaldo anual, que estará comprendido en el presupuesto de egresos, el cual no podrá ser menor de cuarenta días de salario y se cubrirá sin deducción alguna, excepto los casos a que se refiere la fracción V, del artículo 25, de esta ley. Dicho aguinaldo deberá ser pagado antes del día veinte de diciembre de cada año.
 
@@ -329,9 +329,9 @@ En caso de que un servidor público hubiere prestado sus servicios por un perío
 
 Los servidores públicos que cuenten por lo menos con seis meses ininterrumpidos de labores, tendrán derecho a gozar de vacaciones, de conformidad con las necesidades y disposiciones que emitan los poderes y Municipio respectivo y podrán programarse en forma escalonada.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 El servidor público disfrutará por cada año de servicio cumplido de dos períodos de vacaciones, de quince días naturales cada uno. Para el caso de que el mismo haya laborado un periodo superior a seis meses pero menor a un año, tendrá derecho a la parte proporcional de los días naturales que correspondan.
 
@@ -413,9 +413,9 @@ XV. Por usar los bienes de los poderes públicos, Municipio o Ayuntamiento para 
 
 XVI. Ocasionar el servidor público, intencionalmente, perjuicios materiales durante el desempeño de sus labores o con motivo de ellas, en los edificios, obras, maquinaria, instrumentos, vehículos, materias primas y demás objetos relacionados con su trabajo.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Cuando, el servidor público incurra en alguna de las causales a que se refiere el artículo anterior, el jefe inmediato superior de aquél, procederá a levantar el acta correspondiente, con la participación del servidor público cuando sea posible y de un: representante del Sindicato; si desea intervenir, en la que se asentarán, por su orden, los hechos que se le atribuyan al servidor público las pruebas referentes a ellos, las alegaciones de defensa y pruebas de descargo que éste aporte y las manifestaciones del representante del Sindicato.
 
@@ -441,9 +441,9 @@ III. Que no se cause daño al servicio y no exceda de ciento ochenta días natur
 
 IV. Cuando se participe en procesos para ocupar cargos de elección popular, podrá otorgarse hasta siete meses de licencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE OCTUBRE DE 2009*
 
 Los servidores públicos tendrán derecho a nueve días de permiso en el período de un año, con goce de sueldo íntegro para la atención de asuntos particulares, estos permisos deberán sujetarse a las reglas siguientes:
 
@@ -557,9 +557,9 @@ VIII. Impartir la capacitación y el adiestramiento para los servidores público
 
 IX. Integrar los expedientes de los servidores públicos, y remitir los informes que les soliciten para el trámite de las prestaciones sociales, dentro de los términos que señalen los ordenamientos respectivos.
 
-*ADICIONADO, P.O. 27 DE MAYO DE 2024*
-
 ###### ARTÍCULO 46 BIS.
+
+*ADICIONADO, P.O. 27 DE MAYO DE 2024*
 
 Las personas titulares de los poderes públicos, los integrantes de los ayuntamientos, así como cualquier persona servidora pública con funciones de dirección o atribuciones de mando, deberán abstenerse de exigir la presentación de certificados médicos de no gravidez para proveer respecto al ingreso, permanencia o ascenso en el empleo, y de condicionar éstos a las circunstancias de que la mujer no esté embarazada o no se embarace en el futuro.
 
@@ -613,9 +613,9 @@ Los servidores públicos deben acatar, además de los preceptos de esta ley, los
 
 Los sindicatos son las asociaciones de servidores públicos, constituidos para el estudio, mejoramiento y defensa de sus intereses comunes, únicamente los servidores públicos de base tendrán derecho a organizarse colectivamente en un sindicato.
 
-*ADICIONADO, P.O. 05 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 50 BIS.
+
+*ADICIONADO, P.O. 05 DE JUNIO DE 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley General de Responsabilidades Administrativas.
 
@@ -693,9 +693,9 @@ El Tribunal de Conciliación y Arbitraje del Estado, al recibir la solicitud de 
 
 El registro del sindicato se cancelará por disolución del mismo o por no reunir los requisitos a que se refiere el artículo 57 de esta ley, la solicitud de cancelación podrá hacerse por cualquiera de los integrantes del sindicato. El Tribunal, en el caso de conflicto entre dos organizaciones que pretendan ser mayoritarias, ordenará desde luego el recuento correspondiente y resolverá de plano.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Los poderes públicos, municipios o ayuntamientos no podrán aceptar en ningún caso, la cláusula de exclusión.
 
@@ -737,9 +737,9 @@ Los sindicatos podrán disolverse por el voto de las dos terceras partes de los 
 
 #### CAPÍTULO TERCERO · CONDICIONES GENERALES DE TRABAJO
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Las condiciones generales de trabajo se fijarán por el titular del poder público, municipio o ayuntamiento, tomando en cuenta la opinión del sindicato correspondiente. A solicitud de éste, se revisarán cada tres años en forma integral y cada año respecto de los incrementos salariales, de acuerdo al presupuesto de egresos anuales aprobados y a la negociación salarial respectiva.
 
@@ -761,9 +761,9 @@ VI. Las demás reglas que fueren convenientes para obtener mayor seguridad y efi
 
 VII. El pago de salario y de las prestaciones extralegales.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Las condiciones generales de trabajo de cada poder público serán autorizadas previamente por el Congreso del Estado; las de los municipios o ayuntamientos, serán autorizadas previamente por su titular, tomando en cuenta la opinión del Sindicato correspondiente a solicitud de este. Dichas condiciones de trabajo surtirán efectos a partir de la fecha de su depósito en el Tribunal de Conciliación y Arbitraje del Estado.
 
@@ -775,9 +775,9 @@ Las condiciones generales de trabajo de cada poder público serán autorizadas p
 
 Huelga es el derecho que tienen los servidores públicos de base, coaligados en un sindicato para la suspensión temporal del trabajo, cuando se violen de manera general y sistemática los derechos que consagra en su favor esta ley.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 La huelga sólo suspende los efectos de los nombramientos de los trabajadores por el tiempo que dure, pero sin terminar o extinguir los efectos del propio nombramiento y deberá limitarse al solo acto de la suspensión del trabajo.
 
@@ -795,9 +795,9 @@ I. Los trabajadores podrán hacer uso del derecho de huelga respecto de una o va
 
 II. Que sea declarada por las dos terceras partes de la totalidad de los servidores públicos del poder público, municipio o ayuntamiento afectado.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Antes de suspenderse las labores, los servidores públicos deberán presentar al Presidente del Tribunal de Conciliación y Arbitraje del Estado, su pliego de peticiones con la copia del acta de la asamblea que se haya acordado declarar la huelga, el Presidente una vez recibido el escrito y sus anexos, correrá traslado con la copia de ellos al funcionario o funcionarios de quienes dependa la concesión de las peticiones, para que resuelvan en el plazo de diez días hábiles, a partir de la notificación.
 
@@ -805,21 +805,21 @@ Antes de suspenderse las labores, los servidores públicos deberán presentar al
 
 El Tribunal de Conciliación y Arbitraje del Estado, decidirá dentro de un término de setenta y dos horas, computado desde la hora en que se reciba copia del escrito, acordando la huelga, si ésta es legal o ilegal, según se hayan satisfecho o no los requisitos a que se refieren los artículos anteriores. Si la huelga es legal, procederá desde luego a la conciliación de las partes, siendo obligatorio (sic) la presencia de éstas, en las audiencias de avenimiento.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Si la declaración de la huelga es considerada legal por el Tribunal de Conciliación y Arbitraje del Estado y si ha transcurrido el plazo de diez días naturales a que se refiere el artículo 69 de esta ley, y no se hubiere llegado a un entendimiento entre las partes, los trabajadores podrán suspender las labores.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Si la suspensión de labores se lleva a cabo antes de los diez días naturales del emplazamiento, el Tribunal de Conciliación y Arbitraje del Estado, declarará que no existe estado de huelga, fijará a los trabajadores un plazo de veinticuatro horas para que reanuden sus labores, apercibiéndoles que si no lo hacen, quedarán cesados sin responsabilidad para el poder público, municipio o ayuntamiento, y salvo en casos de fuerza mayor o error no imputable a los trabajadores, y declarará que los servidores públicos afectados no han incurrido en responsabilidad.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 El Tribunal de Conciliación y Arbitraje del Estado resolverá en caso de que la huelga sea declarada ilegal y delictuosa, cuando los huelguistas ejecuten actos violentos contra los servidores públicos de confianza o las propiedades de los poderes públicos, municipios o ayuntamientos. Por este hecho quedaran cesados, sin responsabilidad del titular del poder público, los servidores públicos que incurrieran en estos actos delictivos.
 
@@ -859,9 +859,9 @@ El Tribunal de Conciliación y Arbitraje deberá poner atención a cualquier que
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Los riesgos de trabajo y enfermedades profesionales que sufran los servidores públicos se regirán por las disposiciones de la ley del organismo público de seguridad social correspondiente, y por los convenios celebrados entre las partes, así como por lo establecido en la Ley Federal de Trabajo en su caso.
 
@@ -959,9 +959,9 @@ Para los efectos de la prescripción los meses se regularán por el término de 
 
 #### CAPÍTULO PRIMERO · INTEGRACIÓN
 
-*REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
 
 El Tribunal de Conciliación y Arbitraje del Estado, es un Órgano Colegiado, conforme lo dispone la Constitución Política del Estado Libre y Soberano de Tlaxcala, funcionará en pleno y se integrará por tres magistraturas, cuyas personas titulares serán electas de manera libre, directa y secreta por la ciudadanía en la misma jornada electoral de las elecciones estatales ordinarias, conforme al procedimiento establecido en el artículo 84 de la Constitución Política del Estado Libre y Soberano de Tlaxcala.
 
@@ -969,9 +969,9 @@ Las personas que aspiren a ocupar una magistratura en el Tribunal de Conciliaci�
 
 Las Magistradas y Magistrados del Tribunal de Conciliación y Arbitraje, ejercerán su encargo por un periodo de nueve años y podrán ser reelectos por un periodo adicional de la misma duración.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Cuando la falta de una Magistrada o Magistrado excediere de un mes sin licencia o dicha falta se deba a su defunción, renuncia o cualquier causa de separación definitiva, ocupará la vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección respectiva; en caso de declinación o imposibilidad, seguirá en orden de prelación la persona que haya obtenido mayor votación. El Congreso del Estado tomará protesta a la persona que fungirá como titular de la magistratura por el resto del periodo del cargo.
 
@@ -981,9 +981,9 @@ Las licencias que excedan de un mes deberán justificarse y podrán concederse s
 
 La ausencia de la persona titular de la Presidencia del Tribunal de Conciliación y Arbitraje será suplida por la magistratura que haya obtenido el segundo lugar en la votación respectiva. Si la ausencia de la persona titular de la Presidencia del Tribunal de Conciliación y Arbitraje es menor a seis meses, la magistratura que asuma la suplencia ejercerá el cargo de manera interina; si dicha ausencia excede ese plazo, se ejercerá la Presidencia por el periodo de tres años.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados podrán ser destituidos previo procedimiento establecido en la Ley de Responsabilidades de los Servidores Públicos del Estado.
 
@@ -991,15 +991,15 @@ Las Magistradas y Magistrados percibirán una remuneración adecuada e irrenunci
 
 Las renuncias por causas graves de las Magistradas y Magistrados, serán aprobadas por mayoría de los miembros presentes del Congreso del Estado o, en sus recesos, por la Comisión Permanente.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 La Presidencia del Tribunal de Conciliación y Arbitraje se renovará cada tres años de manera rotativa en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la inicialmente Presidencia a quien obtenga mayor votación.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 El Tribunal de Conciliación y Arbitraje del Estado contará con tres magistraturas, un secretario general de acuerdos, un oficial de partes, dos actuarios, tres proyectistas, tres auxiliares de mesa, así como el personal administrativo que sea necesario para atender el volumen de los asuntos de su competencia y los que autorice el presupuesto anual de egresos.
 
@@ -1029,9 +1029,9 @@ X. Cumplir y girar los exhortas a las diversas autoridades laborales, y
 
 XI. Las demás que le confieran las leyes, y su Reglamento Interior.
 
-*REFORMADO ,PRIMER PÁRRAFO P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO ,PRIMER PÁRRAFO P.O. 29 DE AGOSTO DE 2025*
 
 Las magistraturas tendrán las facultades siguientes:
 
@@ -1083,9 +1083,9 @@ Son partes en el proceso del trabajo laboral burocrático, las personas físicas
 
 Las personas físicas, poderes públicos, municipios o ayuntamientos que puedan ser afectados por la resolución que se pronuncie en un conflicto laboral burocrático, podrán intervenir en él, comprobando su interés jurídico en el mismo o ser llamados a juicio por el Tribunal esto hasta antes del cliente de instrucción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
 
 Las partes podrán comparecer a juicio en forma directa o por conducto de apoderado legalmente autorizado.
 
@@ -1109,9 +1109,9 @@ Los poderes públicos, los municipios o ayuntamientos; podrán nombrar apoderado
 
 Arbitraje de Estado de Tlaxcala.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Los representantes de los sindicatos acreditarán su personalidad, mediante la constancia de su registro o Toma de Nota ante el Tribunal de Conciliación y Arbitraje del Estado.
 
@@ -1217,9 +1217,9 @@ VI. Insumisión al arbitraje, el cual deberá de ser planteado antes de quedar f
 
 VII. Suspensión de salarios vencidos.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 Cuando se promueva un incidente dentro de una audiencia o diligencia, se substanciará y resolverá de plano oyéndose a las partes. Cuando se trate de nulidad, competencia, excusas, insumisión al arbitraje y suspensión de salarios vencidos, dentro de los tres días siguientes se señalará día y hora para la audiencia incidental, en la que se resolverá y se continuará con el procedimiento.
 
@@ -1249,15 +1249,15 @@ Cuando se demore el cumplimiento de un exhorto, a instancia de parte se recordar
 
 #### CAPÍTULO SEXTO · CONTINUACIÓN DEL PROCESO Y DE LA CADUCIDAD
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados cuidarán bajo su más estricta responsabilidad que los juicios que ante ellos se tramiten no queden inactivos, esto siempre y cuando no sea necesaria la promoción de las partes; proveyendo lo que conforme a la Ley corresponda hasta dictar laudo.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 Se tendrá por desistida de la acción intentada a toda persona que no haga promoción alguna en el término de tres meses, siempre que esa promoción sea necesaria para la continuación del procedimiento. No se tendrá por transcurrido dicho término si están desahogadas las pruebas de las partes o está pendiente de dictar la resolución sobre alguna promoción de las mismas, la práctica de alguna diligencia o la recepción de informes que se hubieren solicitado. El Tribunal, de oficio o a petición de parte, una vez transcurrido este término, declarará la caducidad.
 
@@ -1269,9 +1269,9 @@ El Procurador tendrá las facultades y responsabilidades de un mandatario, deber
 
 #### CAPÍTULO SÉPTIMO · IMPEDIMENTOS Y EXCUSAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados del Tribunal de Conciliación y Arbitraje del Estado, los secretarios y proyectistas, están impedidos para conocer de los juicios en que intervengan, cuando:
 
@@ -1291,23 +1291,23 @@ VII. Sea tutor o curador, o haber estado bajo la tutela o curatela de las partes
 
 VIII. Sea deudor, acreedor, heredero o legatario de cualquiera de las partes o de sus representantes.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados del Tribunal de Conciliación y Arbitraje del Estado, los secretarios y proyectistas, no son recusables, pero deberán excusarse de conocer de los juicios en que intervengan, cuando se encuentren comprendidos en algunos de los supuestos a que se refiere el artículo anterior.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 La excusa deberá promoverse por escrito y bajo protesta de decir verdad, ante el Tribunal de Conciliación y Arbitraje del Estado, dentro de las cuarenta y ocho horas siguientes a la que se tenga conocimiento del impedimento, debiendo acompañarse las pruebas que lo justifiquen.
 
 Cuando se trate de la persona titular de la Presidencia del Tribunal, la sesión del Pleno en que deba conocerse de la excusa, será presidida por la magistratura a cargo de la persona titular que haya obtenido en orden descendente el mayor número de votos en la elección ordinaria correspondiente.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 120.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 El Pleno del Tribunal, tan pronto reciba la excusa, resolverá de plano con los elementos que tenga para ello o podrá señalar día y hora para que comparezca el interesado, para que después de oírlo y recibir pruebas, de inmediato dicte resolución.
 
@@ -1317,9 +1317,9 @@ El procedimiento no se suspenderá mientras se tramita la excusa, salvo disposic
 
 #### CAPÍTULO OCTAVO · CORRECCIONES DISCIPLINARIAS Y MEDIDAS DE APREMIO
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 El Presidente del Tribunal podrá imponer correcciones disciplinarias, para mantener el buen orden en el desarrollo de las audiencias y diligencias, y exigir que se les guarde el respeto y la consideración debidos. La fuerza pública está obligada a auxiliarlo en las correcciones disciplinarias que aplique.
 
@@ -1383,15 +1383,15 @@ IX. Fotografías, cintas cinematográficas, registros dactiloscópicos, grabacio
 
 Las pruebas deberán referirse a los hechos controvertidos, cuando no hayan sido confesados por las partes.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 128.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 Las pruebas deberán ofrecerse por escrito junto con la demanda y al dar contestación a la misma y se ratificaran en la audiencia respectiva, salvo las que se refieran a hechos supervenientes o que tengan por fin probar las tachas que se hagan valer en contra de los testigos.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 El Tribunal desechará aquellas pruebas que no tengan relación con la litis planteada, resulten inútiles o intrascendentes, así como aquellas que no se hayan ofrecido en el escrito de demanda o al dar contestación a la misma, siempre y cuando no tengan el carácter de supervenientes, expresando el motivo de ello, las mismas deberán ofrecerse acompañadas de todos los elementos necesarios para su desahogo, de no hacerlo serán desechadas.
 
@@ -1399,9 +1399,9 @@ El Tribunal desechará aquellas pruebas que no tengan relación con la litis pla
 
 El Tribunal podrá ordenar con citación de las partes, el examen de documentos y objetos que se exhiban, su reconocimiento por actuarios o peritos, y en general, practicar las diligencias que juzgue convenientes para el esclarecimiento de la verdad y requerirá a las partes para que exhiban los documentos y objetos de que se trate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 131.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ENERO DE 2017*
 
 Si alguna persona no puede, por enfermedad u otro motivo justificado a juicio del Tribunal, concurrir al local del mismo para absolver posiciones o contestar un interrogatorio, previa comprobación del hecho, mediante certificado médico u otra constancia fehaciente que se exhiba, bajo protesta de decir verdad, éste señalará nueva fecha para el desahogo de la prueba correspondiente, y de subsistir el impedimento, el médico deberá comparecer dentro de los cinco días siguientes a ratificar el documento, en cuyo caso, el Tribunal deberá trasladarse al lugar donde aquélla se encuentre para el desahogo de la diligencia. De no encontrarse la persona, se le declarará confeso o por reconocidos los documentos a que se refiere la diligencia o bien, por desierta la prueba, según sea el caso.
 
@@ -1461,15 +1461,15 @@ A la contestación se acompañarán las pruebas en que se funde y los documentos
 
 La presentación de la demanda se hará ante la Oficialía de Partes del Tribunal, la cual turnará al Secretario que corresponda, en el mismo día antes de que concluyan las labores del Tribunal.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 El Secretario inmediatamente turnará al Presidente del Tribunal el escrito de demanda, para que dentro de las veinticuatro horas siguientes, contadas a partir del momento en que se haya recibido la demanda, se dicte acuerdo en el cual se señale día y hora para la celebración de las audiencias de conciliación y mediación; y la de demanda, excepciones, ofrecimiento y admisión de pruebas, mismas que deberán celebrarse respectivamente dentro de los quince y veinte días hábiles siguientes, y en el mismo se apercibirá a las partes en términos del artículo siguiente, y se ordenará notificar personalmente a las mismas, cuando menos con diez días de anticipación a la audiencia de conciliación y mediación, requiriéndoles para que señalen domicilio en la residencia del Tribunal, haciéndole saber que de no hacerlo, las subsecuentes, aun las de carácter personal, les surtirán efectos por los estrados del mismo.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 Las audiencias a que se refiere el artículo anterior, constarán de dos etapas, la primera: De conciliación y mediación, apercibiendo al promovente que de no presentarse a la primera audiencia no se continuará con el procedimiento, suspendiéndose el pago de salarios vencidos, los cuales se pagaran hasta por un periodo máximo de doce meses, y al demandado de no concurrir el día y hora indicados, se le impondrá una multa por el importe de treinta días de salario mínimo vigente a la fecha en que sucedan los hechos; y la segunda: Demanda y excepciones, ofrecimiento y admisión de pruebas, apercibida la parte actora que de no concurrir se le tendrá por reproducido su escrito inicial de demanda y por perdido el derecho de ratificar pruebas; y por lo que hace a la parte demandada que de no asistir, se le tendrá por contestada la demanda en sentido afirmativo y por perdido su derecho de ofrecer pruebas.
 
@@ -1499,9 +1499,9 @@ V. De no haber concurrido el actor a la conciliación, no se continuará con el 
 
 VI. Esta etapa no podrá ser diferida más de dos veces en el procedimiento.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO, P.O. 1 DE OCTUBRE DE 2009*
 
 Esta ley reconoce expresamente el derecho de los demandados, de acogerse a los beneficios de la insumisión al arbitraje, como medio de solución de los conflictos individuales laborales, dicha insumisión se sujetará a las normas de la mediación estipuladas en el artículo 141 fracciones III, IV y V de esta ley, y se tramitará vía incidental.
 
@@ -1563,15 +1563,15 @@ El Tribunal, en el mismo acuerdo que admita las pruebas, señalará día y hora 
 
 El Tribunal apreciará en conciencia las pruebas ofrecidas sin sujetarse a reglas fijas para su estimación, y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en el laudo las consideraciones en que funde su decisión.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Antes de pronunciarse el laudo, las Magistradas y Magistrados podrán solicitar mayor información para mejor proveer, en cuyo caso el Tribunal acordará la práctica de las diligencias necesarias.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Al concluir el desahogo de las pruebas, se concederá el término de tres días hábiles a las partes para que formulen sus alegatos.
 
@@ -1611,9 +1611,9 @@ Una vez que sea dictado el laudo, por el Tribunal de Conciliación y Arbitraje d
 
 Realizados los trámites del artículo anterior, a petición de la parte que obtuvo, el Presidente del Tribunal dictará auto de requerimiento y embargo.
 
-*REFORMADO, P.O. 11 DE ENERO DE 2017*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO, P.O. 11 DE ENERO DE 2017*
 
 Si la parte demandada se niega a cumplir con el laudo, tratándose de reinstalación, se procederá a dar por terminada la relación de trabajo sin responsabilidad para el servidor público y se condenará al poder público, municipio o ayuntamiento, a indemnizar a éste, con el importe de tres meses de salarios y el pago de veinte días por año, además condenará al pago de los salarios vencidos hasta por un periodo máximo de doce meses.
 

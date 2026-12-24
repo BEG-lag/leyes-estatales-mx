@@ -648,9 +648,9 @@ La violación a estas disposiciones por los partidos o cualquier otra persona f�
 
 #### CAPITULO PRIMERO · DE LOS HABITANTES
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -674,9 +674,9 @@ IV. Las demás que dispongan las Leyes.
 
 #### CAPITULO SEGUNDO · DE LOS GUANAJUATENSES
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -824,9 +824,9 @@ La ciudadanía guanajuatense se pierde al perderse también la nacionalidad mexi
 
 #### CAPITULO PRIMERO · DE LA SOBERANIA DEL ESTADO
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -982,9 +982,9 @@ El Gobierno del Estado es republicano, representativo, democrático, laico y pop
 
 ### TITULO CUARTO
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 #### CAPITULO UNICO · DEL TERRITORIO DEL ESTADO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -1026,9 +1026,9 @@ La Ciudad de Guanajuato es la Capital del Estado y la Residencia de sus Poderes;
 
 #### CAPITULO PRIMERO · GENERALIDADES
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -1216,9 +1216,9 @@ El Presidente del Congreso y, en su caso, el de la Diputación Permanente, velar
 
 Los Diputados en ejercicio no podrán desempeñar ningún empleo, cargo o comisión públicos por el que se disfrute de sueldo, hecha excepción de los docentes, sin previa licencia del Congreso o de la Diputación Permanente; pero entonces cesarán en su función representativa mientras dure su nuevo cargo. La infracción de esta disposición será castigada con la pérdida del carácter de Diputado.
 
-*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
-
 ##### SECCION SEGUNDA · DE LOS PERIODOS DE SESIONES
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 51.
 
@@ -1554,9 +1554,9 @@ XXXIII. Declarar, cuando sea procedente y previa solicitud de un Ayuntamiento, q
 
 XXXIV. Las demás que de un modo expreso o implícito se le otorguen en cualesquiera de los preceptos de esta Constitución o de la Federal.
 
-*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
-
 ##### SECCION QUINTA · DE LA DIPUTACION PERMANENTE
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 64.
 
@@ -1994,9 +1994,9 @@ La función conciliatoria entre trabajadores y patrones estará a cargo del Cent
 
 #### CAPÍTULO CUARTO · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2017*
-
 ###### Artículo 81.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2017*
 
 *REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2016) (REUBICADO [N. DE E. ANTES ARTÍCULO 82], P.O. 14 DE JULIO DE 2017*
 
@@ -2496,11 +2496,11 @@ XXXI. Presentar al Congreso del Estado, la información financiera y la cuenta p
 
 XXXII. Las demás que le señalen las leyes.
 
-*REFORMADO, P.O. 15 DE AGOSTO DE 2025*
-
 *NOTA: EL 1 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 96/2025 Y SUS ACUMULADAS 101/2025 Y 103/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN XIII, DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 5 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 90.
+
+*REFORMADO, P.O. 15 DE AGOSTO DE 2025*
 
 El Poder Judicial administrará con autonomía su presupuesto. El Órgano de Administración Judicial elaborará el anteproyecto de presupuesto del Poder Judicial y lo someterá a la aprobación del Pleno. Una vez aprobado, lo remitirá para su inclusión en el proyecto de Presupuesto de Egresos del Estado. El anteproyecto de Presupuesto comprenderá los ingresos propios del Poder Judicial para la constitución del Fondo Auxiliar para la impartición de Justicia.
 
@@ -2574,9 +2574,9 @@ XIV. La conformación y atribuciones del Comité de Evaluación del Poder Judici
 
 XV. El tratamiento de las faltas y ausencias de las personas Magistradas, personas juzgadoras, así como integrantes del Órgano de Administración Judicial, además de los mecanismos para la designación de quienes habrán de suplirlos
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE FEBRERO DE 2010*
-
 ##### SECCION SEGUNDA · DE LOS JUECES QUE INTEGRAN EL PODER JUDICIAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE FEBRERO DE 2010*
 
 ###### Artículo 93.
 
@@ -2766,9 +2766,9 @@ Son bienes de dominio privado del Estado los que ingresen a su patrimonio, no co
 
 #### CAPITULO SEGUNDO · DE LA HACIENDA PUBLICA
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -2846,9 +2846,9 @@ El Gobernador del Estado ejercerá el mando supremo de las Instituciones Policia
 
 #### CAPITULO PRIMERO · DE LOS MUNICIPIOS DEL ESTADO
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -3150,9 +3150,9 @@ Los Ayuntamientos se regirán por los principios de Gobierno abierto y Gobierno 
 
 #### CAPITULO TERCERO · DEL PATRIMONIO Y HACIENDA MUNICIPAL
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
@@ -3456,9 +3456,9 @@ La voluntad de los particulares no puede eximir de la observancia de la Ley ni a
 
 Los actos ejecutados contra el tenor de las leyes prohibitivas o de interés público serán nulos si las mismas Leyes no disponen otra cosa.
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
-
 ### TITULO DECIMO PRIMERO · DE LAS REFORMAS E INVIOLABILIDAD DE LA CONSTITUCION
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 #### CAPITULO UNICO
 

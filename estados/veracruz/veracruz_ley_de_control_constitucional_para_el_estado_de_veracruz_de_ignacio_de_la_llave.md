@@ -975,9 +975,9 @@ Si sólo uno de los Magistrados resulta impedido, los dos restantes continuarán
 
 Cuando un juez se declare impedido para intervenir en el juicio, sin tener motivo legal para ello, el Consejo de la Judicatura le impondrá la corrección disciplinaria procedente.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 158.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Toda recusación será desechada de plano, y a quien la promueva se le impondrá una multa de cincuenta a ciento cincuenta Unidades de Medida y Actualización vigente
 

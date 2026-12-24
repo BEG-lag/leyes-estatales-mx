@@ -235,9 +235,9 @@ VIII.- Los demás que señalen otras disposiciones aplicables.
 
 Los requisitos que deberán satisfacer así como las atribuciones y obligaciones de los funcionarios del Consejo, que no estén expresamente señalados en este Decreto, se establecerán en el Reglamento respectivo.
 
-*REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
-
 ###### ARTÍCULO 17.
+
+*REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
 
 Las relaciones de trabajo entre el Consejo de Ciencia y Tecnología del Estado de Tabasco y sus trabajadores, se regirán por la Ley de los Trabajadores al Servicio del Estado de Tabasco.
 

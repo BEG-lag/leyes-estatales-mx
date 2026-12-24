@@ -1913,9 +1913,9 @@ El incumplimiento de lo anterior será sujeto a medidas de seguridad y/o sancion
 
 #### CAPÍTULO IV · DE LA PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN GENERADA POR RUIDO, VIBRACIONES, ENERGÍA TÉRMICA, LUMÍNICA, VISUAL, RADIACIONES ELECTROMAGNÉTICAS Y OLORES PERJUDICIALES
 
-*REFORMADO, P.O. 19 DE MAYO DE 2022*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2022*
 
 Quedan prohibidas las emisiones de ruido, vibraciones, energía térmica y lumínica, cuando rebasen los límites máximos establecidos en las normas oficiales mexicanas o en las normas ambientales estatales.
 
@@ -1939,9 +1939,9 @@ La flagrancia será sancionada de inmediato con la infracción correspondiente.
 
 Las personas físicas y jurídicas podrán denunciar ante la Secretaría y los gobiernos municipales, según corresponda, todo hecho violatorio del presente artículo.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2022*
-
 ###### Artículo 162 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2022*
 
 Los municipios dentro de sus facultades establecerán una zonificación en función de la contaminación acústica permitida, la que deberán considerar para la emisión de las licencias de giro y funcionamiento.
 
@@ -2065,15 +2065,15 @@ IX. Inducir a los agentes económicos a asumir los Principios de Política Ambie
 
 X. Regular las actividades productivas en un marco de eficiencia y sustentabilidad.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
-
 ###### Artículo 175.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
 
 Las instituciones de investigación y educación superior, las organizaciones empresariales, los integrantes del sector social, las entidades y dependencias de la Administración Pública Estatal y los ciudadanos en general, podrán proponer la creación de las Normas Ambientales Estatales, en los términos señalados en el Reglamento que al efecto se expida.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
-
 ###### Artículo 176.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
 
 El procedimiento para proponer, someter a consulta y formular Normas Ambientales Estatales, se establecerá en el Reglamento de la presente Ley y las mismas deberán publicarse en el Periódico Oficial del Estado y serán de observancia obligatoria.
 
@@ -2091,9 +2091,9 @@ V. La Secretaría deberá responder por escrito a los interesados las razones fu
 
 VI. Transcurridos los plazos anteriores, la Secretaría publicará las normas ambientales para el Estado de Michoacán o sus posibles modificaciones en el Periódico Oficial. Las normas ambientales para el Estado de Michoacán, señalarán su ámbito de validez, vigencia y gradualidad en su aplicación.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2022*
-
 ###### Artículo 176 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2022*
 
 En casos de emergencia que pongan en riesgo la integridad de las personas, del ambiente, la fauna o cualquier ser vivo, la Secretaría, de acuerdo al Reglamento, podrá publicar en el Periódico Oficial las normas ambientales del Estado de Michoacán sin sujetarse al procedimiento establecido en los artículos anteriores. Estas normas tendrán una vigencia máxima de seis meses. En ningún caso se podrá expedir más de dos veces consecutivas la misma norma en los términos de este artículo.
 

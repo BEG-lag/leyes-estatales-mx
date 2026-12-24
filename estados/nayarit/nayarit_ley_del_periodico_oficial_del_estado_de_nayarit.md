@@ -21,15 +21,15 @@ audit_date: '2026-12-19'
 
 La presente ley es de orden público e interés social y tiene por objeto regular la publicación y distribución del Periódico Oficial del Estado y establecer su naturaleza jurídica, estructura y organización administrativa, así como el contenido y la periodicidad de sus ediciones.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2022*
 
 El Periódico Oficial, es el órgano del Gobierno del Estado Libre y Soberano de Nayarit, responsable de la difusión de carácter permanente e interés público, que tiene por objeto publicar las leyes, decretos, reglamentos, acuerdos, notificaciones, avisos, lineamientos, manuales y demás disposiciones de carácter general de los poderes del Estado, organismos autónomos, organismos auxiliares, ayuntamientos y de particulares.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 3o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 El Periódico Oficial se editará en la ciudad de Tepic, Nayarit, y podrá publicarse cualquier día de la semana, y será distribuido en toda la entidad.
 
@@ -73,9 +73,9 @@ XII. Efectuar los trabajos necesarios para sistematizar, compilar y editar la le
 
 XIII. Las demás que establezca esta ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 6o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 La persona titular de la Dirección del Periódico Oficial en ningún caso estará facultada para publicar documentos, cualquiera que sea su naturaleza jurídica, que no estén debidamente autentificados por la autoridad emisora y cuya procedencia este plenamente comprobada.
 
@@ -83,9 +83,9 @@ La persona titular de la Dirección del Periódico Oficial en ningún caso estar
 
 La persona titular de la Dirección organizará y conservará los documentos originales que se presenten para su publicación, debiendo realizar su baja documental de conformidad con la vigencia y plazos de conservación establecidos en el catálogo de disposición documental correspondiente, de acuerdo con lo establecido en la Ley de Archivos del Estado de Nayarit.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 6o BIS.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 El Periódico Oficial deberá proveerse con recursos tecnológicos y humanos adecuados, así como materiales necesarios para la oportuna elaboración, impresión y digitalización para difundir las disposiciones jurídicas vigentes.
 
@@ -107,9 +107,9 @@ El Director del Periódico Oficial incurrirá en responsabilidad y procederá su
 
 (DEROGADO, P.O. 07 DE SEPTIEMBRE DE 2006)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE JUNIO DE 2022*
-
 #### CAPITULO IV · DE SU CONTENIDO, DEL PROCEDIMIENTO DE SU PUBLICACIÓN Y DE SU DISTRIBUCIÓN
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE JUNIO DE 2022*
 
 ###### ARTÍCULO 11.
 
@@ -179,25 +179,25 @@ De los documentos a que hace referencia el párrafo anterior, los Ayuntamientos 
 
 Cuando se trate de reformas o adiciones a la Constitución Política, así como a las leyes, decretos o acuerdos expedidos por el Congreso del Estado, la publicación deberá incluir de manera íntegra la correspondiente exposición de motivos de la resolución aprobada. Misma práctica se observará tocante a los considerandos o demás razonamientos en que se argumente la expedición de resoluciones normativas que sean emitidas dentro de la esfera de sus respectivas competencias, por los poderes del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 En la publicación de los textos se deberán incluir, invariablemente, las firmas de sus emisores o en su defecto por motivos técnicos, se podrá omitir la impresión de la firma, en su lugar deberá aparecer bajo la mención del nombre del firmante, la palabra “Rúbrica”, teniendo plena validez jurídica el contenido de la publicación.
 
 Invariablemente, la reimpresión de los números del Periódico Oficial cuyo contenido se refiera a la legislación local y demás disposiciones de interés general, de ser el caso, deberán incluirse los artículos transitorios correspondientes a cada una de las modificaciones de que haya sido objeto, así como las fechas de publicación de las resoluciones respectivas.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2022*
 
 El Periódico Oficial será editado en forma impresa y digital.
 
 La versión digital del Periódico Oficial tendrá validez legal y el carácter de documental pública cuando se emita por la Dirección, asegurando la integridad y autenticidad de su contenido a través de la firma y sello electrónico y previo pago de la contribución respectiva, en los términos establecidos en la Ley de la materia.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 16 BIS.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 Para los efectos de la venta de ejemplares publicados en el Periódico Oficial y el pago de los servicios que presta se atenderá a lo establecido en la Ley de Ingresos del Estado del ejercicio fiscal correspondiente.
 
@@ -217,15 +217,15 @@ Las publicaciones ordenadas por los poderes Legislativo y Judicial no serán mot
 
 Los poderes Legislativo y Judicial, las dependencias y entidades de la administración pública estatal y, en su caso, los Ayuntamientos pagarán los derechos correspondientes cuando se trate de publicaciones de convocatorias para licitaciones públicas, edictos y cédulas de notificación, así como los documentos cuya inserción ordenen en la sección de avisos del Periódico Oficial.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 BIS.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La Dirección, por conducto del área correspondiente del Periódico Oficial, recibirá los documentos cuya publicación se solicite, acusará el recibo en el que conste el día y hora de su recepción.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 TER.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La solicitud de publicación se deberá dirigir a la Dirección y se presentará en original, en un horario de 9:00 a 16:00 horas en días hábiles, para su revisión, cotización y, en su caso, se hará entrega de la orden de pago correspondiente.
 
@@ -233,9 +233,9 @@ A la solicitud de publicación se debe anexar el documento a publicarse en forma
 
 La publicación del documento será programada una vez que el solicitante presente ante la Dirección el comprobante de pago de productos correspondientes.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 QUATER.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 El documento a publicar debe cumplir con las características que al efecto prevea el Manual de Procedimientos respectivo.
 
@@ -245,35 +245,35 @@ No se aceptarán documentos con enmendaduras, borrones o letras ilegibles.
 
 Los documentos que no cumplan con los requisitos no serán publicados y en caso de ser recibidos, quedarán sujetos a revisión para su publicación.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 QUINQUIES.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La cancelación de una publicación procederá únicamente cuando se solicite mediante escrito dirigido a la Dirección, a más tardar tres días hábiles antes de que se realice la publicación, en el horario de 9:00 a 16:00 horas.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 SEXIES.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 En caso de que el documento presentado no se publique, el pago efectuado se considerará para la publicación de ese documento con posterioridad.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 SEPTIES.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 Para acreditar el contenido de las publicaciones es suficiente el cotejo del documento presentado con el publicado.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19 OCTIES.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La publicación realizada en el Periódico Oficial deberá ponerse en circulación a más tardar el día hábil siguiente de su edición.
 
 Para los efectos del presente artículo se entiende que la publicación del Periódico Oficial se pone en circulación cuando se encuentre a disposición del público en general para su consulta electrónica, difusión y venta.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2022*
 
 Los documentos serán publicados dentro de los cinco días hábiles siguientes a la fecha en que se haya recibido la solicitud respectiva.
 
@@ -289,9 +289,9 @@ IV. Aquellos cuya publicación este determinada por los poderes del Estado, y
 
 V. Cuando la naturaleza urgente del documento emitido por la autoridad así lo amerite.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE JUNIO DE 2022*
-
 #### CAPITULO V · DE LA FE DE ERRATAS Y NOTA ACLARATORIA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE JUNIO DE 2022*
 
 ###### ARTICULO 21.
 
@@ -327,17 +327,17 @@ Sólo quienes legalmente, en el ámbito de sus competencias, se encuentren facul
 
 La fe de erratas surtirá sus efectos al día siguiente de su publicación y no tendrá efectos retroactivos en relación con actos jurídicos consumados antes de su entrada en vigor.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 27 BIS.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La nota aclaratoria es un comunicado relativo a un documento publicado en el Periódico Oficial, cuyo contenido pretende precisarse o aclararse derivado de algún error en la publicación.
 
 Los criterios que permitan determinar los casos en los que es procedente la publicación de una nota aclaratoria, así como el procedimiento para su tramitación, se determinarán en el Reglamento y el Manual de Procedimientos respectivo.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 27 TER.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La Dirección procederá a la publicación de la fe de erratas o nota aclaratoria sin costo para el responsable de la publicación cuando los errores u omisiones de un documento publicado en el Periódico Oficial sean imputables a dicha instancia.
 

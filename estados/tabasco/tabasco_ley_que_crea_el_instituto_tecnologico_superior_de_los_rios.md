@@ -101,9 +101,9 @@ XX. Establecer órganos y mecanismos de apoyo financiero.
 
 #### Capítulo II · De la Organización
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 5.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 El Instituto contará con la siguiente estructura orgánica:
 
@@ -201,9 +201,9 @@ La Junta Directiva celebrará sesiones ordinarias cada tres meses y extraordinar
 
 Para el cumplimiento de las facultades establecidas en las fracciones II y III del artículo 9, la Junta Directiva contará con el apoyo de un Consejo Técnico Consultivo integrado por especialistas de alto reconocimiento académico y profesional con funciones de asesoría. El número de miembros, la organización y las formas de trabajo estarán establecidas en las normas reglamentarias. El personal académico de la Institución podrá participar de este Consejo.
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 12.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 El Director General del Instituto será nombrado por el Gobernador del Estado, a partir de una terna propuesta por la Junta Directiva, durará en su cargo cuatro años, pudiendo ser confirmado para un segundo período. Sólo podrá ser removido por causa justificada que discrecionalmente apreciará la Junta Directiva.
 
@@ -225,9 +225,9 @@ IV. No ser miembro de la Junta Directiva mientras dure su gestión;
 
 V. Ser persona de amplia solvencia moral y de reconocido prestigio profesional.
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 13.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 Son facultades del Director General:
 
@@ -295,15 +295,15 @@ XV. Cumplir con los acuerdos de la Junta Directiva e informar de los resultados 
 
 XVI. Las demás que le señalen otras disposiciones legales.
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 14.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 Los Directores de Área, Subdirectores, serán nombrados por la Junta Directiva a partir de una terna propuesta del Director General del Instituto.
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 15.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 Para ser Director de Área, Subdirector, se requiere:
 
@@ -405,21 +405,21 @@ I. Poseer título a nivel licenciatura; y
 
 II. Contar con experiencia docente o profesional.
 
+###### Artículo 23.
+
 *REFORMADA P.O. EXTRAORDINARIO 227 26-OCT-2021*
 
 *REFORMADA P.O. 7999 SPTO. D 04-MAYO-2019*
 
 *REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
-###### Artículo 23.
-
 Las relaciones laborales entre el Instituto y su personal académico, técnico de apoyo y administrativo se regularán por lo establecido en la Ley de los Trabajadores al Servicio del Estado de Tabasco, el Reglamento Interior de Trabajo, las disposiciones que expida la Junta Directiva y demás ordenamientos jurídicos aplicables.
 
 Todos los servidores públicos de base y de confianza del Instituto gozarán de la seguridad social que otorga la Ley del Instituto de Seguridad Social del Estado de Tabasco (ISSET), quedando incorporados a dicho régimen.
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 24.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 Son servidores públicos de confianza el Director General, los Directores de Área, los Subdirectores, los Jefes de División, los Jefes de Departamento, el Asesor Jurídico, los Coordinadores, los Jefes de Sección, los Investigadores, los Secretarios Particulares y en general todo el personal que desempeñe tareas de inspección, supervisión, fiscalización o vigilancia, manejo de fondos y los que consigne con este carácter el catálogo institucional de puestos.
 
@@ -429,9 +429,9 @@ Son servidores públicos de confianza el Director General, los Directores de Ár
 
 Son alumnos del Instituto quienes habiendo cumplido con los procedimientos y requisitos de selección e ingreso, sean admitidos para cursar cualquiera de las carreras que se impartan y tendrán los derechos y obligaciones que les confieran las disposiciones reglamentarias que expida el Instituto.
 
-*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
-
 ###### Artículo 26.
+
+*REFORMADA P.O. 7197 SPTO. H 27-AGOSTO-2011*
 
 Las agrupaciones de alumnos se organizarán libremente de conformidad al Reglamento General de la Asociación de Alumnos y se mantendrán independientes de grupos o partidos políticos, asociaciones religiosas y sindicales.
 

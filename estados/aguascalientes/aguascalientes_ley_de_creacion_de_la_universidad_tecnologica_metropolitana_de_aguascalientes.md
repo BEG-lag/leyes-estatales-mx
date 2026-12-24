@@ -19,9 +19,9 @@ congress_last_reform: '2025-05-07'
 
 #### CAPÍTULO I · La Naturaleza, Objeto y Funciones
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 1º.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2019*
 
 La presente Ley, tiene como finalidad la creación de la Universidad Tecnológica Metropolitana de Aguascalientes, siendo un organismo público descentralizado de la Administración Pública Estatal, con personalidad jurídica y patrimonio propios. Con domicilio en el Municipio de Aguascalientes, correspondiente al Estado de (sic) mismo nombre.
 
@@ -99,13 +99,13 @@ IX.- Administrar libremente su patrimonio con sujeción al marco legal que le im
 
 X.- Las demás que establezcan otras disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPÍTULO II · El Patrimonio de la Universidad, la Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### Sección Primera · El Patrimonio de la Universidad
+
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTÍCULO 5°.
 
@@ -135,21 +135,21 @@ Los ingresos de la Universidad y los bienes de su propiedad no estarán sujetos 
 
 Tampoco estarán gravados los actos y contratos en los que ella intervenga, si las contribuciones y/o aprovechamientos, conforme a las leyes respectivas, debieran estar a cargo de la Universidad.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### Sección Segunda · La Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTICULO 7° A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### ARTICULO 7° B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 
@@ -363,9 +363,9 @@ El Rector en ausencias temporales será sustituido por el servidor público que 
 
 En caso de ausencia definitiva, el Titular del Poder Ejecutivo del Estado designará a un Rector Interino, quien concluirá el período de cuatro años correspondiente al Titular separado de su cargo, en los términos de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ABRIL DE 2019*
 
 El Rector para la atención y despacho de los asuntos de su competencia, contará con la estructura orgánica que determine el Consejo en el Reglamento Interno, en los Manuales de Organización y demás disposiciones aplicables previamente aprobados por la Secretaría de Educación Pública, a través de la Coordinación General de Universidades Tecnológicas y Politécnicas, todo ello atendiendo al presupuesto establecido al efecto.
 
@@ -401,9 +401,9 @@ Las Unidades Administrativas serán todas aquellas Áreas y Unidades, dependient
 
 El Consejo podrá aprobar la creación de Unidades Administrativas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ABRIL DE 2019*
-
 #### CAPÍTULO VI · Los Órganos de Control y Evaluación
+
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ABRIL DE 2019*
 
 ###### ARTÍCULO 24.
 
@@ -413,15 +413,15 @@ El Comisario Público cuenta con facultades para evaluar el desempeño general y
 
 Para el cumplimiento de las funciones citadas el Consejo y el Rector deberán proporcionar la información que solicite el Comisario Público de la Universidad y el Órgano Superior de Fiscalización del Estado, este último únicamente respecto de las cuentas públicas que le sean presentadas.
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2019*
 
 El Órgano Interno de Control tiene a su cargo fiscalizar el ejercicio del gasto público, promover, evaluar y fortalecer el buen funcionamiento del control interno de la Universidad, además de conocer de todos aquellos actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño de la función pública; dicho órgano funcionará de acuerdo a lo dispuesto en la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes, la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y demás disposiciones aplicables.
 
-*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 15 DE ABRIL DE 2019*
-
 #### CAPÍTULO VII · El Órgano Interno de Control
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 15 DE ABRIL DE 2019*
 
 ###### ARTÍCULO 26.
 

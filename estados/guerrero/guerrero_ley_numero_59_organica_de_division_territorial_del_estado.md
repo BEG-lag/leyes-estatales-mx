@@ -24,9 +24,9 @@ Para que un núcleo de población pueda declararse Ciudad debe constar como mín
 
 Para la administración interior del Estado su Territorio se divide en Distritos, Municipios, Comisarías y Subcomisarías Municipales.
 
-*REFORMADO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
-
 ###### Artículo 3o.
+
+*REFORMADO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
 El Territorio del Estado se divide en los siguientes Distritos:
 
@@ -122,9 +122,9 @@ III.- La Municipalidad de Tetipac comprende su Cabecera, el pueblo de Tetipac y 
 
 Las Cuadrillas de Coapango, Pezuapa, Pueblo Nuevo, San Andrés, Santiago, Ahualulco, Tenexcontitlán, San Gabrielito, San José, Buenavista del Aguila (Carnicería), Tecoanapa, Chontalapa, Ayles, Palafox, Atencahuites, Pipichahuasco, Soaltepec, Ixcatepec, Malhuantla, Xitinga, Poder de Dios, Huastelica, Pregones y Coamazca.
 
-*REFORMADO PRIMER PARRAFO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
-
 ###### Artículo 6º.
+
+*REFORMADO PRIMER PARRAFO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
 El Distrito de Aldama, se forma de las Municipalidades de Teloloapan, Cuetzala del Progreso, Apaxtla, Ixcateopan, Gral. Canuto A. Néri y Pedro Ascencio Alquisiras.
 
@@ -282,9 +282,9 @@ Las Cuadrillas de Corral de Piedra, Coautepec del Ocote, La Escalera, Tepozonalc
 
 Las Rancherías de Los Morros, Carrizal de Bravo, Politepec y La Lima.
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO [N. DE E. REFORMADO], P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
 El Distrito de Cuauhtémoc se forma de las Municipalidades de Arcelia, Ajuchitlán,Tlapehuala y San Miguel Totolopan.
 
@@ -406,9 +406,9 @@ VI.- La Municipalidad de Atenango del Río comprende su Cabecera el Pueblo de At
 
 Las Cuadrillas de Apanguito, Tuzantlán, Cuahuilotla, Tepetlapa, Tequicuilco, Cucuán y Santa Cruz.
 
-*REFORMADO PRIMER PARRAFO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PARRAFO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
 El Distrito de Mina se compone de las Municipalidades de Coyuca de Catalán, Tlalchapa, Cutzamala de Pinzón, Pungarabato y Zirándaro.
 

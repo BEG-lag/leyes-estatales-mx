@@ -26,9 +26,9 @@ El derecho de copropiedad sobre los elementos comunes del inmueble, sólo será 
 
 Los derechos y obligaciones de los propietarios a que se refiere este precepto, se regirán por las escrituras en que se hubiera establecido el régimen de propiedad, por las de adquisición correspondiente, por el Reglamento del Condominio de que se trate y por las disposiciones del Código Civil, las de la presente Ley y las de otras leyes que fueren aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MARZO DE 2020*
-
 ###### Artículo 2o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MARZO DE 2020*
 
 El régimen de propiedad en condominio que establece el Código Civil para el Estado de Coahuila de Zaragoza, puede originarse:
 
@@ -76,9 +76,9 @@ De la documentación anterior y de la demás que se juzgue necesaria, se entrega
 
 Sólo tratándose de conjuntos habitacionales que realicen el Instituto del Fondo Nacional de la Vivienda para los Trabajadores y los Organismos Públicos Descentralizados del Estado, la constitución del régimen de propiedad en condominio, podrá hacerse constar en documentos privados que contengan los requisitos a que se refieren las fracciones que anteceden y que firmarán el vendedor y el comprador ante dos testigos, debiendo ratificar el contenido del contrato y reconocer sus firmas, ante el Jefe de la Oficina Registral que corresponda al lugar de ubicación del inmueble adquirido, a fin de que se proceda a su inscripción.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2020*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2020*
 
 La escritura constitutiva del régimen de propiedad en condominio de inmuebles, que reúna los requisitos de Ley, deberá inscribirse en el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza.
 

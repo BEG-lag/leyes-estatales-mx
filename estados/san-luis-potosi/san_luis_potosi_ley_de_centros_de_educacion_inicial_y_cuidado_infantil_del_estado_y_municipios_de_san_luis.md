@@ -23,9 +23,9 @@ congress_last_reform: '2026-01-07'
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general en el territorio del Estado. Tiene por objeto establecer las bases, requisitos y procedimientos para la creación, administración, funcionamiento, vigilancia y sanción de los centros que presten servicios de educación inicial y cuidado infantil.
 
-*REFORMADO EN EL P.O. 07 ENERO 2026*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO EN EL P.O. 07 ENERO 2026*
 
 El centro de Educación Inicial y Cuidado Infantil, es el establecimiento donde se prestan servicios de educación inicial, cuidado infantil o ambos, a infantes desde los cuarenta y tres días de nacidos y hasta los seis años de edad, dentro de los que se comprenden las guarderías, estancias infantiles, centros de cuidado infantil, centros de desarrollo infantil (CENDI) o cualquier otra denominación que tengan, siempre que se encuentren dentro del territorio del Estado de San Luis Potosí, sean de orden público, seguridad social, mixtos, privados o de cualquier índole
 
@@ -153,9 +153,9 @@ Corresponde al Ejecutivo del Estado, a través de la Secretaría de Salud, verif
 
 Corresponderá al Ejecutivo del Estado, a través de la Secretaría de Educación, supervisar y evaluar la prestación de los servicios educativos que se proporcionen en los centros de educación inicial y cuidado infantil, en los términos de esta Ley y de la Ley de Educación del Estado de San Luis Potosí, cuyo resultado deberá compartir con las dependencias que señala esta Ley para complementar los expedientes de cada CEICI, sin perjuicio de los convenios de coordinación que sobre el particular se celebren con la Federación o con los Municipios.
 
-*REFORMADO P.O.26 DE ABRIL DE 2018*
-
 ###### ARTICULO 9°.
+
+*REFORMADO P.O.26 DE ABRIL DE 2018*
 
 En la prestación de los servicios de cada CEICI se deberá velar porque los infantes adquieran hábitos de higiene, sana alimentación, cuidado de la salud, sana convivencia, cooperación, aprecio por la dignidad de las personas, cuidado del medio ambiente, la integridad de la familia, respeto a los valores patrios, evitando la discriminación por motivos de raza, religión, grupo étnico, género o discapacidad, en concordancia con su entorno social, todo ello con absoluto respeto a los elementos formativos de estricta incumbencia familiar.
 
@@ -171,9 +171,9 @@ En todo caso, los servicios de cuidado infantil en cada CEICI incluirán el aseo
 
 El CEICI que acepte niños mayores a tres años, velará por el derecho que tiene el menor a la educación básica obligatoria, establecida en el primer párrafo del artículo 3° de las Constitución Política de los Estados Unidos Mexicanos y las demás disposiciones que establece la legislación en materia educativa.
 
-*REFORMADO P.O.26 DE ABRIL DE 2018*
-
 ###### ARTICULO 13.
+
+*REFORMADO P.O.26 DE ABRIL DE 2018*
 
 Los CEICI estarán obligados a recibir en igualdad de condiciones a niñas y niños con discapacidad; el ingreso a los mismos quedará sujeto a la disponibilidad de lugares con que cuenta cada guardería con respecto de la admisión general.
 
@@ -187,9 +187,9 @@ Las instituciones que tengan a su cargo un CEICI en la Entidad, con independenci
 
 #### Capítulo Unico
 
-*REFORMADO P.O.26 DE ABRIL DE 2018*
-
 ###### ARTICULO 15.
+
+*REFORMADO P.O.26 DE ABRIL DE 2018*
 
 Los Centros de Educación Inicial y Cuidado Infantil deberán contar como mínimo con: educadora; enfermera; puericultista; trabajador social; y dietista o su equivalente, a los cuales se les debe capacitar continuamente y deberán contar con certificación oficial para la prestación de servicios en Centros de Educación Inicial y Cuidado Infantil.
 
@@ -229,9 +229,9 @@ Las autoridades responsables que supervisen y verifiquen el Funcionamiento del C
 
 #### Capítulo Único
 
-*REFORMADO P.O.26 DE ABRIL DE 2018*
-
 ###### ARTICULO 19.
+
+*REFORMADO P.O.26 DE ABRIL DE 2018*
 
 El Estado, por conducto de la Secretaria General de Gobierno, a través de su Dirección General de Protección Civil, realizara la Inspección y vigilancia de las medidas de seguridad en los centros de educación inicial y cuidado infantil, para que todos los establecimientos cuenten con su Unidad Interna de Protección Civil y su programa correspondiente, el cual deberá contemplar forzosamente los simulacros de evacuación bimestrales, estableciendo para ello rutas y, en su caso, refugios que garanticen la seguridad de los menores y personal de los CEICI ante situación de emergencia.
 

@@ -387,9 +387,9 @@ Las autoridades ambientales permitirán que cualquier persona pueda hacer exigib
 
 Las autoridades ambientales coadyuvarán con la Federación para garantizar la tutela que ésta ejerce sobre la preservación de la naturaleza, la biodiversidad y la integridad del ambiente para satisfacer las necesidades presentes sin comprometer las de generaciones futuras.
 
-*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 El Ministerio Público deberá contar con una unidad administrativa en materia ambiental para que, en el ámbito de los delitos en los que se hubiera incurrido, se resuelvan las denuncias que al efecto se presenten, de manera pronta y expedita, atendiendo el interés público que reviste el cuidado y preservación del medio ambiente.
 
@@ -397,23 +397,23 @@ El Ministerio Público deberá contar con una unidad administrativa en materia a
 
 Las autoridades estatales y municipales reconocerán y garantizarán el derecho de las comunidades rurales y pueblos indígenas a la protección y preservación del ambiente de los lugares que habitan y ocupan, acceder al uso, disfrute y aprovechamiento sustentable preferente de los recursos naturales de sus tierras y territorios, así como salvaguardar el uso del conocimiento tradicional relacionado con la biodiversidad, con base en las disposiciones de la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado, la presente Ley, los ordenamientos emanados de ella y demás aplicables.
 
-*REFORMADO DECRETO 514, P.O. 36, SUP. 2, 11 JULIO 2015*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO DECRETO 514, P.O. 36, SUP. 2, 11 JULIO 2015*
 
 Toda persona, individual o colectivamente, podrá denunciar por sí o por conducto de la Dirección de Ecología en cada municipio o de la Comisión responsable de esta materia al interior de cada Cabildo Municipal, ante las autoridades ambientales todo hecho, acto u omisión que produzca desequilibrio ecológico o daños al ambiente que contravengan las disposiciones de esta Ley y demás ordenamientos jurídicos aplicables.
 
 Si la denuncia presentada resultare del orden federal, ésta deberá ser remitida para su atención y trámite a la autoridad federal correspondiente o cuando se trate de la comisión de algún delito, deberá remitirse ante el Ministerio Público, en un plazo que no exceda de 5 días hábiles contados a partir de la fecha de su recepción.
 
-*REFORMADO MEDIANTE DECRETO 343, P.O. 57, 16 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADO MEDIANTE DECRETO 343, P.O. 57, 16 SEPTIEMBRE DE 2023*
 
 Sin perjuicio de lo anterior, los interesados podrán presentar su denuncia directamente ante el Ministerio Público si consideran que el hecho, acto u omisión de que se trate pueden ser constitutivos de algún delito, en cuyo caso deberá sujetarse a lo dispuesto por el Código Nacional de Procedimientos Penales.
 
-*REFORMADO DECRETO 514, P.O. 36, SUP. 2, 11 JULIO 2015*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO DECRETO 514, P.O. 36, SUP. 2, 11 JULIO 2015*
 
 La denuncia podrá ejercitarse por cualquier persona, por sí o por medio de la Dirección de Ecología en cada municipio o de la Comisión responsable de esta materia al interior de cada Cabildo Municipal, bastando para ello acreditar su personalidad y residencia con algún documento que lo identifique; en todo caso, el denunciante deberá ser apercibido de conducirse con la verdad y la denuncia deberá presentarse por escrito, conteniendo:
 
@@ -431,21 +431,21 @@ VI. Las pruebas que, en su caso, ofrezca el denunciante.
 
 Cuando se efectúe por medio de la Dirección de Ecología en cada municipio o de la Comisión responsable de esta materia al interior de cada Cabildo Municipal, ésta autoridad la presentará únicamente requiriéndole se identifique ante ella quien conozca del ilícito, dato que la Dirección o Comisión guardará con absoluta discreción.
 
-*REFORMADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 Asimismo, podrá formularse la denuncia vía telefónica, en cuyo caso la persona que la reciba la turnará al área a que corresponda para iniciar el procedimiento y el denunciante deberá ratificarla por escrito, cumpliendo con los requisitos establecidos en el artículo 10º, en un término de 3 días hábiles siguientes a la formulación de la misma, sin perjuicio de que la autoridad ambiental competente investigue de oficio los hechos denunciados.
 
-*REFORMADO MEDIANTE DECRETO 343, P.O. 57, 16 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO MEDIANTE DECRETO 343, P.O. 57, 16 SEPTIEMBRE DE 2023*
 
 No se admitirán las denuncias notoriamente improcedentes o inexistencia de petición, se desecharán y notificarán al denunciante y para el caso, de denuncias anónimas deberá hacerse pública en los medios digitales que tenga a su alcance la autoridad ambiental.
 
-*REFORMADO MEDIANTE DECRETO 343, P.O. 57, 16 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO MEDIANTE DECRETO 343, P.O. 57, 16 SEPTIEMBRE DE 2023*
 
 Para el caso de denuncias anónimas, estas podrán presentarse vía telefónica; electrónica en los medios digitales que tenga a su alcance la autoridad ambiental; de manera presencial, esta última cuando así se solicite a la autoridad ambiental competente guardar secreto respecto de su identidad, por razones de seguridad e interés particular, la autoridad ambiental llevará a cabo el seguimiento de la denuncia conforme a las atribuciones que le otorgan la presente Ley y demás disposiciones jurídicas.
 
@@ -603,9 +603,9 @@ XXXVIII. Celebrar toda clase de actos jurídicos que se requieran para el ejerci
 
 XXXIX. Las demás que le confieran ésta y otras leyes, que no estén asignadas expresamente a la Federación.
 
-*ADICIONADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 18 Bis.
+
+*ADICIONADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 Corresponde al Instituto para el Medio Ambiente y Desarrollo Sustentable del Estado de Colima (IMADES), las siguientes facultades:
 
@@ -849,9 +849,9 @@ En concordancia con lo que dispone la Ley de Asentamientos Humanos del Estado, l
 
 La planeación ambiental para el desarrollo sustentable se basará en la formulación, conducción y evaluación, por parte de la Secretaría, del Programa Ambiental para el Desarrollo Sustentable y demás programas que esta Ley establece, tomando en cuenta, además de los principios de política establecidos en el artículo 27 de la presente Ley, la premisa de que la política de fomento económico y el desarrollo de actividades económicas deben ser compatibles con la protección de la integridad ecológica y ambiental, la generación de justicia social con equidad y la participación social en la toma de decisiones, beneficiando la viabilidad de los ecosistemas y su biodiversidad, la salud humana y calidad de vida de la población. Los programas a los que se refiere este artículo deberán contener los lineamientos, acciones y metas de corto, mediano y largo plazos, prioritarias y no prioritarias, con una visión de sustentabilidad que garantice las necesidades de las presentes y futuras generaciones.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 Los programas a que se refiere el artículo anterior se evaluarán anualmente por la Secretaría, en coadyuvancia y apoyo del IMADES, a través de un informe de sus avances y serán presentados por la Gobernadora (or), al H. Congreso del Estado para su análisis y recomendaciones.
 
@@ -879,9 +879,9 @@ II. Los programas regionales de ordenamiento ecológico y territorial, que compr
 
 III. Los programas municipales de ordenamiento ecológico y territorial.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría, en coordinación con la dependencia estatal competente (IMADES), está facultada para formular, ejecutar, evaluar y vigilar los programas a los que se refieren las fracciones I y II del artículo anterior, en congruencia con los programas de ordenamiento ecológico expedidos por la Federación, observando, además de los elementos básicos del Programa de Desarrollo Urbano y los programas regionales del ordenamiento territorial establecidos en la Ley de Asentamientos Humanos del Estado, los siguientes criterios:
 
@@ -917,9 +917,9 @@ La formulación, ejecución, vigilancia y evaluación de los programas de ordena
 
 Dicha participación se realizará a través de comités conformados por representantes de cada uno de los sectores productivos del área de aplicación del ordenamiento ecológico y territorial, así como la academia y otras organizaciones de la sociedad civil organizada. Los citados comités estarán conformados por un órgano ejecutivo y un órgano técnico, el primero responsable de la toma de decisiones para la instrumentación de las acciones, procedimientos, estrategias y programas del proceso de ordenamiento ecológico, el cual estará integrado por las autoridades de los tres órdenes de gobierno y miembros de la sociedad civil, y el segundo órgano encargado de la realización de los estudios y análisis técnicos necesarios para el mismo fin. Estos comités se regirán por lo establecido en la presente ley y por su reglamento interior, en el cual se establecerán los mecanismos y procedimientos para su funcionamiento.
 
-*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 38.
+
+*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 En la formulación, expedición e inscripción de los nuevos programas de ordenamiento ecológico y territorial del Estado, así como de las modificaciones de las políticas ambientales o unidades de gestión ambiental, la Secretaria o la autoridad ambiental municipal, en su caso, se sujetarán al siguiente procedimiento:
 
@@ -941,9 +941,9 @@ IV. Una vez que termine el plazo de consulta pública, la autoridad ambiental co
 
 V. Una vez concluida la etapa anterior, remitirán el proyecto al Gobernador o al Cabildo, según corresponda, para los efectos de su aprobación, promulgación y publicación.
 
-*ADICIONADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 38 Bis.
+
+*ADICIONADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 Para el caso de la modificación, incremento o reducción de los criterios de regulación ecológica del Programa de Ordenamiento Ecológico que se trate, bastará que el comité técnico respectivo apruebe por mayoría dichos cambios, mismos que deberán estar fundados y motivados. El comité enviará al titular del ejecutivo estatal la propuesta de modificación para su publicación en el Periódico Oficial y, una vez publicado promoverá su difusión en un plazo no mayor a 30 días hábiles.
 
@@ -999,9 +999,9 @@ III. Las normas de diseño, tecnología y de construcción, uso y aprovechamient
 
 #### CAPÍTULO V · EVALUACIÓN DEL IMPACTO AMBIENTAL
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La evaluación del impacto ambiental es el procedimiento a través del cual las autoridades ambientales evalúan los efectos que sobre el ambiente y los recursos naturales pueden generar la realización de obras o actividades dentro del territorio del Estado, a fin de evitar o reducir al mínimo sus efectos negativos y prevenir futuros daños al ambiente y los recursos naturales.
 
@@ -1089,9 +1089,9 @@ Si después de la presentación de un manifiesto de impacto ambiental, pero ante
 
 Transcurrido dicho plazo sin que exista comunicación de la autoridad ambiental competente, se entenderá que no es necesaria la presentación de información adicional.
 
-*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 50.
+
+*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 Cuando se trate de obras o actividades existentes o que contraviniendo lo establecido en el presente ordenamiento, hayan sido iniciadas sin haberse sometido a la evaluación del impacto ambiental y que estén emitiendo contaminantes a la atmósfera, agua, suelo por arriba de los parámetros establecidos por la normatividad aplicable, o estén alterando el equilibrio ecológico de los ecosistemas, se deberá presentar como parte del procedimiento administrativo derivado de los actos de inspección y vigilancia un manifiesto de diagnóstico ambiental, conteniendo por lo menos la información señalada en el artículo anterior, además de las sanciones a que se pudiera hacer acreedor por infracciones a la Ley.
 
@@ -1187,9 +1187,9 @@ V. La autoridad ambiental competente agregará las observaciones presentadas por
 
 #### CAPÍTULO VI · NORMAS TÉCNICAS AMBIENTALES ESTATALES
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría y el IMADES, elaborarán normas técnicas ambientales estatales y las propondrá a la Gobernadora (or) para su expedición, las cuales tendrán por objeto establecer:
 
@@ -1215,9 +1215,9 @@ VII. Los requisitos, condiciones, parámetros y límites permisibles para la pro
 
 Las normas técnicas ambientales estatales señalarán su ámbito de validez, vigencia y gradualidad en su aplicación.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 En la elaboración, aprobación y expedición de las normas técnicas ambientales estatales, así como sus modificaciones, la Secretaría y el IMADES, se sujetarán al siguiente procedimiento:
 
@@ -1229,9 +1229,9 @@ III. Se ordenará la publicación en el Periódico Oficial de las respuestas a l
 
 IV. Transcurridos los plazos anteriores, publicará las normas técnicas ambientales estatales o sus modificaciones en el Periódico Oficial.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 En casos de emergencia que pongan en riesgo la integridad de las personas o el medio ambiente, la Secretaría con el apoyo técnico y supervisión del IMADES en riesgos del medio ambiente, podrá publicar en el Periódico Oficial las normas técnicas ambientales estatales sin sujetarse al procedimiento establecido en el artículo anterior. Estas normas tendrán una vigencia máxima de seis meses. En ningún caso se podrá expedir más de dos veces consecutivas la misma norma en los términos de este artículo.
 
@@ -1241,17 +1241,17 @@ Lo dispuesto en el presente capítulo se aplicará sin perjuicio de las normas o
 
 #### CAPÍTULO VII · LICENCIA AMBIENTAL ÚNICA
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría con el apoyo técnico del IMADES, establecerán los mecanismos y procedimientos necesarios, en los términos del Reglamento, con el propósito de que los interesados obtengan en un solo trámite los diversos permisos, autorizaciones y licencias de competencia del Estado que establece esta Ley, para la operación y funcionamiento de establecimientos industriales y de servicios de competencia estatal. Lo mismo harán los Ayuntamientos en los casos que se trate de establecimientos comerciales o de servicios.
 
 #### CAPÍTULO VIII · AUTORREGULACIÓN Y AUDITORIAS AMBIENTALES
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La auditoria ambiental es el examen metodológico que realiza una empresa sobre sus operaciones, respecto de la contaminación y el riesgo que generan, así como del grado de cumplimiento de la normatividad ambiental y de los parámetros internacionales y buenas prácticas de operación e ingeniería aplicables, con el objeto de adoptar las medidas preventivas y correctivas necesarias para cumplir con la legislación ambiental.
 
@@ -1259,9 +1259,9 @@ El desarrollo de la auditoria ambiental es de carácter estrictamente voluntario
 
 La auditoría ambiental deberá realizarse por auditores autorizados por la Secretaría con la supervisión técnica del IMADES, donde los gastos de contratación serán cubiertos por el promovente.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría desarrollará programas que fomenten la autorregulación y auditoría ambiental con el apoyo técnico del IMADES, así como expedirá certificados de bajas emisiones y promoverá la aplicación de estímulos e incentivos fiscales, a quienes participen en dichos programas.
 
@@ -1277,9 +1277,9 @@ El certificado será el documento por el cual los particulares podrán beneficia
 
 #### CAPÍTULO IX · DEL FIDEICOMISO AMBIENTAL
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Gobernadora (or), a través de la Secretaría en coordinación con el IMADES, establecerán el Fideicomiso Ambiental para la investigación, estudio y atención de asuntos en materia ambiental que se consideren de interés para el Estado. La creación del fideicomiso se inscribe en la estrategia estatal para el financiamiento a la gestión ambiental y tendrá las siguientes atribuciones:
 
@@ -1623,15 +1623,15 @@ Los lineamientos y procedimientos para el otorgamiento de incentivos y estímulo
 
 ARTÍCULO 73 Bis1.- Se consideran incentivos económicos los mecanismos normativos y administrativos de carácter fiscal, financiero o de mercado, mediante los cuales las personas asumen los beneficios y costos ambientales que generen sus actividades económicas, conduciéndolas a realizar acciones que favorezcan el ambiente.
 
-*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 73 Bis 2.
+
+*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 Se consideran instrumentos económicos de carácter fiscal, los estímulos relacionados con el cumplimiento de obligaciones fiscales que incentiven el cumplimiento de los objetivos de la política ambiental.
 
-*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 73 Bis 3.
+
+*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 Son instrumentos financieros los créditos, las fianzas, los seguros de responsabilidad civil, los fondos y los fideicomisos, cuando sus objetivos estén dirigidos a la conservación de los recursos naturales y el ambiente, así como al financiamiento de programas, proyectos, estudios e investigación científica y tecnológica para la preservación del equilibrio ecológico y protección al ambiente.
 
@@ -1653,15 +1653,15 @@ V. La incorporación de contenidos ambientales en los programas de las comisione
 
 VI. La formación de especialistas así como la investigación y el desarrollo tecnológico en materia ambiental, que permitan prevenir, controlar y abatir la contaminación, propiciar el aprovechamiento sustentable de los recursos y proteger los ecosistemas.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 Para efectos de lo dispuesto por el artículo anterior, la Secretaría en coadyuvancia con el IMADES, establecerán un conjunto de recomendaciones y directrices tendientes a que las autoridades e instituciones educativas y culturales, públicas y privadas, introduzcan en los procesos educativos formales y no formales, así como en los sistemas de capacitación de la administración pública y empresariales y en los medios masivos de comunicación, contenidos y metodologías para el desarrollo en la población de conocimientos, hábitos de conducta y aptitudes orientadas a favorecer las transformaciones necesarias para alcanzar el desarrollo ambiental, así como la conservación y restauración de los recursos naturales.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría, el IMADES y los Ayuntamientos, en coordinación con las autoridades competentes, fomentarán investigaciones científicas y promoverán programas para el desarrollo de técnicas y procedimientos que permitan prevenir, controlar y abatir la contaminación, propiciar el aprovechamiento racional de los recursos y proteger los ecosistemas, determinar la vulnerabilidad, así como las medidas de adaptación y mitigación al cambio climático. Para ello, se podrán celebrar convenios con instituciones de educación superior, centros de investigación, instituciones del sector social y privado, investigadores y especialistas en la materia.
 
@@ -1717,9 +1717,9 @@ El Consejo Consultivo podrá invitar a participar, cuando sea el caso, a los del
 
 El Consejo Consultivo Ambiental Estatal tendrá funciones de asesoría, evaluación y seguimiento en materia de política ambiental para el desarrollo sustentable y podrá emitir opiniones y observaciones que considere pertinentes en esta materia. Su organización y funcionamiento se sujetará al Reglamento Interior que para tal efecto expida la Gobernadora (or).
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Titular del Poder Ejecutivo o su representante a invitación del Poder Legislativo, en el marco del Día Mundial del Medio Ambiente cada 05 de junio anual, acudirá a las instalaciones del Congreso del Estado donde se entregará en Sesión Solemne, el Premio Estatal al cuidado del Medio Ambiente, al hombre y la mujer que se han distinguido por trabajar en el cuidado y preservación del Medio Ambiente en el estado de Colima.
 
@@ -1761,9 +1761,9 @@ XII. Los informes y documentos relevantes que resulten de las actividades cient�
 
 XIII. Los demás instrumentos que esta Ley establece.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría en coadyuvancia con el IMADES, difundirán las disposiciones jurídicas, normas oficiales mexicanas, normas técnicas estatales ambientales, decretos, reglamentos, acuerdos y demás actos administrativos, así como la información de interés general en materia ambiental que se emitan por el Gobierno del Estado, los municipios o la Federación, así como documentos internacionales de interés para el Estado o para la nación, independientemente de su publicación en el Periódico Oficial o en otros órganos de difusión.
 
@@ -1905,9 +1905,9 @@ VI. Parques ecológicos municipales.
 
 Las categorías a las que se refieren las fracciones del I al V, serán competencia de la Secretaría, a través del Instituto; compete a los Ayuntamientos la categoría establecida en la fracción VI del párrafo anterior.
 
-*ADICIONADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 94.
+
+*ADICIONADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Los corredores biológicos son aquellos espacios geográficos delimitados, que proporciona conectividad entre paisajes, ecosistemas y hábitat, naturales o modificados, y asegura el mantenimiento de la diversidad biológica y los procesos ecológicos y evolutivos.
 
@@ -1941,23 +1941,23 @@ La Secretaría solicitará la opinión del ayuntamiento correspondiente previame
 
 En el establecimiento, administración, manejo y vigilancia de las áreas de valor ambiental se aplicarán, en lo conducente, las disposiciones establecidas en el capítulo siguiente.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Los programas de manejo de las áreas de valor ambiental que elabore el IMADES o el ayuntamiento correspondiente y demás participantes establecidos en artículo 113 deberán de contener los requisitos establecidos en el artículo 114 y seguir el procedimiento comprendido en el artículo 115 de esta Ley.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Las actividades a realizarse o restringirse en las áreas de valor ambiental quedarán estipuladas en los respectivos programas de manejo.
 
 #### CAPITULO IV · ÁREAS NATURALES PROTEGIDAS DE JURISDICCIÓN DEL ESTADO
 
-(REF. DEC. 182, P.O. 56, 2 NOVIEMBRE 2013)
-
 ###### ARTÍCULO 99.
+
+(REF. DEC. 182, P.O. 56, 2 NOVIEMBRE 2013)
 
 La determinación de áreas naturales protegidas tiene como propósito:
 
@@ -2027,9 +2027,9 @@ Las zonas ecológicas y culturales son aquellas con importantes valores ambienta
 
 Los refugios de vida silvestre son aquellos que constituyen el hábitat natural de especies de fauna y flora que se encuentran en alguna categoría de protección especial o presentan una distribución restringida.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Las áreas destinadas voluntariamente a la conservación son aquellas establecidas por pueblos, comunidades, ejidos, organizaciones sociales, personas morales, públicas o privadas y demás personas, en terrenos de su propiedad destinadas a la preservación, protección y restauración de la biodiversidad y los ecosistemas, buscando la consecución de los propósitos establecidas en el artículo 99 de la presente ley, sin que se modifique el régimen de propiedad. Los interesados podrán optar por cualquiera de las categorías establecidas en las fracciones del I a la V, previstas en el artículo 100.
 
@@ -2077,9 +2077,9 @@ VIII. Plazo por el que se desea certificar el área, el cual no podrá ser menor
 
 El IMADES dará acompañamiento para la integración de la solicitud a las personas interesadas, en especial con asesoría técnica respecto a lo establecido en la fracción VII, del presente artículo.
 
-*ARTÍCULO ADICIONADO INCLUYENDO LA FRACCIÓN I Y II, DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 102 BIS.
+
+*ARTÍCULO ADICIONADO INCLUYENDO LA FRACCIÓN I Y II, DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Para el cumplimiento de las disposiciones de la presente Ley, en relación al establecimiento de las áreas naturales protegidas, se realizará una división y subdivisión que permita identificar y delimitar las porciones del territorio que la conforman, acorde con sus elementos biológicos, físicos y socioeconómicos, los cuales constituyen un esquema integral y dinámico, por lo que cuando se realice la delimitación territorial de las actividades en las áreas naturales protegidas, ésta se llevará a cabo a través de las siguientes zonas y sus respectivas subzonas, de acuerdo a su categoría de manejo:
 
@@ -2133,15 +2133,15 @@ La administración y manejo de las áreas naturales protegidas de propiedad o ju
 
 En el caso de las áreas naturales protegidas de propiedad social, su administración corresponderá a sus propietarios o poseedores o a la Secretaría, en el caso de suscribir convenios administrativos para tal fin con los pueblos, comunidades y ejidos.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 En las áreas naturales protegidas se podrán realizar actividades de protección, preservación, restauración y aprovechamiento sustentable y controlado de recursos naturales, investigación, educación ambiental, recreación y turismo alternativo. El programa de manejo correspondiente establecerá cuáles de estas actividades están permitidas realizar de conformidad con las especificaciones de las categorías de áreas naturales protegidas y las diversas zonificaciones que esta Ley y demás ordenamientos jurídicos aplicables establecen.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Dentro de las zonas núcleo de las áreas naturales protegidas queda prohibido:
 
@@ -2201,9 +2201,9 @@ IX. Los lineamientos para la realización de las acciones de preservación, rest
 
 Los propietarios, poseedores o titulares de otros derechos sobre tierras, aguas y bosques comprendidos dentro de las áreas naturales protegidas deberán sujetarse a las modalidades y limitaciones que, de conformidad con la presente Ley, establezcan los decretos por los que se constituyan dichas áreas. En todo caso, en las áreas naturales protegidas no podrá autorizarse la fundación de nuevos centros de población.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 Las declaratorias deberán publicarse en el Periódico Oficial y se notificarán previamente a las y los propietarios o poseedores de los predios afectados, en forma personal cuando se conocieren sus domicilios; en caso contrario se hará una segunda publicación, la que surtirá efectos de notificación. Las declaratorias se inscribirán en el Registro Público de la Propiedad y del Comercio.
 
@@ -2229,9 +2229,9 @@ La Secretaría tramitará ante las Secretarías de Agricultura, Ganadería, Desa
 
 La Secretaría, tomando como base los estudios técnicos y socioeconómicos practicados, podrá solicitar a la autoridad competente la cancelación o revocación del permiso, licencia, concesión o autorización correspondiente, cuando la exploración, explotación o aprovechamiento de los recursos ocasionen o puedan ocasionar deterioro al equilibrio ecológico.
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Gobernadora (or), a través de la Secretaría en coadyuvancia con el IMADES, con la participación que corresponda a la Secretaría de Planeación Finanzas y Administración, así como los Ayuntamientos, en el ámbito de sus respectivas competencias:
 
@@ -2247,9 +2247,9 @@ IV. Promoverán el establecimiento de disposiciones mediante las cuales se otorg
 
 El Gobierno del Estado y los ayuntamientos, en el ámbito de sus respectivas competencias, podrán otorgar a particulares, previa convocatoria pública y en los términos de las leyes aplicables, concesiones en bienes y servicios del dominio público ubicados dentro de las áreas naturales protegidas para la creación, operación y desarrollo de infraestructura compatible con las declaratorias y los programas de manejo. Las comunidades, ejidos y pueblos indígenas vecinos del área tendrán preferencia en el otorgamiento de las mismas.
 
-*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO DECRETO 365, P.O. 78, 02 DICIEMBRE 2023*
 
 En el establecimiento, administración y desarrollo de las áreas naturales protegidas el IMADES garantizará la participación de los habitantes, propietarios o poseedores, los gobiernos estatal y municipal, a través de sus dependencias con injerencia en la materia, grupos y organizaciones sociales, universidades y centros académicos, así como otras entidades públicas y privadas con objeto de propiciar el desarrollo integral y sustentable de la comunidad y asegurar la protección y preservación de los ecosistemas y su biodiversidad.
 
@@ -2299,9 +2299,9 @@ Los notarios y cualesquiera otros fedatarios públicos sólo podrán autorizar l
 
 #### CAPÍTULO V · FLORA Y FAUNA
 
-*REFORMADO DECRETO 509, P.O. 25, 05 DE MAYO DE 2012*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO DECRETO 509, P.O. 25, 05 DE MAYO DE 2012*
 
 El uso o aprovechamiento de la flora y fauna se sujetará a los criterios de sustentabilidad que permitan garantizar la subsistencia de especies o subespecies, sin ponerlas en riesgo de extinción, y su regeneración en la cantidad y calidad necesarias para los ecosistemas de manera que no se altere el equilibrio ecológico y las cadenas naturales. Los programas y actividades de forestación, reforestación, restauración, trasplantación o aprovechamiento de flora y fauna silvestres, procurarán la conservación y el desarrollo de las especies endémicas del Estado.
 
@@ -2471,9 +2471,9 @@ Para los efectos de este Capítulo, queda prohibido toda actividad cinegética, 
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO DEC. 221, P.O. 86, SUPL. 7, 31 DICIEMBRE 2022*
 
 La Secretaría con apoyo técnico del IMADES, integrarán un registro de fuentes, emisiones y transferencia de contaminantes al aire, agua, suelo y subsuelo, materiales y residuos sólidos de su competencia, así como de aquellas sustancias que determinen las disposiciones jurídicas aplicables. La información del registro se integrará con los datos y documentos contenidos en las autorizaciones, cédulas, informes, reportes, licencias, permisos y concesiones que en materia ambiental se tramiten ante la Secretaría, o autoridad competente de los ayuntamientos.
 
@@ -2579,9 +2579,9 @@ VI. Dar aviso anticipado a la Secretaría del inicio de operación de sus proces
 
 VII. Dar aviso inmediato a la Secretaría, en el caso de falla del equipo de control, para que ésta determine lo conducente.
 
-*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 139.
+
+*REFORMADA DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 Para obtener la licencia local de funcionamiento a que se refiere el artículo anterior, los responsables de las fuentes fijas de competencia estatal deberán presentar a la Secretaría, solicitud por escrito acompañada de la información y documentación que se establezca en el Reglamento.
 
@@ -2607,15 +2607,15 @@ IV. Las medidas y acciones que deberán llevarse a cabo en el caso de una contin
 
 V. El equipo y aquellas otras condiciones que la Secretaría determine, para prevenir y controlar la contaminación de la atmósfera.
 
-*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 140 Bis.
+
+*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 La Cédula de Operación Anual es un mecanismo de reporte relativo a las emisiones, transferencias y manejo de contaminantes que deriva de las obligaciones fijadas en la licencia local de funcionamiento. Se presenta por establecimiento industrial, para actualizar su operación y facilitar su seguimiento por parte de la autoridad ambiental; asimismo ofrece información actualizada que contribuye a la definición de políticas ambientales prioritarias y de áreas críticas.
 
-*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
-
 ###### ARTÍCULO 140 Bis 1.
+
+*ADICIONADO DEC. 542, P.O. 34, SUPL. 4, 07 JULIO DE 2012*
 
 La Cédula de Operación Anual deberá entregarse a la Secretaría de forma anual dentro de los 15 días hábiles previos a la fecha de vencimiento de la vigencia autorizada en la Licencia local de Funcionamiento para el primer año y, para años subsecuentes, dentro de los 15 días hábiles previos a la fecha de vencimiento de la vigencia autorizada en el refrendo de la licencia local de funcionamiento. Su contenido corresponderá a la información acumulada en el año anterior transcurrido.
 
@@ -2663,9 +2663,9 @@ En la construcción y operación de obras o instalaciones comerciales y de servi
 
 La autorización a que se refiere este artículo se expedirá tomando en cuenta la ubicación de las fuentes de contaminación y lo dispuesto en el ordenamiento ecológico y territorial del Estado.
 
-*ADICIONADO DECRETO 519, P.O. 39, 01 AGOSTO 2015*
-
 ###### Artículo 145 BIS.
+
+*ADICIONADO DECRETO 519, P.O. 39, 01 AGOSTO 2015*
 
 Las autoridades municipales no podrán conceder permisos para el funcionamiento de establecimientos destinados a la venta al público de fuegos artificiales; hasta en tanto no se emita el dictamen por parte de la Unidad Municipal de Protección Civil en el que se acredite que el establecimiento cumple con las condiciones de seguridad conforme a las disposiciones reglamentarias de la materia, sin perjuicio de las atribuciones que correspondan a la Secretaría de la Defensa Nacional.
 
@@ -2779,189 +2779,189 @@ Los equipos de tratamiento de las aguas residuales de origen urbano que diseñen
 
 Las autoridades estatales y municipales, en los casos de aguas de su competencia, se coordinarán con la Federación, a efecto de realizar un sistemático y permanente monitoreo de la calidad de las aguas, para detectar la presencia de contaminantes o excesos de desechos orgánicos y aplicar las medidas que procedan o, en su caso, promover su ejecución. Igualmente cuando las aguas residuales afecten o puedan afectar fuentes de abastecimiento de agua.
 
-*DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
-
 #### CAPÍTULO VIII · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DEL SUELO
+
+*DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
 
 Y MANEJO DE RESIDUOS SÓLIDOS
 
-*DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
-
 ###### ARTÍCULO 157.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 158.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 159.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 160.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 161.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 162.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 163.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 164.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 165.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 166.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 167.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 168.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 169.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 170.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 171.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 172.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 173.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 174.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 175.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 176.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 177.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 178.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 179.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 180.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 181.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 182.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 183.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 184.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
+
+DEROGADO
 
 ###### ARTÍCULO 185.
 
-DEROGADO
-
 *DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
 
+DEROGADO
+
 ###### ARTÍCULO 186.
+
+*DEROGADO MEDIANTE DECRETO 333, P.O. 16, SUPL. 05, 08 DE ABRIL DE 2006*
 
 DEROGADO
 
@@ -2981,9 +2981,9 @@ Los ayuntamientos establecerán en los programas municipales de desarrollo urban
 
 En el Estado no se permitirán sitios e instalaciones para el confinamiento de residuos peligrosos.
 
-*ADICIONADO DECRETO 56, P.O. 10, SUPL. 1, 13 FEBRERO 2016*
-
 ###### ARTÍCULO 189 BIS.
+
+*ADICIONADO DECRETO 56, P.O. 10, SUPL. 1, 13 FEBRERO 2016*
 
 Sin perjuicio a lo dispuesto por el artículo anterior, las autoridades ambientales municipales deberán colocar, en las zonas que especifiquen sus planes de desarrollo, contenedores adecuados para el depósito de todo tipo de baterías y residuos electrónicos, con la finalidad de que éstos sean transportados y manejados conforme a las Normas Oficiales Mexicanas en materia de residuos peligrosos.
 

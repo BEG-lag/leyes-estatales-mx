@@ -321,9 +321,9 @@ Los grupos y fracciones utilizarán los recursos financieros, humanos y material
 
 Los grupos se organizarán de conformidad con lo dispuesto en la Ley Orgánica del Congreso.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Los grupos y fracciones promoverán la interseccionalidad, la transversalidad, la visibilidad, la perspectiva e igualdad de género y la igualdad sustantiva en los órganos que constituyan en su interior, así como en la integración de las comisiones y comités.
 
@@ -831,9 +831,9 @@ VII.- Cuando el Pleno considere que existe algún hecho o evento que revista imp
 
 El formato de sesión solemne lo acordarán las y los diputados de la Junta de Gobierno.
 
-*REFORMADO SU DENOMINACIÓN, P.O. 01 DE MAYO DE 2020*
-
 ##### Sección Quinta · Sesiones Privadas y Sesiones Virtuales
+
+*REFORMADO SU DENOMINACIÓN, P.O. 01 DE MAYO DE 2020*
 
 ###### Artículo 88.
 
@@ -845,9 +845,9 @@ II.- El Pleno califique con ese carácter por razones de seguridad pública u or
 
 III.- Los que por mandato de ley debieran tratarse de esa manera.
 
-*ADICIONADO, P.O. 01 DE MAYO DE 2020*
-
 ###### Artículo 88 Bis.
+
+*ADICIONADO, P.O. 01 DE MAYO DE 2020*
 
 Se consideran sesiones virtuales o en línea, públicas o privadas, aquellas en las que se autoricen realizar bajo esa modalidad, a través de la plataforma digital del Congreso del Estado, y que debido a alguna situación emergente a que se refiere el artículo 221 Bis de la Ley Orgánica, impida que se realicen de manera habitual.
 
@@ -1141,9 +1141,9 @@ El orador podrá ser reconvenido en cualquier momento por el presidente de la Me
 
 Las y los diputados que deseen realizar alguna intervención, respecto al tema que se esté desarrollando lo harán alternadamente en contra y a favor, comenzando por el primero de la lista de intervenciones en contra.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 133.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2020*
 
 Las intervenciones de las y los diputados pueden ser en el siguiente sentido, enunciativo más no limitativo:
 
@@ -1177,9 +1177,9 @@ El tiempo para la presentación de los asuntos en el Pleno será de diez minutos
 
 ##### Sección Segunda · Iniciativas
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### Artículo 135.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
 El derecho de iniciativa es irrestricto, su turno se sujetará a los requisitos y trámites establecidos en este Reglamento.
 
@@ -1889,9 +1889,9 @@ IX.- Las demás que les encomienden los titulares de los órganos legislativos, 
 
 No se autorizarán compensaciones económicas extraordinarias al final de la legislatura a favor de los titulares de los órganos a que se refiere este artículo, distintas a aquellas a que tengan derecho de acuerdo a la legislación aplicable.
 
-*ADICIONADO, 09 DE MAYO DE 2022 – P.O. 28 DE JUNIO DE 2022*
-
 ###### Artículo 201. Bis.
+
+*ADICIONADO, 09 DE MAYO DE 2022 – P.O. 28 DE JUNIO DE 2022*
 
 A la Unidad de Género del Congreso del Estado, además de las atribuciones previstas en la Ley Orgánica del Congreso del Estado Independiente, Libre y Soberano de Coahuila de Zaragoza, le corresponde la auditoría participativa de género, la instrumentación, en su integridad, del Protocolo de Prevención, Atención, Investigación y Sanción de la Violencia, el Hostigamiento y el Acoso Sexual y Laboral, así como de Prácticas contrarias a la Igualdad y a la No Discriminación en el Congreso del Estado de Coahuila de Zaragoza, así también conocer, investigar y concretar el procedimiento sancionador en relación a las quejas o denuncias por presuntos eventos, prácticas o situaciones de acoso, violencia, hostigamiento o discriminación sexual o laboral.
 
@@ -2089,9 +2089,9 @@ Las comisiones, comités, grupos, órganos de gobierno y demás entidades legisl
 
 Las comisiones, comités y órganos de gobierno del Congreso tendrán sitios de Internet dentro de la página electrónica del Congreso, con el fin de difundir sus actividades. Cada órgano será responsable de los contenidos vertidos y de actualizarlos permanentemente.
 
-*ADICIONADO, P.O. 06 DE OCTUBRE DE 2020*
-
 ###### Artículo 214 bis.
+
+*ADICIONADO, P.O. 06 DE OCTUBRE DE 2020*
 
 El "Canal del Congreso del Estado de Coahuila”, tendrá por objeto, reseñar y difundir, a través de sus distintas plataformas de comunicación digital, la actividad legislativa y parlamentaria que corresponda al Congreso del Estado, así como contribuir a informar, analizar y discutir pública y ampliamente la situación de los problemas de la realidad estatal vinculados con la difusión de la cultura y valores de la democracia.
 

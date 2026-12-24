@@ -444,9 +444,9 @@ Es denuncia cuando sea presentada por las víctimas de la violencia escolar. Ser
 
 Si un trabajador de la educación tiene conocimiento de los hechos o actos dirigidos hacia uno o varios estudiantes, está obligado a informarlo ante las instancias escolares correspondientes.
 
-*REFORMADO, P.O. 25 DE JULIO DE 2023*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 25 DE JULIO DE 2023*
 
 Las denuncias podrán ser presentadas por escrito al Consejo o mediante el buzón anónimo de conformidad con lo establecido en la fracción III del artículo 8 de la presente Ley.
 
@@ -554,9 +554,9 @@ En los casos de violencia escolar donde parte de la solución de conflicto consi
 
 La imposición de medidas terapéuticas de carácter psicológico, pedagógico, sanitario o de otro tipo tendrán siempre que ser aplicadas con el consentimiento formal de quien las recibe, o en caso de ser menores de edad, de sus padres o tutores.
 
-*ADICIONADO, P.O. 25 DE JULIO DE 2023*
-
 ###### ARTÍCULO 40 BIS.
+
+*ADICIONADO, P.O. 25 DE JULIO DE 2023*
 
 Todas las acciones y sanciones emanadas por la presente Ley, serán corresponsables los padres, tutores o quienes ejerzan la patria potestad.
 

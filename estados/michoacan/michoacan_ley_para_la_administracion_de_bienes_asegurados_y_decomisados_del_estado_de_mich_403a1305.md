@@ -143,9 +143,9 @@ III. Señalar si los bienes se entregan para su administración, venta, donació
 
 IV. Poner los bienes a disposición del Servicio de Administración de Bienes, en la fecha y lugares que previamente se acuerden con éste.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 El Servicio de Administración de Bienes integrará una base de datos con el registro de los bienes, que podrá ser consultada por la autoridad judicial, la Fiscalía General del Estado, las dependencias y entidades de la Administración Pública Estatal, así como por las personas que acrediten un interés legítimo para ello.
 

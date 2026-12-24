@@ -28,9 +28,9 @@ El Gobierno del Estado, en forma prioritaria proporcionará servicios de asisten
 
 Para los efectos de esta Ley se entiende por asistencia social, el conjunto de acciones tendientes a modificar y mejorar las circunstancias de carácter social que impidan al individuo su desarrollo integral, así como la protección física, mental y social de personas en estado de necesidad, desprotección o desventaja física y mental, hasta lograr su incorporación a una vida plena y productiva.
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO- DE 2024*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO- DE 2024*
 
 En los términos del artículo anterior de esta Ley, son sujetos a la recepción de los servicios de asistencia social referentemente los siguientes:
 
@@ -118,9 +118,9 @@ VIII.- Realizar investigaciones sobre las causas y efectos de los problemas prio
 
 IX.- Las demás que le otorgan las leyes aplicables.
 
-*ADICIONADO P.O. No. 15, DE FECHA VIERNES 20 DE FEBRERO DE 2015*
-
 ###### ARTÍCULO 11 Bis.
+
+*ADICIONADO P.O. No. 15, DE FECHA VIERNES 20 DE FEBRERO DE 2015*
 
 Los sujetos de atención de la Asistencia Social tendrán derecho a recibir:
 
@@ -132,9 +132,9 @@ III. Los servicios sin discriminación por su credo, origen étnico, género, id
 
 IV. La confidencialidad respecto a sus condiciones personales y de los servicios que reciban.
 
-*ADICIONADO P.O. No. 15, DE FECHA VIERNES 20 DE FEBRERO DE 2015*
-
 ###### ARTÍCULO 11 Ter.
+
+*ADICIONADO P.O. No. 15, DE FECHA VIERNES 20 DE FEBRERO DE 2015*
 
 Los sujetos y las familias, en la medida de sus posibilidades, participarán en los distintos procesos de la asistencia social, como la capacitación, rehabilitación e integración. Los familiares de los sujetos de la asistencia social, serán corresponsables de esa participación y aprovechamiento.
 
@@ -188,9 +188,9 @@ El Gobierno del Estado contará con un Organismo Público Descentralizado, con p
 
 Cuando en esta Ley se haga mención al Organismo, se entenderá hecha al Sistema para el Desarrollo Integral de la Familia del Estado de Guerrero.
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO- DE 2024*
-
 ###### ARTÍCULO 17o.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO- DE 2024*
 
 El organismo, para el logro de sus objetivos, realizará las siguientes funciones:
 
@@ -274,9 +274,9 @@ III.- Dirección General.
 
 La vigilancia de la operación del Organismo estará a cargo de un comisario.
 
-*REFORMADO, P.O. No. 45, DE FECHA LUNES 25 DE MAYO DE 1987*
-
 ###### ARTICULO 22o.
+
+*REFORMADO, P.O. No. 45, DE FECHA LUNES 25 DE MAYO DE 1987*
 
 El Patronato estará integrado por doce miembros designados y removidos libremente por el C. Gobernador del Estado. El Director General del Organismo representará a la Junta de Gobierno ante el Patronato, cuyos miembros no percibirán retribución, emolumento o compensación alguna y se seleccionarán de entre los sectores públicos, social y privado.
 
@@ -402,9 +402,9 @@ El Gobierno del Estado y el Organismo, conforme a sus respectivos ámbitos de co
 
 El Organismo emitirá opinión sobre el otorgamiento de subsidios a instituciones públicas o privadas que actúen en el campo de la asistencia social.
 
-*REFORMADO, P.O. No. 44, DE FECHA VIERNES 30 DE MAYO DE 2008*
-
 ###### ARTÍCULO 36º.
+
+*REFORMADO, P.O. No. 44, DE FECHA VIERNES 30 DE MAYO DE 2008*
 
 Las relaciones de trabajo entre este Organismo y sus trabajadores se regirán por lo dispuesto en el Apartado “A” del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 

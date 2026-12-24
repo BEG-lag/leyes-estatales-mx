@@ -17,9 +17,9 @@ congress_last_reform: '2020-12-30'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
 
 La presente Ley es de orden público e interés general y tiene por objeto agilizar, acceder y simplificar los actos, convenios, comunicaciones, procedimientos administrativos, procedimientos seguidos en forma de juicio o procedimientos jurisdiccionales, trámites y la prestación de servicios públicos que corresponden al Poder Ejecutivo, al Poder Legislativo, al Poder Judicial, a los Organismos Autónomos, a los Ayuntamientos y a las dependencias y entidades de la administración pública estatal o municipal, promoviendo y fomentando:
 
@@ -79,9 +79,9 @@ XIV.- Sistema de información: Todo sistema utilizado para generar, enviar, reci
 
 XV.- Titular: La persona en cuyo favor se expide un certificado de firma electrónica.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Esta Ley se aplicará en los procedimientos seguidos en forma de juicio ante los tribunales u órganos jurisdiccionales.
 
@@ -101,9 +101,9 @@ La confidencialidad es la característica que existe cuando la información perm
 
 Se considera que el contenido de un mensaje de datos es íntegro cuando ha permanecido completo e inalterado, con independencia de los cambios que hubiere podido sufrir el medio que lo contiene, como resultado del proceso de comunicación, archivo o presentación.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Quedan exceptuados de la aplicación de esta Ley, los actos de autoridad para los cuales la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política para el Estado de Guanajuato exijan o requieran la firma autógrafa por escrito y, cualquier otra formalidad que no sea susceptible de cumplirse por los medios señalados en el artículo anterior o requieran la concurrencia personal de los servidores públicos o los particulares.
 
@@ -227,9 +227,9 @@ IV.- Colaborar en el desarrollo de sistemas informáticos internos y externos pa
 
 V.- Las demás que les otorgue esta Ley y su reglamento.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 El Poder Legislativo, el Poder Judicial, los Organismos Autónomos y los Ayuntamientos, podrán celebrar convenios de colaboración con la Secretaría de Finanzas, Inversión y Administración para el ejercicio de las atribuciones a que se refiere esta Ley.
 
@@ -409,9 +409,9 @@ IV.- Actualizar los datos contenidos en el certificado de firma electrónica.
 
 #### CAPÍTULO OCTAVO · DISPOSICIONES COMPLEMENTARIAS
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 Por virtud de la aplicación de la presente Ley, en contra de los actos o resoluciones de la administración pública estatal o municipal, procederá el juicio de nulidad en la forma y términos señalados en el Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 

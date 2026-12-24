@@ -34,9 +34,9 @@ INTERPRETACIÓN Y APLICACIÓN.- La presente Ley deberá aplicarse e interpretars
 
 Cuando la Ley no señale un procedimiento especial o una forma determinada para la realización de un acto, serán admisibles y válidas todas aquellas formas que resulten adecuadas para lograr los fines del mismo, siempre que no se contrapongan a sus disposiciones.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 GLOSARIO.- Para los efectos, aplicación e interpretación de esta ley se entiende por:
 
@@ -348,15 +348,15 @@ FINALIDAD DE LA AVERIGUACIÓN PREVIA. La averiguación previa tiene por finalida
 
 #### CAPÍTULO II · TITULARIDAD DE LA INVESTIGACIÓN E INTERVENCIÓN DE ORGANOS AUXILIARES
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 TITULARIDAD DE LA INVESTIGACIÓN. Corresponde al Ministerio Público la titularidad de la investigación, para lo cual se auxiliará del personal bajo su mando, de la Policía Investigadora del Estado y de los peritos que el designe, formen o no parte de la propia institución; así como de las policías preventivas municipales y los síndicos de los ayuntamientos en los términos que disponga esta Ley y los demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 INTERVENCIÓN DE LA POLICÍA INVESTIGADORA DEL ESTADO. La Policía Investigadora del Estado auxiliará al Ministerio Público mediante el ejercicio de las siguientes atribuciones:
 
@@ -396,9 +396,9 @@ Los peritos oficiales, además, recolectaran la evidencia procediendo a su debid
 
 Rendirán sus dictámenes e informes dentro de los términos que les sean fijados por el Ministerio Público.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2009*
 
 AUXILIO DE LAS POLICÍAS PREVENTIVAS MUNICIPALES. Las Policías Preventivas Municipales proporcionaran los auxilios y apoyos que les requiera el Ministerio Público con estricta sujeción a las órdenes que de él reciban.
 
@@ -716,9 +716,9 @@ En cualquier caso, el funcionario que tenga carácter de Ministerio Público pod
 
 INTERVENCIÓN DE VARIOS AGENTES DEL MINISTERIO PÚBLICO. Cuando en una misma averiguación previa o proceso intervengan varios Agentes del Ministerio Público podrán actuar conjunta o indistintamente, pero se sujetarán en todo caso a las instrucciones que reciban de sus superiores jerárquicos o del que hubiere sido designado responsable de su integración o seguimiento.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 AUXILIOS Y EXHORTOS MINISTERIALES DENTRO DEL ESTADO. Cuando el agente del Ministerio Público que conozca de la indagatoria deba realizar actos fuera de su lugar de residencia, pero dentro del mismo estado, podrá hacerlo en forma directa y sin mayores trámites o bien, solicitar el auxilio de sus homólogos mediante exhorto que hará llegar por conducto de los delegados o de la instancia que determine el titular de la Procuraduría.
 
@@ -728,9 +728,9 @@ AUXILIOS Y EXHORTOS MINISTERIALES FUERA DEL ESTADO. Cuando sea necesario realiza
 
 Se procederá de igual forma para los auxilios o colaboraciones requeridos al Ministerio Público del Estado por parte de otras Procuradurías.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 INCOMPETENCIA DE LAS AUTORIDADES DEL ESTADO. Cuando el agente del Ministerio Público estime que los hechos puestos en su conocimiento no son competencia de las autoridades del fuero común o del Estado, emitirá acuerdo debidamente razonado y lo hará llegar, junto con las constancias de las diligencias que hubiere practicado, a la dirección general de averiguaciones previas o al funcionario que designe titular de la Procuraduría, el cual de estimar procedente la incompetencia planteada, remitirá todo lo actuado a la Procuraduría que se considere facultada para conocer de los hechos. En caso contrario, remitirá las mismas al funcionario a quien le corresponda conocer.
 
@@ -738,9 +738,9 @@ Cuando la incompetencia fuere sólo respecto de ciertos hechos se hará el desgl
 
 Cuando otra Procuraduría sostenga competencia con la del Estado o rechace la que se le hubiere planteado, se procederá en los términos que la Constitución Política de los Estados Unidos Mexicanos y demás ordenamientos establezcan. En cualquier caso el Ministerio Público del Estado podrá reconsiderar y aceptar o negar su competencia.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 COMPETENCIA POR HECHOS EN CONOCIMIENTO DE OTRAS PROCURADURÍAS. Cuando otras procuradurías remitan las constancias de los hechos de que hubieren tomado conocimiento por considerar que los mismos son competencia de las autoridades del estado, el Director General de Averiguaciones Previas o el funcionario que designe el titular de la Procuraduría hará la calificación respectiva y si estima procedente la competencia remitirá las constancias al agente del Ministerio Público a quien corresponda conocer.
 
@@ -802,9 +802,9 @@ V. HACER PROMESAS QUE IMPLIQUEN PARCIALIDAD. Hacer promesas que impliquen parcia
 
 VI. HABER INTERVENIDO PREVIAMENTE EN LA INDAGATORIA O PROCESO CON DIVERSA CALIDAD. Haber intervenido previamente en la averiguación previa o proceso con el carácter de perito, testigo, defensor, abogado, Juez o Magistrado; o haber gestionado o recomendado el asunto a favor o en contra del inculpado, la víctima o el ofendido.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 CALIFICACIÓN DE LA EXCUSA. Las excusas del personal adscrito a las delegaciones serán calificadas por el delegado correspondiente, las del personal adscrito a las diversas direcciones serán calificadas por los titular es de las mismas, las de los directores y delegados serán calificadas por el subprocurador que corresponda según su adscripción o etapa procedimental en que se plantee, las que promuevan los subprocuradores serán calificadas por titular de la Procuraduría.
 
@@ -926,9 +926,9 @@ Cuando la denuncia o querella fuere formulada por funcionario público en el eje
 
 Si la ratificación de la denuncia o de la querella o su modificación o aclaración se hicieren en tiempo, sus efectos se harán retroactivos al momento de la presentación de aquélla. Lo anterior también se aplicará para el caso de que la querella hubiere sido presentada por persona distinta al ofendido en los casos en que esta Ley lo permite.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 CONOCIMIENTO DEL DELITO POR PARTE INFORMATIVO Y OTROS MEDIOS. Cuando agentes de la Policía Investigadora del Estado o de las demás corporaciones policiales tengan conocimiento de hechos posiblemente constitutivos de delito, antes que el Ministerio Público, lo comunicarán con la mayor prontitud a éste mediante parte informativo o por cualquier medio de comunicación a su alcance.
 
@@ -986,9 +986,9 @@ En los supuestos a que se refieren las fracciones II y III del mismo artículo e
 
 En cualquier caso las actuaciones realizadas se considerarán como Averiguación Previa para los efectos de la acción penal y para el ejercicio de las atribuciones encomendadas al Ministerio Público y se sujetarán a los requisitos y formalidades que establece la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ABRIL DE 2014*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ABRIL DE 2014*
 
 ACTAS DE CONCILIACIÓN PRELIMINAR. El Ministerio Público formará actas de conciliación preliminar cuando se le denuncien hechos que aún pudiendo ser eventualmente constitutivos de los delitos de amenazas, lesiones levísimas no calificadas o robo simple de menor cuantía, el ofendido o víctima acepten expresamente someterse a conciliación ante el propio Ministerio Público.
 
@@ -1252,9 +1252,9 @@ Si la persona citada omitiere comparecer se hará del conocimiento de la persona
 
 CITACIÓN POR TELEFONO Y OTROS MEDIOS. Cuando lo estime necesario el Ministerio Público podrá hacer las citaciones por teléfono o por cualquier otro medio que permita la transmisión efectiva de la cita. En estos casos se levantará constancia en la que se hará constar el medio utilizado y la fecha y hora en que se hubiere realizado, sin que sea necesario emitir cedula alguna.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2013*
 
 ÓRDENES DE PRESENTACIÓN. Cuando se trate de delito flagrante, detención por caso urgente, o cuando la urgencia del caso así lo requiera; el Ministerio Público podrá ordenar la presentación de las personas que deban intervenir en las diligencias sin necesidad de girarles citatorio previo. Podrá también ordenar la presentación de las personas que habiendo sido previamente citadas en los términos de lo dispuesto por los artículos 93, 94, 95 y 96 de esta ley, hubieren omitido comparecer sin causa justificada, en la fecha y hora señalada para el efecto.
 
@@ -1698,9 +1698,9 @@ USO DE LA FUERZA. Cuando la autoridad que practique el cateo encuentre cerrado e
 
 #### CAPÍTULO V · DE LAS DILIGENCIAS DE POLICÍA.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 150.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 CONOCIMIENTO DEL DELITO POR LA POLICÍA. Cuando sea la Policía Investigadora del Estado o cualquiera de las corporaciones auxiliares del Ministerio Público quienes primero conozcan del delito, procederán de inmediato a dictar las medidas necesarias para salvaguardar la seguridad de las personas y los bienes que pudieran estar en riesgo, evitar que el delito se consume si ello fuere posible y lograr el aseguramiento de quienes aparezcan como probables responsables de los hechos, en los supuestos que la ley lo autorice.
 
@@ -1708,15 +1708,15 @@ De igual forma indagarán qué personas fueron posibles testigos de los hechos, 
 
 En cualquier caso, dictarán las medidas necesarias para preservar el lugar de los hechos hasta en tanto el Ministerio Público se haga presente y disponga lo conducente. Pero si éste no acudiere al sitio, la Policía que hubiere tomado conocimiento del caso tomará nota de todas las particularidades del mismo que fueren relevantes, sin perjuicio de la intervención que corresponda a los servicios periciales.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 151.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 INVESTIGACIÓN POLICIAL. El Ministerio Público podrá ordenar a la Policía Investigadora del Estado que realice las investigaciones tendientes a esclarecer los hechos de que tenga conocimiento sin necesidad de detallar las actividades encomendadas; por lo que la policía podrá desplegar todas aquellas que la ley le permita y que resulten conducentes.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 ELABORACIÓN DE PARTES INFORMATIVOS. La Policía Investigadora del Estado y las demás corporaciones auxiliares rendirán al Ministerio Público parte informativo en el que describirán los resultados de sus intervenciones.
 
@@ -1772,9 +1772,9 @@ Si el cadáver no fuere reconocido ni se encuentre en condiciones de ser identif
 
 En cualquier caso, las vestimentas podrán ser empleadas para el mismo fin.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 DISPENSA DE NECROPSIA. La necropsia se practicará siempre que exista la presunción de que el fallecimiento implique la posible comisión de un delito. No obstante lo anterior, la misma se podrá omitir siempre que el Ministerio Público que conozca de la indagatoria y el perito médico estimen que la misma es innecesaria. En tal caso será necesario, además, que así lo autorice el titular de la Procuraduría y que el perito dictamine de manera razonada que la muerte fue resultado claro y necesario de las lesiones que presente el occiso.
 
@@ -2008,15 +2008,15 @@ II. RIESGO FUNDADO DE SUSTRACCIÓN. Que exista riesgo fundado que el indiciado s
 
 III. IMPOSIBILIDAD DE ACUDIR AL JUEZ. Que, demostrado el cuerpo del delito, haya indicio grave de que el indiciado intervino y se espere hacer probable su responsabilidad penal dentro de las cuarenta y ocho horas siguientes; o que demostrada aquella, además del cuerpo del delito, por razón de la hora o lugar no se pueda acudir ante el Juez a solicitar la orden de aprehensión.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 EJECUCIÓN DE LA ORDEN DE DETENCIÓN POR CASO URGENTE Y TIEMPO DE LA DETENCIÓN. La orden de detención por caso urgente la ejecutará la Policía Investigadora del Estado. La detención del indiciado podrá durar hasta cuarenta y ocho horas, desde que se efectúe. Dentro de ese plazo el Ministerio Público ordenará su libertad o lo pondrá a disposición del juzgador.
 
-*DEROGADO, P.O. 24 DE DICIEMBRE DE 2013*
-
 #### CAPÍTULO III · DEL ARRAIGO.
+
+*DEROGADO, P.O. 24 DE DICIEMBRE DE 2013*
 
 ###### ARTÍCULO 184.
 
@@ -2026,25 +2026,25 @@ EJECUCIÓN DE LA ORDEN DE DETENCIÓN POR CASO URGENTE Y TIEMPO DE LA DETENCIÓN.
 
 (DEROGADO, P.O. 24 DE DICIEMBRE DE 2013)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2013*
-
 #### CAPÍTULO IV · DISPOSICIONES COMUNES PARA DETENIDOS Y RETENIDOS.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2013*
 
 ###### ARTÍCULO 186.
 
-ATENCIÓN MÉDICA. Cuando la persona retenida o detenida esté enferma o lesionada y necesite atención hospitalaria, el Ministerio Público podrá autorizar el traslado de aquélla a un hospital público o privado. Para ello, recabará los informes médicos conducentes y tomará las medidas necesarias para evitar la fuga del inculpado.
-
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2013*
+
+ATENCIÓN MÉDICA. Cuando la persona retenida o detenida esté enferma o lesionada y necesite atención hospitalaria, el Ministerio Público podrá autorizar el traslado de aquélla a un hospital público o privado. Para ello, recabará los informes médicos conducentes y tomará las medidas necesarias para evitar la fuga del inculpado.
 
 ###### ARTÍCULO 187.
 
-CUSTODIA EN HOSPITALES. Cuando el detenido fuere puesto a disposición del Ministerio Público en hospital o institución de salud, éstas serán consideradas como su lugar de reclusión por el tiempo que dure su estancia. Para el efecto el Ministerio Público ordenará las medidas necesarias para su debida custodia.
-
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2013*
 
+CUSTODIA EN HOSPITALES. Cuando el detenido fuere puesto a disposición del Ministerio Público en hospital o institución de salud, éstas serán consideradas como su lugar de reclusión por el tiempo que dure su estancia. Para el efecto el Ministerio Público ordenará las medidas necesarias para su debida custodia.
+
 ###### ARTÍCULO 188.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2013*
 
 INTERVENCIÓN DEL DETENIDO O RETENIDO EN INDAGATORIAS DISTINTAS A LA QUE MOTIVA SU CONDICION. El inculpado que se encuentre detenido, o retenido podrá actuar e intervenir en indagatorias distintas a aquella que motive dicha situación jurídica; pero será necesario que en las diligencias en que intervenga se haga constar dicha circunstancia.
 
@@ -2052,9 +2052,9 @@ INTERVENCIÓN DEL DETENIDO O RETENIDO EN INDAGATORIAS DISTINTAS A LA QUE MOTIVA 
 
 #### CAPÍTULO UNICO · DISPOSICIONES GENERALES:
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 INTERVENCIÓN DE COMUNICACIONES. El titular de la Procuraduría podrá solicitar al Juez de Distrito en turno, la autorización de intervención de comunicaciones privadas de las personas que aparezcan como inculpadas y de aquellas otras que puedan aportar datos para la comprobación del cuerpo del delito y la probable responsabilidad de los inculpados.
 
@@ -2346,9 +2346,9 @@ III. Cuando tenga obligación de guardar secreto profesional.
 
 El motivo de abstención se deberá de comprobar en forma eficaz con medios de prueba conducentes. Sin embargo, no podrán abstenerse de declarar cuando el delito no se pueda comprobar de otra manera; salvo que se trate de quienes deban guardar el secreto profesional.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 223.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 TESTIMONIO POR ESCRITO DE ALGUNOS SERVIDORES PÚBLICOS. Se solicitará que rindan testimonio por escrito, previo interrogatorio que se les envíe, o se acudirá al lugar de trabajo a tomarles testimonio: al gobernador, diputados, magistrados, al titular de la Procuraduría y subprocuradores; secretarios y subsecretarios del ejecutivo estatal; jueces, directores generales de la administración central estatal, presidentes municipales, regidores o síndicos; así como a los directores o representantes de entidades paraestatales o paramunicipales; descentralizadas o desconcentradas.
 
@@ -2548,9 +2548,9 @@ CADENA DE CUSTODIA DE DOCUMENTOS. Cuando el documento constituya el objeto o ins
 
 INTERVENCIÓN DE PERITOS. Siempre que sea necesario dilucidar alguna cuestión para la que se requieran conocimientos especiales en determinada ciencia, técnica o arte; se procederá con intervención de peritos, quienes mediante dictamen suministrarán argumentos o razones para la formación de convencimiento respecto del objeto de su peritaje.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 253.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 DESIGNACIÓN DE PERITOS. Cuando se requiera la intervención de peritos durante la averiguación previa, el Ministerio Público designará para la práctica de los peritajes, a los peritos oficiales que laboren en la Procuraduría. Sólo a falta de ellos podrá designar perito de acuerdo a la prelación que establece el Código de Procedimientos Penales, los cuales acreditarán su capacidad conforme a lo dispuesto por el mismo ordenamiento jurídico.
 
@@ -2664,9 +2664,9 @@ ALCANCE PROBATORIO. El carácter probatorio de los objetos, instrumentos, produc
 
 #### CAPÍTULO I · DEL ARCHIVO PROVISIONAL POR RESERVA.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 269.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 ARCHIVO PROVISIONAL POR RESERVA. El Ministerio Público procederá al archivo provisional de la indagatoria cuando, desahogadas las diligencias oficiosas de especial diligenciación que sean conducentes y agotadas las investigaciones que se deriven de lo actuado en el expediente, exista insuficiencia de prueba para determinar el ejercicio o no ejercicio de la acción penal. Para el efecto, quien conozca de su integración formulara vista de archivo provisional y la turnará al coordinador o al funcionario que designe el titular de la Procuraduría, quien dictará el acuerdo correspondiente.
 
@@ -2678,9 +2678,9 @@ El archivo provisional por reserva se levantará, sin necesidad de acuerdo previ
 
 Al decretarse el archivo provisional por reserva se procurará que la información que se desprenda de la indagatoria se incorpore a las bases de datos que para el efecto se lleven.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2012*
-
 ###### ARTÍCULO 271.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2012*
 
 REVISIÓN DEL ARCHIVO PROVISIONAL POR RESERVA. La Dirección General de Averiguaciones Previas o la instancia que determine el titular de la Procuraduría revisará periódicamente las indagatorias en que se haya decretado el archivo provisional por reserva, para valorar el estado que guarden las mismas.
 
@@ -2998,13 +2998,13 @@ El desistimiento de la acción penal deberá ser autorizado por el titular de la
 
 ## LIBRO SEGUNDO · DE LA ORGANIZACIÓN DEL MINISTERIO PÚBLICO.
 
-*REFORMADA SU DENOMINACIÓN CON SUS CAPÍTULOS Y SUS ARTÍCULADOS, P.O. 8 DE ABRIL DE 2012*
-
 ### TÍTULO PRIMERO · DE LA CONSTITUCIÓN Y GOBIERNO DE LA PROCURADURÍA
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE ABRIL DE 2012*
+*REFORMADA SU DENOMINACIÓN CON SUS CAPÍTULOS Y SUS ARTÍCULADOS, P.O. 8 DE ABRIL DE 2012*
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE ABRIL DE 2012*
 
 ###### ARTÍCULO 304.
 
@@ -3268,9 +3268,9 @@ FACULTADES NORMATIVAS.- El órgano colegiado para establecer la normatividad, pl
 
 COMPETENCIA.- El Consejo Interior tendrá únicamente facultades y atribuciones deliberatorias y decisorias, en los asuntos de su competencia.
 
-*FE DE ERRATAS, P.O. 11 DE MAYO DE 2012*
-
 ###### ARTÍCULO 341.
+
+*FE DE ERRATAS, P.O. 11 DE MAYO DE 2012*
 
 ATRIBUCIONES.- Corresponde al Consejo Interior el estudio, deliberación y aprobación, en su caso, de:
 
@@ -4512,9 +4512,9 @@ V. Comunicar al delegado regional para que lo haga del conocimiento del titular 
 
 VI. Las demás que le sean atribuidas por las leyes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 441.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 AGENTES DEL MINISTERIO PUBLICO EN ASUNTOS EN MATERIA FAMILIAR, CIVIL Y ADMINISTRATIVA.-Tienen el carácter de agentes del Ministerio Público en materia familiar, civil y administrativa, aquellos a quienes corresponde garantizar en los procesos judiciales y administrativos, el respeto a los derechos de la familia, de los menores de edad, de los ausentes y de las personas con discapacidad e intervenir en aquellos procesos en que esté involucrado el orden público y las buenas costumbres en los términos de las leyes que rigen la materia.
 

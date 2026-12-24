@@ -19,9 +19,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · Generalidades
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2021*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2021*
 
 Las disposiciones de esta ley son de orden público e interés social y tienen por objeto planear, regular, fomentar, ordenar, investigar y administrar el aprovechamiento integral y sustentable de los recursos pesqueros y acuícolas en el ámbito de competencia del Estado, con el fin de propiciar su desarrollo integral y sustentable, estableciendo las bases para el ejercicio de sus atribuciones que en términos de la Ley General de Pesca y Acuacultura Sustentables y su Reglamento, le competen al Estado y sus municipios, bajo el principio de concurrencia previsto en la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -291,9 +291,9 @@ LVII. Zona de Refugio: Las áreas delimitadas en las aguas de jurisdicción fede
 
 #### Capítulo II · Competencias
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Para la aplicación de la presente ley, el Estado y los municipios ejercerán sus atribuciones en materia de pesca y acuacultura sustentables de manera concurrente y de conformidad con la distribución de competencias establecidas en esta ley, en la Ley General y en otros ordenamientos legales aplicables.
 
@@ -367,9 +367,9 @@ XIX. Promover un plan integral de rehabilitación de los sistemas lagunarios, es
 
 XX. Las demás que le confiera la presente ley y su reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2021*
 
 El Consejo Estatal de Pesca y Acuacultura es un organismo de planeación, consulta, promoción, gestión y análisis, para la formulación y evaluación de las acciones que se emprendan en materia de pesca y acuacultura en el Estado y tendrá los siguientes objetivos:
 
@@ -523,15 +523,15 @@ La participación de las dependencias y entidades del Gobierno Federal será de 
 
 La participación en el Consejo será a título honorífico por lo que sus integrantes no recibirán retribución o compensación alguna.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 El Consejo funcionará en los términos que disponga el reglamento de la presente Ley.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 La Secretaría de Desarrollo Sustentable del Ejecutivo Estatal tendrá, las siguientes atribuciones:
 
@@ -545,9 +545,9 @@ IV. Participar en la formulación de la Carta Estatal, y
 
 V. Participar en las acciones de prevención y combate a la pesca ilegal, en los términos de la ley.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Corresponden a los municipios en el ámbito de su competencia y de conformidad con lo dispuesto en esta ley y las leyes en la materia, las siguientes atribuciones:
 
@@ -579,9 +579,9 @@ X. Certificar en términos del artículo 22 Ter, a través de la dependencia mun
 
 XI. Las demás disposiciones que se prevean en el reglamento.
 
-*ADICIONADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 10 bis.
+
+*ADICIONADO, P.O. 22 DE JUNIO DE 2013*
 
 Los convenios y acuerdos que el Estado celebre para la concurrencia y coordinación con los municipios o de las dependencias o entidades del Gobierno federal, deberán sujetarse a las siguientes disposiciones:
 
@@ -597,17 +597,17 @@ V. Señalarán la vigencia del instrumento, sus formas de modificación y termin
 
 Los convenios y acuerdos de coordinación, así como sus modificaciones, deberán publicarse en el Periódico Oficial del Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE JUNIO DE 2013*
-
 ### Título Segundo · Instrumentos de Planeación en la Política Estatal en Materia de Pesca y Acuacultura
 
 *REFORMADA SU DENOMINACIÓN, P.O. 22 DE JUNIO DE 2013*
 
 #### Capítulo I · Principios Generales
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 11.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Para la formulación y conducción de la Política Estatal de Pesca y Acuacultura Sustentables, en la aplicación de los programas e instrumentos que se deriven de esta ley, deberá observarse lo siguiente:
 
@@ -641,9 +641,9 @@ IX. La transparencia en los procedimientos administrativos relativos al otorgami
 
 X. La participación, consenso y compromiso de los productores y sus comunidades en la corresponsabilidad de aprovechar en forma integral y sustentable los recursos pesqueros y acuícolas.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 En el Plan Estatal de Desarrollo, se deberá incorporar la política estatal de pesca, privilegiando de manera especial a la acuacultura, que se establezca conforme a esta ley y las demás disposiciones en la materia.
 
@@ -653,15 +653,15 @@ En el Plan Estatal de Desarrollo, se deberá incorporar la política estatal de 
 
 El Programa Estatal de Pesca y Acuacultura es el instrumento rector de planeación de las acciones a implementar para impulsar el desarrollo integral de los sectores pesquero y acuícola en el Estado; deberá emitirse en concordancia con la Política Nacional de Pesca y Acuacultura y los programas que de ella deriven, y vincularse con el Plan Estatal de Desarrollo.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La elaboración del Programa Estatal de Pesca y Acuacultura estará a cargo de la Secretaría, quien deberá consultar para tales efectos al Consejo y a los sectores pesquero y acuícola de la Entidad, en los términos que señale el reglamento de esta ley.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 El Programa Estatal de Pesca y Acuacultura deberá contemplar entre otros aspectos:
 
@@ -699,9 +699,9 @@ XII. Se establecerán los esquemas para la capacitación y actualización de la 
 
 #### Capítulo III · Ordenamiento Pesquero
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 La Secretaría coadyuvará, en el ámbito de su competencia y de conformidad con la Ley General, en la formulación e implementación de los programas de ordenamiento pesquero y acuícola.
 
@@ -729,9 +729,9 @@ IV. En su caso, las especies acuáticas sujetas a la protección especial, amena
 
 V. Los planes de manejo pesquero y acuícola que resulten aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Los programas de ordenamiento pesquero y acuícola se orientarán al cumplimiento de los siguientes objetivos:
 
@@ -801,9 +801,9 @@ VI. Las personas físicas y morales que se dediquen a realizar actividades de co
 
 La organización y funcionamiento del Registro Estatal se determinarán en el reglamento de esta ley.
 
-*ADICIONADO, P.O. 3 DE MARZO DE 2016*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, P.O. 3 DE MARZO DE 2016*
 
 Los municipios contribuirán a la integración, actualización y funcionamiento del Registro Estatal, para lo cual formularán un Padrón que contenga como mínimo la siguiente información:
 
@@ -893,15 +893,15 @@ g) Las normas aplicables a aspectos de conservación, protección y/o aprovecham
 
 h) La demás información que se determine en el reglamento de la presente Ley.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 La elaboración de la Carta Estatal estará a cargo de la Secretaría, la cual se apoyará en el IMIPAS, en la Secretaría de Desarrollo Sustentable y demás dependencias y entidades de la administración pública estatal que deban intervenir de conformidad con sus atribuciones, debiendo dar participación a los sectores académico y productivo.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La Carta Estatal deberá publicarse en el Periódico Oficial de Gobierno del Estado y podrán incluirse actualizaciones de las fichas individuales, sin que el total de la Carta pierda su validez.
 
@@ -989,19 +989,19 @@ Para el otorgamiento de este apoyo, se tomará en cuenta la disponibilidad presu
 
 ### Título Tercero · Fomento a la Pesca y Acuacultura
 
-*REFORMADA SU DENOMINACIÓN [ANTES CAPÍTULO II], P.O. 22 DE JUNIO DE 2013*
-
 #### Capítulo I · De los Pescadores y Acuacultores
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA SU DENOMINACIÓN [ANTES CAPÍTULO II], P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 32.
 
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
+
 La Secretaría en el ámbito de su competencia, cuando los pescadores o acuacultores lo requieran, los asesorará y proporcionará la información necesaria para el cumplimiento de sus objetivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Los pescadores y acuacultores podrán organizarse libremente conforme a esta ley y demás disposiciones que resulten aplicables, con alguna de las siguientes finalidades:
 
@@ -1015,15 +1015,15 @@ IV. Solicitar a las autoridades competentes, capacitación y asesoría técnica 
 
 V. Implementar proyectos para el procesamiento de los productos derivados de la pesca y la acuacultura.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 En el Desarrollo de las actividades de planeación en materia de pesca y acuacultura, se deberá garantizar la participación directa de los pescadores y acuacultores y sus organizaciones en los términos de esta ley.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Las organizaciones de pescadores y acuacultores deberán inscribirse en el Registro Estatal
 
@@ -1031,9 +1031,9 @@ Las organizaciones de pescadores y acuacultores deberán inscribirse en el Regis
 
 #### Capítulo II · Unidades de Manejo Acuícola
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los acuacultores podrán organizarse en unidades de manejo acuícola para propiciar el desarrollo integral, ordenado y sustentable de la acuacultura.
 
@@ -1067,9 +1067,9 @@ f) La prevención y control de contingencias, y
 
 g) El sistema de aseguramiento para que la descarga de aguas de la unidad no genere contaminación sobre el punto de abastecimiento de la propia unidad o de otras granjas o unidades de manejo acuícola.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría tendrá un plazo de veinte días naturales contados a partir de la presentación de la solicitud de autorización para integrar el expediente. Una vez integrado éste, resolverá la solicitud dentro de los siguientes cinco días hábiles, la cual notificará al solicitante o su representante legal, en el domicilio señalado para ese efecto, en un plazo no mayor a tres días hábiles contados a partir de aquel en el que se hubiere emitido la resolución.
 
@@ -1083,19 +1083,19 @@ Cada unidad de manejo acuícola elaborará su propio reglamento interno, en dond
 
 Los permisionarios que se constituyan en una unidad de manejo acuícola son responsables en su conjunto de que ésta cumpla en todo momento con lo establecido en la presente ley y en el plan de manejo acuícola respectivo, sin menoscabo de las obligaciones que le correspondan por la operación de su granja o establecimiento en lo particular.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2026*
-
 #### Capítulo II BIS · Del Comité de Sanidad Acuícola del Estado de Nayarit
 
 *ADICIONADO, P.O. 31 DE MARZO DE 2026*
 
 ###### Artículo 41 Bis.
 
-El Comité de Sanidad Acuícola del Estado de Nayarit será una asociación civil integrada por personas productoras acuícolas y pesqueras de la entidad, cuyo objeto es coordinarse con la Secretaría en el ámbito de su competencia, para la planeación, ejecución y evaluación de acciones orientadas a la prevención, diagnóstico, control y erradicación de enfermedades que afecten a los recursos pesqueros y acuícolas, así como en la promoción de la inocuidad en la producción.
-
 *ADICIONADO, P.O. 31 DE MARZO DE 2026*
 
+El Comité de Sanidad Acuícola del Estado de Nayarit será una asociación civil integrada por personas productoras acuícolas y pesqueras de la entidad, cuyo objeto es coordinarse con la Secretaría en el ámbito de su competencia, para la planeación, ejecución y evaluación de acciones orientadas a la prevención, diagnóstico, control y erradicación de enfermedades que afecten a los recursos pesqueros y acuícolas, así como en la promoción de la inocuidad en la producción.
+
 ###### Artículo 41 Ter.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2026*
 
 Para su reconocimiento como órgano auxiliar, el Comité deberá:
 
@@ -1105,9 +1105,9 @@ II. Registrarse ante la Secretaría, y
 
 III. Sujetarse a los lineamientos que ésta emita para su supervisión y coordinación.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 41 Quater.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2026*
 
 El Comité de Sanidad, como órgano auxiliar de la Secretaría, tendrá las siguientes atribuciones:
 
@@ -1125,33 +1125,33 @@ VI. En el marco de los acuerdos o convenios celebrados con la Federación en la 
 
 VII. Informar de manera inmediata a la Secretaría sobre riesgos sanitarios detectados, a efecto de que se determinen las medidas preventivas o correctivas que correspondan.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 41 Quinquies.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2026*
 
 La Secretaría podrá solicitar formalmente la participación del Comité de Sanidad mediante oficio en el que se especifiquen las acciones a realizar. Concluidas dichas acciones, el Comité de Sanidad deberá rendir un informe circunstanciado sobre las actividades efectuadas y los resultados obtenidos.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 41 Sexies.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2026*
 
 La Secretaría y el Comité de Sanidad evaluarán periódicamente las acciones de apoyo realizadas, con el fin de fortalecer su eficacia, mejorar la coordinación institucional y garantizar la protección sanitaria de los recursos pesqueros y acuícolas del Estado.
 
-*REFORMADO [ANTES CAPÍTULO IV] P.O. 22 DE JUNIO DE 2013*
-
 #### Capítulo · IIII
+
+*REFORMADO [ANTES CAPÍTULO IV] P.O. 22 DE JUNIO DE 2013*
 
 Certificación de la Calidad de los Procesos de Producción Acuícola
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 La Secretaría, en coordinación con asociaciones de productores acuícolas en el Estado y en el marco del ámbito competencial reservado a las entidades federativas en la Ley General, podrá prestar servicios de verificación de estándares de calidad productiva de carácter estatal cuando se lo requieran los productores, y expedirá, en su caso, constancias de cumplimiento; dichas constancias no sustituirán certificaciones, autorizaciones o validaciones sanitarias de carácter federal.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Para determinar los estándares de calidad en el proceso de producción acuícola y otorgar al permisionario el reconocimiento de la calidad alcanzada en el proceso de producción, la Secretaría observará la aplicación de las buenas prácticas de sanidad acuícola y de producción establecidas en las normas oficiales.
 
@@ -1171,15 +1171,15 @@ V. Fecha de expedición y vigencia, y
 
 VI. Nombre y firma del titular de la Secretaría.
 
-*REFORMADO [ANTES CAPÍTULO V] P.O. 22 DE JUNIO 2013*
-
 #### Capítulo IV · Garantías en Materia de Seguridad Sanitaria
+
+*REFORMADO [ANTES CAPÍTULO V] P.O. 22 DE JUNIO 2013*
 
 ##### Sección Primera · Sanidad
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 Para salvaguardar la sanidad de los recursos pesqueros y acuícolas, la Secretaría en el marco de los acuerdos y convenios celebrados con la Federación y en coordinación con asociaciones de productores acuícolas en el Estado, deberá:
 
@@ -1229,9 +1229,9 @@ Para garantizar la sanidad de los recursos pesqueros y acuícolas, los permision
 
 Los puntos de verificación sanitaria son instalaciones fijas o móviles establecidas por la Secretaría para garantizar que el ingreso y traslado en el Estado de los recursos pesqueros y acuícolas, cumplan con los requisitos establecidos en la presente ley y en las demás disposiciones aplicables.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La ubicación de los puntos de verificación sanitaria fijos, serán determinados por la Secretaría, conforme a los requerimientos y lineamientos que se establezcan en el reglamento de esta ley, pudiendo considerarse aquellos puntos que se operan para la sanidad vegetal y animal.
 
@@ -1281,9 +1281,9 @@ IV. La suspensión temporal, parcial o total, de la operación de las instalacio
 
 V. Destrucción.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Cuando exista la presencia probada de alguna plaga o enfermedad controlable o de riesgo para los recursos pesqueros o acuícolas, de conformidad con el diagnóstico correspondiente; la Secretaría podrá determinar la cuarentena de los recursos contaminados como medida sanitaria, los cuales quedarán en depósito de los interesados, o en su caso, se procederá a su destrucción de conformidad a las especificaciones que establezca la Secretaría.
 
@@ -1311,15 +1311,15 @@ Los permisionarios deberán dar aviso a la Secretaría, por cualquier medio, de 
 
 Cuando los permisionarios detecten durante el cultivo de especies la presencia de enfermedades de alto riesgo en uno o más estanques o jaulas, además del referido aviso a la Secretaría, deberán suspender, en su caso, la descarga del agua al drenaje correspondiente. En estos casos, la Secretaría podrá ordenar la cosecha anticipada, previa visita de verificación que realice a través del personal autorizado.
 
-*REFORMADA SU DENOMINACIÓN [ANTES CAPÍTULO VI] P.O. 22 DE JUNIO DE 2013*
-
 #### Capítulo V · Permisos para la Pesca y la Acuacultura
+
+*REFORMADA SU DENOMINACIÓN [ANTES CAPÍTULO VI] P.O. 22 DE JUNIO DE 2013*
 
 ##### Sección Primera · Disposiciones Generales
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 La pesca comercial, de fomento, didáctica y deportivo-recreativa, excepto la que se realice desde tierra, y demás actividades enunciadas en la Ley General, que se realicen en los cuerpos de agua de jurisdicción federal señalados en el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, deberán sujetarse a la obtención de las concesiones o permisos correspondientes, de conformidad con lo dispuesto en la Ley General o, en su caso, a los convenios o acuerdos de coordinación o colaboración que la Secretaría suscriba para tal efecto con la Federación.
 
@@ -1369,9 +1369,9 @@ IX. La recolección de recursos pesqueros del medio natural, y
 
 X. El funcionamiento de laboratorios de diagnóstico y de producción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Los interesados en obtener algún permiso de los enunciados en el artículo anterior, deberán acreditar la legal disposición de los bienes a utilizar para cada actividad y presentar ante la Secretaría la solicitud correspondiente en los formatos que expida la misma y acompañar lo siguiente:
 
@@ -1385,9 +1385,9 @@ III. Ubicación del lugar en que se pretenda llevar a cabo la actividad pesquera
 
 IV. La demás información y documentación que se requiera para cada permiso en lo específico, en términos del reglamento de esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 El otorgamiento de permisos quedará sujeto a las modalidades que dicta el interés público, condicionado siempre a la disponibilidad y preservación del recurso de que se trate.
 
@@ -1399,15 +1399,15 @@ La Secretaría basará sus decisiones en criterios de equidad social y en la inf
 
 Ningún permiso se expedirá, si no se cumplen los requisitos establecidos en esta ley y su reglamento.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría resolverá las solicitudes de permiso, en los mismos términos del artículo 39 de la presente ley.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Cuando la documentación sea incompleta, la Secretaría requerirá al interesado por notificación impresa o electrónica, dentro del plazo no mayor a cinco días hábiles siguientes a la recepción de la solicitud, para que dentro de los cinco días hábiles siguientes subsane la omisión. Si el interesado no atiende el requerimiento dentro del término señalado, la Secretaría tendrá por no presentada la solicitud.
 
@@ -1415,9 +1415,9 @@ Cuando la documentación sea incompleta, la Secretaría requerirá al interesado
 
 Tratándose de los permisos para acuacultura comercial y para laboratorios de producción, cuando por las características del proyecto la Secretaría requiera información o documentación adicional, el término para emitir la resolución respectiva podrá ampliarse hasta diez días hábiles.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisos que se otorguen conforme a la presente ley, contendrán los datos que determine la Secretaría en atención a las disposiciones previstas por el reglamento de esta ley.
 
@@ -1433,19 +1433,19 @@ DEROGADO, P.O. 22 DE JUNIO DE 2013
 
 DEROGADO, P.O. 22 DE JUNIO DE 2013
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Segunda · Pesca Comercial
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 69.
 
-Para obtener permiso para realizar la pesca comercial los interesados deberán presentar ante la Secretaría la solicitud respectiva con los datos y documentación a que se refiere el artículo 61.
-
 *REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
+Para obtener permiso para realizar la pesca comercial los interesados deberán presentar ante la Secretaría la solicitud respectiva con los datos y documentación a que se refiere el artículo 61.
+
 ###### Artículo 70.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisos para realizar la pesca comercial, se expedirán tomando en cuenta la disponibilidad y preservación del recurso de que se trate, en base a la información disponible de dicho recurso.
 
@@ -1453,9 +1453,9 @@ Los permisos para realizar la pesca comercial, se expedirán tomando en cuenta l
 
 La Secretaría dará prioridad a los habitantes de las comunidades locales, otorgando los permisos preferentemente a los habitantes de las comunidades indígenas y a quienes se les promoverán programas que favorezcan su desarrollo sustentable; así como la dotación de estímulos, recursos y tecnologías para que incrementen sus capacidades productivas.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La captura incidental no podrá exceder el volumen que fije la Secretaría en el plan de manejo pesquero respectivo.
 
@@ -1479,9 +1479,9 @@ VII. Participar en los programas de repoblación de los recursos pesqueros cuand
 
 VIII. Las demás que se establezcan en la presente ley y su reglamento.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisos para la pesca comercial tendrán una vigencia de dos a cinco años, de acuerdo a la pesquería de que se trate y lo que determine el reglamento de la presente Ley considerando los siguientes supuestos:
 
@@ -1491,13 +1491,13 @@ b) La Secretaría podrá extender el permiso, si la evaluación que se realice r
 
 Dicha extensión será por el tiempo equivalente a la calificación de la evaluación del permiso, misma que no excederá de 5 años. Los permisos no podrán ser transferidos a terceros.
 
-*ADICIONADA, P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Tercera · Pesca de Fomento y Didáctica
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
+*ADICIONADA, P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 74.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría podrá otorgar permisos para pesca de fomento a las instituciones de investigación científica y de docencia, así como a las personas físicas dedicadas a actividades científicas o técnicas en materia de pesca, y permisos para pesca didáctica a las instituciones de docencia.
 
@@ -1521,33 +1521,33 @@ IV. A la conclusión del proyecto o programa, presentar por escrito a la Secreta
 
 V. Las demás que se establezcan en esta Ley y su reglamento.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los productos derivados de la pesca didáctica podrán comercializarse, siempre y cuando el producto de la venta se aplique al desarrollo de programas o proyectos de enseñanza o capacitación, atendiendo lo dispuesto por el reglamento de esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 La vigencia de los permisos para la pesca de fomento y didáctica será estrictamente por el tiempo necesario para la realización del proyecto o programa, para el que se hubiere solicitado.
 
 La Secretaría podrá, a solicitud del interesado, prorrogar el plazo originalmente autorizado, cuando se acredite fehacientemente a criterio de ésta, la necesidad de la ampliación.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría no podrá divulgar por ningún medio los resultados del proyecto de fomento o programa de estudio realizado al amparo de los permisos para la pesca de fomento autorizados conforme a esta ley, sin previa autorización del responsable del proyecto.
 
-*ADICIONADA, P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Cuarta · Pesca Deportivo-Recreativa
 
-*ADICIONADO, P.O. 22 DE JUNIO DE 2013*
+*ADICIONADA, P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 78 bis.
+
+*ADICIONADO, P.O. 22 DE JUNIO DE 2013*
 
 En materia de pesca deportivo-recreativa, la Secretaría fomentará la práctica y el desarrollo de esta actividad en el Estado, para lo cual, en coordinación con las dependencias, organismos públicos, y los sectores interesados:
 
@@ -1563,15 +1563,15 @@ V. Fomentará la práctica de capturar y liberar especies, y
 
 VI. Promoverá la celebración de convenios con organizaciones, prestadores de servicios y particulares para facilitar la obtención de los permisos que se requieran para la pesca deportivo-recreativa, mediante el pago de los derechos correspondientes.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los interesados en obtener permiso para realizar la pesca deportivo-recreativa deberán presentar ante la Secretaría solicitud respectiva en los términos del artículo 61 de esta ley.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Será obligación del permisionario de la pesca deportivo-recreativa, portar el original del permiso otorgado por la Secretaría, así como su identificación oficial, para que pueda ejercer la actividad.
 
@@ -1587,13 +1587,13 @@ La Secretaría podrá promover la realización de torneos de pesca deportivo-rec
 
 Los productos derivados de la pesca deportivo-recreativa no podrán ser comercializados.
 
-*REFORMADA [ANTES SECCIÓN TERCERA] P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Quinta · Acuacultura Comercial
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA [ANTES SECCIÓN TERCERA] P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Las personas físicas o morales interesadas en obtener un permiso para acuacultura comercial deberán presentar la solicitud respectiva ante la Secretaría con los datos y documentos a que se refiere el artículo 61, y proporcionar lo siguiente:
 
@@ -1619,19 +1619,19 @@ e) Dictamen que acredite que el punto de descarga no presenta influencia contami
 
 La Secretaría dará prioridad a las solicitudes de las comunidades indígenas a quienes se les promoverán programas que favorezcan su desarrollo sustentable, de igual manera se les dotará de estímulos, recursos y tecnologías, para que incrementen sus capacidades productivas.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisos para la acuacultura comercial tendrán una vigencia no mayor a cinco años y podrán ser prorrogados de conformidad a las disposiciones contenidas en el artículo 73 de esta Ley.
 
-*REFORMADA [ADICIONADA], P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Sexta · Acuacultura de Fomento y Didáctica
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA [ADICIONADA], P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 86.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría podrá otorgar permisos para acuacultura de fomento a las instituciones de investigación científica y de docencia, así como a las personas físicas dedicadas a actividades científicas o técnicas en materia de acuacultura, y permisos para acuacultura didáctica a las instituciones de docencia.
 
@@ -1677,15 +1677,15 @@ IX. Informar directamente a la Secretaría, dentro del termino de veinticuatro h
 
 X. Las demás que se establezcan en la presente ley y su reglamento.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisionarios que realicen actividades de acuacultura de fomento y didáctica deberán presentar a la Secretaría los informes de resultados de los proyectos de estudio o investigación que realicen en base al permiso otorgado
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría no podrá divulgar por ningún medio los resultados del proyecto de fomento o programa de estudio realizado al amparo de los permisos para la acuacultura de fomento autorizados conforme a esta ley, sin previa autorización del responsable del proyecto.
 
@@ -1701,15 +1701,15 @@ La vigencia de los permisos para la acuacultura de fomento y didáctica será es
 
 Los permisionarios de acuacultura de fomento y didáctica, podrán solicitar en su caso a la Secretaría, prórroga de la vigencia del permiso, debiendo presentar por escrito los motivos que a su criterio la hacen necesaria. La Secretaría resolverá la solicitud planteada tomando en consideración lo manifestado por el solicitante y en su caso, en base a determinaciones técnicas.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisionarios para la acuacultura comercial, de fomento y didáctica que pretendan realizar obras nuevas o actos que modifiquen las condiciones de operación de una granja o establecimiento acuícola deberán formular solicitud a la Secretaría, debiendo adjuntar el proyecto correspondiente, para que ésta determine lo conducente, de conformidad a lo dispuesto en esta ley y su reglamento.
 
-*REFORMADA [ANTES SECCIÓN CUARTA] P.O. 22 DE JUNIO DE 2013]*
-
 ##### Sección Séptima · Laboratorios de Diagnóstico y de Producción
+
+*REFORMADA [ANTES SECCIÓN CUARTA] P.O. 22 DE JUNIO DE 2013]*
 
 ###### Artículo 94.
 
@@ -1751,13 +1751,13 @@ Los permisos que otorgue la Secretaría para la operación de los laboratorios d
 
 Los permisos para laboratorios de diagnóstico o de producción podrán ser revalidados por un término de vigencia igual al otorgado originalmente, siempre que los interesados acrediten cumplir con los requisitos necesarios para su otorgamiento.
 
-*REFORMADA [ANTES SECCIÓN QUINTA] P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Octava · Introducción o Repoblación de Especies Vivas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA [ANTES SECCIÓN QUINTA] P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 100.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Para la obtención de permisos para la introducción o repoblación de especies vivas en los cuerpos de agua dulce continental, los interesados, además de lo previsto por el artículo 61 de esta ley, deberán presentar la solicitud respectiva, anexando la siguiente información:
 
@@ -1779,13 +1779,13 @@ VII. Si las especies vivas a introducir son de importación, un estudio con bibl
 
 La vigencia de los permisos para la introducción o repoblación de especies vivas será determinada por la Secretaría de acuerdo con el programa calendarizado de la introducción o repoblación manifestado en la solicitud respectiva y los estudios técnicos que en su caso realice.
 
-*REFORMADA [ANTES SECCIÓN SEXTA] P.O. 22 DE JUNIO DE 2013]*
-
 ##### Sección Novena · Recolección de Recursos Pesqueros del Medio Natural
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
+*REFORMADA [ANTES SECCIÓN SEXTA] P.O. 22 DE JUNIO DE 2013]*
 
 ###### Artículo 102.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 La Secretaría podrá otorgar los permisos para recolectar recursos pesqueros del medio natural: reproductores, larvas, post larvas, huevos, crías, alevines o en cualquier estadío, exclusivamente a:
 
@@ -1801,9 +1801,9 @@ IV. Permisionarios para laboratorios de producción, únicamente para satisfacer
 
 Se prohíbe la captura o recolección del medio natural de los recursos pesqueros en cualquier estadio, con fines distintos a los de investigación o de abasto para la acuicultura.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 104.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Además de lo previsto por el artículo 61 de esta ley, los interesados en obtener un permiso para recolectar recursos pesqueros del medio natural deberán presentar ante la Secretaría la solicitud respectiva y acreditar lo siguiente:
 
@@ -1825,15 +1825,15 @@ VIII. Sistema de cultivo.
 
 Se exceptúan del cumplimiento de los requisitos enunciados en las fracciones VII y VIII a los permisionarios de la pesca comercial, quienes a su vez deberán proporcionar el nombre y la ubicación de la granja, laboratorio o institución al que se proveerá del organismo recolectado.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisionarios para recolectar recursos pesqueros del medio natural y los acuacultores que se abastezcan de ellos quedan obligados a realizar acciones de repoblación cuando así lo determine la Secretaría, en los términos y condiciones que la misma establezca.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 106.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JUNIO DE 2013*
 
 Los permisionarios para recolectar del medio natural recursos pesqueros están obligados a presentar a la Secretaría, cuando concluyan la recolección, los resultados de la operación en el formato de aviso respectivo, dentro de las setenta y dos horas siguientes al arribo, con la información siguiente:
 
@@ -1847,9 +1847,9 @@ III. El número de organismos colectados y la fase de su desarrollo.
 
 Quienes colecten en cualquier estadio recursos pesqueros vivos provenientes de poblaciones naturales con fines de acuicultura, deberán observar los lineamientos que en materia de recolección, aclimatación, manejo, transporte y siembra de los mismos se señalen en el plan de manejo acuícola.
 
-*REFORMADO [ANTES CAPITULO VII] P.O. 22 DE JUNIO DE 2013*
-
 #### Capítulo VI · Revocación y Extinción de los Permisos
+
+*REFORMADO [ANTES CAPITULO VII] P.O. 22 DE JUNIO DE 2013*
 
 ###### Articulo 108.
 
@@ -1897,9 +1897,9 @@ II. El cumplimiento de su finalidad, y
 
 III. La renuncia del interesado, cuando no se cause perjuicio al interés público.
 
-*REFORMADO [ANTES CAPÍTLO VIII] P.O. 22 DE JUNIO DE 2013]*
-
 #### Capítulo VII · Legal Procedencia
+
+*REFORMADO [ANTES CAPÍTLO VIII] P.O. 22 DE JUNIO DE 2013]*
 
 ###### Artículo 114.
 
@@ -1909,9 +1909,9 @@ Para las especies obtenidas al amparo de permisos de pesca deportivo-recreativa,
 
 Para la comercialización de los productos de la pesca y de la acuacultura, los comprobantes fiscales que se emitan deberán incluir el número de permiso o concesión respectiva.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 115.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 El traslado por vía terrestre o área de recursos pesqueros o acuícolas vivos, frescos, enhielados o congelados solo podrá realizarse al amparo de la guía de pesca expedida por la autoridad competente.
 
@@ -2071,9 +2071,9 @@ IV. Realizará acciones de asesoramiento técnico y capacitación de los product
 
 #### Capítulo I · Inspección y Vigilancia
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 La Secretaría, en lo que corresponde a su ámbito competencial, coordinará y promoverá la realización de diligencias de inspección y vigilancia con el objeto de verificar el cumplimiento de las disposiciones de la presente Ley, su reglamento, los planes de manejo y demás disposiciones aplicables en materia pesquera y acuícola.
 
@@ -2251,9 +2251,9 @@ Cuando en una misma acta se haga constar que las infracciones fueron cometidas p
 
 Las sanciones por las infracciones a esta ley se aplicarán sin perjuicio de las penas que correspondan a los delitos en que incurran los infractores.
 
-*REFORMADO [PARRAFO PRIMERO Y LAS FRACCIONES QUE LO INTEGRAN], P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 149.
+
+*REFORMADO [PARRAFO PRIMERO Y LAS FRACCIONES QUE LO INTEGRAN], P.O. 8 DE NOVIEMBRE DE 2016*
 
 La imposición de multas por infracciones al artículo 141, se determinará en la forma siguiente:
 
@@ -2271,9 +2271,9 @@ En el caso de reincidencia, el monto de la multa a imponer será el doble a la m
 
 Las sanciones consistentes en multa se harán efectivas por la autoridad fiscal competente a solicitud de la Secretaría, mediante el procedimiento administrativo de ejecución.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2013*
-
 ###### Artículo 151.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2013*
 
 En el caso de aseguramiento de los recursos pesqueros o acuícolas y demás productos a que se refiere la fracción III del artículo 142, la Secretaría deberá disponer de los recursos y bienes asegurados en beneficio social, antes de que se consideren no aptos para el consumo humano, dejando debida constancia de ello.
 
@@ -2301,13 +2301,13 @@ Los recursos financieros recaudados con motivo de la imposición de las multas a
 
 Contra las resoluciones definitivas dictadas por la Secretaría en los procedimientos administrativos instaurados con motivo de la aplicación de esta ley, su reglamento y demás disposiciones que de ellos se deriven, los interesados podrán interponer los medios de defensa previstos en la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 
-*ADICIONADA, P.O. 22 DE JUNIO DE 2013*
-
 ##### Sección Cuarta · Responsabilidades
 
-*ADICIONADO, P.O. 22 DE JUNIO DE 2013*
+*ADICIONADA, P.O. 22 DE JUNIO DE 2013*
 
 ###### Artículo 157.
+
+*ADICIONADO, P.O. 22 DE JUNIO DE 2013*
 
 El incumplimiento por parte de los servidores públicos Estatales y Municipales de las disposiciones contenidas en la presente ley, su Reglamento y normas oficiales que de ella deriven, dará lugar a la responsabilidad en términos de la Constitución Política del Estado de Nayarit y la Ley de Responsabilidades de los Servidores Públicos del Estado de Nayarit, así como de las demás vigentes y aplicables de carácter administrativo.
 

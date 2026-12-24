@@ -74,9 +74,9 @@ Las instituciones que atiendan un caso, como los mencionados anteriormente, dar�
 
 Por ningún motivo se trasladará a los pacientes cuando todavía peligre su vida o la integridad física.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2015*
 
 Tratándose de mujeres embarazadas, las instituciones que presten servicios de salud estarán obligadas a brindar la atención médica de urgencia, en todos aquellos casos en los que se encuentre en riesgo la vida de la mujer o la del feto. Asimismo, estarán obligadas a permitir el acceso a mujeres embarazadas que se encuentren en un estado de urgencia obstétrica calificada, sin condicionarlo al pago parcial o total del servicio requerido.
 
@@ -126,9 +126,9 @@ Si el paciente está estabilizado y requiere hospitalización, se le debe inform
 
 Se deberá de entregar cotidianamente un reporte con todas las formalidades sobre el número de personas atendidas en los términos de la presente Ley a la Secretaría de Salud.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Gestionar ante la Secretaría de Salud y la Secretaría de Inclusión y Desarrollo Social, así como en los Municipios de Coahuila de Zaragoza, apoyos para llevar a cabo sus fines.
 

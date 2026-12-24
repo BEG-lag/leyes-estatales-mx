@@ -3783,9 +3783,9 @@ Evaluaciones Extraordinarias
 
 3\. En caso de que se actualice el supuesto previsto en el párrafo anterior, el Tribunal de Disciplina podrá ordenar la suspensión de la persona servidora pública de hasta un año, y determinará las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
-*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
-
 ###### Artículo 202.
+
+*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
 
 Evaluaciones de Seguimiento
 
@@ -4105,9 +4105,9 @@ V. Faltar gravemente en el ejercicio de su cargo a la observancia de los princip
 
 #### CAPÍTULO VI · EXCITATIVAS DE JUSTICIA
 
-*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
-
 ###### Artículo 216.
+
+*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
 
 Objeto de las excitativas
 
@@ -4179,9 +4179,9 @@ Informe de la Excitativa
 
 2\. El plazo para rendir el informe será de tres días hábiles siguientes, contados a partir de que se notifique a la persona servidora pública.
 
-*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
-
 ###### Artículo 219.
+
+*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
 
 Omisión de Informe y afirmativa ficta
 
@@ -4213,9 +4213,9 @@ Excitativa fundada
 
 2\. Las excitativas decretadas se notificarán a la persona servidora pública por cualquier medio legal, dejando constancia de ello.
 
-*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
-
 ###### Artículo 222.
+
+*REFORMADO DECRETO 268, P.O. 33, SUPL. 4, 18 ABRIL 2026*
 
 Sanción por incumplimiento de las Excitativas y por presentación de excitativas basadas en hechos falsos.
 

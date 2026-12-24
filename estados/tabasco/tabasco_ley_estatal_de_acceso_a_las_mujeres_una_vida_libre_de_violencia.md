@@ -125,9 +125,9 @@ XXVIII. Víctima: Mujer de cualquier edad a quien se le inflige cualquier tipo d
 
 XXIX. Víctima Indirecta: Los hijos e hijas de la víctima.
 
-*Adicionado P.O. 8668 Spto. B 01-Oct-2025*
-
 ###### Artículo 6 Bis.
+
+*Adicionado P.O. 8668 Spto. B 01-Oct-2025*
 
 Las víctimas de cualquier tipo de violencia, que prevé esta Ley tendrán los siguientes derechos enunciativos y no limitativos, y que no se contraponen con otros derechos que pudiesen contemplarse en otras normas:
 
@@ -231,9 +231,9 @@ Se considera violencia familiar al acto abusivo de poder u omisión intencional,
 
 Para los efectos de este artículo se considera una relación de hecho aquella formada por una pareja que vivan juntos, no hayan procreado hijos y que aun no cumplan el plazo establecido por el Código Civil para el Estado de Tabasco para ser considerado concubinato.
 
-*Reformado en su totalidad P.O. 8512 Spto. H 03-Abril-2024*
-
 ###### Artículo 10.
+
+*Reformado en su totalidad P.O. 8512 Spto. H 03-Abril-2024*
 
 Los modelos de prevención, atención y erradicación que establezcan los gobiernos estatal y municipal, son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar y violencia a través de interpósita persona como parte de la obligación del Estado, de garantizar a las mujeres su seguridad y el ejercicio pleno de sus derechos humanos considerando la interseccionalidad, la interculturalidad y el enfoque diferenciado. Para ello, deberán tomar en consideración:
 
@@ -253,19 +253,19 @@ Las personas que laboren en los refugios deberán contar con la cédula profesio
 
 Los modelos de atención, prevención y sanción a los que se refiere el primer párrafo de este artículo deberán tener un enfoque diferenciado con el objeto de ajustarse a las condiciones específicas de las mujeres víctimas de violencia.
 
-*Adicionado P.O. 8462 Spto. B 11-Oct-2023*
-
 ##### SECCIÓN PRIMERA BIS · VIOLENCIA EN EL NOVIAZGO
 
 *Adicionado P.O. 8462 Spto. B 11-Oct-2023*
 
 ###### Artículo 10 Bis.
 
-La violencia en el noviazgo son todos los actos realizados por una de las partes en contra de la otra, dentro de una relación sentimental, con fines matrimoniales o no, durante la cual, se presenten ataques intencionales de tipo sexual, físico o psicológico, con el objeto de controlar, someter y obligar a la persona a realizar diversos actos en contra de su voluntad.
-
 *Adicionado P.O. 8462 Spto. B 11-Oct-2023*
 
+La violencia en el noviazgo son todos los actos realizados por una de las partes en contra de la otra, dentro de una relación sentimental, con fines matrimoniales o no, durante la cual, se presenten ataques intencionales de tipo sexual, físico o psicológico, con el objeto de controlar, someter y obligar a la persona a realizar diversos actos en contra de su voluntad.
+
 ###### Artículo 10 Ter.
+
+*Adicionado P.O. 8462 Spto. B 11-Oct-2023*
 
 El Gobierno del Estado y los Ayuntamientos prevendrán este tipo de violencia de manera transversal implementando, en lo conducente, los modelos a que se refiere el artículo 10 y las demás que sean necesarias.
 
@@ -349,13 +349,13 @@ II. La aplicación y obligatoriedad de observar los tratados internacionales res
 
 III. La aplicación de la Perspectiva de Género.
 
-*Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
-
 ##### SECCIÓN CUARTA BIS · DE LA VIOLENCIA POLÍTICA
 
 *Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
 
 ###### Artículo 19 Bis.
+
+*Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
 
 La violencia política contra las mujeres en razón de género: es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así como el acceso y ejercicio a las prerrogativas, tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.
 
@@ -363,9 +363,9 @@ Se entenderá que las acciones u omisiones se basan en elementos de género, cua
 
 Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.
 
-*Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
-
 ###### Artículo 19 Ter.
+
+*Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
 
 La violencia política contra las mujeres puede expresarse, entre otras, a través de las siguientes conductas:
 
@@ -421,9 +421,9 @@ La violencia política contra las mujeres en razón de género se sancionará en
 
 Para efectos de esta Ley, deberá entenderse por Violencia Feminicida: La forma extrema de violencia de género contra las mujeres, producto de la violación de sus derechos humanos, en los ámbitos público y privado, conformada por el conjunto de conductas misóginas que pueden conllevar impunidad social y del Estado y puede culminar en homicidio y otras formas de muerte violenta de mujeres.
 
-*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 21.
+
+*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
 
 Cuando se presenten casos de violencia feminicida, el estado y los municipios dispondrán de las medidas que sean adecuadas para garantizar la seguridad de las mujeres, el cese de la violencia en su contra y eliminar el inminente peligro en el que se encuentren; sin perjuicio de que; la Comisión Nacional de los Derechos Humanos, la Comisión Estatal de Derechos Humanos, los organismos de la sociedad civil y/o los organismos internacionales, soliciten una Declaratoria de Alerta de Violencia de Género, al Gobierno Federal por conducto de la Secretaría de Gobernación; en cuyo caso tanto el solicitante como las autoridades estatales, municipales y organismos autónomos, conforme a sus respectivas competencias, coadyuvarán en las acciones que para atender la situación de violencia se implementen.
 
@@ -443,9 +443,9 @@ V. Hacer del conocimiento público el motivo de las acciones y medidas implement
 
 VI. Demás que establezcan las leyes.
 
-*Adicionado en su totalidad P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 22 Bis.
+
+*Adicionado en su totalidad P.O. 7691 Spto. C 21-Mayo-2016*
 
 La declaratoria de alerta de violencia de género contra las mujeres, se emitirá cuando:
 
@@ -471,13 +471,13 @@ b) Diseñar e instrumentar políticas públicas integrales que eviten la comisi�
 
 c) Verificar los hechos y la publicidad de la verdad.
 
-*Adicionado P.O. Spto. 8272 15-Dic-2021*
-
 ##### SECCIÓN SEXTA · DE LA VIOLENCIA DIGITAL Y MEDIÁTICA
 
 *Adicionado P.O. Spto. 8272 15-Dic-2021*
 
 ###### Artículo 23 Bis.
+
+*Adicionado P.O. Spto. 8272 15-Dic-2021*
 
 Violencia digital es toda acción dolosa realizada mediante el uso de tecnologías de la información y la comunicación, por la que se exponga, distribuya, difunda, exhiba, transmita, comercialice, oferte, intercambie o comparta imágenes, audios o videos reales o simulados de contenido íntimo sexual de una persona sin su consentimiento, sin su aprobación o sin su autorización y que le cause daño psicológico, emocional, en cualquier ámbito de su vida privada o en su imagen propia.
 
@@ -485,17 +485,17 @@ Así como aquellos actos dolosos que causen daño a la intimidad, privacidad y/o
 
 Para efectos de la presente sección se entenderá por Tecnologías de la Información y la Comunicación aquellos recursos, herramientas y programas que se utilizan para procesar, administrar y compartir la información mediante diversos soportes tecnológicos.
 
-*Adicionado P.O. Spto. 8272 15-Dic-2021*
-
 ###### Artículo 23 Ter.
+
+*Adicionado P.O. Spto. 8272 15-Dic-2021*
 
 Violencia mediática es todo acto a través de cualquier medio de comunicación, que de manera directa o indirecta promueva estereotipos sexistas, haga apología de la violencia contra las mujeres y las niñas, produzca o permita la producción y difusión de discurso de odio sexista, discriminación de género o desigualdad entre mujeres y hombres, que cause daño a las mujeres y niñas de tipo psicológico, sexual, físico, económico, patrimonial o feminicida.
 
 La violencia mediática se ejerce por cualquier persona física o jurídica colectiva que utilice un medio de comunicación para producir y difundir contenidos que atentan contra la autoestima, salud, integridad, libertad y seguridad de las mujeres y niñas, que impide su desarrollo y que atenta contra la igualdad.
 
-*Adicionado P.O. Spto. 8272 15-Dic-2021*
-
 ###### Artículo 23 Quáter.
+
+*Adicionado P.O. Spto. 8272 15-Dic-2021*
 
 Tratándose de violencia digital o mediática para garantizar la integridad de la víctima, la o el Fiscal del Ministerio Público, la jueza o el juez, ordenarán de manera inmediata, las medidas de protección necesarias, ordenando vía electrónica o mediante escrito a las empresas de plataformas digitales, de medios de comunicación, redes sociales o páginas electrónicas, personas físicas o jurídicas colectivas, la interrupción, bloqueo, destrucción, o eliminación de imágenes, audios o videos relacionados con la investigación previa satisfacción de los requisitos de Ley.
 
@@ -509,9 +509,9 @@ Dentro de los cinco días siguientes a la imposición de las medidas de protecci
 
 ### TÍTULO TERCERO · DE LAS ÓRDENES DE PROTECCIÓN
 
-*Reformado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 24.
+
+*Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección son actos de urgente aplicación en función del interés superior de la víctima, son fundamentalmente precautorias y cautelares, las cuales deberán otorgarse de oficio o a petición de parte, por las autoridades administrativas, el Fiscal del Ministerio Público o por los órganos jurisdiccionales competentes, en el momento en que tengan conocimiento del hecho de violencia presuntamente constitutivo de un delito o infracción, que ponga en riesgo la integridad, la libertad o la vida de las mujeres o niñas, evitando en todo momento que la persona agresora, directamente o a través de algún tercero, tenga contacto de cualquier tipo o medio con la víctima.
 
@@ -519,9 +519,9 @@ Las órdenes de protección son actos de urgente aplicación en función del int
 
 En materia de violencia política contra las mujeres en razón de género, el Instituto Electoral y de Participación Ciudadana de Tabasco y el Tribunal Electoral de Tabasco podrán solicitar a las autoridades competentes el otorgamiento de las medidas a que se refiere el presente Capítulo.
 
-*Reformado en su totalidad P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 25.
+
+*Reformado en su totalidad P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección que consagra la presente Ley son personalísimas e intransferibles y podrán ser:
 
@@ -545,17 +545,17 @@ Las órdenes de protección tendrán una duración de hasta 60 días, prorrogabl
 
 Deberán expedirse de manera inmediata o a más tardar dentro de las 4 horas siguientes al conocimiento de los hechos que las generan.
 
-*Reformado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 26.
+
+*Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 Quien en ejercicio de funciones públicas tenga conocimiento de la probable existencia de un hecho que la ley señale como delito en contra de una mujer o una niña, está obligado a denunciarlo inmediatamente al Fiscal del Ministerio Público, proporcionándole todos los datos que tuviere, poniendo a su disposición a la persona imputada, si hubieren sido detenida en flagrancia.
 
 Quien tenga el deber jurídico de denunciar y no lo haga, será acreedor a las sanciones correspondientes.
 
-*Reformado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 27.
+
+*Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección se deberán dictar e implementar con base en los siguientes principios:
 
@@ -573,9 +573,9 @@ VI. Principio de integralidad: El otorgamiento de la medida a favor de la vícti
 
 VII. Principio pro persona: Para interpretar lo referente al otorgamiento de las órdenes de protección, en caso de duda, con relación a la situación de violencia, se estará a lo más favorable para la víctima, tratándose de niñas siempre se garantizará que se cumpla en todas las decisiones que se tomen respecto de las órdenes de protección. De igual forma, cuando las determinaciones que se tomen respecto de una mujer víctima de violencia pudieran impactar en los derechos de las hijas o hijos menores de 18 años de edad.
 
-*Reformado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 28.
+
+*Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 Cuando una mujer o una niña víctima de violencia soliciten una orden de protección a la autoridad administrativa, ministerial y/o judicial, se le deberá brindar toda la información disponible sobre el procedimiento relacionado con la propia orden.
 
@@ -585,11 +585,11 @@ La autoridad deberá de realizar la medición y valoración del riesgo, la valor
 
 Las autoridades competentes de los tres órdenes de gobierno, que reciban denuncias anónimas de mujeres y niñas víctimas de violencia, decretarán las órdenes de protección correspondientes.
 
+###### Artículo 29.
+
 *Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 *Reformado P.O. 7691 Spto. C 21-Mayo-2016*
-
-###### Artículo 29.
 
 Para la emisión de las órdenes de protección las autoridades administrativas, el Fiscal del Ministerio Público o el órgano jurisdiccional competente tomará en consideración:
 
@@ -605,9 +605,9 @@ V. La persistencia del riesgo aún después de su salida de un refugio temporal;
 
 VI. La manifestación de actos o hechos previos de cualquier tipo de violencia que hubiese sufrido la víctima.
 
-*Reformado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 30.
+
+*Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las autoridades administrativas, el Fiscal del Ministerio Público o el órgano jurisdiccional competente, deberá ordenar la protección necesaria, considerando:
 
@@ -627,17 +627,17 @@ Las autoridades administrativas, el Fiscal del Ministerio Público y los órgano
 
 Corresponde a las autoridades jurisdiccionales competentes valorar las órdenes y determinación de medidas similares en sus resoluciones o sentencias. Lo anterior con motivo de los juicios o procesos que en materia civil, familiar o penal, se estén tramitando en los tribunales competentes.
 
+###### Artículo 31 Bis.
+
 *Reformado P.O. 8358 Spto. F 12-Oct-2022*
 
 *Adicionado P.O. 7691 Spto. C 21-Mayo-2016*
 
-###### Artículo 31 Bis.
-
 Las autoridades administrativas, el Fiscal del Ministerio Público o el órgano jurisdiccional que emita las órdenes de protección, realizará las gestiones necesarias para garantizar su cumplimiento, monitoreo y ejecución. Para lo anterior se allegará de los recursos materiales y humanos necesarios, asimismo podrá solicitar la colaboración de las autoridades competentes.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Ter.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección podrán solicitarse en cualquier municipio distinto a donde ocurrieron los hechos, sin que la competencia en razón del territorio pueda ser usada como excusa para no recibir la solicitud.
 
@@ -645,9 +645,9 @@ Para efectos del párrafo anterior, las autoridades administrativas, la Fiscalí
 
 Durante los primeros seis días posteriores a la implementación de las órdenes, la autoridad que la emitió mantendrá contacto directo con la mujer víctima de violencia cada 24 horas. A partir del séptimo día, se establecerá un plan de seguimiento personalizado, de acuerdo a las circunstancias, la valoración del riesgo y el avance en la carpeta de investigación.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Quater.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección administrativas, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes:
 
@@ -717,9 +717,9 @@ XXII. Las demás necesarias para salvaguardar la integridad, la seguridad y la v
 
 Las órdenes de protección señaladas en este artículo podrán ser ampliadas o modificadas por la autoridad administrativa, el Fiscal del Ministerio Público o el órgano jurisdiccional competente, siempre procurando la mayor protección de la víctima.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Quinquies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de naturaleza jurisdiccional, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones:
 
@@ -767,71 +767,71 @@ XV. Ordenar la suspensión temporal a la persona agresora del régimen de visita
 
 XVI. Las demás que se requieran para brindar una protección integral a la víctima.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Sexies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las autoridades competentes deberán de establecer los lineamientos básicos para la implementación de las órdenes de protección en coordinación con las instancias responsables de atenderlas e implementarlas.
 
 En los casos donde presuntamente exista conexidad con delitos de competencia federal, las órdenes de protección deberán ser otorgadas por la Fiscalía General del Estado y en caso de que lo amerite por una jueza o juez federal.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Septies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 La tramitación y otorgamiento de una orden de protección podrá contener una o varias medidas, atendiendo al principio de integralidad. No se necesita una orden para cada medida, una sola orden de protección podrá concentrar el número de medidas necesarias para garantizar la seguridad y bienestar de la mujer en situación de violencia y en su caso de las víctimas indirectas.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Octies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección deberán ser evaluadas para modificarse o adecuarse, en caso de que al momento de evaluar la efectividad de la orden se detecten irregularidades o incumplimiento, se sustanciará la comunicación correspondiente a los órganos internos de control de las dependencias involucradas.
 
 Previo a la suspensión de las órdenes de protección decretadas, las autoridades administrativas, ministeriales y órganos jurisdiccionales deberán asegurarse bajo su más estricta responsabilidad que la situación de riesgo o peligro de la víctima ha cesado, realizando una nueva evaluación de riesgo y analizando los informes de implementación por parte de las autoridades responsables de su cumplimiento.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Nonies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 En los casos donde la persona agresora pertenezca a los cuerpos policiacos, militares o de seguridad, ya sea de corporaciones públicas o privadas, la autoridad deberá retirar el arma de cargo o de cualquier otra que tenga registrada.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Decies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Al momento de dictarse sentencia las autoridades judiciales competentes determinarán las órdenes de protección y medidas similares que deban dictarse de manera temporal o durante el tiempo que dure la sentencia.
 
 Las órdenes de protección podrán ser dictadas de oficio o a solicitud de la mujer en situación de violencia, de su representante legal o del Fiscal del Ministerio Público, tratándose de niñas víctimas de un delito, la autoridad judicial se encuentra obligada a hacer la determinación del interés superior de la niñez, a fin de dictar órdenes de protección, aun cuando no exista una solicitud.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Undecies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Por ninguna circunstancia las autoridades administrativas, el Fiscal del Ministerio Público o el órgano jurisdiccional notificará de sus actuaciones a la persona agresora a través de la víctima. Cualquier notificación es responsabilidad exclusiva de la autoridad.
 
 Las autoridades que intervengan en el cumplimiento de una orden, también serán las responsables de informar a la autoridad ordenadora sobre su implementación de forma periódica.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Duodecies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que solicite orden de protección se le podrá requerir que acredite su situación migratoria, ni cualquier otro elemento que impida su derecho al acceso a la justicia y la protección.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Terdecies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 Las órdenes de protección deberán ser registradas en el Banco Estatal de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Quaterdecies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 La Procuraduría Estatal de Protección de la Familia y de los Derechos de las Niñas, Niños y Adolescentes, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
-*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
-
 ###### Artículo 31 Quindecies.
+
+*Adicionado P.O. 8358 Spto. F 12-Oct-2022*
 
 En caso de que la persona agresora incumpla la orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable. Asimismo, se reforzarán las acciones que se contemplaron en un primer momento con la finalidad de salvaguardar la vida y seguridad de las mujeres y niñas.
 
@@ -1147,9 +1147,9 @@ XI. Rendir un informe semestral al Sistema Estatal, por conducto de la Secretar�
 
 XII. Las demás que le asigne el Programa Estatal.
 
-*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 45.
+
+*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
 
 Corresponden a la Fiscalía General del Estado las facultades y obligaciones siguientes:
 
@@ -1267,9 +1267,9 @@ IX. Rendir un informe semestral al Sistema Estatal, por conducto de la Secretar�
 
 X. Las demás que le asigne el Programa Estatal.
 
-*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 49.
+
+*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
 
 Corresponde a la Secretaría de Desarrollo Social, por sí misma
 
@@ -1305,9 +1305,9 @@ IX. Implementar campañas de sensibilización destinadas a prevenir, atender y e
 
 X. Las demás que le asigne el Programa Estatal.
 
-*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 50.
+
+*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
 
 Corresponde a la Coordinación General de Asuntos Jurídicos las facultades y obligaciones siguientes:
 
@@ -1321,15 +1321,15 @@ IV. Colaborar, previa solicitud, en la solución de conflictos que se den con mo
 
 V. Las demás que le asigne el Programa Estatal.
 
-*Derogado P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 51.
+
+*Derogado P.O. 7691 Spto. C 21-Mayo-2016*
 
 Se deroga
 
-*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
-
 ###### Artículo 52.
+
+*Reformado P.O. 7691 Spto. C 21-Mayo-2016*
 
 Corresponden al organismo público autónomo denominado Comisión Estatal de los Derechos Humanos:
 
@@ -1363,9 +1363,9 @@ Los órganos jurisdiccionales a través de sus titulares, y una vez que conozcan
 
 #### CAPITULO III · DEL PODER LEGISLATIVO
 
-*Reformado en su totalidad P.O. 8512 Spto. H 03-Abril-2024*
-
 ###### Artículo 55.
+
+*Reformado en su totalidad P.O. 8512 Spto. H 03-Abril-2024*
 
 Con el objeto de contribuir a la erradicación de las violencias contra las mujeres dentro de la familia, el Congreso, en el respectivo ámbito de su competencia, considerará:
 
@@ -1391,13 +1391,13 @@ X. Promover las reformas e iniciativas de Ley que tiendan a mejorar las condicio
 
 XI. Las establecidas en esta Ley, su reglamento y demás disposiciones aplicables.
 
-*Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
-
 #### CAPÍTULO III BIS · DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE TABASCO
 
 *Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
 
 ###### Artículo 55 Bis.
+
+*Adicionado P.O. Extraordinário No. 174 17-Agosto-2020*
 
 Corresponde al Instituto Electoral y de Participación Ciudadana de Tabasco, en el ámbito de su competencia:
 
@@ -1457,9 +1457,9 @@ XV. Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
 Las autoridades estatales en coordinación con los ayuntamientos deberán disponer dentro de sus dependencias de lo necesario de acuerdo a sus respectivos presupuestos de egresos para llevar a cabo medidas de atención a mujeres víctimas de violencia, consistentes en servicios médicos, psicológicos y jurídicos, de calidad y gratuitos.
 
-*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
-
 ###### Artículo 58.
+
+*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
 
 La atención en materia de violencia en contra de las mujeres deberá ser prestada por personal profesional y especializado, continuamente capacitado en materia de igualdad de género.
 

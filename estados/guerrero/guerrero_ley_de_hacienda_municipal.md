@@ -682,9 +682,9 @@ Los adquirientes de predios afectos al pago de derechos de cooperación que se e
 
 ##### Sección Tercera · Servicio de alumbrado público
 
-*REFORMADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
-
 ###### Artículo 77.
+
+*REFORMADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
 
 Es objeto de este derecho la prestación del servicio de alumbrado público para los habitantes de los municipios. Se entenderá por servicio de alumbrado público, la prestación por parte del Ayuntamiento de éste a la ciudadanía en las calles, plazas, jardines y lugares de uso común, a través de la instalación, mantenimiento y conservación, comprendiendo la ampliación, mejora, rehabilitación y reposición de líneas, luminarias, lámparas y accesorios.
 
@@ -692,9 +692,9 @@ Para los efectos de la presente ley, este derecho será identificado y reconocid
 
 Se considerarán sujetos de este derecho los contribuyentes que se beneficien con su uso, sin importar que la fuente de alumbrado se encuentre o no frente a su predio, casa habitación o negocio.
 
-*REFORMADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
-
 ###### Artículo 78.
+
+*REFORMADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
 
 Servirá de base para el cálculo del costo de este derecho, el importe total del gasto anual que calcule el Ayuntamiento y proponga al Congreso del Estado para su aprobación en su respectiva Ley de Ingresos, el cual comprenderá los siguientes componentes:
 
@@ -706,17 +706,17 @@ III. Monto de los gastos de operación y mantenimiento en el correcto funcionami
 
 IV. El monto que genere el gasto por la recaudación del Derecho, cuando se realice por un tercero.
 
-*ADICIONADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
-
 ###### Artículo 78 Bis.
+
+*ADICIONADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
 
 Determinada la base en los términos establecidos en el artículo que antecede, la tarifa se obtendrá distribuyendo el monto total en forma justa, proporcional y equitativa, entre los contribuyentes que utilizan el servicio de alumbrado público, atendiendo a la clasificación que conforme a su división territorial catastral, en relación con los polos de desarrollo local definidos, así como a la zona y calle de su ubicación, establezca cada Ayuntamiento.
 
 Los cambios, actualizaciones o cualquier otro acto o hecho que modifique la base e incremente el monto a pagar, solo será aplicable para el año siguiente. A excepción que la modificación reduzca el monto del derecho del servicio de alumbrado público, ésta podrá aplicarse en el ejercicio fiscal que transcurra.
 
-*ADICIONADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
-
 ###### Artículo 78 Ter.
+
+*ADICIONADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
 
 El pago deberá realizarse por el usuario de manera mensual a más tardar el 17 del mes siguiente.
 
@@ -866,9 +866,9 @@ Los convenios o contratos que signen las personas físicas o morales con el Ayun
 
 Contribuciones especiales son las prestaciones establecidas en la ley a cargo de las personas que obtengan un beneficio directo derivado de la ejecución de obras públicas o de otras actividades regulares, continúas y uniformes desarrolladas para satisfacción de las necesidades públicas municipales.
 
-*DEROGADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
-
 ###### Artículo 86.
+
+*DEROGADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
 
 Derogado.
 

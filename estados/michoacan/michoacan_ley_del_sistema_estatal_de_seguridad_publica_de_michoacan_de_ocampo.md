@@ -212,9 +212,9 @@ IV. Presidentes municipales; y,
 
 V. Titulares de las instancias de seguridad pública municipal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 El Fiscal General del Estado tendrá las atribuciones siguientes:
 
@@ -538,9 +538,9 @@ XXXIX. Las demás que le otorga esta Ley y demás disposiciones normativas aplic
 
 #### CAPÍTULO TERCERO · PROGRAMA ESTATAL DE SEGURIDAD PÚBLICA
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2022*
 
 El Secretariado Ejecutivo, en conjunto con las instituciones de Seguridad Pública, elaborará el Programa, el que guardará congruencia con el Plan Nacional de Desarrollo, el Plan Estatal de Desarrollo y el Programa Nacional de Seguridad Pública.
 
@@ -658,9 +658,9 @@ VII. Brindar asesoría a las instituciones de Seguridad Pública para la integra
 
 ##### SECCIÓN ÚNICA · REGISTRO ADMINISTRATIVO DE DETENCIONES
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2020*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2020*
 
 Cualquier integrante de las instituciones de seguridad pública o de procuración de justicia que realicen detenciones, detención en flagrancia, orden de aprehensión, caso urgente, retención ministerial, prisión preventiva, o por encontrarse cumpliendo pena o por arresto administrativo, deberán dar aviso administrativo de inmediato al Centro Estatal de Información, quien reportará de inmediato al Centro Nacional de Información, de la detención, a través del Informe Policial Homologado.
 
@@ -748,9 +748,9 @@ IX. Los demás datos que determine el Centro Nacional de Información conforme a
 
 El Ministerio Público y la policía deberán informar a los familiares del detenido, si así lo solicitan y, en su caso, a la autoridad a cuya disposición se encuentre.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2020*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2020*
 
 La información capturada en el Registro Administrativo de Detenciones deberá respetar el manejo de datos personales de conformidad con la legislación en la materia. A la información contenida en el Registro podrán tener acceso:
 
@@ -762,9 +762,9 @@ II. Los imputados, acusados y sentenciados, estrictamente para la rectificación
 
 Toda persona interesada podrá tener acceso al Sistema de Consulta, únicamente en los términos que disponga la Ley Nacional del Registro de Detenciones y los lineamientos emitidos por la Secretaría Nacional para el acceso a la información contenida en el Registro Nacional de Detenciones, para lo cual deberá proporcionar los datos de la persona que desea localizar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2020*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2020*
 
 Bajo ninguna circunstancia se podrá proporcionar información contenida en el Registro Administrativo de Detenciones a terceros salvo las excepciones que establezcan la propia Ley, y/o la Ley Nacional de Detenciones, dicha información no podrá ser utilizada como base de discriminación, vulneración de la dignidad, intimidad, privacidad u honra de persona alguna.
 
@@ -1984,17 +1984,17 @@ La Profesionalización es el proceso permanente y progresivo de formación que s
 
 Los planes de estudio para la profesionalización se integrarán por el conjunto de contenidos estructurados en unidades didácticas de enseñanza (sic) aprendizaje que estarán comprendidos en el Programa Rector que aprueben la Conferencia Nacional de Secretarios de Seguridad Pública y, en su caso, la Conferencia Nacional de Procuradores.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE AGOSTO DE 2018*
-
 #### CAPÍTULO OCTAVO · COMISIÓN DE HONOR Y JUSTICIA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE AGOSTO DE 2018*
 
 ###### Artículo 151.
 
 La Comisión de Honor y Justicia conocerá y resolverá toda controversia que se suscite con relación a los procedimientos de la carrera policial y el régimen disciplinario.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
 
 La Comisión de Honor y Justicia es el órgano colegiado, que tiene por objeto vigilar la honorabilidad y buena reputación de los integrantes de la Secretaría de Seguridad Pública; combatir la comisión de conductas lesivas en agravio de la sociedad o de las instituciones de gobierno, por lo que gozará de amplias atribuciones para examinar los expedientes y hojas de servicio, practicar lícitamente cualquier actuación para allegarse de los medios de prueba necesarios con el objeto de dictar sus resoluciones, se integra cuando menos por:
 
@@ -2008,9 +2008,9 @@ El Presidente podrá ser suplido en sus ausencias por el funcionario que designe
 
 El titular de asuntos jurídicos de la Secretaría fungirá como Secretario Técnico de la Comisión de Honor y Justicia y tendrá sólo derecho a voz.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 En la Fiscalía General del Estado se integrará una instancia equivalente en términos de su ley orgánica.
 
@@ -2202,9 +2202,9 @@ La aplicación de las sanciones deberá registrarse en el expediente personal de
 
 La imposición de las sanciones que determinen las autoridades correspondientes se hará con independencia de las que correspondan por responsabilidad civil, penal o administrativa, en que incurran los elementos de los cuerpos de Seguridad Pública de conformidad con la legislación aplicable.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### Artículo 172.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
 
 La investigación y substanciación del procedimiento administrativo disciplinario estará a cargo de la Unidad de Asuntos Internos e iniciará por:
 
@@ -2214,9 +2214,9 @@ b) Queja que presente la ciudadanía en la Unidad de Asuntos Internos, sea por c
 
 c) Las previstas en el Reglamento de la Comisión de Honor y Justicia de la Secretaría de Seguridad Pública.
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### Artículo 172 Bis.
+
+*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
 
 Cuando del resultado de las actuaciones realizadas para la integración de la carpeta de investigación, se desprenda que el integrante de la Secretaría incurrió en faltas graves, la Unidad de Asuntos Internos resolverá sobre el inicio del procedimiento administrativo disciplinario, y en su caso, elaborará el proyecto de resolución una vez agotado el procedimiento, mismo que se notificará al pleno de la Comisión de Honor y Justicia, la que emitirá la resolución definitiva.
 

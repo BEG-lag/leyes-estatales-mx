@@ -61,9 +61,9 @@ VIII. Registro Estatal de las Personas con Discapacidad: es la obtención de inf
 
 IX. Perspectiva de Género: El enfoque que considera las diferencias y desigualdades entre mujeres y hombres, con el fin de promover la igualdad de oportunidades y trato.
 
-*REFORMADO, P.O. 24 DE JUNIO DE 2021*
-
 ###### ARTICULO 3°.
+
+*REFORMADO, P.O. 24 DE JUNIO DE 2021*
 
 Los derechos y libertades que establece esta Ley serán reconocidos a todas las personas con discapacidad, sin distinción por origen étnico o nacional, lengua, identidad de género, edad, tipo de discapacidad, condición jurídica, social y económica o de salud, apariencia física, situación migratoria, características genéticas, embarazo, religión, opiniones políticas, académicas o filosóficas, identidad o filiación política, las preferencias sexuales, el estado civil o cualquier otra causa propia de la condición humana, o que atente contra su dignidad y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
@@ -751,9 +751,9 @@ V. Diseñar, construir y operar las rutas de atención para personas indígenas 
 
 VI. Las demás que le confiera esta Ley y otros ordenamientos legales aplicables.
 
-*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
-
 ###### ARTICULO 20 BIS.
+
+*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
 
 El Instituto Potosino de la Juventud, en materia de personas con discapacidad tiene las siguientes atribuciones:
 
@@ -781,11 +781,11 @@ X. Realizar e incentivar estudios e investigaciones de la problemática y caract
 
 XI. Promover campañas para la difusión de los derechos de las personas jóvenes con discapacidad en el Estado de San Luis Potosí.
 
+###### ARTICULO 20 TER.
+
 *ADICIONADO, P.O. 24 DE JUNIO DE 2021*
 
 *REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
-
-###### ARTICULO 20 TER.
 
 La Secretaría de las Mujeres e Igualdad Sustantiva del Estado, en materia de personas con discapacidad tiene las siguientes atribuciones:
 
@@ -807,9 +807,9 @@ VIII. Difundir y publicar obras relacionadas con la materia objeto de esta Ley, 
 
 IX. Brindar atención personalizada en materia jurídica y psicológica a las personas con discapacidad que lo soliciten, preferentemente a mujeres, cuando sea factible, según la problemática, o canalizarlas a las instituciones competentes.
 
-*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
-
 ###### ARTICULO 20 QUATER.
+
+*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
 
 El Centro de Justicia para las Mujeres del Estado de San Luis Potosí, en materia de personas con discapacidad tiene las siguientes atribuciones:
 
@@ -821,9 +821,9 @@ III. Realizar permanentemente la adecuación de la infraestructura y la realizac
 
 IV. Las demás que refiere la Ley del Centro de Justicia para las Mujeres del Estado.
 
-*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
-
 ###### ARTICULO 20 QUINQUE.
+
+*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
 
 La Comisión Ejecutiva Estatal de Atención a Víctimas, tiene la obligación de atender, asistir y, en su caso, reparar a las víctimas de delitos del fuero común o de violaciones a derechos humanos cometidos por servidores públicos del orden estatal o municipal, atendiendo a lo establecido en la Ley de Atención a Víctimas para el Estado de San Luis Potosí.
 
@@ -849,9 +849,9 @@ IX. Brindar apoyo a las organizaciones de la sociedad civil que se dedican a la 
 
 X. Las demás que se deriven de la legislación en la materia.
 
-*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
-
 ###### ARTICULO 20 SEXTIES.
+
+*ADICIONADO, P.O. 24 DE JUNIO DE 2021*
 
 La Secretaría Ejecutiva del Sistema Estatal de Protección Integral de Niñas, Niños y Adolescentes, en materia de personas con discapacidad tiene las siguientes atribuciones:
 
@@ -869,9 +869,9 @@ VI. Fungir como instancia de interlocución con organizaciones de la sociedad ci
 
 VII. Coordinar con las secretarias ejecutivas de los sistemas municipales, la articulación de la política nacional, así como el intercambio de información necesaria, a efecto de dar cumplimiento a la LDNNA.
 
-*ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 20 SEPTIES.
+
+*ADICIONADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Corresponden, en el ámbito de sus respectivas competencias, a la Coordinación de Protección Civil del Estado, y a las áreas municipales de protección civil, en relación con las personas con discapacidad, las siguientes atribuciones:
 
@@ -973,9 +973,9 @@ VIII. Los demás que tengan por objeto garantizar la prestación de servicios de
 
 La Red de vinculación para la Integración Laboral de Personas con Discapacidad, tiene por objeto conjuntar las acciones de instituciones públicas, privadas y sociales, para promover, difundir, facilitar y agilizar la inserción laboral de las personas con discapacidad en el Estado, mediante la vinculación de los ofertantes y demandantes de empleo, y la colaboración en acciones que favorezcan este fin. La Red operará en términos de lo dispuesto en el artículo 15 fracción XI de la presente Ley.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2020*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2020*
 
 La Red de Vinculación apoyaraí (sic) activamente la plena inclusión laboral de las personas con discapacidad, en los organismos, instituciones y empresas de los sectores público, privado y social, con el fin de que por lo menos un dos por ciento de los trabajadores de cada organismo, institución y empresa sean personas con discapacidad.
 
@@ -1085,9 +1085,9 @@ Los medios de comunicación locales y regionales implementarán obligatoriamente
 
 Las instalaciones públicas o privadas, de uso o servicio público, deberán cumplir con las disposiciones que determine la legislación vigente, para garantizar la accesibilidad y desplazamiento autónomo y seguro de las personas con discapacidad.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2016*
 
 Para facilitar la accesibilidad en la infraestructura básica, equipamiento urbano y espacios públicos, las autoridades competentes de los tres órdenes de gobierno deberán observar entre otros, los siguientes lineamientos:
 
@@ -1145,9 +1145,9 @@ Las autoridades competentes promoverán el derecho de las personas con discapaci
 
 Asimismo, formularán y establecerán programas de capacitación al personal adscrito a estas dependencias, e independientemente, conformarán un cuerpo de especialistas que asistan, orienten y defiendan a las personas con discapacidad, a fin de procurar la promoción y defensa de sus derechos, considerando los ajustes razonables y la gradualidad en el alcance de tal objetivo.
 
-*ADICIONADO, P.O. 11 DE JULIO DE 2025*
-
 ###### ARTICULO 41 BIS.
+
+*ADICIONADO, P.O. 11 DE JULIO DE 2025*
 
 Las autoridades verificaran el cumplimiento de la Presente Ley; ajustando y mejorando las políticas y los programas públicos.
 

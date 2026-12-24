@@ -503,9 +503,9 @@ El Gobernador del Estado, al enviar a la Legislatura del Estado las iniciativas 
 
 #### CAPÍTULO VI · PLANES MUNICIPALES DE DESARROLLO Y SUS PROGRAMAS
 
-*REFORMADO, G.O. 9. 19 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, G.O. 9. 19 DE DICIEMBRE DE 2025*
 
 Los planes municipales de desarrollo de cada uno de los municipios del Estado deberán tener una visión estratégica integral para el desarrollo sostenible a mediano y largo plazo, armonizados con las estrategias estatales, nacionales e internacionales. Su elaboración y entrega al Congreso del Estado se hará dentro de los primeros cuatro meses, posteriores a la fecha de la toma de posesión de los Ayuntamientos respectivos. Una vez finalizado dicho plazo, el Congreso del Estado, dentro de los dos meses siguientes, procederá a su estudio, análisis y aprobación.
 
@@ -515,9 +515,9 @@ El Plan Municipal contendrá el diagnóstico, objetivos, estrategias, indicadore
 
 Los programas que se deriven del Plan Municipal deberán realizarse conforme a la metodología que implica la Gestión para Resultados. En caso de incumplimiento de la ejecución de cualquiera de las obligaciones a realizar dentro del mismo, se estará a lo dispuesto por el régimen de responsabilidades aplicable.
 
-*REFORMADO, G.O. 9. 19 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, G.O. 9. 19 DE DICIEMBRE DE 2025*
 
 El Plan Municipal de Desarrollo deberá revisarse y, en su caso, actualizarse de acuerdo con las nuevas realidades del municipio, con base a los resultados obtenidos en sus indicadores estratégicos y de gestión, con el seguimiento y evaluación realizados al mismo o cuando haya actualizaciones en el Plan Veracruzano de Desarrollo. La actualización del instrumento de planeación deberá informarse al Congreso del Estado y al COPLADEB, en un plazo de quince días hábiles posteriores a su aprobación por el Cabildo.
 

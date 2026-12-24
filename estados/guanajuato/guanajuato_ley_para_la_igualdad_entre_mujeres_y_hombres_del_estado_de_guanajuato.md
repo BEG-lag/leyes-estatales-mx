@@ -143,9 +143,9 @@ Para la planeación, ejecución, seguimiento y evaluación del presupuesto de lo
 
 Revisión anual de los resultados de los presupuestos
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 10.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de la Honestidad será la encargada de revisar anualmente los resultados de los presupuestos en relación con los programas de las dependencias y entidades de la administración pública estatal en materia de perspectiva de género en su ámbito de competencia. Para dicha revisión se utilizarán los siguientes lineamientos enunciativos y no limitativos:
 
@@ -503,9 +503,9 @@ Las dependencias y entidades de la administración pública estatal y municipal,
 
 Igualdad en el ámbito rural
 
-*REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
 
 A fin de hacer efectiva la igualdad de oportunidades entre mujeres y hombres en el ámbito rural, el Gobierno del Estado promoverá actividades laborales que favorezcan el trabajo de las mujeres y la aplicación efectiva del principio de igualdad salarial y no discriminación en las condiciones de trabajo entre mujeres y hombres, para eliminar la brecha salarial de género en los sectores público, privado y social. En sus objetivos existentes fomentará el acceso a las tecnologías de la información y la comunicación mediante el uso de políticas y actividades dirigidas a la mujer rural, y la aplicación de soluciones tecnológicas alternativas donde no las hubiere.
 
@@ -517,9 +517,9 @@ El titular del Poder Ejecutivo del Estado, a través del Instituto de Seguridad 
 
 Igualdad de oportunidades en el trabajo
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 30.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
 
 . El Gobierno del Estado, los municipios, el sector privado y social en sus ámbitos de competencia desarrollarán actuaciones encaminadas a la generación de igualdad entre mujeres y hombres para eliminar la brecha salarial de género, donde se incluirán de manera enunciativa pero no limitativa, las siguientes:
 
@@ -701,9 +701,9 @@ La Secretaría Ejecutiva será designada por el órgano directivo (sic) la Siste
 
 Coordinación de acciones del Sistema para la Igualdad
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de las Mujeres coordinará las acciones del Sistema para la Igualdad, la determinación de lineamientos para el establecimiento de políticas públicas en materia de igualdad, así como las medidas para vincularlo con otros sistemas de carácter nacional y las demás que sean necesarias para cumplir con los objetivos de la Ley.
 

@@ -22,41 +22,41 @@ numbering_gaps:
 
 #### CAPITULO I · De la Hacienda Pública Municipal
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Para atender las necesidades y la prestación de los servicios públicos del Municipio de Aguascalientes, el Ayuntamiento percibirá los impuestos, derechos, productos, aprovechamientos, contribuciones especiales y participaciones a que se refiere la Ley de Ingresos del propio Municipio en los términos que reglamenta este ordenamiento.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 La Hacienda Pública del Municipio de Aguascalientes se administrará libremente por el Ayuntamiento y el único órgano facultado para recibir los ingresos y canalizar los egresos, será la Secretaría de Finanzas y sus cajas recaudadoras.
 
 Tratándose de la canalización de los egresos el único facultado para ello será la Secretaría de Finanzas.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son impuestos, las prestaciones en dinero o en especie que fije la ley, con carácter general y obligatorio, a cargo de personas físicas y morales, para cubrir los gastos públicos y demás obligaciones a cargo del Ayuntamiento.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son derechos, las contraprestaciones establecidas en la Ley, por los servicios que presta el municipio en sus funciones de derecho público, así como por el uso o aprovechamiento de los bienes del dominio público del municipio.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son productos, los ingresos que perciba el municipio por actividades que no correspondan a sus funciones propias de derechos públicos, así como la explotación o venta de sus bienes patrimoniales, de dominio privado.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son aprovechamientos, los recargos, las multas y los demás ingresos de derecho público que percibe el municipio, no clasificables como impuestos, contribuciones especiales, de derechos, productos y participaciones.
 
@@ -68,9 +68,9 @@ Son participaciones los recursos provenientes de las Entidades Federales y/o Est
 
 Los acuerdos, disposiciones generales, reglamentos o convenios fiscales que se celebren por las autoridades competentes, deberán ajustarse al tenor de esta Ley, requisito sin el cual, carecerán de validez y serán nulos de pleno derecho.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 8o. BIS.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Son Contribuciones Especiales aquéllas que se derivan de la ejecución de una obra o servicio público que previamente hayan sido concertadas con los beneficiarios. No incluyéndose las obras o servicios que se ejecuten totalmente con recursos federales.
 
@@ -90,9 +90,9 @@ Los créditos hacendarios a favor del Ayuntamiento, deberán liquidarse en los t
 
 También queda facultado para establecer mediante convenio, una cuota fija como importe del pago de un impuesto o un derecho que deba calcularse por medio de tasa, siempre y cuando no sea posible su liquidación en los términos previstos por esta Ley o cuando no compense el sostenimiento del interventor, inspector o recaudador que sea indispensable designar.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Secretario de Finanzas queda facultado para aplicar el procedimiento económico que previene el Código Fiscal del Estado.
 
@@ -122,9 +122,9 @@ IV.- Los Decretos que autoricen ingresos extraordinarios o especiales; y
 
 V.- Los reglamentos que organicen los servicios administrativos necesarios para la recaudación y control de los ingresos y egresos.
 
-*REFORMADO PRIMER PARRAFO, P.O. 3 DE MARZO DE 1991*
-
 ###### ARTICULO 16.
+
+*REFORMADO PRIMER PARRAFO, P.O. 3 DE MARZO DE 1991*
 
 Son autoridades fiscales del Municipio:
 
@@ -164,9 +164,9 @@ III.- Celebrar convenios con los gobiernos federal y estatales para la recaudaci
 
 IV.- Los demás que otorgue la Ley.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son facultades del Presidente Municipal:
 
@@ -224,9 +224,9 @@ III.- Las demás que le confieren las leyes y reglamentos respectivos.
 
 IV.- Las demás que le otorgue la Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MARZO DE 2023*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MARZO DE 2023*
 
 La Secretaría de Finanzas Públicas Municipales, también referida en esta ley como Secretaría de Finanzas, es el único órgano de recaudación de los ingresos municipales y su titular goza de las siguientes facultades y obligaciones:
 
@@ -350,9 +350,9 @@ Lo dispuesto en este inciso no modifica los procedimientos para determinar o est
 
 XXIII.- Las demás que le otorguen otras leyes o disposiciones fiscales.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son facultades de los Delegados y Comisarios Municipales:
 
@@ -366,27 +366,27 @@ IV.- Poner a consideración del Secretario de Finanzas las directrices, normas y
 
 V.- En general, ejecutar las facultades que expresamente les reconozcan las disposiciones fiscales y las que el Secretario de Finanzas les confiera.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Previo acuerdo respectivo, el Secretario de Finanzas puede delegar sus funciones de inspección, intervención y recaudación al servidor o servidores públicos que considere conveniente.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Secretario de Finanzas está facultado para ordenar la verificación de los datos que los contribuyentes estén obligados a proporcionarle, para cuantificar concretamente el monto del crédito fiscal del caso.
 
-*REFORMADO, P.O. 3 DE MARZO DE 1991*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 3 DE MARZO DE 1991*
 
 Independientemente de la facultad de aplicar el procedimiento económico-coactivo, el Tesorero está facultado para aplicar las medidas de apremio necesario para lograr la liquidación de los créditos fiscales. Tales medidas consisten en la amonestación, el apercibimiento, la multa y clausura o cancelación.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los acuerdos tomados por el Secretario de Finanzas, con base en las facultades expresas que le otorga la Ley, tienen carácter obligatorio para los contribuyentes, una vez que sean publicados en el Periódico Oficial del Estado.
 
@@ -400,9 +400,9 @@ La obligación fiscal es la relación que existe entre la persona, física y mor
 
 Para los efectos de esta Ley, la obligación fiscal nace en el momento en que el contribuyente se ubica dentro de la hipótesis jurídica y sólo se extingue mediante pago, sin perjuicio de las causas especiales previstas expresamente por la Ley.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son obligaciones de los contribuyentes:
 
@@ -432,9 +432,9 @@ X.- Los contribuyentes sujetos a pagos periódicos presentarán al efectuar sus 
 
 Los contribuyentes que no cumplan con las obligaciones señaladas en esta Ley, serán sujetos de las sanciones que, en su caso señalen las Leyes Municipales.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 El crédito fiscal es la obligación determinada en cantidad líquida y deberá pagarse en la fecha o dentro del plazo señalado en las disposiciones respectivas.
 
@@ -480,9 +480,9 @@ V.- Las personas físicas o morales que ofrezcan espectáculos y diversiones pú
 
 Para que una autorización o licencia expedida por la Presidencia Municipal y que apareje el nacimiento de una obligación fiscal, surta efectos, deberá ir acompañada del comprobante de pago respectivo.
 
-*REFORMADO, P.O. 9 DE FEBRERO DE 2009*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 9 DE FEBRERO DE 2009*
 
 El incumplimiento de las obligaciones señaladas por esta Ley, trae aparejada la imposición de una sanción económica, de un 25% a un 100% del monto total de crédito hacendario de que se trate.
 
@@ -494,9 +494,9 @@ La extemporaneidad en el pago de créditos fiscales, da nacimiento a un crédito
 
 Tratándose de conceptos fiscales integrados por suerte principal y accesorios, el pago de los mismos deberá abonarse en primer término a los accesorios y el sobrante, a la liquidación de la suerte principal.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Son responsables solidarios:
 
@@ -536,17 +536,17 @@ X.- Las demás personas que señalen las leyes fiscales.
 
 En los casos de responsabilidad solidaria los responsables quedan obligados a cubrir la totalidad de los créditos fiscales y por lo tanto el fisco puede exigir en cualquiera de ellos simultáneamente o separadamente el cumplimiento dentro de las obligaciones fiscales.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Secretario de Finanzas está facultado para exigir a los contribuyentes que garanticen el pago de los créditos fiscales, cuando exista temor fundado de que posteriormente no se haga.
 
 Si requerido para garantizar, el contribuyente no otorga la garantía del caso en un plazo detrás días, se procederá a embargar precautoriamente, exclusivamente como medio de garantía.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 Para los efectos fiscales se considera domicilio de los sujetos pasivos y responsables solidarios, el que establezcan las leyes fiscales y a falta de disposición de dichas leyes, los siguientes:
 
@@ -628,9 +628,9 @@ VI.- Los funcionarios y empleados públicos que autoricen algún acto jurídico 
 
 ##### SECCION CUARTA · De la Base
 
-*REFORMADO, P.O. 28 DE MARZO DE 2023*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2023*
 
 Se tomará como base gravable de este impuesto, el valor catastral, de los predios o de las construcciones, en su costo, de conformidad con los valores remitidos anualmente a la Secretaría de Finanzas Públicas Municipales por parte del Instituto Catastral del Estado o análogo en términos de ley.
 
@@ -640,9 +640,9 @@ En el caso de que con posterioridad al inicio del ejercicio fiscal se advierta u
 
 Todo predio, que por causas imputables al sujeto de este impuesto, haya permanecido oculto a la acción fiscal de la autoridad o que hubiera estado tributando sobre un valor catastral inferior al que le corresponda en los términos de la ley, deberá tributar sobre la base del valor que la autoridad catastral o la Secretaría de Finanzas Públicas Municipales le haya determinado inmediatamente después de haberse tenido la noticia de su descubrimiento, más el cobro de dicho impuesto o de las diferencias del mismo por el término de 5 (cinco) años anteriores, recargos y multas que procedan, salvo que el sujeto demuestre que la omisión data de fecha posterior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2021*
-
 ###### ARTICULO 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2021*
 
 El impuesto predial, se determinará y liquidará de acuerdo con las tasas y cuotas que establezca anualmente la ley de ingresos.
 
@@ -660,15 +660,15 @@ III.- Cuando por cualquier circunstancia la base con que esté tributando un pre
 
 IV.- Cuando con motivo de la aplicación de las tablas de valores, se practique un avalúo que se acerque más al valor comercial.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Cuando no sea posible determinar el valor catastral aplicable al inmueble, la Secretaría de Finanzas, con apoyo en los elementos de que disponga, determinará el valor que sirva de base, el que deberá ser lo más apegado posible a su valor comercial, el valor así determinado surtirá los efectos del valor catastral.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2023*
-
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2023*
 
 La nueva base surtirá efectos:
 
@@ -688,9 +688,9 @@ V.- Por cualquiera de las circunstancias que establezca la Ley de Catastro del E
 
 Este Impuesto se liquidará de conformidad con las cuotas y tasas, que al efecto señale la Ley de Ingresos del Municipio.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 1994*
-
 ###### ARTICULO 49.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 1994*
 
 Este impuesto se pagará en forma anual dentro del periodo comprendido del mes de enero al último día hábil del mes de marzo.
 
@@ -742,9 +742,9 @@ Para los efectos de este impuesto, se estará a las definiciones que sobre diver
 
 ##### SECCION SEPTIMA · De la Liquidación
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 La Secretaría de Finanzas deberá determinar el monto del impuesto, de conformidad con las respectivas bases, tasa o cuotas que al efecto establezca esta Ley, y la Ley de Ingresos del Municipio.
 
@@ -752,9 +752,9 @@ La Secretaría de Finanzas deberá determinar el monto del impuesto, de conformi
 
 Tratándose de cementerios, el impuesto a pagar durante el año, se liquidará sobre el valor catastral de la parte que no hubiese sido enajenada, el mes de enero del ejercicio de que se trate. A este efecto durante el primer mes de cada año, los sujetos del impuesto manifestarán la superficie que hubieren vendido el año anterior.
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 En los casos de excedencias o de predios no empadronados, de construcciones, reconstrucciones o de ampliaciones no manifestadas; la liquidación comprenderá cinco años anteriores a la fecha de su descubrimiento por cualquier causa o motivo, salvo que el contribuyente pruebe que tales hechos u omisiones datan de fecha más reciente.
 
@@ -786,15 +786,15 @@ III.- De fusión, subdivisión y fraccionamiento de predios.
 
 Se tendrá por cumplida esta obligación, respecto de la fracción I, con la presentación de los avisos exigidos por esta Ley, para el pago del impuesto sobre adquisición de inmuebles; y para las fracciones II y III, con los avisos que señala la Ley de Catastro del Estado.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 59.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los sujetos del impuesto deberán manifestar a la Secretaría de Finanzas sus cambios de domicilio dentro de los quince días siguientes (sic) aquél en que se efectúen, si no lo hicieren, se tendrá como domicilio para todos los efectos legales, el que hubieren señalado anteriormente o, en su defecto el predio mismo.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 60.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Las autoridades judiciales o administrativas previamente al remate del inmueble, recabarán de la Secretaría de Finanzas un informe de los créditos fiscales que con motivo de tal inmueble se hayan originado hasta la fecha de la subasta.
 
@@ -814,9 +814,9 @@ Si transcurrido dicho plazo, no se expresan los datos o no se presentan los docu
 
 DEL OBJETO
 
-*REFORMADO, P.O. 8 DE MARZO DE 2010*
-
 ###### ARTICULO 62.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2010*
 
 Para los efectos de esta Ley se entiende por adquisición la que se derive de:
 
@@ -852,9 +852,9 @@ CAPITULO (SIC) 63.- Están obligados al pago de este impuesto, las personas fís
 
 DE LA BASE
 
-*REFORMADO, P.O. 8 DE MARZO DE 2010) (F. DE E., P.O. 5 DE ABRIL DE 2010*
-
 ###### ARTICULO 64.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2010) (F. DE E., P.O. 5 DE ABRIL DE 2010*
 
 Será base para el pago de impuesto, el avalúo para efectos fiscales, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere realizado dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo podrá ser a elección del adquiriente:
 
@@ -900,9 +900,9 @@ Para los fines de esta Ley se considera que el usufructo y la nuda propiedad tie
 
 DE LA TASA
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
-
 ###### ARTICULO 65.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
 
 Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas que al efecto señale la Ley de Ingresos del Municipio.
 
@@ -910,9 +910,9 @@ Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas q
 
 DEL PAGO
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 El pago del impuesto deberá hacerse dentro de los quince días siguientes a aquél en el que se realice cualquiera de los supuestos que a continuación se señalan:
 
@@ -932,9 +932,9 @@ El contribuyente podrá pagar el importe por anticipado.
 
 DE LAS EXENCIONES
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 67.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 No se pagará el impuesto establecido en ésta Ley:
 
@@ -948,9 +948,9 @@ II.- En las transmisiones de bienes y derechos que por rescisión del contrato v
 
 DE LA RESPONSABILIDAD SOLIDARIA
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
 
 En las adquisiciones que se hagan constar en escritura pública los notarios, jueces, corredores y demás fedatarios que por disposición legal tengan funciones notariales, harán contar (sic) el impuesto en la escritura y lo enterarán mediante declaración en la oficina autorizada que corresponda en el domicilio por todas las adquisiciones aun cuando no haya impuesto a enterar.
 
@@ -962,9 +962,9 @@ El enajenante responde solidariamente del impuesto que deba pagar el adquirente.
 
 DE LAS OBLIGACIONES DE TERCEROS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MARZO DE 2023*
-
 ###### ARTICULO 69.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MARZO DE 2023*
 
 Para los efectos del Artículo 66, los notarios públicos o quienes hagan sus veces y los funcionarios públicos, deberán dar aviso a la Secretaría de Finanzas Públicas Municipales y de los actos o contratos en que intervengan y que resulten gravados con este impuesto.
 
@@ -972,9 +972,9 @@ Para los efectos del Artículo 66, los notarios públicos o quienes hagan sus ve
 
 Los particulares tendrán la misma obligación, tratándose de escrituras otorgadas fuera del Estado.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
 
 Los avisos a que se refiera el artículo anterior, se harán en las formas aprobadas por las autoridades fiscales, debiendo proporcionar los datos que las mismas indiquen.
 
@@ -982,9 +982,9 @@ Tratándose de operaciones sobre inmuebles se acompañarán el plano catastral c
 
 Estos documentos deberán contener los datos actualizados hasta el mes en que los jueces y notario autoricen la escritura, actos o contratos.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
-
 ###### ARTICULO 71.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
 
 Los avisos deberán presentarse ante la autoridad fiscal dentro de los treinta días siguientes a la fecha del documento en que haga constar el acto o contrato.
 
@@ -996,9 +996,9 @@ Si transcurrido dicho término no se presenta la documentación requerida, se te
 
 De las Exenciones
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
-
 ###### ARTICULO 72.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 1991*
 
 Los notarios o quienes hagan sus veces los registradores y las autoridades competentes, no expedirán testimonio, ni registrarán o darán trámite a actos o contratos en que intervengan, o documentos que se les presenten, si no se les comprueba el pago de este impuesto.
 
@@ -1028,19 +1028,19 @@ II a IV.-.
 
 *N. DE E. EL PRESENTE ARTICULO HABIA SIDO DEROGADO MEDIANTE DECRETO NUMERO 84, PUBLICADO EN EL P.O. DE 24 DE FEBRERO DE 1991, SIN EMBARGO, POR DECRETO NUMERO 95, PUBLICADO EN EL P.O. DE 2 DE NOVIEMBRE DE 1997, ES REFORMADO; MOTIVO POR EL CUAL, SE DEJA A CONSIDERACION DEL USUARIO.*
 
-*REFORMADO PRIMER PARRAFO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 76.
+
+*REFORMADO PRIMER PARRAFO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Para los efectos del Artículo 69, los notarios públicos o quienes hagan sus veces y los funcionarios públicos, deberán dar aviso a la Secretaría de Finanzas de los actos o contratos en que intervengan y que resulten gravados con este impuesto.
 
 ...
 
+###### ARTICULO 77.
+
 *N. DE E. EL PRESENTE ARTICULO HABIA SIDO DEROGADO MEDIANTE DECRETO NUMERO 84, PUBLICADO EN EL P.O. DE 24 DE FEBRERO DE 1991, SIN EMBARGO, POR DECRETO NUMERO 95, PUBLICADO EN EL P.O. DE 2 DE NOVIEMBRE DE 1997, ES REFORMADO; MOTIVO POR EL CUAL, SE DEJA A CONSIDERACION DEL USUARIO.*
 
 *REFORMADO PRIMER PARRAFO, P.O. 2 DE NOVIEMBRE DE 1997*
-
-###### ARTICULO 77.
 
 Los avisos a que se refiere el artículo anterior, se harán en las formas aprobadas por la Secretaría de Finanzas, debiendo proporcionar los datos que las mismas indiquen.
 
@@ -1062,9 +1062,9 @@ Los avisos a que se refiere el artículo anterior, se harán en las formas aprob
 
 *N. DE E. EL PRESENTE ARTICULO HABIA SIDO DEROGADO MEDIANTE DECRETO NUMERO 84, PUBLICADO EN EL P.O. DE 24 DE FEBRERO DE 1991, SIN EMBARGO, POR DECRETO NUMERO 95, PUBLICADO EN EL P.O. DE 2 DE NOVIEMBRE DE 1997, ES REFORMADO; MOTIVO POR EL CUAL, SE DEJA A CONSIDERACION DEL USUARIO.*
 
-*REFORMADO PRIMER PARRAFO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 80.
+
+*REFORMADO PRIMER PARRAFO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los avisos deberán presentarse ante la Secretaría de Finanzas, dentro de los treinta días siguientes a la fecha del documento en que se haga constar el acto o contrato.
 
@@ -1098,9 +1098,9 @@ Es base de este impuesto el valor del beneficio obtenido en proporción a la obr
 
 ##### SECCION CUARTA · Del Pago
 
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 85.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
 
 Este impuesto causará y pagará de conformidad con lo establecido en el Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda para el Estado de Aguascalientes.
 
@@ -1114,17 +1114,17 @@ Quedan exceptuadas de pago de este impuesto, las dependencias de la Federación,
 
 ##### SECCION PRIMERA · Del Objeto
 
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 87.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
 
 Es el objeto de este impuesto, la propiedad, posesión y explotación de los juegos y aparatos accionados por monedas, fichas, tarjetas de recarga o cualesquiera otro medio que permitan su funcionamiento; así como espectáculos públicos.
 
 ##### SECCION SEGUNDA · De los Sujetos
 
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 88.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
 
 Son sujetos de este impuesto, las personas físicas o morales que ostenten la propiedad, la posesión respecto a la explotación de juegos, espectáculos públicos y aparatos mecánicos o electromecánicos mencionados en el artículo anterior.
 
@@ -1158,35 +1158,35 @@ VI.- Las cantidades que se paguen por el derecho a reservar localidades en los e
 
 ##### SECCION QUINTA · Obligaciones de los Contribuyentes
 
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2018*
 
 Las personas físicas o morales que organicen, exploten, administren u ostenten la propiedad o posesión de espectáculos o diversiones publicas deberán otorgar fianzas, a satisfacción de la Secretaría de Finanzas, cuando soliciten su permiso, la que perderán en caso de cancelar. Asimismo exhibirán ante la Secretaría de Finanzas el boletaje que se utilizará para permitir el acceso al público a efecto de que sea autorizado y sellado.
 
 En caso de que se sorprenda un boletaje no autorizado por la Secretaría de Finanzas, se impondrá a la persona física o moral correspondiente una infracción consistente en el importe de diez a quinientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de cometerse la violación.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los contribuyentes que utilicen sistemas mecánicos o electrónicos para la venta de boletaje que se utilice para permitir el acceso del público están obligados a permitir la inspección de las mismas por parte de los inspectores o interventores nombrados por la Secretaría de Finanzas.
 
 ##### SECCION SEXTA · De la Responsabilidad Solidaria
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 93.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los propietarios de los inmuebles donde se autorice a las empresas para celebrar espectáculos o diversiones públicas, son solidariamente responsables de los créditos fiscales que causen dichos eventos, por lo que deberán exigir a los empresarios que exhiban la autorización municipal y en su caso el comprobante de garantía que el Secretario de Finanzas les expida.
 
-*DEROGADO, P.O. 14 DE AGOSTO DE 1988*
-
 #### CAPITULO V
 
-*DEROGADA, P.O. 14 DE AGOSTO DE 1988*
+*DEROGADO, P.O. 14 DE AGOSTO DE 1988*
 
 ##### SECCION PRIMERA
+
+*DEROGADA, P.O. 14 DE AGOSTO DE 1988*
 
 ###### ARTICULO 94.
 
@@ -1224,9 +1224,9 @@ Los propietarios de los inmuebles donde se autorice a las empresas para celebrar
 
 #### CAPITULO VI
 
-*DEROGADA, P.O. 14 DE AGOSTO DE 1988*
-
 ##### SECCION PRIMERA
+
+*DEROGADA, P.O. 14 DE AGOSTO DE 1988*
 
 ###### ARTICULO 99.
 
@@ -1306,29 +1306,29 @@ La prestación de este servicio apareja un derecho que deberá liquidarse en la 
 
 ##### SECCION UNICA
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 110.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Son sujetos de este derecho, los usuarios, personas físicas o morales, que detenten, cualquiera que sea su título, el predio o la construcción objeto de la prestación de los servicios públicos de agua potable.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 111.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Para los efectos de esta Ley, se considera objeto del servicio público de agua potable: la operación, administración, mantenimiento y rehabilitación de la infraestructura necesaria que incluya la captación de aguas superficiales y/o subterráneas, su potabilización, conducción y distribución y se causarán independientemente de los derechos de conexión estipulados en la Ley de Ingresos Municipal, para el Ejercicio Fiscal que corresponda.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 112.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 La prestación del servicio de agua potable deberá solicitarse en la forma y términos que prevenga el Reglamento que crea el Organismo Público Descentralizado "Modelo Integral de Aguas de Aguascalientes" y demás ordenamientos jurídicos aplicables.
 
 Los Derechos a que se refiere este capítulo, se pagarán conforme a las cuotas que en cada caso fije el Congreso del Estado en la Ley de Ingresos para el Municipio de Aguascalientes del año que corresponda. Las cuotas se actualizarán mensualmente en términos de lo que disponga la citada Ley de Ingresos la cual también fijará el plazo para su pago.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 113.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Los propietarios, poseedores, arrendatarios o encargados del predio o establecimiento, tendrán el carácter de depositarios del aparato medidor de consumo de agua potable y como tales, están obligados a guardar de él en los términos que previene el Reglamento que crea el Organismo Público Descentralizado "Modelo Integral de Aguas de Aguascalientes" y demás ordenamientos jurídicos aplicables, sin perjuicio de la responsabilidad objetiva que se les pueda fincar.
 
@@ -1338,27 +1338,27 @@ Los propietarios o poseedores, cualquiera que sea su título, de un predio o con
 
 Los notarios o funcionarios públicos con injerencia en operaciones jurídicas de traslado de dominio, no deberán autorizarlo sin que previamente se muestre el recibo de pago por el servicio de agua potable.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Las personas físicas o morales, que en los términos de la ley, estén obligadas a solicitar la prestación del servicio de agua potable, deberán hacerlo en la forma y términos que al efecto disponga el organismo operador del servicio público y surtirá los efectos de contrato de prestación de servicios, con las implicaciones jurídicas del caso, sujetándolo al pago de los derechos previstos en la Ley de Ingresos para el Municipio de Aguascalientes del año que corresponda.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 11 DE OCTUBRE DE 2023*
-
 #### CAPITULO V · De Servicios de Alcantarillado Sanitario y Tratamiento de Aguas Residuales
+
+*REFORMADA SU DENOMINACIÓN, P.O. 11 DE OCTUBRE DE 2023*
 
 ##### SECCION UNICA
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Son sujetos de este derecho, el propietario y/o poseedor del predio cuyo albañal deba conectarse a la red de alcantarillado y saneamiento de aguas residuales.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Se consideran objeto de este derecho, la prestación de los siguientes servicios públicos:
 
@@ -1368,9 +1368,9 @@ El derecho previsto en el párrafo anterior, se causará independientemente de l
 
 II. Servicio de tratamiento de aguas residuales que comprende la operación, administración, mantenimiento y rehabilitación de la infraestructura necesaria para el tratamiento de aguas residuales y lodos mediante la cual se remueven y reducen las cargas contaminantes.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Los Derechos a que se refiere este capítulo, se causarán conforme a las cuotas que en cada caso fije el Congreso del Estado en la Ley de Ingresos para el Municipio de Aguascalientes del año que corresponda, y deberán de pagarse ante el organismo operador del agua potable. Las cuotas se actualizarán mensualmente en términos de lo que disponga la citada Ley de Ingresos la cual también fijará el plazo para su pago.
 
@@ -1412,15 +1412,15 @@ Para lograr lo anterior, deberán remitir copia del contrato de compraventa a la
 
 Los fraccionamientos tienen obligación de ceder a título gratuito al Municipio para destinarlo a parques, mercados, escuelas, puestos de policía u otros servicios públicos similares, el porciento de donación que establece el Artículo 48 de la Ley de Fraccionamiento, Relotificación, Fisión y Subdivisión de Terrenos del Estado de Aguascalientes.
 
-*REFORMADA SU DENOMINACION, P.O. 14 DE AGOSTO DE 1988*
-
 #### CAPITULO VIII · Por Servicios de Recepción de Basura en Contenedores y Transportación de Materiales
+
+*REFORMADA SU DENOMINACION, P.O. 14 DE AGOSTO DE 1988*
 
 ##### SECCION UNICA
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
-
 ###### ARTICULO 125.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1988*
 
 El servicio de recepción de basura en contenedores se pagará por quienes habitan las viviendas a las que beneficie su instalación, entregando por una sola vez o en la forma que convengan con el Ayuntamiento, la cantidad de dinero que se determine conforme al costo del recipiente en el momento de su instalación y al número de viviendas beneficiadas. El de transportación de materiales u objetos se pagará por quienes lo soliciten entregando la cantidad de dinero que se determine conforme a lo que establezca la Ley de Ingresos.
 
@@ -1440,9 +1440,9 @@ Los servicios que prestan los Rastros Municipales, causarán derechos de conform
 
 Por la autorización del sacrificio de ganado en mataderos particulares que funcionen con permiso, se aplicará el 50% de las cuotas que al efecto señale la Ley de Ingresos Municipal.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 129.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Todos los derechos estipulados en este capítulo, deberán pagarse antes de que se presten los servicios, en la Secretaría de Finanzas o en sus oficinas recaudadoras autorizadas, en los lugares donde se presten tales servicios.
 
@@ -1474,9 +1474,9 @@ VII.- Servicios especiales.
 
 En los panteones particulares únicamente se causarán los derechos relativos a los servicios a que se refieren las fracciones II, III, V y VI de este Artículo.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 131 BIS.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 La prestación de servicios que se refiere la fracción I del artículo anterior, comprende la expedición de permisos para uso de nichos observándose en su caso, las demás disposiciones legales aplicables.
 
@@ -1516,15 +1516,15 @@ Los Derechos que establece el artículo anterior, se fijarán tomando en cuenta 
 
 (DEROGADO, P.O. 16 DE DICIEMBRE DE 2019)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE NOVIEMBRE DE 2023*
-
 #### CAPITULO XII · Por Sistema de Cooperación
+
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE NOVIEMBRE DE 2023*
 
 ##### SECCION UNICA
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
-
 ###### ARTICULO 139.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 El objeto, sujeto, base, tarifa, época de pago y sistema de recaudación de contribuciones de obras y servicios realizadas (sic) por sistema de cooperación, se regirá por el Código Urbano para el Estado de Aguascalientes.
 
@@ -1568,41 +1568,41 @@ El objeto, sujeto, base, tarifa, época de pago y sistema de recaudación de con
 
 Los servicios prestados por la Dirección de Seguridad Pública y Vialidad, serán retribuidos conforme a las tarifas que a efecto señale la Ley de Ingresos del Municipio.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 148 BIS.
+
+*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2017*
 
 Quedarán exentos del pago de derechos generados por el uso de la pensión a cargo del municipio, los propietarios que tengan el carácter de víctimas u ofendidos de un delito, de los vehículos asegurados por la autoridad ministerial, judicial o administrativa; siempre que dichos vehículos hayan sido el objeto de apropiamiento de dicho delito.
 
-*ADICIONADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2020*
-
 #### CAPITULO XIV · Por el Servicio Integral de Iluminación Municipal
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN,P.O. 31 DE DICIEMBRE DE 2020*
+*ADICIONADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2020*
 
 ##### SECCIÓN ÚNICA
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN,P.O. 31 DE DICIEMBRE DE 2020*
 
 ###### ARTICULO 148 TER.
 
-Será objeto de los Derechos a que se refiere este Capítulo, la expedición por parte de funcionarios o empleados del Municipio, de toda clase de Certificaciones, Actas, Legalizaciones y Copias de Documentos existentes en los archivos de las oficinas municipales.
-
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Será objeto de los Derechos a que se refiere este Capítulo, la expedición por parte de funcionarios o empleados del Municipio, de toda clase de Certificaciones, Actas, Legalizaciones y Copias de Documentos existentes en los archivos de las oficinas municipales.
 
 ###### ARTICULO 148 QUATER.
 
-Los Derechos que establece el artículo anterior, se fijarán tomando en cuenta el número de hojas en que se hagan constar los Certificados, Certificaciones, Actas, Legalizaciones y Copias, además la mayor o menor dificultad y tiempo que tenga que emplearse en la búsqueda del documento que ha de copiarse o sea necesario consultar.
-
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Los Derechos que establece el artículo anterior, se fijarán tomando en cuenta el número de hojas en que se hagan constar los Certificados, Certificaciones, Actas, Legalizaciones y Copias, además la mayor o menor dificultad y tiempo que tenga que emplearse en la búsqueda del documento que ha de copiarse o sea necesario consultar.
 
 ###### ARTICULO 148 QUINQUIES.
 
-El objeto de este derecho será el Servicio Integral de Iluminación Municipal, el que se presta en calles, plazas, jardines y todos aquellos lugares de uso común, y los ingresos que se perciban por su recaudación se destinarán al pago de dicho servicio y, en su caso, a su mantenimiento y mejoramiento, en colaboración con los contribuyentes beneficiados.
-
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
+El objeto de este derecho será el Servicio Integral de Iluminación Municipal, el que se presta en calles, plazas, jardines y todos aquellos lugares de uso común, y los ingresos que se perciban por su recaudación se destinarán al pago de dicho servicio y, en su caso, a su mantenimiento y mejoramiento, en colaboración con los contribuyentes beneficiados.
+
 ###### ARTICULO 148 SEXIES.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La tarifa mensual correspondiente al Servicio Integral de Iluminación Municipal, será la obtenida como resultado de dividir el costo anual global actualizado por el Municipio en la prestación de este servicio, entre el número de cuentas catastrales registradas en el Municipio. El resultado será dividido entre doce y el importe que resulte de esta operación será el que se cobre al usuario.
 
@@ -1624,21 +1624,21 @@ Las facilidades administrativas de cobro, beneficios fiscales o políticas de de
 
 Los propietarios o poseedores de predios rústicos o urbanos que no estén registrados en las cuentas catastrales del Municipio, pagarán la tarifa resultante mencionada en este artículo, mediante el recibo que para tal efecto expida la Secretaria de Finanzas Publicas de este Municipio.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 148 SEPTIES.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Servicio Integral de Iluminación Municipal se causará mensualmente. El pago se hará dentro de los primeros diez días siguientes al mes en que se cause el pago, cuando se haga en las oficinas de la Secretaría de Finanzas Públicas de este Municipio o en las instituciones autorizadas para tal efecto.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 148 OCTIES.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Para efectos del cobro de este servicio, el Municipio podrá celebrar convenios con la compañía o empresa suministradora del servicio de energía eléctrica en el Municipio. En estos casos se deberá incluir el importe de este servicio, en el documento que para tal efecto expida la compañía o la empresa, debiéndose pagar conjuntamente con el recibo de energía eléctrica, en el plazo y en las oficinas autorizadas por esta última.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 148 NONIES.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Son sujetos al pago de este servicio los propietarios o poseedores de predios urbanos o rústicos ubicados en el área territorial municipal.
 

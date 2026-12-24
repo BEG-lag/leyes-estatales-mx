@@ -19,15 +19,15 @@ congress_last_reform: '2009-05-09'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-(REF. DEC. 282, P.O. 10, 22 FEBRERO 2014)
-
 ###### Artículo 1.
+
+(REF. DEC. 282, P.O. 10, 22 FEBRERO 2014)
 
 La presente Ley es de orden público, interés social y de observancia general, y tiene por objeto regular y garantizar la igualdad entre mujeres y hombres, así como proponer los lineamientos y mecanismos institucionales que orienten al Estado hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el sexo.
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 2.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 Son principios rectores de la presente Ley: la igualdad, la no discriminación, la equidad y todos aquellos contenidos en los tratados internacionales de los que el Estado mexicano sea parte, la Constitución Política de los Estados Unidos Mexicanos y la particular del Estado.
 
@@ -35,9 +35,9 @@ Son principios rectores de la presente Ley: la igualdad, la no discriminación, 
 
 Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio estatal, que por razón de su género, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión o capacidades diferentes, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad que esta Ley tutela.
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 4.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 En lo no previsto en esta Ley, se aplicará en forma supletoria la Convención para la Eliminación de toda forma de Discriminación contra la Mujer, la Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer, y en lo conducente, las disposiciones de la Ley Orgánica de la Comisión de Derechos Humanos del Estado de Colima, de la Ley del Instituto Colimense de las Mujeres y los demás Ordenamientos aplicables en la materia.
 
@@ -287,9 +287,9 @@ En el diseño, elaboración, aplicación, evaluación y seguimiento de los instr
 
 La Secretaría de Desarrollo Social es la dependencia del Ejecutivo Estatal encargada de la aplicación del Sistema y el Programa, a través de los órganos correspondientes.
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 20.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 El Instituto Colimense de las Mujeres, a través de su Consejo Directivo, sin menoscabo de las atribuciones que le confiere la Ley específica que lo rige, tendrá a su cargo la coordinación y ejecución del Sistema Estatal, la aplicación del Programa Estatal, así como la determinación de lineamientos para el establecimiento de políticas públicas en materia de igualdad, y las demás que sean necesarias para cumplir con los objetivos de la presente Ley.
 
@@ -303,15 +303,15 @@ Además de las funciones encomendadas a la Comisión en el párrafo anterior, la
 
 ENTRE MUJERES Y HOMBRES
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 22.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 El Sistema Estatal para la Igualdad entre Mujeres y Hombres, es un conjunto orgánico y articulado de estructuras, relaciones funcionales, métodos y procedimientos que establecen las dependencias y las entidades del sector público estatal entre sí, con las autoridades municipales, así como con las organizaciones de la sociedad civil, instituciones académicas y de investigación, a fin de efectuar acciones de común acuerdo destinadas a la promoción y procuración de la igualdad entre mujeres y hombres.
 
-(ADIC. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 22 Bis.
+
+(ADIC. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 El Estado y los Municipios se coordinarán para la integración y funcionamiento del Sistema Estatal, con el objeto de implementar políticas y programas, instrumentos, servicios y acciones interinstitucionales relativas a la igualdad entre mujeres y hombres y la erradicación de estereotipos.
 
@@ -335,9 +335,9 @@ VII. Impulsar la participación de la sociedad civil en la promoción de la igua
 
 VIII. Las demás que se requieran para el cumplimiento de los objetivos del Sistema Estatal y las que determinen las disposiciones generales aplicables.
 
-(ADIC. DEC. 410, P.O. 54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 23 Bis.
+
+(ADIC. DEC. 410, P.O. 54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 Además de las atribuciones previstas en el artículo anterior, al Consejo Directivo del Instituto Colimense de las Mujeres, le corresponderá:
 
@@ -393,15 +393,15 @@ VIII. Elaborar y recomendar estándares que garanticen la transmisión en los me
 
 IX. Impulsar acciones de coordinación entre las distintas dependencias del gobierno para formar y capacitar en materia de igualdad entre hombres y mujeres a los servidores públicos.
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 25.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 Los gobiernos municipales coadyuvarán, en el ámbito de sus respectivas competencias y en los términos de los acuerdos de coordinación que celebren con el Instituto Colimense de la Mujer, a la consolidación y funcionamiento del Sistema Estatal. Asimismo, planearán, organizarán y desarrollarán sistemas municipales de igualdad entre mujeres y hombres, procurando su participación programática en el Sistema Estatal.
 
-(ADIC. DEC. 410, P.O. 54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 25 Bis.
+
+(ADIC. DEC. 410, P.O. 54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 Los sistemas municipales se integrarán con el número de miembros de acuerdo a las circunstancias de cada Municipio, debiendo participar el Presidente.
 
@@ -419,23 +419,23 @@ II. Determinación de las acciones de orientación, estímulo y apoyo que dichos
 
 #### CAPÍTULO CUARTO · DEL PROGRAMA ESTATAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 27.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 El Programa Estatal para la Igualdad entre Mujeres y Hombres será elaborado por el Instituto Colimense de las Mujeres y tomará en cuenta las necesidades del Estado y los Municipios, así como las particularidades de la desigualdad en cada región. Este Programa se derivará del Plan Estatal de Desarrollo e impactará a favor de la igualdad entre hombres y mujeres, en todos los instrumentos que se deriven de la aplicación de la Ley de Planeación para el Desarrollo del Estado de Colima.
 
 El Programa establecerá metas de mediano y largo alcance, indicará los objetivos, estrategias y líneas de acción prioritarias, así como las estrategias, líneas de acción, metas y objetivos para lograr la transversalidad; tomando en cuenta los criterios e instrumentos de la Política Estatal de igualdad en congruencia con los programas nacionales. +
 
-(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
-
 ###### Artículo 27 Bis.
+
+(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
 
 Las acciones propuestas por el Programa Estatal se implementarán a través de la autoridad competente, de acuerdo a los principios rectores establecidos en los artículos precedentes, convocando la más amplia participación de la sociedad civil.
 
-(ADIC. DEC. 410, P.O. 54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 27 Bis 1.
+
+(ADIC. DEC. 410, P.O. 54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 Los informes anuales del Gobernador del Estado deberán contener el estado que guarda la ejecución del Programa Estatal, así como las demás acciones relativas al cumplimiento de lo establecido en la presente Ley.
 
@@ -449,9 +449,9 @@ El Instituto Colimense de las Mujeres deberá revisar el Programa Estatal cada t
 
 DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 29.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 La Política Estatal a que se refiere el Título III de la presente Ley, definida en el Programa Estatal y encausada a través del Sistema Estatal, deberá desarrollar acciones interrelacionadas para alcanzar los objetivos que deben marcar el rumbo de la igualdad entre mujeres y hombres, conforme a los objetivos operativos y acciones específicas a que se refiere este título.
 
@@ -471,9 +471,9 @@ V. La supervisión para asegurar que la perspectiva de género sea integrada en 
 
 EN LA VIDA ECONÓMICA ESTATAL
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 30.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 Será objetivo de la Política Estatal el fortalecimiento de la igualdad en la vida económica, para lo cual las autoridades en el ámbito de sus respectivas competencias deberán:
 
@@ -551,15 +551,15 @@ XI. Establecer estímulos y certificados de igualdad que se concederán anualmen
 
 XII. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación.
 
-(REF. DEC. 179, P.O. 78, 26 NOVIEMBRE 2022)
-
 #### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA PARITARIA
+
+(REF. DEC. 179, P.O. 78, 26 NOVIEMBRE 2022)
 
 DE LAS MUJERES Y LOS HOMBRES
 
-(REF. DEC. 179, P.O. 78, 26 NOVIEMBRE 2022)
-
 ###### Artículo 32.
+
+(REF. DEC. 179, P.O. 78, 26 NOVIEMBRE 2022)
 
 La Política Estatal propondrá los mecanismos de operación adecuados para la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas.
 
@@ -725,9 +725,9 @@ IV. Promover la utilización de un lenguaje con perspectiva de género en la tot
 
 V. Velar por que los medios de comunicación transmitan una imagen igualitaria plural y no estereotipada de mujeres y hombres en la sociedad, promuevan el conocimiento y la difusión del principio de igualdad entre mujeres y hombres y eviten la utilización sexista del lenguaje.
 
-(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
-
 ###### Artículo 39 Bis.
+
+(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
 
 Para efectos del artículo anterior, los medios de comunicación social de los entes públicos deberán:
 
@@ -759,15 +759,15 @@ Los acuerdos y convenios que en materia de igualdad celebren el Ejecutivo y sus 
 
 ENTRE MUJERES Y HOMBRES
 
-(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
-
 ###### Artículo 43.
+
+(REF. DEC. 410, P.O.54, SUPL. 2, 22 NOVIEMBRE 2014)
 
 El seguimiento, evaluación y monitoreo de la política estatal será realizado por la Comisión de Derechos Humanos del Estado de Colima y, consistirá en la construcción de un sistema de información con capacidad para conocer la situación que guarda la igualdad entre hombres y mujeres, y el efecto de las políticas públicas aplicadas en esta materia.
 
-(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
-
 ###### Artículo 43 Bis.
+
+(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
 
 El sistema de información a que alude el artículo anterior se denomina observancia y, es un instrumento de la política estatal, garante de la equidad de género que consiste en:
 
@@ -783,9 +783,9 @@ V. Las demás que sean necesarias para cumplir los objetivos de esta Ley.
 
 Los resultados de la observancia serán instrumento de la política estatal.
 
-(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
-
 ###### Artículo 43 Bis 1.
+
+(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
 
 Los poderes públicos y organismos auxiliares de la administración pública estatal y municipal coadyuvarán a la consolidación de este instrumento proporcionando la información que obre en sus archivos en materia de igualdad; para lo cual deberán observar lo siguiente:
 
@@ -795,15 +795,15 @@ II. Incluir indicadores que posibiliten un mejor conocimiento de las diferencias
 
 III. Revisar y, en su caso, adecuar las definiciones estadísticas existentes con objeto de contribuir al reconocimiento y valoración del trabajo de las mujeres y evitar la estigmatización de determinados colectivos de mujeres.
 
-(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
-
 ### TÍTULO VI
+
+(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
 
 #### CAPÍTULO ÚNICO · “De las Responsabilidades”
 
-(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
-
 ###### Artículo 43 Bis 2.
+
+(ADIC. DEC. 410, APROB. 18 NOVIEMBRE 2014)
 
 La violación a los principios y programas que esta Ley prevé, por parte de personas físicas o morales, será sancionada de acuerdo a lo dispuesto por las leyes aplicables en el Estado, que regulen esta materia, sin perjuicio de las penas que resulten aplicables por la comisión de algún delito previsto por el Código Penal para el Estado.
 

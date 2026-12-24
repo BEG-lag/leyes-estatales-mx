@@ -17,9 +17,9 @@ congress_last_reform: '2023-12-18'
 
 #### CAPITULO PRIMERO · DE LAS GENERALIDADES
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2021*
 
 Las disposiciones de esta Ley son de interés público y tienen por objeto impulsar el desarrollo y satisfacer la demanda de comunicaciones y transportes; así como fomentar la seguridad y la educación viales (sic), estableciendo las obligaciones de las autoridades de Comunicaciones y Transportes y de los peatones y conductores.
 
@@ -311,19 +311,19 @@ Servicio de transporte de carga es el que se presta en vehículos adecuados al t
 
 Servicio de transporte mixto es el que se presta para transportar personas y cosas en el mismo vehículo, el cual debe acondicionarse con compartimientos para los pasajeros, y para la carga y estará sujeto a las disposiciones concretas de la Autoridad en los términos del artículo anterior.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE MARZO DE 2020*
-
 #### CAPITULO QUINTO BIS · DEL SERVICIO CONTRATADO A TRAVÉS DE PLATAFORMAS DIGITALES
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2020*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE MARZO DE 2020*
 
 ###### ARTICULO 42 Bis.
 
-Para prestar el servicio público en la modalidad de taxi en el Estado de Tlaxcala, con el apoyo de herramientas tecnológicas y digitales, la Secretaría de Comunicaciones y Transportes deberá de contar con un registro de personas físicas y morales que operarán y/o administrarán las aplicaciones tecnológicas y digitales en dispositivos fijos o móviles para el control, programación y geolocalización a través de software, para que las personas puedan contratar el servicio público de taxi en el Estado de Tlaxcala.
-
 *ADICIONADO, P.O. 17 DE MARZO DE 2020*
 
+Para prestar el servicio público en la modalidad de taxi en el Estado de Tlaxcala, con el apoyo de herramientas tecnológicas y digitales, la Secretaría de Comunicaciones y Transportes deberá de contar con un registro de personas físicas y morales que operarán y/o administrarán las aplicaciones tecnológicas y digitales en dispositivos fijos o móviles para el control, programación y geolocalización a través de software, para que las personas puedan contratar el servicio público de taxi en el Estado de Tlaxcala.
+
 ###### ARTICULO 42 Ter.
+
+*ADICIONADO, P.O. 17 DE MARZO DE 2020*
 
 Se faculta a la Secretaría de Comunicaciones y Transportes el registro de las empresas de redes de transporte tecnológicas y digitales mediante convocatoria presentando los siguientes requisitos:
 
@@ -339,21 +339,21 @@ V. Nombre y abreviatura de la Plataforma Digital operada o promovida por la pers
 
 Las personas físicas que pretendan obtener el registro deberán presentar los requisitos previstos en las fracciones III, IV y V de este artículo.
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2020*
-
 ###### ARTICULO 42 Quáter.
+
+*ADICIONADO, P.O. 17 DE MARZO DE 2020*
 
 El servicio privado de transporte con chofer se autorizará para prestarlo cuando sea solicitado mediante plataforma digital o tecnológica, aplicación móvil o cualquier otro que se designe, bajo los lineamientos de la presente Ley y su Reglamento.
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2020*
-
 ###### ARTICULO 42 Quinquies.
+
+*ADICIONADO, P.O. 17 DE MARZO DE 2020*
 
 El servicio de transporte contratado o solicitado mediante plataforma digital o tecnológica, aplicación móvil o cualquier otro que se designe, tiene el carácter de servicio público y solo podrá ser prestado por quienes cuenten con una concesión de transporte público o autorización, expedida por la Secretaría, conforme a las disposiciones de esta Ley y su Reglamento.
 
-*ADICIONADO CAPITULO Y ARTÍCULOS QUE LO CONFORMAN, P.O. 18 DE DICIEMBRE DE 2023*
-
 #### CAPÍTULO QUINTO TER · DEL SISTEMA DE TRANSPORTE PÚBLICO DE PASAJEROS MEDIANTE
+
+*ADICIONADO CAPITULO Y ARTÍCULOS QUE LO CONFORMAN, P.O. 18 DE DICIEMBRE DE 2023*
 
 ALTERNATIVAS TECNOLÓGICAS DE MOVILIDAD SUSTENTABLE
 
@@ -475,9 +475,9 @@ Los interesados podrán dentro de tres días hábiles, contados a partir del dí
 
 #### CAPITULO SEPTIMO · DE LOS REQUISITOS PARA OTORGAR UNA CONCESION DE SERVICIO PUBLICO DE COMUNICACION O TRANSPORTE
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Para otorgar una concesión de comunicaciones o transporte es necesario que la persona titular del Poder Ejecutivo declare la existencia de una necesidad pública de estos servicios y su satisfacción. Esta declaración se publicará en el Periódico Oficial del Gobierno del Estado y en un periódico de circulación diaria en el Estado.
 
@@ -535,9 +535,9 @@ XI.- Actualizar su registro digital dentro de los treinta días naturales poster
 
 XII. Cumplir con las demás disposiciones legales aplicables.
 
-*ADICIONADO CAPITULO Y ARTÍCULOS QUE LO CONFORMAN, P.O.. 18 DE DICIEMBRE DE 2023*
-
 #### CAPÍTULO OCTAVO BIS · DE LAS CONCESIONES DE CAMINOS Y CARRETERAS ESTATALES
+
+*ADICIONADO CAPITULO Y ARTÍCULOS QUE LO CONFORMAN, P.O.. 18 DE DICIEMBRE DE 2023*
 
 ###### ARTÍCULO 48 Bis.
 
@@ -769,13 +769,13 @@ Transcurrido el término a que se refiere el artículo anterior la Secretaria de
 
 El recurso de reconsideración suspende el procedimiento.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE ABRIL DE 2021*
-
 #### CAPITULO DECIMO · DISPOSICIONES EN MATERIA DE TRÁNSITO, VIALIDAD Y EDUCACIÓN VIAL
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE ABRIL DE 2021*
 
 ###### ARTICULO 56.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 La Secretaría de Comunicaciones y Transportes del Estado y las autoridades municipales, en materia de educación vial, tendrán las siguientes obligaciones:
 
@@ -797,9 +797,9 @@ VIII. Establecer medidas de operación para que los peatones transiten con segur
 
 IX. Establecer las políticas de vialidad y tránsito peatonal y vehicular en su respectivo ámbito de competencia con apego a la normatividad federal, estatal y los reglamentos correspondientes.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 57.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Las campañas y programas de educación vial deberán referirse, cuando menos, a los siguientes temas:
 
@@ -817,15 +817,15 @@ VI. Promoción del uso de medios de transporte no contaminantes como la biciclet
 
 VII. Conocimientos básicos de esta Ley, su Reglamento y los reglamentos de tránsito de los municipios.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 58.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Las personas que en calidad de peatones transiten por las vías públicas están obligadas a cumplir las disposiciones de esta Ley y su Reglamento, así como las de los ordenamientos municipales que, en su caso, se expidan.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 59.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Los peatones gozarán de los siguientes derechos:
 
@@ -841,9 +841,9 @@ V. Derecho de paso en todas las intersecciones, en las zonas con señalamiento p
 
 VI. Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 60.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Son obligaciones de los peatones:
 
@@ -861,9 +861,9 @@ VI. Abstenerse de caminar por la vía de rodamiento de vehículos, y
 
 VII. Evitar usar el teléfono celular o cualquier dispositivo móvil que distraiga su atención al cruzar por las calles, avenidas, calzadas y caminos.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 61.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Los ciclistas deberán observar de manera preferente los siguientes lineamientos:
 
@@ -891,15 +891,15 @@ XI. Evitar usar el teléfono celular o cualquier dispositivo móvil que distraig
 
 XII. Las demás disposiciones que establezca el reglamento respectivo.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 62.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 En los cruceros o zonas marcadas para el paso de peatones, donde no haya semáforos o agentes que regulen la circulación, así como en las vías de doble circulación donde no exista camellón central, los conductores harán alto para ceder el paso a los peatones o ciclistas mismos que se encuentren en el arroyo de la calle.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 63.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Los niños, personas adultas mayores, personas con discapacidad y los escolares, tendrán derecho de paso en todas las intersecciones y zonas señaladas, por lo que:
 
@@ -907,9 +907,9 @@ I. Los escolares realizarán el ascenso y descenso de los vehículos que utilice
 
 II. Los agentes de tránsito deberá (sic) proteger la circulación de los menores, personas adultas mayores, personas con discapacidad y los escolares.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 64.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Las personas con discapacidad, personas adultas mayores, y escolares, tienen derecho de preferencia sobre el tránsito vehicular, para garantizar su integridad física cuando:
 
@@ -923,9 +923,9 @@ IV. Los vehículos deban circular sobre el acotamiento y en éste haya peatones 
 
 V. Transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de una cochera o estacionamiento.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 65.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 El conductor tiene las siguientes obligaciones:
 
@@ -955,15 +955,15 @@ XII. Abstenerse de equipar vehículos con señales luminosas o audibles reservad
 
 Se prohíbe a los conductores o propietarios de cualquier tipo de motocicletas, trimoto, cuatrimoto, o motocarro, transportar sin las medidas de seguridad en calidad de pasajero a menores de diez años o que habiendo cumplido esa edad no puedan sujetarse por sus propios medios y alcanzar el posapiés o pedal que tenga el vehículo para ese efecto. Para transportar a menores de edad en alguno de los vehículos señalados, se deberán tomar todas las medidas de seguridad, tales como el uso de casco apropiado, así como algún aditamento que los sujete con firmeza a la persona que conduce. Las autoridades competentes sancionarán en los reglamentos que correspondan la violación a esta disposición.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 66.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 Por vía pública se entiende una superficie inmueble de dominio público y de uso común, que por disposición de la autoridad o por razón de su uso, esté destinado al tránsito de peatones, ciclistas y vehículos.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
-
 ###### ARTICULO 67.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2021*
 
 En la vía pública queda prohibido:
 

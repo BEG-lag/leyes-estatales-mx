@@ -19,11 +19,11 @@ congress_last_reform: '2025-12-03'
 
 #### CAPITULO UNICO
 
+###### ARTÍCULO 1º.
+
 *REFORMADO P.O. 27 DE SEPTIEMBRE DE 2014*
 
 *REFORMADO P.O. 14 DE ENERO DE 2020*
-
-###### ARTÍCULO 1º.
 
 Las disposiciones de esta Ley son de orden público y de interés social; y su observancia es obligatoria para todas las personas que se dediquen a la comercialización inmobiliaria como agentes o como asesores inmobiliarios, que cuenten con la licencia para ejercer operaciones inmobiliarias; así como a todas aquellas personas cuya fuente principal de ingresos sea alguna de las operaciones inmobiliarias contempladas en esta Ley, haciendo de éstas su ocupación ordinaria y preponderante; este ordenamiento tiene por objeto regular la función de los agentes y asesores inmobiliarios dentro del Estado de San Luis Potosí, así como la creación y establecimiento de las normas y principios del Registro Estatal de agentes Inmobiliarios.
 
@@ -61,9 +61,9 @@ VIII. Registro: el Registro Estatal de Agentes Inmobiliarios, y
 
 IX. Secretaría: la Secretaría de Desarrollo Económico de Gobierno del Estado.
 
-*ADICIONADO P.O. 14 DE ENERO DE 2020*
-
 ###### ARTÍCULO 2º BIS.
+
+*ADICIONADO P.O. 14 DE ENERO DE 2020*
 
 Para efectos de esta Ley las actividades que componen las operaciones inmobiliarias, se definen de la siguiente forma:
 
@@ -125,9 +125,9 @@ VII. Establecer y operar un sistema de quejas o denuncias para usuarios respecto
 
 VIII. Vigilar también los derechos de los agentes inmobiliarios.
 
-*REFORMADO P.O. 27 DE SEPTIEMBRE DE 2014*
-
 ###### ARTICULO 5º.
+
+*REFORMADO P.O. 27 DE SEPTIEMBRE DE 2014*
 
 Cualquier persona podrá solicitar constancias e información contenidas en el Registro, el cual deberá estar disponible para su consulta pública en las oficinas de la Secretaría, y por internet.
 
@@ -183,9 +183,9 @@ f) (DEROGADO P.O. 03 DE OCTUBRE DE 2019)
 
 g) Copia del comprobante de pago de los derechos correspondientes.
 
-*REFORMADO P.O. 10 DE ENERO DE 2015*
-
 ###### ARTICULO 7º.
+
+*REFORMADO P.O. 10 DE ENERO DE 2015*
 
 La inscripción en el Registro, y la licencia, tendrán una vigencia de un año, contado a partir de la fecha en que se otorguen. En el caso de las personas físicas, una vez inscritas en el Registro, la Secretaría expedirá en forma simultánea la licencia respectiva. Sólo las personas físicas con la licencia emitida por la Secretaría para realizar operaciones inmobiliarias podrán ostentarse y anunciarse como “Agentes Inmobiliarios con Licencia Estatal”; en el caso de las personas morales se les denomina “Agentes Inmobiliarios con Registro”.
 
@@ -193,13 +193,13 @@ La inscripción en el Registro, y la licencia, tendrán una vigencia de un año,
 
 Las personas físicas o morales con licencia emitida por la Secretaría para realizar operaciones inmobiliarias, deberán exhibir en su publicidad digital e impresa, licencia o número de registro, según sea el caso.
 
-*REFORMADA SU DENOMINACION P.O. 27 DE SEPTIEMBRE DE 2014*
-
 #### Capítulo III · De las Obligaciones de los Agentes y Asesores Inmobiliarios
 
-*REFORMADO P.O. 27 DE SEPTIEMBRE DE 2014*
+*REFORMADA SU DENOMINACION P.O. 27 DE SEPTIEMBRE DE 2014*
 
 ###### ARTICULO 8º.
+
+*REFORMADO P.O. 27 DE SEPTIEMBRE DE 2014*
 
 Tanto los agentes, como los asesores inmobiliarios, tendrán las siguientes obligaciones:
 
@@ -305,11 +305,11 @@ IV. Suspensión de la licencia respectiva, e inscripción en el Registro, en su 
 
 V. Cancelación de la licencia respectiva, y de la inscripción en el Registro.
 
+###### ARTÍCULO 14.
+
 *REFORMADO P.O. 15 DE OCTUBRE DE 2016*
 
 *REFORMADO P.O. 14 DE ENERO DE 2020*
-
-###### ARTÍCULO 14.
 
 A las personas físicas o morales que se ostenten como agentes o asesores inmobiliarios, o que cuya fuente principal de ingresos sea alguna de las operaciones inmobiliarias contempladas en esta Ley, haciendo de éstas su ocupación ordinaria y preponderante sin contar con registro, licencia o autorización de persona moral registrada, vigentes en los términos del artículo 8º de la presente Ley, se les aplicará sanción consistente en multa desde mil hasta tres mil veces la unidad de medida y actualización.
 
@@ -341,9 +341,9 @@ En todo caso, las infracciones y sanciones que cometan los agentes inmobiliarios
 
 #### Capítulo III · Del Recurso de Inconformidad
 
-*REFORMADO P.O. 21 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO P.O. 21 DE NOVIEMBRE DE 2020*
 
 Los interesados afectados por los actos y resoluciones de la Secretaría podrán, a su elección, interponer el recurso de inconformidad previsto en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 

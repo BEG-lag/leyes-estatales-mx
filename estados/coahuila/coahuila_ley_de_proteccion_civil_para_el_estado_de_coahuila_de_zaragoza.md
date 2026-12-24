@@ -58,9 +58,9 @@ IV. La ejecución coordinada de programas y acciones de los gobiernos federal, e
 
 V. Las demás que con ese carácter expida el titular del Ejecutivo del Estado.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Las acciones y servicios de protección civil que se brinden dentro del territorio del Estado deberán observar los siguientes principios:
 
@@ -80,9 +80,9 @@ VII. Corresponsabilidad entre sociedad y gobierno, y
 
 VIII. Honradez y de respeto a los derechos humanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE AGOSTO DE 2020) (ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 4 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE AGOSTO DE 2020) (ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Las políticas públicas en materia de protección civil, se ceñirán al Plan Estatal de Desarrollo, los Programas de Protección Civil y el Atlas Estatal de Riesgos identificando para ello las siguientes prioridades:
 
@@ -102,9 +102,9 @@ VI. El conocimiento y la adaptación al cambio climático, y en general a las co
 
 VII. La atención prioritaria para la población vulnerable.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Para los efectos de esta ley se entiende por:
 
@@ -248,9 +248,9 @@ LVI. Zona de Riesgo. Espacio territorial determinado en el que existe la probabi
 
 LVII. Zona de riesgo grave. Asentamiento humano que se encuentra dentro de una zona en peligro de sufrir un daño originado por un posible fenómeno perturbador, con consecuencias perjudiciales.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2011*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2011*
 
 El Ejecutivo del Estado y los ayuntamientos, en el ámbito de sus respectivas competencias y a través de las instancias correspondientes, fomentarán la implementación de planes, programas, estudios, investigaciones y demás actividades tendientes a desarrollar nuevos métodos, sistemas, equipos y dispositivos para la prevención y auxilio ante desastres.
 
@@ -272,17 +272,17 @@ Los ayuntamientos podrán suscribir convenios de coordinación con el Estado a t
 
 Los municipios deberán informar a la Secretaría de Gobierno, dentro de los cinco días hábiles siguientes, los trámites que realicen derivados del ejercicio de las funciones asumidas en virtud de los convenios de coordinación a que se refiere el párrafo anterior.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 8-A.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para el inicio, continuación o conclusión de los trámites o procedimientos establecidos en esta ley, los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la dependencia, entidad u organismo de la Administración Pública Estatal o Municipal ante la que se realicen los trámites o procedimientos correspondientes, siempre y cuando señalen los datos de identificación del escrito en el que se citaron o con el que se acompañaron y el nuevo trámite o procedimiento lo realicen ante la propia dependencia, entidad u organismo, aún y cuando se hayan entregado ante otra unidad administrativa de la misma dependencia, entidad u organismo, excepto cuando un procedimiento se tenga que dar vista a terceros.
 
 Los interesados deberán señalar los datos de identificación de las licencias, autorizaciones, permisos, registros y, en general de cualquier documento expedido por la dependencia, entidad u organismo de la Administración Pública Estatal o Municipal ante la que se realicen los trámites o procedimientos, sin que sea necesario hacer entrega del documento original o copia de los mismos.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 8-B.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para las solicitudes de licencias, autorizaciones, permisos, registros y constancias de factibilidad establecidas en la presente ley, la dependencia estatal o municipal, entidad u organismo competente, deberá resolver lo conducente en un plazo no mayor a treinta días hábiles, salvo que en otra disposición legal o administrativa de carácter general se establezca otro plazo para algún trámite o procedimiento en particular.
 
@@ -290,9 +290,9 @@ Transcurrido el plazo aplicable, sin que se haya dictado resolución por la auto
 
 A petición del interesado, se deberá expedir constancia de tal circunstancia dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante quien deba resolver.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 8-C.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Las licencias, autorizaciones, permisos o registros establecidos en la presente ley, otorgados por la dependencia estatal o municipal, entidad u organismo competente, se entenderán refrendados, renovados o revalidados con la presentación del pago de los derechos correspondientes.
 
@@ -628,15 +628,15 @@ Las autoridades de protección civil, así como aquellas que correspondan, en el
 
 Asimismo, verificarán que los establecimientos cumplan con lineamientos y criterios necesarios para hacer frente a disturbios que pudieran poner en riesgo a la población principalmente en los centros educativos y de salud.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 En caso de riesgo inminente, sin perjuicio de la emisión de una declaratoria de emergencia o desastre natural y de lo que establezcan otras disposiciones legales, las dependencias y entidades de la administración pública estatal y de los municipios ejecutarán las medidas de seguridad que les competan, a fin de proteger la vida de la población y sus bienes, la planta productiva y su entorno, para garantizar el funcionamiento de los servicios esenciales de la comunidad, informando en forma inmediata a las autoridades de protección civil correspondientes sobre las acciones emprendidas, quienes instalarán en los casos que se considere necesario y conforme a la normatividad aplicable, el centro de operaciones, como centro de comando y de coordinación de las acciones en el sitio.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2017) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2017) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 En el Programa Especial de Protección Civil, la Subsecretaría establecerá de manera transversal, estrategias y acciones que incluyan a las personas con discapacidad, personas adultas mayores, niñas, niños y adolescentes, personas migrantes, mujeres embarazadas y demás grupos de población en situación de vulnerabilidad y que por este hecho se puedan encontrar en mayor riesgo ante las situaciones de emergencia, desastre y/o disturbios que se presenten en el Estado.
 
@@ -724,9 +724,9 @@ Para la adopción y ejecución de las medidas de seguridad en casos de emergenci
 
 El Consejo Estatal y los consejos municipales realizarán campañas permanentes de capacitación a la población en materia de protección civil.
 
-*FE DE ERRATAS, P.O. 3 DE NOVIEMBRE DE 2017) (ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 22 A.
+
+*FE DE ERRATAS, P.O. 3 DE NOVIEMBRE DE 2017) (ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Todos los elementos operativos adscritos a las unidades de Protección civil y a los servicios de atención de emergencias, deberán contar con una capacitación básica común que les permita conocer el funcionamiento del Sistema Estatal de Protección Civil.
 
@@ -736,15 +736,15 @@ Para ello, deberán efectuar un curso específico que será impartido por alguna
 
 Las autoridades competentes, promoverán que se brinden capacitaciones básicas en primeros auxilios a los elementos operativos adscritos a las unidades de protección civil, en coordinación con las instituciones en la materia.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 El Consejo Estatal promoverá ante la Secretaría de Educación para que proporcione información y capacitación en materia de protección civil y primeros auxilios, en las instituciones de educación básica y media superior. Asimismo, fomentará este tipo de acciones en las instituciones de educación superior, en organizaciones sociales y grupos de vecinos.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017) (REFORMADO, P.O. 10 DE MAYO DE 2011*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017) (REFORMADO, P.O. 10 DE MAYO DE 2011*
 
 La Secretaria de Educación, en coordinación con la Subsecretaría implementará en todas las escuelas de la entidad el Programa Estatal de Protección Civil, así como el plan de contingencia de disturbios.
 
@@ -768,9 +768,9 @@ IV. Participar, previa solicitud de la autoridad competente, en la difusión del
 
 V. Observar las medidas de prevención y seguridad de protección civil dispuestas en las fracciones V, X, XIII y XIV cuando se encuentren en una situación de exponer a terceros ante algún riesgo o peligro.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los propietarios, poseedores, administradores o encargados de establecimientos, edificaciones o inmuebles, que por su uso y destino tengan una concentración masiva de personas, así como aquellas personas físicas y morales que desarrollen cualquier actividad que implique un riesgo a las personas, sus bienes o al medio ambiente tendrán las siguientes obligaciones:
 
@@ -826,9 +826,9 @@ XVII. Cuando se contemple la construcción, instalación y funcionamiento de asc
 
 XVII. Las demás que determinen la presente ley, las autoridades competentes y otras disposiciones aplicables.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los programas de protección civil de nivel interno que deberán ser presentados ante las autoridades competentes por las personas físicas o morales a que se refiere el artículo anterior, contendrán cuando menos los siguientes aspectos:
 
@@ -936,9 +936,9 @@ IX. Los componentes del Programa Interno deberán ajustarse a las condiciones de
 
 En los establecimientos que lo requieran, deberá presentarse dictámenes eléctricos, de gas y estructurales emitidos por peritos que estén registrados ante la subsecretaría.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los programas de protección civil de nivel externo que deberán ser presentados ante las autoridades competentes por las personas físicas o morales a que se refiere el artículo 26, contendrán cuando menos los siguientes aspectos:
 
@@ -970,9 +970,9 @@ Toda persona que se instale en un lugar sujeto a restricciones especiales, confo
 
 Tal presunción no podrá ser invocada por una autoridad pública, si ésta autorizó la instalación en el lugar sin informar a la persona del riesgo. Esto no implica que la autoridad deje de prestar el auxilio correspondiente en caso de emergencia o desastre.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2025*
 
 Los administradores, gerentes, poseedores, arrendatarios o propietarios de inmuebles que, por su propia naturaleza, por usar elevadores o plataformas destinadas al transporte de personas o por el uso a que sean destinados, reciban una afluencia permanente de personas, están obligados a preparar un programa específico de protección civil, conforme a las disposiciones de la presente Ley, las leyes y disposiciones federales aplicables y las que de todas estas deriven.
 
@@ -984,9 +984,9 @@ Para la elaboración de este programa, las personas a que se refiere este artíc
 
 Los establecimientos en los que haya afluencia del público, en coordinación con las autoridades competentes, deberán practicar simulacros de protección civil cuando menos dos veces al año. Asimismo deberán hacer del conocimiento de la Subsecretaría la fecha y hora en que aquellos se llevarán a cabo.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Las personas que pretendan construir, reconstruir, modificar o remodelar un inmueble, torres, antenas, estructuras soportantes de anuncios espectaculares e instalaciones similares, conforme a la clasificación que establece el artículo 7 del Reglamento de Construcciones para el Estado Coahuila de Zaragoza, deberán presentar un diagnóstico de riesgo en materia de protección civil a la Subsecretaria o al ayuntamiento según las atribuciones contempladas en los artículos 12 y 13 de esta ley, para la expedición de la constancia de factibilidad en materia de protección civil. Los ayuntamientos no podrán expedir las licencias de construcción sin que previamente se acredite esta autorización.
 
@@ -996,9 +996,9 @@ La autorización de licencias de construcción u otros de naturaleza análoga, p
 
 La vivienda plurifamiliar, conjuntos habitacionales y demás edificaciones, excepto casas habitación unifamiliares, están obligados a elaborar e implementar un programa interno de protección civil. Asimismo deberán colocar, en lugares visibles, señalización adecuada y la información para casos de emergencia o desastre, en las que se indiquen las zonas de seguridad y rutas de evacuación que deberán tener.
 
-*ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 33 A.
+
+*ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los hoteles, moteles y demás establecimientos en los que se brinde alojamiento temporal a personas y cuenten con cocheras cerradas adjuntas a las habitaciones, deberán de implementar las siguientes medidas de prevención en materia de protección civil:
 
@@ -1008,9 +1008,9 @@ II. Colocar en lugares visibles señalización en donde se advierta que se debe 
 
 III. Verificar que los vehículos estacionados en el interior de las cocheras cerradas adjuntas a las habitaciones estén completamente apagados.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 33 B.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 Los inmuebles, edificaciones y demás establecimientos que cuenten con elevadores o plataformas destinadas al transporte de personas, deberán, además de lo dispuesto por esta Ley, implementar las siguientes medidas de prevención y atención en materia de protección civil:
 
@@ -1020,15 +1020,15 @@ II. Tener una línea de contacto directa e inmediata con la empresa proveedora d
 
 III. Verificar diariamente las condiciones físicas, técnicas y operativas del elevador o plataforma de traslado.
 
-*REFORMADA, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 34.
+
+*REFORMADA, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Las empresas, sean industriales, comerciales o de servicios deberán dar capacitación a su personal en materia de protección civil y primeros auxilios, dotarlos del equipo de respuesta necesario, y estar provistas de sistemas contra incendios en óptimas condiciones para su uso. Asimismo, deberán contar con unidades internas de protección civil, responsables de la aplicación de los programas de prevención de accidentes, fungiendo como enlace de la Subsecretaria para la atención de desastres o emergencias.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Las empresas, consultorías y personas físicas que pretendan ejercer la actividad de asesoría, capacitación, evaluación, elaboración de programas de protección civil, de continuidad de operaciones y estudios de vulnerabilidad y riesgos en materia de protección civil, deberán contar con el registro expedido por la Subsecretaría, conforme a los lineamientos que se emitan.
 
@@ -1082,9 +1082,9 @@ En este plan se organizarán y detallarán los objetivos, metas y acciones a eje
 
 El Plan Estatal atenderá, en congruencia con el Plan Estatal de Desarrollo, a las necesidades de tipo regional, sectorial o especial que se determinen en materia de Protección Civil.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los programas estatales y municipales de protección civil se integran por el conjunto de políticas, estrategias y lineamientos que regulan las acciones de los sectores público, privado y social en materia de protección civil.
 
@@ -1122,9 +1122,9 @@ XIII. Los criterios para el mantenimiento, revisión y actualización del progra
 
 El contenido de los subprogramas y demás disposiciones de carácter específico que deban incluir los programas, estará previsto en las disposiciones reglamentarias estatales y municipales que para tal efecto se emitan.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 En el caso de que se identifiquen riesgos que puedan afectar de manera grave a la población de una determinada localidad o región, la Subsecretaría, en coordinación con el municipio o municipios correspondientes podrán elaborar programas específicos de protección civil.
 
@@ -1472,17 +1472,17 @@ V. Participar en los programas de capacitación a la población implementados po
 
 VI. Las demás que les asignen esta ley y otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 76 A.
+
+*ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los Comités Locales de Ayuda Mutua son organismos integrados por el sector público, privado y social, a fin de establecer políticas de programación, planeación y aplicación de estrategias en materia de Protección Civil, con la finalidad de salvaguardar la integridad física de los empleados, recursos materiales y de la comunidad en general.
 
 Toda empresa, institución, organización o comercio podrán constituir comités locales de ayuda mutua, siempre que se encuentren asentados en un complejo industrial, comercial, educativo o de servicios los cuales deberán registrarse ante la Subsecretaría, bajo la coordinación que la misma establezca y a su vez, notificar dicho registro ante las unidades de protección civil del municipio correspondiente.
 
-*ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 76 B.
+
+*ADICIONADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los Comités Locales de Ayuda Mutua se integrarán en la forma en que sus participantes lo decidan, pero en todo caso deberán contar con un representante de cada una de las industrias, comercios o instituciones que conforman el grupo, un representante de la unidad municipal de protección civil correspondiente y un representante de la Subsecretaria de Protección Civil.
 
@@ -1510,9 +1510,9 @@ IX. Involucrar a la comunidad en la planeación de emergencias, y
 
 X. Realizar simulacros con la participación de autoridades de protección civil, los cuerpos emergencia y la comunidad.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Los peritos, instructores independientes, prestadores de servicios o terceros acreditados que realicen actividades vinculadas a la materia de protección civil, que cuenten con el registro correspondiente deberán prestar a manera de servicio social, asistencia a la Subsecretaría en caso de así requerirlo.
 
@@ -1526,9 +1526,9 @@ Las universidades e instituciones de educación superior y los colegios y asocia
 
 #### CAPÍTULO DÉCIMO SEGUNDO · DE LA INSPECCIÓN, SUPERVISIÓN Y VERIFICACIÓN
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 La Subsecretaría y los ayuntamientos, en el ámbito de su respectiva competencia, realizarán visitas de verificación a los establecimientos, a fin de verificar el cumplimiento de las disposiciones contenidas en la ley, su reglamento, normas técnicas y términos de referencia que deriven de las mismas, relativas al establecimiento de Unidades Internas, a la formulación y aplicación de los Programas de Protección Civil y a los diagnósticos de riesgo.
 
@@ -1668,9 +1668,9 @@ III. Las condiciones socioeconómicas del infractor, y
 
 IV. La reincidencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
 
 El monto de la multa podrá ser desde veinte hasta seis mil ochocientas Unidades de Medida y Actualización del Estado de Coahuila de Zaragoza, atendiendo a las consideraciones previstas en el artículo anterior.
 
@@ -1678,9 +1678,9 @@ En caso de reincidencia la autoridad competente podrá duplicar la multa, sin pe
 
 Las multas se liquidarán por los infractores en las unidades administrativas, instituciones financieras y/o establecimientos autorizados, ubicadas en los municipios de la entidad, o en las Tesorerías de los mismos, según corresponda, en un plazo que no excederá de diez días, contado a partir de la fecha en que se haya practicado la notificación correspondiente; en caso de incumplimiento, el importe de la multa se considerará crédito fiscal por lo que la autoridad fiscal estatal o municipal podrán hacer uso de los procedimientos que correspondan conforme a las disposiciones fiscales aplicables.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 Las multas impuestas por la Subsecretaría, por concepto de violación a lo previsto en la presente ley, podrán ser sustituidas por la aportación de bienes en especie que contribuyan a la prestación de mejores servicios por parte de la autoridad.
 

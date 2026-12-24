@@ -62,9 +62,9 @@ Es objeto de expropiación, de ocupación temporal y limitación de dominio, cua
 
 La expropiación, ocupación temporal o limitación de dominio, procederá contra el propietario, poseedor o sus causahabientes a título particular o universal, aun cuando el derecho de propiedad esté sujeto a decisión judicial, se desconozca su identidad o no fuere posible su localización.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Cuando la solicitud de expropiación, ocupación temporal o limitación de dominio recaiga en bienes de ausentes o menores, el procedimiento se entenderá con los representantes que se designen en términos de las disposiciones del Código Civil para el Estado de Nayarit, así como las disposiciones legales de la materia.
 
@@ -160,9 +160,9 @@ IX. Tratándose de la ejecución de obras, los proyectos y presupuestos respecti
 
 X. El plazo máximo en el que se deberá destinar el bien a la causa de utilidad pública, una vez que se tenga la posesión de éste.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Cuando la solicitud de expropiación recaiga en bienes de ausentes o menores, el procedimiento se entenderá con los representantes que se designen en términos de lo dispuesto en el Código Civil para el Estado de Nayarit.
 

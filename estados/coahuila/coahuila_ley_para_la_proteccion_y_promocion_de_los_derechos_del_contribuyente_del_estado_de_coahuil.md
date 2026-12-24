@@ -132,9 +132,9 @@ Las autoridades tendrán la obligación de publicar periódicamente instructivos
 
 DERECHOS DEL CONTRIBUYENTE
 
-*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2024*
 
 Se crea la Defensoría como un órgano administrativo desconcentrado de la Secretaría de Finanzas, la cual contará con autonomía técnica, operativa y de decisión.
 
@@ -154,9 +154,9 @@ Las autoridades y los servidores públicos estatales y municipales, colaborarán
 
 El incumplimiento de las obligaciones establecidas en esta ley dará lugar a las sanciones que en ella se establecen y, en su caso, a la responsabilidad administrativa que se derive de la Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila de Zaragoza.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2024*
 
 Para el cumplimiento de su objeto, la Defensoría por medio del Defensor tendrá las siguientes atribuciones:
 
@@ -198,27 +198,27 @@ Las respuestas que emita la Defensoría a los interesados sobre las quejas que h
 
 La formulación de quejas, así como las resoluciones y recomendaciones que emita la Defensoría, no constituyen instancia y no afectarán el ejercicio de otros derechos y medios de defensa que puedan corresponder a los afectados conforme a las leyes, ni suspenden ni interrumpen sus plazos preclusivos, de prescripción o caducidad, ni afectarán los trámites o procedimientos que lleven a cabo las autoridades. Esta circunstancia deberá señalarse a los interesados en el acuerdo de admisión de la queja.
 
-*REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
-
 #### CAPÍTULO V · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DE LA DEFENSORÍA PARA LA PROTECCIÓN Y PROMOCIÓN DE LOS DERECHOS DEL CONTRIBUYENTE
 
 *REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
 
 ##### SECCIÓN PRIMERA · INTEGRACIÓN
 
-*REFORMADO, P.O.18 DE OCTUBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
 
 ###### Artículo 15.
 
-La Defensoría se integrará por un titular denominado Defensor que residirá en la ciudad de Saltillo, Coahuila y las Unidades Administrativas necesarias para su funcionamiento dentro del territorio del Estado de Coahuila de Zaragoza.
+*REFORMADO, P.O.18 DE OCTUBRE DE 2024*
 
-*REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
+La Defensoría se integrará por un titular denominado Defensor que residirá en la ciudad de Saltillo, Coahuila y las Unidades Administrativas necesarias para su funcionamiento dentro del territorio del Estado de Coahuila de Zaragoza.
 
 ##### SECCIÓN SEGUNDA · DE LA DESIGNACIÓN DEL DEFENSOR Y LOS TITULARES DE LAS ÁREAS ADMINISTRATIVAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
 
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.18 DE OCTUBRE DE 2024*
 
 El Defensor debe reunir para su designación los siguientes requisitos:
 
@@ -234,9 +234,9 @@ V. No haber sido condenado por delito que amerite pena corporal de más de un a�
 
 VI. Ser de reconocida competencia profesional y honorabilidad.
 
-*REFORMADO, P.O.18 DE OCTUBRE DE 2024*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O.18 DE OCTUBRE DE 2024*
 
 El Defensor será designado, por el Secretario de Finanzas, durará en su encargo cuatro años y podrá ser ratificado para un segundo periodo.
 
@@ -246,9 +246,9 @@ El Defensor no podrá desempeñar durante el periodo de su encargo, ningún otro
 
 Las ausencias temporales y definitivas del Defensor serán suplidas en la forma que determine el reglamento interior.
 
-*REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
-
 ##### SECCIÓN TERCERA · DE LAS ATRIBUCIONES DEL DEFENSOR
+
+*REFORMADA SU DENOMINACIÓN, P.O.18 DE OCTUBRE DE 2024*
 
 ###### Artículo 18.
 
@@ -406,9 +406,9 @@ IV. Cuando por la desatención del contribuyente a los requerimientos durante la
 
 #### CAPÍTULO VII · DE LOS ACUERDOS Y RECOMENDACIONES.
 
-*REFORMADO, P.O.18 DE OCTUBRE DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O.18 DE OCTUBRE DE 2024*
 
 La Defensoría, por medio de su Defensor y unidades administrativas podrá dictar acuerdos de trámite y acuerdos de no responsabilidad de conformidad con las facultades conferidas en los artículos 14 y 20 de esta ley.
 

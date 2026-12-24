@@ -811,9 +811,9 @@ El Reglamento y las normas urbanísticas complementarias que dicte la Secretarí
 
 En los predios donde el uso o construcción actual no corresponda al señalado en los programas, el propietario o poseedor sólo podrá realizar obras de reparación o mantenimiento. Las modificaciones con el fin de cambiar el uso del suelo deberán ajustarse a las disposiciones de planeación urbana vigentes.
 
-*ADICIONADO, CAPÍTULO SEGUNDO BIS, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 3 DE OCTUBRE DE 2018*
-
 #### CAPÍTULO SEGUNDO BIS · Desarrollo Metropolitano
+
+*ADICIONADO, CAPÍTULO SEGUNDO BIS, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 3 DE OCTUBRE DE 2018*
 
 ##### SECCIÓN PRIMERA
 
@@ -821,15 +821,15 @@ En los predios donde el uso o construcción actual no corresponda al señalado e
 
 Programa Estatal de Desarrollo Metropolitano
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Bis.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Para lograr una eficaz gobernanza metropolitana en el Estado, se establecerán los mecanismos y los instrumentos de carácter obligatorio que aseguren la acción coordinada institucional con los tres órdenes de Gobierno y la participación de la sociedad.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Ter.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Son de interés metropolitano:
 
@@ -859,9 +859,9 @@ XII. La seguridad pública, y
 
 XIII. Otras acciones que, a propuesta de la comisión de ordenamiento, se establezcan o declaren por las autoridades competentes.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Quater.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 El Programa Estatal de las zonas metropolitanas y los Municipales, deberán considerar:
 
@@ -891,27 +891,27 @@ Los planes o programas de Desarrollo Urbano deberán considerar las normas ofici
 
 ##### SECCIÓN SEGUNDA · De las Zonas Metropolitanas
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Quinquies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Será atribución del Congreso del Estado, previa propuesta del Titular del Poder Ejecutivo, emitir la declaratoria y delimitación de las Zonas Metropolitanas que se ubiquen al interior del Estado, considerando el desarrollo integral metropolitano del Estado.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Sexies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 En cada Zona Metropolitana y en términos de los Convenios de Coordinación respectivos y de las disposiciones legales aplicables, se integrará una Comisión o Consejo de Zona Metropolitana conformada por los Presidentes Municipales de los Ayuntamientos vinculados, un representante del Ejecutivo del Estado, colegios de profesionistas, instituciones académicas, órganos empresariales del sector y expertos en la materia, definiéndose el número de miembros preponderantemente con perspectiva de género.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Septies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Una vez publicada la declaratoria de una Zona Metropolitana se deberá crear la Comisión o Consejo de Zona Metropolitana correspondiente, previa autorización de los Ayuntamientos involucrados, así como el Subcomité de Planeación para el Desarrollo Metropolitano Municipal previsto en la fracción III del artículo 7 de la Ley de Planeación del Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Octies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Los Ayuntamientos de los Municipios que integren las Zonas Metropolitanas, en términos de la declaratoria respectiva, podrán convenir libremente en la planeación y regulación conjunta y coordinada de:
 
@@ -943,9 +943,9 @@ IV. Capítulo de validación: Integrado por la indicación del lugar y fecha de 
 
 ##### SECCIÓN TERCERA · De los Recursos Metropolitanos
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Decies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Los recursos metropolitanos serán integrados por las siguientes fuentes:
 
@@ -959,9 +959,9 @@ IV. Financiamientos derivados de asociaciones público privadas; y
 
 V. Aportaciones y mecanismos de financiación privada. Por ningún motivo los recursos metropolitanos podrán utilizarse en los proyectos de las Zonas Económicas Especiales ni para gasto corriente.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Undecies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Los recursos metropolitanos se destinarán a acciones, procesos, obras de infraestructura y su equipamiento, conforme a los instrumentos de planeación metropolitana y los convenios respectivos, incluyendo proyectos de infraestructura en proceso, o para completar el financiamiento de aquellos que no hubiesen contado con los recursos necesarios para su ejecución, siempre que la normatividad aplicable no disponga lo contrario.
 
@@ -973,9 +973,9 @@ II. La sustentabilidad y las capacidades productivas de las zonas metropolitanas
 
 III. La consolidación urbana y el aprovechamiento óptimo de las ventajas competitivas del funcionamiento municipal regional, urbano y económico del espacio territorial de las zonas metropolitanas.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Duodecies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Los recursos del Fondo sólo se destinarán a cualquiera de las siguientes acciones:
 
@@ -993,9 +993,9 @@ VI. El funcionamiento de las instancias de coordinación creadas en la Zona Metr
 
 ##### SECCIÓN CUARTA · De los Ejes Rectores Metropolitanos
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Terdecies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Los ejes rectores para la coordinación y el desarrollo metropolitano son los siguientes:
 
@@ -1009,9 +1009,9 @@ IV. La Seguridad Pública, que buscará que los municipios y los estados coordin
 
 V. La Planeación, en donde se vigilará y en su caso propondrán los planes de desarrollo metropolitano, priorizando los proyectos a mediano y largo plazo.
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Quaterdecies.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 Para la preservación, conservación, mejoramiento y recuperación del medio ambiente de las metrópolis, los integrantes de las Zonas Metropolitanas tendrán las siguientes obligaciones:
 
@@ -1051,9 +1051,9 @@ XVII. La minimización de riesgos ambientales, la prevención y mitigación de e
 
 XVIII. La cooperación, coordinación, compatibilización y homogeneización de las políticas ambientales a nivel metropolitano, y la gestión conjunta de ecosistemas compartidos orientada al mejoramiento del uso de los recursos naturales, el control de la calidad ambiental, la defensa frente a emergencias y catástrofes y, en general, al desarrollo sustentable.
 
-*ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Quindecies.
+
+*ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
 
 Las acciones en materia de movilidad que se implementen en las Zonas Metropolitanas observarán los principios siguientes:
 
@@ -1071,15 +1071,15 @@ VI. Innovación tecnológica. Emplear soluciones apoyadas en tecnología de punt
 
 VII. Armonización. Intervenir y opinar en las políticas de desarrollo metropolitano a fin de armonizar los ordenamientos locales en una planeación conjunta de la Zona Metropolitana.
 
-*ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Sexdecies.
+
+*ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
 
 Las obras de infraestructura o equipamiento de las Zonas Metropolitanas obedecerán a los criterios de economía, eficacia, eficiencia, imparcialidad, honradez y transparencia.
 
-*ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 39 Sepdecies.
+
+*ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
 
 El objetivo de la planeación metropolitana es que los integrantes de cada una de las Zonas Metropolitanas se coordinen con la finalidad de elaborar y someter al pleno de su Comisión o Consejo correspondiente, los planes y programas de cuando menos los siguientes puntos:
 
@@ -1467,15 +1467,15 @@ VIII. Jardinería mayor y menor en áreas verdes, así como en camellones y banq
 
 IX. Señalamiento y nomenclatura y otros mobiliarios urbanos, que aseguren el correcto funcionamiento de los espacios urbanos.
 
-*REFORMADO, G.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 71.
+
+*REFORMADO, G.O. 18 DE DICIEMBRE DE 2017*
 
 Para la autorización de acciones de desarrollo regional y urbano que generen un impacto en la demanda de agua potable, drenaje y electricidad, sólo podrán autorizarse cuando esté garantizado el suministro de tales servicios, así como el Dictamen de Desarrollo Urbano Integral Sustentable o el Dictamen de Factibilidad Regional Sustentable elaborado por un perito en desarrollo urbano. El Reglamento establecerá los casos y contenidos de dichos dictámenes. Los costos de su elaboración serán pagados por el solicitante en todos los casos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 72.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE DICIEMBRE DE 2017*
 
 Después de haberse garantizado el suministro de los servicios de agua potable, drenaje y electricidad, y obtenido el Dictamen de Desarrollo Urbano Integral Sustentable o de Factibilidad Regional Sustentable, según sea el caso, serán expedidas por los Ayuntamiento las licencias de uso del suelo, fraccionamientos, desarrollos urbanísticos o inmobiliarios en cualquiera de sus modalidades, subdivisiones, fusiones, lotificaciones, relotificaciones y conjuntos habitacionales, comerciales y de servicios, mixtos o turísticos.
 
@@ -1541,9 +1541,9 @@ Quienes lleven a cabo lotificaciones y relotificaciones de predios estarán obli
 
 La solicitud para fusionar, subdividir, lotificar o relotificar terrenos deberá formularse por la persona física o moral que acredite la propiedad del predio o predios respectivos. Las autorizaciones a que se refiere este capítulo se otorgarán con apego a lo dispuesto en el Reglamento.
 
-*REFORMADO, G.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 82.
+
+*REFORMADO, G.O. 18 DE DICIEMBRE DE 2017*
 
 En el Reglamento se determinarán los tipos de fraccionamientos, usos y destinos, vialidad, restricciones de ubicación y construcción, infraestructura necesaria, donaciones, mobiliario urbano, mecanismos de supervisión y recepción y demás elementos de la urbanización, de acuerdo con sus diferentes tipos, así como a los requisitos, condiciones y procedimientos para la autorización de fraccionamientos.
 
@@ -1563,9 +1563,9 @@ VI. Cubrir las obligaciones por impuestos y derechos que señalen las leyes corr
 
 Las dimensiones mínimas de lotes para viviendas multifamiliares serán de ciento ochenta metros cuadrados, con un frente de doce metros lineales, en agrupación de cuatro viviendas o hasta seis, dos en cada nivel; estos conjuntos contarán con un cajón de estacionamiento por vivienda, resueltos hacia el interior del lote o en bolsas de estacionamiento. Para la enajenación de estas viviendas deberá constituirse el régimen de propiedad en condominio.
 
-*ADICIONADO, G.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 82 bis.
+
+*ADICIONADO, G.O. 28 DE ABRIL DE 2015*
 
 A fin de cumplir con lo dispuesto en la Ley de Salud del Estado de Veracruz de Ignacio de la Llave, los requisitos, condiciones y procedimientos para la constitución de los cementerios se regularán conforme a lo siguiente:
 
@@ -1653,9 +1653,9 @@ Los promotores de estos conjuntos estarán obligados a ejecutar las obras de con
 
 La obligación de realizar obras de infraestructura en estos conjuntos podrá ser cumplida mediante la ejecución directa de las mismas por el promotor o el propietario, o el pago al organismo operador respectivo del costo de dichas obras.
 
-*ADICIONADO, G.O. 15 DE MARZO DE 2017*
-
 ###### Artículo 91 Bis.
+
+*ADICIONADO, G.O. 15 DE MARZO DE 2017*
 
 Para la conformación de las Zonas Económicas Especiales, se estará a lo previsto en el Convenio de Coordinación entre los Municipios, el Estado y la Federación, así como lo que determine la Ley Federal de la materia.
 

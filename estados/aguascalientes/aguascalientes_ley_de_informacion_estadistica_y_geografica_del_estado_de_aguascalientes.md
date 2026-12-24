@@ -87,15 +87,15 @@ II.- El Secretario de Planeación y Desarrollo Regional del Estado; y
 
 III.- Las dependencias y entidades de la Administración Pública Estatal conforme a las facultades que ésta y otras leyes les confieran.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Las facultades que la presente Ley confiere al Ejecutivo Estatal se ejercerán por conducto de la Secretaría, sin perjuicio de las que correspondan a otras dependencias de la Administración Pública Estatal conforme a otras disposiciones legales.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 6o.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Las Dependencias y Entidades Estatales que ejerzan funciones directamente relacionadas con la información estadística y geográfica, deben reportar sus cifras al Gobernador del Estado, a través de la Secretaría a fin de que las mismas sean utilizadas por esta última, dentro del Sistema Estatal. En la utilización de esta información, la Secretaría debe hacer mención de la dependencia o entidad fuente, dando el crédito de la información correspondiente.
 
@@ -147,9 +147,9 @@ XII.- La realización de trabajos sociográficos o semiológicos, en los términ
 
 XIII.- La función de captación, procesamiento y divulgación de la información geográfica del Estado, a que se refiere este artículo;
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Las unidades económicas y las instituciones públicas o privadas están obligadas a inscribirse en el Registro Estatal de Información Estadística y Geográfica que al efecto implemente la Secretaría.
 
@@ -169,17 +169,17 @@ La Secretaría, tomando en consideración los acuerdos que emita el Subcomité d
 
 #### CAPITULO II · Del Sistema Estatal de Información
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Se declara de interés público la integración del Sistema Estatal de Información, cuya organización, funcionamiento, coordinación, planeación de actividades y evaluación de resultados, estarán sujetos a los procedimientos y normas que al efecto establezca el Gobernador del Estado en el reglamento de esta ley, así como a los que emita la Secretaría, los que deben observarse por las dependencias y entidades. Los Poderes, en el ámbito de su competencia, colaborarán en la integración de dicho Sistema.
 
 La ejecución de las actividades entre el Estado y la Federación y entre el Estado y sus Municipios, deberá ser objeto de los convenios y acuerdos que se celebren para el desarrollo integral del Estado y la coordinación de las acciones relativas, respectivamente.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 La ordenación y regulación de las actividades necesarias para la debida integración del Sistema Estatal se llevará a cabo a través de los programas Estatales y Sectoriales de Desarrollo de Información Estadística y Geográfica. La elaboración y revisión de éstos serán responsabilidad del Subcomité de Información, para su aprobación por la Secretaría.
 
@@ -205,9 +205,9 @@ VII.- Garantizará el servicio público de información estadística y geográfi
 
 En la elaboración del programa se observará el exacto cumplimiento del Plan Estatal de Desarrollo y su congruencia con el Programa Nacional de Desarrollo Estadístico.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Para la integración y el desarrollo del Sistema Estatal, la Secretaría debe:
 
@@ -239,15 +239,15 @@ IX.- Las encuestas económicas, sociales y demográficas; y
 
 X.- Los demás registros que se obtengan por otros métodos y que se requieran en los procesos de generación de información.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Para los efectos del artículo anterior, la Secretaría en coordinación con las dependencias a las que competa administrar directorios de personas físicas o morales, catastro, padrones, inventarios y demás registros administrativos, civiles o financieros, promoverá, sin menoscabo de las facultades que en estas materias les corresponda a dichas dependencias conforme a la ley, la adopción de métodos y normas técnicas en la captación de los datos objeto de registro.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Para los efectos de la debida integración del Sistema Estatal, la Secretaría emitirá criterios de carácter general, a fin de dar unidad a los procesos de producción de información sobre estadísticas básicas y derivadas, así como también a las características y modalidades de presentación de la información. Para este efecto, normará y unificará las clasificaciones y procedimientos operativos que se utilicen para captar, organizar, procesar y divulgar datos estadísticos y geográficos.
 
@@ -255,17 +255,17 @@ La Secretaría vigilará el cumplimiento de estas normas y está facultada para 
 
 Con el objeto de garantizar la homogeneidad y la comparabilidad de la información, el Subcomité de Información debe proveer y generalizar, desde la captación y procesamiento de la información, hasta la etapa de su presentación, el uso de definiciones, términos, clases, grupos, nomenclaturas, signos, abreviaturas, indicadores, directorios, símbolos, delimitaciones geográficas y demás elementos que a estos fines sean indispensables, para su aprobación por la Secretaría.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 La información estadística y geográfica a que se refiere esta Ley, sólo podrá proporcionarse a particulares u organismos por conducto de la Secretaría o de las unidades que formen parte del Servicio Estatal, que hubieran sido autorizados por aquella, salvo la que en cumplimiento de otras disposiciones legales pueda proporcionarse. Para tal efecto, dichas unidades deberán observar las normas técnicas establecidas para la integración y divulgación de tal información.
 
 #### CAPITULO III · De las Atribuciones de las Unidades que Integran el Sistema Estatal de Información
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 La Secretaría, las unidades de información estadística y geográfica de las dependencias y entidades de la Administración Pública Estatal, las de los Poderes y las de los Municipios, en los términos convenidos y las demás instituciones, se integrarán al Sistema Estatal, bajo la coordinación, bases, principios y normas que para tales fines se establecen en esta ley y en su reglamento.
 
@@ -281,15 +281,15 @@ II.- Impulsar el estudio y las investigaciones en el campo del conocimiento de l
 
 III.- Realizar las demás actividades complementarias para el cumplimiento de las previsiones anteriores, que le sean asignadas por la Secretaría o sean sugeridas por el Subcomité de Información.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Las unidades de las entidades de la Administración Pública Estatal responsables de la captación, generación y presentación de los datos de carácter sectorial para el Sistema Estatal serán coordinadas en la ejecución de sus funciones por la Secretaría, debiendo además apegarse a los lineamientos establecidos por el Programa Sectorial de Desarrollo de Información Estadística y Geográfica respectivo y a las normas y disposiciones técnicas aplicables.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Para la elaboración y ejecución del Programa Estatal y Sectorial de Desarrollo de Información Estadística y Geográfica, se instituyen las siguientes instancias de participación:
 
@@ -307,9 +307,9 @@ El Secretario de Planeación y Desarrollo Regional del Estado o quien éste desi
 
 El Director Regional del Instituto Nacional de Estadística, Geográfica e Informática fungirá como Secretario Técnico del Subcomité de Información.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Compete al Subcomité de Información, proponer a la Secretaría criterios de carácter general, respecto de:
 
@@ -327,9 +327,9 @@ VI.- La creación, la integración y las normas de funcionamiento de los Grupos 
 
 VII.- Las demás que esta Ley y su reglamento le confieran.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Compete a los Grupos de Trabajo de Información Estadística y Geográfica:
 
@@ -339,9 +339,9 @@ I.- Elaborar y vigilar la ejecución de los Programas Sectoriales de Desarrollo 
 
 II.- Ser el conducto para transmitir y vigilar el cumplimiento de las normas y disposiciones de carácter general que se expidan para captar, procesar y presentar la información estadística y geográfica que se produzca en el sector.
 
-*REFORMADO PRIMER PARRAFO, P.O. 8 DE AGOSTO DE 2005*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PARRAFO, P.O. 8 DE AGOSTO DE 2005*
 
 Corresponde al Secretario de Planeación y Desarrollo Regional del Estado, como titular de la coordinación del Sistema Estatal, ejercer las siguientes atribuciones:
 
@@ -363,9 +363,9 @@ VIII.- Declarar cual información cumple con las normas técnicas, y los procedi
 
 IX.- Las demás que conforme a esta ley y a su reglamento le correspondan y las que fueren necesarias para ejercer las anteriores mencionadas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Al formular el proyecto de Presupuesto de Egresos del Estado y en el ejercicio de las partidas presupuestales autorizadas, la Secretaría verificará que los programas relativos a la información estadística y geográfica, observen las normas establecidas en los términos de esta Ley.
 
@@ -381,9 +381,9 @@ Al término de los trabajos que se autoricen, debe entregarse una copia a la Sec
 
 Las dependencias vigilarán que las entidades del sector que coordinen observen lo previsto en este artículo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Cuando la Secretaría solicite apoyos para captar, producir, procesar y divulgar información estadística y geográfica, deben colaborar con la misma:
 
@@ -399,9 +399,9 @@ V.- Los particulares.
 
 #### CAPITULO IV · De los Derechos y Obligaciones de los Usuarios e Informantes
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Para los fines de la presente Ley, son usuarios del Sistema Estatal las dependencias y entidades de la Administración Pública Estatal, los Gobiernos Federal y Municipales conforme a los convenios que se signen, los Poderes, las instituciones sociales y privadas, así como los particulares que utilicen el servicio público de información estadística y geográfica.
 
@@ -453,9 +453,9 @@ Las anteriores previsiones deberán aparecer en los cuestionarios y documentos q
 
 La información que sea obtenida mediante engaño o cualquier otro medio ilícito, carecerá de validez y por lo tanto los informantes de quienes bajo estas circunstancias se hubiere obtenido tal información, independientemente del ejercicio de las acciones penales que procedan, podrán exigir ante las autoridades administrativas competentes, que dejen sin efectos la información relativa.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 La Secretaría, cuando no cuente con otros medios técnicos de comprobación de la información, estará facultada para realizar las inspecciones de verificación a que se refieren los Artículos 39 y 40, en las cuales puede solicitar la exhibición de documentos que acrediten los datos estrictamente estadísticos y geográficos que los informantes hayan proporcionado. Cuando los datos consignados en la documentación elaborada para captarlos no se encuentren en los documentos exhibidos, debe señalarse la fuente o presentarse los antecedentes que hubieran servido de base para las informaciones suministradas.
 
@@ -465,9 +465,9 @@ Los informantes están obligados a proporcionar con veracidad y oportunidad los 
 
 Los ejidatarios, propietarios, poseedores o usufructuarios de predios rústicos ubicados en el territorio Estatal cooperarán en los trabajos de campo que realicen las autoridades para recabar y proporcionar información estadística o geográfica, de la forma en que se señale en el Reglamento de esta ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Todo informante que además sea funcionario o empleado público, así como de las entidades y dependencias de la Administración Pública Estatal, tiene la obligación de proporcionar la información estadística y geográfica que se le solicite por la Secretaría, en los términos de la presente Ley.
 
@@ -477,9 +477,9 @@ Igualmente, están obligados a recabar o producir en el ámbito de sus funciones
 
 En caso necesario dichos funcionarios y empleados prestarán auxilio en el desempeño de cualquier actividad relacionada con la captura, la producción, el procesamiento o la divulgación de la información necesaria para la integración y desarrollo del Sistema Estatal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 38.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Quienes capten, produzcan o procesen información estadística o geográfica relativa al Sistema Estatal que se menciona en el Artículo 3o., Fracción V de esta Ley, la proporcionarán cuando les sea solicitada por la autoridad competente. En todo caso, la Secretaría estará obligada a respetar el principio de confidencialidad de los datos estadísticos y a observar las demás reservas que como derecho u obligación establezcan ésta y otras leyes para el informante.
 
@@ -489,9 +489,9 @@ El registro o la recolección de los datos que en cumplimiento de esta ley deban
 
 #### CAPITULO V · De los Procedimientos, Infracciones y Sanciones
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Para fines estadísticos, la información proporcionada por los informantes será utilizada bajo la observancia de los principios de confidencialidad y reserva. Sin perjuicio de lo anterior, la Secretaría en el ejercicio de las facultades que le confiere esta Ley, puede efectuar inspecciones para llevar a cabo la verificación de la información estadística y geográfica cuando los datos proporcionados sean incongruentes o incompletos.
 
@@ -515,15 +515,15 @@ IV.- El informante será requerido para que proponga dos testigos y, en su ausen
 
 El informante o la persona con quien se entienda la diligencia, los testigos y los inspectores, firmarán el acta. Si el interesado o los testigos se niegan a firmar, así lo harán constar los inspectores, sin que esta circunstancia afecte el valor probatorio del documento. Un ejemplar del acta se entregará en todo caso a la persona con quien se entienda la diligencia.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Los informantes respecto de quienes se hubiesen practicado los actos a que se refiere el artículo anterior, podrán inconformarse con los hechos asentados en el acta correspondiente, mediante escrito que deberá presentarse ante la Secretaría dentro de los quince días siguientes a la fecha del cierre de la misma. En el escrito de referencia se expresarán las razones de inconformidad y se ofrecerán las pruebas pertinentes, mismas que se deberán acompañar a su escrito o rendirse a más tardar dentro de los treinta días siguientes. En caso de que no se formule inconformidad, ni se ofrezcan pruebas o no se rindan las ofrecidas, se perderá el derecho de hacerlo con posterioridad y se tendrá al interesado conforme con los hechos asentados en el acta.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 Cometen infracciones a lo dispuesto por esta Ley, quienes en calidad de informantes:
 
@@ -569,9 +569,9 @@ II.- Violen la confidencialidad de los datos estadísticos o revelen en forma no
 
 Para los efectos de este artículo, son considerados como recolectores las personas a las que la Secretaría encomiende labores propias de recolección y recopilación de información estadística y geográfica en forma periódica, y como auxiliares, quienes desempeñen cualquier otra actividad relacionada con el proceso de elaboración de la estadística y la obtención de datos de carácter geográfico.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 La comisión de cualesquiera de las infracciones a que se refieren los Artículos 42, 43 y 44 dará lugar a que la Secretaría aplique sanciones administrativas, que consistirán en:
 
@@ -595,9 +595,9 @@ La aplicación de las sanciones a que se refiere este artículo, se hará con in
 
 #### CAPITULO VI · Del Recurso de Revisión
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2001*
 
 En contra de las resoluciones que dicte la Secretaría, el particular afectado podrá interponer ante éste el recurso de revisión contemplado en la Ley del Procedimiento Administrativo del Estado de Aguascalientes o intentar las vías judiciales correspondientes.
 

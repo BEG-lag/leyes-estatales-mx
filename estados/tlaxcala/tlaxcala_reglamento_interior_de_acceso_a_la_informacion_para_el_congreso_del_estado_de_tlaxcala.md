@@ -19,9 +19,9 @@ congress_last_reform: '2019-05-27'
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El presente Reglamento tiene por objeto garantizar el acceso a la información pública generada o que obre en poder del Congreso del Estado de Tlaxcala, conforme a lo establecido por la Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala.
 
@@ -89,9 +89,9 @@ VI. Los Grupos Parlamentarios.
 
 El Congreso del Estado, en el ámbito de su competencia, estará obligado a respetar el ejercicio del derecho a solicitar y recibir información pública y privilegiará el principio de máxima publicidad de la información.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Toda persona tiene el derecho de acceso a la información pública generada o que obre en poder del Congreso del Estado, sin necesidad de demostrar interés legítimo alguno o las razones que motiven la solicitud, de acuerdo con lo establecido por el artículo 114 de la Ley, salvo en los casos de que se trate de información confidencial o reservada.
 
@@ -121,9 +121,9 @@ I. Comité de Transparencia y,
 
 II. Unidad de Transparencia
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 9.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Comité de Transparencia, se constituirá atendiendo a lo dispuesto por el artículo 76 de la Ley Orgánica del Poder Legislativo de la manera siguiente:
 
@@ -151,9 +151,9 @@ III. Un Secretario Técnico.
 
 Dentro de los cinco días posteriores a la fecha de constitución del Comité, el Presidente del mismo convocará a sus integrantes a celebrar sesión de instalación.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 11.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Comité de Transparencia tendrá las atribuciones siguientes:
 
@@ -189,9 +189,9 @@ XIV. Aprobar el proyecto de programa para la sistematización y actualización d
 
 XV. Las demás que le confiera el presente Reglamento y los ordenamientos legales aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 12.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Presidente del Comité de Transparencia tendrá las atribuciones siguientes:
 
@@ -237,13 +237,13 @@ XIII. Elaborar de forma anual el proyecto de programa para la sistematización y
 
 XIV. Las demás previstas en el presente Reglamento y que le encomiende el Comité.
 
-*REFORMADA, DENOMINACIÓN, P.O. 27 DE MAYO DE 2019*
-
 #### CAPÍTULO II · DE LA UNIDAD DE TRANSPARENCIA
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
+*REFORMADA, DENOMINACIÓN, P.O. 27 DE MAYO DE 2019*
 
 ###### Artículo 14.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 La Secretaría Parlamentaria del Congreso del Estado fungirá como Unidad de Transparencia y tendrá las atribuciones siguientes:
 
@@ -289,9 +289,9 @@ Serán ordinarias las que el comité celebre cada quince días y extraordinarias
 
 Para alcanzar el quórum en las sesiones, sean ordinarias o extraordinarias, se deberá contar con la presencia del Presidente y de cuando menos tres titulares de los órganos técnicos y administrativos del Congreso del Estado.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 Los integrantes del Comité de Transparencia podrán invitar a sus sesiones a los servidores públicos del Poder Legislativo que consideren convenientes, quienes intervendrán con voz pero sin voto, a fin de que emitan opinión.
 
@@ -315,17 +315,17 @@ Cuando alguno de los integrantes del Comité disientan de la resolución adoptad
 
 #### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 21.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 Las solicitudes de acceso a la información pública, podrán presentarse en los formatos impresos y electrónicos que para tal efecto determine el Comité de Transparencia o por medio de la plataforma Nacional de Transparencia.
 
 Los formatos a que se refiere el párrafo anterior, deberán aprobarse a más tardar, dentro de los quince días posteriores a la constitución del Comité.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Las solicitudes de acceso a la información pública, deberán presentarse ante la UDT, personalmente o a través de la Plataforma Nacional de Transparencia.
 
@@ -345,23 +345,23 @@ Cuando la información solicitada no sea competencia del Congreso del Estado, el
 
 Cuando la solicitud recibida en formato escrito o electrónico o a través de la Plataforma Nacional de Transparencia, no sea clara o esté incompleta, la UDT, notificará por escrito al particular, dentro de los cinco días siguientes a su recepción, sobre esta circunstancia, requiriéndole para que, dentro del término de los diez días hábiles posteriores, aclare o complete los datos de la solicitud, apercibiéndolo de que si transcurrido el plazo concedido no es atendido el requerimiento, se tendrá por no presentada la petición, quedando a salvo los derechos de la persona para volverla a presentar.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Una vez recibida la solicitud de información, dentro de las veinticuatro horas siguientes o al día siguiente hábil, según sea el caso, el encargado de la UDT remitirá mediante oficio, copia de la misma al servidor público habilitado de la unidad administrativa o área de la entidad pública en la que presumiblemente obre la información, con el objeto de que este último se avoque a realizar la búsqueda de la información solicitada, asimismo informará sobre dicha circunstancia a los integrantes del Comité y la remitirá al Secretario Técnico para que elabore el acuerdo de radicación correspondiente y le asigne el número de expediente respectivo.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Secretario Técnico del Comité, al recibir la solicitud de información, firmará de recibo en el libro de registro que para tal efecto lleve la UDT y le asignará el número de expediente interno que le corresponda, asentando dicha circunstancia en el Libro de Solicitudes de Información y procederá a elaborar el acuerdo de radicación correspondiente.
 
 Cuando la solicitud de información sea recibida a través de la Plataforma Nacional de Transparencia, el personal encargado de la UDT, una vez que la haya aceptado, procederá en términos de lo dispuesto por el artículo inmediato anterior del presente Reglamento.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 Cuando exista la presunción de que la información solicitada, obre en poder de la Junta, del Comité de Administración o de alguna comisión ordinaria o especial; el encargado de la UDT, de manera inmediata a la recepción de la solicitud de información, informará sobre dicha circunstancia al Presidente del Comité para que por conducto de este último, se remita mediante oficio la copia de la solicitud a quien presumiblemente deba atenderla, haciendo hincapié de que dentro de los cinco días hábiles posteriores a la emisión del oficio, se deberá remitir dicha información para elaborar el proyecto de resolución correspondiente.
 
@@ -381,9 +381,9 @@ Cuando alguno de los integrantes del Comité realizare observaciones o modificac
 
 Una vez aprobado el proyecto de resolución recaído a una solicitud de información, éste será firmado por todos los integrantes del Comité y será notificado al solicitante a través del encargado de la UDT. En ningún caso el plazo para dar respuesta a una solicitud de información, deberá exceder de quince días, conforme lo establece la Ley, salvo que existan razones fundadas y motivadas que permitan prorrogar por única vez éste término hasta por otros diez días hábiles, notificando sobre dicha circunstancia al solicitante.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 En caso de que no exista la información solicitada, el Comité de Transparencia deberá elaborar y aprobar el acta de Declaración de Inexistencia de Información fundada y motivada, comunicando lo procedente al particular, lo cual será notificado al interesado por la UDT dentro de las veinticuatro horas siguientes a la aprobación del acta de inexistencia.
 
@@ -469,43 +469,43 @@ En caso de que la transferencia del archivo o documentos no cumpla con los requi
 
 #### CAPÍTULO I · INFORMACIÓN PÚBLICA DIFUNDIDA DE OFICIO
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Se considerará información pública difundida de oficio, aquella a que se refieren los artículos 63 y 65 de la Ley de Transparencia y Acceso a la Información Pública para el Estado de Tlaxcala.
 
 El encargado de la UDT será responsable de la difusión y actualización de la información pública en la página de internet del Congreso del Estado.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Congreso del Estado realizará de manera periódica, la actualización de la información a que se refiere el presente Capítulo, observando en todo momento las recomendaciones del Comité de Transparencia con el propósito de establecer formatos sencillos, claros y precisos para la consulta expedita de la información.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Congreso del Estado pondrá a disposición de los particulares los medios necesarios para tener acceso a la información de una forma ágil, sencilla y directa. El encargado de la Unidad de Transparencia apoyará a los particulares que lo requieran y brindará el apoyo necesario respecto de los trámites y servicios que preste, para lo cual se dispondrá de un espacio que cuente con un mínimo de equipo de cómputo que facilite el acceso a la información pública de oficio prevista en el presente Reglamento.
 
 #### CAPÍTULO II · INFORMACIÓN RESERVADA Y CONFIDENCIAL
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Se considera información reservada por el Congreso del Estado, la contemplada en lo dispuesto por el artículo 105 de la Ley.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Se considera información confidencial, la contemplada en lo dispuesto por el artículo 108 de la Ley.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 La declaratoria de reserva de información, se realizará previo acuerdo aprobado por la mayoría de los integrantes del Comité, en el que se contengan los requisitos señalados en el artículo 99 de la Ley.
 
@@ -517,15 +517,15 @@ Cuando la información solicitada al Congreso del Estado, sea inexistente en raz
 
 Se entenderá por inexistencia de la información al hecho negativo derivado de la falta de existencia en los archivos del Congreso del Estado, de aquellos documentos, archivos, registros o sistemas de datos aludidos por el solicitante, siempre que dicha inexistencia sea comprobable mediante medios de convicción que verifiquen el hecho negativo.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El encargado de la Unidad de Transparencia, dentro de las veinticuatro horas siguientes a la recepción de la solicitud de información, procederá en términos de lo dispuesto por los artículos 25, 26 y 27 del presente Reglamento, con el objeto de que los servidores públicos habilitados o el personal de la Junta, del Comité de Administración o de las comisiones ordinarias o especiales del Congreso del Estado, se avoquen a la búsqueda de la información solicitada.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 47.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 Si derivado de la búsqueda de la información solicitada, se acreditara que ésta no obra en los archivos de los órganos referidos por el artículo anterior, dentro de los tres días hábiles siguientes a la fecha de recepción del oficio por el que se ordenó la búsqueda de la información, se informará sobre la inexistencia de la información al encargado de la UDT. Para tal efecto, se deberá adjuntar al oficio de informe de inexistencia de información, lo siguiente:
 
@@ -533,9 +533,9 @@ I. Original del Acta de hechos en la que consten las circunstancias de modo, tie
 
 II. Acta de Inexistencia de la información.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Dentro de las veinticuatro horas siguientes a la recepción del oficio a que se refiere el artículo inmediato anterior, así como de sus anexos, el encargado de la UDT dará cuenta al Presidente del Comité de Transparencia para que éste, dentro de los dos días hábiles siguientes a la recepción de la cuenta dada, convoque a sus integrantes a sesión en la que se procederá a analizar la documentación remitida y validar o no el contenido de la misma.
 
@@ -563,9 +563,9 @@ V. Justificación: El Congreso del Estado en su caso, deberá anexar las documen
 
 #### CAPÍTULO I · DE LA SUSTANCIACIÓN DEL RECURSO DE REVISIÓN
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Si derivado de los actos y resoluciones emitidas por el Comité de Transparencia, con
 
@@ -585,17 +585,17 @@ VI. Una vez que sea notificado al Congreso del Estado, la resolución emitida po
 
 #### CAPÍTULO II · DE LAS SANCIONES
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 52.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 Ante la inobservancia de lo dispuesto por la Ley y el presente Reglamento por parte de los servidores públicos del Congreso del Estado, el Comité de Transparencia podrá solicitar al Presidente de la Mesa Directiva, la imposición de las sanciones administrativas que en derecho procedan conforme a lo dispuesto por la Ley General de Responsabilidades Administrativas y la Ley Local de la materia.
 
 La imposición de sanciones administrativas a que se refiere el presente artículo será independiente de las responsabilidades civiles o penales que procedan.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Cuando el Comité presente ante la Presidencia de la Mesa Directiva o de la Comisión Permanente, alguna denuncia por la comisión de infracciones a lo dispuesto por la Ley y el presente Reglamento por parte de alguno de los servidores públicos integrantes del Congreso del Estado y se haya instaurado en contra de este servidor público el procedimiento administrativo conforme a lo dispuesto por la Ley General de Responsabilidades Administrativas y la Ley Local de la materia, dicha circunstancia deberá notificarse mediante informe estadístico semestral al Instituto de Acceso a la Información Pública y Protección de Datos Personales del Estado de Tlaxcala.
 

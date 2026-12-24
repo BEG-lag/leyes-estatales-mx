@@ -55,9 +55,9 @@ VI.- ACOSO SEXUAL. Es una forma de violencia consistente en cualquier conducta f
 
 VII.- HOSTIGAMIENTO SEXUAL. Es una forma de violencia consistente en cualquier conducta física, verbal o ambas, de naturaleza sexual o con fines lascivos, en el ejercicio del poder, en una relación de subordinación real de la víctima frente la persona que comete la agresión en el ámbito laboral, independientemente de que se realice en uno o varios eventos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JUNIO DE 2017*
-
 ###### ARTICULO 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JUNIO DE 2017*
 
 Las disposiciones de esta Ley tenderán a conseguir el equilibrio entre la función pública que cumple el Estado y los derechos laborales de sus trabajadores. De igual forma, respetarán y harán valer los Principios de No Discriminación y de Igualdad Sustantiva de las mujeres y hombres que sean trabajadores, al servicio de los Poderes Legislativo, Ejecutivo, Judicial, a los Municipios o a los organismos públicos descentralizados.
 
@@ -75,9 +75,9 @@ La relación de trabajo, para los efectos de esta Ley, se entiende establecida e
 
 La relación de trabajo entre los organismos públicos descentralizados y sus trabajadores se entiende existente entre ambos, pero en todo caso, el Estado responde subsidiariamente de las obligaciones contraídas con los trabajadores.
 
-*REFORMADO, P.O. 12 DE FEBRERO DE 2001*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 12 DE FEBRERO DE 2001*
 
 Para los efectos de esta Ley, los trabajadores se dividirán en cuatro grupos:
 
@@ -265,9 +265,9 @@ Son trabajadores accidentales aquellos que no constituyen una necesidad en el se
 
 La categoría de trabajador de confianza depende de la naturaleza de las funciones y no de la designación que se le dé al puesto.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Esta Ley sólo regirá las relaciones entre el Estado, Municipios, Organismos Públicos Descentralizados, Empresas de Participación Estatal y Fideicomisos Públicos con sus trabajadores de base, temporales y accidentales. Los trabajadores de confianza no quedan comprendidos en ella y por lo tanto, no tienen derecho a la estabilidad en el empleo y únicamente gozarán de las normas protectoras del salario y del régimen de seguridad social.
 
@@ -299,17 +299,17 @@ Sólo en lo que se refiere a los procedimientos previstos en el Título Décimo 
 
 #### CAPITULO PRIMERO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MARZO DE 2012*
 
 Los trabajadores de base prestarán sus servicios mediante nombramiento expedido por la persona que estuviere facultada legalmente para hacerlo; los trabajadores temporales prestarán sus servicios en lapsos de tiempo determinados; los accidentales prestarán sus servicios por obra o tiempo determinados de conformidad con los Programas que al efecto se expidan, cuando lo exija la naturaleza del trabajo que se va a desempeñar o cuando tenga por objeto sustituir temporalmente a otro trabajador. En caso de las contrataciones temporales y accidentales deberá celebrarse contrato por escrito, y a falta de éste se considerará al trabajador como de base.
 
 A falta de nombramiento, se presume la existencia de la relación laboral entre el Estado y sus servidores, por la prestación de un servicio personal subordinado, a cambio de un salario.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Los trabajadores de base, por este solo hecho, serán inamovibles, salvo los casos de supresión de plazas, causas de rescisión de contrato y demás previstas en el presente Estatuto.
 
@@ -319,9 +319,9 @@ Las personas mayores de 14 años, tendrán capacidad legal para aceptar el nombr
 
 Los mayores de 14 y menores de 16 años de edad, para entrar al servicio del Estado, requerirán de permiso previo del Tribunal de Arbitraje, quién lo concederá siempre y cuando hayan concluido su educación obligatoria.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MARZO DE 2012*
 
 Los nombramientos de los trabajadores de base deberán contener:
 
@@ -343,9 +343,9 @@ IV.- El lugar o lugares donde deba prestarse el servicio; y
 
 V.- La duración de la jornada de trabajo, y en general, las condiciones del mismo.
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 14 BIS.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Los nombramientos de los trabajadores de confianza, deberán contener:
 
@@ -391,9 +391,9 @@ Es nula la renuncia que los trabajadores hagan de los salarios devengados, de la
 
 Todo convenio o liquidación, para ser válido, deberá hacerse por escrito y contener una relación circunstanciada de los hechos que lo motiven y de los derechos comprendidos en él. Será ratificado ante el Tribunal de Arbitraje, quien lo aprobará, siempre que no contenga renuncia de los derechos de los Trabajadores.
 
-*REFORMADA SU DENOMINACIÓN [N. DE E. REPUBLICADA], P.O. 27 DE MAYO DE 2024*
-
 #### CAPITULO SEGUNDO · Suspensión de las Relaciones de Trabajo
+
+*REFORMADA SU DENOMINACIÓN [N. DE E. REPUBLICADA], P.O. 27 DE MAYO DE 2024*
 
 ###### ARTICULO 20.
 
@@ -445,9 +445,9 @@ IV.- La terminación de la obra o el vencimiento del término, tratándose de tr
 
 V.- La incapacidad física o mental o inhabilidad, debidamente comprobadas del trabajador, que hagan imposible la prestación del trabajo.
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 En el caso de la fracción V del artículo anterior, si la incapacidad proviene de un riesgo de trabajo no profesional, el trabajador tendrá derecho a que se le proporcione otro empleo compatible con sus capacidades, o en su defecto, a las indemnizaciones que se consignan en la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes o equivalentes.
 
@@ -499,9 +499,9 @@ Cuando el trabajador incurriere en cualquiera de las causas de rescisión establ
 
 No podrá haber ninguna rescisión de la relación contractual, tratándose de trabajadores de base, que no haya sido precedida por una investigación, y esta no podrá llevarse a cabo cuando el trabajador se encuentre incapacitado, de vacaciones o con licencia. La investigación deberá realizarse dentro del horario en que preste sus servicios el trabajador. La no existencia de documento o acta que acredite la investigación previa, no elimina ni resta validez a la causal rescisoria que se invoque dentro del procedimiento ante el Tribunal de Arbitraje.
 
-*REFORMADO DE PRIMER PÁRRAFO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 28.
+
+*REFORMADO DE PRIMER PÁRRAFO, P.O. 5 DE MARZO DE 2012*
 
 Si el Estado opta por la remoción y no logra acreditar en el juicio correspondiente, la causa de la rescisión, el trabajador tendrá derecho a que se le reinstale en el puesto que venía desempeñando antes de la remoción y al pago de un mes de salario por concepto de indemnización.
 
@@ -521,15 +521,15 @@ En el caso de ejercitarse la acción de reinstalación y si el Estado no comprue
 
 Cuando el Tribunal resuelva que procede la rescisión de la relación de trabajo sin responsabilidad para el Estado, el trabajador no tendrá derecho a ninguna de las prestaciones que consigna este Artículo.
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 28 BIS.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Para los efectos de este Estatuto y para determinar la sanción correspondiente al monto de los salarios caídos, en cualquiera de las acciones o reclamaciones intentadas por el Trabajador ante el Tribunal de Arbitraje, los salarios caídos que se mencionan en el presente Estatuto, en ningún caso podrán ser superiores al equivalente a seis meses de salario del trabajador que será el tope máximo de imposición de dicha penalidad.
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 28 TER.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 El patrón quedará eximido de la obligación de reinstalar al trabajador, mediante el pago de las indemnizaciones que se determinan en el Artículo 28 en los casos siguientes:
 
@@ -573,15 +573,15 @@ IV.- Pagar un salario inferior al mínimo general o profesional; y
 
 V.- Incurrir su jefe inmediato, superior jerárquico o colaboradores del servicio público, en actos de acoso laboral, hostigamiento sexual o acoso sexual, en contra del trabajador.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 El trabajador podrá separarse de su trabajo dentro de los treinta días siguientes a la fecha en que se den cualquiera de las causas mencionadas en el artículo anterior, y tendrá derecho a que el Estado lo indemnice con el importe de tres meses de salario, más los salarios caídos con las limitaciones que establece el presente Estatuto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 31 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE MAYO DE 2024*
 
 Si el Estado se negara a someter sus diferencias al arbitraje, se dará por terminado el contrato de trabajo y el Estado estará obligado a indemnizar al trabajador con el importe de tres meses de salario, más los salarios caídos hasta el día que presente la insumisión al arbitraje ante el Tribunal de Arbitraje establecido en el título noveno de este Estatuto, salarios caídos que se sujetarán a las limitaciones que se establecen en este Estatuto.
 
@@ -593,9 +593,9 @@ La acción de insumisión al arbitraje, podrá ser realizada independientemente 
 
 #### CAPITULO PRIMERO · Disposiciones Generales
 
-*REFORMADO, P.O. 5 DE JUNIO DE 2017*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 5 DE JUNIO DE 2017*
 
 Las condiciones de trabajo estarán basadas en los Principios de No Discriminación y de Igualdad Sustantiva, en ningún caso podrán ser inferiores a las fijadas en esta Ley y deberán ser proporcionales a la importancia de los servicios e iguales para trabajos iguales, sin que puedan establecerse diferencias y/o exclusiones por motivo de sexo, edad, raza, nacionalidad, algún tipo de discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, condiciones de embarazo, responsabilidades familiares o estado civil y/o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
@@ -629,9 +629,9 @@ Jornada nocturna es la comprendida entre las veinte y las seis horas.
 
 Jornada mixta es la comprendida en los períodos de tiempo de las jornadas diurna y nocturna, siempre que el período nocturno abarque menos de tres horas, pues en caso contrario se considerará como jornada nocturna.
 
-*REFORMADO, P.O. 2 DE ABRIL DE 1995*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 2 DE ABRIL DE 1995*
 
 La duración máxima de la jornada será de ocho horas, si es diurna; siete horas si es nocturna, y siete horas y media, si es mixta.
 
@@ -697,9 +697,9 @@ IX.- El veinticinco de diciembre; y
 
 X.- Los demás que señale el calendario oficial que proporcionará el Estado al principio del año o los que acuerden los titulares de los diversos Poderes del Estado, Municipios u organismos descentralizados.
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 Los trabajadores que presten sus servicios en esos días tendrán derecho a que se les pague un salario doble por el servicio prestado.
 
@@ -721,9 +721,9 @@ Los trabajadores tendrán derecho a una prima no menor del 25% sobre los salario
 
 El salario es la retribución que debe pagarse al trabajador a cambio de los servicios prestados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MAYO DE 2022*
-
 ###### ARTICULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MAYO DE 2022*
 
 El salario será igual para cada una de las categorías de trabajadores señaladas en los presupuestos de egresos respectivos.
 
@@ -735,9 +735,9 @@ A trabajo igual, desempeñado en las mismas condiciones y jornada, deberá corre
 
 En cumplimiento de las obligaciones del Estado de eliminar la brecha salarial de género, se promoverán acciones para erradicar las prácticas retributivas desiguales y garantizar la igualdad sustantiva, de conformidad con lo dispuesto en la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres y la ley local en la materia.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
-
 ###### ARTICULO 49.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 El salario fijado en los términos del artículo anterior, no será sujeto de modificación alguna.
 
@@ -783,9 +783,9 @@ En el caso de las Fracciones I y VI, los descuentos no podrán exceder del veint
 
 El salario no es susceptible de embargo judicial o administrativo, fuera de los casos señalados en el artículo anterior.
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 Es nula la cesión de salarios en favor de tercera persona.
 
@@ -903,9 +903,9 @@ XIII.- No discriminar a razón de origen étnico, género, edad, discapacidad, c
 
 XIV. Garantizar el derecho a la desconexión digital de las personas trabajadoras, absteniéndose de exigir, solicitar o requerir la atención o respuesta a comunicaciones, instrucciones o requerimientos, por cualquier medio tecnológico o digital, fuera de la jornada laboral establecida, con el objeto de respetar su tiempo de descanso, permisos, vacaciones, así como su intimidad personal y familiar. Se exceptúan de lo anterior las situaciones de fuerza mayor o emergencia, debidamente justificadas, que pongan en riesgo la continuidad de la operación sustantiva de la entidad pública o la seguridad de las personas.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2000*
-
 ###### ARTICULO 57 Bis.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2000*
 
 Se prohíbe a las dependencias del Estado y a los organismos públicos descentralizados:
 
@@ -917,9 +917,9 @@ II.- Negar la admisión al empleo y/o impedir su permanencia, así como impedir 
 
 III.- Obligar a las trabajadoras por coacción o por cualquier otro medio, a renunciar a su trabajo, cuando contraigan matrimonio, se embaracen o tengan al cuidado hijos menores.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 57 TER.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Para los casos de madres o padres trabajadores, o quien ostente la guarda o custodia temporal o definitiva, cuyos hijos de hasta dieciséis años hayan sido diagnosticados por el Instituto de Servicios de Salud del Estado de Aguascalientes con cáncer de cualquier tipo, podrán gozar de una licencia para ausentarse de sus labores por cuidados médicos de los hijos en caso de que la niña, niño o adolescente diagnosticado requiera de descanso médico u hospitalización en los periodos críticos del tratamiento, de acuerdo a la prescripción del médico tratante, incluyendo, en su caso, el tratamiento destinado al alivio del dolor y los cuidados paliativos por cáncer avanzado.
 
@@ -941,9 +941,9 @@ III.- Cuando el menor cumpla dieciséis años;
 
 IV.- Cuando el ascendiente que goza de la licencia sea contratado por un nuevo patrón.
 
-*ADICIONADO, P.O. 6 DE JULIO DE 2026*
-
 ###### ARTICULO 57 Quáter.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2026*
 
 Licencia parental: La persona trabajadora tendrá derecho a una licencia de 20 días hábiles con goce de sueldo, con motivo del nacimiento de su hija o hijo. El cómputo podrá iniciarse desde cinco días antes de la fecha probable de parto o desde el día del nacimiento, a elección de la persona trabajadora. La licencia será igualmente aplicable en casos de adopción o guarda o custodia temporal o definitiva, contados a partir de la resolución o del acto de entrega correspondiente.
 
@@ -995,13 +995,13 @@ IX.- Abstenerse de realizar actos de acoso laboral, hostigamiento sexual o acoso
 
 X.- No permitir o tolerar, así como denunciar, actos de acoso laboral, hostigamiento sexual o acoso sexual en el centro de trabajo o en el desempeño del servicio público.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE OCTUBRE DE 2001*
-
 #### CAPITULO TERCERO · Trabajo de las Mujeres
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2026*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE OCTUBRE DE 2001*
 
 ###### ARTICULO 58 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2026*
 
 Las modalidades que se consignen en este Capítulo tienen como propósito fundamental la protección de la maternidad, por lo tanto, las personas trabajadoras tendrán los siguientes derechos:
 
@@ -1045,9 +1045,9 @@ Las personas trabajadoras que adopten un niño o niña, gozarán de los mismos d
 
 VII.- A solicitar una licencia por duelo en caso de fallecimiento de la persona recién nacida, de hasta 20 días hábiles.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 58 TER.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 La mujer trabajadora gozará de un día de licencia con goce de sueldo al año, para realizarse los exámenes médicos necesarios para la prevención y/o detección del cáncer, para lo cual deberá dar aviso con una semana de anticipación sobre la cita al médico.
 
@@ -1119,9 +1119,9 @@ Los trabajadores de confianza no podrán formar parte de los sindicatos. Los tra
 
 Cuando un trabajador de confianza hubiese sido promovido de un puesto base y se le separe de aquél, podrá volver a ocupar el de base, salvo que exista causa justificada para su separación.
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 Para la constitución de los sindicatos y su reconocimiento por el Gobierno del Estado de Aguascalientes y sus Municipios, así como de los organismos descentralizados, se requerirá concurrencia de 20 o más trabajadores por cada entidad.
 
@@ -1129,9 +1129,9 @@ Para la constitución de los sindicatos y su reconocimiento por el Gobierno del 
 
 Los sindicatos tienen derecho a redactar sus estatutos y reglamentos, a elegir libremente a sus representantes, a organizar su administración, sus actividades y a formular sus programas de acción.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2026*
-
 ###### ARTICULO 71 BIS.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
@@ -1511,9 +1511,9 @@ V.- El representante del Estado, así como quien vaya a fungir como presidente d
 
 Los integrantes del Tribunal de Arbitraje, gozarán de los emolumentos que se les asignen en el Presupuesto de Egresos.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 114.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 El personal del Tribunal de Arbitraje se integrará además con un secretario general, los secretarios de acuerdo, actuarios y personal administrativo necesario para el adecuado funcionamiento de sus actividades. Corresponderá al secretario general autorizar las actuaciones del Tribunal y de su presidente, y suplirá a éste en sus ausencias temporales.
 
@@ -1547,9 +1547,9 @@ VI.- Proporcionar a las autoridades, los informes que le sean requeridos y pract
 
 VII.- Representar al Tribunal ante las demás autoridades.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2020*
 
 El incumplimiento de las obligaciones del personal jurídico y administrativo del Tribunal, será sancionado por la Contraloría General del Estado, como Órgano de Control Interno, y conforme a los procedimientos previstos por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
@@ -1699,9 +1699,9 @@ Los términos comenzarán a correr al día siguiente en que surta sus efectos la
 
 En ningún término se contarán los días en que no puedan tener lugar las actuaciones ante el Tribunal.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2021*
-
 ###### ARTICULO 142.
+
+*REFORMADO, P.O. 29 DE MARZO DE 2021*
 
 Cuando la realización o práctica de algún acto procesal o el ejercicio de un derecho no tenga fijado un término, éste será de tres días hábiles.
 
@@ -1759,9 +1759,9 @@ V.- Si en la casa o local designado para hacer la notificación se negaré al in
 
 En todos los casos a que se refiere este Artículo, el actuario asentará razón en autos, señalando con claridad los elementos de convicción en que se apoye.
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 148.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 Las ulteriores notificaciones personales se harán al interesado o persona autorizada para ello, el mismo día que se dicte la resolución, si concurren al Local del Tribunal o en el domicilio señalado, y si no se encontraren presentes, se les dejará una copia de la resolución autorizada por el actuario; si la casa o local está cerrado, se fijará la copia en la puerta de entrada o en el lugar de trabajo. El actuario asentará razón en autos.
 
@@ -1889,9 +1889,9 @@ El Tribunal ordenará se cite a los absolventes personalmente o por conducto de 
 
 Si la persona citada para absolver posiciones no concurre en la fecha y hora señalada, se hará efectivo el apercibimiento a que se refiere el artículo anterior, y en consecuencia, se le declarará confesa de las posiciones que se hubieren articulado y calificado de legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
-
 ###### ARTICULO 168.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
 
 Cuando se ofrezca la confesión a cargo de la persona titular del Poder Ejecutivo, de las personas titulares de las Secretarías de Estado, de la persona titular de la Fiscalía General del Estado, de la persona titular de la Presidencia del Supremo Tribunal de Justicia, de la persona titular de la Presidencia de la Mesa Directiva del Congreso del Estado, de las personas titulares de las Presidencias Municipales y de las personas titulares de las Direcciones Generales de Organismos Descentralizados, y se les hayan atribuido hechos propios, estos no absolverán posiciones en la forma establecida en los artículos anteriores, pero la parte contraria podrá pedir que se les gire oficio, insertando las posiciones que quiera hacerles para que, por vía de informe, sean contestadas dentro del término de cinco días. En el oficio se apercibirá a la parte absolvente de tenerla por confesa si no contestare dentro de ese término, o si no lo hiciere categóricamente, afirmando o negando los hechos.
 
@@ -1917,9 +1917,9 @@ El Tribunal apreciará en conciencia las pruebas que se le presenten, sin sujeta
 
 #### CAPITULO DECIMO TERCERO · Recursos
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 172.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 Contra actos del presidente del Tribunal de Arbitraje y los actuarios, en ejecución de los laudos y convenios, procede el recurso de revisión.
 
@@ -1961,9 +1961,9 @@ III.- El Tribunal citará a una audiencia que deberá llevarse a cabo dentro de 
 
 De resultar procedente la reclamación, se modificará, en lo factible, la medida de apremio o la corrección disciplinaria.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 178.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
 
 El presidente del Tribunal, según corresponda, podrá imponer a la parte que promueva recursos notoriamente improcedentes, una multa hasta por diez veces el valor diario de la unidad de medida y actualización.
 
@@ -1977,9 +1977,9 @@ Las partes pueden exigir la responsabilidad en que incurran los miembros del Tri
 
 #### CAPITULO DECIMO CUARTO · Del Procedimiento ante el Tribunal de Arbitraje
 
-*REFORMADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTICULO 180.
+
+*REFORMADO, P.O. 6 DE MAYO DE 2024*
 
 El procedimiento para resolver las controversias que se sometan ante el Tribunal de Arbitraje, se iniciará con la presentación de la demanda por escrito; se continuará con la contestación que se dé en igual forma; con una audiencia de conciliación, ofrecimiento y admisión de pruebas; con la audiencia de desahogo de pruebas, alegatos y resolución correspondiente.
 

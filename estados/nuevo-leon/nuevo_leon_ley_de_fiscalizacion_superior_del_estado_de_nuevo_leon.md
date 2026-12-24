@@ -131,9 +131,9 @@ No se impondrán las multas a que se refiere este Artículo, cuando el incumplim
 
 #### Capítulo Único · De la Cuenta Pública y de su Presentación
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 La Cuenta Pública del ejercicio fiscal correspondiente será presentada al Congreso del Estado en forma improrrogable a más tardar el 31 de marzo del año inmediato siguiente.
 
@@ -145,9 +145,9 @@ La falta de presentación de la Cuenta Pública y de los Informes de Avance de G
 
 Independientemente de las acciones de responsabilidad a que se refiere el párrafo que precede, la Auditoría Superior del Estado requerirá al titular de Ente Público para que dentro de los quince días hábiles contados a partir del día en que surta efectos la notificación del requerimiento, presente la Cuenta Pública o el Informe del Avance de Gestión, bajo el apercibimiento de que en caso de no hacerlo así, procederá a imponerle una multa en los términos del Artículo 6 de esta Ley.
 
-*REFORMADO, P.O. 04 DE JULIO DE 2013*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 La Cuenta Pública que rindan los Poderes del Estado, los Organismos Constitucionalmente Autónomos, los Organismos Descentralizados y Fideicomisos Públicos de la Administración Pública del Estado y las Instituciones Públicas de Educación que reciban recursos públicos, deberá atender en su cobertura a lo establecido en su marco legal vigente y conforme a lo que establece el artículo 53 de la Ley General de Contabilidad Gubernamental, deberá contener como mínimo:
 

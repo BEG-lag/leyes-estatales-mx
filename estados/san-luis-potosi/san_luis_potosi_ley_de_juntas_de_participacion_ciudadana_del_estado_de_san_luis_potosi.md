@@ -57,9 +57,9 @@ Los cargos que desempeñan las personas que integran las Juntas, son honorífico
 
 Las personas que integran las Juntas, podrán ser reelectas de manera consecutiva en su encargo por un periodo adicional.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Se prohíbe a quienes integran las Juntas, realizar cualquier acción de proselitismo, propaganda y promoción político-electoral o partidista, así como condicionar el acceso o disfrute de cualquier servicio, programa o apoyo público de cualquier nivel.
 
@@ -73,15 +73,15 @@ Se reconoce el derecho de las personas habitantes del Estado a participar en la 
 
 #### CAPÍTULO II · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 8º.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Es atribución del titular del Poder Ejecutivo del Estado realizar en coordinación con las autoridades municipales, acciones de apoyo a las comunidades.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Son atribuciones de las autoridades municipales correspondientes:
 
@@ -97,9 +97,9 @@ V. Recibir; atender y resolver, las solicitudes de gestión o de cualquier otro 
 
 VI. Las demás que establezca el Reglamento de esta Ley y disposiciones.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Las autoridades municipales fomentarán la participación activa de los habitantes de sus jurisdicciones en la toma de decisiones públicas, acercando los programas y acciones de gobierno, pudiendo ser estas actividades por medio de las Juntas.
 
@@ -135,33 +135,33 @@ VI. Recibir y resolver denuncias ciudadanas respecto al incumplimiento de esta L
 
 VII. Las demás que establezca el Reglamento de esta ley y disposiciones aplicables.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 El CEEPAC recibirá y resolverá denuncias sobre el incumplimiento de esta Ley y su Reglamento, en lo relacionado a la preparación, celebración y conclusión de la elección de las Juntas, pudiendo reponer el proceso bajo declaración judicial.
 
 #### CAPÍTULO III · DE LA INTEGRACIÓN DE LAS JUNTAS DE PARTICIPACIÓN CIUDADANA
 
+###### ARTÍCULO 13.
+
 *REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 *REFORMADO P.O. 24 DE SEPTIEMBRE DE 2024*
-
-###### ARTÍCULO 13.
 
 La convocatoria para la integración de las Juntas se expedirá por las autoridades municipales respectivas, en coordinación con el CEEPAC antes del uno de noviembre del año de la elección constitucional, las cuales deberán de quedar conformadas a más tardar el treinta y uno de diciembre de la anualidad citada.
 
 En la composición de las Juntas, las autoridades municipales observarán el principio de paridad de género vertical y horizontal.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Los ayuntamientos incluirán en su Presupuesto de Egresos del año correspondiente, las partidas presupuestales necesarias para efectuar el proceso de preparación, celebración y conclusión de la elección de las Juntas.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 En las zonas urbanas el número de Juntas deberá atender al número de demarcaciones territoriales que establezcan las autoridades municipales para el efecto.
 
@@ -171,9 +171,9 @@ En las localidades y comunidades de los municipios con población mayoritaria in
 
 En los lugares que se encuentren organizados bajo el esquema ejidal, los ejercicios de participación ciudadana se efectuarán de acuerdo a la normatividad correspondiente, por lo que esta Ley no les resulta aplicable.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Para ser integrante de las Juntas se deberá cumplir con los siguientes requisitos:
 
@@ -219,15 +219,15 @@ IV. Tres vocales, con sus respectivos suplentes.
 
 El número de vocales se podrá aumentar hasta dos más, si el número de habitantes representados es superior al mínimo establecido por esta Ley.
 
-*ADICIONADO P.O. 11 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 17 BIS.
+
+*ADICIONADO P.O. 11 DE DICIEMBRE DE 2023*
 
 Las Juntas contarán con un Comité, el cual se conformará dentro de los treinta días hábiles posteriores a su instalación.
 
-*ADICIONADO P.O. 11 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 17 TER.
+
+*ADICIONADO P.O. 11 DE DICIEMBRE DE 2023*
 
 El Comité se constituirá con cinco personas, dos serán miembros de la Junta, los cuales serán designados por la mayoría de sus integrantes.
 
@@ -237,9 +237,9 @@ En caso de que no se presenten postulantes, se podrá extender el término para 
 
 Los miembros del Comité deberán cumplir con los requisitos, y obligaciones aplicables a los integrantes de las Juntas.
 
-*ADICIONADO P.O. 11 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 17 QUÁTER.
+
+*ADICIONADO P.O. 11 DE DICIEMBRE DE 2023*
 
 El Comité tendrá las siguientes atribuciones:
 
@@ -287,9 +287,9 @@ Para la elección, las personas avecindadas de la territorialidad de la Junta, e
 
 El CEEPAC emitirá los lineamientos para efectuar la elección, que abarquen, pero no limitándose a: planillas, casillas de votación y propaganda.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 Al término de las elecciones, el representante del ayuntamiento respectivo y del CEEPAC, levantarán el acta oficial en donde se haga constar el nombre de las personas y cargos de planilla ganadora y que integrará la Junta.
 
@@ -365,9 +365,9 @@ Se prohíbe abordar asuntos de tipo religioso o político partidista en las sesi
 
 Se podrán celebrar sesiones extraordinarias para tratar asuntos urgentes y de importancia común para las personas de la territorialidad.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 La o el Presidente de la Junta tendrá las siguientes atribuciones:
 
@@ -385,9 +385,9 @@ V. Dar cuenta de los resultados y avances en la gestión de la Junta, a través 
 
 VI. Convocar a las sesiones de la Junta asistiendo a las mismas con voz y voto.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 La o el vicepresidente de la Junta tendrá las siguientes atribuciones:
 
@@ -401,9 +401,9 @@ II. Asistir a la o el presidente en el cumplimiento de sus funciones, y
 
 III. Asistir a las sesiones con voz y voto.
 
-*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 La secretaria o el secretario de la Junta tendrá las siguientes atribuciones:
 

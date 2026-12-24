@@ -997,9 +997,9 @@ La Secretaría General instruirá a las diferentes áreas gubernamentales del Es
 
 El Instituto de Migración y Enlace Internacional del Estado, adoptará y ejecutará todas las medidas necesarias para proteger a los inmigrantes o emigrantes, y en particular a las mujeres, niñas, niños y adolescentes, en el lugar de partida, durante el viaje y en el lugar de destino.
 
-*REFORMADA EN EL PER. OF. DEL EDO. EL 11 FEBRERO 2025*
-
 ###### ARTÍCULO 67.
+
+*REFORMADA EN EL PER. OF. DEL EDO. EL 11 FEBRERO 2025*
 
 La Secretaría de Seguridad Pública y Protección Ciudadana, adoptará las medidas de prevención, vigilancia e inspección adecuadas para garantizar la vigilancia en las centrales de autobuses, estaciones de ferrocarril, en las garitas y en otros lugares públicos, a fin de impedir la comisión del delito de trata de personas y demás delitos previstos en esa Ley, capacitando debidamente a los agentes encargados, sobre las conductas desplegadas por los sujetos activos y pasivos que les permitan identificar víctimas y posibles víctimas de los delitos que establece la Ley General.
 
@@ -1007,9 +1007,9 @@ La Secretaría de Seguridad Pública y Protección Ciudadana, adoptará las medi
 
 En el caso de los aeropuertos, la Secretaría de Seguridad y Protección Ciudadana se coordinará con las autoridades federales y militares para vigilar las perimetrales del aeropuerto.
 
-*REFORMADA EN EL PER. OF. DEL EDO. EL 11 DE FEBRERO 2025*
-
 ###### ARTÍCULO 68.
+
+*REFORMADA EN EL PER. OF. DEL EDO. EL 11 DE FEBRERO 2025*
 
 La Secretaría de Seguridad y Protección Ciudadana del Estado y las autoridades estatales y municipales competentes, deberán supervisar los establecimientos que puedan ser propicios para la comisión de los delitos en materia de trata de personas, realizando inspecciones en agencias de modelaje o artísticas, salas de masajes, bares, cantinas, hoteles, cines, servicio de internet, baños públicos u otros.
 
@@ -1017,9 +1017,9 @@ Para autorizar la operación de los establecimientos que presten servicio de int
 
 Las autoridades estatales y municipales competentes, de conformidad con sus atribuciones y facultades, deberán adoptar las medidas necesarias para la inspección de las agencias de colocación o bolsas de trabajo, a fin de impedir que las personas que buscan trabajo, en especial las mujeres, niñas, niños y adolescentes se expongan al peligro de la trata de personas y demás delitos previstos en materia de trata de personas.
 
-*REFORMADA EN EL PER. OF. DEL EDO. EL 11 DE FEBRERO 2025*
-
 ###### ARTÍCULO 69.
+
+*REFORMADA EN EL PER. OF. DEL EDO. EL 11 DE FEBRERO 2025*
 
 La Fiscalía General del Estado y todos los mandos policiales de ésta y de la Secretaría de Seguridad y Protección Ciudadana, así como los municipales, procederán a la búsqueda inmediata de cualquier mujer, niña, niño o adolescente o cualquier persona que le sea reportado como extraviado, sustraído o ausente, librando una alerta general a todas las instancias de procuración de justicia y policiales en todo el territorio nacional y fuera de éste, así como al Instituto de Migración y Enlace Internacional del Estado, al Instituto Nacional de Migración y a la Delegación de la Secretaría de Relaciones Exteriores en el Estado, para impedir que la persona reportada pueda ser sacada del país.
 

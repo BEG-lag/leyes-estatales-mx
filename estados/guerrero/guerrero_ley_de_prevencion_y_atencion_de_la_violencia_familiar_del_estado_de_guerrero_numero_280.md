@@ -18,23 +18,23 @@ audit_date: '2026-12-19'
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 1o.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 La presente Ley es de orden público y tienen por objeto, establecer las bases para la prevención y atención de la violencia familiar, así como de coordinación de los órganos e instituciones en el Estado, que presten servicios de atención y prevención de la violencia familiar.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 2o.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 Son objetivos de la presente Ley, la integridad y preservación de la salud física, emocional, mental y sexual de las personas que integran una familia.
 
 La aplicación de la Ley corresponde al Gobierno del Estado a través del Consejo Estatal para la Prevención y Atención de Violencia Familiar. Las demás dependencias, instituciones u organismos públicos, auxiliarán al Consejo en la observancia de la presente Ley.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 3o.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 Para los efectos de esta Ley se considera:
 
@@ -54,9 +54,9 @@ P.O. EDICIÓN No. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023
 
 VII. Violencia Vicaria: Se entiende por violencia vicaria lo establecido en el artículo 203 fracción X del Código Penal para el estado Libre y Soberano de Guerrero, Número 499.
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 4o.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, 03 DE DICIEMBRE DE 2010*
 
 Es generador de la violencia familiar o victimario, la persona que realice cualquier acto u omisión de los señalados en el artículo anterior y ocurra en perjuicio de las siguientes personas:
 
@@ -82,27 +82,27 @@ IX.- La persona con la que tuvo relación conyugal, de concubinato o hecho, en �
 
 ### TITULO SEGUNDO
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 #### CAPITULO UNICO · DEL CONSEJO ESTATAL PARA LA PREVENCION Y ATENCIÓN DE LA VIOLENCIA INTRAFAMILIAR
 
 *REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 ###### ARTICULO 5o.
 
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
+
 El Consejo Estatal para la Prevención y Atención Familiar es un órgano honorario de apoyo, consulta, evaluación y coordinación de las tareas y acciones en la materia.
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 6o.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, 03 DE DICIEMBRE DE 2010*
 
 El Consejo Estatal para la Prevención y Atención de la Violencia Familiar promoverá la participación de los Ayuntamientos, quienes deberán apoyarlo en su respectivo ámbito de competencia. Cuando el caso lo requiera, los Ayuntamientos serán invitados a participar con derecho a voz y voto, a las sesiones del Consejo.
 
 Los ayuntamientos incorporarán en sus trabajos al Sistema del Desarrollo Integral de la Familia del Municipio correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 7o.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, 03 DE DICIEMBRE DE 2010*
 
 El Consejo Estatal para la Prevención y Atención de la Violencia Familiar se integra de la siguiente manera:
 
@@ -162,9 +162,9 @@ El Presidente del Consejo, podrá invitar a personas físicas o representantes d
 
 El Consejo contará con la asesoría de un equipo técnico integrado por expertos honorarios, con reconocida trayectoria en la materia y nombrados por el propio Consejo.
 
-*REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 10.
+
+*REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 El Consejo Estatal para la Prevención y Atención de la Violencia Familiar tendrá las atribuciones siguientes:
 
@@ -204,9 +204,9 @@ Xl.-Las demás que le confiera la presente Ley u otros ordenamientos aplicables,
 
 El Consejo se reunirá en sesión ordinaria cada tres meses y en sesión extraordinaria cuantas veces sea necesario, con la asistencia de la mayoría de sus integrantes. Los acuerdos se tomarán por mayoría de votos, en caso de empate el del Presidente será de calidad.
 
-*REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 12.
+
+*REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 Corresponde al Presidente del Consejo Estatal para la Prevención y Atención de la Violencia Familiar:
 
@@ -230,9 +230,9 @@ VIII.- Representar legalmente al Consejo; y
 
 IX.- Las demás funciones que deriven de éste y otros ordenamientos aplicables.
 
-*REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 13.
+
+*REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 El Secretario Técnico es un auxiliar del Consejo y le corresponde:
 
@@ -274,9 +274,9 @@ DICIEMBRE DE 2010)
 
 #### CAPITULO UNICO · DE LA ATENCIÓN Y PREVENCIÓN
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 14.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 La atención que se proporcione en materia de violencia familiar por cualquier Institución pública o privada, tenderá a la protección de las víctimas, y a la reeducación del victimario.
 
@@ -292,9 +292,9 @@ II. Causas probables de la violencia familiar; y
 
 III. Descripción socioeconómica del entorno familiar.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 15.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 La atención a quienes incurran en actos de violencia familiar se basará en modelos psicoterapéuticos reeducativos, tendientes a disminuir y erradicar las conductas de violencia.
 
@@ -380,9 +380,9 @@ III.- Diseñar materiales impresos para la difusión de los derechos del niño, 
 
 IV.- Canalizar, a las instancias correspondientes, a las víctimas de violencia familiar cuando acudan a esta Institución solicitando apoyo.
 
-*DEROGADO P. O. No. 58, DE FECHA MARTES 13 DE JULIO 2004*
-
 ###### ARTICULO 21.
+
+*DEROGADO P. O. No. 58, DE FECHA MARTES 13 DE JULIO 2004*
 
 Se deroga.
 
@@ -476,9 +476,9 @@ IV.- Difundir el contenido y alcance de la presente Ley.
 
 La Procuraduría contará con un Centro de Apoyo Interdisciplinario a víctimas de violencia familiar, unidad administrativa especializada con autonomía técnica y operativa, subordinada jerárquicamente al C. Procurador, organizada en los términos que establezca el reglamento respectivo.
 
-*REFORMADO PRIMER PARRAFO P. O. No. 58, DE FECHA 13 DE JULIO DE 2004*
-
 ###### ARTICULO 26.
+
+*REFORMADO PRIMER PARRAFO P. O. No. 58, DE FECHA 13 DE JULIO DE 2004*
 
 La Secretaría de Asuntos Indígenas deberá:
 
@@ -492,9 +492,9 @@ II.- Promover acciones y programas de protección social a las víctimas; y
 
 III.- Coadyuvar con las instancias competentes en las acciones de los programas de asistencia y prevención de la violencia familiar.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 27.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 Al Secretario de Salud, independientemente de las funciones que en materia de atención integral a la salud tiene asignadas, le corresponde:
 
@@ -524,9 +524,9 @@ I.- Incorporar a sus programas acciones de asistencia y prevención de la violen
 
 II.- Sensibilizar y capacitar a su personal operativo para detectar, atender y canalizar a víctimas y victimarios en la violencia familiar.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 29.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 Las anteriores atribuciones a cargo de los miembros del Consejo para la Prevención y Atención de la Violencia familiar, son enunciativas y no limitativas, por lo que les corresponden también, las demás que les confiera la presente Ley u otros ordenamientos aplicables, así como aquéllas que les sean necesarias, para el cumplimiento de sus fines.
 
@@ -534,9 +534,9 @@ Las anteriores atribuciones a cargo de los miembros del Consejo para la Prevenci
 
 #### CAPITULO UNICO · DEL PROCEDIMIENTO CONCILIATORIO
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 30.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 Las partes en conflicto familiar podrán resolver sus diferencias ante la unidad especializada de la Secretaría de la Mujer, o ante sus delegaciones en los municipios o en las unidades municipales especializadas en la atención y prevención de la violencia familiar, según sea el caso.
 
@@ -544,15 +544,15 @@ En lo que no contravenga este procedimiento, se aplicará supletoriamente el
 
 Código Procesal Civil para el Estado Libre y Soberano de Guerrero.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 31.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 El procedimiento conciliatorio procede únicamente en casos en que no se esté en presencia de un delito.
 
-*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 32.
+
+*REFORMADO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
 El procedimiento de conciliación, se iniciará con la citación al demandado y a la víctima, debiendo mediar en todo caso la queja respectiva, aún por comparecencia.
 

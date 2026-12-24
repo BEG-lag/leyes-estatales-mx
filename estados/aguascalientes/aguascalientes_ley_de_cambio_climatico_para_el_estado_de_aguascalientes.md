@@ -41,9 +41,9 @@ VII. Promover la transición hacia una economía competitiva, sustentable y de b
 
 En lo no previsto por esta Ley y los ordenamientos específicos que señale, se aplicarán de manera supletoria y complementaria los ordenamientos federales y estatales en materia de cambio climático.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 2º.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2024*
 
 Para efectos de esta Ley se estará a las definiciones contenidas en el artículo 3º de la Ley General de Cambio Climático, así como las siguientes:
 
@@ -99,17 +99,17 @@ XV. Secretaría: Secretaria de Sustentabilidad, Medio Ambiente y Agua; y
 
 XVI. Servicios Ambientales: Condiciones y procesos a través de los cuales los ecosistemas naturales y las especies que los forman mantienen y satisfacen la vida del ser humano.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2025*
 
 Las disposiciones de la presente Ley serán de aplicación a los sectores vinculados a la energía, la industria, la agricultura, la ganadería, la biodiversidad, el manejo de residuos, el uso y cambio de uso del suelo, la silvicultura, así como, la infraestructura crítica y los servicios esenciales susceptibles de ser afectados por el cambio climático.
 
 Los destinatarios de esta Ley, las autoridades estatales y municipales, así como las personas físicas y morales de naturaleza privada que realicen actividades en el Estado, deberán cumplir con lo establecido en sus disposiciones.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 4º.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2024*
 
 Son autoridades en materia de cambio climático en el Estado, en el ámbito de sus respectivas competencias:
 
@@ -141,9 +141,9 @@ Las autoridades en materia de cambio climático en el Estado serán las encargad
 
 #### CAPÍTULO II · Distribución de Competencias en Materia de Cambio Climático
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2025*
 
 Es competencia del Gobierno del Estado por conducto de la Secretaría, lo siguiente:
 
@@ -287,9 +287,9 @@ VI. Establecer mecanismos de vigilancia para el cumplimiento de esta ley; y
 
 VII. Las demás que establezca esta Ley.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 9°.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2025*
 
 Para el debido despacho de los asuntos en materia de cambio climático, la Secretaría contará con una unidad administrativa, denominada Oficina de Cambio Climático, cuya estructura y funcionamiento se regularán a través del reglamento interior de dicha Secretaría.
 
@@ -369,9 +369,9 @@ XIX. Ejercer las atribuciones que expresamente se determinen en su Reglamento In
 
 Se crea con carácter permanente la Comisión Intergubernamental de Cambio Climático. Fungirá como órgano colegiado responsable de la coordinación intergubernamental en materia de cambio climático para el Estado y sus resoluciones y opiniones son de carácter obligatorio para las dependencias y entidades de la administración pública estatal.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2024*
 
 La Comisión será presidida por el Titular del Poder Ejecutivo y será integrada de la siguiente manera:
 
@@ -451,21 +451,21 @@ VIII. Garantizar la coherencia del Programa Estatal con la Estrategia y Programa
 
 IX. Las demás que establezca esta Ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE JUNIO DE 2025*
-
 #### CAPÍTULO III BIS · Consejo
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE JUNIO DE 2025*
 
 ###### Artículo 15 BIS.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 El Consejo, es el órgano de consulta técnica de la Comisión y se integrará hasta por 5 personas representantes de los sectores público, social, privado y académico, con reconocidos méritos y experiencia en matera de cambio climático.
 
 Serán designados por la persona titular del Poder Ejecutivo en los términos establecidos por el reglamento que para tal efecto expida la Comisión.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 15 TER.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 El Consejo se deberá integrar de la siguiente manera:
 
@@ -479,9 +479,9 @@ El reglamento deberá normar los términos para su integración y funcionamiento
 
 Las personas integrantes del Consejo ejercerán su encargo de manera honorífica y por un periodo de 3 años, pudiendo ser reelectos por un periodo más.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 15 QUÁTER.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 El Consejo tendrá las funciones siguientes:
 
@@ -523,9 +523,9 @@ I. La proyección de los periodos constitucionales que correspondan a las admini
 
 II. La proyección en mediano y largo plazo que tendrán previsiones a diez, veinte y cuarenta años, conforme se determine en el Programa Estatal.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 17 BIS.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Dentro de los instrumentos de política pública para la adaptación y mitigación al cambio climático, así como la aplicación de la presente Ley, el Estado, a través de las autoridades correspondientes, deberá incorporar y privilegiar los siguientes principios de justicia climática:
 
@@ -535,9 +535,9 @@ II. Los procesos de consulta, participación o toma de decisiones sobre los impa
 
 III. El Estado debe garantizar la prevención y atención prioritaria de los grupos en situación vulnerable, para reducir su vulnerabilidad.
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 30 DE JUNIO DE 2025*
-
 ##### SECCIÓN I · De la Estrategia
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 30 DE JUNIO DE 2025*
 
 ###### Artículo 18.
 
@@ -547,19 +547,19 @@ III. El Estado debe garantizar la prevención y atención prioritaria de los gru
 
 (DEROGADO, P.O. 30 DE JUNIO DE 2025)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE JUNIO DE 2025*
-
 ##### SECCIÓN II · Del Programa Estatal
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE JUNIO DE 2025*
 
 ###### Artículo 19 BIS.
 
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
+
 El Programa Estatal es el instrumento rector de la política estatal en el corto, mediano y largo plazo, integrará las estrategias y políticas sectoriales en los ámbitos a los que es de aplicación la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2025*
 
 El Programa Estatal será elaborado y publicado en el Periódico Oficial del Estado por la Secretaría, dentro de los tres meses siguientes de la publicación del Plan Estatal de Desarrollo de la Administración Pública de que se trate, se deberá considerar la participación y aprobación de la Comisión.
 
@@ -575,9 +575,9 @@ En la integración del Programa, la OCC integrará los planes sectoriales y estr
 
 El Programa Estatal podrá revisarse y modificarse, en atención a los informes que expida la OCC, siempre y cuando sean considerados y aprobados por la Comisión.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 20 BIS.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 La OCC deberá elaborar anualmente, a partir de la publicación del Programa Estatal, un informe de seguimiento en relación con el cumplimiento de los objetivos en materia de mitigación y adaptación al cambio climático, el cual deberá contener, al menos lo siguiente:
 
@@ -601,19 +601,19 @@ c) Evaluación y monitoreo del grado de cumplimiento de los objetivos de adaptac
 
 Este informe deberá ser presentado antes de su publicación a la Comisión para su análisis y en su caso, aprobación correspondiente.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2025*
 
 Las acciones de mitigación y adaptación que se incluyan en los programas sectoriales, el Programa Estatal y las Políticas Municipales, serán congruentes con los Principios de la Política Nacional de Adaptación y Mitigación, en los términos establecidos por la Ley General de Cambio Climático.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 30 DE JUNIO DE 2025*
-
 ##### SECCIÓN III · De las Políticas Municipales
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 30 DE JUNIO DE 2025*
 
 ###### Artículo 21 BIS.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Los municipios, en el ámbito de sus competencias, integrarán en sus planes municipales de desarrollo, las políticas climáticas que sean transversales a todos los sectores, tomarán en cuenta el Inventario, las cuales deberán ser congruentes con el Programa Estatal, las disposiciones de esta Ley, y demás disposiciones legales aplicables, además deberán contar con indicadores de cumplimiento.
 
@@ -639,25 +639,25 @@ III. La estimación del total de las emisiones por las fuentes y las absorciones
 
 La OCC proporcionará al Instituto Nacional de Ecología y Cambio Climático los datos, documentos y registros relativos a información relacionada con las categorías de fuentes emisoras previstas por la Ley General de Cambio Climático, que se originen en el ámbito de su jurisdicción, conforme a los formatos, las metodologías y los procedimientos que se determinen en las disposiciones jurídicas que al efecto se expidan.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 24 BIS.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Las autoridades del Estado y los Municipios, proporcionarán a la OCC, los datos, documentos y registros relativos a información relacionada con las categorías de fuentes emisoras, que se originen en el ámbito de sus respectivas jurisdicciones, conforme a los formatos, las metodologías y los procedimientos que se determinen en las disposiciones jurídicas que al efecto expida la autoridad estatal.
 
 Para el caso de las personas físicas o morales responsables de las fuentes emisoras que sean requeridas por OCC para proporcionar los informes, datos o documentos que integran el reporte de emisiones estatal, deberán hacerlo a través de la Cédula de Operación Anual, de conformidad con las disposiciones que para tal efecto se expidan a través de la Secretaría.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 24 TER.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2025*
 
 Las personas físicas o morales responsables de las fuentes sujetas al reporte de sus emisiones de gases y compuestos de efecto invernadero, que se encuentren dentro del Estado, deberán cumplir con todas las obligaciones, guías, lineamientos y criterios emitidos por la Secretaría, además del Reglamento.
 
 #### CAPÍTULO VI · Integración de los objetivos de reducción de emisiones en las políticas sectoriales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
 
 El Gobierno del Estado y los Municipios, en el ámbito de sus competencias, impulsarán el ahorro y la eficiencia energética, así como la utilización de combustibles menos intensivos en carbono en los distintos sectores de actividad consumidores de energía. Asimismo, promoverán y podrán crear políticas públicas, para el uso de energía de origen renovable en las actividades industriales, comerciales, agrícolas, ganaderas y forestales, en el transporte con énfasis en la electromovilidad, en los edificios públicos, en edificios destinados a usos habitacionales y de servicios, y en el ámbito urbano.
 
@@ -689,9 +689,9 @@ Los Programas de Ordenamiento Ecológico Territorial considerarán los aspectos 
 
 Los Programas de Ordenamiento Ecológico Territorial deberán contemplar el desplazamiento interno de personas provocado por fenómenos relacionados con el cambio climático de conformidad con lo establecido por la Ley General de Cambio Climático.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2025*
 
 Las Autoridades Estatales y Municipales, elaborarán y desarrollarán sus Planes Integrales de Movilidad Urbana Sustentable los cuales deberán ser alineados al Programa Estatal y se incorporarán a los mismos los principios establecidos en la presente Ley, sin perjuicio de lo que disponga la normativa específica que en esta materia se apruebe en el Estado.
 
@@ -737,9 +737,9 @@ Las actuaciones que desarrollen las Autoridades Estatales y Municipales, en el �
 
 De igual manera, promoverán la implementación de un sistema tarifario por el uso de agua, que incorpore el pago por los servicios ambientales hidrológicos de los ecosistemas, a fin de destinar su producto a la conservación de los mismos.
 
-*ADICIONADO, P.O. 27 DE MAYO DE 2024*
-
 ###### Artículo 33 BIS.
+
+*ADICIONADO, P.O. 27 DE MAYO DE 2024*
 
 Con la finalidad de reducir las emisiones de carbono, así como de llevar a cabo la transición a la electromovilidad, la legislación y la planeación que se aprueben en el Estado en estas materias, tendrán por objeto, al menos, la de fortalecer el diseño, la elaboración de políticas y acciones de mitigación que se encuentren vinculadas a sectores públicos y privados, tomando como consideración la de promover, crear y desarrollar infraestructura urbana y de construcción que colaboren para la instalación de estaciones de carga privadas y públicas.
 
@@ -821,15 +821,15 @@ Estas medidas de seguridad deberán ser proporcionales al riesgo identificado y 
 
 #### CAPÍTULO XII · Sanciones
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 En caso de que las personas físicas o morales responsables de las fuentes emisoras sujetas a reporte no entreguen la información, datos o documentos requeridos por la Secretaría en el plazo señalado, la Procuraduría podrá imponer una multa de quinientos a tres mil veces el valor diario de la unidad de medida y actualización, sin menoscabo del cumplimiento inmediato de dicha obligación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
 
 En caso de encontrarse falsedad en la información proporcionada, así como incumplir con los plazos y términos para su entrega, la Procuraduría aplicará una multa de tres mil y hasta diez mil veces el valor diario de la unidad de medida y actualización. La multa será independiente de cualquier otra responsabilidad de los órdenes civil y penal que pudieran derivarse.
 
@@ -837,9 +837,9 @@ La Procuraduría tendrá la obligación de hacer del conocimiento de las autorid
 
 En caso de reincidencia, el monto de la multa podrá ser hasta por tres veces del monto originalmente impuesto.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Los servidores públicos encargados de la aplicación y vigilancia de esta Ley, serán responsables de la debida observancia y cumplimiento de la misma. Su incumplimiento será causa de responsabilidad administrativa y serán aplicables las sanciones previstas en la Ley General de Responsabilidades Administrativas y en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, y demás leyes aplicables, sin perjuicio de la responsabilidad civil y penal a que haya lugar.
 

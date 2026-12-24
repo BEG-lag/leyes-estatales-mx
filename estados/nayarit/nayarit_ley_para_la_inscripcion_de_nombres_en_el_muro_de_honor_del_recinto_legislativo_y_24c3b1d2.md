@@ -101,9 +101,9 @@ Para realizar la inscripción deberá celebrarse una Sesión Solemne a la que co
 
 En caso de llegar a tener conocimiento de un hecho o circunstancia que amerite remover el nombramiento o la inscripción en letras doradas en el Muro de Honor, podrá presentarse una iniciativa detallando claramente tal circunstancia, acompañándose las pruebas que se estimen pertinentes y se seguirá el mismo procedimiento legislativo para la aprobación en su caso, del dictamen correspondiente.
 
-*ADICIONADO, [CAPÍTULO II, con los artículos 13 y 14] P.O. 15 DE JULIO DE 2025*
-
 #### CAPÍTULO II · SALA DE PRESIDENCIAS
+
+*ADICIONADO, [CAPÍTULO II, con los artículos 13 y 14] P.O. 15 DE JULIO DE 2025*
 
 ###### Artículo 13.
 
@@ -127,9 +127,9 @@ Las fotografías, objetos, piezas o artículos representativos o memorables no p
 
 Cuando el deterioro impida su reparación, se procederá a la baja del objeto afectado conforme al mismo procedimiento establecido para su incorporación, debiendo dejar constancia documental de dicha determinación.
 
-*ADICIONADO, [CAPÍTULO III, con los artículos 15 al 17] P.O. 15 DE JULIO DE 2025*
-
 #### CAPÍTULO III · HOMENAJES LUCTUOSOS O PÓSTUMOS
+
+*ADICIONADO, [CAPÍTULO III, con los artículos 15 al 17] P.O. 15 DE JULIO DE 2025*
 
 ###### Artículo 15.
 

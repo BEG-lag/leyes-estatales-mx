@@ -119,9 +119,9 @@ X. Llevar a cabo el procedimiento de selección de las personas conciliadoras, d
 
 XI. Las demás que por mandato constitucional y legal le correspondan,
 
-*REFORMADO, P.O. 12 DE ENERO DE 2026*
-
 ###### ARTÍCULO 8 BIS.
+
+*REFORMADO, P.O. 12 DE ENERO DE 2026*
 
 Ejercer las atribuciones que le correspondan en materia de transparencia, acceso a la información y protección de datos personales, de conformidad con la Ley de Transparencia y Acceso a la Información del Estado de Aguascalientes.
 

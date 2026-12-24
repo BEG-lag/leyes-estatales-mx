@@ -1585,9 +1585,9 @@ Las emisiones a la atmósfera provocadas por erupciones volcánicas, incendios f
 
 #### CAPÍTULO III · De la contaminación del agua
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
 
 En materia de contaminación del agua, la Comisión Estatal del Agua y Saneamiento del Estado de Tlaxcala, contará con las atribuciones siguientes:
 
@@ -1663,9 +1663,9 @@ V. Hacer de conocimiento a la Comisión Estatal del Agua y Saneamiento del Estad
 
 VI. Sujetarse a la vigilancia para la prevención de la contaminación y control de la calidad del agua que establezca la Procuraduría de conformidad con la Ley y sus Reglamentos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
 
 En materia hídrica y de saneamiento, que no sea competencia de la Federación, el Estado contará con un organismo descentralizado denominado Comisión Estatal del Agua y Saneamiento del Estado de Tlaxcala dotado de personalidad jurídica y patrimonio propio, para ejercer las atribuciones que corresponden en materia hídrica y constituirse como el órgano superior de carácter técnico, operativo, normativo, consultivo y administrativo del Estado, en materia de gestión integral de los recursos hídricos, en el marco del desarrollo sustentable del Estado de Tlaxcala y tendrá por objeto:
 
@@ -1863,9 +1863,9 @@ Quienes realicen actividades de exploración, explotación y aprovechamiento de 
 
 La Secretaría y los Consejos Municipales de Medio Ambiente formularán las disposiciones conducentes para la preservación y restauración del equilibrio ecológico y la protección al ambiente en los centros de población en relación a la infraestructura y servicios municipales como son: agua potable, alcantarillado, limpia, mercado y centrales de abastos, panteones, rastros, calles, parques urbanos y jardines, tránsito y transporte locales; mismas que deberán ser observadas por los Municipios o por los particulares a quienes se haya concesionado la prestación de alguno de dichos servicios.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 99 BIS.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 Se prohíbe la alteración del ciclo hidrológico natural, desde su fase de condensación hasta la de precipitación, por medio de la aplicación de tecnología instalada o adaptada para tales fines.
 

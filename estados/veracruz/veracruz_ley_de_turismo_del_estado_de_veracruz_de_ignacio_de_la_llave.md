@@ -19,9 +19,9 @@ congress_last_reform: '2026-06-10'
 
 #### CAPÍTULO I · Ámbito de aplicación
 
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 6 DE MARZO DE 2026*
 
 La presente Ley es de orden público, interés social y observancia general en el Estado de Veracruz de Ignacio de la Llave en materia de turismo, y su aplicación corresponde al titular del Ejecutivo, por conducto de la Secretaría de Turismo, y a los Ayuntamientos.
 
@@ -357,15 +357,15 @@ XXII. Las demás previstas en éste y otros ordenamientos.
 
 #### CAPÍTULO I · De la Comisión Ejecutiva para el Fomento del Turismo de Veracruz
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
 
 La Comisión será de carácter intersecretarial, y tendrá por objeto impulsar la transversalidad presupuestal y programática de las acciones gubernamentales, coordinando con las distintas dependencias que en forma directa o indirecta están vinculadas al turismo, hacia los objetivos de fortalecer los principales destinos turísticos con que cuenta el Estado.
 
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
-
 ###### Artículo 8.
+
+*REFORMADO, G.O. 6 DE MARZO DE 2026*
 
 La Comisión estará encabezada por la Gobernadora o el Gobernador del Estado, quien la presidirá. La o el titular de la Secretaría de Turismo desempeñará la Secretaría Técnica, quien deberá coordinar y dar seguimiento a los acuerdos establecidos. Las personas titulares de las Dependencias Estatales que participarán son:
 
@@ -397,15 +397,15 @@ VIII. Secretaría de Cultura.
 
 A las Sesiones de la Comisión podrán ser invitados a participar funcionarios de la administración pública estatal y federal, cuando la situación así lo requiera.
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
-
 ###### Artículo 9.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
 
 La Comisión sesionará en forma ordinaria tres veces al año y extraordinariamente cuando así lo determine su Presidente.
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
-
 ###### Artículo 10.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
 
 Los integrantes de la Comisión deberán nombrar enlaces operativos, quienes darán seguimiento a los acuerdos y participarán en las sesiones de trabajo en ausencia de los titulares.
 
@@ -419,9 +419,9 @@ El Consejo será un órgano colegiado de consulta, asesoría y apoyo técnico, q
 
 La finalidad del Consejo será el logro de la participación y el consenso de todos los miembros pertenecientes al sector, en las políticas públicas y programas de gobierno en materia turística.
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2013*
 
 El Consejo Consultivo de Turismo Estatal tendrá las siguientes funciones:
 
@@ -503,17 +503,17 @@ III. Un Consejo Consultivo por cada municipio con vocación turística.
 
 DEROGADO
 
-*DEROGAD0, G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 17.
+
+*DEROGAD0, G.O. 13 DE AGOSTO DE 2013*
 
 DEROGADO
 
 #### CAPÍTULO III · De los consejos consultivos regionales y municipales
 
-*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
 
 Los Consejos Regionales en el Estado se integrarán por cada región turística en la Entidad, o por una región geográfica específica para el desarrollo de rutas y productos turísticos. En estos Consejos estarán representados los sectores público y privado, éste a través de cámaras, asociaciones, prestadores de servicios y operadores turísticos.
 
@@ -535,9 +535,9 @@ Al frente de cada Consejo Regional estará la o el Presidente Municipal que prev
 
 Los Consejos Regionales durarán el periodo de los gobiernos municipales y deberán reunirse al menos cada tres meses en la sede y modalidad que decidan sus integrantes, y previa convocatoria de la o el Secretario Técnico, que será el Director de Turismo del mismo municipio de quien presida el Consejo Regional; de estos trabajos, procederán a enterar a la Secretaría, con la finalidad de coordinar las políticas públicas por parte del Ejecutivo acordes a las necesidades de cada región.
 
-*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
 
 Los Consejos Regionales tendrán las atribuciones siguientes:
 
@@ -557,15 +557,15 @@ V. Definir un programa anual de actividades turísticas adecuado y redituable pa
 
 VI. Todas aquellas actividades que propicien el desarrollo turístico de sus regiones.
 
-*REFORMADO, G.O. 11 DE MAYO DE 2021*
-
 ###### Artículo 20.
+
+*REFORMADO, G.O. 11 DE MAYO DE 2021*
 
 Los Consejos Municipales serán encabezados por la o el Presidente Municipal y se integrarán, por la o el edil encargado de la Comisión de Turismo, la o el titular de la Dirección de Turismo quien fungirá como secretario técnico y, por lo menos, con cuatro miembros, representantes de los sectores público y social y de cámaras y organismos empresariales con incidencia en la actividad turística de cada municipio; de estos últimos, serán ocho miembros como mínimo cuando se trate de municipios con vocación turística y todos durarán en el cargo dos años sin derecho a reelección, hasta una vez concluido el mismo periodo inmediato. Todos sus integrantes tendrán derecho a voz y voto.
 
-*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
 
 Los Consejos Municipales tendrán, dentro de sus respectivos ámbitos de competencia, las atribuciones siguientes:
 
@@ -591,15 +591,15 @@ VI. Diseñar productos turísticos estratégicos emergentes para la activación 
 
 #### CAPÍTULO I · De la importancia estratégica de la actividad turística
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2103*
 
 El fomento de la actividad turística en el Estado será considerado como una estrategia prioritaria para el desarrollo económico y social de la Entidad, de conformidad con lo establecido en la Constitución Política del Estado de Veracruz de Ignacio de la Llave. Para tal efecto, el Plan Veracruzano de Desarrollo y los programas sectoriales de las dependencias que el Ejecutivo del Estado disponga incluirán estrategias y acciones puntuales para el impulso de la actividad desde un enfoque sustentable.
 
-*ADICIONADO, G.O. 29 DE JULIO DE 2013*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, G.O. 29 DE JULIO DE 2013*
 
 Para la proyección de los lineamientos y estrategias para la formulación de políticas públicas en materia turística, así como en la planeación de los programas sectoriales de las dependencias del Ejecutivo del Estado y los municipios, se deberá considerar la creación y consulta de las comunidades turísticas en el Estado, con la finalidad de elaborar estrategias viables y sustentables en la materia.
 
@@ -609,9 +609,9 @@ La Secretaría de Educación deberá incluir en los programas educativos del niv
 
 #### CAPÍTULO II · De la incorporación de la actividad turística a las cadenas productivas
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2013*
 
 El Estado, a través de la Secretaría, y los ayuntamientos estimularán y promoverán entre el sector privado y el sector social la creación y fomento de cadenas productivas y redes de valor en torno a los desarrollos turísticos nuevos y existentes, con el fin de detonar las economías del Estado y de los municipios y con ello buscar el desarrollo regional sustentable.
 
@@ -627,9 +627,9 @@ Las dependencias y entidades de la administración pública del Estado coordinar
 
 La Secretaría, la Secretaría de Salud, la Secretaría de Trabajo, Previsión Social y Productividad y el Instituto Veracruzano del Deporte elaborarán y ejecutarán de manera coordinada un programa de fomento al turismo social en el Estado.
 
-*ADICIONADO, G.O. 11 DE AGOSTO DE 2014*
-
 ###### Artículo 25 bis.
+
+*ADICIONADO, G.O. 11 DE AGOSTO DE 2014*
 
 La Secretaría promoverá con las dependencias y entidades de la administración pública del Estado y con los municipios que el turismo social se dirija prioritariamente a las regiones turísticas del Estado, a fin de fomentar el turismo regional y el sentido de pertenencia de los veracruzanos.
 
@@ -659,9 +659,9 @@ La misma obligación tendrán las autoridades, respecto de los espacios de refer
 
 La Secretaría y los Ayuntamientos vigilarán el cumplimiento de las disposiciones establecidas en el presente capítulo y en la Ley para la Integración de las Personas con Discapacidad del Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADA SU DENOMINACION, G.O. 27 DE JUNIO DE 2012*
-
 #### CAPÍTULO V · De la cultura turística, el turismo cultural, gastronómico y religioso
+
+*REFORMADA SU DENOMINACION, G.O. 27 DE JUNIO DE 2012*
 
 ###### Artículo 31.
 
@@ -677,9 +677,9 @@ La Secretaría, en coordinación con la Secretaría de Educación, promoverá, e
 
 En estos temas, también se diseñarán programas para su difusión entre la población en general.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE MARZO DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE MARZO DE 2026*
 
 La Secretaría, en coordinación con la Secretaría de Cultura, difundirá entre los prestadores de servicios turísticos y los visitantes los programas que tengan como finalidad fomentar y promover las culturas del Estado. También aprovechará las diversas manifestaciones de identidad de las comunidades para la promoción del turismo cultural.
 
@@ -711,21 +711,21 @@ La Secretaría, en coordinación con las autoridades federales y municipales, im
 
 Con el concurso de los Ayuntamientos, operadores turísticos, organizaciones sociales y privadas, autoridades educativas y del ramo ambiental, implementará acciones para la limpieza y conservación de los atractivos turísticos que promuevan el pleno respeto de su entorno natural y arquitectónico.
 
-*ADICIONADO, G.O. 29 DE JULIO DE 2019*
-
 #### CAPÍTULO VII · Del Turismo Rural Comunitario
 
 *ADICIONADO, G.O. 29 DE JULIO DE 2019*
 
 ###### Artículo 37 Bis.
 
+*ADICIONADO, G.O. 29 DE JULIO DE 2019*
+
 El turismo tura comunitario es aquel que tiene como finalidad realizar actividades de convivencia e interacción con la comunidad rural, de todas aquellas expresiones sociales, culturales y productivas cotidianas de la misma, con el compromiso del pleno respeto de los usos y costumbres de la comunidad así como la de conservación de los recursos naturales y culturales que promuevan la generación de ingresos adicionales a la economía rural y a la conservación del hábitat natural.
 
 La Secretaría impulsará y promoverá el turismo rural comunitario en coordinación con las dependencias y entidades de la administración pública del Estado, los Ayuntamientos y las comunidades rurales, otorgando facilidades a estas para el establecimiento de proyectos turísticos rurales sustentables.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2026*
-
 ###### Artículo 37 Ter.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2026*
 
 El agroturismo es una modalidad del turismo rural que ofrece al visitante la oportunidad de conocer, participar y experimentar de manera directa los procesos productivos agropecuarios y agroindustriales. Incluye actividades desarrolladas en fincas agropecuarias y agroindustrias, que pueden abarcar desde la siembra, cultivo, cosecha, procesamiento hasta la degustación de productos elaborados en dichos espacios, promoviendo la educación, cultura y recreación en el entorno rural.
 
@@ -849,9 +849,9 @@ El resultado de la evaluación será remitido a la Secretaría y al titular del 
 
 #### CAPÍTULO I · De las regiones turísticas
 
-*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
-
 ###### Artículo 54.
+
+*REFORMADO, G.O. 11 DE AGOSTO DE 2014*
 
 Para la mejor atención a las necesidades y al desarrollo turístico, el Estado se dividirá en siete regiones turísticas, integradas por los municipios que se indican y denominadas de la manera siguiente:
 
@@ -869,9 +869,9 @@ VI. Región Turística Los Tuxtlas: Que incluye los municipios de Catemaco, Sant
 
 VII. Región Turística Olmeca: Integrada por Acayucan, Minatitlán, Coatzacoalcos, Las Choapas, Oluta, Agua Dulce, Mecayapan, Soconusco, Sayula de Alemán, Tatahuicapan de Juárez, Soteapan, San Juan Evangelista, Hidalgotitlán, Moloacán, Jesús Carranza, Uxpanapa, Pajapan, Ixhuatlán del Sureste, Nanchital de Lázaro Cárdenas del Río, Cosoleacaque, Chinameca, Texistepec, Jáltipan, Zaragoza y Oteapan.
 
-*ADICIONADO, G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 54 Bis.
+
+*ADICIONADO, G.O. 13 DE AGOSTO DE 2013*
 
 Se impulsará el posicionamiento de los principales segmentos turísticos en el Estado, mismos que serán normados en el reglamento de la presente Ley, respecto de:
 
@@ -913,9 +913,9 @@ VII. Solicitar su inscripción al programa ”Joyas de Veracruz”; y
 
 VIII. Acceder a la difusión en medios de comunicación, publicidad y eventos promocionales en los que participe el Gobierno del Estado, así como recibir el apoyo necesario para el diseño, implementación y operación de un sitio de internet exclusivo para su promoción turística.
 
-*REFORMADO, G.O. 13 DE MAYO DE 2021*
-
 ###### Artículo 57.
+
+*REFORMADO, G.O. 13 DE MAYO DE 2021*
 
 Los municipios con vocación turística estarán obligados a:
 
@@ -969,9 +969,9 @@ En el Reglamento de la presente Ley se establecerán los lineamientos de coordin
 
 #### CAPÍTULO I · De la promoción turística
 
-*REFORMADO, G.O. 1 DE MARZO DE 2023*
-
 ###### Artículo 63.
+
+*REFORMADO, G.O. 1 DE MARZO DE 2023*
 
 . A fin de cumplir con los objetivos de la promoción turística del Estado, la Secretaría establecerá una marca turística que genere al Estado una identidad, misma que será de carácter permanente. El Gobierno del Estado, los prestadores de servicios turísticos, los Consejos Regionales, los Consejos Municipales y los Ayuntamientos, deberán utilizar la marca turística estatal de acuerdo a los lineamientos establecidos en esta Ley y su Reglamento.
 
@@ -1017,9 +1017,9 @@ Cuando se trate de inversiones en el sector turístico, la Secretaría podrá, e
 
 Del fomento a la inversión turística
 
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
-
 ###### Artículo 71.
+
+*REFORMADO, G.O. 6 DE MARZO DE 2026*
 
 Para la implantación de programas de fomento y desarrollo turístico, así como para apoyar la generación de micro, medianas y pequeñas empresas turísticas, la Secretaría creará el Fondo. Para ello, hará las previsiones presupuestales necesarias.
 
@@ -1149,9 +1149,9 @@ La Secretaría tendrá a su cargo un registro de centros de enseñanza e investi
 
 La secretaría promoverá, entre los centros de enseñanza e investigación, estudios especializados sobre la mejor forma de integrar a las personas con discapacidad al mercado laboral del Sector Turístico Estatal.
 
-*REFORMADO, G.O. 13 DE MAYO DE 2021*
-
 ###### Artículo 86.
+
+*REFORMADO, G.O. 13 DE MAYO DE 2021*
 
 La Secretaría propondrá al Titular del Poder Ejecutivo del Estado la celebración de acuerdos con la Secretaría Federal, así como con autoridades educativas y laborales, para la implementación de programas relacionados con la capacitación de prestadores de servicios turísticos, trabajadores y servidores públicos federales, estatal y municipales del ramo turístico sobre los conocimientos necesarios para el desarrollo de sus actividades, de acuerdo a los términos que establezca el marco legal vigente.
 
@@ -1237,9 +1237,9 @@ X. Recibir del visitante la remuneración convenida por los servicios turístico
 
 XI. Los demás que establezcan éste y otros ordenamientos.
 
-*REFORMADO ACÁPITE; G.O. 3 DE JUNIO DE 2020*
-
 ###### Artículo 97.
+
+*REFORMADO ACÁPITE; G.O. 3 DE JUNIO DE 2020*
 
 Las y los prestadores de servicios turísticos tendrán las obligaciones siguientes:
 
@@ -1331,9 +1331,9 @@ VIII. Contar con las condiciones de higiene y seguridad de sus personas y bienes
 
 IX. Los Visitantes Estatales contarán con un plan preferencial de descuento, con un mínimo de 20 % y un máximo de 50 %, sobre el precio establecido por producto turístico.
 
-*REFORMADO ACÁPITE; G.O. 3 DE JUNIO DE 2020*
-
 ###### Artículo 99.
+
+*REFORMADO ACÁPITE; G.O. 3 DE JUNIO DE 2020*
 
 Son deberes de las y los visitantes:
 
@@ -1363,9 +1363,9 @@ VII. Las demás que establezcan esta Ley y demás ordenamientos federales, estat
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 100.
+
+*REFORMADO, G.O. 13 DE AGOSTO DE 2013*
 
 La Secretaría, con el fin de evaluar los alcances de las políticas públicas de fomento de la actividad, medir la evolución del sector y contar con mayores herramientas para la toma de decisiones, integrará información sobre diversas variables socioeconómicas de la actividad turística en el Estado, tales como la generación de empleos, perfil y grado de satisfacción del turista, la afluencia de visitantes, derrama económica, el número de establecimientos, el inventario de habitaciones y las inversiones públicas y privadas en el rubro turístico, entre otras.
 
@@ -1419,9 +1419,9 @@ II. Intervenir, a petición de las partes, en la conciliación de intereses entr
 
 III. Servir como órgano de enlace con el consulado respectivo para apoyo al visitante, cuando se trate de quejas presentadas en el extranjero, siempre y cuando esta facultad no contravenga las leyes federales.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 108 Bis.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 La Secretaría contará con un grupo de auxilio turístico de primer contacto que ofrezca servicios de información, orientación, asesoría, asistencia médica inicial, asistencia mecánica, auxilio y apoyo a turistas, que operará durante la celebración de eventos de mayor afluencia turística en el Estado.
 
@@ -1491,21 +1491,21 @@ Cuando derivado de una queja presentada por un turista ante la Procuraduría Fed
 
 Los procedimientos que se establezcan, se apegarán estrictamente al principio de legalidad.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 117.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 El incumplimiento a lo dispuesto en las fracciones II, VIII, X, XVIII, XIX, XXII y XXIII del artículo 97 de esta Ley será sancionado con multa del valor diario de cincuenta a cien Unidades de Medida y Actualización vigente.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 118.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Las infracciones a lo establecido en las fracciones VII, XIII, XIV, XV y XX del artículo 97 de esta Ley, se sancionarán con multa del valor diario de cien a doscientas Unidades de Medida y Actualización vigente.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Las violaciones a lo dispuesto en las fracciones III y XVII del artículo 97 de esta Ley serán sancionadas con multa que podrá ser del valor diario de doscientas hasta quinientas Unidades de Medida y Actualización vigente.
 

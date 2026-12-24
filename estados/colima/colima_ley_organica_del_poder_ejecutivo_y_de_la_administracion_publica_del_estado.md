@@ -339,9 +339,9 @@ XXIX. Coordinar y orientar las actividades de la Comisión Ejecutiva Estatal de 
 
 XXX. Las demás que le atribuyan las leyes, reglamentos y disposiciones jurídicas aplicables, así como aquellas que le encomiende la persona titular del Poder Ejecutivo en la materia.
 
-*REFORMADO DECRETO 269, P.O. NÚM. 32, 16 ABRIL 2026*
-
 ###### Artículo 34.
+
+*REFORMADO DECRETO 269, P.O. NÚM. 32, 16 ABRIL 2026*
 
 A la persona titular de la Secretaría de Seguridad y Protección Ciudadana corresponde el ejercicio de las funciones y atribuciones siguientes:
 

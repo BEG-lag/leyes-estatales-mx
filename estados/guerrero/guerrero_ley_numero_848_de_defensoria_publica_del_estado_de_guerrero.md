@@ -24,9 +24,9 @@ Objeto
 
 La presente Ley es de orden público e interés social y tiene por objeto regular el servicio de defensoría pública del fuero común en el Estado de Guerrero, así como crear la institución encargada de brindarlo.
 
-*REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### Artículo 2.
+
+*REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Definiciones
 
@@ -68,13 +68,13 @@ Normas supletorias
 
 En lo no previsto en la ley, se aplicarán de manera supletoria la Constitución Estatal, Ley Orgánica, Código Civil, Código Procesal Civil, Código Penal, todos del Estado de Guerrero, y el Código Nacional de Procedimientos Penales.
 
-*REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 #### Capítulo II · Servicio de Defensoría Pública
 
 *REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 ###### Artículo 4.
+
+*REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Principios del servicio
 
@@ -110,9 +110,9 @@ El servicio de defensoría pública deberá ser adecuado, técnico e integral, y
 
 En los distritos judiciales donde exista más del 40 por ciento de la población indígena se deberá garantizar la defensa pública en lenguas indígenas con perspectiva de género.
 
-*REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### Artículo 5.
+
+*REFORMADO P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Servicios
 
@@ -268,17 +268,17 @@ DE 2016)
 
 #### Capítulo IV · Presupuesto del Instituto
 
-*REFORMADO ARTICULO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### Artículo 15.
+
+*REFORMADO ARTICULO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Presupuesto
 
 El Instituto elaborará su proyecto de Presupuesto de Egresos con los recursos necesarios para cumplir adecuadamente con su función, objetivos y metas y lo remitirá al titular del Poder Judicial del Estado, para su inclusión en el proyecto de Presupuesto de Egresos del Estado.
 
-*REFORMADO ARTICULO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### Artículo 16.
+
+*REFORMADO ARTICULO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Disposiciones aplicables al presupuesto
 
@@ -300,9 +300,9 @@ El Instituto queda sometido al marco jurídico y a las reglas de contabilidad, p
 
 #### Capítulo V · Órganos de Administración y Consulta del Instituto
 
-*REFORMADO ARTICULO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### Artículo 18.
+
+*REFORMADO ARTICULO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Órganos del Instituto
 
@@ -556,9 +556,9 @@ El Pleno del Consejo de la Judicatura, con apoyo del Defensor General y del Cons
 
 #### Capítulo XI · Defensores públicos y asesores
 
-*REFORMADO PRIMER PÁRRAFO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Requisitos para ser Defensor Público y Asesor
 
@@ -718,9 +718,9 @@ En los casos de urgencia por razones de términos fatales, se deberá prestar de
 
 En los supuestos de este artículo, el servicio de defensoría pública será prestado necesariamente por otro defensor público o asesor.
 
-*REFORMADA DENOMINACIÓN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 #### Capítulo XII · Excusas de los defensores públicos y asesores
+
+*REFORMADA DENOMINACIÓN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 ###### Artículo 39.
 
@@ -774,9 +774,9 @@ Suplencia del Defensor Público
 
 Las faltas temporales del defensor público o asesor se suplirán por los servidores públicos de similar categoría, adscritos en la misma ciudad, o en su defecto, la más cercana, de conformidad con la determinación del Defensor General.
 
-*DEROGADO CAPÍTULO CON LOS ARTÍCULOS QUE LO FORMAN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 #### Capítulo XIII · Servicio profesional de carrera Se deroga
+
+*DEROGADO CAPÍTULO CON LOS ARTÍCULOS QUE LO FORMAN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 ###### Artículo 42.
 
@@ -804,9 +804,9 @@ VIERNES 12 DE AGOSTO DE 2016)
 
 Se deroga.
 
-*DEROGADO CAPÍTULO CON LOS ARTÍCULOS QUE LO FORMAN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
-
 #### Capítulo XV · Comisario Público Se deroga
+
+*DEROGADO CAPÍTULO CON LOS ARTÍCULOS QUE LO FORMAN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 ###### Artículo 47.
 

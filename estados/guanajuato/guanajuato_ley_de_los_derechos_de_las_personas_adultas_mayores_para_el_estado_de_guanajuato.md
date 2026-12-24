@@ -49,9 +49,9 @@ III. Los ciudadanos y la sociedad civil organizada.
 
 Previsión presupuestal y administrativa
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Poder Ejecutivo y los ayuntamientos deberán incluir, en su proyecto de presupuesto de egresos, los recursos suficientes para la atención adecuada de las personas adultas mayores, y tomar las medidas administrativas para garantizar el cumplimiento de esta Ley.
 
@@ -85,9 +85,9 @@ IX. Personas adultas mayores: aquéllas que cuenten con sesenta años o más de 
 
 X. Violencia contra las personas adultas mayores: cualquier acción u omisión que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte tanto en el ámbito privado como en el público.
 
-*ADICIONADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 5 bis.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 Tipos de violencia
 
@@ -317,9 +317,9 @@ b) Las dependencias y entidades de la administración pública municipal.
 
 Atribuciones del titular del Poder Ejecutivo del Estado
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 10.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Poder Ejecutivo del Estado tendrá las siguientes atribuciones:
 
@@ -409,9 +409,9 @@ Derogado. (P.O. 28 DE JULIO DE 2025)
 
 Atribuciones de la Secretaría del Nuevo Comienzo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 13.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría del Nuevo Comienzo tendrá las siguientes atribuciones:
 
@@ -473,9 +473,9 @@ XVII. Las demás que le otorgue la presente Ley u otras disposiciones legales.
 
 Atribuciones de la Secretaría de Economía
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 15.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Economía tendrá las siguientes atribuciones:
 
@@ -565,9 +565,9 @@ XVIII. Las demás que le otorgue la presente Ley u otras disposiciones legales.
 
 Atribuciones de la Comisión de Deporte
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 La Comisión de Deporte del Estado de Guanajuato tendrá las siguientes atribuciones:
 
@@ -587,9 +587,9 @@ VI. Las demás que le otorgue la presente Ley u otras disposiciones legales.
 
 Atribuciones de la Secretaría de las Mujeres
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de las Mujeres tendrá las siguientes atribuciones:
 
@@ -1133,9 +1133,9 @@ En el caso que señala el artículo anterior, cuando se turne la denuncia a la i
 
 #### Capítulo XI · Responsabilidades y sanciones
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2017*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2017*
 
 Responsabilidades de los servidores públicos
 

@@ -55,9 +55,9 @@ El Municipio de Jesús María, Aguascalientes, tendrá obligación de pagar los 
 
 A falta de disposición expresa en la presente Ley, se estará a la Ley de Coordinación Fiscal del Estado y los convenios celebrados conforme a la misma por el Gobierno del Estado de Aguascalientes; a la Ley de Hacienda del Estado, y al Código Fiscal del Estado.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Las presentes normas que establecen cargas a los particulares y las que señalan excepciones a las mismas, así como las que fijan las infracciones y sanciones serán de aplicación estricta. Se considera que establecen cargas a los particulares las normas que se refieren al sujeto, objeto, base, tasa o tarifa. Su aplicación corresponde al Ayuntamiento de Jesús María, Aguascalientes, por conducto de la Secretaría de Finanzas y sus diferentes Unidades Administrativas, contempladas por el Bando de Policía y Gobierno del Municipio de Jesús María, Aguascalientes.
 
@@ -149,9 +149,9 @@ En ningún trámite administrativo se admitirá la gestión de negocios. La repr
 
 Los interesados podrán autorizar, por escrito, en cada caso, a persona que en su nombre reciba notificaciones, ofrezca y rinda pruebas o interponga recursos dentro del procedimiento administrativo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los sujetos pasivos y demás responsables, deberán dar aviso a la Secretaría de Finanzas del Municipio de Jesús María, Aguascalientes, dentro de un plazo de treinta días, de los siguientes cambios:
 
@@ -169,9 +169,9 @@ V. De cualquier otro que se traduzca en alguna modificación de los datos con qu
 
 Los sujetos pasivos y demás obligados a que se hace referencia en este Capítulo, deberán conservar en su domicilio, a disposición de la autoridad fiscal municipal, toda documentación relacionada con el cumplimiento de las disposiciones fiscales, durante cinco años contados a partir de la fecha en que se presentaron o debieron presentarse las declaraciones con ellas relacionadas.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los sujetos pasivos y responsables solidarios, en los casos que establezcan las disposiciones tributarias, tendrán obligación de presentar declaraciones, manifestaciones o avisos en las oficinas autorizadas en las formas que para tal efecto apruebe la Secretaría de Finanzas del Municipio de Jesús María, Aguascalientes, y proporcionar los datos e informes que en ellas se requieran, cuando no existan formas aprobadas.
 
@@ -301,9 +301,9 @@ II. Analizar los cortes de caja formulados por la Secretaría de Finanzas, dicta
 
 III. Las demás que le confieren las leyes y reglamentos respectivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Son facultades de la Secretaría de Finanzas del Municipio:
 
@@ -749,9 +749,9 @@ I. Presentar escrito motivado; y
 
 II. La solicitud deberá efectuarse en forma directa por el sector que pretenda resultar beneficiado o el representante legal debidamente acreditado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El Presidente Municipal y/o el Secretario de Finanzas, podrá cancelar los créditos fiscales, cuando los sujetos de crédito sean insolventes, o el cobro del crédito sea incosteable.
 
@@ -815,9 +815,9 @@ Se podrá dispensar la garantía del interés fiscal, cuando en relación con el
 
 La aplicación de las sanciones administrativas que procedan, se hará independientemente de que se exija el pago de las prestaciones fiscales municipales no cubiertas y sus demás accesorios, así como de las penas que impongan las autoridades judiciales cuando se declare responsabilidad penal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 En cada infracción de las señaladas en esta Ley u otras disposiciones municipales, se aplicarán las sanciones correspondientes, por la Secretaría de Finanzas Municipal, conforme a las reglas siguientes:
 
@@ -863,9 +863,9 @@ VII. No permitir u obstaculizar la práctica de inspecciones a los inmuebles, va
 
 VIII. No cubrir los requisitos exigidos por los distintos ordenamientos fiscales municipales.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 La comisión de las infracciones señaladas en el Artículo anterior, se sancionará con una multa de 5 a 40 veces el valor diario de la unidad de medida y actualización, a la fecha de que se trate.
 
@@ -887,9 +887,9 @@ VI. Faltar a la obligación de guardar secreto respecto de los asuntos que conoz
 
 VII. Exigir o recibir bajo el título de cooperación o colaboración u otro semejante, cualquier prestación que no esté expresamente prevista en esta Ley, aun cuando se aplique a la realización de las funciones propias de su cargo.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 La comisión de las infracciones señaladas en el Artículo anterior, se sancionará con una multa de 10 a 50 veces el valor diario de la unidad de medida y actualización, a la fecha de que se trate.
 
@@ -915,9 +915,9 @@ VIII. No enterar oportunamente las cantidades que para el pago de créditos fisc
 
 IX. Resistirse por cualquier medio a las visitas domiciliarias o auditorías, no mostrar los datos o informes que legalmente puedan exigir los inspectores o auditores, no mostrarles los libros, documentos, registros y, en general, los elementos necesarios para la práctica de la visita.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 La comisión de las infracciones señaladas en el Artículo anterior, se sancionará con una multa de 10 a 50 veces el valor diario de la unidad de medida y actualización, a la fecha de que se trate.
 
@@ -929,9 +929,9 @@ I. Colaborar a la alteración, inscripción de cuentas, asientos o datos falsos 
 
 II. Ser cómplice en cualquier forma, en la comisión de infracciones fiscales municipales.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 La comisión de las infracciones señaladas en el Artículo anterior, se sancionará con una multa de 5 a 30 veces el valor diario de la unidad de medida y actualización, a la fecha de que se trate.
 
@@ -973,9 +973,9 @@ Cuando la notificación se efectúe personalmente y el notificador no encuentre 
 
 Tratándose de actos relativos al procedimiento administrativo de ejecución, el citatorio será siempre para la espera antes señalada y, si la persona citada o su representante legal no esperaren, se practicará la diligencia con quien se encuentre en el domicilio o en su defecto con un vecino. En caso de que estos últimos se negasen a recibir la notificación, ésta se hará por medio de instructivo que se fijará en lugar visible de dicho domicilio, debiendo el notificador asentar razón de tal circunstancia para dar cuenta a la Secretaría de Finanzas del Municipio.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 Cuando se deje sin efectos una notificación practicada ilegalmente, se impondrá al notificador una multa de 3 a 5 veces el valor diario de la unidad de medida y actualización, que corresponda.
 
@@ -1079,15 +1079,15 @@ El embargo de bienes raíces, de derechos o de negociaciones de cualquier géner
 
 Los vencimientos que ocurran durante el procedimiento, incluso recargos, gastos de ejecución y cualesquiera otros, se harán efectivos juntamente con el crédito inicial, sin necesidad de notificación ni otras formalidades especiales.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El ejecutor designado por la Secretaría de Finanzas Municipal, se constituirá en el domicilio del deudor y practicará la diligencia del requerimiento de pago y embargo de bienes, con intervención de la negociación en su caso. De esta diligencia se levantará acta pormenorizada de la que se entregará copia a la persona con quien se entienda la misma.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los bienes o negociaciones embargados se dejarán bajo la guarda del o de los depositarios que se hicieren necesarios. El Secretario de Finanzas Municipal, bajo su responsabilidad, nombrará y removerá libremente a los depositarios, quienes desempeñarán su cargo conforme a las disposiciones legales.
 
@@ -1155,27 +1155,27 @@ VIII. Los sueldos y salarios; y
 
 IX. Las pensiones de cualquier tipo.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Si al estarse practicando la diligencia de embargo, el deudor hiciera el pago del crédito y de los accesorios ya causados, el ejecutor suspenderá dicha diligencia, y lo acompañará a la Secretaría de Finanzas Municipal, haciendo constar el pago en el acta, entregándole copia para constancia.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Si al designarse bienes para el embargo, se opusiere un tercero fundándose en el dominio de ellos, no se practicará el embargo si se muestra en el mismo acto la propiedad con prueba documental suficiente a juicio del ejecutor. La resolución dictada tendrá el carácter de provisional y deberá ser sometida a la ratificación, en todos los casos por el Secretario de Finanzas Municipal, a la que deberán allegarse todos los documentos exhibidos en el momento de la oposición. Si a juicio de tal autoridad municipal, las pruebas no son suficientes, ordenará al ejecutor que continúe con la diligencia y, de embargarse los bienes, notificará al interesado que puede hacer valer el recurso administrativo de revocación en los términos de esta Ley.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Cuando los bienes señalados para la traba de ejecución estuvieren ya embargados por otras autoridades no fiscales o sujetos a cédula hipotecaria, se practicará, no obstante, la diligencia. Dichos bienes se entregarán al depositario designado por la Secretaría de Finanzas Municipal o por el ejecutor, si es que no estuvieren ya bajo la custodia legal de otro depositario, y se dará aviso a la autoridad correspondiente para que él o los interesados puedan demostrar su derecho de prelación en el cobro.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El embargo de créditos será notificado personalmente por el ejecutor a los deudores del embargado para que hagan pago de los adeudos a su cargo en la Secretaría de Finanzas Municipal, apercibidos de doble pago en caso de desobediencia.
 
@@ -1185,9 +1185,9 @@ Si en cumplimiento de lo dispuesto en el primer párrafo de este Artículo, se p
 
 En caso de abstención del titular de los créditos embargados, transcurrido el plazo señalado, el Secretario de Finanzas Municipal firmará la escritura o documentos relativos en rebeldía de aquél. Lo que hará del conocimiento de la oficina del Registro Público de la Propiedad y del Comercio para los efectos procedentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El dinero, metales preciosos, y valores mobiliarios embargados, se entregará por el depositario a la Secretaría de Finanzas Municipal, previo inventario, dentro de un plazo que no excederá de veinticuatro horas. Las sumas de dinero objeto del embargo, así como la cantidad que señale el propio ejecutado, la cual podrá ser menor del 25% del importe de los frutos y productos de los bienes embargados, se aplicará a cubrir el crédito fiscal al recibirse en la caja de las oficinas de la Secretaría de Finanzas.
 
@@ -1197,9 +1197,9 @@ Las sumas de dinero objeto del embargo, así como la cantidad que señale el pro
 
 Si el deudor o cualquiera otra persona impidieran materialmente al ejecutor el acceso al domicilio de aquél, o al lugar en que se encuentren los bienes, siempre que en el caso lo requiera, el ejecutor solicitará el auxilio de la policía o de otra fuerza pública para llevar adelante el procedimiento administrativo de ejecución.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Si durante el embargo la persona con quien se entienda la diligencia no abriere las puertas de las construcciones, edificios o casas que se embargaren o donde se presuma que existen bienes muebles embargables, el ejecutor, previo acuerdo fundado del Secretario de Finanzas Municipal, hará que ante dos testigos sean rotas las cerraduras que fuere necesario, para que el depositario tome posesión del inmueble o para que siga adelante la diligencia.
 
@@ -1217,9 +1217,9 @@ Si no fuere factible romper o forzar las cerraduras de cajas u otros objetos uni
 
 Cuando las autoridades fiscales municipales embarguen negociaciones, el depositario designado tendrá el carácter de interventor con cargo a la caja o de administrador.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El interventor encargado de la caja, después de separar las cantidades que correspondan por concepto de salarios y demás créditos preferentes a que se refiere esta Ley, deberá retirar de la negociación intervenida el 25% de los ingresos en dinero y enterarlos en la Secretaría de Finanzas Municipal, diariamente o a medida que se efectúe la recaudación.
 
@@ -1231,9 +1231,9 @@ Cuando el interventor tenga conocimiento de irregularidades en el manejo de la n
 
 Si las medidas a que se refiere el párrafo anterior no fueren acatadas, el Secretario de Finanzas Municipal ordenará que cese la intervención con cargo a la caja y se convierta en administración, o bien se procederá a enajenar la negociación conforme a esta Ley y las demás disposiciones legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El interventor administrador tendrá todas las facultades que normalmente correspondan a la administración de la sociedad y plenos poderes con las facultades que requieran cláusula especial conforme a la Ley, para ejercer actos de dominio y de administración, para pleitos y cobranzas, otorgar o suscribir títulos de crédito, presentar denuncias y querellas y desistirse de éstas últimas, previo acuerdo del Secretario de Finanzas Municipal, así como para otorgar poderes generales o especiales que juzgue convenientes, revocar los otorgados por la sociedad intervenida y los que él mismo hubiere conferido.
 
@@ -1287,9 +1287,9 @@ II. Cuando el embargado no proponga comprador dentro del plazo previsto en esta 
 
 III. Al quedar firme la resolución confirmatoria del acto impugnado, recaída en los medios de defensa que se hubiere hecho valer.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Salvo los casos que esta Ley autoriza, toda enajenación se hará en subasta pública que se celebrará en el local que designe la Secretaría de Finanzas Municipal, o que puedan venderse en lotes o piezas sueltas.
 
@@ -1301,9 +1301,9 @@ Los remates que se celebren en contravención a lo dispuesto en la presente ley,
 
 No obstante lo anterior, las autoridades no fiscales mencionadas, podrán embargar el remanente que llegado el caso, resulte del remate administrativo.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 120.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La base para la enajenación de los bienes embargados, será la que resulte del avalúo pericial, que será practicado por el perito autorizado por el Secretario de Finanzas Municipal, y deberá ser notificado personalmente al embargado y terceros acreedores, en su caso. La designación del perito recaerá en persona legalmente facultada para el efecto.
 
@@ -1335,9 +1335,9 @@ V. Importe del adeudo y sus accesorios; y
 
 VI. Nombre de los acreedores que hayan aparecido del certificado de gravámenes a que se refiere el Artículo siguiente si, por carecer de sus domicilios, la oficina ejecutora no pudo notificarlos personalmente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los acreedores que aparezcan en el certificado de gravámenes correspondiente a los últimos diez años, serán citados para el acto de remate, en forma personal, si la Secretaría de Finanzas Municipal conoce sus domicilios, en caso contrario se tendrá como citación la que se haga en las convocatorias en que se anuncie el remate, en las que deberá expresarse el nombre de los acreedores.
 
@@ -1353,9 +1353,9 @@ Mientras no se finque el remate, el embargado puede proponer comprador que ofrez
 
 Es postura legal la que cubra las dos terceras partes del valor señalado como base para el remate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Para tener derecho a comparecer como postor en un remate, deberá formularse escrito en el que se haga la postura, debiendo hacer depósito por el importe cuando menos del diez por ciento del valor fijado a los bienes en la convocatoria en la Secretaría de Finanzas Municipal.
 
@@ -1371,9 +1371,9 @@ I. Cuando se trate de personas físicas, el nombre, edad, nacionalidad, capacida
 
 II. Las cantidades que se ofrezcan y la forma de pago.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El día y la hora señalados en la convocatoria para que efectúe el remate, el Secretario de Finanzas Municipal, después de pasar lista de las personas que hubieren presentado postura, hará saber a las que estén presentes cuáles posturas fueron calificadas como legales y cuál es la mejor de ellas, concediendo plazos sucesivos de 5 minutos cada uno, hasta que la última postura no sea mejorada.
 
@@ -1381,15 +1381,15 @@ El día y la hora señalados en la convocatoria para que efectúe el remate, el 
 
 El Secretario de Finanzas Municipal fincará el remate a favor de quien hubiere hecho la mejor postura.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 130.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Cuando el postor, en cuyo favor se hubiere fincado un remate, no cumpla con las obligaciones que contraiga y las que esta Ley señala, perderá el importe del depósito que hubiere constituido y se aplicará por las oficinas ejecutoras a favor de la Secretaría de Finanzas Municipal, como gastos de ejecución. En este caso se reanudarán las almonedas en la forma y plazos que señalan los Artículos respectivos de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 131.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Fincado el remate de bienes muebles, se aplicará el depósito constituido y el postor, dentro de los 3 días siguientes enterará en la caja de la Secretaría de Finanzas Municipal, el saldo de la cantidad ofrecida de contado en su postura o mejoras.
 
@@ -1399,9 +1399,9 @@ Tan pronto como el postor cumpla con el requisito a que se refiere el párrafo a
 
 Una vez adjudicados los bienes al adquirente, este deberá retirarlos en el momento en que la autoridad los ponga a su disposición, en caso de no hacerlo, se causarán derechos de resguardo a partir del día siguiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Fincado el remate de bienes inmuebles o negociaciones, se aplicará el depósito constituido; dentro de los diez días siguientes el postor enterará en las cajas de la Secretaría de Finanzas Municipal el saldo de la cantidad ofrecida de contado en su postura o la que resulte de las mejoras.
 
@@ -1409,9 +1409,9 @@ Hecho el pago a que se refiere el párrafo anterior y designado en su caso el No
 
 El ejecutado, aún en el caso de rebeldía, responde a la evicción y saneamiento del bien adjudicado y responderá por los vicios ocultos, según corresponda.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 133.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Una vez que se hubiere otorgado y firmado la escritura en que conste la adjudicación de un inmueble, el Secretario de Finanzas Municipal dispondrá que se entregue al adquirente, dando las órdenes necesarias, aún la de desocupación si estuviere habitado por el ejecutado o por terceros que no pudieran acreditar legalmente el uso.
 
@@ -1461,15 +1461,15 @@ En caso de conflicto, el remanente se depositará en institución de crédito au
 
 ##### SECCIÓN QUINTA · Suspensión del Procedimiento Administrativo de Ejecución
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 Se suspenderá el procedimiento administrativo de ejecución durante la tramitación de los recursos administrativos o del juicio ante la Sala Administrativa, cuando lo solicite el interesado y garantice el crédito fiscal municipal de que se trate y los posibles accesorios de los doce meses siguientes. Si al presentar el medio de defensa no se impugna la totalidad de los créditos que derivan del acto administrativo cuya ejecución fue suspendida, deberá pagarse la parte del crédito consentido con los recargos correspondientes.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La suspensión podrá ser solicitada en cualquier tiempo ante la Secretaría de Finanzas Municipal, acompañando copia del escrito con el que se hubiere iniciado el recurso administrativo. En consecuencia, se suspenderá provisionalmente el procedimiento y se concederá al interesado un plazo de cinco días para el otorgamiento de la garantía. Constituida ésta, la Secretaría de Finanzas Municipal, suspenderá de plano el procedimiento hasta que se le comunique la resolución definitiva al recurso.
 
@@ -1533,9 +1533,9 @@ En cuanto a los predios o construcciones que no tengan valores catastrales, no s
 
 Para los casos en que se determine el impuesto con base al valor de operación este deberá de actualizarse de conformidad a lo previsto por la Ley de Ingresos del Municipio vigente para cada ejercicio.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Cuando no sea posible determinar el valor catastral aplicable al inmueble, la Secretaría de Finanzas con apoyo en los elementos de que disponga, determinará el valor que sirva de base, el que deberá ser lo más apegado posible a su valor comercial, el valor así determinado surtirá los efectos de valor catastral.
 
@@ -1569,9 +1569,9 @@ La solicitud con sus anexos, deberá presentarse a la Secretaría de Finanzas Mu
 
 Este impuesto deberá cubrirse por anualidad en una sola exhibición durante el primer bimestre del año.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los sujetos de este impuesto están obligados a manifestar a la Secretaría de Finanzas Municipal:
 
@@ -1601,9 +1601,9 @@ III. Por otra circunstancia que origine una alteración de su valor con motivo d
 
 Cuando el contribuyente cubra por anualidad el impuesto a la Propiedad Raíz y posteriormente la autoridad municipal ordene la actualización del valor catastral, no podrá exigirse el pago de las diferencias que resulten del valor anterior y el que arroje la actualización, en el ejercicio fiscal en que se llevó a cabo tal actividad.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Finanzas Municipal tendrá acción real para el cobro del Impuesto a la Propiedad Raíz y de las prestaciones accesorias a éste. En consecuencia, el procedimiento administrativo de ejecución que establece esta Ley, afectará a los inmuebles directamente.
 
@@ -1633,9 +1633,9 @@ En estos casos, los recibos para el pago del impuesto se expedirán en forma ind
 
 En los fraccionamientos que tengan autorización para su venta, únicamente, se actualizará el valor de los lotes que se enajenen; tratándose de la superficie restante, el valor se actualizará conforme a lo previsto en esta Ley, excluyendo la superficie no susceptible de enajenación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 162.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La práctica de todo avalúo deberá ser ordenada por la Secretaría de Finanzas Municipal, y será realizado por los peritos autorizados para este efecto.
 
@@ -1665,9 +1665,9 @@ II. Se realicen construcciones o mejoras; y
 
 IV. Existan inmuebles ocultos a la acción fiscal municipal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Las autoridades judiciales o administrativas, previamente al remate de inmuebles, recabarán de la Secretaría de Finanzas Municipal, un informe sobre los créditos fiscales que haya generado el inmueble en cuestión, contabilizados hasta la fecha señalada para su subasta.
 
@@ -1683,9 +1683,9 @@ Son sujetos de este impuesto las personas físicas o morales que adquieran por c
 
 No se causará este impuesto tratándose de adquisiciones de inmuebles realizadas por la Federación, el Estado o los Municipios que forman parte del dominio público, tampoco se causará impuesto en las transmisiones de bienes y derechos que por rescisión de contrato vuelvan aquellos al enajenante.
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 167.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Es objeto de este impuesto:
 
@@ -1717,9 +1717,9 @@ Cuando con motivo de la adquisición, el adquirente asuma la obligación de paga
 
 En la constitución, adquisición o extinción del usufructo o de la nuda propiedad y en la adquisición de bienes en remate, no se tomará en cuenta el precio que se hubiere pactado, sino el del avalúo a que se refiere este artículo.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 168.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 Será base para el pago de impuesto, el avalúo para efectos fiscales, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere realizado dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo podrá ser a elección del adquirente:
 
@@ -1753,15 +1753,15 @@ Para los fines de esta Ley se considera que el usufructo y la nuda propiedad tie
 
 Quedan relevados de la obligación de presentar el avalúo a que se refieren los incisos a) al d) antes señalados, las adquisiciones de inmuebles sobre los cuales se encuentre edificada una vivienda de tipo popular, de interés social o lotes individualizados que estén destinados a la edificación de una vivienda de la misma naturaleza, siempre que se encuentre en fraccionamientos autorizados como de tipo popular o de interés social, cuya superficie de terreno sea inferior a 120m2 (ciento veinte metros cuadrados) y la construcción no sea mayor de 78m2 (setenta y ocho metros cuadrados), siempre que estos inmuebles no excedan el valor descrito por la fracción III del presente artículo. En este caso, la base para el pago del impuesto será el valor de operación, en ningún caso este valor podrá ser inferior al valor catastral, si se presenta este supuesto se pagará con base al valor catastral actualizado.
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas que para tal efecto señale la Ley de Ingresos del Municipio.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 170.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 Este impuesto deberá pagarse dentro de los 30 (treinta) días hábiles siguientes, contados a partir de la fecha del otorgamiento del contrato o de los instrumentos en que consta la transmisión de los bienes o derechos reales, mediante declaraciones que se presentarán en la Secretaría de Finanzas, en las formas oficiales autorizadas para tales efectos.
 
@@ -1783,17 +1783,17 @@ Tratándose de las partes que intervengan en la adquisición de bienes inmuebles
 
 Para enajenar cualquier bien inmueble o transmitir algún derecho real, el contribuyente deberá demostrar mediante certificado expedido por la autoridad fiscal municipal, que el inmueble objeto de la operación, está al corriente en el pago del impuesto a la Propiedad Raíz.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 174.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Para el efectivo pago del Impuesto Sobre Adquisición de Inmuebles, los notarios, corredores y funcionarios públicos involucrados en las actividades de traslado de dominio de inmuebles, deberán dar aviso a la Secretaría de Finanzas Municipal, de los actos o contratos en que intervengan y que resultan generadores del impuesto de referencia.
 
 Los particulares tendrán la misma obligación, si las actividades descritas en el párrafo anterior se realizan fuera del Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los avisos a que se refiere el Artículo anterior, se harán en las formas aprobadas por la Secretaría de Finanzas Municipal, debiendo proporcionar los datos que las mismas indiquen.
 
@@ -1823,29 +1823,29 @@ Es objeto de este impuesto el fraccionamiento de terrenos destinados para casa h
 
 Este impuesto se causará por metro cuadrado de superficie vendible, conforme a las cuotas establecidas anualmente en la Ley de Ingresos para el Municipio de Jesús María, Aguascalientes.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes, enviará a la Secretaría de Finanzas Municipal el proyecto aprobado del fraccionamiento, adjuntando un plano autorizado que precise las superficies destinadas a las vías públicas, plazas, parques, jardines, mercados, escuelas, la superficie de donación y la superficie vendible.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 181.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los fraccionadores o sus representantes deberán manifestar a la Secretaría de Finanzas Municipal los lotes vendidos o prometidos en venta, su ubicación y el nombre y domicilio de las personas con quienes contrataron, dentro del término de quince días siguientes a la fecha de la operación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Finanzas Municipal, una vez que reciba la documentación a que se refiere el Artículo anterior y en un plazo no mayor de quince días, informará al fraccionador el importe del impuesto conforme a las cuotas que para cada categoría señale la ley de Ingresos del Municipio de Jesús María, Aguascalientes.
 
 El pago de la cuota anterior deberá hacerse dentro de los quince días siguientes a la fecha de recibida la información.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Una vez pagado o garantizado el impuesto que corresponde, la Secretaría de Finanzas Municipal, después de señalar la delegación y el número catastral que le corresponda a cada una de las manzanas de que se componga el fraccionamiento, entregará los planos aprobados con la anotación anterior para que se proceda, en su caso, a otorgar la licencia para la ejecución de las obras de urbanización.
 
@@ -1873,9 +1873,9 @@ La base para la determinación del impuesto será el ingreso que perciba por con
 
 Este impuesto se causará y liquidará conforme a las tasas que establezcan anualmente la Ley de Ingresos del Municipio de Jesús María, Aguascalientes.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 188.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Finanzas Municipal podrá celebrar convenios con los contribuyentes para el pago de este impuesto, independientemente del monto de sus ingresos.
 
@@ -1905,9 +1905,9 @@ La base para la determinación del Impuesto sobre Diversiones y Espectáculos P�
 
 Este impuesto se causará y liquidará de acuerdo a las tasas que establezca anualmente la ley de Ingresos para el Municipio de Jesús María, Aguascalientes.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 194.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Finanzas Municipal podrá celebrar convenios con los contribuyentes para el pago de este impuesto, independientemente del monto de sus ingresos.
 
@@ -1923,9 +1923,9 @@ II. Cuando el impuesto se cause sobre el importe de los boletos vendidos o cuota
 
 III. El importe de las liquidaciones adicionales formuladas por rectificación de errores cometidos en liquidaciones anteriores o por alguna otra causa, deberá ser cubierto por los contribuyentes en la Secretaría de Finanzas Municipal en un plazo no mayor de cinco días hábiles a partir de la fecha de notificación de las liquidaciones adicionales.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 196.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Finanzas Municipal podrá suspender cualquier diversión o espectáculo cuando, quienes lo exploten y organicen, se nieguen a permitir que los interventores o liquidadores de la citada Secretaría vigilen la entrada y recauden el impuesto que establece este Capítulo.
 
@@ -1933,21 +1933,21 @@ La Secretaría de Finanzas Municipal podrá suspender cualquier diversión o esp
 
 En los casos en que legalmente proceda la devolución de la totalidad o de una parte del importe de las entradas de un espectáculo o diversión, no se causará el impuesto sobre las cantidades devueltas.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 198.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Cuando las personas que exploten, organicen o patrocinen diversiones o espectáculos públicos, expidan pases o invitaciones para la entrada gratuita para diversión o espectáculo, el impuesto se causará como si se hubieren vendido boletos, a menos que dichos pases o invitaciones estén autorizados con el sello de la Secretaría de Finanzas Municipal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 199.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los contribuyentes eventuales de este impuesto, deberán presentar ante la Secretaría de Finanzas Municipal una solicitud de permiso en las formas oficiales aprobadas por tal Secretaría, para la celebración del evento, adjuntando los boletos o tarjetas para que sean sellados o foliados, cuando menos con tres días de anticipación a la celebración del evento.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 200.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los patrocinadores, explotadores de diversiones y espectáculos públicos están obligados a presentar en la Secretaría de Finanzas Municipal una solicitud de permiso para diversión o espectáculo de que se trate, en las formas previamente aprobadas; asimismo deberán presentar los boletos o tarjetas de entrada para que sean sellados por la citada Secretaría.
 
@@ -1959,9 +1959,9 @@ Los patrocinadores, explotadores de diversiones y espectáculos públicos están
 
 Los derechos por Servicios Públicos que proporcionen las diversas dependencias del Municipio de Jesús María, Aguascalientes, se causarán en el momento en que el particular reciba la prestación del servicio o en el momento en que se provoque el gasto que deba ser remunerado por aquél, salvo el caso en que la disposición que fije el derecho, señale cosa distinta.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 202.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El importe de las cuotas que para cada derecho señala anualmente la Ley de Ingresos, deberá ser cubierto en la Secretaría de Finanzas Municipal, o en el lugar que en forma específica señale ésta.
 
@@ -1973,9 +1973,9 @@ La dependencia, funcionario o empleado que preste el servicio por el cual se pag
 
 El funcionario o empleado público que preste algún servicio por el que se cause un derecho, en contravención a lo dispuesto en los Artículos anteriores, será solidariamente responsable de su pago, sin perjuicio de las sanciones que en tal caso procedan.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 205.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 En caso de discrepancia acerca de la procedencia o cuantía del derecho, cuando de su pago dependa la prestación del servicio o el desarrollo de una actividad, la consignación del importe fijado por la Secretaría de Finanzas Municipal en los términos establecidos por la ley fiscal municipal, dará lugar a la prestación de dicho servicio o al desarrollo de la actividad.
 
@@ -2021,9 +2021,9 @@ XV. Servicios catastrales; y
 
 XVI. Pensión vehicular.
 
-*ADICIONADO, P.O. 5 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 206 A.
+
+*ADICIONADO, P.O. 5 DE JUNIO DE 2017*
 
 Quedarán exentos del pago de derechos generados por el uso de la pensión a cargo del municipio, los propietarios de los vehículos recuperados que resulten o tengan el carácter de victimas u ofendidos del delito de robo.
 
@@ -2067,25 +2067,25 @@ IV. Cuando se trate de publicidad que mediante difusión fonética y con element
 
 Las licencias o permisos para el establecimiento de anuncios que tengan vigencia anual, podrán refrendarse pagando los derechos que se causen, de conformidad con lo dispuesto en la Ley de Ingresos para el Municipio de Jesús María, Aguascalientes.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 213.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La autoridad municipal regulará en el Bando de Policía y Gobierno del Municipio o mediante disposiciones de carácter general publicadas en el Periódico Oficial del Estado, los requisitos para la obtención de las licencias o permisos para el establecimiento de anuncios, carteles o publicidad; así como sus características, contenido, dimensiones, espacios en que se fijen o instalen, el procedimiento para su colocación, los materiales, estructuras, soportes, sistemas de iluminación que se utilicen en su construcción y su permanencia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2019*
-
 ##### SECCIÓN ÚNICA · Por el Uso y Mantenimiento de las Luminarias en Áreas Públicas (UMLAP)
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2019*
 
 ###### ARTÍCULO 214.
 
-Se considera el uso y mantenimiento de las luminarias en áreas públicas, el tener iluminación en las avenidas, calles, plazas, parques, áreas públicas comerciales e industriales, edificios públicos y demás lugares de uso común, y el mantenimiento al gasto que se genera por la instalación y sustitución de postes, lámparas, cableado y demás actividades para su funcionamiento de manera permanente, regular y continua que el Municipio presta por mandato Constitucional.
-
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
+Se considera el uso y mantenimiento de las luminarias en áreas públicas, el tener iluminación en las avenidas, calles, plazas, parques, áreas públicas comerciales e industriales, edificios públicos y demás lugares de uso común, y el mantenimiento al gasto que se genera por la instalación y sustitución de postes, lámparas, cableado y demás actividades para su funcionamiento de manera permanente, regular y continua que el Municipio presta por mandato Constitucional.
+
 ###### ARTÍCULO 215.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 Las personas físicas o morales, habitantes o residentes, propietarias o poseedoras de predios del Municipio, están obligadas a contribuir para el sostenimiento del uso y mantenimiento de las luminarias en áreas públicas y el cálculo de su distribución se hará tomando como base gravable, el gasto directo e indirecto que se genera para el Ayuntamiento.
 
@@ -2093,9 +2093,9 @@ La Ley de Ingresos fijara en forma anual la tarifa o cuota que pagar por cada su
 
 El H. Ayuntamiento podrá celebrar convenios con instituciones públicas o privadas por el cobro del Uso y Mantenimiento de las Luminarias en Áreas Públicas.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 216.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 El gasto que se genera por el Uso y Mantenimiento de las Luminarias en Áreas Públicas se compondrá, por aquellas cantidades que representen o sean equivalentes a los siguientes conceptos:
 
@@ -2325,23 +2325,23 @@ I. Obtenida la autorización del Ayuntamiento, y una vez atendidas las indicacio
 
 II. El producto de la venta se destinará a obras útiles o necesarias en los términos que hubiere acordado el propio Ayuntamiento al decidir tal enajenación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 250.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría de Finanzas Municipal llevará un registro de los inmuebles propiedad del Municipio, haciendo relación de títulos y demás características necesarias para su identificación.
 
 Igualmente llevará un inventario de todos los bienes muebles que le pertenecen, cuyo valor exceda de la cantidad que represente veinte veces el salario mínimo general diario vigente que corresponda; elaborándose el resguardo correspondiente por cada uno de ellos. Ninguno podrá ser dado de baja sin autorización expresa del Ayuntamiento, salvo aquellos bienes muebles cuyo valor sea inferior a la cantidad antes indicada, para los cuales se elaborará el resguardo económico respectivo.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 251.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los bienes embargados por la Secretaría de Finanzas Municipal, que se depositen en almacenes o locales pertenecientes al Municipio, cuando no se retiren después de cinco días a la fecha en que queden a disposición del particular, así como los bienes depositados por cualquier otro motivo, causarán por concepto de almacenaje, la cuota señalada anualmente en la Ley de Ingresos del Municipio de Jesús María, Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 252.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Ingresarán además a la Secretaría de Finanzas Municipal, en la cuantía respectiva, los ingresos derivados de:
 

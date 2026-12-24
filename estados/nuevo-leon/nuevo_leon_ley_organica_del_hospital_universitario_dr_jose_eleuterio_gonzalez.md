@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 El Hospital "Dr. José Eleuterio González", es una institución del Estado dedicada a prestar servicios públicos asistenciales, en función de la salud humana y de la enseñanza y el progreso de las ciencias médicas en Nuevo León. En consecuencia, se considerará en lo sucesivo como una dependencia de la Universidad Autónoma de Nuevo León, organizada como un Departamento clínico de la Facultad de Medicina de la citada Institución, y se regirá por los preceptos de esta Ley y de la correspondiente a la Universidad Autónoma de Nuevo León.
 
-*REFORMADO, P.O. 2 NOVIEMBRE DE 1984*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 2 NOVIEMBRE DE 1984*
 
 Los terrenos y edificios, instalaciones, equipos, instrumental y bienes muebles que actualmente integran el patrimonio del citado establecimiento bajo el régimen de la beneficencia pública y posteriormente de la asistencia social, quedan afectos exclusivamente a las funciones encomendadas al Hospital Universitario como dependencia de la Facultad de Medicina. Estos bienes se regirán para lo sucesivo por las disposiciones relativas al patrimonio de la Universidad Autónoma de Nuevo León y en lo futuro sólo podrán afectarse las partes de terreno que no estén destinadas a los fines anteriores, para el establecimiento de centros de la misma índole médica, educativa y asistencial, creados por el Estado o por la Universidad.
 
@@ -34,9 +34,9 @@ II.- Los subsidios o subvenciones que obtenga con carácter permanente o eventua
 
 III.- Los ingresos propios procedentes de las cuotas de recuperación, servicios a otras Instituciones, donativos y demás sumas que perciba por cualesquiera otros medios derivados de sus actividades.
 
-*REFORMADO, P.O. 2 NOVIEMBRE DE 1984*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 2 NOVIEMBRE DE 1984*
 
 La autoridad superior del Hospital "Dr. José Eleuterio González", residirá en el Consejo Universitario de la Universidad Autónoma de Nuevo León; pero ésta sólo deberá ejercerla por medio de disposiciones de orden general, correspondiendo en todo caso la resolución de problemas particulares de carácter administrativo, disciplinario o asistencial, a la Dirección de la Facultad de Medicina, que será la misma del propio Hospital. Lo anterior se entenderá sin perjuicio de las facultades que competen al Consejo respecto al nombramiento del personal Universitario, según este Ordenamiento y las disposiciones de la Ley Orgánica de la Universidad Autónoma de Nuevo León y sus reglamentos.
 
@@ -170,9 +170,9 @@ e).- Alumnos.
 
 8.- Radiología, y los que en lo sucesivo se estime pertinente crear.
 
-*REFORMADO PRIMER PARRAFO, P.O. 2 NOVIEMBRE DE 1984*
-
 ###### Artículo 7o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 2 NOVIEMBRE DE 1984*
 
 Los Profesores Jefes de Servicios Médicos Quirúrgicos y Técnicos, los Médicos Auxiliares de los mismos, el personal de estudios médicos y de servicios técnicos, serán nombrados por el Consejo Universitario conforme a los resultados de los concursos de Oposición que se verificarán para cada plaza en que se calificará su capacidad profesional y se computarán sus antecedentes académicos y escolares. Dichos concursos deberán efectuarse necesariamente dentro de los plazos y en los términos que fije el Reglamento que apruebe el Consejo Universitario, previo proyecto que elabore la Junta Directiva de Maestros de la Facultad de Medicina y la Junta General de Jefes de los Servicios del Hospital, tomando en cuenta también, los proyectos que elabore cualesquiera órgano que desee consultar el propio Consejo; estipulándose en dichos proyectos la forma y frecuencia con que se llevarán a cabo, sujetándose además a las siguientes bases:
 

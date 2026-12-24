@@ -19,9 +19,9 @@ congress_last_reform: '2026-07-17'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 1°.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 La presente Ley es de orden público e interés social y general; tiene por objeto proteger la salud de las personas frente a la exposición involuntaria al humo del tabaco, así como de las emisiones, vaporizaciones, o atomizaciones, provenientes de sustancias tóxicas líquidas u otras presentaciones con o sin nicotina, generadas por cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos. Establecer los mecanismos y acciones tendientes a prevenir y disminuir las consecuencias generadas en la salud de la población por estas causas. Y determinar las sanciones correspondientes para quienes incumplan las disposiciones de este Ordenamiento.
 
@@ -123,17 +123,17 @@ XIV. Tabaco: la planta “nicotina tabacum” y sus sucedáneos, en su forma nat
 
 XV. Verificador: persona facultada por la autoridad competente para realizar funciones de vigilancia y actos tendientes a lograr el cumplimiento de esta Ley, sus reglamentos y demás disposiciones aplicables.
 
-*ADICIONADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTÍCULO 4º BIS.
+
+*ADICIONADO P.O. DEL 17 DE JULIO DE 2026*
 
 El lenguaje utilizado en la presente Ley se entenderá redactado en términos neutros y comprenderá a todas las personas, sin distinción de género. Para la aplicación e interpretación de esta Ley, las autoridades, en sus actuaciones, comunicaciones y decisiones, utilizarán de manera preferente términos que reflejen dicho carácter neutro e inclusivo, sin que sea necesaria la modificación expresa de cada precepto legal para alcanzar este fin.
 
 #### CAPITULO II · De la Distribución de Competencias y Atribuciones
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 5º.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 La Secretaría de Salud realizará las siguientes acciones contra el tabaquismo, así como del consumo de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos:
 
@@ -173,9 +173,9 @@ X. Certificar los espacios 100% libres del humo del tabaco, y emisiones vaporiza
 
 XI. Las demás que le otorgue la ley y demás disposiciones jurídicas aplicables.
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 6º.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 Para efectos de lo establecido en el artículo anterior, la Secretaría establecerá los lineamientos para la ejecución y evaluación del Programa contra el Tabaquismo, consumo de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, que comprenderá, entre otras, las siguientes acciones:
 
@@ -201,9 +201,9 @@ V. El diseño de programas que ayuden a dejar de fumar, así como a cesar el uso
 
 VI. El diseño de campañas de información y prevención que inhiban el hábito de fumar, así como del consumo de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, y que disminuyan las probabilidades de iniciarse en el consumo de productos de tabaco o en la utilización de los mencionados dispositivos.
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 7º.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 Para la práctica de las acciones del Programa contra el Tabaquismo, y consumo de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, se tendrán en cuenta los siguientes aspectos:
 
@@ -237,9 +237,9 @@ V. Informar a los órganos de control internos competentes de los poderes y muni
 
 VI. Las demás que le otorgue la ley y demás disposiciones jurídicas aplicables.
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 9º.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 En términos de la Ley General de Salud, y demás disposiciones aplicables, queda estrictamente prohibida la venta, suministro o entrega a niñas, niños, o adolescentes, productos de tabaco, así como de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos.
 
@@ -251,9 +251,9 @@ Las autoridades estatales y municipales coadyuvarán, en el ámbito de sus compe
 
 #### CAPITULO I · De las Acciones de Protección a las Personas no Fumadoras
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 10.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 Queda prohibido a cualquier persona, fumar, consumir, vapear, utilizar o tener encendido cualquier producto de tabaco, así como el consumo de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, en los espacios 100% libres de humo de tabaco y de emisiones, vaporizaciones, o atomizaciones; así como en las escuelas públicas y privadas de educación básica obligatoria y media superior e instituciones de salud en el Estado.
 
@@ -263,11 +263,11 @@ En dichos lugares se fijarán, en el interior y en el exterior, los letreros, lo
 
 #### CAPITULO II · De las Obligaciones
 
+###### ARTICULO 11.
+
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2017*
 
 *REFORMADO P.O. 17 DE JULIO DE 2026*
-
-###### ARTICULO 11.
 
 En lugares con acceso al público, o en áreas interiores de trabajo, públicas o privadas, incluidas las universidades e instituciones de educación superior, podrán existir áreas en las que se permita fumar o consumir cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos.
 
@@ -293,27 +293,27 @@ II. Ubicarse en espacios interiores aislados.
 
 Queda prohibida la entrada a niñas, niños y adolescentes a las áreas exclusivas para fumar.
 
-*REFORMADO P.O. 17 DE JULIO DE 2026*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 17 DE JULIO DE 2026*
 
 El propietario, administrador o responsable de un espacio 100% libre de humo de tabaco, emisiones, vaporizaciones, o atomizaciones, estará obligado a hacer respetar los ambientes establecidos en los artículos anteriores.
 
-*REFORMADO P.O. 17 DE JULIO DE 2026*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. 17 DE JULIO DE 2026*
 
 En todos los espacios 100% libres de humo de tabaco, emisiones, vaporizaciones, o atomizaciones, así como en las zonas exclusivamente destinadas para fumar o consumir cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, se colocarán en un lugar visible letreros que indiquen claramente su naturaleza; debiendo incluirse un número telefónico para la denuncia por incumplimiento a esta Ley, sus reglamentos y demás disposiciones aplicables.
 
-*REFORMADO P.O. 17 DE JULIO DE 2026*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. 17 DE JULIO DE 2026*
 
 Los propietarios o responsables de los vehículos destinados al servicio de transporte público o escolar deberán fijar en el interior y exterior de los mismos, letreros o emblemas que indiquen la prohibición de fumar o consumir cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, en términos de lo dispuesto por esta Ley.
 
-*REFORMADO P.O. 17 DE JULIO DE 2026*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 17 DE JULIO DE 2026*
 
 El conductor de un vehículo del servicio de transporte colectivo que constate que una persona está fumando o utilizando cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos en el interior de la unidad, la conminará a dejar de hacerlo. De no atender la exhortación, lo comunicará a la autoridad correspondiente.
 
@@ -321,9 +321,9 @@ El conductor de un vehículo del servicio de transporte colectivo que constate q
 
 Cuando el conductor autorice que se fume o se utilicen dichos dispositivos en el interior de la unidad, se le aplicará la misma sanción que al infractor.
 
-*REFORMADO P.O. 17 DE JULIO DE 2026*
-
 ###### ARTICULO 16.
+
+*REFORMADO P.O. 17 DE JULIO DE 2026*
 
 La Secretaría promoverá la participación de la sociedad civil en la prevención del tabaquismo, así como del uso de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, y en el control de los productos del tabaco y de dichos dispositivos, en las siguientes acciones:
 
@@ -351,9 +351,9 @@ Cualquier persona podrá presentar ante la autoridad correspondiente, una denunc
 
 La autoridad competente salvaguardará la identidad e integridad del ciudadano denunciante.
 
-*REFORMADO P.O. 17 DE JULIO DE 2026*
-
 ###### ARTICULO 19.
+
+*REFORMADO P.O. 17 DE JULIO DE 2026*
 
 La Secretaría deberá contar con una línea telefónica en operación de acceso gratuito para que las personas puedan efectuar denuncias, quejas y sugerencias sobre los espacios 100% libres de humo de tabaco y emisiones, así como por el incumplimiento de esta Ley, sus reglamentos y demás disposiciones aplicables.
 
@@ -483,9 +483,9 @@ Se sancionará con arresto hasta por treinta y seis horas, a quien de incurra co
 
 Cuando con motivo de la aplicación de esta Ley se desprenda la posible comisión de uno o varios delitos, la autoridad correspondiente formulará la denuncia o querella ante el Ministerio Público, sin perjuicio de la sanción administrativa que proceda.
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 38.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 El Ejecutivo del Estado y los ayuntamientos, en el ámbito de sus respectivas competencias, deberán garantizar que los recursos económicos que se recauden por la imposición de sanciones derivadas del incumplimiento a la presente Ley, sean canalizados a la ejecución de acciones para la prevención y tratamiento de enfermedades atribuibles al consumo de productos de tabaco, y de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, o para llevar a cabo investigaciones relacionadas con el tabaquismo, la dependencia a la nicotina y los riesgos asociados a los mencionados dispositivos.
 
@@ -501,17 +501,17 @@ Los infractores a que hacen referencia los párrafos anteriores, tendrán un per
 
 (F. DE E., P.O. 31 DE MARZO DE 2009)
 
-*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
-
 ###### ARTICULO 40.
+
+*REFORMADO P.O. DEL 17 DE JULIO DE 2026*
 
 Los Órganos Internos de Control de cada organismo, dependencia y entidad pública de los poderes del Estado y municipios, serán los encargados de iniciar los procedimientos e imponer conforme a la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí, las sanciones que correspondan a los servidores públicos que infrinjan las disposiciones de la presente Ley.
 
 #### CAPITULO IV · Medios de Defensa
 
-*REFORMADO, P.O. 08 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 08 DE JUNIO DE 2022*
 
 En contra de las resoluciones que dicten las autoridades previstas en esta Ley, en su respectivo ámbito de competencia, procederán los recursos que establece el Código Procesal Administrativo para el Estado de San Luis Potosí.
 

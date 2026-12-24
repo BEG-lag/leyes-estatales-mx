@@ -388,9 +388,9 @@ Tratándose de operaciones de intercambio de tasa de interés (SWAPS) se podrá 
 
 VII. Ajustes Presupuestales. A efecto de reflejar las nuevas condiciones derivadas del canje bursátil o refinanciamiento autorizado respecto de las emisiones CHIACB 07 y CHIACB 07U, se autoriza a la Secretaría de Finanzas a realizar el ajuste correspondiente en la proyección de ingresos y egresos para el Ejercicio Fiscal 2025, en los rubros o partidas correspondientes y notifiquen tales ajustes al Congreso del Estado al rendir la Cuenta Pública.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O NUM. 080 DE FECHA 30 DE DICIEMBRE DE 2025)
-
 ###### Artículo 2º Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O NUM. 080 DE FECHA 30 DE DICIEMBRE DE 2025)
 
 Previo análisis de la capacidad de pago del Estado de Chiapas, del destino del financiamiento y del otorgamiento de los recursos que constituirán la fuente de pago, se autoriza la contratación de operaciones de instrumentos derivados relacionadas con los financiamientos, previamente celebrados por el Estado, bajo los siguientes términos:
 

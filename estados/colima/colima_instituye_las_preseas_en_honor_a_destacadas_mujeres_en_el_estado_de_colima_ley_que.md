@@ -49,15 +49,15 @@ lX. La Presea "Sara Martínez Pizano" se otorgará a aquellas mujeres que viven 
 
 X. La Presea “Rosa Elena Gudiño Gaytán” se otorgará a aquellas mujeres destacadas en el ámbito deportivo.
 
-*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
-
 ###### Articulo 2°.
+
+*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
 
 La Presea tendrá el Escudo del Estado, el logotipo del Congreso, el número de la Legislatura que la otorga, la inscripción del nombre de la presea que corresponda y el nombre de la persona condecorada. Asimismo, junto con la Presea, se entregará a cada una de las mujeres reconocidas, un incentivo económico, mismo que se determinará con base a la disponibilidad presupuestaria del Poder Legislativo.
 
-*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
-
 ###### Articulo 3°.
+
+*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
 
 La designación de las preseas que se mencionan en el artículo 1° de esta Ley, se realizará conforme a las bases establecidas en la convocatoria que el Congreso del Estado publicará anualmente, por conducto de las Comisiones de Educación y Cultura, y de lgualdad de Género, a más tardar en la primera semana del mes de enero de cada año, en su página de internet, así como en los medios digitales y periódicos de mayor circulación en el Estado de Colima, teniendo como fecha límite para recibir postulaciones el día veinte de febrero de cada año.
 
@@ -85,9 +85,9 @@ IV. Descripción de los actos y actividades que fundamenten los méritos de la p
 
 V. Toda aquella documentación que se considere necesaria para comprobar exclusivamente los actos o actividades a que se hace mención en la fracción anterior.
 
-*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
 
 Una vez vencido el plazo para la entrega de las propuestas, las Comisiones de Educación y Cultura, y de lgualdad de Género conformarán, de común acuerdo, un Comité Ciudadano Calificador que analizará las mismas y en un término de diez días hábiles deberá elegir a las mujeres que considere merecedoras de las preseas. El Comité Ciudadano Calificador estará integrado por tres personas de la sociedad civil. Estarán impedidas(os) para formar parte de este Comité quienes tengan algún cargo de algún partido político.
 
@@ -99,9 +99,9 @@ De ser aprobado por mayoría simple el dictamen, se emitirá el acuerdo respecti
 
 Las preseas serán otorgadas a mujeres colimenses de nacimiento, o avencidadas en el Estado, con residencia mayor de cinco años. En caso en que alguna de las personas merecedora de alguna de las preseas ya haya fallecido, podrá entregarse post mortem a través de su cónyuge o de sus hijos, o bien de algún otro familiar más cercano.
 
-*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO DECRETO 369, P.O. 75, 25 NOVIEMBRE 2017*
 
 La entrega de las preseas las hará el Presidente del Congreso del Estado, conjuntamente con los titulares de los Poderes Ejecutivo y Judicial, en una Sesión Solemne que para el efecto se convoque, preferentemente, el día 8 de marzo de cada año, con motivo de la celebración del Día Internacional de la Mujer.
 
@@ -109,9 +109,9 @@ La entrega de las preseas las hará el Presidente del Congreso del Estado, conju
 
 Las Preseas a que se refiere el presente Decreto, se otorgarán únicamente cuando a juicio del Congreso haya personas que sean acreedoras a esas distinciones, pues en caso contrario se declararán desiertas.
 
-*REFORMA DEC. 187, P.O. NO. 36, SUPL. 1, 04 SEPT. 2010*
-
 ###### ARTICULO 9º.
+
+*REFORMA DEC. 187, P.O. NO. 36, SUPL. 1, 04 SEPT. 2010*
 
 Las mujeres que se hayan distinguido con una presea, no podrán volver a recibir dicho reconocimiento en ninguna de las áreas ya establecidas en esta Ley, sin embargo, aquellas que hayan sido propuestas y no fuesen seleccionadas como merecedoras de alguna presea, podrán volver a ser propuestas por las instituciones postulantes.
 

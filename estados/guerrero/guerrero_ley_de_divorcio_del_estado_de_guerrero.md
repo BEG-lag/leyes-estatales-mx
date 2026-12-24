@@ -22,15 +22,15 @@ Las disposiciones de la presente Ley son de órden (sic) público y regirán en 
 
 Los actos jurídicos relativos al matrimonio celebrados en el extranjero y que surtan efectos de ejecución en el territorio de esta Entidad Federativa, se regirán por las disposiciones de la presente Ley, del Código Civil vigente en el Estado de Guerrero, así como las demás leyes aplicables al caso.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 3o.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Todos los casos relativos al divorcio se substanciarán conforme a las disposiciones y procedimientos establecidos en la presente Ley, aplicándose en su caso las disposiciones relativas del Código Civil y del Código Procesal Civil del Estado.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 4o.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 El divorcio voluntario y divorcio incausado deben solicitarse ante el Juez de lo Familiar y en los casos en que éste no lo hubiere será competente el Juez Mixto de Primera Instancia del domicilio conyugal, por lo que hace al divorcio administrativo, éste debe tramitarse ante el Oficial del Registro Civil.
 
@@ -42,9 +42,9 @@ En el caso de que no exista domicilio conyugal será Juez competente el del últ
 
 El sometimiento expreso de las partes al Juez, hace que éste sea competente.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 7o.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 En los casos de divorcio, el Juez resolverá sobre el pago de alimentos a favor del cónyuge que teniendo la necesidad de recibirlos, durante el matrimonio se haya dedicado preponderantemente a las labores del hogar, al cuidado de los hijos, esté imposibilitado para trabajar o carezca de bienes o ingresos suficientes, para lo cual tomará en cuenta las circunstancias del caso, entre ellas, la capacidad para trabajar de los cónyuges y su situación económica.
 
@@ -56,9 +56,9 @@ Cuando por el divorcio se originen daños o perjuicios a los intereses de cualqu
 
 Cuando durante el divorcio se cometa un hecho ilícito por un cónyuge a otro se cubrirán los daños y perjuicios ocasionados.
 
-*ADICIONADO P. O. No. 102, ALCANCE I DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 7o. Bis.
+
+*ADICIONADO P. O. No. 102, ALCANCE I DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 En la demanda de divorcio el cónyuge podrá demandar del otro, una indemnización de hasta el 50% del valor de los bienes que hubiere adquirido durante el matrimonio, siempre que:
 
@@ -74,9 +74,9 @@ notoriamente menores a los de la contraparte.
 
 El Juez competente en la sentencia de divorcio, habrá de resolver atendiendo a las circunstancias especiales de cada caso.
 
-*REFORMADO P. O. No. 102, ALCANCE I DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 8o.
+
+*REFORMADO P. O. No. 102, ALCANCE I DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 Para fijar la pensión alimenticia, se tomará en cuenta la capacidad económica del deudor alimentario, y las necesidades de las o los acreedores alimentarios y nunca podrá ser inferior al 40% del salario mínimo vigente, o del salario percibido y de las prestaciones a que tenga derecho, fijada por convenio o sentencia. La pensión alimenticia se incrementará proporcionalmente al aumento salarial, en todo caso el Juez considerará al momento de resolver lo que beneficie a los acreedores alimentarios.
 
@@ -104,9 +104,9 @@ III.- Divorcio Incausado.
 
 ### TITULO III · DIVORCIO ADMINISTRATIVO.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 12.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Cuando ambos consortes convengan en divorciarse, sean mayores de edad, no tengan hijos, demuestre la mujer no encontrarse en estado de gravidez clínica, y de común acuerdo hubieren liquidado la sociedad conyugal si hicieron bienes y bajo ese régimen se casaron, podrán presentarse ante el Oficial del Registro Civil quien los identificará previamente y le comprobarán con las copias certificadas respectivas que son casados y mayores de edad, manifestándoles de una manera terminante y explícita su voluntad de divorciarse.
 
@@ -124,9 +124,9 @@ Para el caso de que los solicitantes al divorcio administrativo no hayan celebra
 
 ### TITULO IV · DIVORCIO VOLUNTARIO.
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 102, ALCANCE I, 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 102, ALCANCE I, 21 DE DICIEMBRE DE 2010*
 
 Los consortes que no se encuentren en el caso previsto en los anteriores artículos del capítulo precedente, pueden divorciarse por mutuo consentimiento, acudiendo al Juez competente, acompañando a su solicitud, copia certificada de las actas de matrimonio, de nacimiento de los hijos menores y un convenio en el que fijarán los puntos siguientes:
 
@@ -156,21 +156,21 @@ VI.- La comprobación de que la cónyuge se encuentra en estado de gravidez clí
 
 VII. La convivencia que el padre y la madre, tendrán con sus hijos, sin que el otro pueda impedirlo excepto que sea en detrimento de las cuestiones escolares o de la salud, estableciéndose que cualquier acuerdo en contrario de esa disposición, será nulo. En caso de viaje deberá recabarse por escrito el permiso del otro cónyuge, si hay conflicto el Juez lo resolverá.
 
-*REFORMADO P. O. No. 102, ALCANCE I DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P. O. No. 102, ALCANCE I DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 El divorcio por mutuo consentimiento podrá solicitarse en cualquier momento del matrimonio.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 18.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 .- Presentada la solicitud, el Juez citará a los cónyuges, quienes se identificarán plenamente, y al representante del Ministerio Público, a la junta de ratificación de la solicitud y del convenio respectivo, la que se efectuará después de los ocho y antes de los quince días siguientes a la presentación de la solicitud.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 19.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 El Juez dentro de los cinco días siguientes a la celebración de la junta, dictará sentencia declarando disuelto el vínculo matrimonial y una vez que cause ejecutoria la misma, ordenará su remisión a la Oficialía del Registro Civil correspondiente para los efectos legales que señala esta Ley.
 
@@ -178,9 +178,9 @@ El Juez dentro de los cinco días siguientes a la celebración de la junta, dict
 
 Para que el cónyuge menor de edad pueda solicitar el divorcio por mutuo consentimiento deberá estar asistido por cualquiera de sus padres o en su caso de un tutor especial.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 21.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Los cónyuges no pueden hacerse representar por procurador en la junta a que se refiere el artículo 18 de la presente Ley, debiendo comparecer personalmente y, en su caso, como lo dispone el artículo 20 de la presente ley.
 
@@ -218,15 +218,15 @@ FECHA VIERNES 9 DE MARZO DE 2012)
 
 ### TÍTULO V · DIVORCIO INCAUSADO
 
-*REFORMADO P.O. No. 29 DE FECHA MARTES 11 DE ABRIL DE 2017*
-
 ###### ARTICULO 27.
+
+*REFORMADO P.O. No. 29 DE FECHA MARTES 11 DE ABRIL DE 2017*
 
 El divorcio incausado podrá solicitarse unilateralmente por cualesquiera de los cónyuges ante el Juez competente, manifestando su voluntad de no querer continuar con el matrimonio, sin que sea necesario señalar la causa por el cual lo solicita.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 El cónyuge promovente deberá acompañar a su solicitud de divorcio, una propuesta de convenio que deberá contener los siguientes requisitos:
 
@@ -242,15 +242,15 @@ V.- En el caso de que los cónyuges hayan celebrado el matrimonio bajo el régim
 
 VI.- Las modalidades bajo las cuales el progenitor, que no tenga la guarda y custodia, ejercerá el derecho de visitas, respetando los horarios de comidas, descanso y estudio de los hijos.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 El Juez está obligado a suplir la deficiencia de las partes en el convenio propuesto.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Al admitirse la solicitud de divorcio o antes si hubiera urgencia, el Juez dictará provisionalmente las medidas siguientes:
 
@@ -266,9 +266,9 @@ V.- Las que estime convenientes para que los cónyuges no se puedan causar perju
 
 VI.- Las necesarias para salvaguardar la integridad y el cuidado de la mujer que se encuentre en estado de gravidez clínica.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Contestada la solicitud, el Juez dictará las siguientes medidas provisionales:
 
@@ -286,9 +286,9 @@ IV.- Requerirá a ambos cónyuges para que le exhiban, bajo protesta de decir ve
 
 V.- Las demás que considere necesarias.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### Artículo 32.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 La sentencia de divorcio fijará la situación de los hijos, para lo cual el Juez gozará de las más amplias facultades para resolver todo lo relativo a los derechos y obligaciones inherentes a la patria potestad y en especial a la custodia y cuidado de los hijos, debiendo obtener los elementos de juicio para ello, debiendo oír y considerar la opinión del menor, la cual deberá ser valorada en función de su edad y madurez. Asimismo para dictar todas aquellas medidas necesarias para garantizar el bienestar, el desarrollo, la protección y el interés de los hijos menores de edad. De igual forma, para el caso de menores incapaces, sujetos a la tutela de alguno de los excónyuges.
 
@@ -296,73 +296,71 @@ Así también fijará lo relativo a la división de los bienes y tomará las pre
 
 En caso de desacuerdo, el Juez habrá de resolver sobre la procedencia de la indemnización que prevé el artículo 28 fracción V de la presente Ley, atendiendo a las circunstancias especiales de cada caso.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 33.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 En caso de que los cónyuges lleguen a un acuerdo respecto al convenio señalado en el artículo 28 de esta Ley, y éste, no contravenga ninguna disposición legal, el Juez lo aprobará de plano decretando el divorcio mediante sentencia. Caso contrario, el Juez en su sentencia que decrete el divorcio, dejará a salvo el derecho de los cónyuges para que lo hagan valer en la vía incidental, exclusivamente por lo que concierne al convenio, aplicándose las disposiciones que establece el Código Procesal Civil del Estado Libre y Soberano de Guerrero, para el Procedimiento Incidental.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 34.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 La reconciliación de los cónyuges pone término al procedimiento de divorcio en cualquier estado en que se encuentre. Para tal efecto los interesados deberán comunicar su reconciliación al Juez.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 35.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 El padre o la madre que pierda el derecho a la patria potestad queda sujeto a todas las obligaciones que tienen para con sus hijos.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 36.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 En virtud del divorcio, los cónyuges recobrarán su entera capacidad para contraer nuevo matrimonio.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 37.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 La muerte de uno de los cónyuges pone fin al juicio de divorcio, y los herederos tienen los mismos derechos y obligaciones que tendrían si no hubiere existido dicho juicio.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 38.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Ejecutoriada la sentencia de divorcio, el Juez de Primera Instancia, bajo su más estricta responsabilidad, remitirá copia de ella al Oficial del Registro Civil ante quien se celebró el matrimonio, para que levante el acta de divorcio correspondiente, haga la anotación correspondiente en el acta de matrimonio disuelto, y además, para que publique un extracto de la resolución durante quince días, en las tablas destinadas al efecto.
 
-*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTICULO 39.
 
-SE DEROGA.
-
 *DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
+
+SE DEROGA.
 
 ###### ARTÍCULO 40.
 
-SE DEROGA
-
 *DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
+
+SE DEROGA
 
 ###### ARTÍCULO 41.
 
-SE DOROGA.
-
 *DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
+
+SE DOROGA.
 
 ###### ARTÍCULO 42.
 
-SE DEROGA.
-
 *DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
+
+SE DEROGA.
 
 ###### ARTÍCULO 43.
 
-SE DEROGA.
+*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
+SE DEROGA.
 
 ### TÍTULO VI · PROCEDIMIENTO PARA LA TRAMITACIÓN DEL DIVORCIO INCAUSADO
 
@@ -370,31 +368,33 @@ SE DEROGA.
 
 ###### ARTÍCULO 44.
 
-Para los efectos de la tramitación del juicio incausado se seguirán las reglas y términos procesales señalados en el Título Segundo del Libro Segundo del Código Procesal Civil del Estado Libre y Soberano de Guerrero.
-
 *REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
+
+Para los efectos de la tramitación del juicio incausado se seguirán las reglas y términos procesales señalados en el Título Segundo del Libro Segundo del Código Procesal Civil del Estado Libre y Soberano de Guerrero.
 
 ###### ARTÍCULO 45.
 
-Legitimación activa. El divorcio incausado puede ser solicitado unilateralmente por cualesquiera de los cónyuges. La acción de divorcio sólo podrá ejercitarse por los cónyuges.
-
 *REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
+Legitimación activa. El divorcio incausado puede ser solicitado unilateralmente por cualesquiera de los cónyuges. La acción de divorcio sólo podrá ejercitarse por los cónyuges.
+
 ###### ARTÍCULO 46.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Divorcio de cónyuges menores de edad. Los cónyuges menores de
 
 edad necesitan de un tutor o de representante legítimo para litigar en asuntos de divorcio. La solicitud de divorcio y el convenio respectivo serán suscritos también con la firma del menor y con la huella digito pulgar derecha del mismo, quien la ratificará ante la presencia judicial.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Medidas de aseguramiento de carácter personal. Al admitirse la solicitud de divorcio y la contestación a la misma, se dictarán provisionalmente y mientras dure el juicio, las medidas que procedan en términos de la Ley de Divorcio del Estado y aquellas que a juicio del juzgador considere pertinentes. El monto de la pensión alimenticia y la resolución que la establece pueden ser modificados durante el juicio cuando cambien las circunstancias o el juzgador tenga mayores datos sobre las posibilidades económicas y posición de los cónyuges.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Tramitación del juicio. El divorcio incausado se tramitará de acuerdo con las reglas del juicio ordinario, con las excepciones previstas en el presente ordenamiento, con las siguientes modalidades:
 
@@ -414,9 +414,9 @@ VI.- El juzgador en su sentencia dejará a salvo el derecho de los cónyuges par
 
 VII.- La muerte de uno de los cónyuges pone fin al juicio del divorcio, sin que puedan continuarlo los herederos.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Terminación de la instancia. La instancia concluirá sin sentencia:
 
@@ -426,33 +426,33 @@ II.- Por reconciliación de los cónyuges en cualquier estado del juicio, mientr
 
 III.- Por desistimiento del cónyuge solicitante.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 facultades del juzgador. El juez en la sentencia que disuelva el vínculo matrimonial en los juicios de divorcio incausado fijará lo relativo a la guarda y custodia de los hijos, división de los bienes comunes, alimentos de los cónyuges y de los hijos.
 
-*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 Impugnación de las sentencias. La sentencia que declara la disolución del vínculo matrimonial es inapelable, únicamente podrán recurrirse la resolución interlocutoria que recaiga en vía incidental respecto del o los convenios presentados.
 
-*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 52.
+
+*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 SE DEROGA.
 
-*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 53.
+
+*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 SE DEROGA
 
-*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO 54.
+
+*DEROGADO P.O. No. 20, DE FECHA VIERNES 9 DE MARZO DE 2012*
 
 SE DEROGA
 
@@ -464,9 +464,9 @@ FECHA MARTES 21 DE DICIEMBRE DE 2010)
 
 #### CAPÍTULO ÚNICO
 
-*ADICIONADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 55.
+
+*ADICIONADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 Para los procedimientos previstos en la presente Ley, se observarán los principios siguientes:
 

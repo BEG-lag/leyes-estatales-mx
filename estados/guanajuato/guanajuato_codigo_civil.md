@@ -460,9 +460,9 @@ Las declaraciones de nacimiento se harán presentando a la persona a registrar a
 
 Todos los registros de nacimiento llevados a cabo en la Oficialía del Registro Civil, serán gratuitos. El Oficial del Registro Civil expedirá sin costo la primera copia certificada del acta de registro de nacimiento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 63.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -736,9 +736,9 @@ A partir de la anotación de reconocimiento, el Oficial del Registro Civil corre
 
 La anotación correspondiente al reconocimiento quedará reservada y no se publicará ni expedirá constancia alguna que haga mención al reconocimiento, salvo a solicitud de la persona titular del acta, de quien ejerza la patria potestad, de quien haya efectuado el reconocimiento u otorgado su consentimiento para la realización del acto, o autoridad ministerial o judicial.
 
-*CAPITULO ADICIONADO CON SU ARTÍCULO 87-B, P.O. 27 DE DICIEMBRE DE 2024*
-
 #### Capítulo III Bis · De las anotaciones de reconocimiento de la identidad de género
+
+*CAPITULO ADICIONADO CON SU ARTÍCULO 87-B, P.O. 27 DE DICIEMBRE DE 2024*
 
 ###### Artículo 87-B.
 
@@ -844,9 +844,9 @@ La solicitud deberá ser firmada por los solicitantes, si alguno no pudiere o no
 
 A la solicitud a que se refiere el artículo anterior, se acompañarán los requisitos que establezca el Reglamento del Registro Civil.
 
-*PÁRRAFO REFORMADO, P.O. 08 DICIEMBRER 2022*
-
 ###### Artículo 103.
+
+*PÁRRAFO REFORMADO, P.O. 08 DICIEMBRER 2022*
 
 Recibida la solicitud y cumplidos los requisitos, el Registro Civil, previamente a la celebración del matrimonio, deberá informar de manera gratuita a los pretendientes, en la que se les hará saber los derechos y obligaciones que nacen del matrimonio, y los efectos que produce éste respecto a los bienes y con relación a los hijos, además se les dará información sobre salud reproductiva y planificación familiar, así como de prevención, detección, atención, sanción y erradicación de violencia familiar y de violencia de género. De la información proporcionada deberá levantarse constancia que firmarán los pretendientes.
 
@@ -2536,11 +2536,11 @@ Se exceptúan de los bienes establecidos en este artículo, los que se adquieran
 
 En virtud del divorcio, los cónyuges recobran su entera capacidad para contraer nuevo matrimonio.
 
+###### Artículo 344.
+
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 24 DE SEPTIEMBRE DE 2018*
 
 *DEROGADO TERCER PÁRRAFO, P.O. 24 DE SEPTIEMBRE DE 2018*
-
-###### Artículo 344.
 
 La muerte de uno de los cónyuges pone fin al juicio de divorcio, y los herederos del muerto tienen los mismos derechos y obligaciones que tendrían si no hubiere existido dicho juicio.
 
@@ -3126,17 +3126,17 @@ El término para contradecir el reconocimiento será el de sesenta días, contad
 
 La madre que hubiere reconocido a su hijo podrá contradecir el reconocimiento hecho sin su consentimiento por un tercero; en tal caso quedará éste sin efecto, y la cuestión relativa a la paternidad se resolverá en el juicio contradictorio por ella iniciado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 436.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto o el reconocimiento se efectúe sucesivamente, ejercerán la patria potestad y darán cumplimiento a las obligaciones a su cargo de manera coordinada y respetuosa; en caso de que no lo hicieren, el Juez de Primera Instancia de lo Civil, oyendo a los padres, resolverá lo que creyere más conveniente a los intereses del menor.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 437.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2015)
 
@@ -3526,17 +3526,17 @@ Cuando los dos progenitores han reconocido al hijo nacido fuera de matrimonio y 
 
 Si viven separados se observará en su caso lo dispuesto en el artículo 436.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 470.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 En los casos previstos en el artículo 436, cuando por cualquiera circunstancia deja de ejercer la patria potestad alguno de los padres, entrará a ejercerla el otro.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 471.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -4068,9 +4068,9 @@ Las niñas, niños y adolescentes expósitos o abandonados, se encuentran legalm
 
 La consideración de expósitos o abandonados se hará de conformidad con lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 546 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -6442,9 +6442,9 @@ Los derechos y obligaciones de los copropietarios a que se refiere este precepto
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
-
 ## Parte Cuarta · Del Reglamento de Funcionamiento y Administración del Condominio o del Conjunto Condominal
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 1007.
 
@@ -15744,9 +15744,9 @@ IV. Los legatarios podrán reclamar directamente la entrega del inmueble y no le
 
 V. Fallecido el autor de la sucesión, la titulación notarial de la adquisición por los legatarios, se hará en los términos del Código de Procedimientos Civiles para el Estado de Guanajuato.
 
-*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
-
 #### Capítulo V · Del testamento ológrafo
+
+*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
 
 ###### Artículo 2805.
 

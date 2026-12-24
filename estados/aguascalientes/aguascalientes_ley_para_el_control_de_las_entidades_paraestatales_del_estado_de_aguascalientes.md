@@ -26,9 +26,9 @@ Las disposiciones contenidas en la presente Ley son de orden público e interés
 
 Las relaciones del Ejecutivo Estatal, o de sus dependencias, con las entidades paraestatales, en cuanto unidades auxiliares de la Administración Pública Estatal, se sujetarán, en primer término, a lo establecido en esta Ley y sus disposiciones reglamentarias y, sólo en lo no previsto, a otras disposiciones según la materia que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 2o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 Son entidades paraestatales los organismos descentralizados, las empresas de participación estatal mayoritaria y los fideicomisos públicos a que se refiere la Ley Orgánica de la Administración Pública Estatal.
 
@@ -62,9 +62,9 @@ Aquellos en los que el fideicomitente sea la Administración Pública Centraliza
 
 Las universidades y demás instituciones de educación superior a las que la Ley otorgue autonomía, se regirán por sus leyes específicas.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Las entidades paraestatales deberán proporcionar a las demás entidades, la información y datos que les soliciten, así como los que les requiera la Contraloría del Estado y el Órgano Superior de Fiscalización del Estado, respecto de las cuentas públicas que les sean presentadas.
 
@@ -72,31 +72,31 @@ Las entidades paraestatales deberán proporcionar a las demás entidades, la inf
 
 Las entidades paraestatales gozarán de autonomía de gestión para el cabal cumplimiento de su objeto y de los fines y metas señalados en sus programas. Al efecto, contarán con una administración ágil y eficiente y se sujetarán a los sistemas de control establecidos en la presente Ley y en las demás que se relacionen con la Administración Pública y que no se opongan a ésta.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 La Contraloría del Estado publicará anualmente, durante el primer trimestre del año, en el Periódico Oficial del Estado, la relación de las entidades paraestatales que formen parte de la Administración Pública.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 6o Bis.
+
+*ADICIONADO, P.O. 1 DE JULIO DE 2024*
 
 La Secretaría de Finanzas tendrá miembros en los órganos de Gobierno y en su caso, en los comités técnicos de las entidades paraestatales.
 
 También participarán otras dependencias y entidades, en la medida en que tenga relación con el objeto de la entidad paraestatal de que se trate; todas ellas de conformidad a su esfera de competencia y disposiciones relativas en la materia.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Las infracciones a esta Ley serán sancionadas en los términos que legalmente correspondan atendiendo al régimen de responsabilidades administrativas de los servidores públicos.
 
 #### CAPITULO II · De los Organismos Descentralizados
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 8o.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
 
 En las Leyes o Decretos relativos que se expidan por el Congreso del Estado para la creación de un organismo descentralizado se establecerá:
 
@@ -138,9 +138,9 @@ Las disposiciones anteriores deberán inscribirse en el Registro Público de Ent
 
 En la extinción de los organismos deberán observarse las mismas formalidades establecidas para su creación, debiendo la Ley o Decreto respectivo fijar la forma y términos de su extinción y liquidación.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Cuando algún organismo descentralizado deje de cumplir sus fines u objeto o su funcionamiento no resulte ya conveniente desde el punto de vista del interés público, la Contraloría del Estado propondrá al Gobernador del Estado la disolución, liquidación o extinción de aquél. Asimismo podrá proponer su fusión, cuando su actividad combinada redunde en un incremento de eficiencia y productividad.
 
@@ -148,9 +148,9 @@ Cuando algún organismo descentralizado deje de cumplir sus fines u objeto o su 
 
 La administración de los organismos descentralizados estará a cargo de un Organo de Gobierno, que podrá ser una Junta de Gobierno o su equivalente y un Director General.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2020*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2020*
 
 El Órgano de Gobierno estará integrado por no menos de cinco ni más de quince miembros propietarios y de sus respectivos suplentes.
 
@@ -188,9 +188,9 @@ El propio Organo de Gobierno sesionará válidamente con la asistencia de por lo
 
 Las resoluciones se tomarán por mayoría de los miembros presentes teniendo el Presidente voto de calidad para el caso de empate.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2024*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2024*
 
 La persona titular de la Dirección General será designada y removida por la persona titular del Poder Ejecutivo del Estado, debiendo recaer tal nombramiento en persona que reúna los siguientes requisitos:
 
@@ -244,9 +244,9 @@ Son empresas de participación estatal mayoritaria las que se mencionan en el Ar
 
 La organización, administración y vigilancia de las empresas de participación estatal mayoritaria, sin perjuicio de lo expuesto en la legislación aplicable, deberán sujetarse a los términos que se consignan en este ordenamiento.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Cuando alguna empresa de participación estatal mayoritaria no cumpla con su objeto o ya no resulte conveniente conservarla como entidad paraestatal desde el punto de vista de la economía y del interés público, la Contraloría del Estado propondrá al Gobernador del Estado la enajenación de la participación estatal o en su caso su disolución o liquidación. Para la enajenación de los títulos representativos del capital de la Administración Pública, se procederá en los términos del artículo 5o de esta Ley.
 
@@ -272,15 +272,15 @@ La Contraloría del Estado intervendrá a fin de señalar la forma y términos e
 
 #### CAPITULO IV · De los Fideicomisos Públicos
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Los fideicomisos públicos que se establezcan en los términos del artículo 2° de la presente Ley, que se organicen de manera análoga a los organismos descentralizados o empresas de participación estatal mayoritaria, que tengan como propósito auxiliar al Ejecutivo mediante la realización de actividades prioritarias y se encuentren coordinados por las Dependencias del Ejecutivo según lo acuerde el Gobernador del Estado, serán los que se consideren entidades paraestatales conforme a lo dispuesto en la Ley Orgánica de la Administración Pública Estatal y quedarán sujetos a las disposiciones de esta Ley.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 Los fideicomisos públicos tendrán un Comité Técnico y un Director General, los cuales deberán constituirse y operar, respectivamente, conforme a los requisitos previstos en esta Ley para el órgano de gobierno y el de dirección de los organismos descentralizados.
 
@@ -288,17 +288,17 @@ En los contratos de fideicomiso público deberán precisarse, si las hubiere, la
 
 La institución fiduciaria y el Director General del fideicomiso público, deberán abstenerse de cumplir las resoluciones que el Comité Técnico dicte en exceso de las facultades expresamente fijadas por el fideicomitente, o en violación a las cláusulas del contrato de fideicomiso público, debiendo responder de los daños y perjuicios que se causen, en caso de ejecutar actos en acatamiento de acuerdos dictados en exceso de dichas facultades o en violación al citado contrato.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 En los contratos constitutivos de fideicomisos del Poder Ejecutivo, este se deberá reservar la facultad expresa de revocarlos, sin perjuicio de los derechos que correspondan a los fideicomisarios o a terceros, salvo que se trate de fideicomisos constituidos por mandato de la Ley o que la naturaleza de sus fines no lo permita.
 
 #### CAPITULO V · Inscripción de Entidades Paraestatales
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Las entidades paraestatales deberán inscribirse en el Registro Público respectivo que llevará la Dirección General del Registro Público de la Propiedad y del Comercio del Estado.
 
@@ -350,9 +350,9 @@ III.- Los efectos que causen sus actividades en el ámbito sectorial, así como 
 
 IV.- Los rasgos más destacados de su organización para la producción o distribución de los bienes y prestación de servicios que ofrece.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Las entidades paraestatales, para su desarrollo y operación, deberán sujetarse a la Ley de Planeación para el Desarrollo del Estado de Aguascalientes, al Plan Sexenal de Gobierno del Estado, a los programas sectoriales que se deriven del mismo y a las asignaciones de gasto y financiamiento autorizadas en la Ley de Ingresos y en el Presupuesto de Egresos del Estado del ejercicio fiscal de que se trate. Dentro de tales directrices las entidades paraestatales formularán sus programas institucionales a corto, mediano y largo plazo.
 
@@ -360,9 +360,9 @@ Las entidades paraestatales, para su desarrollo y operación, deberán sujetarse
 
 El programa institucional constituye la asunción de compromisos en términos de metas y resultados que debe alcanzar la entidad paraestatal. La programación institucional de la entidad en consecuencia deberá contener la fijación de objetivos y metas, los resultados económicos y financieros esperados, así como las bases para evaluar las acciones que lleve a cabo; la definición de estrategias y prioridades; la previsión y organización de recursos para alcanzarlas; la expresión de programas para la coordinación de sus tareas, así como las previsiones respecto a las posibles modificaciones a sus estructuras.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 32 Bis.
+
+*ADICIONADO, P.O. 1 DE JULIO DE 2024*
 
 El programa institucional de la entidad paraestatal se elaborará en los términos y condiciones previstas en la Ley de Planeación para el Desarrollo del Estado de Aguascalientes y se revisará anualmente para introducir las modificaciones que las circunstancias le impongan.
 
@@ -370,29 +370,29 @@ El programa institucional de la entidad paraestatal se elaborará en los términ
 
 Los presupuestos de las entidades se formularán a partir de sus programas anuales. Deberán contener la descripción detallada de objetivos, metas y unidades responsables de su ejecución y los elementos que permitan la evaluación sistemática de sus programas.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 En la formulación de sus presupuestos, la entidad paraestatal se sujetará a los lineamientos generales que en materia de gasto establezca el Presupuesto de Egresos del Estado. En caso de compromisos derivados de compra o de suministros que excedan al período anual del presupuesto, éste deberá contener la referencia precisa de esos compromisos con el objeto de contar con la perspectiva del desembolso a plazos mayores de un año.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 1992*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 13 DE DICIEMBRE DE 1992*
 
 La entidad paraestatal manejará y erogará sus recursos propios por medio de sus órganos.
 
 Por lo que toca a la percepción de subsidios y transferencias, los recibirá de la Secretaría de Finanzas, en los términos que se fijen en los presupuestos de egresos anuales, debiendo manejarlos y administrarlos por sus propios órganos y sujetarse a los controles e informes respectivos de conformidad con la legislación aplicable.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Los programas financieros de la entidad paraestatal deberán formularse conforme a los lineamientos generales que se establezca en la Ley de Ingresos del Estado en la que deberán expresar los fondos propios, aportaciones de capital, contratación de créditos con sociedades nacionales de crédito o con cualquier otro intermediario financiero, así como el apoyo que pueda obtenerse de los proveedores de insumos y servicios de suministradores de los bienes de producción. El programa contendrá los criterios conforme a los cuales deba ejecutarse el mismo en cuanto a montos, costos, plazos, garantías y avales que en su caso condicionen el apoyo.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 El Director de la entidad paraestatal someterá el programa financiero al órgano de Gobierno correspondiente, una vez aprobado, lo remitirá a la Secretaría de Finanzas del Estado para que sea incluido en el proyecto de Ley de Ingresos del Gobierno del Estado.
 
@@ -400,9 +400,9 @@ El Director de la entidad paraestatal someterá el programa financiero al órgan
 
 Las entidades paraestatales en lo tocante al ejercicio de sus presupuestos, concertación y cumplimiento de compromisos, registro de operaciones, rendimiento de informes sobre estados financieros e integración de datos para efecto de cuenta pública deberán ser, en primer término, a lo dispuesto por esta Ley y sólo en lo no previsto a los lineamientos y obligaciones consignadas en las leyes y reglamentos vigentes.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 El Órgano de Gobierno a propuesta de su Presidente o cuando menos de la tercera parte de sus miembros, podrá constituir comité o subcomités técnicos especializados para apoyar la programación estratégica y la supervisión de la marcha normal de la entidad paraestatal, atender problemas de administración y organización de los procesos productivos, así como para la selección y aplicación de los adelantos tecnológicos y uso de los demás instrumentos que permitan elevar la eficiencia, priorizando el principio de paridad de género.
 
@@ -512,9 +512,9 @@ XVI.- Las que señalen las otras Leyes, Reglamentos, Decretos, Acuerdos y demás
 
 #### CAPITULO VII · Del Control y Evaluación
 
-*REFORMADO, P.O. 10 DE JULIO DE 2023*
-
 ###### ARTICULO 43.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2023*
 
 El Órgano de Vigilancia de las entidades paraestatales estará integrado por una Comisaria o Comisario Público Propietario y su Suplente, designados por la persona Titular del Poder Ejecutivo, quien escuchará las propuestas que le formulen la persona titular de la Secretaría General de Gobierno y la Contraloría del Estado, para tal efecto.
 
@@ -530,9 +530,9 @@ II.- Los Directores Generales definirán las políticas de instrumentación de l
 
 III.- Los demás servidores públicos de la entidad responderán dentro del ámbito de sus competencias correspondientes sobre el funcionamiento adecuado del sistema que controle las operaciones a su cargo.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
 
 Los Órganos Internos de Control tienen a su cargo fiscalizar el ejercicio del gasto público, promover, evaluar y fortalecer el buen funcionamiento del control interno de la entidad paraestatal, además de conocer de todos aquellos actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño de la función pública.
 
@@ -552,9 +552,9 @@ III.- Examinarán y evaluarán los sistemas, mecanismos y procedimientos de cont
 
 IV.- Conocerán, tramitarán, substanciarán y en su caso resolverán el procedimiento de responsabilidad administrativa, en términos de lo establecido por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y demás disposiciones aplicables a la materia.
 
-*ADICIONADO, P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
-
 ###### ARTICULO 45 A.
+
+*ADICIONADO, P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
 
 Para el ejercicio de sus funciones, el Órgano Interno de Control, se conformará de la siguiente manera:
 
@@ -570,9 +570,9 @@ El servidor público que ejerza la función de Autoridad Substanciadora y Resolu
 
 En caso de urgente necesidad, con el objeto de atender situaciones con términos de vencimiento, el Director General, bajo su estricta responsabilidad, designará directamente al servidor público responsable de ejercer las funciones de alguna de las Autoridades del Órgano Interno de Control, siempre y cuando dicha designación no exceda de 30 días, plazo durante el cual deberá realizarse el procedimiento de designación establecido en el segundo párrafo del presente Artículo.
 
-*ADICIONADO, P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
-
 ###### ARTICULO 45 B.
+
+*ADICIONADO, P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
 
 Las funciones de las Autoridades que integran al Órgano Interno de Control serán las siguientes:
 
@@ -690,17 +690,17 @@ XII. Resolver los recursos de inconformidad interpuestos en contra de las resolu
 
 XIII. Las demás atribuciones otorgadas por las disposiciones legales aplicables en la materia.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
-
 ###### ARTICULO 46.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018) (F. DE E., P.O. 28 DE MAYO DE 2018*
 
 Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los Órganos Internos de Control y contarán con los Comisarios Públicos que designe el Gobernador del Estado, quien escuchará las propuestas que le formulen los Titulares de la Secretaría General de Gobierno y de la Contraloría del Estado, para tal efecto.
 
 Los fideicomisos públicos a que se refiere esta Ley, se ajustarán en lo que sea compatible con lo dispuesto por ella.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 La Contraloría del Estado, podrá realizar visitas y auditorías a las entidades paraestatales cualquiera que sea su naturaleza, a fin de supervisar el adecuado funcionamiento del sistema de control; el cumplimiento de las responsabilidades a cargo de cada uno de los niveles de la administración mencionados en el Artículo 44 y en su caso, promover lo necesario para corregir las deficiencias u omisiones en que se hubiere incurrido, todo lo anterior sin detrimento de las facultades legales que correspondan al Órgano Superior de Fiscalización del Estado.
 
@@ -708,21 +708,21 @@ La Contraloría del Estado, podrá realizar visitas y auditorías a las entidade
 
 En aquellos casos en los que el Organo de Gobierno, Consejo de Administración o el Director General no dieren cumplimiento a las obligaciones legales que se les atribuyen a este ordenamiento, el Ejecutivo del Estado por conducto de las dependencias competentes actuará de acuerdo a lo preceptuado en las leyes respectivas, a fin de subsanar las deficiencias y omisiones para la estricta observancia de las disposiciones de esta Ley u otras leyes. Lo anterior sin perjuicio de que se adopten otras medidas y se finquen las responsabilidades a que hubiere lugar.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 49.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 En los fideicomisos públicos y en aquellas empresas en que el Poder Ejecutivo participe con la suscripción del 25% al 50% del capital, el control y evaluación de los mismos estará a cargo del Comisario Público que designe el Gobernador del Estado, quién escuchará las propuestas que le formulen los Titulares de la Secretaría General de Gobierno y de la Contraloría del Estado, para tal efecto.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 El Ejecutivo del Estado por conducto de la Contraloría del Estado, determinará los servidores públicos que deban ejercer las facultades que impliquen la titularidad de las acciones o partes sociales que integren el capital social de las empresas de participación estatal.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 La enajenación de los títulos representativos del capital social propiedad del Gobierno del Estado o de las entidades paraestatales, podrá realizarse a través de los procedimientos bursátiles propios del mercado de valores o de las sociedades nacionales de crédito, de acuerdo con las normas que emita la Secretaría de Finanzas del Estado. La Contraloría del Estado vigilará el debido cumplimiento de esta disposición.
 

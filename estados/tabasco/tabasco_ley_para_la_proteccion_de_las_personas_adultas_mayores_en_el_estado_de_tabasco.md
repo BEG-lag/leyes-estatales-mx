@@ -111,9 +111,9 @@ V. Atención preferente. Es aquella que obliga a las instituciones, estatales y 
 
 #### CAPÍTULO TERCERO · DE LOS OBJETIVOS FUNDAMENTALES
 
-*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
-
 ###### Artículo 5.
+
+*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
 
 La protección de los derechos de las personas adultas mayores tiene como objetivos fundamentales:
 
@@ -223,9 +223,9 @@ El Poder Ejecutivo, por conducto de la Secretaría de Desarrollo Económico y Tu
 
 #### CAPÍTULO QUINTO · DE LAS OBLIGACIONES
 
-*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
-
 ###### Artículo 9.
+
+*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
 
 Las personas consideradas en esta Ley como adultos mayores, tendrán las siguientes obligaciones:
 
@@ -513,9 +513,9 @@ IX. Las demás que se deriven de esta Ley y de otros ordenamientos legales.
 
 #### CAPÍTULO DÉCIMO · DE LA FAMILIA
 
-*Reformada P.O. 8355 “D”, de fecha 01-Oct-2022*
-
 ###### Artículo 20.
+
+*Reformada P.O. 8355 “D”, de fecha 01-Oct-2022*
 
 La familia de la persona adulta mayor deberá cumplir su función social; por tanto, de manera constante y permanente deberá velar por cada una de las personas adultas mayores que legalmente formen parte de ella, siendo responsable de mantener y preservar su calidad de vida, así como proporcionar los satisfactores necesarios para su atención y desarrollo integral y tendrá las siguientes obligaciones para con ellos:
 
@@ -751,9 +751,9 @@ II. Multa de 30 a 180 veces el valor diario de la Unidad de Medida y Actualizaci
 
 III. Arresto hasta por treinta y seis horas.
 
-*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
-
 ###### Artículo 33.
+
+*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
 
 La aplicación de una sanción estará debidamente fundada y motivada y será independiente de la aplicación de otras sanciones de índole civil o penal a que hubiere lugar. Será aplicada, acorde a su naturaleza, tratándose de la amonestación y del arresto, por la Procuraduría.
 
@@ -775,9 +775,9 @@ El cobro de las multas impuestas, previo las formalidades, por la autoridad a qu
 
 #### CAPITULO SEGUNDO · DEL PROCEDIMIENTO
 
-*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
-
 ###### Artículo 36.
+
+*Reformada P.O. 8011 “L”, de fecha 15-Junio-2019*
 
 Corresponderá a la Procuraduría, realizar las investigaciones que estén dirigidas a conocer de los casos de abandono, desamparo, marginación, abuso, explotación y maltrato que afecten a las personas adultas mayores, ejecutando las medidas necesarias para su adecuada protección.
 

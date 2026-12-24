@@ -17,9 +17,9 @@ congress_last_reform: '2026-07-13'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 El conocimiento y resolución del procedimiento contencioso administrativo corresponderá al Tribunal.
 
@@ -71,9 +71,9 @@ XIV. Tribunal: Tribunal de Justicia Administrativa del Estado de Aguascalientes.
 
 XV. Sala: A cada una de las Salas Unipersonales que integran el Tribunal de Justicia Administrativa del Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 2º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 El Tribunal conocerá de los siguientes asuntos:
 
@@ -139,9 +139,9 @@ El Procedimiento Contencioso Administrativo, no procederá en el caso de controv
 
 En materia expropiatoria el Tribunal, solo podrá conocer del procedimiento establecido en la Ley de Expropiación para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 7 DE SEPTIEMBRE DE 2009*
-
 ###### ARTICULO 3°.
+
+*REFORMADO, P.O. 7 DE SEPTIEMBRE DE 2009*
 
 Para todo lo no previsto en esta Ley, se aplicará de manera supletoria el Código de Procedimientos Civiles del Estado, siempre que sus disposiciones no contravengan al procedimiento contencioso aquí regulado, ni sean contrarias a la naturaleza propia del derecho administrativo y fiscal.
 
@@ -167,9 +167,9 @@ III.- El tercero quien, dentro del procedimiento administrativo, aparezca como t
 
 Sólo podrán intervenir en el juicio, las personas que tengan un interés directo y legítimo que funde su pretensión.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 6º.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Toda promoción deberá contener firma autógrafa o firma electrónica avanzada de quien la formule y sin este requisito se tendrá por no presentada. Si el promotor en un Juicio en la vía tradicional no sabe o no puede firmar, imprimirá sus huellas digitales y firmará otra persona a su ruego ante dos testigos o ante el Secretario General de Acuerdos de la Sala.
 
@@ -181,9 +181,9 @@ La gestión de negocios no procederá en el Procedimiento de lo Contencioso Admi
 
 La representación legal de los particulares se otorgará en escritura pública o carta poder, firmada ante dos testigos y ratificada la firma del otorgante ante notario público, o ante el Secretario General de Acuerdos de la Sala.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
-
 ###### ARTICULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
 
 Los particulares o sus representantes, podrán autorizar por escrito a un licenciado en Derecho para que a su nombre reciba notificaciones, siempre que anexe copia certificada de su cedula profesional o que la misma esté registrada ante el Tribunal de Justicia Administrativa del Estado.
 
@@ -191,17 +191,17 @@ Los particulares o sus representantes, podrán autorizar por escrito a un licenc
 
 La persona así autorizada podrá hacer promociones de trámite, rendir pruebas, alegar en las audiencias e interponer recursos. Las autoridades podrán nombrar delegados para los mismos fines. Con independencia de lo anterior, las partes podrán autorizar a cualquier persona con capacidad legal para oír notificaciones e imponerse de los autos, quien no gozará de las demás facultades a que se refiere este párrafo.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 9º.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Para las diligencias que deben practicarse fuera del local de la Sala, podrá comisionarse a los Secretarios o Actuarios de la Sala.
 
 Las que deben desahogarse fuera de la residencia de la Sala, deberán encomendarse, mediante la requisitoria respectiva, a la autoridad judicial correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
 
 Cuando las leyes o reglamentos de las distintas dependencias administrativas estatales, municipales, de sus órganos descentralizados o de otras personas, establezcan algún recurso o medio de defensa, será optativo para el particular agotarlo, o bien, intentar desde luego el juicio ante la Sala.
 
@@ -213,9 +213,9 @@ Cuando la resolución recaída a un recurso administrativo, no satisfaga el inte
 
 Asimismo, cuando la resolución a un recurso administrativo declare por no interpuesto o lo deseche por improcedente, siempre que el Tribunal competente determine la procedencia del mismo, el juicio contencioso administrativo procederá en contra de la resolución objeto del recurso, pudiendo en todo caso hacer valer conceptos de nulidad no planteados en el recurso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 El Tribunal para hacer cumplir sus determinaciones, con independencia de las previstas para el cumplimiento de las sentencias y de la suspensión del acto impugnado, podrá hacer uso de los siguientes medios de apremio y medidas disciplinarias:
 
@@ -239,17 +239,17 @@ IV. El auxilio de la fuerza pública.
 
 Para la imposición de los medios de apremio y medidas disciplinarias anteriores no será necesario sujetarse al orden antes establecido.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 En los juicios que se tramiten ante el Tribunal, no habrá lugar a condenación en costas, cada parte será responsable de sus propios gastos y de los que originen las diligencias que promueva.
 
 #### CAPITULO II · De las Notificaciones y de los Términos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2026*
-
 ###### ARTICULO 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2026*
 
 Toda resolución durante el procedimiento debe notificarse, a más tardar, al tercer día siguiente a aquél en que el expediente se haya turnado a la persona actuaria para ese efecto. A continuación de la resolución, se asentará la razón respectiva. Para el caso de las notificaciones realizadas por correo certificado, los acuses postales de recibo y las piezas certificadas devueltas se agregarán como constancias a dichas actuaciones.
 
@@ -257,9 +257,9 @@ Toda resolución durante el procedimiento debe notificarse, a más tardar, al te
 
 A la persona actuaria que sin causa justificada incumpla con esta obligación o practique notificaciones en forma contraria a las formalidades conducentes, se le impondrá una multa que no excederá del treinta por ciento de su salario mensual; en caso de reincidencia, se dará vista al Órgano Interno de Control del Tribunal de Justicia Administrativa del Estado de Aguascalientes, el cual, previa audiencia de la persona actuaria, podrá imponerle una sanción hasta por treinta días de suspensión. De persistir en la omisión, el Órgano Interno de Control determinará la destitución de la persona actuaria, sin responsabilidad para el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2026*
-
 ###### ARTICULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2026*
 
 Las notificaciones a las personas particulares y a las autoridades en el juicio deberán realizarse por medio del Boletín Procesal, enviándose previamente un aviso electrónico a su dirección de correo electrónico o dirección de correo electrónico institucional según sea el caso, de que se realizará la notificación, a más tardar el tercer día siguiente a aquél en que el expediente haya sido turnado a la persona actuaria para ese efecto.
 
@@ -287,9 +287,9 @@ Dicho aviso deberá incluir el archivo electrónico que contenga el acuerdo y en
 
 (DEROGADO, P.O. 10 DE ABRIL DE 2006)
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2026*
-
 ###### ARTICULO 15 Bis.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2026*
 
 Las notificaciones únicamente deberán realizarse personalmente, o por correo certificado con acuse de recibo, cuando se trate de las resoluciones siguientes:
 
@@ -341,9 +341,9 @@ IV.- Para fijar la duración de los términos, los meses se regularán por el n�
 
 #### CAPITULO III · De los Impedimentos, Excusas y Recusaciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
 
 Los Magistrados estarán impedidos para conocer en los siguientes casos:
 
@@ -371,17 +371,17 @@ V.- Si han emitido el acto impugnado o han intervenido, con cualquier carácter,
 
 VI.- Si son parte en un juicio similar, pendiente de resolución por la Sala.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Los Magistrados tienen el deber de excusarse del conocimiento de los juicios en el que se presente alguno de los impedimentos señalados en el artículo anterior, y expresar de manera concreta en qué consiste el impedimento.
 
 Cuando un Magistrado se excuse de algún asunto sin causa legítima, cualquiera de las partes podrá interponer el recurso de reclamación.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Las partes podrán recusar a los Magistrados o a los Secretarios cuando estén en alguno de los casos de impedimento y podrán hacerlo hasta el momento de empezar la audiencia final.
 
@@ -389,23 +389,23 @@ Las partes podrán recusar a los Magistrados o a los Secretarios cuando estén e
 
 El Tribunal resolverá de plano la admisión de la recusación; en contra de esta resolución no procede recurso alguno.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 En caso de que la excusa o la recusación del Magistrado sea procedente, el asunto será enviado al Pleno del H. Supremo Tribunal de Justicia del Estado para la continuación y resolución del mismo.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 Si se declara improcedente o no probada la causa de recusación, se impondrá al recusante una multa hasta por el equivalente a veinte veces el valor diario de la unidad de medida y actualización.
 
 #### CAPITULO IV · De la Improcedencia y de Sobreseimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Es improcedente el juicio ante el Tribunal, contra los actos:
 
@@ -451,9 +451,9 @@ El sobreseimiento se podrá decretar en cualquiera de los casos antes señalados
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE NOVIEMBRE DE 2010*
-
 ###### ARTICULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE NOVIEMBRE DE 2010*
 
 La demanda se podrá presentar:
 
@@ -623,9 +623,9 @@ Dentro del término de tres días, se acordará sobre la contestación de la dem
 
 #### CAPITULO VII · De las Pruebas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
 
 En los juicios que se tramiten ante la Sala, serán admisibles toda clase de pruebas, excepto la confesional mediante absolución de posiciones y la petición de informes, salvo que los informes se limiten a hechos que consten en documentos que obren en poder de las autoridades, así como las que no tengan relación inmediata con los hechos controvertidos y las contrarias a la moral y al derecho.
 
@@ -635,27 +635,27 @@ Las pruebas supervenientes podrán presentarse, siempre que no se haya dictado s
 
 En este caso, se ordenará dar vista a la contraparte, para que, en el plazo de tres días, exprese lo que a su derecho convenga, reservándose su admisión y valoración hasta la sentencia definitiva.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 Podrá ordenarse de oficio, la práctica de cualquier diligencia que tenga relación con los puntos controvertidos o para acordar la exhibición de cualquier documento, notificando oportunamente a las partes, a fin de que puedan intervenir, si así conviene a sus intereses.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Podrá convocarse a los peritos, para que comparezcan y respondan a las preguntas que el Tribunal y las partes les formulen, siempre que tengan relación directa con los puntos sobre los que verse el dictamen.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 43.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Cuando los peritos de las partes no coincidan en los resultados y conclusiones en sus dictámenes, el Tribunal designará perito tercero, de entre los que estén registrados en la Secretaría General de Acuerdos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 El perito tercero en discordia designado por el Tribunal no será recusable, pero deberá excusarse, cuando se encuentre en alguno de los casos siguientes:
 
@@ -665,9 +665,9 @@ II.- Interés directo o indirecto en el litigio; y
 
 III.- Ser acreedor, deudor, inquilino, arrendador, tener amistad estrecha o enemistad manifiesta con las partes, o tener dependencia económica con cualquiera de ellas.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 Los testigos serán citados a declarar sólo cuando la parte que ofrezca su testimonio manifieste, desde el momento de ofrecer la prueba, no poder por sí misma hacer que se presenten.
 
@@ -679,9 +679,9 @@ En la audiencia en la que se habrá de desahogar la prueba testimonial, se levan
 
 A la persona titular del Poder Ejecutivo, Diputados, Magistrados, Jueces, Generales en servicio activo y Presidentes Municipales, se les pedirá su declaración por oficio y en esa forma la rendirán. En casos urgentes podrán declarar personalmente, para lo cual el personal de la Sala se trasladará al lugar en que se encuentren.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 A fin de que las partes puedan rendir sus pruebas, las autoridades tienen la obligación de expedir, con toda la oportunidad, las copias de los documentos que les soliciten; si dichas autoridades no cumplieran con esta obligación, la parte interesada solicitará al Tribunal que requiera a las mismas. Se aplazará la audiencia, por un término que exceda de diez días, pero si no obstante dicho requerimiento no se expidiere, se hará uso de los medios de apremio que establece esta ley. Si aun así no se cumpliere se pondrá en conocimiento del Ministerio Público.
 
@@ -739,15 +739,15 @@ La acumulación se tramitará de oficio o a petición de parte y se sustanciará
 
 Para el caso en que proceda la acumulación y los juicios respectivos se estén sustanciando por la vía tradicional y por Juicio en Línea, el Tribunal requerirá a las partes del Juicio en la vía tradicional para que en el plazo de tres días manifiesten si optan por sustanciar el juicio en línea, y en caso de que no lo acepten expresamente, los procedimientos acumulados se tramitarán en la vía tradicional.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 Una vez decretada la acumulación, el juicio más reciente se acumulará al más antiguo.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 Las notificaciones que no fueren hechas conforme a lo dispuesto en esta Ley o, en su caso, de acuerdo con las disposiciones supletorias, serán nulas. El perjudicado podrá pedir que se declare la nulidad, dentro de los tres días siguientes a aquel en que conoció el hecho, ofreciendo las pruebas pertinentes, en el mismo escrito en el que se promueva la nulidad.
 
@@ -759,9 +759,9 @@ Si se admite el incidente, se dará vista a las demás partes, por el término d
 
 Si se declara la nulidad, el Tribunal ordenará reponer el procedimiento, desde la fecha de la notificación anulada.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 Cuando alguna de las pares sostenga la falsedad de un documento, incluidas las promociones y actuaciones en Juicio, promoverá incidente que se hará valer entes del cierre de la instrucción. Se correrá traslado de la promoción a las partes por el término de tres días. Con el escrito por el que se promueva el incidente o se desahogue el traslado del mismo, se ofrecerán las pruebas pertinentes y se presentarán los documentos, los cuestionarios e interrogatorios de testigos y peritos, siendo aplicables para las pruebas pericial y testimonial, las reglas relativas del principal.
 
@@ -807,17 +807,17 @@ La suspensión otorgada conforme al Artículo anterior, quedará sin efecto si e
 
 No procederá lo señalado en esta disposición, si en virtud de la naturaleza del acto impugnado, el actor pudiera sufrir perjuicios irreparables al no suspender su ejecución y si las cosas no fueran posibles de restituirse a su estado inicial.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 Cuando los actos que se impugnan hubieran sido ejecutados y afecten a los actores, impidiéndoles el ejercicio de su única actividad de subsistencia o el acceso a su domicilio particular, podrán dictarse las medidas cautelares que se estimen pertinentes para preservar dicho medio de subsistencia.
 
 #### CAPITULO X · De la Audiencia
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 La audiencia se celebrara concurran o no las partes, y su orden será el siguiente:
 
@@ -843,17 +843,17 @@ VI.- Se dará por concluida la audiencia y se citará a las partes para oír sen
 
 #### CAPITULO XI · De la Sentencia
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 59.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 La sentencia deberá ser dictada dentro de los 10 días siguientes a aquel en que se celebró la audiencia.
 
 Para dictar resolución en los casos de sobreseimiento previstos en el Artículo 26 de esta Ley, no será necesario que se celebre la audiencia en el juicio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Las sentencias que dicte el Tribunal no necesitarán formulismo alguno, pero deberán contener:
 
@@ -907,9 +907,9 @@ Las sentencias del Tribunal, no recurridas en tiempo y forma, tendrán fuerza de
 
 La cosa juzgada es la verdad legal y contra ella no es admisible recurso, ni prueba alguna, salvo los casos expresamente determinados por la ley. Hay cosa juzgada cuando la sentencia ha causado ejecutoria.
 
-*REFORMADO, P.O. 7 DE SEPTIEMBRE DE 2009*
-
 ###### ARTICULO 65.
+
+*REFORMADO, P.O. 7 DE SEPTIEMBRE DE 2009*
 
 Las sentencias causan ejecutoria y las resoluciones que pongan fin al juicio sin que resuelvan el fondo causaran estado, en los siguientes casos:
 
@@ -921,21 +921,21 @@ III. Cuando hayan sido consentidas expresamente por las partes que hubieren actu
 
 La declaración de que una sentencia ha causado ejecutoria se hará de oficio y no admite recurso alguno.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Cuando haya causado ejecutoria una sentencia favorable al actor, el Tribunal la notificará a las autoridades y organismos demandados para su cumplimiento. En el mismo oficio en que se haga la notificación, se les prevendrá para que informen sobre el cumplimiento que se dé a la sentencia correspondiente, en el término de diez días prorrogables por una vez.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 67.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 El Tribunal se cerciorará si las autoridades u organismos correspondientes han cumplido con los términos de la sentencia y en el plazo señalado para ello, y de no ser así, de oficio o a petición de parte, los requerirá para que la cumplan, previniéndolas de que, en caso de desacato, se les impondrá una multa de hasta por el equivalente a doscientas veces el valor diario de la unidad de medida y actualización.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Cuando la autoridad demandada persista en su actitud, el Tribunal deberá solicitar del titular de la dependencia estatal, municipal u organismo a quien se encuentre subordinada, que conmine al servidor público responsable para que dé cumplimiento a la resolución del Tribunal, sin perjuicio de que se apliquen los medios de apremio por una vez más a la autoridad demandada y en su caso, al superior de ésta conforme a lo previsto en el numeral anterior.
 
@@ -963,9 +963,9 @@ Estas aclaraciones podrán hacerse de oficio, dentro del día hábil siguiente a
 
 ##### SECCION SEGUNDA · De la Reclamación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2012*
 
 El recurso de reclamación procederá, en contra de las siguientes resoluciones dictadas por la Sala:
 
@@ -985,9 +985,9 @@ V.- La excusa de un Magistrado para conocer de algún asunto, si se considera qu
 
 VI.- Los acuerdos de mero trámite.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2006*
-
 ###### ARTICULO 72.
+
+*REFORMADO, P.O. 10 DE ABRIL DE 2006*
 
 La reclamación se interpondrá dentro de los tres días siguientes a aquel en que surta efectos la notificación de la resolución recurrida y se resolverá de plano.
 
@@ -997,45 +997,45 @@ La reclamación se interpondrá dentro de los tres días siguientes a aquel en q
 
 ##### SECCION TERCERA · De la Excitativa de Justicia
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2025*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2025*
 
 Las partes podrán formular excitativa de justicia ante la Presidencia del Tribunal, cuando la Sala responsable no emita la resolución definitiva dentro del plazo señalado en esta Ley.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2025*
-
 ###### ARTICULO 75.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2025*
 
 Recibida la excitativa de justicia, la persona titular de la Presidencia del Tribunal solicitará un informe al Titular de la Sala responsable que deberá rendirse en el plazo de 24 horas.
 
 La Presidencia dará cuenta al Pleno y si éste encuentra fundada la excitativa, se otorgará un plazo de cinco días para que la Sala responsable emita la resolución de que se trate.
 
+#### CAPITULO XIV · Del Juicio en Línea
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 15 DE NOVIEMBRE DE 2010*
 
-#### CAPITULO XIV · Del Juicio en Línea
+###### ARTICULO 76.
 
 *REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
-###### ARTICULO 76.
-
 El Procedimiento se promoverá, sustanciará y resolverá en línea a través del Sistema de Justicia en Línea que deberá establecer y desarrollar el Tribunal en términos de lo dispuesto por el presente Capítulo y las demás disposiciones específicas que resulten aplicables de esta Ley.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 77.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Cuando el actor ejerza su derecho a presentar demanda a través del Sistema de Justicia en Línea, las autoridades demandadas deberán comparecer y tramitar el juicio en la misma vía a través de la dirección de correo que para tal fin se encuentre registrada en la Sala.
 
 Si el actor no señala expresamente su Dirección de Correo Electrónico, se tramitará el Juicio en la vía tradicional y el acuerdo correspondiente se notificará por Boletín Procesal de la Sala.
 
+###### ARTICULO 78.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 78.
 
 Cuando el actor sea una autoridad, la demanda se presentará en todos los casos a través del Sistema de Justicia en Línea lo cual se informará al demandado al momento del emplazamiento.
 
@@ -1043,19 +1043,19 @@ A fin de emplazar al particular demandado, el Secretario de Acuerdos que corresp
 
 Si el particular rechaza tramitar el Juicio en línea éste se sujetará a la vía tradicional.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 79.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 En el Sistema de Justicia en Línea, se integrará el Expediente Electrónico, mismo que incluirá todas las promociones, pruebas, oficios, acuerdos, resoluciones interlocutorias o definitivas, así como otros anexos y demás actuaciones que deriven de la sustanciación del juicio en línea, garantizando su seguridad, inalterabilidad, autenticidad, y durabilidad, conforme a los lineamientos que expida el Tribunal.
 
 En los Juicios en Línea, las pruebas que por su naturaleza sea necesario que el Tribunal reciba declaración directa de personas, se dejará constancia en cualquier clase de Archivo Electrónico para que se integre en el Expediente Electrónico. A elección del Tribunal, las declaraciones se desahogarán por videoconferencia o bajo las reglas aplicables a un Juicio en vía tradicional.
 
+###### ARTICULO 80.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 80.
 
 La Firma Electrónica Avanzada, Clave de Acceso y Contraseña se proporcionarán, a través del Sistema de Justicia en Línea, previa obtención del registro y autorización correspondientes a través de correo electrónico.
 
@@ -1065,49 +1065,49 @@ El registro de la Firma Electrónica Avanzada, Clave de Acceso y Contraseña, im
 
 Para hacer uso del Sistema de Justicia en Línea deberán observarse los lineamientos que para tal efecto expida la Sala.
 
+###### ARTICULO 81.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 81.
 
 La Firma Electrónica Avanzada producirá los mismos efectos legales que la firma autógrafa y garantizará la integridad del documento, teniendo el mismo valor probatorio dentro de la sustanciación de este procedimiento.
 
+###### ARTICULO 82.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 82.
 
 Solamente las partes, las personas autorizadas y delegados tendrán acceso al Expediente Electrónico, exclusivamente para su consulta, una vez que tengan registrada su Clave de Acceso y Contraseña.
 
+###### ARTICULO 83.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 83.
 
 Los titulares de una Firma Electrónica Avanzada, Clave de Acceso y Contraseña serán responsables de su uso por lo que el acceso o recepción de las notificaciones, la consulta al Expediente Electrónico y el envío de información mediante la utilización de cualquiera de dichos instrumentos, les serán atribuibles y no admitirán prueba en contrario, salvo que se demuestren fallas del Sistema de Justicia en Línea.
 
+###### ARTICULO 84.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 84.
 
 Una vez recibida por vía electrónica cualquier promoción de las partes, el Sistema de Justicia en Línea emitirá el Acuse de Recibo Electrónico correspondiente en el que se señalará fecha y hora en que se recibió.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 85.
 
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
+
 Cualquier actuación en el Juicio en Línea se efectuará a través del Sistema de Justicia en Línea en términos del presente Capítulo. Dichas actuaciones serán validadas con la Firma Electrónica Avanzada o Firma Digital de los Magistrados y Secretarios de Acuerdos que den fe según corresponda.
+
+###### ARTICULO 86.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 86.
 
 Los documentos que las partes ofrezcan como prueba, deberán exhibirlos de forma legible a través del Sistema de Justicia en Línea en Archivo Electrónico especificando si fue tomado de copia simple, certificada o del documento original, en este último caso, indicar si tiene o no firma autógrafa. Los particulares deberán hacer esta manifestación bajo protesta de decir verdad, de lo contrario se presumirá, en perjuicio del promotor, que el Archivo Electrónico corresponde a una copia simple.
 
@@ -1115,15 +1115,15 @@ Los documentos que las partes ofrezcan como prueba, deberán exhibirlos de forma
 
 Las pruebas documentales que ofrezcan y exhiban las partes tendrán el mismo valor probatorio que su constancia física, siempre y cuando se observen las disposiciones de la presente Ley y de los acuerdos normativos que emita el Tribunal para asegurar la autenticidad de la información, así como de su transmisión, recepción, validación y notificación.
 
-*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 87.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Para el caso de pruebas diversas a las documentales, los instrumentos en los que se hagan constar se integrarán al Expediente Electrónico. Para tal efecto, el Secretario de Acuerdos a cuya mesa corresponda el asunto, deberá digitalizar la imagen de los originales físicos, procediendo a su cotejo y certificación, luego de lo cual podrá autorizarse su devolución, pero mientras esto no ocurra permanecerán bajo resguardo del Tribunal. Los originales físicos deberán entregarse al Tribunal la misma fecha en que se registre en el Sistema de Justicia en Línea la promoción por la que se ofrece la prueba registrándose su recepción en el Expediente Electrónico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 88.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 En los Juicios en Línea sólo será necesario exhibir copias de traslado para terceros interesados las cuales deberán entregarse al Tribunal en la misma fecha en que se registre en el Sistema de Justicia en Línea la promoción correspondiente.
 
@@ -1137,9 +1137,9 @@ El Tribunal dispondrá lo conducente para que se digitalicen los documentos que 
 
 En el escrito a través del cual el tercero interesado se apersone tendrá que indicar si acepta los mecanismos del Juicio en Línea, en cuyo caso deberá señalar su Dirección de Correo Electrónico. Si manifiesta su oposición, se imprimirá y certificará el Expediente Electrónico para que lo pueda consultar en el local del Tribunal, debiéndosele recibir las promociones que presente como si se tratara de un juicio en vía tradicional, mismas que deberán digitalizarse para agregarse al Expediente Electrónico.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 89.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 Las notificaciones que se practiquen dentro del Juicio en Línea, se efectuarán conforme a lo siguiente:
 
@@ -1159,15 +1159,15 @@ VII. A los terceros interesados que se hayan opuesto a los mecanismos del Juicio
 
 En todo caso deberá asentarse razón en el Expediente Electrónico la realización de una notificación o del aviso dado en la Dirección de Correo Electrónico señalada por alguna de las partes.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
-
 ###### ARTICULO 90.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2012*
 
 Para los efectos del Juicio en Línea son hábiles las 24 horas de los días en que se encuentren abiertas al público las oficinas de la Sala. Las promociones se considerarán, salvo prueba en contrario, presentadas el día y hora que conste en el Acuse de Recibo Electrónico que emita el Sistema de Justicia en Línea, en el lugar en donde el promotor tenga su domicilio. Tratándose de un día inhábil se tendrán por presentadas el día hábil siguiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 91.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Las autoridades cuyos actos sean susceptibles de impugnarse en términos de esta Ley, deberán registrar su Dirección de Correo Electrónico Institucional ante el Tribunal así como el domicilio oficial de las unidades administrativas a las que corresponda su representación en los juicios contencioso administrativos, para el efecto de emplazarlas electrónicamente en los juicios en los que tengan el carácter de autoridad demandada.
 
@@ -1177,11 +1177,11 @@ Las autoridades cuyos actos sean susceptibles de impugnarse en términos de esta
 
 Mientras que las autoridades no verifiquen el registro referido en párrafo anterior, se les emplazará como si se tratara de un Juicio en la vía tradicional.
 
+###### ARTICULO 92.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
-
-###### ARTICULO 92.
 
 Para la presentación y curso que se dé a demandas de amparo contra las actuaciones y resoluciones derivadas del Juicio en Línea, no será aplicable lo dispuesto en el presente Capítulo.
 
@@ -1191,9 +1191,9 @@ El Secretario de Acuerdos de la Sala, deberá imprimir el archivo del Expediente
 
 Sin perjuicio de lo anterior, en aquellos casos en que así lo soliciten los Tribunales Federales se podrá remitir la información a través de medios electrónicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 En caso que el Tribunal advierta que alguna persona modificó, alteró, destruyó o provocó la pérdida de información contenida en el Sistema de Justicia en Línea, se tomarán las medidas de protección necesarias, para evitar dicha conducta hasta que concluya el juicio, el cual se continuará tramitando a través del Juicio en la vía tradicional. Si el responsable es usuario del Sistema, se cancelará su Firma Electrónica Avanzada, Clave y Contraseña para ingresar al Sistema de Justicia en Línea y no tendrá posibilidad de volver a promover Juicios en Línea.
 
@@ -1201,9 +1201,9 @@ En caso que el Tribunal advierta que alguna persona modificó, alteró, destruy�
 
 Sin perjuicio de lo anterior, y de las responsabilidades penales respectivas, se impondrá al responsable una multa de trescientas a quinientas veces el valor diario de la unidad de medida y actualización.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 94.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
 
 Cuando por caso fortuito, fuerza mayor o por fallas técnicas se interrumpa el funcionamiento del Sistema de Justicia en Línea, haciendo imposible el cumplimiento de los plazos establecidos en la ley, las partes deberán dar aviso al Tribunal en la misma promoción sujeta a término, quien pedirá un reporte al titular de la unidad responsable de la administración del Sistema sobre la existencia de la interrupción del servicio.
 
@@ -1217,23 +1217,23 @@ El reporte que determine que existió interrupción en el Sistema deberá señal
 
 No obstante lo anterior, las partes podrán presentar sus promociones como si se tratara de un Juicio en vía tradicional, mismas que se deberán digitalizar y agregarse al Expediente Electrónico.
 
+###### ARTICULO 95.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2010*
 
-###### ARTICULO 95.
-
 En las notificaciones, el actuario deberá asentar razón del envío por correo o entrega de los oficios de notificación y de los avisos en la Dirección de Correo Electrónico, así como de las notificaciones personales y por lista. Los acuses postales de recibo y las piezas certificadas devueltas se agregarán como constancia a dichas actuaciones.
+
+#### CAPITULO XV · Del Boletín Procesal
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 15 DE NOVIEMBRE DE 2010*
 
-#### CAPITULO XV · Del Boletín Procesal
+###### ARTICULO 96.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2024*
-
-###### ARTICULO 96.
 
 El Boletín Procesal o lista, es el medio de comunicación oficial, a través del cual el Tribunal da a conocer las actuaciones o resoluciones en los juicios contenciosos administrativos que se tramitan ante el mismo.
 

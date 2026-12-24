@@ -31,9 +31,9 @@ Las iniciativas para reformar la Constitución contendrán un proyecto de decret
 
 Las iniciativas con proyecto de decreto de reforma constitucional cumplirán todos los trámites del proceso legislativo señalados en la Constitución Política del Estado y la Ley Orgánica del Poder Legislativo.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 4.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Los procedimientos especiales de reformas serán aquellos que, previa declaración del Congreso del Estado, se tramiten con el propósito de efectuar modificaciones derivadas de un mandato de la Constitución Política de los Estados Unidos Mexicanos; de disposiciones emanadas de leyes nacionales, únicas o generales expedidas por el Congreso de la Unión, o como consecuencia de declaratorias de invalidez emitidas por la Suprema Corte de Justicia de la Nación.
 
@@ -49,9 +49,9 @@ Los Ayuntamientos celebrarán sesión extraordinaria del Cabildo para acordar la
 
 Los dictámenes formulados por las comisiones del Congreso, relativos a proyectos de decreto de reforma constitucional, serán enlistados preferentemente en el orden del día de la sesión del Pleno inmediata a la fecha en que se hayan depositado en la Junta de Trabajos Legislativos, para su discusión y votación.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Si el dictamen es aprobado por las dos terceras partes de los miembros del Congreso, el Presidente ordenará turnarlo a los Ayuntamientos por conducto de la Secretaría General.
 
@@ -61,29 +61,29 @@ En caso de que el dictamen no sea aprobado, se desechará la reforma, sin que pu
 
 ##### SECCIÓN SEGUNDA · Del Dictamen con proyecto de Decreto en el Segundo Período
 
-*DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 9.
 
-Derogado
-
 *DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
+
+Derogado
 
 ###### Artículo 10.
 
-Derogado
-
 *DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
 
+Derogado
+
 ###### Artículo 11.
+
+*DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Derogado
 
 #### CAPÍTULO III · Del Procedimiento Especial
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Cuando exista un decreto de reforma a la Constitución Política de los Estados Unidos Mexicanos, en el que se ordene expresamente a las Legislaturas de los Estados adecuar sus textos constitucionales al sentido de aquél, o cuando se hiciere necesario adecuar la Constitución a disposiciones emanadas de leyes nacionales, únicas o generales expedidas por el Congreso de la Unión, o como consecuencia de declaratorias de invalidez emitidas por la Suprema Corte de Justicia de la Nación, una vez presentada la iniciativa correspondiente, la Junta de Coordinación Política, por sí o a petición del iniciante o de la Comisión Permanente de Justicia y Puntos Constitucionales, podrá proponer al Pleno, mediante un proyecto de punto de acuerdo, que declare iniciar un procedimiento especial de reformas constitucionales.
 
@@ -91,15 +91,15 @@ Cuando exista un decreto de reforma a la Constitución Política de los Estados 
 
 La declaratoria del Congreso se emitirá por acuerdo favorable de la mayoría de los diputados presentes en la sesión en la que se conozca el proyecto de punto de acuerdo.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Si el Congreso se encuentra en receso, el proyecto de punto de acuerdo de la Junta de Coordinación Política se someterá a la Diputación Permanente para que, de estimarlo procedente, ésta convoque a un periodo extraordinario para que el Congreso haga la declaratoria señalada en el artículo inmediato anterior.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 15.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Aprobado el proyecto de punto de acuerdo, el Presidente de la Mesa Directiva hará la declaratoria siguiente: “La (número ordinal) Legislatura del Congreso del Estado de Veracruz de Ignacio de la Llave declara que será especial el procedimiento para la discusión y, en su caso, aprobación del dictamen relativo a la iniciativa de decreto (denominación del proyecto), presentada por (nombre del promovente)”.
 
@@ -107,9 +107,9 @@ Aprobado el proyecto de punto de acuerdo, el Presidente de la Mesa Directiva har
 
 El dictamen con proyecto de decreto de reforma constitucional, dentro de un procedimiento especial, será discutido y votado en una sola sesión, ordinaria o extraordinaria, siempre que de forma previa se haya emitido la declaración a que se refiere el artículo anterior.
 
-*DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 17.
+
+*DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Derogado.
 
@@ -127,9 +127,9 @@ La Secretaría General del Congreso remitirá a los Ayuntamientos el proyecto de
 
 La Secretaría General tomará las providencias necesarias para que exista constancia documental de la recepción por parte de los Ayuntamientos del proyecto de decreto y su expediente.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Los Ayuntamientos tendrán treinta días naturales, contados a partir del siguiente al de la recepción del proyecto, para comunicar su acuerdo al Congreso del Estado o a la Diputación Permanente, emitido en sesión extraordinaria de Cabildo, en la que se discuta y apruebe o rechace la reforma constitucional.
 
@@ -141,9 +141,9 @@ Los Ayuntamientos, al discutir un proyecto de reforma constitucional, deberán a
 
 De transcurrir el plazo conferido sin que un Ayuntamiento comunique su acuerdo, se entenderá que aprueba la reforma constitucional.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Para que las reformas formen parte de la Constitución Política del Estado será necesaria la aprobación de la mayoría de los Ayuntamientos, con excepción de los casos previstos en el artículo 4 de esta Ley.
 
@@ -173,9 +173,9 @@ Pronunciada la declaratoria de reforma constitucional, se remitirá el Decreto c
 
 En caso de que la mayoría de los Ayuntamientos comunique que no aprueba la reforma constitucional, la Secretaría General del Congreso dará inmediatamente aviso a la Junta de Trabajos Legislativos, la que hará del conocimiento del Congreso del Estado o de la Diputación Permanente dicha circunstancia y se estará a lo dispuesto por el artículo 8 de esta Ley.
 
-*DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
-
 ###### Artículo 30.
+
+*DEROGADO, G.O. 4 DE DICIEMBRE DE 2018*
 
 Derogado.
 

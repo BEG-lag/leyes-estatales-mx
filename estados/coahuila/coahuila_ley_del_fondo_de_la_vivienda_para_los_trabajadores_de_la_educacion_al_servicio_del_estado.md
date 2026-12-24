@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Se crea un Organismo de Servicio Social con personalidad jurídica y patrimonio propio, cuya denominación será Fondo de la Vivienda para los Trabajadores de la Educación al Servicio del Estado de Coahuila de Zaragoza, con domicilio social en la Ciudad de Saltillo, Coahuila.
 
@@ -66,15 +66,15 @@ VIII.- Celebrar los actos jurídicos necesarios para el cumplimiento y observanc
 
 IX.- Comprar, vender, arrendar, subarrendar y administrar en su caso, bienes muebles e inmuebles destinados a la recreación, al deporte y la cultura de los trabajadores de la educación afiliados a la sección 38 del Sindicato Nacional de Trabajadores de la Educación.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 3º.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 La presente Ley establece las bases generales para la organización y funcionamiento del Organismo que se crea mediante la misma y reglamenta las actividades y operaciones relacionadas con el Fondo de la Vivienda para los Trabajadores de la Educación al Servicio del Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -124,9 +124,9 @@ Los derechos y obligaciones que adquieran los trabajadores de la educación en v
 
 #### CAPITULO UNICO · INTEGRACION DEL PATRIMONIO
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 8º.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El patrimonio del Organismo se integrará con los recursos provenientes de los porcentajes mensuales que para tal efecto convenga la Sección 38 del S.N.T.E. con el Estado así como por los que acuerde con las demás instituciones aportantes; con los intereses derivados de los créditos que el Organismo otorgue a razón del 9% de interés anual calculado sobre el monto total del crédito aplicado a cada año del plazo, más el 3% calculado sobre el monto total del crédito independientemente del plazo para integrar el fondo de garantía.
 
@@ -190,9 +190,9 @@ III. Lo proponga el Comité Ejecutivo de la Sección 38 del Sindicato Nacional d
 
 IV. Se lleve a cabo bajo la estricta supervisión y vigilancia de la Secretaría de Fiscalización y Rendición de Cuentas, siguiendo el procedimiento que ésta disponga, para tal efecto.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los recursos económicos que integren el patrimonio del Organismo, se depositarán bajo las mejores condiciones en las sucursales de las instituciones de crédito, establecidas en territorio nacional que oferten las mejores condiciones a la inversión cuyos rendimientos se destinarán a la aplicación de recursos que establece esta Ley.
 
@@ -202,19 +202,19 @@ Los bienes, derechos y recursos del Organismo, estarán exentos de gravámenes e
 
 ### TITULO TERCERO · DE LOS ORGANOS DE DIRECCION Y ADMINISTRACION
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE ENERO DE 2016*
-
 #### CAPITULO UNICO · CONSEJO DE ADMINISTRACION
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTICULO 14.
 
-El órgano de dirección y administración del Organismo es el Consejo de Administración.
-
 *REFORMADO, P.O. 8 DE ENERO DE 2016*
 
+El órgano de dirección y administración del Organismo es el Consejo de Administración.
+
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración se integrará por cuatro miembros electos por mayoría de votos del Comité Ejecutivo de la Sección 38 a propuesta del Secretario General, quienes ocuparán los cargos de Director, Subdirector Técnico, Subdirector de Finanzas y Vocal Ejecutivo. La vigilancia del funcionamiento de dicho Consejo estará regulada por las leyes aplicables en materia de transparencia, fiscalización y rendición de cuentas.
 
@@ -222,9 +222,9 @@ El Consejo de Administración se integrará por cuatro miembros electos por mayo
 
 Los intereses del gobierno estatal dentro del Organismo, estarán representados por dos funcionarios; uno por parte de la dependencia encargada de las finanzas estatales y otro por parte de la dependencia encargada de la fiscalización, transparencia y rendición de cuentas, o por quienes designe el ejecutivo estatal, a los que se les denominará Representantes del Gobierno del Estado.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración será auxiliado en sus funciones por una estructura de mandos intermedios en áreas definidas por el organigrama de la Institución, de los Centros Recreativos, de las Casas Club del Jubilado, y de las Casas del Maestro, de su propiedad. Las personas que ocupen estos mandos serán electos por mayoría de votos del Comité Ejecutivo de la Sección 38 a propuesta del Secretario General.
 
@@ -240,9 +240,9 @@ II.- Ser de reconocida capacidad y honorabilidad; y
 
 III.- No desempeñar puesto de confianza en la administración pública estatal o municipal.
 
-*ADICIONADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 17 A.
+
+*ADICIONADO, P.O. 8 DE ENERO DE 2016*
 
 Para ser funcionario del Fondo de la Vivienda, se requiere:
 
@@ -252,45 +252,45 @@ II.- Ser de reconocida capacidad y honorabilidad; y
 
 III.- No desempeñar puesto de confianza en la administración pública federal, estatal o municipal.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración del Organismo se renovará cada cuatro años a propuesta del Secretario General de la Sección 38 del S.N.T.E. y por mayoría de votos de los integrantes del Comité Ejecutivo.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los funcionarios del Organismo, se renovarán a propuesta del Secretario General de la Sección 38 del S.N.T.E. y por mayoría de votos de los integrantes del Comité Ejecutivo.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Cada miembro del Consejo de Administración, y de la estructura de mandos intermedios, deberá rendir su protesta, ante el órgano al que corresponde hacer la designación.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los miembros del Consejo de Administración, y de la estructura de mandos intermedios, percibirán una remuneración que será fijada en el Presupuesto Anual de Egresos, correspondiente.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Cuando por causa grave, renuncia o defunción sea necesaria la sustitución de un integrante del Consejo de Administración, el Comité Ejecutivo elegirá quien deba sustituirlo, por mayoría de votos y a propuesta del Secretario General.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración celebrará sesiones trimestrales ordinarias dentro de los primeros diez días de cada mes, y extraordinarias cuantas veces sea necesario para la buena marcha del Organismo. Para que los acuerdos del Consejo de Administración sean válidos deberán de tomarse por la mayoría de sus miembros, debiendo presidirla invariablemente, el Director, asistido del Subdirector Técnico.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Las resoluciones del Consejo de Administración, se tomarán por mayoría de votos, teniendo el Director voto de calidad para el caso de empate.
 
@@ -394,9 +394,9 @@ X.- Manejar en forma conjunta con el Subdirector de Finanzas, los egresos o ingr
 
 XI.- Las demás que determine esta Ley y reglamentos que de ella se deriven.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El Director del Consejo de Administración no podrá vender, ceder o gravar los bienes muebles e inmuebles que forman el patrimonio del Organismo, a menos que sea autorizado expresamente para ello por el Consejo de Administración y el Comité Ejecutivo de la Sección 38 del S.N.T.E.
 
@@ -482,9 +482,9 @@ VI.- Las demás que le señale esta Ley, sus Reglamentos y acuerdos de Sesiones 
 
 (DEROGADO, P.O. 8 DE ENERO DE 2016)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ENERO DE 2016*
 
 Son facultades y obligaciones de los Representantes del Gobierno del Estado ante el Consejo de Administración:
 
@@ -510,13 +510,13 @@ VI.- Participar en las sesiones ordinarias y extraordinarias del Consejo de Admi
 
 VII.- Las demás que señale esta Ley, y los Reglamentos Correspondientes que de ella se deriven.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE ENERO DE 2016*
-
 #### CAPÍTULO II · FACULTADES DEL COMITÉ EJECUTIVO DE LA SECCIÓN 38 DEL S.N.T.E.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 8 DE ENERO DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 33.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 8 DE ENERO DE 2016*
 
 Son facultades y obligaciones del Comité Ejecutivo de la Sección 38 del S.N.T.E.:
 
@@ -552,9 +552,9 @@ XII.- Las demás que les otorgue la presente Ley, y los reglamentos correspondie
 
 #### CAPITULO I · APLICACION DE LOS RECURSOS
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los recursos del Organismo se destinarán:
 
@@ -582,15 +582,15 @@ X.- La compra de cartera en favor del Servicio Médico de los Trabajadores de la
 
 XI.- Financiar los convenios con Organismos Públicos, Dependencias de Gobierno, Universidades públicas y privadas, para el otorgamiento de créditos a los trabajadores de dichas entidades, con garantía de descuento por nómina.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El fondo de créditos estará constituido por el importe que al principio del ejercicio fiscal defina el Consejo de Administración en proporción a sus ingresos proyectados más los rendimientos que generen dichos préstamos. En todo momento los ingresos generados por los préstamos otorgados serán integrados al techo presupuestal del Instituto.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los créditos que otorgue el Organismo serán:
 
@@ -602,9 +602,9 @@ III.- Créditos por desastres naturales y siniestros; y
 
 IV. Créditos para la conservación, remodelación, mejoras menores para vivienda y menaje de casa.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los créditos hipotecarios se otorgarán a los trabajadores y pensionados de acuerdo con el programa anual que autorice el Consejo de Administración con base en el presupuesto del propio fondo y su importe estará sujeto a la capacidad de pago del solicitante condicionado además por la edad civil en relación a la expectativa de vida. Los préstamos hipotecarios se aplicarán para:
 
@@ -624,47 +624,47 @@ Los deudores de crédito hipotecario no podrán arrendar, o enajenar las viviend
 
 Las condiciones y requisitos para el otorgamiento de los créditos se establecerán en el reglamento que se expida para tal fin.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los créditos Institucionales se otorgarán a los Organismos definidos en el artículo 9 de la presente Ley, con base en el presupuesto del propio fondo y con condiciones preferenciales en el interés. El otorgamiento del crédito estará sujeto a la capacidad de pago del organismo solicitante y su plazo condicionado al término ordinario de la gestión del Comité Ejecutivo en funciones. Los términos y condiciones serán negociados y establecidos en el contrato y la documentación legal que ampare la transacción.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los créditos para damnificados por desastres naturales y por afectaciones por siniestros, se otorgarán a los trabajadores y a los pensionados, con autorización especial del Consejo de Administración previa verificación del evento que dé origen a la solicitud. La tasa de interés que se aplique a estos créditos será preferencial.
 
 Los términos y condiciones de este tipo de créditos se establecerán en el reglamento que se expida para tal fin.
 
-*ADICIONADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 39 A.
+
+*ADICIONADO, P.O. 8 DE ENERO DE 2016*
 
 Los créditos para la conservación, remodelación, mejoras menores para vivienda y menaje de casa, se otorgarán a los trabajadores y pensionados de acuerdo con el programa anual que autorice el Consejo de Administración con base en el presupuesto del propio fondo y su importe estará sujeto a la capacidad de pago del solicitante condicionado además por la edad civil en relación a la expectativa de vida, en los términos que se establezcan en Reglamento correspondiente.
 
-*ADICIONADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 39 B.
+
+*ADICIONADO, P.O. 8 DE ENERO DE 2016*
 
 En los casos de los trabajadores que a la fecha de pensionarse presenten saldo insoluto en su crédito se descontarán de su pensión los subsecuentes pagos en favor del Organismo.
 
-*ADICIONADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 39 C.
+
+*ADICIONADO, P.O. 8 DE ENERO DE 2016*
 
 Los beneficios a que se refiere este Título, se proporcionarán de acuerdo con las posibilidades económicas del Organismo. Para tal caso, programará anualmente las cantidades destinadas para tal propósito, con criterio de equidad y de beneficio general para los trabajadores.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 39 D.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 En caso de separación definitiva del servicio activo o fallecimiento del trabajador, él o sus beneficiarios, tendrán derecho a que se les reintegre hasta un 50% de las aportaciones acumuladas a favor del trabajador, siempre y cuando no haya disfrutado de algunos de los beneficios que este Organismo otorga. El derecho a esta prestación prescribirá en favor del Organismo a los cinco años a partir de la fecha en que fuere exigible.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los recursos del Organismo también se aplicarán:
 
@@ -672,15 +672,15 @@ I.- A pagar, en caso de renuncia o fallecimiento del trabajador, el 50% de las a
 
 II.- Para cubrir las compensaciones y/o sobresueldos que perciban los funcionarios de la Institución.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El incremento en los beneficios a que se refiere esta Ley se realizará en función de las posibilidades económicas del Organismo, previo acuerdo que, en común, tomen el Consejo de Administración y el Comité Ejecutivo de la Sección 38.
 
-*DEROGADO, P.O. 8 DE ENERO DE 2016*
-
 #### CAPITULO II · CONDICIONES Y MODALIDADES DE LOS CREDITOS OTORGADOS POR EL ORGANISMO
+
+*DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTICULO 42.
 
@@ -718,9 +718,9 @@ El incremento en los beneficios a que se refiere esta Ley se realizará en funci
 
 #### CAPITULO UNICO · INTEGRACION Y DESTINO DE LOS FONDOS DE RESERVA
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 El Organismo podrá destinar parte de sus recursos, para construir fondos de reserva que le permitan:
 
@@ -752,13 +752,13 @@ II.- Tratándose de los casos a los que se refiere la fracción III del artícul
 
 La aplicación de los recursos destinados al fondo de reserva que se constituya para los fines señalados en la fracción II, del Artículo 50, de la presente Ley, deberá autorizarse por el Consejo de Administración y sujetarse a los lineamientos que acuerde este mismo órgano, así como a lo establecido en esta Ley y sus reglamentos.
 
-*DEROGADO, P.O. 8 DE ENERO DE 2016*
-
 ### TITULO SEPTIMO · DE LOS CREDITOS OTORGADOS POR EL ORGANISMO
 
 *DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 #### CAPITULO UNICO · CLASIFICACION DE LOS TIPOS DE CREDITO OTORGADOS POR EL ORGANISMO
+
+*DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTICULO 55.
 
@@ -780,9 +780,9 @@ La aplicación de los recursos destinados al fondo de reserva que se constituya 
 
 ### TITULO OCTAVO · DE LOS REQUISITOS DE LOS CREDITOS OTORGADOS EN FORMA INDIVIDUAL
 
-*DEROGADO, P.O. 8 DE ENERO DE 2016*
-
 #### CAPITULO I · REQUISITOS DE LOS CREDITOS PARA ADQUISICION DE TERRENOS
+
+*DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTICULO 59.
 
@@ -842,9 +842,9 @@ La aplicación de los recursos destinados al fondo de reserva que se constituya 
 
 #### CAPITULO VII · GARANTIAS EN FAVOR DEL ORGANISMO
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Para los efectos de las operaciones relacionadas con la vivienda a que se refiere esta Ley, a la aprobación del Consejo de Administración de las solicitudes de crédito correspondientes, los trabajadores de la Educación, deberán constituir de acuerdo con los ordenamientos legales aplicables, hipoteca especial, expresa y señaladamente, en primer lugar y término sobre los bienes inmuebles de su propiedad, en favor del Organismo.
 
@@ -852,19 +852,19 @@ Para los efectos de las operaciones relacionadas con la vivienda a que se refier
 
 La entrega de los montos de los créditos otorgados en favor de los trabajadores de la Educación, se efectuarán en la forma y términos, convenidos según la naturaleza de la operación celebrada, una vez que las partes contratantes formalicen debidamente ante Notario Público, el contrato de garantía hipotecaria o aval correspondiente.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 70.
 
-Los honorarios notariales, gastos de escrituración, registro y de cancelación de hipoteca, en su caso, serán por cuenta de los trabajadores de la Educación.
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
-*DEROGADO, P.O. 8 DE ENERO DE 2016*
+Los honorarios notariales, gastos de escrituración, registro y de cancelación de hipoteca, en su caso, serán por cuenta de los trabajadores de la Educación.
 
 ### TITULO NOVENO · DE LOS REQUISITOS DE LOS CREDITOS OTORGADOS POR EL ORGANISMO EN FORMA COLECTIVA
 
 *DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 #### CAPITULO I · REQUISITOS DE LOS CREDITOS PARA ADQUISICION DE INMUEBLES DESTINADOS A LA CONSTRUCCION DE FRACCIONAMIENTOS
+
+*DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTICULO 71.
 
@@ -902,9 +902,9 @@ Los honorarios notariales, gastos de escrituración, registro y de cancelación 
 
 ### TITULO DECIMO · DE LOS BENEFICIOS SOCIALES
 
-*DEROGADO, P.O. 8 DE ENERO DE 2016*
-
 #### CAPITULO UNICO · BENEFICIARIOS Y CONDICIONES PARA SU OTORGAMIENTO
+
+*DEROGADO, P.O. 8 DE ENERO DE 2016*
 
 ###### ARTICULO 77.
 
@@ -938,9 +938,9 @@ Los honorarios notariales, gastos de escrituración, registro y de cancelación 
 
 #### CAPITULO UNICO · CAUSAS DE LA RESCISION
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ENERO DE 2016*
 
 El Organismo se reserva la facultad de rescindir los contratos de hipoteca que se celebren con los trabajadores de la Educación, de las instituciones de seguridad social aportantes y de la Sección 38 del S.N.T.E. y dar por vencido anticipadamente el término de pago, en cualquiera de los siguientes casos:
 
@@ -972,9 +972,9 @@ Si la imposibilidad de pago ocurre dentro de la tercera parte del plazo convenid
 
 Los gastos y diversos peritajes que se causen con motivo de la operación, serán por cuenta de la persona que rescinda el contrato y se agregarán a los gastos generales del crédito otorgado por el Organismo.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 88.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los créditos de interés social o hipotecarios otorgados a los trabajadores de la Educación por las instituciones de Crédito, se ajustarán, tratándose de su rescisión, a las disposiciones legales que les sean aplicables. El Organismo tiene el derecho de exigir la devolución del acumulado correspondiente al 9% que por concepto del subsidio a los intereses establece la fracción IV del artículo 34, hubiera aplicado.
 
@@ -992,9 +992,9 @@ II.- Las modificaciones de los sueldos para determinar las aportaciones del Orga
 
 III.- Los demás informes que sean necesarios y se deriven del objeto del Organismo establecido en esta Ley y sus reglamentos.
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 90.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 La Secretaría de Finanzas del Gobierno del Estado, y las unidades financieras de las Instituciones aportantes, están obligadas a efectuar los descuentos derivados de las operaciones que celebre el Organismo con los trabajadores de la Educación y remitirlos en un término que no excederá de cinco días contados a partir de la fecha de su descuento, quedando en el entendido de que se pagarán intereses legales moratorios, que causen en el caso de que haya retenciones por un plazo mayor del citado.
 
@@ -1006,9 +1006,9 @@ Los descuentos correspondientes a las aportaciones de los trabajadores de la edu
 
 #### CAPITULO UNICO · SUJETOS Y PROCEDIMIENTOS PARA HACERLAS EFECTIVAS
 
-*REFORMADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 8 DE ENERO DE 2016*
 
 Los miembros del Consejo de Administración del Organismo, que no cumplan fielmente con las obligaciones señaladas en esta Ley y sus Reglamentos, serán sancionados por una Comisión bipartita integrada por dos representantes del Comité Ejecutivo de la Sección 38 del S.N.T.E. y dos representantes del Consejo de Administración, con suspensión temporal de sus funciones por un mes, o la destitución definitiva, si incurrieran en reincidencia, o causa grave a juicio de la propia Comisión, sin perjuicio de la responsabilidad penal que corresponda, y su fallo será inapelable.
 
@@ -1020,9 +1020,9 @@ Tratándose de empleados del Organismo, el Consejo de Administración aplicará 
 
 Se equiparará al fraude y será sancionado como tal, en los términos de la Legislación Penal Vigente en el Estado, el obtener las prestaciones que esta Ley otorga sin tener derecho a ellas, valiéndose para ello del engaño, simulación, substitución de personas o de cualquier otro artificio o mala fe.
 
-*ADICIONADO, P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 94 A.
+
+*ADICIONADO, P.O. 8 DE ENERO DE 2016*
 
 El Organismo, en cumplimiento a la Norma General de Control Interno, constituirá un Comité de Control Interno a través del cual, atendiendo a su circunstancias y operaciones particulares, promoverá la efectividad, eficacia y economía en las operaciones, programas, proyectos, y calidad de los servicios que brinde, verificando el cumplimiento de sus objetivos institucionales y previniendo desviaciones en la consecución de los mismos, así como mantener un adecuado manejo de los recursos públicos y promover que su aplicación se realice con criterios de austeridad, disciplina, racionalidad y transparencia para los fines a que están destinados, previniendo o corrigiendo desviaciones u omisiones que afecten su debido cumplimiento.
 

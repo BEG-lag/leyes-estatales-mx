@@ -19,11 +19,11 @@ congress_last_reform: '2026-12-03'
 
 #### CAPITULO UNICO
 
+###### ARTÍCULO 1°.
+
 *REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 *REFORMADO P.O. 03 DE DICIEMBRE DE 2025*
-
-###### ARTÍCULO 1°.
 
 La presente Ley es reglamentaria de las disposiciones contenidas en el artículo 15 de la Constitución Política del Estado de San Luis Potosí, que se refieren a la protección, preservación, conservación y restauración del ambiente y equilibrio ecológico en el territorio del Estado. Sus disposiciones son de orden público e interés social, y tienen por objeto propiciar el desarrollo sostenible en la Entidad y establecer las bases para:
 
@@ -93,9 +93,9 @@ VII. La formulación y ejecución de acciones de protección y conservación de 
 
 VIII. La planeación y ejecución de acciones que fomenten: la educación ambiental, el fortalecimiento de la cultura ambiental, el desarrollo de tecnologías limpias, así como la prevención del cambio climático.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2012*
-
 ###### ARTICULO 3º.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2012*
 
 Para los efectos de esta Ley se entiende por:
 
@@ -329,9 +329,9 @@ LXII. Vocación Natural: las condiciones que presenta un ecosistema para sostene
 
 LXIII. Vulnerabilidad: incapacidad de un sistema climático, hidrológico o humano, para enfrentar los efectos del cambio climático en los aspectos, sociales, económicos, culturales, biológicos, sanitarios y ambientales.
 
-*REFORMADO, P.O. 16 DE FEBRERO DE 2012*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 16 DE FEBRERO DE 2012*
 
 Los instrumentos de la política ambiental estatal y municipal señalados en el Título Cuarto de esta Ley, así como todo otro acto de autoridad o medida del gobierno estatal y de los ayuntamientos que, directa o indirectamente se refieran a las materias comprendidas en dicha política, deberán encuadrarse en el régimen que establezcan los reglamentos, bandos de policía y gobierno de los municipios y la normatividad ambiental, que expidan la Federación y el Gobierno de la Entidad, de conformidad con lo establecido en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y en la presente Ley.
 
@@ -371,9 +371,9 @@ IX. A la Comisión Intersecretarial Estatal para el Control de Plaguicidas, Fert
 
 #### CAPITULO UNICO
 
-*REFORMADO P.O. 22 DE MARZO DE 2019*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO P.O. 22 DE MARZO DE 2019*
 
 El Gobierno del Estado, a través de la SEGAM; y los municipios, en el ámbito de sus respectivas competencias, ejercerán las atribuciones que en materia de protección, conservación y restauración del ambiente prevé esta Ley y demás disposiciones aplicables.
 
@@ -809,9 +809,9 @@ VI. Los cambios climáticos persistentes y/o severos que modifican las condicion
 
 El ordenamiento ecológico de la Entidad y de las zonas sobre las que el Estado ejerce su soberanía y jurisdicción, se llevará a cabo a través de los planes de ordenamiento ecológico regionales y locales.
 
-*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
 
 El Plan de Ordenamiento Ecológico de la Entidad será formulado o actualizado cada tres años por la SEGAM, en los términos de la presente Ley, de los demás ordenamientos, disposiciones reglamentarias y normativas aplicables, y al efecto tendrá por objeto determinar:
 
@@ -861,9 +861,9 @@ III. Formular los lineamientos y criterios de regulación ecológica para la pro
 
 El Gobierno del Estado y los ayuntamientos observarán y aplicarán las bases contenidas en el artículo 20 Bis 5 de la LGEEPA, en lo referente a los procedimientos bajo los cuales los planes de ordenamiento ecológico de la Entidad y locales serán elaborados, aprobados, expedidos, evaluados y modificados.
 
-*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 Los programas de ordenamiento territorial y desarrollo urbano que se formulen o modifiquen en cualquiera de sus categorías, deberán ajustarse a los planes de ordenamiento ecológico, debiéndose observar lo previsto en la Ley de Planeación del Estado y demás disposiciones legales y reglamentarias aplicables.
 
@@ -881,9 +881,9 @@ Una vez recibida la opinión del Comité o transcurrido el plazo mencionado para
 
 Aprobado que fuere el ordenamiento ecológico, será publicado íntegramente o en su versión abreviada, en el Periódico Oficial de la Entidad, con el correspondiente decreto del titular del Ejecutivo del Estado. Para los efectos de contribuir al mejor conocimiento y fiel observancia de los programas de ordenamiento ecológico, las autoridades estatales y municipales podrán utilizar otros medios de divulgación, información y publicación. Los planes, programas y sus correspondientes decretos aprobatorios serán inscritos en el Registro Público de la Propiedad y del Comercio, remitiéndose al apéndice respectivo los planos y demás documentos anexos integrantes de los mismos.
 
-*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
 
 Los municipios definirán los usos del suelo específicos dentro de su circunscripción territorial, los que deberán sujetarse a los planes de ordenamiento ecológico, entendiéndose el siguiente procedimiento:
 
@@ -955,9 +955,9 @@ IX. Regulación de los usos del suelo, el aprovechamiento de los recursos natura
 
 X. Establecimiento de reservas estatales en las que existan microambientes con especies en peligro de extinción, o catalogadas como de riesgo.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2017*
-
 ###### ARTICULO 29 BIS.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2017*
 
 Las organizaciones sociales, personas morales, públicas o privadas, los pueblos indígenas y demás personas interesadas podrán destinar voluntariamente a la conservación predios de su propiedad, mismos que establecerán, administrarán y manejarán conforme a lo siguiente:
 
@@ -981,9 +981,9 @@ La SEDARH, una vez recibida la solicitud por escrito, deberá emitir su opinión
 
 Los ayuntamientos, en los términos establecidos por el artículo 46 de la LGEEPA y 8º fracción VII de esta Ley, podrán establecer zonas de preservación ecológica de los centros de población con las formalidades y requisitos que se establecen en la LGEEPA, en esta Ley y en la Ley Orgánica del Municipio Libre.
 
-*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 Previamente a la expedición de las declaratorias para el establecimiento de las áreas naturales protegidas de competencia estatal o municipal se deberán realizar los estudios que lo justifiquen, los que deberán ser puestos a disposición del público en las oficinas de la SEGAM por un término de treinta días naturales para su consulta y formulación de observaciones; contados a partir de su publicación sintetizada en el Periódico Oficial del Estado “Plan de San Luis”, así como en alguno de los diarios de mayor circulación en la Entidad; dichas observaciones una vez transcurrido dicho plazo, deberán remitirse a la SEGAM en un término máximo de quince días naturales para su evaluación.
 
@@ -1033,9 +1033,9 @@ La SEGAM promoverá la participación convergente de sus habitantes, propietario
 
 Para tal efecto, la SEGAM podrá suscribir con los interesados los convenios de concertación o acuerdos de coordinación que correspondan.
 
-*ADICIONADO P.O. 05 DE SEPTIEMBRE DE 2024*
-
 ###### ARTICULO 36 BIS.
+
+*ADICIONADO P.O. 05 DE SEPTIEMBRE DE 2024*
 
 Para el cumplimiento de los objetivos previstos en la Ley, en relación al establecimiento y manejo de las áreas naturales protegidas, se realizará una subdivisión que permita identificar y delimitar las porciones del territorio que la conforman, acorde con sus elementos biológicos, físicos y socioeconómicos, los cuales constituyen un esquema integral y dinámico, por lo que cuando se realice la delimitación territorial de las actividades en las áreas naturales protegidas, ésta se llevará a cabo a través de las siguientes zonas y sus respectivas subzonas, de acuerdo a su categoría de manejo:
 
@@ -1079,9 +1079,9 @@ V. Los lineamientos para la elaboración del plan de manejo o recuperación del 
 
 VI. Las observaciones, opiniones y propuestas derivadas de las consultas que se hubieren realizado.
 
-*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 Las declaratorias deberán publicarse en el Periódico Oficial del Estado “Plan de San Luis” y un extracto de las mismas en alguno de los diarios de mayor circulación en la Entidad; y se notificarán además a los propietarios o poseedores de los predios afectados en forma personal cuando se conocieren sus domicilios.
 
@@ -1149,9 +1149,9 @@ En el registro se consignarán los datos relacionados con el establecimiento del
 
 La SEGAM promoverá ante las autoridades responsables de cada área, la incorporación de apropiadas reglas de manejo que incluyan la conservación, administración, desarrollo y vigilancia de las áreas integrantes del sistema.
 
-*ADICIONADO, P.O. 23 DE JULIO DE 2011*
-
 ###### ARTICULO 44 BIS.
+
+*ADICIONADO, P.O. 23 DE JULIO DE 2011*
 
 Para la preservación y aprovechamiento sustentable de la flora y fauna silvestre, la SEGAM, previo a los estudios correspondientes, podrá promover ante las autoridades federales competentes:
 
@@ -1249,9 +1249,9 @@ Para lograr lo anterior, se suscribirán los convenios y acuerdos que correspond
 
 Las prerrogativas derivadas de los instrumentos económicos de mercado serán transferibles, no gravables y quedarán sujetas al interés público y al aprovechamiento sustentable de los recursos naturales.
 
-*REFORMADO P.O. 11 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO P.O. 11 DE NOVIEMBRE DE 2020*
 
 La SEGAM considerará como prioritarias, para efectos del otorgamiento de los estímulos fiscales, las disposiciones establecidas en la Ley de Hacienda del Estado, el Código Fiscal del Estado, o en la Ley de Hacienda de los Municipios, según corresponda, en relación con las actividades siguientes:
 
@@ -1297,9 +1297,9 @@ VIII. El reciclaje de materiales residuales como actividad industrial, pudiendo,
 
 #### CAPITULO V · DEL USO DEL SUELO Y DE LA LICENCIA
 
-*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 En los términos previstos por la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano los ayuntamientos podrán fijar las restricciones, tanto al uso del suelo como a las construcciones de cualquier clase que requieran el desarrollo urbano y ambiental estatal, así como las que fueren necesarias para la aplicación de los respectivos planes, de la presente Ley y demás disposiciones legales aplicables.
 
@@ -1475,9 +1475,9 @@ IV. Se observarán las disposiciones de la presente Ley, su reglamento respectiv
 
 V. Se promoverá el tratamiento de aguas residuales y su reutilización en actividades agrícolas, forestales, industriales y de servicios, así como su intercambio por aguas de primer uso, con objeto de ahorrar agua y aumentar su disponibilidad para el consumo humano y para la protección de las fuentes de abastecimiento.
 
-*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 Para los fraccionamientos y condominios que se edifiquen en los centros de población, que la SEDUVOP y los ayuntamientos determinen, con la intervención que corresponda a los propios ayuntamientos y a los organismos operadores del agua, previo los estudios de rigor y previa factibilidad técnica y económica, será obligatorio que sus promotores establezcan redes separadas de alcantarillado y de aguas pluviales, a fin de permitir el aprovechamiento de éstas últimas.
 
@@ -1645,9 +1645,9 @@ XIII. Formularán y aplicarán estrategias para la atención, prevención y adap
 
 XIV. Ejercerán las demás facultades que les confieren las disposiciones legales y reglamentos aplicables.
 
-*REFORMADO P. O, DEL EDO. 18 DE MARZO DE 2025*
-
 ###### ARTICULO 75.
+
+*REFORMADO P. O, DEL EDO. 18 DE MARZO DE 2025*
 
 Los que realicen actividades que constituyan fuentes fijas de contaminación, conforme a las Leyes en la materia y disposiciones aplicables por la Ley de Hacienda para el Estado de San Luis Potosí, quedarán afectos a las obligaciones y limitaciones básicas siguientes:
 
@@ -1775,9 +1775,9 @@ VI. La construcción y ampliación de libramientos carreteros con el fin de dism
 
 La SEGAM podrá solicitar a las empresas públicas y privadas, organismos descentralizados y particulares en general, la información necesaria para conformar un inventario de emisiones de fuentes fijas de competencia estatal, estando éstas obligadas a proporcionar dicha información, salvo en aquellos casos en que puedan afectarse derechos de propiedad industrial, confidencialidad o en los prohibidos por otras leyes.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 83.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
 
 En materia de prevención y control de la contaminación atmosférica producida por fuentes móviles, la SEGAM tendrá las siguientes atribuciones:
 
@@ -1793,9 +1793,9 @@ III. Expedir anualmente el Programa Estatal de Verificación Vehicular, y
 
 IV. Las demás que le correspondan de conformidad con este Ordenamiento y demás disposiciones aplicables.
 
-*ADICIONADO P.O. 27 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 83 BIS.
+
+*ADICIONADO P.O. 27 DE DICIEMBRE DE 2022*
 
 En materia de prevención y control de la contaminación atmosférica producida por fuentes fijas, la SEGAM deberá emitir la Norma Técnica Ecológica Estatal, en la cual establezca disposiciones y lineamientos de carácter técnicos que deben reunir los sitios destinados a la instalación y reubicación, en su caso de aquellos lugares en los que se elaboren o producen elementos de construcción de tipo como ladrillos y demás similares, con base en lo dispuesto por el párrafo segundo del artículo 4° de esta Ley.
 
@@ -1873,9 +1873,9 @@ VI. La generación, manejo y disposición final de residuos de lenta degradació
 
 VII. Que el riego agrícola que se realice con aguas tratadas cumpla con la normatividad aplicable, igual en los casos de riego de áreas verdes y centros recreativos.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2017*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2017*
 
 Será atribución de la SEGAM, con la participación que corresponda a la SEDARH, a los Servicios Coordinados de Salud Publica en el Estado y a los ayuntamientos, vigilar que se utilicen en el territorio estatal plaguicidas y fertilizantes que sean compatibles con los ecosistemas y no causen efectos dañinos en la salud humana; así como la no aplicación de los que se encuentran identificados como prohibidos por la normatividad ambiental; asímismo, vigilar la observancia y cumplimiento de las disposiciones normativas vigentes en las actividades relacionadas con dichos materiales, incluyendo la disposición final de sus residuos, empaques y envases vacíos.
 
@@ -1917,9 +1917,9 @@ Será motivo de sanción administrativa el uso indebido de claxón, consideránd
 
 En la construcción de obras o instalaciones que generen o puedan generar energía térmica o lumínica, ruido o vibraciones, así como en la operación o funcionamiento de las existentes, deberán llevarse a cabo acciones preventivas y correctivas para evitar los efectos nocivos de tales contaminantes en el ambiente, previo dictamen de las autoridades estatales y municipales correspondientes.
 
-*ADICIONADO P.O. 05 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 95 BIS.
+
+*ADICIONADO P.O. 05 DE AGOSTO DE 2021*
 
 Para efectos de esta Ley se entiende como contaminación lumínica, el resplandor luminoso en ambientes nocturnos, o brillo producido por la difusión y reflexión de la luz en los gases, aerosoles y partículas en suspensión en la atmósfera, que altera las condiciones naturales de luminosidad en horas nocturnas, y dificultan las observaciones astronómicas de los objetos celestes, debido a la luz intrusa, debiendo distinguirse el brillo natural, atribuible a la radiación de fuentes u objetos celestes, y a la luminiscencia de las capas altas de la atmósfera, gases, aerosoles y partículas en suspensión en la atmósfera.
 
@@ -1935,9 +1935,9 @@ No se permitirá en las zonas habitacionales, ni en las proximidades a los servi
 
 #### CAPITULO I · DE LAS ACTIVIDADES CONSIDERADAS COMO RIESGOSAS
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2017*
-
 ###### ARTICULO 98.
+
+*REFORMADO, P.O. 10 DE OCTUBRE DE 2017*
 
 La SEGAM, previa opinión de las dependencias que correspondan, con la participación de la Comisión Estatal de Ecología o del Subcomité Sectorial del COPLADE, establecerá y publicará en su página de internet, la clasificación y listados de las actividades riesgosas, en virtud de las características tóxicas o de flamabilidad y volúmenes de los materiales que se manejen en los establecimientos comerciales, industriales o de servicios, considerando además la ubicación del estacionamiento.
 
@@ -1951,17 +1951,17 @@ La realización de actividades riesgosas, de llevarse a cabo se harán con apego
 
 Quienes realicen actividades riesgosas deberán formular y presentar a la SEGAM un estudio de riesgo ambiental bajo la modalidad de informe preliminar; así como someter a su aprobación los programas para la prevención de accidentes en la realización de tales actividades que pudieran causar impactos ambientales adversos.
 
-*REFORMADO P.O. 31 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 100.
+
+*REFORMADO P.O. 31 DE DICIEMBRE DE 2017*
 
 La SEGAM, en coordinación con los respectivos ayuntamientos y la SEDUVOP cuando así proceda, elaborará programas de desconcentración de actividades riesgosas y altamente riesgosas, para su reubicación en las áreas señaladas en los respectivos planes de desarrollo urbano y planes de ordenamiento ecológico, o tratándose de localidades en que no hubiere plan, en los lugares técnicamente apropiados y aprobados por la SEGAM y el correspondiente municipio.
 
 Asimismo, la SEGAM impulsará y participará en la celebración de convenios de concertación con los sectores empresariales para los efectos de llevar a cabo dichos programas.
 
-*REFORMADO P.O. 31 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 101.
+
+*REFORMADO P.O. 31 DE DICIEMBRE DE 2017*
 
 Para el caso de que las empresas con actividades consideradas riesgosas o altamente riesgosas por alguna causa no participaren en los programas a que se refiere el artículo anterior o se negaren a hacerlo, la SEGAM, el ayuntamiento respectivo y la SEDUVOP cuando proceda, requerirán al propietario, poseedor o responsable de la misma, para que dentro del término de treinta días naturales contados a partir del día siguiente al que se realice la correspondiente notificación, presente ante dichas autoridades una propuesta de reubicación de su empresa, dentro de la cual deberán informar de manera detallada sobre los siguientes aspectos:
 
@@ -1991,19 +1991,19 @@ Una vez vencido el plazo señalado sin que el propietario, poseedor o responsabl
 
 DE LOS RESIDUOS SÓLIDOS URBANOS Y DE LOS RESIDUOS DE MANEJO ESPECIAL
 
+###### ARTICULO 102.
+
 *REFORMADO, P.O. 28 DE MARZO DE 2009*
 
 *REFORMADO, P.O. 11 DE MAYO DE 2010-I*
 
 *REFORMADO, P.O. 11 DE MAYO DE 2010-II*
 
-###### ARTICULO 102.
-
 Corresponderá a los ayuntamientos, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables, el otorgamiento de concesiones, autorizaciones, licencias y permisos para la prestación de los servicios públicos de limpia, recolección, transporte, tratamiento y disposición final de los residuos de su competencia; así como la construcción, operación y mantenimiento de rellenos sanitarios u otras obras para la disposición final y tratamiento de los residuos sólidos urbanos y de manejo especial.
 
-*ADICIONADO, P.O. 11 DE MAYO DE 2010-II*
-
 ###### ARTICULO 102 BIS.
+
+*ADICIONADO, P.O. 11 DE MAYO DE 2010-II*
 
 En el otorgamiento de concesiones, licencias, permisos y autorizaciones, deberán asegurarse las mejores condiciones en cuanto a solvencia, calidad, financiamiento, oportunidad y equipamiento de los sistemas, así como su menor impacto ambiental posible.
 
@@ -2011,17 +2011,17 @@ Los concesionarios deberán contar con experiencia técnica y solvencia económi
 
 Las concesiones podrán extinguirse, según sea el caso, conforme a lo previsto en la Ley Orgánica del Municipio libre, y demás disposiciones legales aplicables.
 
+###### ARTICULO 103.
+
 *REFORMADO, P.O. 28 DE MARZO DE 2009*
 
 *REFORMADO, P.O. 11 DE MAYO DE 2010-I*
 
-###### ARTICULO 103.
-
 Corresponderá a la SEGAM regular, seleccionar, determinar y autorizar los sitios que técnica y normativamente se consideren aptos para la disposición final de los residuos sólidos urbanos y de manejo especial, con apego a esta Ley, la LGEEPA y demás disposiciones normativas correspondientes.
 
-*REFORMADO P.O. 21 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO P.O. 21 DE DICIEMBRE DE 2023*
 
 La SEGAM, en coordinación con los municipios, para los efectos de este capítulo promoverán:
 
@@ -2067,37 +2067,37 @@ b) El arrojo o depósito de residuos por parte de particulares en la vía públi
 
 c) Que los establecimientos comerciales o mercantiles proporcionen a sus clientes de forma gratuita contendedores, para el acarreo o traslado de mercancía, cuya composición sea mayor al ochenta por ciento de biodegradabilidad o compostabilidad y/o, en su caso, esté elaborado con material cien por ciento reciclado post-consumo. Dichos contenedores deberán llevar impreso el número de registro otorgado por la SEGAM, así como el desglose de composición del mismo.
 
-*ADICIONADO P.O. 30 DE ENERO DE 2020*
-
 ###### ARTÍCULO 104 BIS.
+
+*ADICIONADO P.O. 30 DE ENERO DE 2020*
 
 Los productores y/o distribuidores de contenedores y popotes biodegradables, compostables o reciclados, presentarán ante la SEGAM para su registro y previa comercialización, la validación de composición, porcentaje y tiempo de degradación en los términos de lo descrito en la fracción IX del artículo 107 de esta ley; dicho estudio deberá ser emitido por alguna institución o laboratorio de carácter público con la capacidad científica y tecnológica para realizar dichos ensayos.
 
 La SEGAM podrá autorizar o negar el registro respectivo, dictaminando en un plazo no mayor a veinte días hábiles.
 
-*ADICIONADO P.O. 30 DE ENERO DE 2020*
-
 ###### ARTÍCULO 104 TER.
+
+*ADICIONADO P.O. 30 DE ENERO DE 2020*
 
 La SEGAM publicará mensualmente un padrón de productores y/o distribuidores de contenedores y popotes en los términos de lo descrito en la fracción IX del artículo 107 de este Ordenamiento, el cual deberá estar disponible en la página de internet de la SEGAM.
 
-*ADICIONADO P.O. 30 DE ENERO DE 2020*
-
 ###### ARTÍCULO 104 QUATER.
+
+*ADICIONADO P.O. 30 DE ENERO DE 2020*
 
 Los productores y/o distribuidores de contenedores y popotes biodegradables, compostables o cien por ciento reciclados, están obligados a indicar en sus empaques el número de registro otorgado por la SEGAM, así como la composición, porcentaje de biodegradabilidad y/o compostabilidad en los términos de lo descrito en la fracción IX del artículo 107 de la presente Ley.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2009*
-
 ###### ARTICULO 105.
 
+*REFORMADO, P.O. 28 DE MARZO DE 2009*
+
 La SEGAM y los respectivos ayuntamientos llevarán los inventarios de rellenos sanitarios y de los sitios de disposición de residuos de manejo especial; así como el de fuentes generadoras, cuyos datos los integrará la propia SEGAM.
+
+###### ARTICULO 106.
 
 *REFORMADO, P.O. 28 DE MARZO DE 2009*
 
 *REFORMADO, P.O. 11 DE MAYO DE 2010-I*
-
-###### ARTICULO 106.
 
 Los sitios que se pretenda utilizar para disposición de residuos sólidos urbanos y residuos de manejo especial, deberán apegarse a la normatividad ambiental correspondiente, y a las autorizaciones de impacto ambiental que para tal efecto se expidan. También deberán apegarse a los lineamientos y directrices previstos en los planes de desarrollo urbano estatales, municipales y centros de población y en los programas de ordenamiento ecológico.
 
@@ -2169,19 +2169,19 @@ XI. Arrojar la colilla de cigarro fuera de los contenedores de basura que se enc
 
 Quien incurra en los supuestos previstos en las fracciones, X y XI de este artículo, se le sancionará conforme a lo establecido en los artículos, 159 fracción I y 160 de esta Ley.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2009*
-
 ###### ARTICULO 108.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2009*
 
 Para el caso de no existir celdas técnica y normativamente apropiadas para la disposición final de los residuos de manejo especial en los rellenos sanitarios autorizados, los promoventes deberán presentar ante la SEGAM, un proyecto ejecutivo que establezca el posible sitio, diseño y construcción, además de la manifestación de impacto ambiental a que se encuentra obligado en los términos de la presente Ley, para su correspondiente evaluación. De ser favorable el resultado de la evaluación, la SEGAM notificará tal circunstancia al promovente, y se procederá con el procedimiento de evaluación y autorización en materia de impacto ambiental, en los términos previstos en este ordenamiento.
 
 De no ser favorable el resultado de la evaluación del proyecto ejecutivo, la SEGAM podrá requerir al promovente la información adicional que considere necesaria, así como en su caso la modificación o ampliación del proyecto presentado.
 
+###### ARTICULO 109.
+
 *REFORMADO, P.O. 28 DE MARZO DE 2009*
 
 *REFORMADO, P.O. 11 DE MAYO DE 2010-I*
-
-###### ARTICULO 109.
 
 Con el objeto de prevenir y controlar los efectos nocivos que pudieran ocasionar los residuos sólidos urbanos y de manejo especial, los respectivos municipios con la participación que corresponda al Gobierno del Estado, impulsarán los siguientes programas:
 
@@ -2217,9 +2217,9 @@ Los distribuidores, propietarios o responsables de la venta directa o indirecta 
 
 #### CAPITULO III · DE LOS SERVICIOS URBANOS MUNICIPALES
 
-*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO P.O. 09 DE DICIEMBRE DE 2021*
 
 Los ayuntamientos formularán las disposiciones necesarias para la conservación, restauración y protección del ambiente en los centros de población, en relación con los servicios de agua potable, alcantarillado, saneamiento, limpia, mercados, centrales de abasto, panteones, rastros, calles, parques y jardines, tránsito y transporte locales, mismas que deberán ser observadas por las dependencias municipales encargadas de prestar tales servicios, y por los particulares a quienes se haya concesionado la prestación de los mismos.
 
@@ -2279,9 +2279,9 @@ El Gobierno del Estado a través de la Secretaría de Ecología y Gestión Ambie
 
 La prevención y control de las contingencias ambientales que se generen en el territorio de la Entidad, corresponderá al Sistema Estatal de Protección Civil.
 
-*REFORMADO, P.O. 23 DE JULIO DE 2011*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2011*
 
 La SEGAM promoverá ante la SEMARNAT, la celebración de acuerdos de coordinación que permitan a las autoridades estatales y municipales asumir como corresponda:
 
@@ -2291,9 +2291,9 @@ II. La elaboración, manejo y control de programas de coordinación de acciones 
 
 III. La formulación, implementación y control de programas que propendan a la restauración de las áreas y recursos naturales afectados por dichas contingencias o emergencias ambientales.
 
-*REFORMADO P.O. 06 DE MARZO DE 2021*
-
 ###### ARTICULO 116.
+
+*REFORMADO P.O. 06 DE MARZO DE 2021*
 
 El Sistema Estatal de Protección Civil en los términos que lo establezca la legislación de la materia, promoverá la elaboración, organización y ejecución de programas que, en conjunto con los municipios y en coordinación con los sectores privado y social, prevean las contingencias ambientales, así como la adopción de las medidas adecuadas para la atención de sus consecuencias.
 
@@ -2317,17 +2317,17 @@ La ejecución de las medidas derivadas de los programas se considera de interés
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 La evaluación del impacto ambiental es el procedimiento a través del cual, la autoridad competente evalúa los efectos que sobre el ambiente y los recursos naturales, pueden generar la implementación de planes y programas de desarrollo dentro del territorio del Estado, así como de las obras o actividades a que se refiere este Capítulo, a fin de evitar o reducir al máximo los efectos negativos sobre el ambiente, prevenir futuros daños al mismo, y propiciar el aprovechamiento sustentable de los recursos naturales.
 
 El procedimiento de evaluación del impacto ambiental se inicia mediante la presentación del documento denominado manifestación de impacto ambiental ante la SEGAM, o ante el ayuntamiento correspondiente, según competa conforme a esta Ley; y concluye con la resolución que ésta última emita. La elaboración de la manifestación de impacto ambiental se sujetará a lo que establecen la presente Ley y su reglamento
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Las personas físicas o morales interesadas en la realización de obras o actividades, que impliquen o puedan implicar afectación del medio ambiente o generación de riesgos, requieren autorización de impacto ambiental, previo a la realización de las mismas.
 
@@ -2371,9 +2371,9 @@ El reglamento de la presente Ley y, en su caso, los acuerdos administrativos cor
 
 Cuando las obras y actividades señaladas en el presente artículo, impliquen el cambio de uso de suelo de terrenos forestales, el interesado deberá obtener previamente de la SEMARNAT, la autorización de cambio de uso de suelo respectiva, de conformidad a lo previsto en la Ley General de Desarrollo Forestal Sustentable.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 119.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 La autoridad municipal expedirá las autorizaciones de impacto ambiental en los siguientes casos:
 
@@ -2397,9 +2397,9 @@ IX. Obras o actividades que estando reservadas a la Federación o al Estado, se 
 
 En estos casos, la evaluación de impacto ambiental se podrá efectuar dentro de los procedimientos de autorización de uso de suelo, construcciones, fraccionamientos, u otros que establezcan los reglamentos municipales y disposiciones que de ellos se deriven. Dichos ordenamientos proveerán lo necesario a fin de hacer compatible la política ambiental con la de desarrollo urbano, y de evitar la duplicidad innecesaria de procedimientos administrativos en la materia. El reglamento municipal respectivo que para tal efecto se emita, determinará los procedimientos para llevar a cabo la evaluación del impacto ambiental de las obras y actividades señaladas en el presente artículo. Los ayuntamientos se abstendrán de expedir las autorizaciones de impacto ambiental, en los casos en que la obra o actividad se desarrolle en territorio de dos o más municipios, o cuando las obras rebasen más del treinta por ciento del tamaño del núcleo de población en que pretendan desarrollarse. En este caso, la autorización deberá solicitarse ante la SEGAM
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 120.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Quedan exentas de autorización de impacto ambiental:
 
@@ -2409,9 +2409,9 @@ II. Las obras o actividades que por su magnitud, ubicación, condiciones de su e
 
 III. Las obras y actividades expresamente previstas en un plan parcial de desarrollo urbano, o programa de ordenamiento ecológico, evaluado por la Secretaría en los términos de este Apartado.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Para obtener autorización en materia de impacto ambiental, los interesados, previo al inicio de cualquier obra o actividad, deberán presentar ante la Secretaría o el ayuntamiento correspondiente, según competa, una manifestación de impacto ambiental; la cual deberá contener, por lo menos:
 
@@ -2433,15 +2433,15 @@ Si después de la presentación de una manifestación de impacto ambiental se re
 
 El contenido del informe preventivo, así como las características, las modalidades de las manifestaciones de impacto ambiental y los casos para los que aplicarán, serán los establecidos en el reglamento de la presente Ley, los reglamentos municipales, o en los instructivos que al efecto se expidan mediante acuerdo administrativo; o en caso de no existir los anteriores, en lo previsto en el Reglamento de la LGEEPA en materia de evaluación del impacto ambiental.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 122.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 En las áreas naturales protegidas se requerirá de una manifestación de impacto ambiental en su modalidad regional, para toda actividad, obra y operación pública o privada que se pretenda desarrollar, excepto aquellas que se encuentren expresamente previstas en el respectivo decreto o programa de manejo.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 123.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 En la realización de obras y actividades a que se refieren los artículos 118 y 119 de esta Ley, requerirán la presentación de un informe preventivo, y no una manifestación de impacto ambiental, cuando:
 
@@ -2455,11 +2455,11 @@ III. Se trate de instalaciones que pretendan ubicarse en fraccionamientos indust
 
 En los casos anteriores, la autoridad competente, una vez recibido el informe preventivo, podrá requerir en un plazo de diez días, aclaraciones, rectificaciones o ampliaciones al contenido del informe, suspendiéndose el término que restare para concluir el procedimiento.
 
+###### ARTICULO 123 BIS.
+
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 *REFORMADO P.O. 03 DE MAYO DE 2018*
-
-###### ARTICULO 123 BIS.
 
 Analizado el informe preventivo y, en su caso, complementada la información requerida, la autoridad competente determinará en un plazo no mayor de treinta días hábiles contados a partir de la recepción del informe:
 
@@ -2473,9 +2473,9 @@ Tratándose de informes preventivos en los que los impactos de las obras o activ
 
 En aquellos casos que por negligencia, dolo o mala fe se ingrese el informe preventivo, pretendiendo se aplique la afirmativa ficta, se entenderá que el ingreso del procedimiento para la autorización del informe preventivo es inexistente, independientemente de las sanciones previstas en esta Ley.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 124.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 El informe preventivo deberá contener:
 
@@ -2509,9 +2509,9 @@ e) Los planos de localización del área en la que se pretende realizar el proye
 
 f) En su caso, las condiciones adicionales que se propongan en los términos del artículo siguiente.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 125.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Una vez que la Secretaría reciba una manifestación de impacto ambiental, integrará, dentro de los cinco días hábiles siguientes, el expediente respectivo, que pondrá a disposición del público, con el fin de que pueda ser consultado por cualquier persona. Para tal efecto, la Secretaría deberá publicar en medios electrónicos, el listado de las manifestaciones de impacto ambiental recibidas para su evaluación y dictamen respectivo.
 
@@ -2519,9 +2519,9 @@ Los promoventes de la obra o actividad podrán requerir que se mantenga en reser
 
 La Secretaría una vez presentada una manifestación de impacto ambiental, notificará de ello al municipio correspondiente donde se pretenda llevar a cabo la obra o actividad, en un término de cinco días hábiles contados a partir de integrado el expediente, a fin de que manifieste lo que a su interés convenga, situación que deberá llevar a cabo en un plazo de cinco días hábiles contados a partir de la notificación correspondiente; una vez transcurrido dicho plazo sin que el municipio hubiese manifestado algo al respecto, se entenderá que no existe objeción o comentarios al proyecto presentado.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 126.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 La Secretaría, a solicitud de cualquier persona de la comunidad de que se trate, podrá llevar a cabo una consulta pública, conforme a las siguientes bases:
 
@@ -2535,17 +2535,17 @@ IV. Cualquier interesado, dentro del plazo de diez días contados a partir de qu
 
 V. La Secretaría agregará las observaciones realizadas por los interesados al expediente respectivo y, consignará, en la resolución que emita, el proceso de consulta pública realizado, y los resultados de las observaciones y propuestas que por escrito se hayan formulado.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127.
 
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2006*
+
 Al realizar la evaluación del impacto ambiental, la autoridad competente se sujetará, entre otros aspectos, a lo que establezcan los programas de ordenamiento ecológico del territorio, a los programas de desarrollo urbano, a las declaratorias de áreas naturales protegidas, sus programas de manejo, a las normas aplicables y las demás disposiciones jurídicas que resulten aplicables.
+
+###### ARTICULO 127 BIS.
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 *REFORMADO P.O. 03 DE MAYO DE 2018*
-
-###### ARTICULO 127 BIS.
 
 Una vez presentada la manifestación de impacto ambiental, la Secretaría iniciará el procedimiento de evaluación, para lo cual revisará que la solicitud se ajuste a las formalidades previstas en esta Ley, su reglamento y las normas oficiales mexicanas aplicables, e integrará el expediente respectivo en un plazo no mayor de diez días hábiles.
 
@@ -2573,15 +2573,15 @@ La Secretaría podrá exigir el otorgamiento de seguros o garantías respecto de
 
 La resolución de la Secretaría, en caso de ser positiva, sólo se referirá a los aspectos ambientales de las obras y actividades de que se trate.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127 TER.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 La Secretaría deberá emitir la resolución correspondiente en un plazo de sesenta días hábiles, a partir de que se integre la información necesaria y concluyan los procedimientos previos de opinión y consulta.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127 QUATER.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 La Secretaría podrá solicitar aclaraciones, rectificaciones o ampliaciones al contenido de la manifestación de impacto ambiental que le sea presentada, suspendiéndose el término que restare para concluir el procedimiento. En ningún caso, la suspensión podrá exceder el plazo de treinta días hábiles, contados a partir de que ésta sea declarada por la Secretaría, siempre y cuando le sea entregada la información requerida.
 
@@ -2591,29 +2591,29 @@ En caso de que la información complementaria solicitada no se haya proporcionad
 
 Excepcionalmente, cuando por la complejidad y las dimensiones de una obra o actividad la autoridad requiera de un plazo mayor para su evaluación, éste se podrá ampliar hasta por treinta días hábiles adicionales, siempre que se justifique conforme a lo dispuesto en el reglamento de la presente Ley, circunstancia que deberá notificarse al solicitante.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127 QUINQUIES.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Los responsables de la realización de los planes y programas, obras o actividades reguladas en este Capítulo, deberán sujetarse a las condiciones y limitaciones que señale la autorización respectiva; su incumplimiento será motivo para que la Secretaría, previo el procedimiento de verificación respectivo, determine la suspensión de la misma y por ende, la suspensión de las actividades.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127 SEXIES.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Las personas que presten servicios de evaluación del impacto ambiental, serán responsables solidarios ante la autoridad competente, de los informes preventivos, manifestaciones de impacto ambiental y estudios de riesgo que elaboren. Los prestadores de servicios declararán bajo protesta de decir verdad, que en dichos documentos se incorporan técnicas y metodologías certificadas, así como la información y medidas de prevención y mitigación más efectivas. En caso de incumplimiento o exista falsedad en la información proporcionada, será acreedor a las sanciones correspondientes y la cancelación del trámite de evaluación.
 
 Asimismo, los informes preventivos, las manifestaciones de impacto ambiental y los estudios de riesgo, podrán ser presentados por los interesados, instituciones de investigación, colegios o asociaciones profesionales; en este caso, la responsabilidad respecto del contenido del documento corresponderá a quienes lo suscriban.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127 SEPTIES.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Las obras o actividades a que se refieren los artículos 118 y 119 de esta Ley, que por su ubicación, dimensiones, características o alcances no produzcan impactos ambientales significativos, o no causen desequilibrios ecológicos, ni rebasen los límites y condiciones establecidos en las disposiciones jurídicas referidas a la preservación del equilibrio ecológico y la protección al ambiente, no estarán sujetas a la evaluación de impacto ambiental en los términos que para tal efecto determine el reglamento en la materia.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 127 OCTIES.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2006*
 
 Los interesados en llevar las obras o actividades que requieran sujetarse al procedimiento de evaluación de impacto ambiental, podrán, previo a la elaboración de los estudios correspondientes, o presentación de los mismos ante la Secretaría, llevar a cabo actividades de información y difusión en las comunidades que pudieran considerarse afectadas respecto de las mismas, para efectos de valorar su aceptación social.
 
@@ -2641,9 +2641,9 @@ V. Impulsar el fortalecimiento de la conciencia ambiental, a través de la reali
 
 VI. Concertar acciones e inversiones con los sectores social y privado, con instituciones académicas, grupos y organizaciones sociales, pueblos indígenas y demás personas físicas y morales interesadas, para la conservación y restauración del ambiente en la Entidad.
 
-*REFORMADA SU DENOMINACION, P.O. 28 DE JUNIO DE 2014*
-
 #### CAPITULO II · DE LA COMISION ESTATAL DE ECOLOGIA;
+
+*REFORMADA SU DENOMINACION, P.O. 28 DE JUNIO DE 2014*
 
 DE LA SUBCOMISION DE PROYECTOS ESTRATEGICOS;
 
@@ -2687,6 +2687,8 @@ La conformación de la Subcomisión de Evaluación de Proyectos Estratégicos, a
 
 Las autoridades ambientales a quienes corresponda por razón de competencia iniciar y dar seguimiento al procedimiento administrativo de evaluación y en su caso, autorización de impacto ambiental respecto de dichos proyectos, fijarán oportunamente los mecanismos que permitan compaginar las acciones de esta Subcomisión con los términos y plazos previstos en las leyes de la materia.
 
+###### ARTÍCULO 132.
+
 *REFORMADO, P.O. 28 DE MARZO DE 2009*
 
 *REFORMADO, P.O. 11 DE MAYO DE 2010-I*
@@ -2696,8 +2698,6 @@ Las autoridades ambientales a quienes corresponda por razón de competencia inic
 *REFORMADO P.O. 12 DE ABRIL DE 2019*
 
 *REFORMADO P.O. 03 DICIEMBRE 2025*
-
-###### ARTÍCULO 132.
 
 El ayuntamiento, a más tardar en el primer semestre del inicio de su gestión, integrará un Consejo Consultivo Municipal de Medio Ambiente y Desarrollo Sustentable, como órgano de consulta, asesoría, promoción y proposición de acciones, dirigidas al cuidado y protección del medio ambiente, y a la procuración del desarrollo sostenible, en términos de esta Ley y demás disposiciones aplicables.
 
@@ -2727,9 +2727,9 @@ El Consejo Consultivo sesionara de manera ordinaria por lo menos cada tres meses
 
 El Reglamento del Consejo Consultivo será emitido por cada ayuntamiento.
 
-*ADICIONADO, P.O. 28 DE JUNIO DE 2014*
-
 ###### ARTICULO 132 BIS.
+
+*ADICIONADO, P.O. 28 DE JUNIO DE 2014*
 
 Los Consejos Consultivos Municipales de Medio Ambiente y Desarrollo Sustentable tendrán las siguientes atribuciones;
 
@@ -2775,9 +2775,9 @@ En dicho sistema la SEGAM deberá integrar y procesar entre otros aspectos, info
 
 La SEGAM reunirá y promoverá informes y documentos relevantes que resulten de las actividades científicas, trabajos técnicos o de cualquier otra índole en materia ambiental, realizados, publicados o accesibles en el Estado o fuera de éste por personas físicas o morales, nacionales o extranjeras.
 
-*ADICIONADO, P.O. 16 DE FEBRERO DE 2012*
-
 ###### ARTICULO 134 BIS.
+
+*ADICIONADO, P.O. 16 DE FEBRERO DE 2012*
 
 La SEGAM difundirá, a través de los medios de comunicación electrónicos y de impresión masiva, la ubicación de estaciones de transferencia de desechos electrónicos como equipo de cómputo, televisiones, hornos de microondas, videograbadoras, estéreos, fotocopiadoras, equipos de fax, teléfonos fijos y celulares, aparatos de audio y video, discos duros, chips, memorias, y otros de esta índole.
 
@@ -2785,9 +2785,9 @@ La SEGAM difundirá, a través de los medios de comunicación electrónicos y de
 
 La SEGAM deberá elaborar y publicar bianualmente un informe detallado de la situación general y perspectivas existentes en la Entidad en materia ambiental.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2017*
-
 ###### ARTICULO 136.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2017*
 
 La SEGAM editara una gaceta que alojará en su página de internet, en la que publicarán las disposiciones jurídicas, normas ambientales estatales y federales, decretos, reglamentos, acuerdos y demás actos administrativos; así como información de interés general en materia ambiental, que se publiquen por el gobierno federal, por el propio Estado y demás entidades federativas, así como por los municipios y organizaciones nacionales e internacionales de interés para el Estado, independientemente de su publicación en el Periódico Oficial Estatal o en otros órganos de difusión. Igualmente, en dicha gaceta estatal se publicará información oficial relacionada con las áreas naturales protegidas de competencia estatal o municipal, así como la conservación y el aprovechamiento sustentable del ambiente
 
@@ -2825,27 +2825,27 @@ Los que se consideren afectados por actos de las autoridades estatales, municipa
 
 Quien reciba información ambiental de las autoridades competentes en los términos del presente Capítulo, será responsable de su adecuada utilización y deberá responder por los daños y perjuicios que se ocasionen por su indebido manejo.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE JUNIO DE 2012*
-
 #### CAPITULO IV · DE LOS FOROS ECOLOGICOS, Y DEL PREMIO ESTATAL DE ECOLOGIA,
+
+*REFORMADA SU DENOMINACION, P.O. 19 DE JUNIO DE 2012*
 
 ###### ARTICULO 141.
 
 La SEGAM y los ayuntamientos auspiciarán la realización periódica de consultas públicas organizadas con los diferentes sectores sociales, a fin de conocer sus opiniones sobre los problemas prioritarios de protección ambiental de la Entidad, así como respecto de los resultados y eficacia de las acciones adoptadas y de las medidas de control implantadas.
 
-*REFORMADO P.O. 22 DE MARZO DE 2018*
-
 ###### ARTICULO 142.
+
+*REFORMADO P.O. 22 DE MARZO DE 2018*
 
 El titular del Ejecutivo del Estado, por conducto de la SEGAM y, en coordinación con la Comisión de Ecología y Medio Ambiente del Congreso del Estado, instituirán el Premio Estatal de Ecología en las áreas de: desarrollo e investigación científica y tecnológica; protección del ambiente; cultura ambiental y proyectos especiales; el cual se otorgará anualmente en los términos que el respectivo acuerdo gubernamental establezca.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 19 DE JUNIO DE 2012*
-
 #### CAPITULO V · DE LA CULTURA, EDUCACION E INVESTIGACION AMBIENTALES
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2012*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 19 DE JUNIO DE 2012*
 
 ###### ARTICULO 142 BIS.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2012*
 
 La Secretaría de Ecología y Gestión Ambiental promoverá:
 
@@ -2857,9 +2857,9 @@ III. La ejecución de investigaciones científicas y sociales, además de progra
 
 IV. Actividades que modifiquen los hábitos de consumo orientados hacia la responsabilidad socio- ambiental.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2012*
-
 ###### ARTICULO 142 TER.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2012*
 
 La Secretaría y los ayuntamientos fomentarán la investigación científica y promoverán programas para la innovación y el desarrollo de tecnologías limpias, que permitan prevenir, controlar y abatir la contaminación, propiciar el aprovechamiento de los recursos y la protección del patrimonio natural.
 
@@ -2879,11 +2879,11 @@ El Gobierno del Estado, a través de las dependencias competentes, propondrá y 
 
 Asimismo, promoverá la difusión de programas de cultura y educación ambiental, así como el desarrollo de proyectos de educación ambiental en español, y en las principales lenguas indígenas de la Entidad.
 
+###### ARTICULO 143. BIS.
+
 *ADICIONADO P.O. 10 DE MARZO DE 2018*
 
 *REFORMADO P.O. 03 DICIEMBRE 2025*
-
-###### ARTICULO 143. BIS.
 
 El Gobierno del Estado, a través de la SEGAM, y la SEGE, elaborará, instaurará y difundirá el Programa Estatal de Educación Ambiental para el Desarrollo Sustentable;
 
@@ -2937,9 +2937,9 @@ Para tal efecto, la SEGAM podrá promover el establecimiento de normas ambiental
 
 III. Las demás acciones que induzcan a las empresas a alcanzar los objetivos de la política ambiental superiores a las previstas en la normatividad ambiental establecida.
 
-*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 146.
+
+*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
 
 Los responsables del funcionamiento de una empresa deberán realizar de manera obligatoria, durante el primer semestre de cada año y en forma concertada con la SEGAM, a través de la Auditoría Ambiental, el examen metodológico de sus operaciones, respecto de la contaminación y el riesgo que generan, al grado de cumplimiento de la normatividad ambiental y de los parámetros internacionales, así como de buenas prácticas de operación e ingeniería aplicables, con el objeto de definir las medidas preventivas y correctivas necesarias para proteger el ambiente en la Entidad.
 
@@ -3047,9 +3047,9 @@ Cuando efectuada la inspección a una obra o actividad contaminante, en cuyo cas
 
 #### CAPITULO II · DE LAS MEDIDAS DE SEGURIDAD
 
-*REFORMADO, P.O. 11 DE MAYO DE 2010-II*
-
 ###### ARTICULO 156.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2010-II*
 
 Cuando exista riesgo inminente de deterioro ambiental, o presumibles casos de contaminación en el territorio estatal o en los municipios, en obras o actividades de competencia local, con repercusiones para los ecosistemas, sus componentes o la salud pública, o se realicen obras o actividades sin contar con la autorización de impacto ambiental o de riesgo, debiendo sujetarse a la obtención previa de ésta; la autoridad correspondiente podrá ordenar como medidas de seguridad:
 
@@ -3117,9 +3117,9 @@ b). Cuando habiéndose decretado como medida de seguridad una suspensión tempor
 
 La autoridad ordenadora podrá conmutar el arresto impuesto por multa, siempre y cuando se garantice a juicio de la dependencia respectiva el cumplimiento de las medidas correctivas que se hubiesen decretado.
 
-*ADICIONADO P.O. 30 DE ENERO DE 2020*
-
 ###### ARTÍCULO 159 BIS.
+
+*ADICIONADO P.O. 30 DE ENERO DE 2020*
 
 En relación a las disposiciones en materia de contenedores y popotes, los ayuntamientos serán los responsables de realizar los actos de inspección y vigilancia, para verificar el cumplimiento de las disposiciones contenidas en la presente Ley, e impondrán al infractor, la o las sanciones en el siguiente orden progresivo:
 
@@ -3189,9 +3189,9 @@ La autoridad correspondiente podrá otorgar al infractor la opción en pagar la 
 
 Los ayuntamientos podrán solicitar a la Secretaría de Finanzas de Gobierno del Estado, de manera análoga en los términos del artículo 35 del Código Fiscal del Estado y sus reglamentos, la devolución de la multa aplicada por cualquier infracción contenida en las diversas disposiciones normativas ambientales, siempre y cuando se acredite ante la Secretaría de Ecología y Gestión Ambiental, haber realizado una inversión por la misma cantidad o mayor a esta, para la ejecución de acciones, proyectos e inversiones en infraestructura, que permitan a la vez solventar la sanción impuesta, así como el mejoramiento, protección, conservación o restauración del medio ambiente; la resolución que apruebe el reintegro debe tener la condición de que el recurso devuelto se utilice en acciones y/o proyectos de la misma naturaleza.
 
-*ADICIONADO P.O. 03 DE MAYO DE 2018*
-
 ###### ARTICULO 160 BIS.
+
+*ADICIONADO P.O. 03 DE MAYO DE 2018*
 
 Cuando el infractor al que se le ha aplicado una multa en materia ambiental, se decida para su pago por la opción de la inversión equivalente a que se refiere el párrafo cuarto del artículo 160 de esta Ley, deberá solicitarlo por escrito donde debe expresar lo siguiente:
 
@@ -3213,9 +3213,9 @@ Cuando proceda como sanción la clausura temporal o definitiva, total o parcial,
 
 En estos casos se seguirán para su cumplimiento, los lineamientos generales establecidos en esta Ley para las inspecciones.
 
-*ADICIONADO, P.O. 11 DE MAYO DE 2010-II*
-
 ###### ARTICULO 161 BIS.
+
+*ADICIONADO, P.O. 11 DE MAYO DE 2010-II*
 
 En caso de que se expidan licencias, permisos, autorizaciones o concesiones contraviniendo esta Ley y/o las disposiciones legales aplicables al caso, serán nulas y no producirán efecto legal alguno; y los servidores públicos responsables serán sancionados conforme a lo dispuesto en la legislación de la materia.
 
@@ -3329,9 +3329,9 @@ El término para demandar la responsabilidad ambiental será el previsto en las 
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 31 DE JULIO DE 2012*
-
 ###### ARTICULO 174.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2012*
 
 Las conductas constitutivas de delitos en materia ambiental, se sancionaran de conformidad con lo que establece el Código Penal del Estado.
 
@@ -3339,33 +3339,33 @@ Las conductas constitutivas de delitos en materia ambiental, se sancionaran de c
 
 Se impondrá de uno a cuatro años de prisión, y sanción pecuniaria de cien a cuatrocientos días del valor de la Unidad de Medida y Actualización, a quien se ostente, sin serlo, como representante de cualquier autoridad, con el objeto de verificar cualquier dato relacionado a lo dispuesto en el artículo 104 fracción V inciso c), de esta Ley.
 
+###### ARTÍCULO 175.
+
 *REFORMADO, P.O. 31 DE JULIO DE 2012*
 
 *REFORMADO P.O. 15 DE JULIO DE 2022*
-
-###### ARTÍCULO 175.
 
 La SEGAM o cualquier autoridad deberán presentar denuncia o querella, y en el caso de las personas lo podrán hacer, según proceda, respecto de los delitos de materia ambiental de los que se tenga conocimiento.
 
 Tratándose de delitos ambientales, como autoridad en la materia, la SEGAM deberá coadyuvar con el Ministerio Público del fuero común.
 
-*ADICIONADO P.O. 15 DE JULIO DE 2022*
-
 ###### ARTÍCULO 175 BIS.
+
+*ADICIONADO P.O. 15 DE JULIO DE 2022*
 
 La SEGAM proporcionará en la materia de su competencia, los dictámenes técnicos que le soliciten la Fiscalía General del Estado o las autoridades judiciales, con motivo de las denuncias o querellas presentadas por la comisión de delitos en contra del medio ambiente.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2012*
-
 ###### ARTICULO 176.
 
+*REFORMADO, P.O. 31 DE JULIO DE 2012*
+
 En los términos del Código Penal, el Estado tiene derecho a la reparación del daño, a través del área estatal encargada de la ecología y gestión ambiental, en los casos de delitos contra el medio ambiente.
+
+###### ARTICULO 177.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2012*
 
 *REFORMADO, P.O. 04 DE NOVIEMBRE DE 2017*
-
-###### ARTICULO 177.
 
 Los responsables de ocasionar un daño ambiental o ecológico deberán presentar ante la Secretaría un estudio de daño ambiental, señalando los hábitats, ecosistemas, elementos y recursos naturales afectados; además deberá incluir las acciones de restauración y compensación que obligadamente deberá realizar.
 
@@ -3375,37 +3375,37 @@ Por su parte la SEGAM, con base en la evaluación del estudio del daño, expedir
 
 Los lineamientos y requisitos para la expedición del dictamen al que se refiere el párrafo anterior, se establecerán en el Reglamento.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2012*
-
 ###### ARTICULO 178.
 
+*REFORMADO, P.O. 31 DE JULIO DE 2012*
+
 La SEGAM llevará un control y registro con la información que le proporcionará el Ministerio Público y, en su caso, las demás instituciones de seguridad pública locales, relacionada con las detenciones, consignaciones, procesos y sentencias relacionadas con este precepto, según corresponda, en donde se establezcan los datos generales del imputado, datos del vehículo de motor, forma de comisión del delito, y el cubicaje del recurso forestal objeto del delito, debiendo establecer mecanismos de coordinación con las autoridades federales, estatales y municipales correspondientes.
+
+###### ARTICULO 179.
 
 *REFORMADO, P.O. 16 DE FEBRERO DE 2012*
 
 *REFORMADO, P.O. 31 DE JULIO DE 2012*
 
-###### ARTICULO 179.
-
 Los ayuntamientos regularán las sanciones administrativas por violaciones a los bandos y reglamentos de Policía y Gobierno que expidan en la materia.
-
-*ADICIONADO CON LOS CAPITULOS, Y ARTICULOS QUE LO INTEGRAN, P.O. 31 DE JULIO DE 2012*
 
 ### TITULO DECIMO QUINTO · DEL FONDO AMBIENTAL PÚBLICO
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 31 DE JULIO DE 2012*
+*ADICIONADO CON LOS CAPITULOS, Y ARTICULOS QUE LO INTEGRAN, P.O. 31 DE JULIO DE 2012*
 
 #### CAPITULO UNICO
 
-*ADICIONADO, P.O. 31 DE JULIO DE 2012*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 31 DE JULIO DE 2012*
 
 ###### ARTICULO 180.
 
-La SEGAM contará con el Fondo Ambiental Público, que tiene por objeto subsidiar todos aquellos gastos no incluídos en el presupuesto anual de egresos.
-
 *ADICIONADO, P.O. 31 DE JULIO DE 2012*
 
+La SEGAM contará con el Fondo Ambiental Público, que tiene por objeto subsidiar todos aquellos gastos no incluídos en el presupuesto anual de egresos.
+
 ###### ARTICULO 181.
+
+*ADICIONADO, P.O. 31 DE JULIO DE 2012*
 
 El Fondo Ambiental Público se integrará con los recursos obtenidos por:
 
@@ -3445,9 +3445,9 @@ IV. Un Secretario Técnico, que será el titular de la dirección de administrac
 
 V. Un Comisario, que será el titular de la contraloría interna de la SEGAM.
 
-*ADICIONADO, P.O. 31 DE JULIO DE 2012*
-
 ###### ARTICULO 183.
+
+*ADICIONADO, P.O. 31 DE JULIO DE 2012*
 
 Los recursos del Fondo Ambiental Público serán destinados a:
 
@@ -3461,15 +3461,15 @@ IV. Desarrollar e implementar proyectos de mitigación de emisiones y mejoramien
 
 V. Los demás que determine el Consejo Técnico.
 
-*ADICIONADO, P.O. 31 DE JULIO DE 2012*
-
 ###### ARTICULO 184.
+
+*ADICIONADO, P.O. 31 DE JULIO DE 2012*
 
 El Fondo Ambiental Público se sujetará a los mecanismos de control, auditoría, transparencia, evaluación y rendición de cuentas que establecen las diversas legislaciones del Estado.
 
-*ADICIONADO, P.O. 31 DE JULIO DE 2012*
-
 ###### ARTICULO 185.
+
+*ADICIONADO, P.O. 31 DE JULIO DE 2012*
 
 Las políticas, bases, y lineamientos de operación del Fondo Ambiental Público, se establecerán en su Reglamento.
 

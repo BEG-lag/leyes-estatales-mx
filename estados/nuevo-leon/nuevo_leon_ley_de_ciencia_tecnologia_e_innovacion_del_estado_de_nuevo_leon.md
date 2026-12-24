@@ -85,9 +85,9 @@ XXIV. Promover el acceso a la regulación y otorgamiento de patentes de invenci�
 
 XXV. Fomentar el uso ético de la ciencia, la tecnología, la inteligencia artificial, la robótica y las innovaciones en general.
 
-*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 2 bis.
+
+*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 Los sectores público, científico, académico, tecnológico, social y productivo participarán en la integración y realización de políticas públicas en materia de ciencia, desarrollo tecnológico y la innovación conforme a los siguientes principios:
 
@@ -203,9 +203,9 @@ XIX. SEICYT: Sistema Estatal de Información Científica y Tecnológica, que com
 
 XX. Transferencia de tecnología: el proceso de transmisión o intercambio de nuevos conocimientos y tecnología desde el entorno científico al productivo o dentro del entorno productivo para su utilización en la creación y desarrollo de productos, procesos y servicios con valor agregado y viables comercialmente.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 Para la ejecución de los objetivos de esta Ley se contará con los siguientes organismos y mecanismos:
 
@@ -567,9 +567,9 @@ VI. El planteamiento de las acciones, medidas y esfuerzos a realizar a mediano y
 
 VII. La descripción de las prioridades presupuestarias de investigación científica, desarrollo e innovaciones tecnológicas que se requiera.
 
-*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 17 bis.
+
+*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 El PROCTEINL estará alineado al Plan Nacional de Desarrollo y a los Objetivos de Desarrollo Sostenible, por lo que procurará que los proyectos estratégicos del estado contribuyan al desarrollo del mismo en las áreas de:
 
@@ -643,15 +643,15 @@ La información del SEICYT será accesible al público en general a través de l
 
 La información del SEICYT será accesible al público en general a través de la red mundial de información conocida como internet, observándose los derechos de propiedad industrial e intelectual, las disposiciones que respecto de la información confidencial y reservada señala la Ley de Transparencia y Acceso a la Información Pública del Estado de Nuevo León, así como las reglas de confidencialidad que resulten aplicables.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 20 bis.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2021*
 
 Se buscará que el conocimiento esté disponible, a texto completo y en formatos digitales a los educandos, educadores, académicos, investigadores, científicos, tecnólogos y población en general.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2025*
-
 ###### Artículo 20 bis 1.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2025*
 
 Para el adecuado funcionamiento y desarrollo del Acceso a la Información Científica, Tecnológica y de Innovación de Calidad, el I2T2 deberá:
 
@@ -667,21 +667,21 @@ V. Ampliar la cobertura temática de las publicaciones científicas y tecnológi
 
 VI. Promover la capacitación a los usuarios, con el apoyo y seguimiento de las instituciones de educación superior y centros de investigación, con la finalidad de hacer mejor uso y aprovechamiento de los acervos.
 
-*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 20 bis 2.
+
+*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 Los investigadores, tecnólogos, académicos y estudiantes de maestría, doctorado y posdoctorado del estado de Nuevo León, cuya actividad de investigación sea financiada con recursos públicos o que hayan utilizado infraestructura pública en su realización, por decisión personal podrán, depositar o en su caso autorizar expresamente el depósito de una copia de la versión final aceptada para publicar con acceso abierto en el SEICYT, comprobando que ha cumplido con el proceso de aprobación respectivo bajo los términos que establezca el I2T2.
 
-*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 20 bis 3.
+
+*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 El presente capítulo y los lineamientos que de él se deriven, respetarán en todo momento la legislación aplicable, incluida aquélla en materia del derecho de autor.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 El SEICYT tendrá por objeto:
 
@@ -975,15 +975,15 @@ XVIII. Las demás que establezcan esta Ley, otros ordenamientos legales y el Reg
 
 El I2T2 queda sometido a las reglas de contabilidad, presupuesto y gasto público aplicables a la Administración Pública Estatal, de conformidad a lo establecido por la ley de la materia.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 #### CAPITULO VII · DEL PATRIMONIO Y LAS RELACIONES LABORALES
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 DEL I2T2
 
-*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 32 bis.
+
+*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 El patrimonio del I2T2 se integrará con:
 
@@ -1003,9 +1003,9 @@ VII. Las aportaciones, donaciones, legados y demás liberalidades que reciba de 
 
 VIII. Cualquier otra percepción de la cual el Instituto resulte beneficiario.
 
-*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 32 bis 1.
+
+*ADICIONADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 Las relaciones laborales del I2T2 con el personal que tenga el carácter de servidor público a su cargo se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 
@@ -1019,9 +1019,9 @@ INNOVACIÓN DEL ESTADO
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 Los fondos con los cuales operará el I2T2 para impulsar el conocimiento científico y la innovación tecnológica para el desarrollo del Estado, y para los cuales el Director General asumirá el rol de Responsable Administrativo, serán los siguientes:
 
@@ -1041,9 +1041,9 @@ Para lograr los objetivos y fines de esta Ley, se deberá destinar al menos hast
 
 Así mismo, en función de los recursos disponibles, el Titular de Ejecutivo Estatal deberá promover que el monto total de los recursos que inviertan conjuntamente el Estado y los distintos sectores productivos, se acerque gradualmente en el mediano plazo al equivalente a lo que invierten los países desarrollados de la Organización para la Cooperación y el Desarrollo Económicos.
 
-*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 #### CAPÍTULO II
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 ###### Artículo 35.
 
@@ -1061,9 +1061,9 @@ Se crea el Fondo Nuevo León para la Ciencia, Tecnología e Innovación (FONLCTI
 
 El FONLCTI será participativo e incluyente de las dependencias y entidades de la Administración Pública Estatal, y podrá contar con la participación de los sectores académico, científico y tecnológico, público, social y privado, relacionadas con el objeto del fondo y las materias establecidas en el PROCTEINL, en los términos que se establezcan en sus reglas de operación, mismas que serán publicadas en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2021*
 
 El establecimiento y operación del FONLCTI se sujetará a las siguientes bases:
 
@@ -1111,15 +1111,15 @@ XIII. En la operación y financiamiento del fondo, se deberán tomar en cuenta l
 
 E INNOVACIÓN
 
-*REFORMADO, P.O.22 DE MAYO DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O.22 DE MAYO DE 2026*
 
 Se crea el Premio Estatal, con el objeto de reconocer y estimular la investigación científica y tecnológica de calidad, su promoción y difusión, realizada por el científico, tecnólogo, investigador, académico o estudiante, de manera individual o en equipo, cuya obra en estos campos desarrolle conocimiento y se haga acreedora a tal distinción.
 
-*ADICIONADO, P.O.22 DE MAYO DE 2026*
-
 ###### Artículo 40.
+
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 El Premio Estatal tendrá las categorías que el Consejo General estime convenientes, entre las que se encuentran de manera enunciativa, pero no limitativa:
 
@@ -1137,21 +1137,21 @@ f) Desarrollo del conocimiento.
 
 Dichas categorías se establecerán en la convocatoria correspondiente, conforme a las tendencias que se presenten.
 
-*ADICIONADO, P.O.22 DE MAYO DE 2026*
-
 ###### Artículo 41.
+
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 La designación de las personas galardonadas la realizará un comité de evaluación y selección de aspirantes constituido para tal fin por el Consejo General, el cual, se integrará observando principios de paridad de género, imparcialidad y ausencia de conflicto de interés, y estará conformado por un mínimo de siete y un máximo de nueve miembros con destacada trayectoria y conocimientos en las áreas de ciencia, tecnología, innovación, educación, desarrollo sostenible y demás aplicables, en términos del artículo 11 de esta Ley.
 
-*ADICIONADO, P.O.22 DE MAYO DE 2026*
-
 ###### Artículo 42.
+
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 El Consejo General promoverá la participación de las personas galardonadas en actividades de divulgación y mentoría, mediante la impartición de conferencias, cátedras o actividades académicas, con el propósito de compartir sus experiencias con la sociedad nuevoleonesa.
 
-*ADICIONADO, P.O.22 DE MAYO DE 2026*
-
 ###### Artículo 43.
+
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 El Premio Estatal consistirá en un monto de hasta 10,500 UMAS, mismo que será entregado anualmente por el Consejo General.
 

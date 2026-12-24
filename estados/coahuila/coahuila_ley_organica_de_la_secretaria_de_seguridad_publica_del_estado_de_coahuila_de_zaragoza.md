@@ -1162,25 +1162,25 @@ Corresponde a la Unidad de Atención a Emergencias recibir, atender, despachar y
 
 La Unidad de Atención a Emergencias estará encargada de los sistemas digitales que permitan el registro, despacho y creación de estadística basada en los reportes ciudadanos, así como los sistemas para administrar y gestionar las llamadas telefónicas y su georreferenciación.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 Corresponde a la Unidad de Comités Ciudadanos de Seguridad crear los grupos y comités ciudadanos, así como convocar y capacitar a la ciudadanía de las colonias, gremios, instituciones educativas públicas y privadas, organizaciones civiles, asociaciones, comercios, empresas y municipios en el uso de dichos grupos y comités con el fin de dar seguimiento a los reportes que sean recibidos por ese medio.
 
 Para mantener actualizada la información utilizada por la Unidad de Comités Ciudadanos de Seguridad, se coadyuvará y coordinará con las autoridades municipales, de conformidad con sus atribuciones, para suministrar la información relativa a los reportes y necesidades en materia de seguridad de la ciudadanía integrante de los Comités Ciudadanos.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 Corresponde a la Unidad de Atención a Denuncias por el Delito de Extorsión, implementar los mecanismos y procedimientos para la recepción, registro, canalización, atención y seguimiento de las denuncias por la posible comisión del delito de extorsión, así como fortalecer los mecanismos de vinculación con la ciudadanía para orientar e informar a la población de las acciones que deben realizarse para la prevención de este delito.
 
 La Secretaría, a través de la Unidad de Atención a Denuncias por el Delito de Extorsión, establecerá, en los términos que autorice el titular de la Secretaría, mecanismos de coordinación con el Centro de Atención a Denuncias por el Delito de Extorsión, previsto en Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 La Unidad de Atención a Denuncias por el Delito de Extorsión tendrá las siguientes funciones:
 

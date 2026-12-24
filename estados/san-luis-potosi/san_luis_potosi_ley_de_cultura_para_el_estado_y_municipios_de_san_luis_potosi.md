@@ -171,11 +171,11 @@ VI. Las instituciones coadyuvantes.
 
 Además de las autoridades señaladas en el artículo anterior; también serán coadyuvantes dentro del ámbito de su competencia, en la aplicación de la presente Ley, las dependencias y entidades de la administración pública estatal, y Federal.
 
+###### ARTICULO 8.
+
 *REFORMADO P.O.26 DE MAYO DE 2018*
 
 *REFORMADO P.O.27 DE JUNIO DE 2024*
-
-###### ARTICULO 8.
 
 Las autoridades encargadas de la aplicación de esta Ley se coordinarán entre sí, para elaborar los programas de desarrollo cultural del Estado de San Luis Potosi, así como para su aplicación en el ámbito respectivo, a fin de que la política cultural en la Entidad abarque a todos sus municipio, individuos, comunidades y grupos sociales, garantizando la igualdad de género, no discriminación, inclusión social, justicia, solidaridad, respeto y responsabilidad social.
 
@@ -525,9 +525,9 @@ XII. Impulsar la creación de circuitos que acerquen actividades de animación y
 
 XIII. Establecer el acceso gratuito a los museos un día a la semana, que será los domingos.
 
-*REFORMA SU DENOMINACION EN EL P.O. DEL 02 DE OCTUBRE DE 2025*
-
 ### TITULO CUARTO · DESCENTRALIZACION CULTURAL HACIA LOS MUNICIPIOS DEL ESTADO; CULTURA POPULAR E INDIGENA; ATENCION Y DESARROLLO CULTURAL PARA GRUPOS DE ATENCION PRIORITARIA; NIÑOS, JOVENES Y PERSONAS ADULTAS MAYORES
+
+*REFORMA SU DENOMINACION EN EL P.O. DEL 02 DE OCTUBRE DE 2025*
 
 #### Capítulo I · De la Descentralización Cultural Municipal
 
@@ -597,29 +597,29 @@ IX. Promover programas que propicien el desarrollo cultural de los pueblos indí
 
 X. Así como aquellas acciones y propuestas que surjan para complementar este listado.
 
-*REFORMA SU DENOMINACIÓN EN EL P.O. DEL EDO. DEL 02 DE OCTUBRE DE 2025*
-
 #### Capítulo III · Atención y el Desarrollo Cultural para Grupos de Atención Prioritaria
 
-*REFORMADO EN EL P.O DEL 02 DE OCTUBRE DE 2025*
+*REFORMA SU DENOMINACIÓN EN EL P.O. DEL EDO. DEL 02 DE OCTUBRE DE 2025*
 
 ###### ARTÍCULO 26.
 
-Para efectos de esta Ley se entiende por grupos de atención prioritaria, aquéllos que establece la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, enunciados específicamente como grupos: en situación especialmente difícil; en riesgo; en estado de abandono; o en estado de desventaja social.
-
 *REFORMADO EN EL P.O DEL 02 DE OCTUBRE DE 2025*
+
+Para efectos de esta Ley se entiende por grupos de atención prioritaria, aquéllos que establece la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, enunciados específicamente como grupos: en situación especialmente difícil; en riesgo; en estado de abandono; o en estado de desventaja social.
 
 ###### ARTÍCULO 27.
 
-Las autoridades encargadas de aplicar la presente Ley tendrán la responsabilidad de garantizar el acceso de los grupos de atención prioritaria, a los bienes y servicios culturales. Por ello, independientemente de las atribuciones específicas de cada autoridad en materia de atención a grupos de atención prioritaria, éstas deberán tomar en cuenta las particularidades de cada uno de éstos, para poder implementar las actividades y programas de formación, y difusión cultural y artística, descritos en esta Ley
+*REFORMADO EN EL P.O DEL 02 DE OCTUBRE DE 2025*
 
-*DENOMINACION REFORMADA EN EL P.O. DEL EDO. EL 05 DE JUNIO DE 2025*
+Las autoridades encargadas de aplicar la presente Ley tendrán la responsabilidad de garantizar el acceso de los grupos de atención prioritaria, a los bienes y servicios culturales. Por ello, independientemente de las atribuciones específicas de cada autoridad en materia de atención a grupos de atención prioritaria, éstas deberán tomar en cuenta las particularidades de cada uno de éstos, para poder implementar las actividades y programas de formación, y difusión cultural y artística, descritos en esta Ley
 
 #### Capitulo IV · De las Niñas, Niños, Jóvenes y Personas Adultas Mayores
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE JUNIO 2025*
+*DENOMINACION REFORMADA EN EL P.O. DEL EDO. EL 05 DE JUNIO DE 2025*
 
 ###### ARTICULO 28.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE JUNIO 2025*
 
 Independientemente de las obligaciones específicas de cada autoridad, éstas tendrán en materia de niñas, niños, jóvenes y personas adultas mayores, las siguientes:
 

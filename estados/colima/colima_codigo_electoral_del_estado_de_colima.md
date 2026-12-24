@@ -39,9 +39,9 @@ V. La organización, funcionamiento y atribuciones del Tribunal Electoral del Es
 
 VI. Las sanciones administrativas.
 
-*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 2o.
+
+*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
 
 Para los efectos del presente Código se entenderá por:
 
@@ -117,17 +117,17 @@ Puede manifestarse en cualquiera de los tipos de violencia reconocidos en la LEY
 
 Para los efectos de este CÓDIGO, cuando haga referencia a los vocablos persona, individuo, ciudadano u hombre, incluyendo su respectivo plural, así como a la calidad de su función, se entenderá indistintamente al género femenino o masculino. De igual forma cuando sea el caso de denominaciones a cargos públicos, se entenderán en género femenino o masculino que corresponda con el propio de quienes los ocupen, desempeñen o pretendan hacerlo.
 
-*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 4o.
+
+*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
 
 La organización, desarrollo y vigilancia de los procesos electorales es una función estatal que se ejerce a través del INSTITUTO, con la participación de las y los ciudadanos y PARTIDOS POLITICOS, conforme a las normas y procedimientos que señale la LGIPE y este CÓDIGO.
 
 La certeza, imparcialidad, independencia, legalidad, objetividad, máxima publicidad y paridad, serán principios rectores en el ejercicio de dicha función.
 
-(REF. DEC. 315, P.O. 28, 14 JUNIO 2014)
-
 ###### ARTICULO 5o.
+
+(REF. DEC. 315, P.O. 28, 14 JUNIO 2014)
 
 La promoción de la participación ciudadana para el ejercicio del derecho al sufragio corresponde al INSTITUTO, a los PARTIDOS POLÍTICOS, coaliciones, sus candidatos, agrupaciones políticas, candidatos independientes y ciudadanos, en los términos y formas previstas en este CÓDIGO.
 
@@ -223,9 +223,9 @@ VIII. Los demás que señalen las leyes.
 
 No se admitirá en las casillas a quienes se presenten armados, embozados o se encuentren notoriamente en estado de ebriedad o bajo el influjo de enervantes, así como a los que hagan propaganda y en cualquier forma pretendan coaccionar a los votantes.
 
-*ADICIONADO, DECRETO 331, P.O. 40, 30 JUNIO 2023*
-
 ###### ARTÍCULO 10 Bis.
+
+*ADICIONADO, DECRETO 331, P.O. 40, 30 JUNIO 2023*
 
 El INSTITUTO deberá observar lo estipulado en el artículo 19 de la CONSTITUCIÓN, respecto a la suspensión de los derechos político-electorales de la ciudadanía.
 
@@ -251,9 +251,9 @@ Ningún ciudadano, se podrá afiliar a más de un PARTIDO POLÍTICO.
 
 #### CAPÍTULO III · DE LOS OBSERVADORES ELECTORALES
 
-(REF. DEC. 315, P.O. 28, 14 JUNIO 2014)
-
 ###### ARTÍCULO 12.
+
+(REF. DEC. 315, P.O. 28, 14 JUNIO 2014)
 
 Es derecho exclusivo de los ciudadanos mexicanos participar, como observadores en las actividades electores, en la forma y términos que al efecto determine el INE.
 
@@ -287,9 +287,9 @@ Los Consejeros Electorales y los Magistrados del TRIBUNAL para ser candidatos a 
 
 En los términos del artículo 50 de la CONSTITUCIÓN, el Poder Ejecutivo se deposita en una persona que se denomina Gobernador del Estado de Colima.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 En los términos de los artículos 19 y 51 de la CONSTITUCIÓN, para ser GOBERNADOR se requiere:
 
@@ -339,9 +339,9 @@ La elección del GOBERNADOR será popular y directa, por el principio de mayorí
 
 #### CAPÍTULO III · DE LA ELECCIÓN DE DIPUTADOS
 
-*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
 
 El Poder Legislativo del Estado se deposita en una Asamblea de Diputados y Diputadas denominada CONGRESO, que se integrará con 16 diputaciones electas por el principio de mayoría relativa y 9 por el de representación proporcional. A dicha Asamblea se le denomina Legislatura, la cual durará 3 años, cambiando su nomenclatura para adoptar el número progresivo que le corresponda. Dichas elecciones distritales se realizarán mediante votación popular y directa, y las personas electas podrán reelegirse para un periodo consecutivo con el carácter de propietarias o de suplentes.
 
@@ -357,9 +357,9 @@ Se entiende por distrito electoral uninominal la demarcación territorial donde 
 
 Por cada Diputada y Diputado propietario electo por el principio de mayoría relativa se elegirá un suplente. Las diputadas y diputados electos bajo el principio de representación proporcional no tendrán suplentes.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 En los términos de los artículos 19 y 26 de la CONSTITUCIÓN, para ser diputado se requiere:
 
@@ -401,15 +401,15 @@ VIII. No tener o haber tenido en los últimos tres años anteriores al día de l
 
 SE DEROGA.
 
-*REFORMADO DECRETO 282, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO DECRETO 282, P.O. 13 JULIO 2020*
 
 Para la elección de diputaciones por el principio de mayoría relativa, el ESTADO se dividirá en 16 distritos electorales uninominales, cuya delimitación territorial y densidad poblacional la determinará el INE.
 
-*REFORMADO DECRETO 282, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO DECRETO 282, P.O. 13 JULIO 2020*
 
 Las nueve diputaciones por el principio de representación proporcional, serán asignadas conforme a lo previsto por los artículos 256 al 262 de este CÓDIGO.
 
@@ -435,9 +435,9 @@ SE DEROGA.
 
 Las personas que, por elección indirecta, por nombramiento o designación de alguna autoridad, desempeñen las funciones propias de munícipes, cualquiera que sea la denominación que se les dé, no podrán ser registradas como candidatas para el mismo cargo en el propio Cabildo para el periodo inmediato.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 En los términos de los artículos 19 y 93 de la CONSTITUCIÓN y 27 de la Ley del Municipio Libre del Estado de Colima, para ocupar el cargo de munícipe se requiere:
 
@@ -491,9 +491,9 @@ XI. No tener o haber tenido en los últimos tres años anteriores al día de la 
 
 #### CAPÍTULO V · DE LAS ELECCIONES ORDINARIAS Y EXTRAORDINARIAS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las elecciones ordinarias deberán celebrarse el primer domingo de junio del año que corresponda, para elegir:
 
@@ -513,9 +513,9 @@ En el caso del artículo 57 de la CONSTITUCIÓN, el CONGRESO, a más tardar al d
 
 Se verificará elección extraordinaria cuando se declare nula una elección o la vacante de una diputación de mayoría relativa, en un plazo que no excederá los 90 días naturales siguientes a la resolución. La convocatoria la expedirá el CONGRESO dentro de los 15 días siguientes a la declaratoria respectiva.
 
-*PÁRRAFO REFORMADO DECRETO 171, P.O. 22 OCTUBRE 2022*
-
 ###### ARTÍCULO 29.
+
+*PÁRRAFO REFORMADO DECRETO 171, P.O. 22 OCTUBRE 2022*
 
 La vacante de una diputación de representación proporcional deberá ser cubierta por aquella candidata o candidato del mismo partido y género vacante que siga en el orden de la lista plurinominal, después de habérsele asignado los Diputados que le hubiesen correspondido.
 
@@ -557,9 +557,9 @@ En ningún caso podrá participar en elecciones ordinarias o extraordinarias el 
 
 El presente Libro regula los procedimientos para la constitución, registro, quehacer político, disolución y liquidación de los partidos, las formas específicas de su intervención y responsabilidad en el proceso electoral y la consecución de sus fines, el ejercicio de sus derechos y el disfrute de sus prerrogativas en los términos dispuestos por este CÓDIGO. Los PARTIDOS POLÍTICOS gozarán de personalidad jurídica para todos los efectos legales.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los PARTIDOS POLÍTICOS son entidades de interés público con personalidad jurídica y patrimonio propios, inscritos o con registro legal ante el INE o ante el INSTITUTO y tienen como fin promover la participación del pueblo en la vida democrática, contribuir a la integración de los órganos de representación política y, como organizaciones de ciudadanos, hacer posible el acceso de éstos al ejercicio del poder público.
 
@@ -589,9 +589,9 @@ El Secretario Ejecutivo del CONSEJO GENERAL, podrá requerir en su caso, al soli
 
 La inscripción de los partidos políticos nacionales surtirá efectos a partir del día siguiente al que se haya emitido por el CONSEJO GENERAL la resolución correspondiente, gozando desde ese momento de los derechos y prerrogativas, y haciéndose sujetos de las obligaciones que les concede e impone la CONSTITUCIÓN, este CÓDIGO, y las demás leyes y reglamentos que de dichos ordenamientos emanen, por tanto, su actuación dentro de los procesos locales será normada de conformidad a la legislación aplicable del ESTADO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para poder participar en las elecciones, los PARTIDOS POLÍTICOS deberán obtener del CONSEJO GENERAL el registro estatal o la inscripción de su registro nacional correspondiente, previo al inicio del proceso electoral de que se trate.
 
@@ -669,9 +669,9 @@ III. Formar ideológica y políticamente a sus militantes; y
 
 IV. Preparar la participación activa de sus militantes en los procesos electorales, libres de discriminación por razón de género, discapacidad, de la diversidad sexual y otros grupos vulnerables.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los estatutos establecerán:
 
@@ -707,9 +707,9 @@ XI. Las sanciones aplicables a los miembros que infrinjan sus disposiciones inte
 
 #### CAPÍTULO III · DEL REGISTRO
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las organizaciones de ciudadanos que pretendan constituirse en partido político estatal deberán obtener su registro ante el INSTITUTO, debiendo verificar que ésta cumpla con los requisitos siguientes:
 
@@ -721,9 +721,9 @@ La organización de ciudadanos que pretenda constituirse en partido político pa
 
 A partir del momento del aviso a que se refiere el párrafo anterior, hasta la resolución sobre la procedencia del registro, la organización informará mensualmente al INSTITUTO sobre el origen y destino de sus recursos, dentro de los primeros diez días de cada mes.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las organizaciones de ciudadanos que pretendan constituirse en partido político estatal, deberán acreditar:
 
@@ -751,9 +751,9 @@ El costo de las certificaciones requeridas será con cargo al presupuesto del IN
 
 En caso de que la organización interesada no presente su solicitud de registro en el plazo previsto en esta CODIGO, dejará de tener efecto la notificación formulada.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Una vez realizados los actos relativos al procedimiento de constitución de un partido, la organización de ciudadanos interesada, en el mes de enero del año anterior al de la siguiente elección, presentará ante el INSTITUTO, la solicitud de registro, acompañándola con los siguientes documentos:
 
@@ -767,9 +767,9 @@ El INSTITUTO, al conocer la solicitud de la organización que pretenda su regist
 
 Para tal efecto, constatará la autenticidad de las afiliaciones al partido en formación, ya sea en su totalidad o a través del establecimiento de un método aleatorio, en los términos de los lineamientos que al efecto expida el CONSEJO GENERAL, verificando que cuando menos cumplan con el mínimo de afiliados requerido inscritos en el padrón electoral; actualizado a la fecha de la solicitud de que se trate, cerciorándose de que dichas afiliaciones cuenten con un año de antigüedad como máximo, dentro del partido en formación.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El INSTITUTO (sic) conocerá de la solicitud de los ciudadanos que pretendan su registro como partido político local, examinará los documentos de la solicitud de registro a fin de verificar el cumplimiento de los requisitos y del procedimiento de constitución señalados en este CÓDIGO, y formulará el proyecto de dictamen de registro.
 
@@ -801,9 +801,9 @@ La resolución se deberá publicar en el Periódico Oficial del Estado y podrá 
 
 #### CAPÍTULO IV · DE LOS DERECHOS Y OBLIGACIONES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son derechos de los PARTIDOS POLÍTICOS:
 
@@ -1003,9 +1003,9 @@ El incumplimiento de las obligaciones señaladas por el artículo anterior se sa
 
 Los PARTIDOS POLITICOS, sus directivos y representantes, así como sus precandidatos y candidatos a cargos de elección popular, son responsables, civil y penalmente, en su caso, por los actos que ejecuten en ejercicio de sus funciones.
 
-*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
 
 Corresponde a los PARTIDOS POLÍTICOS, candidaturas independientes o coaliciones presentar escrito de denuncia, aportando elementos de prueba ante el CONSEJO GENERAL, con el propósito que investigue las actividades de otros partidos o coaliciones, candidaturas independientes o cualquier ciudadana o ciudadano, cuando exista motivo fundado para considerar que incumplen alguna de sus obligaciones o que sus actividades no se apegan a los preceptos constitucionales, a los de este CÓDIGO y acuerdos emitidos por los órganos electorales.
 
@@ -1013,9 +1013,9 @@ Corresponde a los PARTIDOS POLÍTICOS, candidaturas independientes o coaliciones
 
 EN MATERIA DE TRANSPARENCIA
 
-*REFORMADO PRIMER PARRAFO, DECRETO 331, P.O. 40, 30 JUNIO 2023*
-
 ###### ARTICULO 55.
+
+*REFORMADO PRIMER PARRAFO, DECRETO 331, P.O. 40, 30 JUNIO 2023*
 
 Toda persona sin discriminación por razón de género, discapacidad, de la diversidad sexual y otros grupos vulnerables, tiene derecho a acceder a la información de los PARTIDOS POLÍTICOS de conformidad con las reglas previstas en este CÓDIGO y las que, en lo conducente, resulten aplicables conforme al reglamento del INSTITUTO en la materia y la Ley de Transparencia y Acceso a la Información Pública del Estado de Colima.
 
@@ -1025,9 +1025,9 @@ Cuando la información solicitada se encuentre disponible en la página electró
 
 Los PARTIDOS POLÍTICOS están obligados a publicar en su página electrónica, por lo menos, la información especificada en el presente capítulo.
 
-*REFORMADO PRIMER PARRAFO, DECRETO 331, P.O. 40, 30 JUNIO 2023*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PARRAFO, DECRETO 331, P.O. 40, 30 JUNIO 2023*
 
 Toda persona sin discriminación por razón de género, discapacidad, de la diversidad sexual y otros grupos vulnerables tiene derecho a acceder a la información de los PARTIDOS POLÍTICOS de conformidad con las normas previstas en este Capítulo y en la legislación en materia de transparencia y acceso a la información. El organismo autónomo garante en materia de transparencia tendrá competencia para conocer de los asuntos relacionados con el acceso a la información pública y la protección de datos personales en posesión de los PARTIDOS POLÍTICOS.
 
@@ -1041,9 +1041,9 @@ Cuando la información no se encuentre disponible públicamente, las solicitudes
 
 La información que los partidos políticos proporcionen al INSTITUTO, o que éste genere respecto a los mismos, por regla general deberá ser pública y sólo se podrá reservar por excepción, en los términos que disponga la ley de la materia, y deberá estar a disposición de toda persona a través de la página electrónica del INSTITUTO.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTICULO 56 BIS.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Se considera información pública de los PARTIDOS POLÍTICOS:
 
@@ -1085,15 +1085,15 @@ XVIII. El listado de las fundaciones, centros o institutos de investigación o c
 
 XIX. La demás que señale este CÓDIGO y las leyes aplicables en materia de transparencia.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los PARTIDOS POLÍTICOS deberán mantener actualizada la información pública establecida en este Capítulo de forma permanente a través de sus páginas electrónicas, sin perjuicio de la periodicidad, formatos y medios que establezca para todas las obligaciones de transparencia, este CODIGO y la normatividad de la materia.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Se considerará reservada la información relativa a los procesos deliberativos de los órganos internos de los PARTIDOS POLÍTICOS, la correspondiente a sus estrategias políticas, la contenida en todo tipo de encuestas por ellos ordenadas, así como la referida a las actividades de naturaleza privada, personal o familiar, de sus militantes, dirigentes, precandidatos y candidatos a cargos de elección popular, en términos de la ley de la materia.
 
@@ -1107,9 +1107,9 @@ El incumplimiento de las obligaciones establecidas en este capítulo será sanci
 
 PARTIDOS POLÍTICOS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para los efectos de lo dispuesto en el penúltimo párrafo de la Base I del artículo 41 de la CONSTITUCIÓN FEDERAL, los asuntos internos de los partidos políticos comprenden el conjunto de actos y procedimientos relativos a su organización y funcionamiento, con base en las disposiciones previstas en la CONSTITUCIÓN FEDERAL, la CONSTITUCIÓN, la LEGIPE, este CÓDIGO, las demás leyes aplicables, así como en su respectivo Estatuto y reglamentos que aprueben sus órganos de dirección.
 
@@ -1203,9 +1203,9 @@ Los PARTIDOS POLÍTICOS no podrán solicitar créditos provenientes de la banca 
 
 Los PARTIDOS POLÍTICOS deberán tener un órgano responsable de la administración de su patrimonio y recursos financieros y de la presentación de los informes de ingresos y egresos trimestrales y anuales, de precampaña y campaña.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El financiamiento público a que se refiere la fracción I del artículo anterior, se otorgará de conformidad con las siguientes disposiciones:
 
@@ -1275,9 +1275,9 @@ III. Autofinanciamiento; y
 
 IV. Financiamiento por rendimientos financieros, fondos y fideicomisos.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El financiamiento que no provenga del erario público tendrá las siguientes modalidades:
 
@@ -1287,9 +1287,9 @@ II. Las aportaciones voluntarias y personales, en dinero o en especie, que los p
 
 III. Las aportaciones voluntarias y personales que realicen los simpatizantes durante los procesos electorales, y estará conformado por las aportaciones o donativos, en dinero o en especie, hechas a los partidos políticos en forma libre y voluntaria por las personas físicas mexicanas con residencia en el país.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El financiamiento privado se ajustará a los siguientes límites anuales:
 
@@ -1313,9 +1313,9 @@ Las aportaciones de bienes muebles o inmuebles deberán destinarse únicamente p
 
 El autofinanciamiento estará constituido por los ingresos que los partidos obtengan de sus actividades promocionales, tales como conferencias, espectáculos, juegos y sorteos, eventos culturales, ventas editoriales, de bienes y de propaganda utilitaria, así como de cualquier otra similar que realicen para allegarse fondos, las que estarán sujetas a las leyes correspondientes a su naturaleza. Para efectos de este CÓDIGO, el órgano interno responsable del financiamiento de cada partido político, reportará los ingresos obtenidos por estas actividades en los informes respectivos.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los PARTIDOS POLÍTICOS podrán establecer en instituciones bancarias domiciliadas en México cuentas, fondos o fideicomisos para la inversión de sus recursos líquidos a fin de obtener rendimientos financieros, sujetos a las reglas siguientes:
 
@@ -1329,9 +1329,9 @@ IV. Los rendimientos financieros obtenidos a través de esta modalidad deberán 
 
 Para el caso que el INSTITUTO deba realizar procedimientos relativos a la revisión del financiamiento público y privado de los PARTIDOS POLÍTICOS estatales en lo conducente a las disposiciones de la Ley General de Partidos Políticos en lo que se refiere a verificación de operaciones financieras, régimen financiero correspondiente a su sistema de contabilidad y obligaciones de los mismos en cuanto al régimen financiero y otras prerrogativas.
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2014*
-
 #### CAPÍTULO VIII
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2014*
 
 ###### ARTÍCULO 70.
 
@@ -1341,25 +1341,25 @@ DEROGADO, P.O. 14 DE JUNIO DE 2014.
 
 DEROGADO, P.O. 14 DE JUNIO DE 2014.
 
-*REFORMADA SU DENOMINACIÓN DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 #### CAPÍTULO IX · DE LAS CANDIDATURAS COMUNES
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
+*REFORMADA SU DENOMINACIÓN DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 ###### ARTÍCULO 72.
 
-La candidatura común es la unión de dos o más PARTIDOS POLÍTICOS, sin mediar coalición, para postular al mismo candidato, fórmulas o planillas, cumpliendo los requisitos de este CÓDIGO.
-
 *REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
+
+La candidatura común es la unión de dos o más PARTIDOS POLÍTICOS, sin mediar coalición, para postular al mismo candidato, fórmulas o planillas, cumpliendo los requisitos de este CÓDIGO.
 
 ###### ARTÍCULO 73.
 
-Los PARTIDOS POLÍTICOS tendrán derecho a postular candidaturas comunes para la elección de GOBERNADOR, diputados e integrantes de los ayuntamientos, y podrán ejercerlo mediante un convenio firmado por sus dirigentes o representantes que cuenten con facultades para ello, el cual presentarán para su REGISTRO ante el INSTITUTO, a más tardar treinta días antes del inicio del periodo de precampaña de la elección de que se trate.
-
 *REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
+Los PARTIDOS POLÍTICOS tendrán derecho a postular candidaturas comunes para la elección de GOBERNADOR, diputados e integrantes de los ayuntamientos, y podrán ejercerlo mediante un convenio firmado por sus dirigentes o representantes que cuenten con facultades para ello, el cual presentarán para su REGISTRO ante el INSTITUTO, a más tardar treinta días antes del inicio del periodo de precampaña de la elección de que se trate.
+
 ###### ARTÍCULO 74.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 El convenio de candidatura común deberá contener:
 
@@ -1377,9 +1377,9 @@ VI. Indicar las aportaciones en porcentajes de cada uno de los partidos para gas
 
 VII. Para las elecciones de diputados e integrantes de los ayuntamientos, determinar el partido político al que pertenecerán los candidatos, en caso de resultar electos.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Al convenio de candidatura común se acompañará lo siguiente:
 
@@ -1389,21 +1389,21 @@ II. Las actas que acrediten que los partidos aprobaron de conformidad con sus es
 
 III. El consentimiento por escrito del candidato común.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 El CONSEJO GENERAL, dentro de los cinco días siguientes a la presentación de la solicitud de registro del convenio de candidatura común, deberá resolver lo conducente sobre la procedencia del mismo y publicará su acuerdo en el periódico oficial “El Estado de Colima”.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Los PARTIDOS POLÍTICOS que postulen candidatos comunes no podrán postular candidatos propios, independientes, ni de otros PARTIDOS POLÍTICOS para la elección que convinieron la candidatura común.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Los PARTIDOS POLÍTICOS que postulen candidatos comunes mantendrán su autonomía y serán responsables de sus actos para los efectos de la integración de los órganos electorales, financiamiento, asignación de tiempos de radio y televisión, así como de la responsabilidad en materia electoral y civil.
 
@@ -1417,25 +1417,25 @@ Los PARTIDOS POLÍTICOS que participen en la postulación de candidaturas comune
 
 Los PARTIDOS POLÍTICOS que participen en la postulación de candidaturas comunes podrán realizar modificaciones a su convenio en cualquier momento y hasta 10 días antes de la jornada electoral correspondiente, pero las mismas deberán invariablemente ser sometidas a la aprobación del CONSEJO GENERAL, mismo que resolverá en un término máximo de 48 horas respecto de su procedencia. Los acuerdos que se pronuncien sobre la solicitud de modificaciones a los convenios de candidatura común, deberán publicarse en el periódico oficial “El Estado de Colima”. Llegada la etapa de la celebración de la jornada electoral, el Consejo no podrá pronunciarse con respecto a ninguna modificación de los convenios, manteniéndose los mismos en los términos previamente aprobados.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 La candidatura común quedará disuelta al concluir el proceso electoral o, en su caso, en el momento en que se resuelva la última instancia impugnativa de la elección de que se trate, debiendo en su oportunidad el CONSEJO GENERAL emitir la declaración correspondiente.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 80.
 
-Los PARTIDOS POLÍTICOS de nuevo registro no podrán convenir una candidatura común, antes de la conclusión de la primera elección local inmediata posterior a su REGISTRO.
-
 *REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
+
+Los PARTIDOS POLÍTICOS de nuevo registro no podrán convenir una candidatura común, antes de la conclusión de la primera elección local inmediata posterior a su REGISTRO.
 
 #### CAPÍTULO X · DE LOS FRENTES, LAS COALICIONES Y LAS FUSIONES
 
 *REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 ###### ARTÍCULO 81.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Los frentes, coaliciones y fusiones de los PARTIDOS POLÍTICOS se rigen por lo dispuesto en la Ley General de Partidos Políticos, la LEGIPE, el Reglamento de Elecciones del Instituto Nacional Electoral y demás disposiciones relativas emitidas por la autoridad competente.
 
@@ -1459,9 +1459,9 @@ DEROGADO. DECRETO 320, P.O. 43, 29 JUNIO 2017.
 
 DEROGADO. DECRETO 320, P.O. 43, 29 JUNIO 2017.
 
-*DEROGADO P.O. 43, 29 JUNIO 2017*
-
 #### CAPÍTULO XI
+
+*DEROGADO P.O. 43, 29 JUNIO 2017*
 
 ###### ARTÍCULO 87.
 
@@ -1507,9 +1507,9 @@ Al partido político que pierda su registro le será cancelado el mismo y perder
 
 Sus dirigentes, funcionarios partidistas y candidatos, además responderán penalmente por hechos tipificados en la ley que corresponda.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 En los casos de pérdida y cancelación de registro o inscripción a que se refiere el artículo anterior, el CONSEJO GENERAL dictará resolución sobre el particular debidamente fundada y motivada y, será publicada en el Periódico Oficial del Estado.
 
@@ -1517,17 +1517,17 @@ Tratándose de la fracción I del artículo que antecede el CONSEJO GENERAL emit
 
 En los casos a que se refieren las fracciones III y IV del artículo anterior no podrá resolverse sobre la pérdida de registro, sin que previamente se oiga en defensa al partido político interesado.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La pérdida del registro o cancelación de la inscripción de un partido político no tiene efectos en relación con los triunfos que sus candidatos hayan obtenido en las elecciones según el principio de mayoría relativa.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 14 DE JUNIO DE 2014*
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El INSTITUTO dispondrá lo necesario para que sean adjudicados al Estado los recursos y bienes remanentes de los partidos políticos estatales que pierdan su registro legal; para tal efecto se estará a lo siguiente, y a lo que determine en reglas de carácter general el CONSEJO GENERAL:
 
@@ -1553,27 +1553,27 @@ f) Si realizado lo anterior quedasen bienes o recursos remanentes, los mismos se
 
 g) En todo tiempo deberá garantizarse al partido político de que se trate el ejercicio de las garantías que la CONSTITUCIÓN y las leyes establecen para estos casos. Las decisiones tomadas para este caso pueden ser impugnadas jurisdiccionalmente.
 
-(REF. SU DENOMINACIÓN DEC. 315, P.O. 28, 14 JUNIO 2014)
-
 #### CAPÍTULO XIII · DE LAS AGRUPACIONES POLÍTICAS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+(REF. SU DENOMINACIÓN DEC. 315, P.O. 28, 14 JUNIO 2014)
 
 ###### ARTÍCULO 92.
 
-Las agrupaciones políticas son formas de asociación ciudadana que coadyuvan al desarrollo de la vida democrática y de la cultura política, así como a la creación de una opinión pública mejor informada.
-
 *REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
+Las agrupaciones políticas son formas de asociación ciudadana que coadyuvan al desarrollo de la vida democrática y de la cultura política, así como a la creación de una opinión pública mejor informada.
+
 ###### ARTÍCULO 93.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las agrupaciones políticas no podrán utilizar bajo ninguna circunstancia las denominaciones de "partido" o "partido político".
 
 El INSTITUTO estimulará el desarrollo de las agrupaciones políticas.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las agrupaciones políticas sólo podrán participar en procesos electorales locales mediante acuerdos de participación con un partido político o coalición. Las candidaturas surgidas de los acuerdos de participación serán registradas por un partido político y serán votadas con la denominación, emblema, color o colores de éste.
 
@@ -1585,9 +1585,9 @@ En la propaganda y campaña electoral, se podrá mencionar a la agrupación part
 
 Las agrupaciones políticas se abstendrán de cualquier expresión o propaganda que implique calumnia, discriminen o constituyan actos de violencia política contra las mujeres en razón de género, en términos de la LGIPE y este CÓDIGO, así como, en contra de la ciudadanía, de las instituciones públicas y de otras Asociaciones Políticas o candidaturas;
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para obtener el registro como agrupación política, quien lo solicite deberá acreditar ante el INSTITUTO los siguientes requisitos:
 
@@ -1611,9 +1611,9 @@ El informe a que se refiere el párrafo anterior deberá presentarse a más tard
 
 Una vez obtenido el registro, las agrupaciones políticas tendrán personalidad jurídica.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las agrupaciones políticas perderán su registro por las siguientes causas:
 
@@ -1639,9 +1639,9 @@ VII. Las demás que establezca este CÓDIGO.
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La organización de las elecciones locales es una función estatal que se realiza a través de un organismo público de carácter permanente denominado Instituto Electoral del Estado, dotado de personalidad jurídica y patrimonio propio, cuya integración es facultad del Consejo General del INE, en los términos que ordene la LEGIPE.
 
@@ -1653,9 +1653,9 @@ El INSTITUTO será autoridad en la materia, profesional en su desempeño e indep
 
 El INSTITUTO tendrá la facultad de administrar y ejercer en forma autónoma su presupuesto de egresos, cuyo proyecto deberá ser emitido por el CONSEJO GENERAL, mismo que será enviado al CONGRESO para su aprobación. En este presupuesto se incluirá el financiamiento público a los PARTIDOS POLÍTICOS y a los candidatos independientes, el cual estará sujeto a las reglas de asignación establecidas en este CÓDIGO y demás las leyes aplicables.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El patrimonio del INSTITUTO se integra con los bienes muebles e inmuebles que se destinen al cumplimiento de su objeto y las partidas anuales que se señalen en el presupuesto de egresos del ESTADO, para la organización de los procesos electorales locales y para el financiamiento de los PARTIDOS POLÍTICOS.
 
@@ -1675,9 +1675,9 @@ V. Velar por la autenticidad y efectividad del sufragio; y
 
 VI. Coadyuvar en la promoción y difusión de la cultura cívica, política democrática.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las actividades del lNSTITUTO se regirán por los principios de certeza, imparcialidad, independencia, legalidad, objetividad y máxima publicidad.
 
@@ -1695,9 +1695,9 @@ El CONSEJO GENERAL y el órgano ejecutivo a que se refiere el párrafo anterior 
 
 El INSTITUTO contará, de conformidad con su presupuesto, con el personal calificado necesario para desempeñar las actividades relativas al cumplimiento de sus fines.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El INSTITUTO tendrá su domicilio en la capital del ESTADO y ejercerá sus funciones en todo el territorio estatal a través de sus órganos.
 
@@ -1705,9 +1705,9 @@ El INSTITUTO tendrá su domicilio en la capital del ESTADO y ejercerá sus funci
 
 #### CAPÍTULO I · DE LA INTEGRACIÓN DEL CONSEJO GENERAL
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El CONSEJO GENERAL será un órgano de dirección superior que se integrará por:
 
@@ -1719,9 +1719,9 @@ III. Un representante propietario o el suplente, en su caso por cada uno de los 
 
 Los consejeros serán designados por el INE, tendrán derecho a voz y voto, el Secretario Ejecutivo y los comisionados de los PARTIDOS POLÍTICOS concurrirán a las sesiones únicamente con derecho a voz.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El Consejero Presidente y los Consejeros Electorales serán designados por el Consejo General del INE, por un período de siete años, conforme al procedimiento previstos por la LEGIPE.
 
@@ -1735,15 +1735,15 @@ Los consejeros electorales no podrán ser reelectos; percibirán una remuneraci�
 
 (DEROGADO, P.O. 14 DE JUNIO DE 2014)
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El Secretario Ejecutivo será nombrado y removido por el CONSEJO GENERAL a propuesta del Consejero Presidente, en la primera sesión que celebren, por mayoría de los consejeros presentes en la sesión.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Se considerará ausencia temporal del Presidente del CONSEJO GENERAL, aquella que no exceda de 30 días naturales. En este caso, el CONSEJO GENERAL designará a uno de los Consejeros Electorales para que lo sustituya mientras persista la ausencia.
 
@@ -1751,9 +1751,9 @@ La ausencia momentánea del Consejero Presidente en una sesión será cubierta p
 
 En caso de ausencia definitiva del Consejero Presidente, el CONSEJO GENERAL nombrará de entre los Consejeros Electorales a quien deba de suplirlo temporalmente, comunicando de inmediato al Consejo General del INE para que designe a su sustituto.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los Consejeros Electorales deberán reunir los siguientes requisitos:
 
@@ -1781,17 +1781,17 @@ XI. No ser ni haber sido miembro del Servicio Profesional Electoral Nacional dur
 
 El Secretario Ejecutivo del CONSEJO GENERAL deberá reunir los mismos requisitos que se exigen para ser Consejero Electoral, con excepción de lo dispuesto en la fracción XI de este artículo.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 109.
 
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
+
 Las remuneraciones o dieta de asistencia que reciban las personas Consejeras Electorales y las demás personas servidoras públicas del INSTITUTO, serán las previstas en su presupuesto anual de egresos aprobado por el CONGRESO, mismas que no excederán el límite establecido en el artículo 142 de la CONSTITUCIÓN, y no podrán adquirir o contratar con recursos públicos seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
+
+###### ARTÍCULO 110.
 
 *Párrafo Derogado (DECRETO 262, P.O. 12, 16 MARZO 2023*
 
 *REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
-###### ARTÍCULO 110.
 
 Los Consejeros Electorales podrán ser removidos por el Consejo General del INE, por incurrir en alguna de las siguientes causas graves:
 
@@ -1811,9 +1811,9 @@ VII. Violar de manera grave o reiterada las reglas, lineamientos, criterios y fo
 
 El Consejero Presidente del CONSEJO deberá notificar al Consejo General del INE de hechos que actualicen alguna de las causas de procedencia de la remoción y considere que existen elementos de prueba, para que este inicie en su caso el procedimiento correspondiente.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El CONSEJO GENERAL se reunirá en sesión ordinaria cada tres meses. Su Presidente podrá convocar a sesión extraordinaria cuando lo estime necesario o a petición de la mayoría de los Consejeros Electorales o de la mayoría de los Comisionados de los partidos. Sus sesiones serán públicas.
 
@@ -1837,9 +1837,9 @@ El CONSEJO GENERAL ordenará la publicación en el Periódico Oficial del ESTADO
 
 #### CAPÍTULO II · DE LAS ATRIBUCIONES DEL CONSEJO GENERAL
 
-*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO DECRETO 283, P.O. 13 JULIO 2020*
 
 Le corresponde al CONSEJO GENERAL las siguientes atribuciones:
 
@@ -1945,9 +1945,9 @@ XLIV. Las demás que señalen este CÓDIGO, los reglamentos interiores y otras d
 
 EJECUTIVO Y COMISIONADOS DE LOS PARTIDOS POLÍTICOS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son atribuciones del Presidente del INSTITUTO:
 
@@ -1971,9 +1971,9 @@ IX. Contratar en su caso el personal eventual para apoyar las actividades del IN
 
 X. Las demás que le confieran este CÓDIGO y demás ordenamientos legales aplicables.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 116.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son atribuciones de los Consejeros Electorales:
 
@@ -1993,9 +1993,9 @@ VII. Elaborar los proyectos de acuerdos o resoluciones correspondientes, por des
 
 VIII. Las demás que les señalen este CÓDIGO y demás disposiciones aplicables.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Corresponde al Secretario Ejecutivo del CONSEJO GENERAL, las siguientes atribuciones:
 
@@ -2027,9 +2027,9 @@ El Secretario Ejecutivo gozará de fe pública en todo lo relativo al ejercicio 
 
 A solicitud de los representantes de los PARTIDOS POLÍTICOS, coaliciones o candidatos independientes acreditados ante el CONSEJO GENERAL o los CONSEJOS MUNICIPALES, se expedirán copias certificadas de las actas de sus sesiones, a más tardar a las cuarenta y ocho horas después de haberse aprobado aquéllas. Los Secretarios de los CONSEJOS serán responsables por la inobservancia de esta disposición.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los Comisionados de los PARTIDOS POLÍTICOS o candidatos independientes, estos últimos exclusivamente en el proceso electoral en el cual compitan, ejercerán ante los consejos electorales respectivos los siguientes derechos:
 
@@ -2073,9 +2073,9 @@ I. Cinco Consejeros Electorales propietarios y dos suplentes; y
 
 II. Un representante propietario y un suplente por cada uno de los PARTIDOS POLÍTICOS, con el carácter de Comisionado.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los Consejeros Electorales Municipales serán electos en el mes de enero del año que corresponda por el CONSEJO GENERAL, sucesivamente y por mayoría calificada de sus integrantes, a propuesta de los Consejeros. Cada Consejero tendrá derecho a proponer hasta tres candidatos, por cada Consejo Municipal. En caso de que no se logre la mayoría calificada en la segunda ronda de votación, el nombramiento de los Consejeros Electorales Municipales que no hayan logrado dicha mayoría se llevará a cabo por insaculación.
 
@@ -2087,9 +2087,9 @@ Si a la conclusión del periodo legal del cargo de Consejeros Electorales Munici
 
 Los Consejeros para su elección deberán reunir los requisitos a que se refiere el artículo 121 Bis del presente CÓDIGO y en el Consejo tendrán derecho a voz y voto.
 
-*ADICIONADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 121 BIS.
+
+*ADICIONADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
 
 Los Consejeros Municipales Electorales deberán reunir los siguientes requisitos:
 
@@ -2117,15 +2117,15 @@ XI. No ser GOBERNADOR, Presidente Municipal, Síndico, Regidor o titular de depe
 
 XIII. No ser ni haber sido miembro del Servicio Profesional Electoral Nacional durante el último proceso electoral en el ESTADO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Cada Consejo Municipal contará con un Presidente, que será uno de los Consejeros Electorales Municipales, electo por mayoría calificada de los integrantes del CONSEJO GENERAL, a propuesta en terna de su Presidente y un Secretario Ejecutivo, electo por la mayoría de los Consejeros presentes en la sesión, a propuesta de su Presidente, quienes durarán en su encargo cuatro años, pudiendo ser reelectos para completar el segundo periodo de tres años.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 123.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2020*
 
 Cada partido político acreditará ante el Consejo Municipal una o un Comisionado propietario con su respectivo suplente, quien tendrá únicamente voz y ejercerá los derechos a que se refiere el artículo 118 de este CÓDIGO.
 
@@ -2173,11 +2173,11 @@ El Presidente, los Consejeros Electorales y el Secretario Ejecutivo de los CONSE
 
 Los CONSEJOS MUNICIPALES podrán solicitar al Presidente del CONSEJO GENERAL la contratación del personal eventual idóneo que se requiera para los actos relativos al proceso electoral.
 
+###### ARTÍCULO 125.
+
 *NOTA: EL 6 DE ENERO DE 2026, EL CONGRESO DEL ESTADO DE COLIMA FUE NOTIFICADO SOBRE LA SENTENCIA DICTADA POR EL PLENO DE LA SCJN, AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 316/2023, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA “SÓLO LA RECIBIRÁN EN PROCESO ELECTORAL, Y” DE ESTE ARTÍCULO).*
 
 *PÁRRAFO REFORMADO DECRETO 262, P.O. 12, 16 MARZO 2023*
-
-###### ARTÍCULO 125.
 
 La dieta de asistencia y retribución mensual de las personas que ocupen los cargos de Consejería Electoral Municipal, será de conformidad con lo señalado en el presupuesto de egresos anual.
 
@@ -2217,17 +2217,17 @@ b) Derogado.
 
 Derogado.
 
-*REFORMADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 126.
+
+*REFORMADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
 
 Los CONSEJOS MUNICIPALES integrarán las comisiones que consideren necesarias para el desempeño de sus atribuciones, con el número de miembros que para cada caso acuerden, observando el principio de paridad de género en su integración y presidencias.
 
 En todos los asuntos que se les encomiende, las comisiones deberán presentar un proyecto de dictamen que deberá en todo caso ser aprobado por el consejo municipal de que se trate.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los CONSEJOS MUNICIPALES se instalarán a más tardar en el mes de noviembre del año anterior a la elección, a convocatoria del CONSEJO GENERAL, iniciando entonces sus sesiones y actividades regulares para el proceso electoral de que se trate.
 
@@ -2259,23 +2259,23 @@ Los CONSEJOS MUNICIPALES, dentro de las 24 horas siguientes a su instalación, r
 
 #### CAPÍTULO ÚNICO · GENERALIDADES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 128.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las mesas directivas de casilla son los órganos electorales integrados por ciudadanos facultados para recibir la votación, realizar el escrutinio y cómputo del sufragio en cada una de las casillas ubicadas en las distintas secciones de los distritos electorales y municipios del ESTADO.
 
 Como autoridad electoral, las mesas directivas de casilla tienen a su cargo, durante la jornada electoral, respetar y hacer respetar la libre emisión y efectividad del sufragio, garantizar el secreto del voto y asegurar la autenticidad del escrutinio y cómputo.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las elecciones ordinarias y extraordinarias se regirán, en lo conducente, por lo dispuesto en el presente Capítulo y demás disposiciones aplicables, excepto en el caso en que el CONSEJO GENERAL autorice la celebración de convenios con la autoridad administrativa electoral federal cuando las fechas de los comicios coincidan con las elecciones federales.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 130.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para ser integrante de mesa directiva de casilla se requiere:
 
@@ -2301,9 +2301,9 @@ Las mesas directivas de casilla se integrarán con un presidente, un secretario,
 
 DEROGADO. (DECRETO 315. P.O. 14 DE JUNIO DE 2014.)
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las mesas directivas de casilla y sus funcionarios, en los términos de este CÓDIGO, tendrán las siguientes atribuciones:
 
@@ -2371,9 +2371,9 @@ Los Presidentes de los CONSEJOS MUNICIPALES se coordinarán con los funcionarios
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 134.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El proceso electoral es el conjunto de actos ordenados por la CONSTITUCIÓN FEDERAL, la LEGIPE, la CONSTITUCIÓN, este CÓDIGO y demás normas aplicables, realizados por las autoridades electorales, los PARTIDOS POLÍTICOS, candidatos independientes y los ciudadanos, que tienen por objeto la renovación periódica del titular del Poder Ejecutivo, de los integrantes del Poder Legislativo y de los Ayuntamientos del ESTADO.
 
@@ -2393,9 +2393,9 @@ Durante los procesos electorales todos los días y horas son hábiles. Los plazo
 
 Tratándose de los períodos no electorales, son hábiles los días de lunes a viernes de cada semana, con excepción de aquellos que sean de descanso obligatorio o los que así determine el CONSEJO GENERAL.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 136.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La etapa preparatoria de la elección se inicia con la primera sesión que el CONSEJO GENERAL celebre dentro de la primera quincena del mes de octubre del año anterior a la misma y concluye al iniciarse la jornada electoral. Durante ésta, entre otras actividades se realizan:
 
@@ -2429,9 +2429,9 @@ IX. Los actos relacionados con los procesos de selección y registro de candidat
 
 X. Los actos y resoluciones dictados por los organismos electorales relacionados con las actividades y tareas anteriores, o con otros que resulten en cumplimiento de sus atribuciones y que se produzcan hasta la víspera del día de la elección.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La jornada electoral inicia a las 8:00 horas y concluye con la clausura de la casilla y la remisión de los paquetes y materiales electorales a los CONSEJOS MUNICIPALES respectivos.
 
@@ -2479,9 +2479,9 @@ DEROGADO. (DECRETO 320, P.O. 43, 29 JUNIO 2017).
 
 Los precandidatos que realicen actividades propagandísticas dentro de los cauces normativos de las precampañas, deberán conducirse dentro del marco de ética y respeto hacia sus contendientes y ajustándose a los lineamientos de los PARTIDOS POLÍTICOS en los que participen. De igual forma gozarán del derecho previsto en el último párrafo del artículo 175 de este CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La propaganda electoral de precampaña que se encuentre en la vía pública, que utilicen los PARTIDOS POLÍTICOS, sus precandidatos y simpatizantes, deberá ser retirada para su reciclaje, por los propios partidos a más tardar tres días antes al inicio del plazo para el registro de candidatos de la elección de que se trate. De no hacerlo, el CONSEJO GENERAL, previo auxilio de los CONSEJOS MUNICIPALES para la verificación de la existencia de propaganda en su municipio, solicitará a la autoridad municipal que proceda al retiro de la propaganda, con la consecuencia de que el costo de los trabajos hechos por dicha autoridad será descontado del financiamiento que reciba el partido político infractor, independientemente de las sanciones que amerite el incumplimiento de esta disposición.
 
@@ -2539,9 +2539,9 @@ IX. Utilizar en su propaganda símbolos, distintivos, signos, emblemas o figuras
 
 CELEBRARSE LOS PROCESOS INTERNOS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los PARTIDOS POLÍTICOS realizarán sus procesos internos dentro de la etapa de preparación de la elección, durante los meses de enero y febrero del año de la elección ordinaria.
 
@@ -2557,9 +2557,9 @@ La conclusión de las actividades señaladas en los párrafos anteriores deberá
 
 Cuando un partido tenga prevista la celebración de una jornada de consulta a los militantes o a la población en general, ésta se realizará el mismo día para todas las candidaturas.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 153.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los PARTIDOS POLÍTICOS emitirán la convocatoria para la celebración de sus procesos internos, de conformidad con lo dispuesto por este CÓDIGO, de sus estatutos, reglamentos, decisiones de los órganos del partido y demás ordenamientos legales aplicables, remitiendo inmediatamente al CONSEJO GENERAL el acuerdo del método de selección elegido y la convocatoria expedida. Al día siguiente del cierre de registro de precandidatos deberán remitir los nombres de quienes hayan sido registrados para contender con tal carácter.
 
@@ -2609,9 +2609,9 @@ DEROGADO (DECRETO 315, P.O. 14 DE JUNIO DE 2014.)
 
 #### CAPÍTULO II · DEL PROCEDIMIENTO DE REGISTRO DE CANDIDATOS
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 160.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Los PARTIDOS POLÍTICOS podrán solicitar el registro de candidatos a cargos de elección popular, de conformidad con las siguientes reglas:
 
@@ -2665,9 +2665,9 @@ Para el registro de candidaturas a cargos de elección popular, el partido polí
 
 La plataforma electoral deberá presentarse para su registro ante el CONSEJO GENERAL dentro de la segunda quincena del mes de febrero del año de la elección, el cual resolverá lo conducente y expedirá la constancia del registro respectiva.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 162.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 El plazo para solicitar el registro de candidaturas en el año de la elección ordinaria para Gubernatura, Diputaciones por ambos principios, Presidencias Municipales, Sindicaturas y Regidurías de los Ayuntamientos, será del 15 al 23 de marzo.
 
@@ -2763,9 +2763,9 @@ I. La plataforma electoral a que se refiere el artículo 161 y cumplió con lo e
 
 II. Los candidatos a diputados por el principio de mayoría relativa en más del 50% de los distritos electorales, ya sea individualmente o en coalición y haber cumplido con la fracción XXI del artículo 51 de este CÓDIGO;
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 Al recibirse una solicitud de registro de candidatura, la Presidencia o la Secretaría Ejecutiva del Consejo que corresponda, asentará la hora en que ésta se reciba. Dentro de las 24 horas siguientes, verificarán que se cumplió con todos los requisitos señalados en los artículos anteriores.
 
@@ -2823,9 +2823,9 @@ En los supuestos a que se refieren la fracción II y el párrafo anterior, se ob
 
 #### CAPÍTULO III · DE LOS GASTOS DE CAMPAÑA
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los gastos que realicen los PARTIDOS POLÍTICOS, las coaliciones, sus candidatos y los candidatos independientes, en la propaganda electoral y las actividades de campaña, no podrán rebasar los topes que para cada elección acuerde el CONSEJO GENERAL.
 
@@ -2839,9 +2839,9 @@ III. Gastos de propaganda en diarios, revistas y cualquier medio impreso y elect
 
 IV. Gastos de producción de los mensajes para radio y televisión: Los realizados para el pago de servicios profesionales, uso de equipo técnico, locaciones o estudios de grabación y producción, así como los demás inherentes al mismo objetivo.
 
-(REF. DEC. 315, P.O. 28, 14 JUNIO 2014)
-
 ###### ARTÍCULO 170.
+
+(REF. DEC. 315, P.O. 28, 14 JUNIO 2014)
 
 El CONSEJO GENERAL, determinará los topes de gastos de campaña a más tardar el día 31 de enero del año de la elección, tomando como base las siguientes reglas:
 
@@ -2855,9 +2855,9 @@ II. La de Ayuntamientos, el tope máximo para cada planilla de candidatos, será
 
 III. En la elección de GOBERNADOR: se fijará el tope máximo de gastos de campaña para cada candidato, considerando la suma de los topes de campaña fijados para los dieciséis distritos locales uninominales del ESTADO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 171.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Cada partido político y candidatos independientes deberán rendir a la autoridad electoral correspondiente, en los términos que mandate la normatividad aplicable, los informes preliminares y final de sus gastos de campaña efectuados bajo cualquier modalidad de financiamiento.
 
@@ -2883,9 +2883,9 @@ Es propaganda electoral el conjunto de escritos, publicaciones, imágenes, graba
 
 La propaganda electoral y las actividades de campaña deberán propiciar la exposición, desarrollo y discusión ante el electorado de los programas y acciones fijados por los PARTIDOS POLÍTICOS, coaliciones o candidatos independientes en sus documentos básicos y, particularmente, en la plataforma electoral que para la elección correspondiente hubiesen registrado.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La propaganda electoral que utilicen los candidatos durante la campaña electoral, deberá contener la identificación precisa del partido político o coalición que registró al candidato o si se trata de candidatura independiente.
 
@@ -2923,31 +2923,31 @@ Los PARTIDOS POLÍTICOS, coaliciones o candidatos, que violen las disposiciones 
 
 Dentro de los 15 días siguientes a la jornada electoral, los PARTIDOS POLÍTICOS, coaliciones o candidatos deberán retirar la propaganda que hayan fijado o pintado como promoción electoral durante el proceso. De no hacerlo, el CONSEJO GENERAL con el auxilio de los CONSEJOS MUNICIPALES verificará la existencia de propaganda en el municipio respectivo, en su caso, solicitará a la autoridad municipal que proceda al retiro de la propaganda, con la consecuencia de que el costo de los trabajos hechos por dicha autoridad será descontado del financiamiento que reciba el partido político, independientemente de la sanción que amerite el incumplimiento de esta disposición.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 En los casos en que las autoridades estatales y municipales, concedan gratuitamente a los PARTIDOS POLÍTICOS, coaliciones o candidatos el uso de locales de propiedad pública, las mismas deberán dar trato equitativo en el uso de dichos locales a todos los PARTIDOS POLÍTICOS, coaliciones o candidatos independientes que participen en la elección, quienes deberán satisfacer los requisitos que para su uso determine la autoridad de que se trate.
 
 Las instituciones de educación superior públicas y privadas podrán conceder el uso de sus espacios para el fomento de la cultura cívica y democrática, así como para la realización del debate político, bajo criterios de equidad.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 Las campañas electorales para las elecciones de la Gubernatura, Diputaciones y Munícipes iniciarán en la fecha que determine la declaratoria que emita el CONSEJO GENERAL, quien deberá garantizar que tengan una duración de sesenta días y concluyan tres días antes de la jornada electoral.
 
 El día de la jornada electoral y durante los 3 días anteriores, no se permitirán reuniones o actos públicos de campaña, ni ninguna otra actividad tendiente a la obtención del voto.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 179.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las personas físicas o morales que pretendan llevar a cabo encuestas o sondeos para dar a conocer las preferencias electorales de los ciudadanos o las tendencias de las votaciones, adoptarán los criterios generales de carácter científico, que para tal efecto determine el Consejo General del INE.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTICULO 180.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Durante los tres días previos a la jornada electoral y hasta la hora del cierre oficial de las casillas, queda prohibido publicar o difundir por cualquier medio, los resultados de encuestas, sondeos de opinión o conteos rápidos que tengan por objeto dar a conocer las preferencias electorales de los ciudadanos, quedando sujetos quienes lo hicieren, a las penas y sanciones aplicables.
 
@@ -2991,9 +2991,9 @@ Se deroga. (DECRETO 315, P.O. 28, 14 JUNIO 2014)
 
 #### CAPÍTULO VI · DEL REGISTRO DE REPRESENTANTES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 190.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los PARTIDOS POLÍTICOS, una vez registrados sus candidatos, fórmulas, listas o planillas, y hasta 13 días antes del día de la elección, tendrán derecho a nombrar dos representantes propietarios y un suplente para cada mesa directiva de casilla, los cuales se registrarán ante la autoridad electoral correspondiente. Los candidatos independientes podrán acreditar dos representantes propietarios y un suplente en las mesas directivas de casilla en aquellas elecciones en que participen.
 
@@ -3001,9 +3001,9 @@ Los PARTIDOS POLÍTICOS o candidatos independientes, en su caso, podrán acredit
 
 Los representantes ante las mesas directivas de casillas y representantes generales deberán portar en un lugar visible, durante la jornada electoral, un distintivo de hasta 2.5 x 2.5 centímetros, con el emblema del partido político o candidato independiente y con la leyenda visible de “Representante”.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 191.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los representantes de los PARTIDOS POLÍTICOS o candidatos independientes debidamente acreditados ante las mesas directivas de casilla, tendrán los siguientes derechos:
 
@@ -3025,9 +3025,9 @@ VII. Acompañar al presidente o al secretario de la mesa directiva de casilla, a
 
 VIII. Las demás que establece este CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 192.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La actuación de los representantes generales de los PARTIDOS POLÍTICOS o candidatos independientes estará sujeta a las siguientes normas:
 
@@ -3057,15 +3057,15 @@ VII. Sólo podrán solicitar y obtener de las mesas directivas de casilla del á
 
 VIII. Podrán comprobar la presencia de los representantes de su partido político o candidato independiente en las mesas directivas de casilla y recibir de ellos los informes relativos a su desempeño.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 193.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los representantes de los PARTIDOS POLÍTICOS o candidatos independientes vigilarán el cumplimiento de las disposiciones de este CÓDIGO y deberán firmar todas las actas que se levanten, pudiéndolo hacer bajo protesta con mención de la causa que la motiva.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 194.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El registro de los representantes de partido político o candidato independiente se sujetará a las disposiciones que para el caso determine el INE.
 
@@ -3087,15 +3087,15 @@ Se deroga. (DECRETO 315, P.O. 28, 14 JUNIO 2014.)
 
 #### CAPÍTULO VII · DE LA DOCUMENTACIÓN ELECTORAL
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 199.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La documentación en que se asiente lo relativo a la instalación, cierre de votación, escrutinio y cómputo, así como las boletas electorales que se impriman para la emisión del voto en cada elección, serán elaboradas conforme a los lineamientos que determine el Consejo General del INE.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 200.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Adicionalmente las boletas electorales contendrán:
 
@@ -3115,9 +3115,9 @@ Para la elección de diputados por ambos principios, se votará en una sola bole
 
 No habrá modificación a las boletas en caso de cancelación del registro, o sustitución de uno o más candidatos, cuando exista imposibilidad temporal, material o técnica para ello. En todo caso, los votos contarán para los PARTIDOS POLÍTICOS o coaliciones y para los candidatos que estén legalmente registrados ante los consejos del INSTITUTO correspondientes, al momento de la elección.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 202.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los errores en los nombres o la ausencia del nombre de los candidatos sustitutos en las boletas electorales por las causales de imposibilidad a que se refiere el artículo anterior, no serán motivo para demandar la nulidad de la votación correspondiente.
 
@@ -3169,9 +3169,9 @@ Asimismo, se entregará conjuntamente con el paquete electoral antes señalado, 
 
 A los presidentes de las mesas directivas de las casillas especiales, les será entregada la documentación y materiales mencionados en este precepto, con excepción de la LISTA que corresponda en lugar de la cual, recibirán las formas especiales para anotar los datos de los electores, previamente autorizadas por el CONSEJO GENERAL.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 205.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El CONSEJO GENERAL en su oportunidad dispondrá lo necesario para realizar el cotejo respectivo, entre la LISTA que se entregará a los CONSEJOS MUNICIPALES para la integración de los paquetes electorales y la que se les entregue en su caso a los PARTIDOS POLÍTICOS o candidatos independientes para la distribución de la misma entre sus representantes ante las mesas directivas de casilla.
 
@@ -3179,9 +3179,9 @@ El CONSEJO GENERAL en su oportunidad dispondrá lo necesario para realizar el co
 
 #### CAPÍTULO I · DE LA INSTALACIÓN Y APERTURA DE CASILLAS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 206.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Durante el día de la elección, se levantará el acta de la jornada electoral, que contendrá los datos comunes a todas las elecciones y las actas relativas al escrutinio y cómputo de cada una de ellas, las cuales deberán ser firmadas, por el Presidente y Secretario de la casilla, así como por los representantes de los PARTIDOS POLÍTICOS o candidatos independientes que quisieran hacerlo. La falta de firma de alguno de los antes mencionados no será causa de nulidad de la votación recibida.
 
@@ -3241,9 +3241,9 @@ En los supuestos a que se refiere este artículo se entenderá que la documentac
 
 En todo caso, estando presente la mayoría de los integrantes de la mesa directiva de casilla, iniciará sus actividades, recibirá válidamente la votación y funcionará hasta su clausura.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 210.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Cuando por razones de distancia o de dificultad de las comunicaciones, no sea posible la intervención oportuna del personal designado por el INSTITUTO, a las 10:00 horas, los representantes de los PARTIDOS POLÍTICOS o candidato independiente ante las mesas directivas de casilla designarán, por mayoría, a los funcionarios necesarios para integrar las casillas de entre los electores presentes. En este caso se requerirá la presencia de un juez o notario público, quienes tienen la obligación de acudir y dar fe de los hechos; o bien, en ausencia de los antes mencionados, bastará con lo que al efecto determine la mayoría de los representantes presentes.
 
@@ -3323,9 +3323,9 @@ Si el elector es invidente, disminuido visual o se encuentra impedido físicamen
 
 El personal de las fuerzas armadas y de seguridad pública votarán individualmente, sin armas y sin vigilancia de superior alguno.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 218.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los representantes de los PARTIDOS POLÍTICOS o candidato independiente ante las mesas directivas, podrán ejercer su derecho de voto en la casilla en la que estén acreditados, siempre y cuando cumplan con lo establecido en el último párrafo del artículo 194 de este CÓDIGO, para lo cual se seguirá el procedimiento señalado en el precepto anterior, anotando el nombre completo y la clave de la credencial para votar de los representantes al final de la lista nominal de electores.
 
@@ -3341,9 +3341,9 @@ II. El secretario de la mesa directiva procederá a asentar en el acta de electo
 
 III. Si el elector se encuentra fuera de su MUNICIPIO, podrá votar para la elección de GOBERNADOR y para la elección de Diputados por el principio de representación proporcional; en este último caso, votará con la boleta para la elección de Diputados de mayoría relativa, en la que el presidente de la mesa directiva asentará la leyenda “representación proporcional” o la abreviatura “R.P.” y su voto sólo se computará para la elección por el principio de representación proporcional, en este caso se le entregarán al elector las boletas que correspondan a cada elección.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 220.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 A fin de asegurar el secreto del voto, únicamente permanecerán en la casilla sus funcionarios, los representantes de los PARTIDOS POLÍTICOS o candidato independiente, los observadores electorales debidamente acreditados, el número de electores que puedan ser atendidos y, en su caso, los funcionarios del INSTITUTO, notarios públicos o jueces durante el ejercicio de sus funciones.
 
@@ -3367,9 +3367,9 @@ VI. Suspenderá la votación en caso de que alguna persona trate de intervenir p
 
 En los casos de las dos fracciones anteriores, los hechos deberán hacerse constar en el apartado de cierre de votación del acta de la jornada electoral, con mención del nombre de las personas que hubiesen intervenido y con la firma de los funcionarios integrantes de la mesa directiva de casilla.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 222.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los representantes de los PARTIDOS POLÍTICOS o candidato independiente podrán presentar al secretario de la mesa directiva escritos sobre cualquier incidente que, en su concepto, constituya una infracción a lo dispuesto por este CÓDIGO.
 
@@ -3381,9 +3381,9 @@ Los integrantes de la mesa se abstendrán de discutir sobre el contenido de esto
 
 Las fuerzas armadas y de seguridad pública estatales y municipales, deben prestar el auxilio que el CONSEJO GENERAL, los CONSEJOS MUNICIPALES y los directivos de las casillas les requieran conforme a este CÓDIGO, para asegurar el orden y garantizar el desarrollo del proceso electoral y en particular el de la votación.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 224.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los integrantes de las mesas directivas de casilla y representantes de los PARTIDOS POLÍTICOS o candidato independiente gozarán de plenas garantías para la realización de sus funciones. Las autoridades, en el ámbito de su competencia, les brindarán las facilidades para este propósito y únicamente podrán ser arrestados, detenidos o aprehendidos cuando se trate de infracción, delito flagrante o del cumplimiento de resolución dictada por autoridad judicial competente, respectivamente.
 
@@ -3439,9 +3439,9 @@ Se entiende por voto nulo aquel expresado por un elector en una boleta que depos
 
 Se entiende por boletas sobrantes aquellas que habiendo sido entregadas a la mesa directiva de casilla no fueron utilizadas por los electores.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 231.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El procedimiento de escrutinio y cómputo de las elecciones celebradas se practicará n (sic) en el orden siguiente:
 
@@ -3451,9 +3451,9 @@ II. De diputados locales; y
 
 III. De ayuntamientos.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 232.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El escrutinio y cómputo de cada elección se realizará conforme a las siguientes reglas:
 
@@ -3499,9 +3499,9 @@ II. Al término del escrutinio de las boletas de las elecciones que se celebraro
 
 III. Se anotarán los resultados en el espacio previsto para este caso, en el acta final de escrutinio y cómputo de la elección respectiva a fin de sumarlos a los resultados que se obtengan en ella.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 235.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Se levantará un acta de escrutinio y cómputo para cada elección. Cada acta contendrá, por lo menos:
 
@@ -3553,9 +3553,9 @@ V. Los escritos de protesta presentados por los representantes de los PARTIDOS P
 
 El expediente de cada elección, la LISTA y las listas adicionales, en su caso, en un sobre por separado, se depositarán dentro del paquete electoral de la casilla, debiendo firmar en su exterior los integrantes de la mesa directiva de casilla y los representantes que desearen hacerlo.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 237.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 De las actas de las casillas asentadas en la forma o formas que al efecto apruebe el CONSEJO GENERAL, se entregará una copia legible a los representantes de los PARTIDOS POLÍTICOS o candidato independiente y, en su ausencia, a los representantes generales, recabándose el acuse de recibo correspondiente; la entrega de dichas copias será conforme a la fecha de registro de cada partido político o candidato independiente.
 
@@ -3567,9 +3567,9 @@ Cumplidas las acciones a que se refiere el artículo anterior, los presidentes d
 
 #### CAPÍTULO V · DE LA CLAUSURA DE LAS CASILLAS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTICULO 239.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Concluidas por los funcionarios de la casilla las actividades establecidas en los artículos anteriores, el Secretario levantará constancia de la hora de clausura de la misma y el nombre de los funcionarios y representantes que harán la entrega del paquete que contenga los expedientes. La constancia será firmada por los funcionarios de la casilla y los representantes de los PARTIDOS POLÍTICOS o candidatos independientes que desearen hacerlo y se entregará al Consejo Municipal respectivo.
 
@@ -3625,9 +3625,9 @@ El Secretario Ejecutivo del Consejo Municipal hará constar en el acta circunsta
 
 #### CAPÍTULO II · INFORMACIÓN PRELIMINAR DE LOS RESULTADOS
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 244.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los CONSEJOS MUNICIPALES harán las sumas de las actas de escrutinio y cómputo de las casillas conforme éstas se vayan recibiendo y hasta el vencimiento del plazo legal para la entrega de los paquetes electorales, conforme a las siguientes reglas:
 
@@ -3639,19 +3639,19 @@ III. El Secretario Ejecutivo anotará esos resultados en el lugar que les corres
 
 IV. Los comisionados de los PARTIDOS POLÍTICOS o candidato independiente contarán con los formatos adecuados para anotar los resultados de la votación de las casillas.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 244 BIS.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para el mejor conocimiento de los ciudadanos, concluido lo anterior, el Presidente deberá fijar en el exterior del local del Consejo Municipal, los resultados preliminares de la elección o elecciones que corresponda.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 #### CAPÍTULO III · DEL PROGRAMA DE RESULTADOS ELECTORALES PRELIMINARES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 ###### ARTICULO 245.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El Programa de Resultados Electorales Preliminares es el mecanismo de información electoral encargado de proveer los resultados preliminares y no definitivos, de carácter estrictamente informativo, a través de la captura, digitalización y publicación de los datos asentados en las Actas de Escrutinio y Cómputo de las casillas que se reciben en los Centros de Acopio y Transmisión de Datos autorizados por el INE.
 
@@ -3659,13 +3659,13 @@ El INE emitirá las reglas, lineamientos y criterios en materia de resultados pr
 
 Su objetivo será el de informar oportunamente bajo los principios de seguridad, transparencia, confiabilidad, credibilidad e integridad de los resultados y la información en todas sus fases al CONSEJO GENERAL, los PARTIDOS POLÍTICOS, candidatos, medios de comunicación y a la ciudadanía.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 #### CAPÍTULO IV · DEL CONTEO RÁPIDO
 
 *ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 ###### ARTÍCULO 245 BIS.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El INE y el INSTITUTO determinarán la viabilidad en la realización de los conteos rápidos.
 
@@ -3675,9 +3675,9 @@ De igual manera, las personas físicas o morales que realicen estos conteos pond
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 246.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El cómputo distrital total o parcial, así como el cómputo municipal de una elección, es el procedimiento por el cual el Consejo Municipal determinará, mediante la suma de los resultados anotados en las actas de escrutinio y cómputo de las casillas respectivas, la votación obtenida en el distrito o fracción de distrito en tratándose de la elección de diputados locales por el principio de mayoría relativa; o en el municipio para la elección de Ayuntamiento correspondiente.
 
@@ -3695,9 +3695,9 @@ II. Para Diputados, el domingo siguiente; y
 
 III. Para Ayuntamientos, el segundo jueves siguiente.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 248.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son obligaciones de los CONSEJOS MUNICIPALES:
 
@@ -3747,9 +3747,9 @@ Durante los tres días siguientes a la sesión que señala el artículo anterior
 
 ELECCIÓN DE GOBERNADOR
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 253.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 Corresponde al TRIBUNAL, de acuerdo con lo estipulado en la fracción I, inciso c) del artículo 78 de la CONSTITUCIÓN, realizar el cómputo final de elección de la Gubernatura del Estado, una vez resueltas a nivel local, en su caso, las impugnaciones que se hayan interpuesto sobre la misma, procediendo a formular la declaración de validez de la elección y la de Gobernadora o Gobernador Electo respecto de la candidatura que hubiese obtenido el mayor número de votos. Dichas funciones deberá realizarlas dentro de los cinco días siguientes al en que concluyó el plazo para interponer recursos o se haya dictado la resolución respectiva.
 
@@ -3841,11 +3841,11 @@ XIII. Realizado el cómputo de que se trata y a más tardar el segundo miércole
 
 XIV. Los Presidentes de los CONSEJOS MUNICIPALES fijarán en el exterior de sus locales, al término de la sesión del cómputo distrital, los resultados totales o parciales de cada una de las elecciones.
 
+###### ARTÍCULO 255 BIS.
+
 *PÁRRAFO DEROGADO. (DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 *ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
-###### ARTÍCULO 255 BIS.
 
 El CONSEJO GENERAL sesionará el segundo sábado siguiente al día de la elección para hacer los cómputos distritales respecto de los distritos que se conformen con territorio de dos municipios de la elección de diputados de mayoría relativa, de acuerdo al siguiente procedimiento:
 
@@ -3867,9 +3867,9 @@ V. El Presidente del CONSEJO GENERAL fijará en el exterior del domicilio que oc
 
 DE REPRESENTACIÓN PROPORCIONAL
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 256.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El cómputo de la votación para la asignación de diputados por el principio de representación proporcional, la hará el CONSEJO GENERAL el tercer domingo siguiente al de la elección.
 
@@ -3889,9 +3889,9 @@ III. En el caso de coalición o candidatura común, se procederá a determinar l
 
 IV. Después de realizar lo que disponen las fracciones anteriores, el CONSEJO GENERAL, procederá a la asignación de Diputados por el principio de representación proporcional.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 258.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 La circunscripción electoral comprenderá la totalidad del territorio del ESTADO y en ella, la votación válida emitida se entenderá como la votación efectiva a que refiere el artículo 22 de la CONSTITUCIÓN, que será la resultante de deducir de la votación emitida, los votos de los PARTIDOS POLÍTICOS que no hayan alcanzado el 3% de dicha votación, los votos nulos, los obtenidos por los candidatos independientes y por los candidatos no registrados.
 
@@ -3923,9 +3923,9 @@ Asimismo, en la integración de la legislatura, el porcentaje de representación
 
 Para reconocer y garantizar la representación y pluralidad de las fuerzas políticas que contiendan en el ESTADO, la asignación de diputados locales de representación proporcional se realizará conforme al procedimiento previsto en el artículo siguiente.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 259.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Todo partido político que haya obtenido el 3.0% de la votación válida emitida, se les asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido, la cual se efectuará de conformidad con las siguientes bases:
 
@@ -3989,9 +3989,9 @@ Se enviarán con oportunidad al CONSEJO GENERAL, copias certificadas de las acta
 
 #### CAPÍTULO VII · DE LA ASIGNACIÓN DE REGIDORES DE REPRESENTACIÓN PROPORCIONAL
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 264.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 A más tardar el cuarto miércoles siguiente al día de la elección, el CONSEJO GENERAL deberá contar con la documentación electoral a que se refiere el artículo anterior y sesionará para proceder a la asignación de regidores de representación proporcional, conforme a lo siguiente:
 
@@ -4043,9 +4043,9 @@ IV. Las asignaciones se harán en el orden de prelación de los candidatos que a
 
 Del procedimiento anterior se levantará acta circunstanciada de sus etapas o incidentes habidos.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 267.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El CONSEJO GENERAL, celebrada la sesión a que se refiere el artículo 264, expedirá a cada partido político o candidato independiente las constancias de asignación de regidores de representación proporcional.
 
@@ -4081,31 +4081,31 @@ VI. Celebrar convenios de colaboración con otros tribunales, instituciones y au
 
 VII. Las demás que sean necesarias para su correcto funcionamiento.
 
-*REFORMADO DECRETO. 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 270.
+
+*REFORMADO DECRETO. 315, P.O. 28, 14 JUNIO 2014*
 
 El TRIBUNAL, al resolver los asuntos de su competencia, garantizará que los actos y resoluciones se sujeten invariablemente a los principios de constitucionalidad, legalidad, certeza y definitividad.
 
 #### CAPÍTULO II · DE LA INTEGRACIÓN
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 271.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 El TRIBUNAL residirá en la capital del ESTADO y se integrará con tres Magistraturas, quienes serán electas por las dos terceras partes de los miembros presentes de la Cámara de Senadores. La falta temporal de una Magistratura la suplirá indistintamente la o el Secretario General de Acuerdos, o bien, la o el Proyectista respectivo que determine el Pleno.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 272.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 El TRIBUNAL se instalará para el proceso electoral de que se trate dentro de los tres días siguientes al en que se instale el CONSEJO GENERAL, y concluirá sus actividades cuando los recursos o juicios interpuestos hayan causado ejecutoria.
 
 En caso de elecciones extraordinarias, ajustará los plazos de la interposición de los recursos o juicios y demás etapas procesales, conforme a lo dispuesto por la convocatoria respectiva.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 273.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 Las Magistraturas ejercerán sus funciones por un período de siete años. Estarán sujetas al régimen de responsabilidades establecido en el Título Undécimo de la CONSTITUCIÓN y rendirán la protesta de ley ante la Cámara de Senadores. Las Magistraturas y demás personas servidoras públicas del TRIBUNAL percibirán una remuneración adecuada al ejercicio de sus funciones de conformidad a lo previsto en el presupuesto autorizado, la que no podrá disminuirse durante el ejercicio de su cargo y se incluirá en el Presupuesto de Egresos del propio TRIBUNAL. Dichas remuneraciones no excederán el límite establecido en el artículo 142 de la CONSTITUCIÓN, y no podrán adquirir o contratar con recursos públicos seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
 
@@ -4115,15 +4115,15 @@ Si a la conclusión del período legal del cargo de Magistratura a que se refier
 
 Concluido su encargo, no podrán asumir un cargo público en los órganos emanados de las elecciones sobre las cuales se hayan pronunciado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, por un plazo equivalente a una cuarta parte del tiempo en que haya ejercido su función.
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 274.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 Durante el tiempo que ejerzan las funciones de su cargo, las Magistraturas no podrán, en ningún caso, aceptar y desempeñar empleo o encargo de la federación, del ESTADO o municipios, salvo los cargos en asociaciones científicas, docentes, literarias o de beneficencia, no remuneradas.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 275.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para ser Magistrado del TRIBUNAL se deberá cumplir los requisitos siguientes:
 
@@ -4149,9 +4149,9 @@ X. No haber sido registrado como candidato, con excepción de los candidatos ind
 
 XI. No desempeñar ni haber desempeñado cargo de dirección nacional, estatal, distrital o municipal en algún partido político en los seis años inmediatos anteriores a la designación.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 276.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Tratándose de una vacante definitiva de Magistrado, ésta será comunicada a la Cámara de Senadores para que se provea el procedimiento de sustitución. Las vacantes temporales que excedan de tres meses, serán consideradas como definitivas.
 
@@ -4159,9 +4159,9 @@ Tratándose de una vacante definitiva de Magistrado, ésta será comunicada a la
 
 #### CAPÍTULO I · ORGANIZACIÓN
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 277.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 El TRIBUNAL estará presidido por la Magistratura que designe el Pleno, la cual ejercerá su cargo por el término de dos años, no pudiendo ser reelecta.
 
@@ -4207,9 +4207,9 @@ El Secretario General de Acuerdos, los proyectistas y los actuarios deberán ser
 
 #### CAPÍTULO II · FUNCIONAMIENTO
 
-*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
-
 ###### ARTÍCULO 281.
+
+*REFORMADO DECRETO 332, P.O. NÚM. 61, SUPL. 6, 27 JUNIO 2026*
 
 Corresponden a la Presidencia del TRIBUNAL las siguientes atribuciones:
 
@@ -4299,19 +4299,19 @@ XI. Las demás que le confieran el Presidente y el reglamento interior del TRIBU
 
 DEROGADO, DECRETO 283, P.O. 13 DE JULIO DE 2020
 
-*ADICIONADO CON LOS ARTÍCULO QUE LO INTEGRAN DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 #### CAPITULO III · DE LOS IMPEDIMENTOS Y EXCUSAS
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO CON LOS ARTÍCULO QUE LO INTEGRAN DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 ###### ARTÍCULO 284 BIS.
 
-En ningún caso los magistrados electorales locales podrán abstenerse de votar salvo cuando tengan impedimento legal.
-
 *ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
+En ningún caso los magistrados electorales locales podrán abstenerse de votar salvo cuando tengan impedimento legal.
+
 ###### ARTÍCULO 284 BIS 1.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son impedimentos para conocer de los asuntos, alguna de las causas siguientes:
 
@@ -4351,15 +4351,15 @@ XVII. Haber sido agente del Ministerio Público, jurado, perito, testigo, apoder
 
 XVIII. Cualquier otra análoga a las anteriores.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 284 BIS 2.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las excusas y recusaciones que por impedimento legal se presenten, serán calificadas y resueltas de inmediato por el pleno del TRIBUNAL.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 284 BIS 3.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Serán causas de responsabilidad de los Magistrados Electorales del ESTADO las siguientes:
 
@@ -4385,21 +4385,21 @@ Los Magistrados Electorales estatales gozarán de todas las garantías judiciale
 
 Los Magistrados Electorales sólo podrán ser privados de sus cargos en términos del Título Cuarto de la CONSTITUCIÓN FEDERAL, la CONSTITUCIÓN y las leyes de responsabilidades de los servidores públicos aplicables.
 
-*FE DE ERRATAS (P.O. 47, 11 OCTUBRE 2014*
-
 ## LIBRO SEXTO · DEL PROCEDIMIENTO ADMINISTRATIVO SANCIONADOR
 
-*DEROGADA SU DENOMINACIÓN DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*FE DE ERRATAS (P.O. 47, 11 OCTUBRE 2014*
 
 ### TÍTULO PRIMERO
 
-*ADICIONADO DECRETO 315, CON EL ARTÍCULO QUE LO INTEGRA P.O. 28, 14 JUNIO 2014*
+*DEROGADA SU DENOMINACIÓN DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 #### CAPÍTULO I · DE LAS FALTAS ELECTORALES Y SU SANCIÓN
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO DECRETO 315, CON EL ARTÍCULO QUE LO INTEGRA P.O. 28, 14 JUNIO 2014*
 
 ###### ARTÍCULO 284 BIS 4.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El procedimiento administrativo sancionador, se desarrollará bajo las siguientes bases:
 
@@ -4433,19 +4433,19 @@ VI. La sanción que se imponga, en su caso, deberá de valorar el grado de frivo
 
 VII. También procederá el procedimiento especial sancionador para los casos de violencia política contra las mujeres por razón de género.
 
-*REFORMADA SU DENOMINACIÓN, DECRETO 315, P.O. 14 DE JUNIO DE 2014*
-
 #### CAPÍTULO II · DE LOS SUJETOS, CONDUCTAS SANCIONABLES Y SANCIONES
 
-*ADICIONADO DECRETO 315, P.O. 14 JUNIO 2014*
+*REFORMADA SU DENOMINACIÓN, DECRETO 315, P.O. 14 DE JUNIO DE 2014*
 
 ###### ARTÍCULO 284 BIS 5.
 
+*ADICIONADO DECRETO 315, P.O. 14 JUNIO 2014*
+
 En la sustanciación de los procedimientos sancionadores, se aplicará supletoriamente en lo no previsto en este CÓDIGO, y la LEY DEL SISTEMA.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 285.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son sujetos de responsabilidad por infracciones cometidas a las disposiciones electorales contenidas en este CÓDIGO:
 
@@ -4479,9 +4479,9 @@ Cuando alguno de los sujetos señalados en este artículo sea responsable de las
 
 Las quejas o denuncias por violencia política contra las mujeres por razón de género, se sustanciarán a través del Procedimiento Especial Sancionador.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 286.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones de los PARTIDOS POLÍTICOS al presente CÓDIGO:
 
@@ -4515,9 +4515,9 @@ XI. El incumplimiento a las obligaciones para prevenir, atender y erradicar la v
 
 XII. La comisión de cualquier otra falta de las previstas en la LGIPE, la Ley General de Partidos Políticos y este CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 287.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones de las agrupaciones políticas al presente CÓDIGO:
 
@@ -4525,9 +4525,9 @@ I. El incumplimiento de las obligaciones que les señala la Ley General de Parti
 
 II. El incumplimiento, en lo conducente, de cualquiera de las disposiciones contenidas en este CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 288.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones de los aspirantes, precandidatos o candidatos a cargos de elección popular al presente CÓDIGO:
 
@@ -4539,9 +4539,9 @@ III. Exceder el tope de gastos de precampaña o campaña establecidos, y
 
 IV. El incumplimiento de cualquiera de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos y este CÓDIGO.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 288 BIS.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones de los aspirantes y candidatos independientes a cargos de elección popular al presente CÓDIGO:
 
@@ -4575,9 +4575,9 @@ XIV. La omisión o el incumplimiento de la obligación de proporcionar en tiempo
 
 XV. El incumplimiento de cualquiera de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 289.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones de los ciudadanos, de los dirigentes y afiliados a PARTIDOS POLÍTICOS, o en su caso de cualquier persona física o moral, al presente CÓDIGO:
 
@@ -4587,9 +4587,9 @@ II. La promoción de denuncias frívolas. Para tales efectos, se entenderá como
 
 III. El incumplimiento de cualquiera de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 290.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones de los observadores electorales, y de las organizaciones con el mismo propósito, al presente CÓDIGO:
 
@@ -4597,9 +4597,9 @@ I. El incumplimiento, según sea el caso, de las obligaciones establecidas en lo
 
 II. El incumplimiento de cualquiera de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 291.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones al presente CÓDIGO, de las autoridades o los servidores públicos de cualquier nivel de Gobierno:
 
@@ -4625,21 +4625,21 @@ VI. La utilización de programas sociales y de sus recursos, del ámbito federal
 
 VII. El incumplimiento de cualquiera de las disposiciones contenidas en la LGIPE, la LGPP, este CÓDIGO y demás normatividad aplicable.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 292.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones al presente CÓDIGO de los notarios públicos, el incumplimiento de las obligaciones de mantener abiertas sus oficinas el día de la elección y de atender las solicitudes que les hagan las autoridades electorales, los funcionarios de casilla, los ciudadanos y los representantes de PARTIDOS POLÍTICOS, para dar fe de hechos o certificar documentos concernientes a la elección.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 293.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones a la presente CÓDIGO de los extranjeros, las conductas que violen lo dispuesto por el artículo 33 de la CONSTITUCION FEDERAL y las leyes aplicables.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 293 BIS.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones al presente CÓDIGO, de los concesionarios de radio y televisión:
 
@@ -4653,9 +4653,9 @@ IV. La manipulación o superposición de la propaganda electoral o los programas
 
 V. El incumplimiento de cualquiera de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 293 BIS 1.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones al presente CÓDIGO de las organizaciones de ciudadanos que pretendan constituir PARTIDOS POLÍTICOS:
 
@@ -4665,9 +4665,9 @@ II. Permitir que en la creación del partido político intervengan organizacione
 
 III. Realizar o promover la afiliación colectiva de ciudadanos a la organización o al partido para el que se pretenda registro.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 294.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones al presente CÓDIGO por parte de las organizaciones sindicales, laborales o patronales, o de cualquier otra agrupación con objeto social diferente a la creación de PARTIDOS POLÍTICOS, así como de sus integrantes o dirigentes, cuando actúen o se ostenten con tal carácter, o cuando dispongan de los recursos patrimoniales de su organización:
 
@@ -4675,9 +4675,9 @@ I. Intervenir en la creación y registro de un partido político o en actos de a
 
 II. El incumplimiento, en lo conducente, de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 295.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Constituyen infracciones al presente CÓDIGO de los ministros de culto, asociaciones, iglesias o agrupaciones de cualquier religión:
 
@@ -4687,15 +4687,15 @@ II. Realizar o promover aportaciones económicas a un partido político, aspiran
 
 III. El incumplimiento, en lo conducente, de las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.
 
-*REFORMADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 295 BIS.
+
+*REFORMADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
 
 Se considerarán infracciones de cualquiera de los sujetos señalados en el artículo 285 del CÓDIGO, los actos u omisiones relacionados con la materia electoral que constituyan violencia política en contra de la mujer, en los términos (sic) disponen los artículos 30 Ter y 30 Quáter de la LEY DE ACCESO, de la LEY GENERAL DE ACCESO y demás disposiciones aplicables de la LGIPE y este CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 296.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las infracciones señaladas en los artículos anteriores serán sancionadas conforme a lo siguiente:
 
@@ -4801,15 +4801,15 @@ I. Con amonestación pública, y
 
 ll. Con multa de hasta mil unidades de medida y actualización, según la gravedad de la falta.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 296 BIS.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Cuando las autoridades federales, estatales o municipales cometan alguna infracción prevista en este CÓDIGO, incumplan los mandatos de la autoridad electoral, no proporcionen en tiempo y forma la información que les sea solicitada, o no presten el auxilio y colaboración que les sea requerida por los órganos del INE o del INSTITUTO, se dará vista al superior jerárquico y, en su caso, presentará la queja ante la autoridad competente por hechos que pudieran constituir responsabilidades administrativas o las denuncias o querellas ante el agente del Ministerio Público que deba conocer de ellas, a fin de que se proceda en los términos de las leyes aplicables.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 297.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Se deberá considerar la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir prácticas que infrinjan, en cualquier forma, las disposiciones de este CODIGO, en atención al bien jurídico tutelado, o las que se dicten con base en él:
 
@@ -4879,9 +4879,9 @@ Las infracciones cometidas por aspirantes o precandidatos a cargos de elección 
 
 Se considerará reincidente al infractor que habiendo sido declarado responsable del incumplimiento a alguna de las obligaciones a que se refiere el presente CÓDIGO, incurra nuevamente en la misma conducta infractora al presente ordenamiento legal.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 303.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las multas impuestas por infracciones a este CÓDIGO, contenidas en el presente Título, deberán ser pagadas en la Secretaría de Finanzas y Administración del Gobierno del Estado, en un plazo improrrogable de 15 días contados a partir de su notificación. En el caso de los PARTIDOS POLÍTICOS, el monto de las mismas se restará de sus ministraciones de gasto ordinario conforme a lo que se determine en la resolución.
 
@@ -4891,9 +4891,9 @@ DECRETO 283, P.O. 13 DE JULIO DE 2020)
 
 #### CAPÍTULO II BIS · DE LAS MEDIDAS CAUTELARES Y DE REPARACIÓN
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 303 BIS.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2020*
 
 Las medidas cautelares que podrán ser ordenadas por infracciones que constituyan violencia política contra las mujeres por razón de género, son las siguientes:
 
@@ -4907,9 +4907,9 @@ IV. Ordenar la suspensión del cargo partidista, de la persona agresora; y
 
 V. Cualquier otra requerida para la protección de la mujer víctima, o quien ella solicite.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 303 TER.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2020*
 
 En la resolución de los procedimientos sancionadores, por violencia política en contra de las mujeres por razón de género, la autoridad resolutora deberá considerar ordenar las medidas de reparación integral que correspondan considerando al menos las siguientes:
 
@@ -4921,13 +4921,13 @@ III. Disculpa pública; y
 
 IV. Medidas de no repetición.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 #### CAPÍTULO III · DEL PROCEDIMIENTO SANCIONADOR
 
 *REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 ###### ARTÍCULO 304.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son órganos competentes en el procedimiento sancionador:
 
@@ -4939,9 +4939,9 @@ Los CONSEJOS MUNICIPALES, en sus respectivos ámbitos de competencia, fungirán 
 
 La Comisión mencionada en la fracción I de este artículo, se integrará por tres Consejeros Electorales, quienes serán designados por el CONSEJO GENERAL para un periodo de tres años. Sus sesiones y procedimientos serán determinados en el reglamento que al efecto apruebe el propio CONSEJO GENERAL, dicha Comisión podrá bajo aprobación del CONSEJO GENERAL facultar al Secretario Ejecutivo del CONSEJO GENERAL o de los CONSEJOS MUNICIPALES para que coadyuve en la sustanciación del presente procedimiento.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 305.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las notificaciones se harán a más tardar dentro de los dos días hábiles siguientes en que se dicten las resoluciones que las motiven y surtirán sus efectos el mismo día de su realización.
 
@@ -4977,9 +4977,9 @@ La notificación de las resoluciones que pongan fin al procedimiento de investig
 
 Los plazos se contarán de momento a momento y si están señalados por días, éstos se considerarán de veinticuatro horas. Durante los procesos electorales todos los días y horas son hábiles. En el caso de las quejas que se inicien antes del proceso electoral, los plazos se computarán por días hábiles, respecto de las que se presenten una vez iniciado aquél, por días naturales.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 306.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son objeto de prueba los hechos controvertidos. No lo será el derecho, los hechos notorios o imposibles, ni aquéllos que hayan sido reconocidos. La Comisión de Denuncias y Quejas, podrá invocar los hechos notorios aunque no hayan sido alegados por el denunciado o por el quejoso. En todo caso, una vez que se haya apersonado el denunciado al procedimiento de investigación, en el desahogo de las pruebas se respetará el principio contradictorio de la prueba, siempre que ello no signifique la posibilidad de demorar el proceso, o el riesgo de que se oculte o destruya el material probatorio.
 
@@ -5013,9 +5013,9 @@ Asimismo, la Comisión de Denuncias y Quejas podrá admitir aquellos elementos p
 
 Los órganos que sustancien el procedimiento podrán hacer uso de los medios de apremio para hacer cumplir sus resoluciones.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 307.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las pruebas admitidas y desahogadas serán valoradas en su conjunto, atendiendo a las reglas de la lógica, la experiencia y de la sana crítica, así como a los principios rectores de la función electoral, con el objeto de que produzcan convicción sobre los hechos denunciados.
 
@@ -5025,27 +5025,27 @@ Las documentales privadas, técnicas, periciales e instrumental de actuaciones, 
 
 En el caso de existir imposibilidad material para compulsar las copias simples que obren en el expediente, éstas tendrán únicamente el valor de un indicio.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 308.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para la resolución expedita de las quejas o denuncias y con el objeto de determinar en una sola resolución sobre dos o más de ellas, procederá decretar la acumulación por litispendencia, conexidad o cuando exista vinculación de dos o más expedientes de procedimientos porque existan varias quejas o denuncias contra un mismo denunciado, respecto de una misma conducta y provengan de una misma causa.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ##### SECCIÓN PRIMERA · DEL PROCEDIMIENTO SANCIONADOR ORDINARIO
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 ###### ARTÍCULO 309.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El procedimiento para el conocimiento de las faltas y aplicación de sanciones administrativas podrá iniciar a instancia de parte o de oficio, cuando cualquier órgano del INSTITUTO tenga conocimiento de la comisión de conductas infractoras.
 
 La facultad de la autoridad electoral para fincar responsabilidades por infracciones administrativas prescribe en el término de tres años, contados a partir de la comisión de los hechos o que se tenga conocimiento de los mismos.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 310.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Cualquier persona podrá presentar quejas o denuncias por presuntas violaciones a la normatividad electoral ante el INSTITUTO; las personas morales lo harán por medio de sus legítimos representantes, en términos de la legislación aplicable y las personas físicas lo harán por su propio derecho.
 
@@ -5083,9 +5083,9 @@ IV. En su caso, determinar y solicitar las diligencias necesarias para el desarr
 
 La Comisión de Denuncias y Quejas contará con un plazo de cinco días para emitir el acuerdo de admisión o propuesta de desechamiento, contado a partir del día en que reciba la queja o denuncia. En caso de que se hubiese prevenido al quejoso, a partir de la recepción del desahogo de la prevención o de la fecha en la que termine el plazo sin que se hubiese desahogado la misma.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 311.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La queja o denuncia será improcedente cuando:
 
@@ -5097,9 +5097,9 @@ III. Por actos o hechos imputados a la misma persona que hayan sido materia de o
 
 IV. Se denuncien actos de los que el INSTITUTO resulte incompetente para conocer; o cuando los actos, hechos u omisiones denunciados no constituyan violaciones al presente CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 312.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Procederá el sobreseimiento de la queja o denuncia, cuando:
 
@@ -5109,9 +5109,9 @@ II. El denunciado sea un partido político que, con posterioridad a la admisión
 
 III. El denunciante presente escrito de desistimiento, siempre y cuando lo exhiba antes de la aprobación del proyecto de resolución por parte de la Secretaría y que a juicio de la misma, o por el avance de la investigación, no se trate de la imputación de hechos graves, ni se vulneren los principios rectores de la función electoral.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 313.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El estudio de las causas de improcedencia o sobreseimiento de la queja o denuncia se realizará de oficio. En caso de advertir que se actualiza una de ellas, la Comisión de Denuncias y Quejas elaborará un proyecto de resolución por el que se proponga el desechamiento o sobreseimiento, según corresponda, presentando al CONSEJO GENERAL el Proyecto para su aprobación o desechamiento.
 
@@ -5119,9 +5119,9 @@ Cuando durante la sustanciación de una investigación la Comisión de Denuncias
 
 La Comisión de Denuncias y Quejas llevará un registro de las quejas desechadas e informará de ello al CONSEJO GENERAL.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 314.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Admitida la queja o denuncia, la Comisión de Denuncias y Quejas emplazará al denunciado, sin perjuicio de ordenar las diligencias de investigación que estime necesarias. Con la primera notificación al denunciado se le correrá traslado con una copia de la queja o denuncia, así como de las pruebas que, en su caso, haya aportado el denunciante o hubiera obtenido a prevención la autoridad que la recibió, concediéndole un plazo de cinco días para que conteste respecto a las imputaciones que se le formulan. La omisión de contestar sobre dichas imputaciones únicamente tiene como efecto la preclusión de su derecho a ofrecer pruebas, sin generar presunción respecto a la veracidad de los hechos denunciados.
 
@@ -5137,9 +5137,9 @@ IV. Los documentos que sean necesarios para acreditar la personería, y
 
 V. Ofrecer y aportar las pruebas con que cuente debiendo relacionar éstas con los hechos o, en su caso, mencionar las que habrán de requerirse por estar en poder de una autoridad y que no le haya sido posible obtener. En este último supuesto, el oferente deberá identificar con toda precisión dichas pruebas.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 315.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La investigación para el conocimiento cierto de los hechos se realizará por el INSTITUTO de forma seria, congruente, idónea, eficaz, expedita, completa y exhaustiva.
 
@@ -5153,9 +5153,9 @@ La Comisión de Denuncias y Quejas podrá solicitar a las autoridades federales,
 
 Las diligencias que se realicen en el curso de la investigación deberán ser efectuadas por la Comisión de Denuncias y Quejas, a través del servidor público o por el apoderado legal que se designe.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 316.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Comisión de Denuncias y Quejas pondrá el expediente a la vista del quejoso y del denunciado para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, procederá a elaborar el proyecto de resolución correspondiente, en un término no mayor a diez días contados a partir del desahogo de la última vista. Vencido el plazo antes mencionado se podrá ampliarlo mediante acuerdo en el que se señalen las causas que lo motiven; la ampliación no podrá exceder de diez días.
 
@@ -5187,13 +5187,13 @@ El Consejero Electoral que disienta de la mayoría podrá formular voto particul
 
 En el desahogo de los puntos de la orden del día en que el CONSEJO GENERAL deba resolver sobre los proyectos de resolución relativos a quejas o denuncias, éstos se agruparán y votarán en un solo acto, salvo que alguno de sus integrantes proponga su discusión por separado.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ##### SECCIÓN SEGUNDA · DEL PROCEDIMIENTO ESPECIAL SANCIONADOR
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 ###### ARTÍCULO 317.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Dentro de los procesos electorales, la Comisión de Denuncias y Quejas instruirá el procedimiento especial establecido por la presente sección, cuando se denuncie la comisión de conductas que:
 
@@ -5225,9 +5225,9 @@ V. Ofrecer y exhibir las pruebas con que se cuente; o en su caso, mencionar las 
 
 VI. En su caso, las medidas cautelares que se soliciten.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 319.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El órgano del INSTITUTO que reciba o promueva la denuncia la remitirá inmediatamente la Comisión de Denuncias y Quejas, para que ésta la examine junto con las pruebas aportadas.
 
@@ -5247,9 +5247,9 @@ Cuando la Comisión de Denuncias y Quejas admita la denuncia, emplazará al denu
 
 La adopción de medidas cautelares las deberá de acordar la Comisión de Denuncias y Quejas, en los términos establecidos en el artículo 315 de este CÓDIGO. Esta decisión podrá ser impugnada ante el TRIBUNAL.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 320.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La audiencia de pruebas y alegatos se llevará a cabo de manera ininterrumpida, en forma oral y será conducida por la Comisión de Denuncias y Quejas, debiéndose levantar constancia de su desarrollo.
 
@@ -5269,9 +5269,9 @@ III. La Comisión de Denuncias y Quejas resolverá sobre la admisión de pruebas
 
 IV. Concluido el desahogo de las pruebas, la Comisión de Denuncias y Quejas concederá en forma sucesiva el uso de la voz al denunciante y al denunciado, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 321.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Celebrada la audiencia, la Comisión de Denuncias y Quejas deberá turnar de forma inmediata el expediente completo, exponiendo en su caso, las medidas cautelares y demás diligencias que se hayan llevado a cabo, al TRIBUNAL, así como un informe circunstanciado.
 
@@ -5291,9 +5291,9 @@ Del informe circunstanciado se enviará una copia al CONSEJO GENERAL para su con
 
 Recibido el expediente, el TRIBUNAL lo substanciará conforme este CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 322.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Cuando las denuncias a que se refiere esta sección tengan como motivo la comisión de conductas referidas a la ubicación física o al contenido de propaganda política o electoral impresa, de aquélla pintada en bardas, o de cualquier otra diferente a la transmitida por radio o televisión, así como cuando se refieran a actos anticipados de precampaña o campaña en que la conducta infractora esté relacionada con ese tipo de propaganda se estará a lo siguiente:
 
@@ -5307,9 +5307,9 @@ Los CONSEJOS MUNICIPALES conocerán y resolverán aquellos asuntos diferentes a 
 
 En los supuestos establecidos en el párrafo primero del presente artículo, si la conducta denunciada constituye una infracción generalizada o reviste gravedad, la Comisión de Denuncias y Quejas podrá atraer el asunto, para su substanciación.
 
-*ADICIONADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
-
 ###### ARTÍCULO 322 BIS.
+
+*ADICIONADO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
 
 En los procedimientos relacionados con violencia política contra las mujeres en razón de género, la Comisión de Denuncias y Quejas, ordenará en forma sucesiva iniciar el procedimiento, así como resolver sobre las medidas cautelares y de protección que fueren necesarias. Cuando las medidas de protección sean competencia de otra autoridad, la Comisión de Denuncias y Quejas dará vista de inmediato para que proceda a otorgarlas conforme a sus facultades y competencias.
 
@@ -5341,15 +5341,15 @@ Cuando la Comisión de Denuncias y Quejas admita la denuncia, emplazará a las p
 
 En lo procedente, el desarrollo de la audiencia de pruebas y alegatos y su traslado al TRIBUNAL se realizarán conforme lo dispuesto en los artículos 320 y 321 del CÓDIGO.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 323.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Será competente para resolver sobre el procedimiento especial sancionador referido en el artículo anterior, el TRIBUNAL.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 324.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El TRIBUNAL, recibirá del INSTITUTO el expediente original formado con motivo de la denuncia y el informe circunstanciado respectivo.
 
@@ -5365,9 +5365,9 @@ IV. Una vez que se encuentre debidamente integrado el expediente, el Magistrado 
 
 V. El Pleno del TRIBUNAL en sesión pública, resolverá el asunto en un plazo de setenta y dos horas contadas a partir de que se haya distribuido el proyecto de resolución.
 
-*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 325.
+
+*REFORMADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las sentencias que resuelvan el procedimiento especial sancionador podrán tener los efectos siguientes:
 
@@ -5383,33 +5383,33 @@ III. Declarar la responsabilidad de la parte denunciada y, en su caso, dar vista
 
 IV. Sobreseer en el procedimiento.
 
-*REFORMADO, DECRETO 315, P.O. 14 DE JUNIO DE 2014*
-
 #### CAPÍTULO IV · DE LOS DELITOS ELECTORALES
+
+*REFORMADO, DECRETO 315, P.O. 14 DE JUNIO DE 2014*
 
 ###### ARTÍCULO 326.
 
 DEROGADO. DECRETO 320, P.O. 43, 29 JUNIO 2017.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 327.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 A los servidores públicos, funcionarios electorales y ciudadanos en general que incurran en algún delito previsto por la Ley General en Materia de Delitos Electorales, además de las penas establecidas en dicho ordenamiento, se les podrán aplicar las sanciones establecidas por la Ley Estatal de Responsabilidades de los Servidores Públicos.
 
-*ADICIONADO CON EL TÍTULO, CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2014*
-
 ## LIBRO SÉPTIMO · DE LAS CANDIDATURAS INDEPENDIENTES
+
+*ADICIONADO CON EL TÍTULO, CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2014*
 
 ### TÍTULO ÚNICO · DE LAS CANDIDATURAS INDEPENDIENTES
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2014*
-
 #### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
-*REFORMADO PRIMER PÁRRAFO, DECRETO 331, P.O. 40, 30 DE JUNIO DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2014*
 
 ###### ARTÍCULO 328.
+
+*REFORMADO PRIMER PÁRRAFO, DECRETO 331, P.O. 40, 30 DE JUNIO DE 2023*
 
 Los ciudadanos colimenses podrán participar como candidatos de manera independiente de los PARTIDOS POLÍTICOS, será libre de discriminación alguna por razón de género, discapacidad, de la diversidad sexual y otros grupos vulnerables, debiendo sujetarse a los requisitos, condiciones obligaciones y términos que establece la LGIPE y este CÓDIGO, de conformidad con el procedimiento previsto en este título, teniendo el derecho a ser registrados dentro del proceso electoral local para ocupar alguno de los siguientes cargos de elección popular:
 
@@ -5425,13 +5425,13 @@ El financiamiento público y privado que utilicen los candidatos independientes,
 
 En lo no previsto en este Título para los candidatos independientes se aplicarán, en forma supletoria, las disposiciones establecidas en este CÓDIGO para los candidatos de PARTIDOS POLÍTICOS.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 JUNIO 2014*
-
 #### CAPÍTULO II · DEL PROCESO DE SELECCIÓN DE CANDIDATOS INDEPENDIENTES
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 JUNIO 2014*
 
 ###### ARTÍCULO 329.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El proceso de selección de candidaturas independientes inicia con la Convocatoria que emita el CONSEJO GENERAL y concluye con la declaratoria de candidatos independientes que serán registrados.
 
@@ -5451,15 +5451,15 @@ La persona que participe o, en su caso, sea registrada como candidata independie
 
 El Consejo General implementará las acciones necesarias para que dentro de la Convocatoria de candidaturas independientes que a efecto se expida, se garantice la participación de la población indígena, personas con discapacidad, personas de la diversidad sexual y otros grupos vulnerables, y debiendo de observar que en la conformación de planillas de Ayuntamiento se cumplan los porcentajes a que se refiere el artículo 51 del presente CÓDIGO.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 330.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Durante la primera quincena del mes de diciembre del año anterior a la elección, el CONSEJO GENERAL aprobará el Reglamento y la Convocatoria para que los interesados que lo deseen y cumplan los requisitos correspondientes, participen en el proceso de selección.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 331.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La Convocatoria deberá de contar, por lo menos con los siguientes elementos:
 
@@ -5477,23 +5477,23 @@ V. La forma de llevar a cabo el cómputo de dichos respaldos, y
 
 VI. Los términos para el rendimiento de cuentas de gastos de precampaña, la procedencia legal de su origen y destino, así como los topes de gastos de precampaña, en base a los lineamientos que para tal efecto determine el INE.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 332.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 A más tardar el 05 de enero del año de la elección, el CONSEJO GENERAL deberá publicar la Convocatoria a que se refiere el artículo anterior, en al menos dos medios de comunicación impresos de mayor circulación en la entidad y en la página de internet del INSTITUTO.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 333.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los ciudadanos interesados en obtener su registro como aspirantes a candidatos independientes deberán presentar la solicitud en los términos y lugares que determine la Convocatoria.
 
 El registro de aspirantes a candidaturas independientes se deberá realizar durante los diez días posteriores a la publicación de la convocatoria a que se refiere el párrafo anterior, el aspirante solo podrá competir en un mismo proceso electoral para obtener el respaldo de una candidatura independiente, sin poder participar en ningún otro proceso de selección de candidato.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 334.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La solicitud deberá presentarse de manera individual en el caso de la elección de GOBERNADOR, por fórmula en el caso de Diputados y por planilla en el de Ayuntamientos, de conformidad con los requisitos siguientes:
 
@@ -5525,9 +5525,9 @@ IX. Designación de domicilio para oír y recibir notificaciones, el que se ubic
 
 Para efectos de la fracción VII de este artículo, no se podrán utilizar los colores que el Consejo General del INE apruebe para la impresión de las boletas electorales.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 335.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Para efectos del artículo anterior, el INSTITUTO facilitará los formatos de solicitud de registro respectivos, que deberán acompañarse, por cada uno de los solicitantes, de la siguiente documentación:
 
@@ -5553,17 +5553,17 @@ VII. Los formatos de la declaración de situación patrimonial y de no conflicto
 
 VIII. Manifestación escrita, bajo protesta de decir verdad, que cumple con los requisitos señalados por la CONSTITUCIÓN para el cargo de elección popular de que se trate.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 336.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Recibidas las solicitudes de registro de aspirantes a candidaturas independientes por el órgano electoral que corresponda, verificará el cumplimiento de los requisitos señalados en la CONSTITUCIÓN, el CÓDIGO y en el reglamento que para tal efecto se haya emitido.
 
 Si de la verificación realizada se advierte la omisión de uno o varios requisitos, el órgano electoral correspondiente, notificarán personalmente al interesado, o al representante designado, dentro de las siguientes 24 horas para que, en un plazo igual, subsane el o los requisitos omitidos. En caso de no cumplir con dicha prevención en tiempo o en forma, el órgano respectivo desechará de plano la solicitud respectiva.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 337.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El CONSEJO GENERAL deberá emitir los acuerdos definitivos relacionados con el registro de aspirantes a candidaturas que procedan, a más tardar el 17 de enero del año de la elección.
 
@@ -5571,27 +5571,27 @@ El CONSEJO GENERAL deberá emitir los acuerdos definitivos relacionados con el r
 
 Dichos acuerdos se notificarán personalmente a todos los interesados, dentro de las veinticuatro horas siguientes, además de fijarse en los estrados del órgano electoral que corresponda y en la página de Internet del INSTITUTO.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 338.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 La etapa de obtención del respaldo ciudadano iniciará el 25 de enero y concluirá a más tardar el día 23 de febrero del año de la elección tratándose del cargo de GOBERNADOR, tratándose del cargo de Diputados locales y miembros del Ayuntamiento iniciará el 3 de febrero y concluirá a más tardar el 22 de febrero.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 339.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los aspirantes registrados podrán llevar a cabo acciones para obtener el respaldo de la ciudadanía, mediante manifestaciones personales, cumpliendo los requisitos que establece este CÓDIGO. Dichas acciones no podrán durar más de 30 días para el cargo de GOBERNADOR y 20 días tratándose para el cargo de diputados y ayuntamientos, dichas acciones deberán celebrarse en los plazos comprendidos en el artículo anterior.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 340.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Las manifestaciones de respaldo para cada uno de los aspirantes, según el tipo de cargo al que se aspire, se recibirán en los lugares que señale la convocatoria.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 341.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son derechos de los aspirantes registrados:
 
@@ -5605,9 +5605,9 @@ IV. Realizar actos y propaganda conforme a lo dispuesto en este Título, y
 
 V. Designar representantes ante los órganos del INSTITUTO que correspondan, a efecto de vigilar el procedimiento de obtención del respaldo ciudadano.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 342.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son obligaciones de los aspirantes registrados:
 
@@ -5633,9 +5633,9 @@ X. Retirar la propaganda utilizada, dentro de los tres días posteriores a la fi
 
 XI. Las demás que establezcan este CÓDIGO y los ordenamientos electorales aplicables.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 343.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Los ciudadanos que decidan apoyar a un determinado aspirante a candidato independiente, deberán hacerlo por escrito, utilizando los formatos de respaldo aprobados por el CONSEJO GENERAL, acompañando a los mismos copia de su CREDENCIAL, conforme a las siguientes reglas:
 
@@ -5651,9 +5651,9 @@ V. Los formatos de respaldo para aspirantes a los ayuntamientos serán presentad
 
 En la convocatoria y el reglamento se establecerán lineamientos para la adecuada recepción de los formatos de respaldo, incluyendo, en su caso, la instalación de módulos que acuerde el CONSEJO GENERAL.
 
-*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
-
 ###### ARTÍCULO 344.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 JUNIO 2017*
 
 Los escritos de respaldo ciudadano serán nulos en los siguientes casos:
 
@@ -5671,9 +5671,9 @@ IV. Cuando los ciudadanos que las expidan hayan sido dados de baja de la LISTA, 
 
 V. Cuando los ciudadanos que las expidan no correspondan al ámbito estatal, distrital o municipal según sea el caso por el que el aspirante pretenda competir.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 345.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Al concluir el plazo para que los ciudadanos manifiesten su respaldo a favor de alguno de los aspirantes a candidatos independientes, iniciará la etapa de declaratoria de quienes tendrán derecho a registrarse como candidatos independientes, según el tipo de elección de que se trate, la cual será emitida por el CONSEJO GENERAL.
 
@@ -5685,27 +5685,27 @@ I. El INSTITUTO verificará la cantidad de manifestaciones de apoyo válidas obt
 
 II. De todos los aspirantes registrados a un mismo cargo de elección popular, solamente tendrá derecho a registrarse como candidato independiente aquel que de manera individual, por fórmula o planilla, según sea el caso, haya obtenido la mayoría de las manifestaciones de apoyo válidas, siempre y cuando dicho apoyo sea igual o mayor del 3% del último corte de la LISTA de la demarcación territorial de la elección que corresponda.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 346.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los aspirantes a candidatos independientes que tengan derecho a registrarse como tales, tendrán la obligación de presentar un informe detallado en el que acrediten el origen lícito de los recursos que hayan utilizado en la obtención del respaldo ciudadano, incluyendo la identificación y monto aportado por cada persona. Asimismo, dicho informe deberá dar cuenta del destino de los recursos erogados para tales propósitos, conforme los lineamientos que para tal efecto expida el INE.
 
 En caso de contravención en este artículo, se sancionará conforme lo previsto por la LEGIPE, este CÓDIGO y demás normatividad aplicable.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DECRETO 315, P.O. 14 JUNIO 2014*
-
 #### CAPÍTULO III · DEL REGISTRO DE LAS CANDIDATURAS INDEPENDIENTES
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DECRETO 315, P.O. 14 JUNIO 2014*
 
 ###### ARTÍCULO 347.
 
-Para obtener su registro, los ciudadanos que hayan sido seleccionados como candidatos independientes en términos del Capítulo anterior, de manera individual en el caso de GOBERNADOR, mediante fórmulas o planillas en el caso de diputados de mayoría relativa o miembros de ayuntamientos, respectivamente, deberán presentar su solicitud dentro de los plazos a que se refiere el artículo 162 de este CÓDIGO.
-
 *ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
+Para obtener su registro, los ciudadanos que hayan sido seleccionados como candidatos independientes en términos del Capítulo anterior, de manera individual en el caso de GOBERNADOR, mediante fórmulas o planillas en el caso de diputados de mayoría relativa o miembros de ayuntamientos, respectivamente, deberán presentar su solicitud dentro de los plazos a que se refiere el artículo 162 de este CÓDIGO.
+
 ###### ARTÍCULO 348.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los ciudadanos que hayan obtenido el derecho a registrarse como candidatos independientes, al momento de solicitar el mismo, deberán cumplir con los siguientes requisitos:
 
@@ -5729,15 +5729,15 @@ V. Contar con una página de Internet para difundir sus actos de campaña y de p
 
 Para efectos de la fracción III de este artículo, no se podrán utilizar los colores que el INE apruebe para la impresión de las boletas electorales.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 349.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Recibida la solicitud de registro por el órgano electoral que corresponda, se observarán las mismas reglas para el registro de candidaturas que contempla en el Titulo Segundo del Libro Cuarto este CÓDIGO.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 350.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El registro como candidato independiente será negado en los siguientes supuestos:
 
@@ -5747,25 +5747,25 @@ II. Cuando la solicitud de registro se haya presentado fuera de los plazos previ
 
 III. Cuando no se haya satisfecho cualquiera de los requisitos para la procedencia del registro a que se refiere el artículo 348 de este CÓDIGO o cuando el desahogo a este último se haya presentado de manera extemporánea.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 351.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 El CONSEJO GENERAL deberá resolver la procedencia o improcedencia del registro de la candidatura independiente respectiva, en las fechas de sesión prevista para los candidatos de los PARTIDOS POLITICOS, según la modalidad de elección de que se trate.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 352.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los candidatos independientes que obtengan su registro no podrán ser sustituidos en ninguna de las etapas del proceso electoral.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DEC. 315, P.O. 14 DE JUNIO DE 2014*
-
 #### CAPÍTULO CUARTO · DE LAS PRERROGATIVAS, DERECHOS Y OBLIGACIONES DE LOS CANDIDATOS INDEPENDIENTES
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DEC. 315, P.O. 14 DE JUNIO DE 2014*
 
 ###### ARTÍCULO 353.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son prerrogativas y derechos de los candidatos independientes registrados:
 
@@ -5785,9 +5785,9 @@ VII. Solicitar a los órganos electorales copia de la documentación electoral, 
 
 VIII. Las demás que les otorgue este CÓDIGO y los ordenamientos electorales, en lo conducente, a los candidatos de los PARTIDOS POLITICOS.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 354.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Son obligaciones de los candidatos independientes registrados:
 
@@ -5821,9 +5821,9 @@ X. Proporcionar la dirección de su página de Internet en la que difundirán su
 
 XI. Las demás que establezcan este CÓDIGO y los ordenamientos electorales, en lo conducente, a los candidatos de los partidos políticos, coaliciones y candidaturas comunes.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 355.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 En el caso de que se registre candidato independiente al cargo de GOBERNADOR, éste tendrá derecho a recibir como financiamiento público el monto que corresponda como si se tratara de un partido político de nueva creación, en los términos del artículo 64 de este CÓDIGO.
 
@@ -5831,15 +5831,15 @@ Los candidatos independientes a los Ayuntamientos tendrán en conjunto derecho a
 
 La misma regla aplicará para los candidatos independientes registrados a diputados por mayoría relativa.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 356.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los candidatos independientes que no utilicen la totalidad del financiamiento público que les sea otorgado para gastos de campaña deberán reintegrar el remanente al INSTITUTO, dentro del plazo de diez días posteriores a la fecha de la jornada electoral. El trámite a seguir para tales efectos será notificado a los candidatos independientes o sus representantes mediante oficio, en la misma fecha en que dicho financiamiento sea puesto a su disposición.
 
-*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
-
 ###### ARTÍCULO 357.
+
+*ADICIONADO DECRETO 315, P.O. 28, 14 JUNIO 2014*
 
 Los aspirantes o candidatos independientes que incumplan con la normatividad electoral que les resulte aplicable, podrán ser sancionados en términos de este CÓDIGO, con independencia de la responsabilidad penal que en su caso pudiere resultar.
 

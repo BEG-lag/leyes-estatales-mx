@@ -29,9 +29,9 @@ Objeto
 
 Esta Ley tiene por objeto prevenir, atender y erradicar todas las formas de discriminación que se ejerzan en contra de cualquier persona, a través del establecimiento de políticas públicas que permitan modificar las circunstancias que limiten el reconocimiento, respeto, promoción y garantía del goce y ejercicio de los derechos humanos en los términos del artículo 1 de la Constitución Política de los Estados Unidos Mexicanos, así como promover la igualdad de oportunidades y de trato.
 
-*REFORMADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 29 DE FEBRERO DE 2024*
 
 Obligaciones de las autoridades en la aplicación de esta Ley
 
@@ -225,9 +225,9 @@ Serán prioritariamente aplicables hacia personas pertenecientes a pueblos y com
 
 Se tomará en cuenta la edad de las personas para aplicarlas a niñas, niños y adolescentes y personas adultas mayores en ámbitos relevantes.
 
-*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 11 bis.
+
+*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
 
 Señalética que prohíbe la discriminación
 
@@ -239,9 +239,9 @@ Asimismo, contendrá los números telefónicos de la unidad administrativa de la
 
 La señalética considerará los ajustes razonables para garantizar que la leyenda sea accesible a todas las personas, incluyendo a aquellas con discapacidad o en condición de vulnerabilidad.
 
-*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 11 ter.
+
+*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
 
 Capacitación
 
@@ -347,9 +347,9 @@ Los integrantes a que se refieren las fracciones I, X y XI de este artículo, du
 
 Por cada integrante del Consejo habrá un suplente quien lo cubrirá en sus ausencias.
 
-*REFORMADO, P.O. 25 DE JUNIO DEL 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 25 DE JUNIO DEL 2025*
 
 Carácter honorífico de los cargos del Consejo
 
@@ -493,9 +493,9 @@ Asesoría a personas discriminadas
 
 El Consejo proporcionará a las personas que presuntamente hayan sido discriminadas, asesoría respecto a los derechos que les asisten y los medios para hacerlos valer y, en su caso, les canalizará ante las instancias correspondientes en la defensa de los citados derechos en los términos establecidos en el reglamento.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Actuación del Consejo a petición de parte o de manera oficiosa
 

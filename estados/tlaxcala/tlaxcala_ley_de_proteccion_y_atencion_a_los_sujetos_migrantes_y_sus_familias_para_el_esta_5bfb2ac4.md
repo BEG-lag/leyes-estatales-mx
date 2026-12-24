@@ -21,9 +21,9 @@ congress_last_reform: '2020-02-24'
 
 Las disposiciones de esta Ley son de orden público, de interés social y de observancia general en el Estado de Tlaxcala y tiene por objeto proteger, promover y garantizar los derechos de los sujetos migrantes y sus familias, así como establecer las garantías para su protección, de acuerdo a la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales y demás instrumentos que en la materia México sea parte, la Ley de Migración Federal, la Constitución Política del Estado Libre y Soberano de Tlaxcala, y demás Leyes aplicables, otorgando a las personas la protección más amplia y pleno respeto de sus derechos, así como disponer la implementación de políticas públicas a favor de los Sujetos Migrantes y sus familias, en el marco de una valoración integral de los derechos humanos y lo establecido en el Programa Especial de Migración.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2020*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2020*
 
 Para efectos de esta Ley se entenderá por:
 
@@ -73,15 +73,15 @@ e) No inmigrante. Persona extranjera, que se establece de manera temporal en el 
 
 f) Migrante retornado. Migrante que regresa a su país de origen. La migración de retorno puede ser resultado de un proceso de devolución o por una decisión voluntaria. En el contexto de este programa, se incluye en el análisis de la migración de retorno a las familias de las personas migrantes.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
 
 La aplicación de esta Ley corresponde al titular del Poder Ejecutivo del Estado, a través de la Dirección de Atención a Migrantes, las dependencias y entidades de la administración pública estatal; así como a los ayuntamientos en el ámbito de su competencia con el auxilio de los poderes Legislativo y Judicial, y los organismos públicos autónomos.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2020*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2020*
 
 En el Estado de Tlaxcala todos los sujetos migrantes y sus familias tienen derecho a ser tratados sin discriminación y con el debido respeto a sus derechos humanos en términos del párrafo quinto del artículo 1º de la Constitución Política de los Estados Unidos Mexicanos, con especial atención a grupos vulnerables. Los derechos previstos en esta Ley, se establecen de manera enunciativa y no limitativa.
 
@@ -93,9 +93,9 @@ En ningún caso una situación migratoria irregular preconfigurará por sí mism
 
 El Poder Ejecutivo del Estado diseñará, instrumentará y aplicará la política pública local en materia migratoria, acorde con su realidad estatal y regional, asimismo coadyuvará con el Poder Ejecutivo Federal en la determinación de la política migratoria del país en su parte operativa, tomando en consideración la tradición humanitaria de México y su compromiso indeclinable con los derechos humanos y sus garantías, así como con el desarrollo social, económico y político y la seguridad humana.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
 
 En la aplicación de esta Ley, la Dirección podrá auxiliarse y coordinarse con las demás dependencias y entidades de la administración pública federal, estatal y con los ayuntamientos, cuyas atribuciones estén vinculadas con el objeto de esta Ley.
 
@@ -163,21 +163,21 @@ XXVI. Los demás que establezcan esta Ley, su Reglamento y demás disposiciones 
 
 #### CAPÍTULO III · DE LAS POLÍTICAS DE ATENCIÓN A LOS SUJETOS MIGRANTES Y SUS FAMILIAS
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
 
 Las dependencias y entidades de la administración pública estatal, en ejercicio de sus respectivas atribuciones, y en coordinación con la Dirección, diseñarán e implementarán políticas públicas y programas especiales para la protección, prevención y atención de los sujetos migrantes y sus familias en materia de salud, educación, cultura, equidad y género, desarrollo rural, desarrollo económico, desarrollo social, turismo y las demás que sean competencia del Ejecutivo Estatal para crear condiciones sociales y económicas que favorezcan el retorno voluntario de los sujetos migrantes y el desarrollo de las comunidades de origen, con especial atención a las familias de aquellos en apego al Programa Estatal de Migración, a fin de lograr la reintegración familiar y la garantía de sus derechos.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
 
 La Dirección, creará y mantendrá actualizado un registro estatal de los sujetos migrantes como un instrumento para el diseño e implementación de políticas públicas, para la atención y seguimiento de los sujetos migrantes que salen del territorio estatal y nacional, así como de aquéllos que llegan al territorio del Estado, sean nacionales o extranjeros. Además cada tres años, realizara un diagnóstico que sirva como base para la elaboración de políticas públicas en la materia, las cuales serán parte del Programa Estatal de Migración, en el que se definirán los ejes, objetivos e indicadores de la política migratoria del Estado de Tlaxcala para atender de manera eficaz el fenómeno de movilidad humana.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2018*
 
 En la creación y actualización del Registro, la Dirección protegerá los datos personales de los sujetos migrantes, según lo establecido en la legislación de la materia.
 
@@ -243,19 +243,19 @@ VII. Reconocer, promover, garantizar y respetar las acciones en materia de derec
 
 VIII. Las demás que le confieren las normas jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE AGOSTO DE 2018*
-
 ##### Sección Segunda · De la Dirección de Atención a Migrantes
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE AGOSTO DE 2018*
 
 ###### Artículo 15.
 
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
+
 Se crea la Dirección de Atención a Migrantes, como órgano dependiente del Despacho del Gobernador, la cual tendrá por objeto planear, programar, coordinar y ejecutar acciones específicas que garanticen la aplicación y cumplimiento de esta ley, así como de la rectoría de las políticas públicas en materia de los Sujetos Migrantes y sus Familias en el ejercicio pleno de sus derechos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2018*
 
 La Dirección, tendrá las facultades y atribuciones siguientes:
 
@@ -313,9 +313,9 @@ XXIII. Las demás que le otorguen esta Ley y otros ordenamientos.
 
 (DEROGADO, P.O. 30 DE AGOSTO DE 2018)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 30 DE AGOSTO DE 2018*
-
 ##### Sección Tercera · Del Gobierno y la Administración del Instituto.
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 30 DE AGOSTO DE 2018*
 
 ###### Artículo 19.
 
@@ -341,25 +341,25 @@ XXIII. Las demás que le otorguen esta Ley y otros ordenamientos.
 
 (DEROGADO, P.O. 30 DE AGOSTO DE 2018)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE AGOSTO DE 2018*
-
 ##### Sección Cuarta · De la Dirección General
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE AGOSTO DE 2018*
 
 ###### Artículo 25.
 
-El Director o Directora General será el responsable de ejecutar las políticas públicas en materia de los sujetos migrantes y sus familias, quien será auxiliado por las unidades administrativas que establezca en (sic) el Reglamento Interior del Despacho del Gobernador.
-
 *REFORMADO, P.O. 30 DE AGOSTO DE 2018*
+
+El Director o Directora General será el responsable de ejecutar las políticas públicas en materia de los sujetos migrantes y sus familias, quien será auxiliado por las unidades administrativas que establezca en (sic) el Reglamento Interior del Despacho del Gobernador.
 
 ###### Artículo 26.
 
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
+
 El Director o Directora será nombrado y removido libremente por el Titular del Poder Ejecutivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2018*
 
 Para ser Director o Directora General, además de los señalados en el artículo 18 de la Ley Orgánica de la Administración Pública del Estado de Tlaxcala, se requieren (sic) lo siguiente:
 
@@ -387,9 +387,9 @@ IV. Las demás que señale esta Ley, su Reglamento y demás disposiciones juríd
 
 ##### Sección Sexta · De las Autoridades Estatales Auxiliares.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2018*
 
 Serán autoridades auxiliares para el cumplimiento de esta Ley: Comisión Estatal de Seguridad, Secretaría de Salud, Secretaría de Educación Pública, Secretaría de Turismo, Secretaría de Desarrollo Económico, Dirección del Trabajo y Previsión Social, la Procuraduría General de Justicia, el DIF, el Instituto Tlaxcalteca de la Cultura, el Instituto Tlaxcalteca de la Juventud y el Instituto Estatal de la Mujer, las cuales realizarán las funciones que establezca esta Ley y el Reglamento de la presente Ley.
 

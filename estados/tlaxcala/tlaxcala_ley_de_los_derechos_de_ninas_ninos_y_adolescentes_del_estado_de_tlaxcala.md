@@ -41,9 +41,9 @@ Esta ley deberá aplicarse conjuntamente con la Constitución Política de los E
 
 A falta de disposición expresa en los ordenamientos referidos en el párrafo anterior, se aplicarán los principios generales que deriven de dichas normatividades y, a falta de éstos, a los principios generales del derecho, privilegiando en todo momento los principios rectores de esta Ley, en especial el interés superior de la niñez.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 3.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -147,9 +147,9 @@ II. Promover la participación, tomar en cuenta la opinión y considerar los asp
 
 III. Establecer mecanismos transparentes de seguimiento y evaluación de la implementación de políticas, programas gubernamentales, legislación y compromisos derivados de tratados internacionales en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
 
 El interés superior de la niñez deberá ser considerado de manera primordial en la toma de decisiones sobre una cuestión debatida que involucre niñas, niños y adolescentes. Cuando se presenten diferentes interpretaciones, se atenderá a lo establecido en la Constitución y en los tratados internacionales de que México forma parte.
 
@@ -395,9 +395,9 @@ Cuando las autoridades tengan conocimiento de casos de niñas, niños y adolesce
 
 Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en territorio nacional, o haya sido trasladado legalmente pero retenido ilícitamente, las autoridades, en el ámbito de sus respectivas competencias, estarán obligadas a coadyuvar en su localización, a través de los programas para la búsqueda, localización y recuperación, así como en la adopción de todas las medidas necesarias para prevenir que sufran mayores daños y en la sustanciación de los procedimientos de urgencia necesarios para garantizar su restitución inmediata, cuando la misma resulte procedente conforme a los tratados internacionales en materia de sustracción de menores.
 
-*REFORMADO, P.O. 25 DE AGOSTO DEL 2020*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 25 DE AGOSTO DEL 2020*
 
 El Sistema Estatal DIF, a través de la Procuraduría, deberá otorgar medidas especiales de protección de niñas, niños y adolescentes que se encuentren en situación de desamparo familiar.
 
@@ -451,9 +451,9 @@ Cuando se verifique cualquier tipo de violación a los derechos de niñas, niño
 
 Los procedimientos de adopción se tramitarán conforme a lo dispuesto por la Ley de Adopciones del Estado de Tlaxcala.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
 
 Corresponde al Sistema Estatal DIF, a través de la Procuraduría:
 
@@ -467,9 +467,9 @@ III. Contar con un sistema de información y registro, permanentemente actualiza
 
 Los sistemas municipales DIF, en el ámbito de su competencia, deberán implementar un sistema de información semejante al referido en la fracción III del párrafo anterior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
 
 En materia de adopciones, además de lo establecido en la Ley de Adopciones para el Estado de Tlaxcala y su Reglamento, se observará lo siguiente:
 
@@ -589,9 +589,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 Las niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, tanto físico como mental, material, espiritual, ético, cultural y social.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2024*
 
 Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, así como a quienes los tengan bajo su atención y cuidado, la obligación primordial de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades, en el ámbito de sus respectivas competencias, coadyuvaran a dicho fin mediante la adopción de las medidas necesarias.
 
@@ -713,9 +713,9 @@ El Sistema Estatal de Salud deberá comisionar al personal médico especializado
 
 En todos los casos se respetará el derecho a la intimidad de niñas, niños y adolescentes.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2021*
-
 ###### Artículo 50 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2021*
 
 En lo que se refiere a la sana alimentación de niñas, niños y adolescentes quedan prohibidas las siguientes acciones:
 
@@ -1209,31 +1209,31 @@ El Instituto Nacional de Migración, Delegación Tlaxcala, deberá proporcionar 
 
 En ningún caso una situación migratoria irregular de niña, niño o adolescente, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2026*
-
 #### Capítulo XXI · Derecho al Acceso a las Tecnologías de Información y Comunicación
 
 *ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2026*
 
 ###### Artículo 97 Bis.
 
-Las niñas, niños y adolescentes gozan del derecho de acceso universal a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, dispuestos por la Constitución Política de los Estados Unidos Mexicanos y en la Ley en Materia de Telecomunicaciones y Radiodifusión.
-
 *ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2026*
+
+Las niñas, niños y adolescentes gozan del derecho de acceso universal a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, dispuestos por la Constitución Política de los Estados Unidos Mexicanos y en la Ley en Materia de Telecomunicaciones y Radiodifusión.
 
 ###### Artículo 97 Ter.
 
-El Estado garantizará a niñas, niños y adolescentes su integración a la sociedad de la información y el conocimiento, acorde a los fines establecidos en el artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, mediante una política de inclusión digital universal en condiciones de equidad, asequibilidad, disponibilidad, accesibilidad y calidad.
-
 *ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2026*
+
+El Estado garantizará a niñas, niños y adolescentes su integración a la sociedad de la información y el conocimiento, acorde a los fines establecidos en el artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, mediante una política de inclusión digital universal en condiciones de equidad, asequibilidad, disponibilidad, accesibilidad y calidad.
 
 ###### Artículo 97 Quater.
 
-Las niñas, niños y adolescentes tienen derecho al acceso y uso seguro del Internet como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables.
-
 *ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2026*
 
+Las niñas, niños y adolescentes tienen derecho al acceso y uso seguro del Internet como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables.
+
 ###### Artículo 97 Quinquies.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2026*
 
 El Estado garantizará el acceso y uso seguro del Internet promoviendo políticas de prevención, protección, atención y sanción del ciberacoso y de todas las formas de violencia que causen daño a su intimidad, privacidad, seguridad o dignidad realizada mediante el uso de tecnologías de la información y la comunicación, sin afectar los derechos previstos en esta Ley.
 
@@ -1359,9 +1359,9 @@ La niña, niño o adolescente deberá contar con expediente completo para efecto
 
 Igualmente, se le deberá garantizar la protección de sus datos personales conforme a la legislación aplicable y hacer de su conocimiento, en todo momento, su situación legal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
-
 ###### Artículo 106.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
 
 Son obligaciones de las personas titulares o responsables legales de los centros de asistencia social:
 
@@ -1549,13 +1549,13 @@ XI. Impulsar la participación de las organizaciones privadas dedicadas a la pro
 
 XII. Las demás que establezcan los ordenamientos del Estado y aquéllas que deriven de los acuerdos que, de conformidad con la presente Ley y la Ley General, se asuman en el Sistema Nacional DIF y en el Sistema Estatal DIF.
 
-*REFORMADA DENOMINACIÓN, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 #### Capítulo II · De las Procuradurías para la Protección de Niñas, Niños y Adolescentes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
+*REFORMADA DENOMINACIÓN, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Para garantizar una efectiva promoción, prevención, protección y restitución de los derechos de niñas, niños y adolescentes, el Estado de Tlaxcala contará con una Procuraduría Estatal y sesenta Procuradurías Municipales para la Protección de Niñas, Niños y Adolescentes las cuales formarán parte de la estructura del Sistema Estatal DIF y los Sistemas Municipales DIF, respectivamente.
 
@@ -1563,9 +1563,9 @@ En el ejercicio de sus funciones, la Procuraduría podrá solicitar el auxilio d
 
 Para la debida determinación, coordinación de la ejecución y seguimiento de las medidas de protección integral y restitución de los derechos de niñas, niños y adolescentes, la Procuraduría deberá establecer contacto y trabajar conjuntamente con las autoridades de asistencia social, de servicios de salud, de educación, de protección social, de cultura, deporte y con todas aquellas con las que sea necesario para garantizar los derechos de niñas, niños y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 114.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Procuraduría tendrá las atribuciones siguientes:
 
@@ -1649,9 +1649,9 @@ V. Acordar y coordinar con las instituciones que corresponda el cumplimiento del
 
 VI. Dar seguimiento a cada una de las acciones del plan de restitución de derechos, hasta cerciorarse de que todos los derechos de la niña, niño o adolescente se encuentren garantizados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
-
 ###### Artículo 116.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DEL 2020*
 
 La persona titular de la Procuraduría será designada y removida libremente por la persona titular del Sistema Estatal DIF.
 
@@ -1671,19 +1671,19 @@ III. Contar con cédula profesional expedida por la autoridad competente, y
 
 IV. Contar con una experiencia mínima de dos años en asuntos relacionados con niñez y adolescencia, así como en materia familiar, penal, administrativa y de derechos humanos.
 
-*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 #### Capítulo III · De las Procuradurías Municipales para la Protección de Niñas, Niños y Adolescentes
 
 *ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 116 Bis.
 
-Los sesenta Ayuntamientos que integran el Estado de Tlaxcala deberán contar con una Procuraduría Municipal para la Protección de Niñas, Niños y Adolescentes, la cual tendrá por objeto garantizar, prevenir, procurar, proteger y restituir los derechos de las personas menores de edad que se encuentren en sus respectivas demarcaciones.
-
 *ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
+Los sesenta Ayuntamientos que integran el Estado de Tlaxcala deberán contar con una Procuraduría Municipal para la Protección de Niñas, Niños y Adolescentes, la cual tendrá por objeto garantizar, prevenir, procurar, proteger y restituir los derechos de las personas menores de edad que se encuentren en sus respectivas demarcaciones.
+
 ###### Artículo 116 Ter.
+
+*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las Procuradurías Municipales
 
@@ -1695,9 +1695,9 @@ II. Un grupo interdisciplinario integrado por profesionales de las áreas de der
 
 La designación y contratación del personal corresponderá de manera directa a los ayuntamientos, dentro de los primeros treinta días naturales posteriores al inicio de la administración, debiendo notificar de inmediato a la Procuraduría.
 
-*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 116 Quáter.
+
+*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Para la designación de las personas titulares de las Procuradurías Municipales, se deberá cumplir con los requisitos que establece el artículo 116 de la presente Ley.
 
@@ -1711,9 +1711,9 @@ c) Título de licenciatura que corresponda, legalmente expedido por institución
 
 d) Cédula profesional expedida por la autoridad competente.
 
-*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 116 Quinquies.
+
+*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las Procuradurías Municipales tendrán las atribuciones siguientes:
 
@@ -1749,9 +1749,9 @@ XIV. Las demás que determine la Procuraduría para su auxilio emergente.
 
 #### Capítulo I · Del Sistema Estatal de Protección Integral de los Derechos de Niñas, Niños y Adolescentes
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2026*
 
 El Sistema Estatal de Protección Integral, estará conformado por:
 
@@ -1781,9 +1781,9 @@ VI. La persona titular de la Presidencia de la Comisión de Derechos Humanos, Gr
 
 VII. Las personas representantes de la sociedad civil, nombradas por quienes integren el Sistema Estatal de Protección Integral.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2024*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2024*
 
 El Sistema Estatal de Protección Integral contará con una Secretaría Ejecutiva, adscrita a la Secretaría de Gobierno, la cual estará encargada de la coordinación operativa del Sistema Estatal de Protección Integral, y tendrá las atribuciones siguientes:
 
@@ -1873,15 +1873,15 @@ XX. Auxiliar a la Procuraduría en las medidas urgentes de protección que ésta
 
 XXI. Las demás que les otorguen otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2024*
-
 ###### Artículo 120 Bis.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2024*
 
 Para el mejor cumplimiento de sus funciones, el Sistema Estatal de Protección Integral podrá constituir comisiones encargadas de atender asuntos o materias específicas y emitirá los lineamientos para su integración, organización y funcionamiento, los cuales deberán ser publicados en el Periódico Oficial del Gobierno del Estado.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2024*
-
 ###### Artículo 120 Ter.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2024*
 
 El Sistema Estatal de Protección Integral, contará con un órgano consultivo de apoyo, en los que participarán las autoridades competentes y representantes de los sectores social y privado, para la implementación y aplicación de programas.
 

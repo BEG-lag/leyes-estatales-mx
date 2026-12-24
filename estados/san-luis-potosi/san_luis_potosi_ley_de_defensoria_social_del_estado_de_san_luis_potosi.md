@@ -19,65 +19,65 @@ congress_last_reform: '2006-09-12'
 
 #### CAPITULO I · DE LA NATURALEZA Y OBJETO
 
+###### ARTICULO 1º.
+
 *REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2006*
-
-###### ARTICULO 1º.
 
 La presente Ley tiene por objeto sentar las bases de la defensa social de los habitantes del Estado, ante cualquier autoridad y establecer los servicios de asesoría de los mismos en toda controversia jurisdiccional; así como las de la defensa de oficio; y regular el funcionamiento y organización de la Coordinación General de la Defensoría Social y de Oficio, para dar cumplimiento a los postulados del artículo 18 de la Constitución Política del Estado, 18 y 20 fracción IX de la Constitución Política de los Estados Unidos Mexicanos; y la Ley de Justicia para Menores del Estado de San Luis Potosí.
 
 La Coordinación General de la Defensoría Social y de Oficio, estará adscrita y dependerá en forma directa del Despacho del Ejecutivo.
 
+###### ARTICULO 2º.
+
 *REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2006*
-
-###### ARTICULO 2º.
 
 La Coordinación General de la Defensoría Social y de Oficio, vinculará sus acciones con todas las dependencias de Gobierno, que tengan como propósito la atención de los sectores de la población que por razones económicas, sociales, étnicas, geográficas, culturales, o de Justicia para menores, que demanden la actuación del Gobierno en la prestación de sus servicios públicos y en la satisfacción de sus necesidades.
 
 La Coordinación General de la Defensoría Social y de Oficio representará los intereses específicos, individuales o colectivos de las personas pertenecientes a los sectores antes citados, ante las distintas autoridades promoviendo su defensa y protección, ante las autoridades administrativas y los órganos jurisdiccionales, según sea el caso, y prestará la defensa a que se refiere la fracción IX del artículo 20 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 3º.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 Dentro del ejercicio de sus funciones la Coordinación General de la Defensoría Social y de Oficio, deberá promover ante las autoridades correspondientes cuantas gestiones sean necesarias en relación a la defensa de los intereses de los individuos, grupos y comunidades a que se refiere el artículo anterior, aportando los datos y elementos disponibles con los cuales pueda obtenerse la modificación o implantación de programas de mejoramiento y auxilio, conducentes a la solución más conveniente y adecuada para los intereses de los habitantes del Estado.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 4º.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 La Coordinación General de la Defensoría Social y de Oficio podrá solicitar a las autoridades del Estado, informes, dictámenes, documentos u opiniones cuando lo requiera para el cumplimiento de sus funciones, y para la mejor asesoría y defensa jurídica de su representados. Las autoridades requeridas estarán obligadas a expedir con toda oportunidad dichos documentos, excepción hecha de los en que por disposición de la ley deba guardarse discreción o reserva.
 
-*REFORMADA SU DENOMINACION, P.O. 15 DE JUNIO DE 2002*
-
 #### CAPITULO II · DE LA ORGANIZACION Y FUNCIONAMIENTO DE LA DEFENSORIA SOCIAL Y DE OFICIO
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
+*REFORMADA SU DENOMINACION, P.O. 15 DE JUNIO DE 2002*
 
 ###### ARTICULO 5º.
 
-Corresponde a la Coordinación General de la Defensoría Social y de Oficio, el despacho de los asuntos que expresamente le encomiendan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, la Ley Orgánica de la Administración Pública del Estado, la presente Ley, sus reglamentos, así como las instrucciones, acuerdos y convenios que determine el Titular del Ejecutivo del Estado.
-
 *REFORMADO, P.O. 15 DE JUNIO DE 2002*
+
+Corresponde a la Coordinación General de la Defensoría Social y de Oficio, el despacho de los asuntos que expresamente le encomiendan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, la Ley Orgánica de la Administración Pública del Estado, la presente Ley, sus reglamentos, así como las instrucciones, acuerdos y convenios que determine el Titular del Ejecutivo del Estado.
 
 ###### ARTICULO 6º.
 
-La Coordinación General de la Defensoría Social y de Oficio, conforme a las atribuciones que le confieren la Constitución Política del Estado, esta Ley y sus reglamentos, deberá programar, adecuar, diseñar y ejecutar sus programas de trabajo de acuerdo con los objetivos y metas del Plan Estatal de Desarrollo.
-
 *REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
+La Coordinación General de la Defensoría Social y de Oficio, conforme a las atribuciones que le confieren la Constitución Política del Estado, esta Ley y sus reglamentos, deberá programar, adecuar, diseñar y ejecutar sus programas de trabajo de acuerdo con los objetivos y metas del Plan Estatal de Desarrollo.
+
 ###### ARTICULO 7º.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 Corresponde a la Coordinación General de la Defensoría Social y de Oficio, prestar a través de sus abogados la asistencia jurídica profesional en forma gratuita para defender, patrocinar, proteger y asesorar a los habitantes del Estado que carezcan de medios económicos para contratar los servicios de un abogado particular, en los asuntos que lo requieran, así como atender las condiciones de confinamiento en los casos de internos sentenciados en los distintos reclusorios del Estado, haciendo uso del juicio de amparo cuando resulte necesario en defensa de las garantías individuales de sus patrocinados. Asimismo, le corresponde prestar la defensa que establece el artículo 20 fracción IX de la Constitución General de la República.
 
 Los abogados de la Coordinación General de la Defensoría Social y de Oficio en sus distintas áreas, podrán solicitar por escrito ser excluidos de todo procedimiento en que intervenga un abogado patrono particular.
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 8º.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
 
 Para el despacho de los asuntos de su competencia, la Coordinación General de la Defensoría Social y de Oficio, contará con los servidores públicos y unidades administrativas siguientes:
 
@@ -129,9 +129,9 @@ III. Zona Huasteca: Sexto, Séptimo y Octavo Distritos Judiciales, con residenci
 
 IV. Zona Norte: Segundo, Noveno, Décimo y Undécimo Distritos Judiciales, con residencia en Matehuala.
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
 
 La distribución de las actividades relacionadas con las funciones de la Coordinación General de la Defensoría Social y de Oficio, se efectuarán de acuerdo con la zonificación a que se hace referencia en el artículo anterior.
 
@@ -145,9 +145,9 @@ El Coordinador General podrá delegar en sus subalternos para la mejor distribuc
 
 No se atenderán ni se tramitarán asuntos por conducto de interpósita persona, sino que se entenderán con los propios interesados. Sólo por incapacidad física o mental de éstos, se podrá tratar y resolver la consulta con algún familiar o pariente cercano del mismo interesado, o bien con su representante legal debidamente acreditado para tal efecto.
 
-*REFORMADA SU DENOMINACION, P.O. 15 DE JUNIO DE 2002*
-
 ### TITULO SEGUNDO · DE LA COORDINACION DE LA DEFENSORIA SOCIAL Y DE OFICIO
+
+*REFORMADA SU DENOMINACION, P.O. 15 DE JUNIO DE 2002*
 
 #### CAPITULO I · DEL COORDINADOR GENERAL
 
@@ -155,9 +155,9 @@ No se atenderán ni se tramitarán asuntos por conducto de interpósita persona,
 
 El Coordinador General será designado por el Gobernador del Estado, como el titular de la Defensoría Social, con la representación suficiente para el desempeño de las funciones atribuidas a la Defensoría Social por el artículo 18 de la Constitución Política del Estado, orientada esta función prioritariamente hacia los habitantes, grupos y comunidades más desprotegidos, sobre las bases del sistema de justicia constitucional.
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 13.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
 
 Corresponden al Coordinador General de la Defensoría Social y de Oficio, las siguientes atribuciones:
 
@@ -223,9 +223,9 @@ XV. Otorgar permisos, licencias y comisiones al personal de la dependencia, y
 
 XVI. Las que expresamente le encomiende el Titular del Poder Ejecutivo; le señalen la presente Ley y sus reglamentos; y los demás ordenamientos legales aplicables
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 14.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
 
 Para ser Coordinador General de la Defensoría Social y de Oficio, deberán reunirse los siguientes requisitos:
 
@@ -347,9 +347,9 @@ V. Las demás que se especifiquen en el Reglamento respectivo y los ordenamiento
 
 #### CAPITULO V · DE LA DEFENSORIA DE OFICIO
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 La Dirección de la Defensoría de Oficio tendrá por objeto proporcionar la defensa judicial en materia penal a las personas que de acuerdo a lo establecido en el artículo 20 fracción IX de la Constitución Política de los Estados Unidos Mexicanos, la presente Ley y en los demás ordenamientos legales aplicables lo requieran.
 
@@ -369,17 +369,17 @@ Asimismo, están obligados a rendir a la Dirección de su adscripción, un infor
 
 Tratándose de los defensores de Oficio para menores, además de reunir los mismos requisitos que para ser Defensor Social, deberán acreditar los cursos de capacitación organizados por la Coordinación General de la Defensoría Social y de Oficio.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 25 BIS.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2002*
 
 Los defensores adscritos a la Dirección de la Defensoría de Oficio, concurrirán diariamente a los Juzgados que les correspondan, en el horario que determine el director conforme a las necesidades del servicio.
 
 Cada defensor deberá informar por escrito en forma sencilla y comprensible a sus defensos sobre la secuela del proceso, así como de los requisitos para obtener su libertad bajo caución. Asimismo, recabarán todos los datos que sirvan para presentar sus descargos y recibirán las quejas que tuvieren.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 25 TER.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2002*
 
 Los defensores darán cuenta al director de las conclusiones que formulen en cada proceso, con el fin de que haga las observaciones que considere pertinentes.
 
@@ -399,9 +399,9 @@ El director acordará con el Coordinador General los programas y acciones que co
 
 #### CAPITULO VII · DE LA PROCURADURIA DE LA DEFENSA DEL TRABAJO
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 27.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE JUNIO DE 2002*
 
 La Procuraduría de la Defensa del Trabajo, de conformidad a las disposiciones de la Ley Orgánica de la Administración Pública Estatal, dependerá de la Secretaría General de Gobierno, y funcionará de acuerdo a las disposiciones de la ley de la materia y su propio reglamento.
 
@@ -423,23 +423,23 @@ V. Las que expresamente le señalan los artículos 530 al 536 de la Ley Federal 
 
 #### CAPITULO VIII · DE LOS TRABAJADORES SOCIALES
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 La Coordinación General de la Defensoría Social y de Oficio, contará con trabajadores sociales encargados de realizar los estudios e investigaciones socioeconómicos o culturales de los solicitantes de los servicios de la Defensoría, así como de efectuar las demás funciones que le atribuya el Coordinador General y el Reglamento respectivo.
 
 #### CAPITULO IX · DE LOS TRADUCTORES E INTERPRETES
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 Compete a los traductores adscritos a la Coordinación General de la Defensoría Social y de Oficio, auxiliar y asistir a las personas y comunidades indígenas que precisen de los servicios de los mismos.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2002*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2002*
 
 Los requisitos para ser Traductor y sus obligaciones, se establecerán en el Reglamento respectivo.
 

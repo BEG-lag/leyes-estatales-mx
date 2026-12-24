@@ -194,9 +194,9 @@ XVIII. Las demás que le otorgue la presente Ley y las disposiciones legales rel
 
 #### CAPITULO I · DE LOS LINEAMIENTOS GENERALES
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
-
 ###### Artículo 10.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
 
 La Política Estatal de Vivienda tiene por objetivo cumplir los fines de esta Ley sin menoscabo de lo establecido en la Ley Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano de Guerrero, se orientará por los siguientes principios y líneas generales siguientes:
 
@@ -280,9 +280,9 @@ II. El Programa Operativo Anual de Vivienda; y
 
 III. Los Programas Municipales de Vivienda.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
-
 ###### Artículo 12.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
 
 Los Programas señalados en el artículo anterior, en su ámbito de acción y temporalidad, y en congruencia con lo establecido en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Guerrero contendrán:
 

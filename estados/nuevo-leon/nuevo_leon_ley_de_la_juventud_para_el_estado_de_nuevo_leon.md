@@ -67,9 +67,9 @@ X.- Trabajo Digno o Decente: Se entiende por trabajo digno o decente aquél en e
 
 El trabajo digno o decente también incluye el respeto irrestricto a los derechos colectivos de los trabajadores, tales como la libertad de asociación, autonomía, el derecho de huelga y de contratación colectiva.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Para garantizar el cumplimiento de los derechos reconocidos a los jóvenes en esta Ley observarán los siguientes principios:
 
@@ -107,9 +107,9 @@ XI.- Cultura de la Paz: Conjunto de valores, actitudes y comportamientos que rec
 
 #### CAPÍTULO II · DE LAS OBLIGACIONES
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 La juventud de Nuevo León tiene las siguientes obligaciones:
 
@@ -135,15 +135,15 @@ VII.- Colaborar, participar e involucrarse en las acciones de desarrollo sosteni
 
 #### CAPÍTULO III · DE LOS DERECHOS DE LOS JÓVENES
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Los derechos y garantías de los jóvenes, son inherentes a la condición de persona, y por consiguiente, son de orden público, indivisibles e irrenunciables. Los jóvenes gozarán, sin restricción alguna, del derecho a la protección efectiva del Estado para el ejercicio y defensa de los derechos consagrados en esta Ley, así como los derechos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, Constitución Política del Estado Libre y Soberano de Nuevo León, Tratados Internacionales de los que México sea parte, leyes, reglamentos y demás ordenamientos jurídicos vigentes.
 
-*REFORMADO, P.O. 16 DE OCTUBRE DE 2023*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 16 DE OCTUBRE DE 2023*
 
 La presente Ley establece de manera enunciativa y no limitativa los derechos de la juventud que deberán estar garantizados por el Estado y las Dependencias competentes a las que se refiere este ordenamiento, siendo los siguientes:
 
@@ -251,9 +251,9 @@ V.- Garantizar la no discriminación en el empleo a las jóvenes embarazadas o e
 
 VI. Promover convenios de colaboración con instituciones públicas y privadas para fomentar las pasantías remuneradas, vinculadas a la formación profesional de los jóvenes.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
 
 El Ejecutivo promoverá a través de las instancias correspondientes en coordinación con el Instituto, programas que contribuyan a la capacitación laboral de los jóvenes, brindará el apoyo económico, logístico y formativo en los aspectos técnicos y profesionales para la formación de empresas productivas, así como liderazgos y organizaciones sociales de la juventud.
 
@@ -269,9 +269,9 @@ Promoverá en las instituciones educativas talleres de capacitación destinados 
 
 Asimismo, establecerá estímulos e incentivos para la contratación de jóvenes de primer empleo, conforme a esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Los jóvenes deberán contar con oportunidades que les permitan desarrollarse en un medio equitativo para incorporarse al crecimiento económico y social del Estado.
 
@@ -281,21 +281,21 @@ El ejecutivo a través del Instituto y los órganos encargados de la juventud pr
 
 El Estado impulsará y apoyará la creación de infraestructura y niveles educativos de calidad que permita a los jóvenes contar con instituciones educativas que propicien el pleno desarrollo de sus potenciales.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 En los programas educativos se debe dar especial énfasis a la información y prevención con relación a las diferentes temáticas y problemáticas de la juventud del Estado, en particular en temas como el cuidado del medio ambiente, la participación ciudadana, los valores, las adicciones, la sexualidad responsable, VIH/SIDA, problemas psico-sociales, el sedentarismo, y los trastornos alimenticios entre otros.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
 
 La educación tenderá a desarrollar armónicamente todas las facultades del ser humano, el fomento al aprendizaje e impulso a la investigación de conocimientos científicos y tecnológicos, motivando a la juventud para lageneración (sic) de proyectos que aporten un mejor desarrollo del Estado.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2025*
-
 ###### Artículo 12 Bis.
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2025*
 
 El Ejecutivo del Estado, promoverá a través de convenios de colaboración con instituciones y organismos de los sectores público y privado, así como con el apoyo de los municipios, el otorgamiento de becas y programas de apoyo a las personas jóvenes del Estado que, encontrándose en situación de alta vulnerabilidad, quieran iniciar o retomar sus estudios en el nivel medio superior y superior.
 
@@ -373,9 +373,9 @@ XVIII. Promover en las instituciones educativas talleres de capacitación destin
 
 XIX. Promover la formación de liderazgos sociales que brinden oportunidades de capacitación, pasantías y programas voluntarios.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Ejecutivo promoverá a través de las instancias correspondientes en coordinación con el Instituto, las políticas y establecerá los mecanismos necesarios que permitan a los jóvenes el acceso a los servicios de salud que dependan del Gobierno.
 
@@ -415,33 +415,33 @@ IX.- Promover campañas relacionadas a la difusión y fortalecimiento de la salu
 
 X.- Promover que en los centros de salud públicos se entreguen de manera gratuita preservativos y anticonceptivos; que se diseñen e impartan cursos de salud sexual y reproductiva y las consecuencias y riesgos de los embarazos no planeados, no deseados o en condiciones de riesgo.
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
 
 Ejecutivo promoverá y establecerá a través del Instituto y las instancias correspondientes, políticas y mecanismos que garanticen el acceso expedito de los jóvenes a los servicios de información, orientación y atención relacionados con el ejercicio de sus derechos sexuales reproductivos, y desarrollará acciones que divulguen información referente a temáticas de salud prioritarias para los jóvenes, como adicciones, enfermedades de transmisión sexual, nutrición, salud pública, salud mental, embarazos no planeados, no deseados o en condiciones de riesgo, entre otras; con la finalidad de formar una juventud más responsable.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Ejecutivo promoverá a través del Consejo para la Cultura y las Artes de Nuevo León en coordinación con el Instituto y las instancias correspondientes la promoción de las expresiones culturales de los jóvenes del Estado, y el intercambio cultural a nivel nacional e internacional.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Ejecutivo promoverá a través de Consejo para la Cultura y las Artes de Nuevo León en coordinación con el Instituto e instancias correspondientes programas tendientes a crear un espacio dedicado a los jóvenes para promover y garantizar sus e presiones culturales.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Ejecutivo promoverá a través de las instancias correspondientes, en coordinación con el Instituto el acceso a las diferentes formas, prácticas y modalidades de recreación de acuerdo a los intereses de los jóvenes.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Ejecutivo promoverá a través del Instituto de la Cultura Física y Deporte de Nuevo León en coordinación con el Instituto, e instancias correspondientes la práctica del deporte juvenil mediante un sistema de promoción y apoyo para iniciativas deportivas.
 
@@ -477,9 +477,9 @@ Los jóvenes tienen derecho a recibir, analizar, sistematizar y difundir informa
 
 Los jóvenes tienen el derecho a ser informados debidamente en materia de sexualidad; los riesgos de las enfermedades de transmisión sexual, la salud reproductiva y la planificación familiar.
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
 
 Los jóvenes tienen el derecho a ser informados debidamente acerca de los efectos y daños irreversibles a la salud física y mental que producen el alcohol, el tabaco y las drogas, y sobre qué hacer para evitar su consumo.
 
@@ -487,9 +487,9 @@ Los jóvenes tienen el derecho a ser informados debidamente acerca de los efecto
 
 Los jóvenes tienen derecho a disfrutar de un medio ambiente sustentable que respalde su desarrollo físico y mental.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Ejecutivo promoverá a través de las instancias correspondientes en coordinación con el Instituto una cultura que permita la conservación, sustentabilidad, vigilancia y uso responsable de los recursos naturales, en la que participen los jóvenes.
 
@@ -497,15 +497,15 @@ El Ejecutivo promoverá a través de las instancias correspondientes en coordina
 
 Los jóvenes tienen derecho a vivir esta etapa de su vida con calidad, creatividad, vitalidad e impregnada de valores que contribuyan a su pleno desarrollo y expresión de su potencialidad y capacidad humana.
 
-*ADICIONADO, P.O. 16 DE OCTUBRE DE 2023*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, P.O. 16 DE OCTUBRE DE 2023*
 
 Los jóvenes tienen el derecho al trabajo, así como la percepción de un salario justo, digno e igualitario en el desempeño de un trabajo igual, en puesto, jornada y condiciones de eficiencia, en un mismo centro de trabajo, y no ser objeto de ningún tipo de discriminación laboral, por razón de su edad.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
 
 Los jóvenes en situaciones de desventaja social, como pobreza, indigencia, situación de calle, analfabetismo, discapacidad, privación de la libertad, exclusión social y étnica, entre otras, tienen derecho a reinsertarse e integrarse plenamente a la sociedad y a ser sujetos de derechos y oportunidades; ser beneficiarios de los programas que el Estado a través del Instituto de la Juventud y las instancias correspondientes desarrollen y fomenten, los cuales les permitan acceder a servicios y beneficios sociales que mejoren su calidad de vida.
 
@@ -533,9 +533,9 @@ V.- Los demás derechos reconocidos en esta Ley y otros ordenamientos vigentes.
 
 Así mismo el Estado y los municipios deben asignar en cada ejercicio fiscal, los recursos y medios que sean necesarios para garantizar que los jóvenes con discapacidad puedan desplazarse libremente y con seguridad en los espacios públicos.
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
 
 Son derechos de los jóvenes en situación de calle, los siguientes:
 
@@ -567,9 +567,9 @@ VII. Recibir apoyo y orientación para la realización de trámites administrati
 
 VIII.- Los demás que contribuyan a su desarrollo armónico e integral.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
 
 Los jóvenes víctimas de pornografía, prostitución, abuso o violencia sexual deberán ser canalizados a las instancias especializadas para su atención médica, jurídica y su rehabilitación física y psicológica.
 
@@ -585,21 +585,21 @@ El Estado a través de la Secretaría de Salud estará obligado a brindar apoyo,
 
 En ningún caso los jóvenes rehabilitados, podrán ser privados del acceso a las instituciones educativas en donde realizan sus estudios.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2021*
 
 Las jóvenes en estado de embarazo tendrán derecho a asistir a la escuela y no será impedimento para continuar o reanudar sus estudios. El Instituto, implementará programas de apoyo y sensibilización que permitan a las jóvenes embarazadas alcanzar la aceptación consciente de su maternidad y relacionarse adecuadamente con su hijo.
 
 Asimismo, se les otorgará la información necesaria para evitar subsecuentes embarazos no deseados, mediante las medidas preventivas que le resulten más convenientes facilitándoles el acceso a ellas.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 25 DE OCTUBRE DE 2023*
-
 #### CAPÍTULO III BIS · ACCIONES PARA CONTRARRESTAR LA DESERCIÓN ESCOLAR DE LOS JÓVENES EN SITUACIÓN DE VULNERABILIDAD
 
-*ADICIONADO, P.O. 25 DE OCTUBRE DE 2023*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 25 DE OCTUBRE DE 2023*
 
 ###### Artículo 34 Bis.
+
+*ADICIONADO, P.O. 25 DE OCTUBRE DE 2023*
 
 Para contrarrestar la deserción escolar de los jóvenes en situación de vulnerabilidad, el Estado establecerá acciones específicas en coordinación con el Instituto de la Juventud, la Secretaría de Educación y la Secretaría de Igualdad e Inclusión, así como con los municipios y las instancias correspondientes, en las que se deberán observar los siguientes aspectos:
 
@@ -613,9 +613,9 @@ IV. Para las familias de los jóvenes que por cuestión económica hayan deserta
 
 V. Las demás actividades que permitan ampliar la calidad y la cobertura de las acciones y programas que ayuden a contrarrestar la deserción escolar en los jóvenes en situación de vulnerabilidad.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE OCTUBRE DE 2022*
-
 #### CAPÍTULO IV · DE LAS POLÍTICAS DE PROMOCIÓN DE LA EQUIDAD Y
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 DE LA CULTURA DE LA PAZ
 
@@ -633,9 +633,9 @@ IV. Los jóvenes con discapacidades; y
 
 V. Los jóvenes con Síndrome de Inmunodeficiencia Adquirida.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 35 Bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Las políticas de promoción de la cultura de la paz buscarán impulsar el desarrollo de la juventud bajo las siguientes finalidades:
 
@@ -655,9 +655,9 @@ V. Promover mecanismos de resolución de controversias mediante negociación y m
 
 El Instituto será el responsable de la elaboración del Programa Estatal de la Juventud, y deberá garantizar la participación de la juventud en su elaboración y consulta a través de los órganos encargados de la juventud en los municipios, así como de especialistas, instituciones académicas, organizaciones no gubernamentales, asociaciones juveniles, civiles e instituciones de asistencia privada, representantes populares y demás sectores sociales que tengan que ver con la temática juvenil, para la cual se deben llevar a cabo foros, conferencias, seminarios, reuniones de trabajo, recorridos y demás mecanismos que se consideren necesarios para cumplir con este fin.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Para garantizar los derechos establecidos en la presente ley, el Programa Estatal de la Juventud deberá contener lo siguiente:
 
@@ -747,41 +747,41 @@ XX. Acciones para contrarrestar la deserción escolar de los jóvenes en situaci
 
 XXI. Todos los demás contemplados por esta Ley y que sean necesarios para el desarrollo y bienestar de la juventud.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 37 Bis.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Las instituciones gubernamentales a las que se refiere la presente Ley implementarán periódicamente campañas de difusión de los derechos de la juventud, en el ámbito de su competencia.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 37 Bis 1.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Programa Estatal de la Juventud dentro de sus lineamientos debe contemplar mecanismos para el estudio, la sistematización, la promoción y el fortalecimiento de las diferentes identidades juveniles que coexisten en la ciudad.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 37 Bis 2.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Todos los programas, acciones y actividades implementadas por las instancias gubernamentales deberán ser medibles y deberán contar con un registro anual de resultados y metas trazadas, el cual podrá ser consultado por el público en general en el portal de gobierno del Estado.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 37 Bis 3.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El Instituto deberá realizar la elaboración, evaluación y actualización del Programa Estatal de Juventud cada tres años, debiéndose publicar en el Periódico Oficial del Estado.
 
 #### CAPÍTULO VI · DE LOS INSTITUTOS MUNICIPALES DE LA JUVENTUD
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Los Municipios que conforman el Estado de Nuevo León, con base en sus atribuciones promoverán la creación de un Instituto Municipal de la Juventud o de Unidades Administrativas encargadas de la juventud en los municipios, dentro de su estructura, cuyo propósito es el de elaborar implementar y evaluar las políticas públicas en materia de juventud en el municipio a través del programa municipal de juventud tomando en consideración las bases generales que establezca el Programa Estatal de la Juventud.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 Los municipios podrán participar en la elaboración, revisión y seguimiento del Programa Estatal de la Juventud.
 
@@ -789,13 +789,13 @@ Los municipios podrán participar en la elaboración, revisión y seguimiento de
 
 Los municipios podrán crear Consejos Juveniles Municipales de carácter honorífico, a efectos de dar seguimiento a lo señalado en el párrafo anterior, así como promover políticas públicas que beneficien a los jóvenes en su respectivo territorio.
 
-*ADICIONADO EL CAPÍTULO, CON EL ARTÍCULO QUE LO INTEGRA, P.O. 14 DE DICIEMBRE DE 2015*
-
 #### CAPÍTULO VII · DE LAS SANCIONES
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
+*ADICIONADO EL CAPÍTULO, CON EL ARTÍCULO QUE LO INTEGRA, P.O. 14 DE DICIEMBRE DE 2015*
 
 ###### Artículo 40.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2015*
 
 El incumplimiento de esta Ley será sancionado de acuerdo a la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de Nuevo León y la reglamentación aplicable.
 

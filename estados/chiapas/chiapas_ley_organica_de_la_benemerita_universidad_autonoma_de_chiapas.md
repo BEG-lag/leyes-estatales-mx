@@ -25,9 +25,9 @@ La presente Ley es de orden público, interés social y de observancia general, 
 
 Para los efectos de esta Ley, la Benemérita Universidad Autónoma de Chiapas, será entendida como la Universidad.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 2.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Universidad se regirá sobre la base del respeto irrestricto a los derechos humanos, fomentará la educación inclusiva, la libertad de cátedra, la libre investigación, la difusión de la ciencia, el humanismo y el pluralismo cultural; con la finalidad de formar personas profesionistas e investigadoras, conscientes de la necesidad de poner sus conocimientos y habilidades obtenidas en la instrucción universitaria al servicio de la sociedad, con calidad humana y académica y comprometidos con el desarrollo sostenible del Estado.
 
@@ -37,9 +37,9 @@ Estos mecanismos garantizarán la imparcialidad, confidencialidad, neutralidad y
 
 #### Capítulo II · De su personalidad, autonomía y sede
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 3.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Benemérita Universidad Autónoma de Chiapas, es un organismo autónomo descentralizado, reconocido constitucionalmente, de interés público, con personalidad jurídica y patrimonio propio, al servicio de los intereses de la Nación, del Estado y de la comunidad universitaria.
 
@@ -51,9 +51,9 @@ La Universidad tiene su sede en la Ciudad de Tuxtla Gutiérrez, Chiapas, sin emb
 
 #### Capítulo III · De su objeto y facultades
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 4.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Universidad tiene por objeto incidir en el desarrollo social, económico, político y cultural de Chiapas y de la Nación, particularmente de la región sur-sureste del país, así como de Centroamérica, a través de la enseñanza de la educación superior, de la investigación, de la construcción, extensión y socialización del conocimiento y la cultura.
 
@@ -115,9 +115,9 @@ XVI. Las demás que esta Ley y las disposiciones legales aplicables, le confiera
 
 #### Capítulo IV · Del personal de la Universidad
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 6.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Universidad, a través de sus autoridades, procurará el principio de paridad de género y el de igualdad sustantiva en la designación de las personas funcionarias, así como en la composición de sus órganos colegiados.
 
@@ -127,9 +127,9 @@ Las relaciones laborales entre la Universidad y su personal se regirán por el a
 
 (SE DEROGA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026) Se deroga.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 8.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Se considera personal de confianza a todas y todos aquellos que realicen funciones de dirección, inspección, vigilancia y fiscalización, cuando tengan carácter general y las que se relacionen con trabajos personales al servicio de la administración de la Universidad.
 
@@ -153,9 +153,9 @@ El Patrimonio Universitario se constituye con el conjunto de bienes, ingresos, d
 
 (SE ADICIONA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026) Para estos efectos, el comité permanente de finanzas emitirá el dictamen respectivo, a que se refiere el párrafo anterior.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 11.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Se considera Patrimonio Universitario intangible al nombre, el escudo, la mascota, el himno, el lema y logotipos de la Universidad, los cuales deberán registrarse ante la autoridad competente y serán motivo de reglamentación especial que habrá de regular su uso, difusión, aplicación y preservación. De igual forma, se considera patrimonio universitario las patentes, desarrollos tecnológicos, desarrollo de software, derechos de autor, nombres de dominio y, en general, toda propiedad intelectual que se genere con sus recursos.
 
@@ -389,15 +389,15 @@ La Secretaría Administrativa servirá de apoyo a la Rectoría en el desarrollo 
 
 Para ser su titular se deberá contar con título profesional en el área de las ciencias contables, administrativas o afines y tener experiencia comprobada en la materia.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 24.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Oficina de la Abogacía General tendrá la representación legal de la Universidad con todas las facultades de un mandatario judicial, en los términos de la legislación aplicable, las cuales podrá delegar, sustituir o revocar; y atenderá los asuntos legales en materia tipo laboral, administrativo, de carácter civil o penal, y en general todos aquellos que involucren a la Universidad.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 25.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La persona titular de la Oficina de la Abogacía General será nombrada libremente por la persona titular de la Rectoría y para ocupar dicho cargo deberá cumplir con los siguientes requisitos:
 
@@ -409,17 +409,17 @@ II. Tener edad mínima de 30 años.
 
 III. Tener el grado mínimo de licenciatura en derecho y cédula profesional respectiva.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 26.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La persona titular de la Oficina de la Abogacía General asistirá a las reuniones del Consejo Universitario, con voz, pero sin voto y en caso de ausencia podrá ser sustituido por la persona titular de la Dirección de Asuntos Jurídicos de la Oficina de la Abogacía General.
 
 #### Capítulo IV · De la Junta de Gobierno.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 27.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Junta de Gobierno estará integrada por cinco personas designadas por el Consejo Universitario, debiendo garantizar la inclusión de género en su conformación, priorizando siempre la igualdad sustantiva; las cuales deben ser miembros activos del personal académico de la Universidad. El cargo de integrante de la Junta de Gobierno será honorífico.
 
@@ -439,15 +439,15 @@ IV. Tener grado de maestría o doctorado con validez oficial en el país otorgad
 
 V. Tener reconocido prestigio profesional y no haber sido sancionado por faltas graves contra la disciplina universitaria.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 29.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Quienes hayan sido personas integrantes de la Junta de Gobierno no podrán desempeñar los cargos de titular de la Rectoría o de alguna dirección, sino después de transcurrido un año de su separación de la Junta de Gobierno; pero sí podrán realizar tareas docentes o de investigación.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 30.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Junta de Gobierno celebrará sesiones ordinarias y extraordinarias, sus acuerdos serán tomados por el voto de la mayoría de las personas Integrantes, las sesiones serán presididas por una de las personas que la componen, sucediéndose por orden alfabético, en la forma y términos que lo disponga su reglamento.
 
@@ -473,21 +473,21 @@ V. Las demás que se establezcan en su reglamento.
 
 #### Capítulo V · Del Comité Permanente de Finanzas
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 32.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 El Comité Permanente de Finanzas estará conformado por cinco personas que serán designadas por la Junta de Gobierno, a propuesta de la persona titular de la Rectoría, mediante una terna para cada una de quienes integran él mismo, procurando garantizar la inclusión de género en su conformación, priorizando siempre la igualdad sustantiva, durarán en su cargo cuatro años improrrogables, sin percibir retribución o compensación alguna.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 33.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Quienes sean parte del Comité Permanente de Finanzas no podrán desempeñar los cargos dentro de la Junta de Gobierno, Rector o Rectora, Director o Directora de Facultad o Dependencia de la Administración Central, sino después de transcurrido un año de su separación de su cargo; pero sí podrán realizar tareas docentes o de investigación.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 34.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Para ser integrante del Comité Permanente de Finanzas, se requieren los siguientes requisitos:
 
@@ -561,9 +561,9 @@ La designación de la persona titular de la Coordinación General de Finanzas se
 
 #### Capítulo VI · De las Direcciones
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 38.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Las personas titulares de las Direcciones de las Facultades, Escuelas o Institutos de la Universidad tendrán las funciones y atribuciones que les confiere esta ley y demás normatividad aplicable y desempeñarán su cargo por un periodo improrrogable de cuatro años.
 
@@ -583,13 +583,13 @@ IV. Ser profesora o profesor adscrito a la Facultad, Escuela o Instituto del que
 
 ### Título Cuarto · De los Órganos Colegiados
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 #### Capítulo I · Consejos Técnico-Académicos
 
 (SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 ###### Artículo 40.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 En cada Escuela o Facultad de la Universidad se constituirá un Consejo Técnico-Académico, que estará presidido por la persona titular o encargada de la dirección de la Escuela o Facultad y por dos profesores o profesoras de carrera, dos profesoras o profesores de asignatura y tres estudiantes, representantes de cada programa de pregrado. En los Institutos de Investigación el Consejo Técnico- Académico será compuesto por la persona titular o encargada de la dirección del Instituto, quien lo presidirá, dos personas profesoras de tiempo completo y una persona profesora asociada.
 
@@ -599,17 +599,17 @@ La organización, funcionamiento y modalidades de elección de las personas repr
 
 #### Capítulo II · De los Órganos de Consulta de la Universidad
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 41.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Universidad, para el cumplimiento de su objeto, podrá contar con órganos de consulta, pudiendo ser: Colegio de Directoras y Directores, Consejo Consultivo para la Investigación y Posgrado, Consejo de Ex Rectoras y Ex Rectores y aquellos que la persona titular de la Rectoría estime necesarios.
 
 Quienes integran los Órganos de Consulta a los que se refiere este artículo, no percibirán retribución económica o emolumento alguno, y para el caso de personas académicas en servicio activo de la Universidad, su participación se entenderá como inherente a sus obligaciones dentro de la misma. En todos los casos, los nombramientos serán de carácter honorifico.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 42.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 El Colegio de Directoras y Directores apoyará a la Rectoría en la revisión y aplicación de las políticas institucionales para el cumplimiento de los fines de la Universidad.
 
@@ -639,9 +639,9 @@ El personal académico, las personas titulares de las direcciones de escuelas, f
 
 #### Capítulo Único · Disposiciones Generales
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 47.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Comunidad Universitaria se integra por las personas estudiantes, el personal académico, quienes conforman los órganos de gobierno, personal administrativo y las personas egresadas de la Universidad. Los derechos y obligaciones de las personas integrantes de la comunidad universitaria se regularán en las disposiciones reglamentarias correspondientes.
 
@@ -661,9 +661,9 @@ La Universidad, a través de Rectoría, mediante dictamen de autorización emiti
 
 ### Título Octavo · De la Defensoría de los Derechos Humanos y Universitarios
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 49.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Universidad contará con un órgano independiente en sus determinaciones conforme a la normatividad Universitaria, denominado Defensoría de los Derechos Humanos y Universitarios, que será responsable de la promoción y defensa de los derechos humanos y universitarios de la comunidad universitaria. El ejercicio de sus funciones se regirá por los principios de legalidad, imparcialidad, confidencialidad y presunción de inocencia.
 
@@ -697,9 +697,9 @@ La persona que sea titular de la Defensoría de los Derechos Humanos y Universit
 
 #### Capítulo I · Procedimiento disciplinario
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 52.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Quienes conforman la Comunidad Universitaria deberán observar respeto irrestricto por los derechos humanos y universitarios, en el ejercicio de sus actividades y en el desempeño de sus funciones, se conducirán de manera cordial, amable y respetuosa, cumpliendo con la normatividad universitaria.
 
@@ -727,31 +727,31 @@ VI. Destitución.
 
 VII. Anulabilidad de documentos expedidos por la Universidad
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 54.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 La Oficina de la Abogacía General conocerá de los procedimientos en contra de estudiantes, personal administrativo y académico que contravengan esta Ley y las demás disposiciones reglamentarias de la Universidad, conforme a lo establecido a la legislación aplicable.
 
 #### Capítulo II · Del Tribunal Universitario
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 55.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 El Tribunal Universitario es un órgano independiente en sus determinaciones que podrá revisar las resoluciones emitidas por la Oficina de la Abogacía General, conforme a lo establecido en la normatividad universitaria aplicable.
 
 Las y los integrantes del Tribunal Universitario serán designadas por el Consejo Universitario a propuesta de la persona titular de la Rectoría debiendo garantizar la inclusión de género en su conformación, priorizando siempre la igualdad sustantiva. El cargo de integrante del Tribunal será honorífico, sin que por su desempeño se reciba retribución económica o emolumento alguno.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 56.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 El Tribunal Universitario es un órgano de estricto derecho, por lo tanto, no podrá suplir la deficiencia de las quejas que se le presenten. En los procedimientos tramitados ante él se respetarán los derechos humanos de acceso a la justicia y debido proceso.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 57.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Durante el ejercicio de su cargo, quienes sean integrantes del Tribunal no podrán ejercer otro cargo o comisión dentro de la institución, únicamente podrán desempeñar además de su encargo las actividades académicas propias de su nombramiento.
 
@@ -765,9 +765,9 @@ II. Una persona que deberá contar al menos con veinticinco años de edad, tener
 
 III. Por el personal auxiliar técnico que se requiera y que permita la disponibilidad financiera.
 
-(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
-
 ###### Artículo 59.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 Las personas integrantes del Tribunal durarán en su cargo dos años, pudiendo ser ratificados para otro periodo de igual duración, la Presidencia del Tribunal recaerá en quien designe la persona titular de la Rectoría cada año.
 

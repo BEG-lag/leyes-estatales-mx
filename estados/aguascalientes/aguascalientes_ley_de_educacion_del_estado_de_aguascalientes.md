@@ -28,9 +28,9 @@ LEY DE EDUCACIÓN DEL ESTADO DE AGUASCALIENTES
 
 #### Capítulo I · Generalidades
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 1°.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 La presente Ley garantiza el derecho a la educación, conforme a lo dispuesto en el artículo 3° de la Constitución Política de los Estados Unidos Mexicanos y en los Tratados Internacionales de los que el Estado Mexicano sea parte.
 
@@ -44,9 +44,9 @@ El Estado priorizará el interés superior de niñas, niños, adolescentes y jó
 
 El Estado fomentará la participación activa de los educandos, madres y padres de familia o tutores o de quienes ejerzan la patria potestad, maestras y maestros, así como los distintos actores involucrados en el proceso educativo y, en general, de todo el sistema educativo del Estado, para asegurar que éste extienda sus beneficios a todos los sectores sociales y regionales del Estado de Aguascalientes, a fin de contribuir al desarrollo económico, social y cultural de sus habitantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 La aplicación y vigilancia del cumplimiento de esta Ley le compete a la Autoridad Educativa Estatal en forma concurrente con la Secretaría, con base en las disposiciones aplicables en la materia educativa. A los Ayuntamientos de los municipios del Estado, les corresponde esta obligación en los términos de su competencia según los Artículos 3° y 115 de la Constitución Política de los Estados Unidos Mexicanos, y el Artículo 4° de la Ley General de Educación.
 
@@ -68,9 +68,9 @@ V. Organismo Público del Sector: Las demás Entidades Paraestatales u Organismo
 
 #### Capítulo II · Del Derecho a la Educación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2023*
-
 ###### Artículo 4°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2023*
 
 Todas las personas tienen derecho a recibir educación de excelencia que garantice el máximo logro de aprendizaje de los educandos, en condiciones de equidad, sin discriminación alguna por motivos de raza, sexo, religión, lengua, ideología, embarazo, impedimento físico o mental, o cualquier otra condición personal, social o económica, por lo tanto, todos los habitantes del Estado de Aguascalientes tienen las mismas oportunidades de acceso, tránsito, permanencia, avance académico y, en su caso, egreso oportuno en el Sistema Educativo Nacional, con sólo satisfacer los requisitos que establezcan las instituciones educativas con base en las disposiciones aplicables.
 
@@ -86,9 +86,9 @@ En el Sistema Educativo Estatal deberá asegurarse la participación activa de t
 
 Por consiguiente, las madres, los padres de familia, tutores o quienes ejerzan la patria potestad deberán reforzar en sus hijos, hijas o pupilos, valores cívicos, así como el desarrollo cognitivo y académico, el aprecio por las tradiciones culturales y artísticas; propiciando un ambiente sin violencia y privilegiando las conductas adecuadas y necesarias para poder convivir en sociedad; inculcando el respeto y reconocimiento a la autoridad del maestro o personal docente y administrativo de los planteles educativos, además de las normas de convivencia social de las escuelas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 5°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE AGOSTO DE 2023*
 
 Los habitantes del Estado de Aguascalientes deberán cursar la educación preescolar, la primaria, la secundaria y la media superior. Las madres y padres o quienes ejerzan la patria potestad o la tutela, tienen la responsabilidad de hacer que sus hijos, hijas o pupilos menores de 18 años concurran a las escuelas públicas o privadas para recibir la educación correspondiente, participar en su proceso educativo y revisar su progreso y desempeño, velando por su bienestar y desarrollo.
 
@@ -154,9 +154,9 @@ El embarazo, la maternidad o paternidad no deberán constituir impedimento para 
 
 Con la finalidad de brindar servicios educativos de excelencia, el Gobierno del Estado procurará que en las instituciones de educación básica los grupos no excedan de treinta y cinco alumnos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2023*
-
 ###### Artículo 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2023*
 
 El Poder Ejecutivo y la Autoridad Educativa Estatal realizarán acciones y tomarán las medidas tendientes a establecer condiciones que permitan el ejercicio pleno del derecho a la educación de excelencia de todas las personas, garantizarán una mayor equidad educativa, así como el logro de la efectiva igualdad en oportunidades de acceso, tránsito y permanencia en los servicios educativos al prestar especial atención a las personas, planteles, comunidades y municipios que se encuentren en situación de rezago o que enfrenten condiciones económicas y sociales de vulnerabilidad por circunstancias específicas, a través de las siguientes acciones:
 
@@ -286,9 +286,9 @@ II. Un Sistema Estatal para el Fortalecimiento de la Educación Media Superior y
 
 III. Otros organismos que las autoridades estatales o municipales decidan crear para coadyuvar al logro de la excelencia y equidad educativa.
 
-*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
 
 En el caso de personas con características especiales que no puedan ser atendidas por el sistema escolarizado convencional, el Instituto instrumentará modelos educativos complementarios o suplementarios que permitan ofrecer servicios educativos, entre otros a:
 
@@ -306,9 +306,9 @@ V. Niñas, niños y adolescentes en situación hospitalaria.
 
 #### Capítulo I · De la Función de la Nueva Escuela Mexicana
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 El Estado, a través de la nueva escuela mexicana, buscará la equidad, la excelencia y la mejora continua en la educación, para lo cual colocará al centro de la acción pública el máximo logro de aprendizaje de las niñas, niños, adolescentes y jóvenes. Tendrá como objetivos el desarrollo humano integral del educando, reorientar el Sistema Educativo Estatal, incidir en la cultura educativa mediante la corresponsabilidad e impulsar transformaciones sociales dentro de la escuela y en la comunidad.
 
@@ -552,9 +552,9 @@ XXII. Las necesarias para garantizar el carácter nacional de la educación bás
 
 ##### Sección Segunda · De las Facultades Concurrentes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 La Autoridad Educativa Estatal, de conformidad con la Ley General, tendrá las siguientes atribuciones de manera concurrente con la Autoridad Educativa Federal:
 
@@ -848,17 +848,17 @@ X. Bachillerato Deportivo.
 
 Estos servicios se podrán impartir en las modalidades y opciones educativas señaladas en la presente Ley, como la educación dual con formación en escuela y empresa. La modalidad no escolarizada estará integrada, entre otros servicios, por la educación a distancia y aquellos que operen con base en la certificación por evaluaciones parciales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2025*
 
 La autoridad educativa, en el ámbito de su competencia, establecerá, de manera progresiva, políticas para garantizar la inclusión, permanencia y continuidad en este tipo de nivel educativo, poniendo énfasis en las personas jóvenes, a través de medidas tendientes a fomentar oportunidades de acceso, así como disminuir la deserción y abandono escolar, implementando diversos tipos de apoyo, como económicos, entre otros, considerando de manera particular a las mujeres en etapa de embarazo, parto y puerperio, para quienes se promoverá la lactancia materna.
 
 De igual forma, implementarán un programa de capacitación y evaluación para la certificación que otorga la instancia competente, para egresados de bachillerato, profesional técnico bachiller o sus equivalentes, que no hayan ingresado a educación superior, con la finalidad de proporcionar herramientas que les permitan integrarse al ámbito laboral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.22 DE ENERO DE 2024*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.22 DE ENERO DE 2024*
 
 La Autoridad Educativa Estatal, velará porque existan mecanismos adecuados de orientación vocacional sin estereotipos de género, cuyo propósito será el de establecer los lineamientos para que los estudiantes de tipo medio superior obtengan la información pertinente de las opciones profesionales y campos laborales.
 
@@ -912,15 +912,15 @@ La obligatoriedad de la educación superior corresponde al Estado, el cual la ga
 
 Las políticas y directrices para este tipo educativo y sus instituciones se realizarán con base a lo establecido en la Ley General de Educación Superior.
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 En el ámbito de su competencia, las autoridades educativas estatal y de los municipios concurrirán con la Autoridad Educativa Federal para garantizar la gratuidad de la educación en este tipo educativo de manera gradual, comenzando con el nivel de licenciatura y, progresivamente, con los demás niveles de este tipo educativo, en los términos que establezca la ley de la materia, priorizando la inclusión de los pueblos indígenas y los grupos sociales más desfavorecidos para proporcionar la prestación de este servicio educativo en todo el territorio del Estado. En todo momento se respetará el carácter de las instituciones a las que la ley otorga autonomía.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2023*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2023*
 
 La Autoridad Educativa Estatal establecerá el Registro Estatal de Opciones para Educación Superior, el cual tendrá por objetivo dar a conocer oportunamente a la población, los espacios disponibles en las instituciones de educación superior públicas y privadas en el estado, así como los requisitos para su acceso.
 
@@ -1028,9 +1028,9 @@ IX. Promover la capacitación y actualización de personas que se desempeñen co
 
 X. Toda persona que por cualquier medio ofrezca actividades profesionales propias del Deporte, la Cultura Física u otras afines, deberá cumplir con las disposiciones establecidas en la Ley de Profesiones del Estado de Aguascalientes.
 
-*ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 53 Bis.
+
+*ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2026*
 
 Las instituciones educativas del sistema educativo estatal y a las particulares con reconocimiento de validez oficial de estudios debiendo brindar las facilidades académicas necesarias para garantizar la continuidad educativa de las y los educandos que participen en eventos, competencias y cualquier otra actividad oficial directamente vinculada con la representación deportiva, basadas en constancias oficiales que lo justifiquen y precisen, deberán considerar, en su caso:
 
@@ -1048,9 +1048,9 @@ En ningún caso la participación deportiva oficial podrá constituir motivo de 
 
 El Instituto de Educación de Aguascalientes emitirá los lineamientos necesarios para la correcta aplicación de este artículo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 La educación física tendrá los propósitos siguientes:
 
@@ -1064,9 +1064,9 @@ IV. Las demás que se deriven de las leyes aplicables.
 
 ##### Sección Tercera · De la Educación Indígena
 
-(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
 ###### Artículo 55.
+
+(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 En el Estado se garantizará el ejercicio de los derechos educativos, culturales y lingüísticos a todas las personas, pueblos y comunidades indígenas, migrantes y jornaleros agrícolas. Las acciones educativas de las autoridades respectivas contribuirán al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas de la entidad federativa como medio de comunicación, de enseñanza, objeto y fuente de conocimiento, en términos de lo establecido en la Ley General de Educación.
 
@@ -1100,9 +1100,9 @@ VI. Fomentar el respeto al patrimonio cultural vinculado a la identidad de los a
 
 ##### Sección Quinta · De la educación inclusiva
 
-(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
 ###### Artículo 58.
+
+(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
 
@@ -1110,9 +1110,9 @@ La educación inclusiva se basa en la valoración de la diversidad, adaptando el
 
 Tiene como principios la equidad social y el respeto a los derechos humanos a través de la integración educativa, que se entiende como las estrategias que permitan a personas con necesidades educativas especiales incorporarse a la educación en condiciones adecuadas a sus requerimientos y a su desarrollo integral. Asimismo, tiene como objetivo propiciar el logro de los propósitos de la Educación Básica y Media Superior a través del apoyo psicopedagógico y de la capacitación laboral de los alumnos con algún tipo de discapacidad intelectual, física o ambas, ya sea temporal o definitiva, o en situación de riesgo. Los alumnos con aptitudes o capacidades sobresalientes también recibirán ayuda psicopedagógica para su formación integral.
 
-(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
 ###### Artículo 59.
+
+(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 La educación inclusiva tiene como finalidad favorecer el aprendizaje de todos los educandos en los tipos y niveles educativos, con énfasis en los que están excluidos, marginados o en riesgo de estarlo. Para tal efecto buscarán:
 
@@ -1128,9 +1128,9 @@ V. Realizar los ajustes razonables en función de las necesidades de las persona
 
 VI. Proporcionar a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, a fin de propiciar su participación plena y en igualdad de condiciones en la educación y en la sociedad.
 
-(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
 ###### Artículo 60.
+
+(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 En la aplicación de esta Ley, se garantizará el derecho a la educación a los educandos con condiciones especiales, aptitudes sobresalientes o que enfrenten barreras para el aprendizaje y la participación.
 
@@ -1152,9 +1152,9 @@ VI. Garantizar la satisfacción de las necesidades básicas de aprendizaje de lo
 
 VII. Promover actitudes, prácticas y políticas incluyentes para la eliminación de las barreras del aprendizaje en todos los actores sociales involucrados en educación.
 
-(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
 ###### Artículo 61.
+
+(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 Para garantizar la educación inclusiva, la Autoridad Educativa Estatal, en el ámbito de su competencia, ofrecerán las medidas pertinentes, entre ellas:
 
@@ -1168,17 +1168,17 @@ IV. Asegurar que se realicen ajustes razonables para las personas con discapacid
 
 V. Proporcionar a los educandos con aptitudes sobresalientes la atención que requieran de acuerdo con sus capacidades, intereses y necesidades. Por lo que para la identificación y atención educativa de los estudiantes con aptitudes sobresalientes, la Autoridad Educativa Estatal, con base a la disponibilidad presupuestal, establecerá los lineamientos para la evaluación diagnostica, los modelos pedagógicos y los mecanismos de acreditación, en la educación básica, media superior y superior. Sujetándose a los lineamientos del sistema educativo nacional.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
 
 En el Sistema Educativo Estatal se atenderán las disposiciones en materia de accesibilidad señaladas en la presente Ley, la Ley General para la Inclusión de las Personas con Discapacidad, la Ley de Integración Social y Productiva de Personas con Discapacidad del Estado de Aguascalientes, la Ley para Prevenir y Erradicar la Discriminación del Estado de Aguascalientes y demás normas aplicables.
 
 Con la finalidad de atender las disposiciones y llevar a cabo las acciones y medidas señaladas en el (sic) presente Sección el Gobierno del Estado asignará un presupuesto necesario para cumplir con los objetivos de la educación especial pública y distribuirlo eficientemente para lograr el desarrollo integral de las personas con necesidades educativas especiales. Para ello construirá, adaptará y mantendrá los edificios indispensables para este fin, buscará la creación de centros de atención múltiples para personas con discapacidad, en los municipios del interior, sin menoscabo de la participación privada. En caso de requerirlo las personas con necesidades educativas especiales podrán contar con beca de estudios.
 
-(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
 ###### Artículo 63.
+
+(NOTA: EL 28 DE OCTUBRE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 129/2020 Y SUS ACUMULADAS 170/2020 Y 207/2020, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS A LOS DIECIOCHO MESES SIGUIENTES A LA NOTIFICACIÓN DE ESTOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE AGUASCALIENTES, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 Los centros de educación especial serán atendidos por un equipo multidisciplinario, cuya responsabilidad principal es apoyar a las personas que requieran de los servicios de educación especial y se constituirá por especialistas titulados y demás personal profesional que demande el servicio. Los integrantes de este equipo deberán ejercer funciones acordes con su formación, estarán encargados del apoyo a las personas con necesidades educativas especiales, mediante el proceso de detección, determinación, atención, evaluación y seguimiento. La función académica será exclusiva de profesores egresados de las instituciones formadoras de docentes.
 
@@ -1250,21 +1250,21 @@ VI. Diseño y creación de contenidos.
 
 La Autoridad Educativa Estatal, en el ámbito de su competencia, promoverá la formación y capacitación de maestras y maestros para desarrollar las habilidades necesarias en el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital para favorecer el proceso educativo.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 21 DE NOVIEMBRE DE 2025*
-
 ##### Sección Novena · De la Mentoría Vocacional
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 21 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 69 A.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
 
 La Autoridad Educativa Estatal promoverá, coordinará y regulará la creación de una Red Estatal de Mentoría Vocacional, como un programa complementario al Sistema Educativo del Estado, destinada a estudiantes de educación media superior.
 
 Este programa tendrá por objeto vincular a las y los estudiantes interesados, con profesionistas, técnicos, emprendedores, servidores públicos, científicos, artistas y demás trabajadores especializados, que de forma voluntaria actúen como mentores en procesos de orientación vocacional, desarrollo personal, habilidades socioemocionales y toma de decisiones para su futuro académico y laboral.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 69 B.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
 
 La Red Estatal de Mentoría Vocacional deberá:
 
@@ -1278,9 +1278,9 @@ IV. Establecer criterios éticos y de seguimiento para la relación de mentoría
 
 V. Coordinarse con los servicios de orientación educativa y psicopedagógica ya existentes.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 69 C.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
 
 La Autoridad Educativa Estatal podrá suscribir convenios con universidades, cámaras empresariales, instituciones públicas, colegios profesionales y organizaciones civiles para fortalecer la red de mentores, así como para desarrollar materiales, plataformas y metodologías de acompañamiento vocacional.
 
@@ -1336,9 +1336,9 @@ La Autoridad Educativa Estatal ofrecerá servicios de orientación educativa, de
 
 ##### Sección Primera · Del fomento de estilos de vida saludables en el entorno escolar
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 La Autoridad Educativa Estatal, en el ámbito de su competencia, aplicará y vigilará el cumplimiento de los lineamientos que emita la Autoridad Educativa Federal sobre la distribución de los alimentos y bebidas preparados y procesados dentro de toda escuela, en términos del artículo 75 de la Ley General de Educación.
 
@@ -1390,9 +1390,9 @@ En caso de que los docentes, el personal que labora en los planteles educativos,
 
 Cuando exista ausentismo del educando por cinco días consecutivos o siete acumulados en un mes, sin que exista justificación por escrito de madres, padres de familia, tutores o de quien ejerza la patria potestad, las autoridades escolares de las escuelas públicas y privadas del tipo básico informarán a la Autoridad Educativa Estatal, la cual emitirá una alerta temprana y será remitida a las Autoridades Correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2023*
-
 ###### Artículo 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2023*
 
 Las Autoridades Educativas, en el ámbito de su competencia, promoverán la cultura de la paz y no violencia para generar una convivencia democrática basada en el respeto a la dignidad de las personas y de los derechos humanos. Realizarán acciones que favorezcan el sentido de comunidad y solidaridad, donde se involucren los educandos, los docentes, madres y padres de familia, tutores, quien ejerza la patria potestad, así como el personal de apoyo y asistencia a la educación, y con funciones directivas o de supervisión para prevenir y atender la violencia que se ejerza en el entorno escolar, de conformidad con lo dispuesto en la Ley para Prevenir Atender y Erradicar la Violencia Escolar en el Estado de Aguascalientes y demás normas aplicables.
 
@@ -1402,9 +1402,9 @@ Para cumplir con lo establecido en este artículo, se llevarán a cabo, las acci
 
 La Autoridad Educativa Estatal, emitirá protocolos de actuación que sean necesarios para la prevención y atención de la violencia que se genere en el entorno escolar, familiar o comunitario contra cualquier integrante de la comunidad educativa, para su detección oportuna y para la atención de accidentes que se presenten en el plantel educativo. A su vez, determinarán los mecanismos para la mediación y resolución pacífica de controversias que se presenten entre los integrantes de la comunidad educativa.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2026*
-
 ###### Artículo 81 Bis.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2026*
 
 La Autoridad Educativa Estatal, con el objeto de prevenir y sancionar, en su caso, la violencia digital contra docentes, orientará para que:
 
@@ -1456,9 +1456,9 @@ g) Implementar Programas de capacitación e información sobre la prevención y 
 
 ##### Sección Tercera · De la Atención Especial de Víctimas
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
 
 La Autoridad Educativa Estatal deberá garantizar el acceso a los servicios educativos a las víctimas o en su caso a sus hijos y/o hijas y promoverá su permanencia en el sistema educativo estatal cuando como consecuencia del delito o violación de sus derechos humanos exista interrupción en los estudios de conformidad con lo dispuesto en la Ley General de Víctimas y la Ley de Víctimas del Estado de Aguascalientes.
 
@@ -1618,9 +1618,9 @@ Todos los planteles educativos, públicos o privados, deben cumplir con las norm
 
 En la educación que impartan los particulares con autorización o con reconocimiento de validez oficial de estudios, debe demostrarse además el cumplimiento de las obligaciones señaladas en el artículo 147, fracción II de la Ley General de Educación.
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 Las autoridades educativas estatal y municipales, en el ámbito de su competencia atenderán de manera prioritaria las escuelas que tengan mayor posibilidad de rezago o abandono escolar, estableciendo condiciones físicas y de equipamiento que permitan proporcionar educación con equidad e inclusión en dichas localidades y realizaran acciones para garantizar la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme lo establecido en el artículo 102 de la Ley General de Educación.
 
@@ -1634,9 +1634,9 @@ Las Autoridades Educativas, en el ámbito de sus respectiva competencia, deberá
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2023*
-
 ###### Artículo 100.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2023*
 
 Para el mantenimiento de los muebles e inmuebles, así como los servicios e instalaciones necesarios para proporcionar los servicios educativos, concurrirán el gobierno federal, estatal, municipal y, de manera voluntaria, madres y padres de familia, tutores o quien ejerza la patria potestad y demás integrantes de la comunidad.
 
@@ -1680,9 +1680,9 @@ Cada Consejo Técnico Escolar contará con un Comité de Planeación y Evaluaci�
 
 #### Capítulo III · Del Financiamiento de la Educación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
-
 ###### Artículo 106.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
 
 El Ejecutivo Federal y el gobierno del Estado, con sujeción a las disposiciones de ingresos y gasto público correspondientes que resulten aplicables, concurrirán al financiamiento de la educación pública y de los servicios educativos conforme a lo dispuesto en el artículo 119 de la Ley General de Educación.
 
@@ -1846,9 +1846,9 @@ Los acuerdos secretariales señalarán los requisitos específicos que deban cum
 
 ### TÍTULO SÉPTIMO · De la Participación Social
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2023*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2023*
 
 Las madres y padres de familia, tutores o quienes ejerza la patria potestad, serán corresponsables en el proceso educativo de sus hijas, hijos o pupilos menores de dieciocho años para lo cual, además de cumplir con su obligación de hacerlos asistir a los servicios educativos, apoyarán su aprendizaje, y revisarán su progreso, desempeño y conducta, velando siempre por su bienestar y desarrollo.
 
@@ -1856,13 +1856,13 @@ Las madres y padres de familia, tutores o quienes ejerza la patria potestad, ser
 
 En el ámbito de sus respectivas competencias, las autoridades educativas desarrollarán actividades de información y orientación para las familias de los educandos en relación con prácticas de crianza enmarcadas en el ejercicio de los valores, los derechos de la niñez, buenos hábitos de salud, la importancia de una hidratación saludable, alimentación nutritiva, práctica de la actividad física, disciplina positiva, prevención de la violencia, uso responsable de las tecnologías de la información, comunicación, lectura, conocimiento y aprendizaje digital, la orientación vocacional con enfoque de género y sin estereotipos, la educación en inteligencia emocional, la resolución de conflictos de manera pacífica mediante la mediación u otro medio de carácter análogo, la educación científica, sexual y reproductiva, la fertilidad, la prevención del consumo de sustancias psicoactivas y otros temas que permitan a madres y padres de familia o tutores, proporcionar una mejor atención a sus hijas, hijos o pupilos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2023*
-
 #### Capítulo I · De los Derechos de las Madres y Padres de Familia, Tutores y quienes ejercen la patria potestad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2023*
 
 ###### Artículo 124.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 Son derechos de quienes ejercen la patria potestad o la tutela:
 
@@ -1898,9 +1898,9 @@ XII. Recibir información por parte de la autoridad escolar de la normatividad a
 
 XIII. Escoger para sus hijas, hijos o pupilos escuelas distintas de las creadas por las autoridades que impartan la educación conforme a sus convicciones siempre que aquéllas satisfagan las normas mínimas que el Estado prescriba o apruebe en materia de enseñanza y cuenten con la autorización legal o el reconocimiento respectivo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2023*
-
 #### Capítulo II · De las Obligaciones de las Madres y Padres de Familia, Tutores y quienes ejercen la patria potestad
+
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2023*
 
 ###### Artículo 125.
 
@@ -2028,9 +2028,9 @@ En el Estado de operará un consejo estatal de participación escolar en la educ
 
 Este consejo, podrá promover y apoyar actividades extraescolares de carácter cultural, cívico, deportivo y de bienestar social; coadyuvar en actividades de protección civil y emergencia escolar; conocer las demandas y necesidades que emanen de los consejos escolares y municipales, gestionar ante las instancias competentes su resolución y apoyo, así como colaborar en actividades que influyan en la excelencia y la cobertura de la educación.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2023*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2023*
 
 La Autoridad Educativa Estatal, ofrecerá a las madres y padres de familia, a los tutores y a quien ejerza la patria potestad, programas permanentes de formación para que participen de manera activa y con propuestas en el proceso educativo de sus hijos, hijas y pupilos para lograr el cumplimiento de los fines de la educación.
 
@@ -2064,9 +2064,9 @@ El Ejecutivo estatal promoverá la contribución de los medios de comunicación 
 
 #### Capítulo I · Disposiciones generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 136.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 Los particulares podrán impartir educación considerada como servicio público en términos de esta Ley, en todos sus tipos, niveles y modalidades, con la autorización o reconocimiento de validez oficial de estudios que otorgue el Estado, conforme a lo dispuesto por el artículo 3° de la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Educación, esta Ley y demás disposiciones jurídicas aplicables.
 

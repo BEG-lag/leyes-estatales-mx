@@ -651,9 +651,9 @@ Las dependencias y entidades de la administración pública estatal, deberán de
 
 La Secretaría en coordinación con los organismos empresariales y las entidades públicas y privadas, promoverá los programas conducentes para elevar de manera permanente el nivel de competitividad de las MIPyMES en el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2023*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2023*
 
 Los apoyos a las MIPyMES establecidas en la entidad, que podrán ser adicionales a los de carácter ordinario, se otorgarán en forma equitativa y con perspectiva de género.
 

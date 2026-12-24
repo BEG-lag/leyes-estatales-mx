@@ -115,9 +115,9 @@ III. Sala de Preescolar “2” de 4 a 5 años; y
 
 “3” de 5 a 6 años.
 
-*REFORMADO DECRETO 129, P.O. 24 AGOSTO 2019*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO DECRETO 129, P.O. 24 AGOSTO 2019*
 
 Para la prestación de servicios de atención, cuidado y desarrollo integral infantil, se deberá cumplir con lo dispuesto por esta Ley, su Reglamento y las disposiciones y ordenamientos jurídicos en la materia en cuanto a servicios educativos, salubridad, infraestructura, equipamiento, seguridad, protección civil y medidas de higiene de los Centros de Atención Infantil, en cualquiera de sus modalidades, debiendo otorgarse en un ámbito de corresponsabilidad de quienes prestan estos servicios, para lograr el máximo desarrollo social, psicológico, físico y emocional de las y los niños.
 
@@ -177,9 +177,9 @@ X. A establecer los mecanismos para fomentar entre la niñez una cultura de prot
 
 XI. A implementar los mecanismos de participación de los padres, tutores o de quienes ejerzan la patria potestad o custodia de niñas y niños, respecto de su educación y atención.
 
-*ADICIONADO DECRETO 238, P.O. 28 ENERO 2023*
-
 ###### ARTÍCULO 15 BIS.
+
+*ADICIONADO DECRETO 238, P.O. 28 ENERO 2023*
 
 Los Centros de Atención Infantil, en materia de salud, deberán cooperar en el ejercicio de las acciones para combatir las enfermedades transmisibles, adoptando las medidas que las autoridades sanitarias dicten y, en su caso, establezcan medidas especiales que estimen necesarias y que sean compatibles con las emitidas por la autoridad.
 
@@ -831,9 +831,9 @@ En caso de incumplimiento de la previsión anterior, el o la encargada del Centr
 
 El usuario podrá solicitar la intervención de la autoridad correspondiente para reportar cualquier irregularidad, incumplimiento a la normatividad o algún factor que pueda constituir un riesgo en los Centros de Atención Infantil.
 
-*ADICIONADO DECRETO 238, P.O. 28 ENERO 2023*
-
 ###### ARTÍCULO 88 BIS.
+
+*ADICIONADO DECRETO 238, P.O. 28 ENERO 2023*
 
 Los usuarios tienen, además, las siguientes obligaciones:
 
@@ -849,9 +849,9 @@ V.- Denunciar ante las autoridades competentes cualquier falta que ponga en ries
 
 VI.- Las demás que señalen los reglamentos internos de los Centros de Atención Infantil.
 
-*ADICIONADO DECRETO 238, P.O. 28 ENERO 2023*
-
 ###### ARTÍCULO 88 TER.
+
+*ADICIONADO DECRETO 238, P.O. 28 ENERO 2023*
 
 En caso de incumplimiento de las obligaciones de los usuarios, señaladas en los artículos anteriores, los prestadores de servicios podrán tomar las medidas administrativas que establezca su reglamento interno.
 

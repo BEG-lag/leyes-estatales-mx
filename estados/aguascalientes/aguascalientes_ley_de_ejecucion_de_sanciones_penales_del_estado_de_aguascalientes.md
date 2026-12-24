@@ -23,11 +23,11 @@ Las disposiciones de esta Ley son de orden público e interés social y tienen p
 
 En todo lo no previsto por esta Ley, se aplicará supletoriamente lo establecido en el Código Penal y el Código Procesal, siempre que no contravengan los principios que rigen a este ordenamiento.
 
+###### ARTÍCULO 2°.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTÍCULO 2°.
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -147,9 +147,9 @@ Para todos los efectos legales a que hubiere lugar, las autoridades penitenciari
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
 
 Corresponde al Poder Ejecutivo del Estado, a través de las autoridades penitenciarias, la ejecución material de las penas y medidas de seguridad previstas en el Código Penal e impuestas por el Poder Judicial; la administración y dirección de las instituciones destinadas a su cumplimiento, así como la expedición del o los ordenamientos reglamentarios que en ámbito administrativo hagan factible la aplicación y cumplimiento de lo dispuesto por esta Ley.
 
@@ -343,11 +343,11 @@ El Magistrado Especializado en Ejecución de Penas y Medidas de Seguridad tendr�
 
 El Magistrado Especializado en Ejecución de Penas y Medidas de Seguridad, será competente para conocer el recurso de apelación que se interponga contra las resoluciones que dicten los jueces de ejecución.
 
+###### ARTÍCULO 22.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTÍCULO 22.
 
 La competencia territorial del Magistrado Especializado en Ejecución de Penas y Medidas de Seguridad, será de conformidad con lo dispuesto en el Código Procesal y la Ley Orgánica del Poder Judicial del Estado de Aguascalientes.
 
@@ -373,11 +373,11 @@ El Ministerio Público intervendrá en las actuaciones y diligencias legales que
 
 En los procedimientos de ejecución de las penas y medidas de seguridad habrá, por lo menos, un defensor de oficio o el particular que designe el sentenciado.
 
+###### ARTÍCULO 28.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTÍCULO 28.
 
 La labor del defensor nombrado en el proceso penal continuará durante la ejecución de sentencia o medida de seguridad, pero si existiere algún inconveniente o incompatibilidad, el defensor podrá renunciar al ejercicio de la defensa y el sentenciado podrá designar nuevo defensor, o en su caso, se le designará un defensor público por el Juez de Ejecución, en términos del Código Procesal.
 
@@ -387,11 +387,11 @@ Durante la ejecución de sentencia o medida judicial el ejercicio de la defensa 
 
 El departamento técnico jurídico del Centro, coordinará sus actividades con las de los defensores nombrados, a fin de brindar asesoría legal a los detenidos, procesados y sentenciados.
 
+###### ARTÍCULO 30.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTÍCULO 30.
 
 Los defensores de oficio, además de las obligaciones señaladas en la Constitución Política de los Estados Unidos Mexicanos, el Código Procesal, la Ley del Instituto de Asesoría y Defensoría Pública del Estado de Aguascalientes y su reglamento, cuando les sea solicitado, deberán:
 
@@ -421,9 +421,9 @@ Cuando se tenga por cumplida alguna de las sanciones penales, el Juez de Ejecuci
 
 Compete al Juez de la causa resolver sobre los sustitutivos y la suspensión condicional de las penas privativas de libertad impuestas en la misma sentencia dictada. En el caso de que dicho Juez no se pronuncie sobre tales beneficios, el Juez de Ejecución será competente para otorgarlos.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Por cada sentencia ejecutoria, el Juez de Ejecución abrirá un registro en el que llevará noticia de los acuerdos y del cumplimiento exacto de las penas y medidas de seguridad que se hayan ordenado y ejecutado. Las constancias del registro de ejecución se ajustarán a las formalidades exigidas para las actuaciones en las fases del procedimiento penal señaladas en el Código Procesal y las establecidas en esta Ley.
 
@@ -1611,9 +1611,9 @@ Todas las cantidades que se reciban por concepto de pago de reparación de daño
 
 Estas disposiciones serán aplicables, en lo conducente, cuando se trate de ejecutar el pago de reparación de daños y perjuicios en los procedimientos especiales para inimputables.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 174.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO, P.O. 20 DE MAYO DE 2013)
 
@@ -1639,9 +1639,9 @@ Estas disposiciones serán aplicables, en lo conducente, cuando se trate de ejec
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 20 DE MAYO DE 2013*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2013*
 
 Una vez recibida copia de la sentencia ejecutoria, la Dirección General verificará si el tribunal ha ordenado el decomiso y pérdida de los instrumentos y objetos relacionados con el delito. En ese caso, se determinarán exactamente los objetos e instrumentos a decomisar y de los cuales deba perderse la propiedad, para el efecto de que se hagan los trámites correspondientes por el personal de la Dirección General, levantándose constancia en el momento de realizar aquéllos, en términos de lo dispuesto por el Código Penal.
 

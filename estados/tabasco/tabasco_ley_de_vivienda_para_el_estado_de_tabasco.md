@@ -19,17 +19,17 @@ congress_last_reform: '2026-06-13'
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 1.
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 La presente ley es reglamentaria del artículo 2, fracción XXXV, de la Constitución Política del Estado de Tabasco, y reconoce el derecho a la vivienda como un derecho humano, establecido en los artículos 1 y 4 de la Constitución Política de los Estados Unidos Mexicanos y en los tratados internacionales suscritos y ratificados por el Estado Mexicano, de conformidad con los párrafos segundo y tercero del artículo 2, de la Constitución estatal. Lo anterior, en relación con lo señalado por el artículo 76 de la propia Constitución, en materia de rectoría del desarrollo económico del Estado.
+
+###### Artículo 2.
 
 *REFORMADA P.O. 8717 SPTO. K, 21-MARZO-2026*
 
 *REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
-###### Artículo 2.
 
 Las disposiciones de esta Ley son de orden público e interés social, y deberán aplicarse bajo los principios de equidad e inclusión social y con perspectiva de género, que permitan a todos los habitantes del Estado, disfrutar de una vivienda adecuada, digna y decorosa, sin importar su origen étnico, género, edad, discapacidad, condición social o económica, aspectos de salud, religión, opinión, preferencias o estado civil, y sin discriminación alguna por razones de carácter político o económico; priorizando la atención a grupos en situación de vulnerabilidad y marginación, con énfasis en las mujeres jefas de familia o víctimas de violencia de género.
 
@@ -51,9 +51,9 @@ VI. Prevención de desastres y la protección física de sus ocupantes, ante los
 
 Las políticas y programas, así como los instrumentos y apoyos a la vivienda a que se refiere este ordenamiento, se ejecutarán conforme a los programas y recursos que contemple el Presupuesto General de Egresos del Estado y otros que sean destinados para tal fin, y se regirán bajo los principios de respeto a la legalidad y protección jurídica a la propiedad, en armonía con un crecimiento urbano racional y sustentable, buscando desincentivar la invasión de predios y el crecimiento irregular de las ciudades, con base en una planeación democrática de las políticas territoriales.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 3.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 La Política Estatal de Vivienda deberá articular eficazmente los recursos estatales, municipales, nacionales e internacionales, contemplando la constitución integral del hábitat y favoreciendo los esfuerzos de la población, por lo que la presente Ley debe asegurar su funcionalidad en:
 
@@ -63,9 +63,9 @@ II. Su carácter estratégico: fundamentado en la aplicación del flujo eficient
 
 III. Su condición no lucrativa: Con base en la obligación constitucional intransferible que tiene el Estado de garantizar el derecho a la vivienda.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 4.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El Gobierno del Estado, con la intervención del INVITAB promoverá las acciones en materia de vivienda a cargo de la Administración Pública Estatal, en coordinación con las dependencias y entidades de la Administración Pública Federal y los ayuntamientos en el ámbito de sus respectivas competencias; con el fin de contribuir al desarrollo integral de la sociedad mediante programas de vivienda, estableciendo los mecanismos para que toda persona y su familia, mujeres y hombres en igualdad de oportunidades y condiciones, ejerzan su derecho a la vivienda a través de dichos programas.
 
@@ -207,9 +207,9 @@ XXX. VIVIENDA TERMINADA: Vivienda completa y acabada en un proceso continuo y ú
 
 #### CAPÍTULO PRIMERO · DE LOS LINEAMIENTOS
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 8.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 La planeación de las acciones públicas de vivienda se sujetará a lo dispuesto en esta Ley, el Plan Estatal de Desarrollo, el Programa Nacional de Vivienda, el Programa Estatal de Ordenamiento Territorial, al Programa Estatal de Desarrollo Urbano y los Programas de Desarrollo Urbano de los Centros de Población.
 
@@ -281,9 +281,9 @@ XXVII. Crear los mecanismos que permitan integrar la base de datos del Sistema E
 
 XXVIII. En general, establecer los medios estratégicos adecuados que permitan la propiedad o legítima posesión de una vivienda digna para la población, dando prioridad a las personas de escasos recursos, respetando siempre la cultura de las comunidades y zonas indígenas y de los pobladores de zonas urbanas.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 10.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El INVITAB será el responsable de formular, implementar y evaluar la Política Estatal de Vivienda, así como de velar por su cumplimiento y coherencia, debiendo coordinarse para ello con las instancias federales y municipales, considerando en todo momento las condiciones de rezago y las necesidades en todas las modalidades programáticas respectivas.
 
@@ -317,9 +317,9 @@ El Programa Estatal y los Programas Municipales de Vivienda, se elaborarán con 
 
 #### CAPÍTULO SEGUNDO · DE LOS PROGRAMAS SECTORIAL Y MUNICIPALES DE VIVIENDA
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 13.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El Programa Sectorial de Vivienda será elaborado por el INVITAB, con el objeto de articular el desarrollo ordenado de los programas, acciones, recursos y la producción habitacional en la entidad, en coordinación con las demás dependencias y entidades de la administración pública federal, estatal y municipal involucradas en la promoción de vivienda, previa aprobación del Ejecutivo del Estado, ateniendo en todo momento el interés público de la sociedad tabasqueña, sus necesidades y condiciones de rezago habitacional.
 
@@ -373,9 +373,9 @@ XIII. Procedimientos y mecanismos para la inducción de acciones; y
 
 XIV. Definición de indicadores e instrumentos que medirán los avances.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 15.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 Los Programas Municipales de Vivienda deberán contener lo siguiente:
 
@@ -421,9 +421,9 @@ XI. Instrumentos de políticas económicas y sociales relacionados con la vivien
 
 XII. Ejecución en su caso, de proyectos estratégicos y de aquellos que se programen en materia de vivienda, que contempla la presente Ley.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 16.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 Los lineamientos y acciones que comprendan los Programas Estatales y Municipales de Vivienda serán entre otros, los siguientes:
 
@@ -473,9 +473,9 @@ El Ejecutivo del Estado celebrará acuerdos de coordinación y convenios de conc
 
 El Ejecutivo del Estado tomará en consideración para la elaboración de la Política y los Programas de Vivienda, las propuestas que formulen los sectores privado y social, a través de los mecanismos que se determinen para tal efecto.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 20.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El Programa Sectorial de Vivienda estará sometido a un proceso permanente de control y evaluación, conforme a la normatividad correspondiente, con el fin de determinar el cumplimiento del objeto de la presente Ley y su vinculación con la Política Estatal de Vivienda.
 
@@ -651,9 +651,9 @@ XXIV. Proporcionar la información correspondiente al Sistema Nacional de Inform
 
 XXV. Las demás que contribuyan al cumplimiento de los fines de esta Ley.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 31.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 La asignación o la enajenación de suelo de propiedad estatal o municipal, para la ejecución de fraccionamientos de urbanización inmediata y progresiva para la producción social de vivienda, las viviendas de interés social y de autoconstrucción destinados para la población de bajos ingresos, una vez definidas las áreas necesarias para la infraestructura, el equipamiento y los servicios urbanos deberán sujetarse a los requisitos siguientes:
 
@@ -687,11 +687,11 @@ El INVITAB fijará los mecanismos de información, calificación y clasificació
 
 Con base en lo anterior, el INVITAB elaborará un catálogo de terrenos aptos para destinarse a programas de vivienda, considerando las condiciones básicas de equipamiento urbano y factibilidad de introducción de los servicios de agua potable, drenaje sanitario, drenaje pluvial, y electricidad con el menor costo posible.
 
+###### Artículo 35.
+
 *REFORMADA P.O. 8741 SPTO. J, 13-JUNIO-2026*
 
 *REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
-###### Artículo 35.
 
 El INVITAB, a solicitud de los ayuntamientos, entidades públicas, organizaciones, grupos sociales y privados que tengan por objeto el desarrollo de fraccionamientos de urbanización inmediata y progresiva o la satisfacción de necesidades de vivienda de interés social, de autoconstrucción y de producción social de vivienda, podrá enajenar las áreas, predios o cualquier bien inmueble que se encuentren dentro de su patrimonio, en los términos de esta Ley y demás ordenamientos jurídicos correspondientes, observando en todo caso:
 
@@ -729,9 +729,9 @@ VI. En ningún caso, podrá enajenarse más de un lote o vivienda a quién ya ha
 
 El INVITAB o las dependencias y entidades municipales, publicarán los listados de las personas beneficiadas de las enajenaciones a que se refiere este artículo, a través de los medios de difusión de los lugares donde se lleven a cabo las acciones.
 
-*REFORMADA P.O. 8741 SPTO. J, 13-JUNIO-2026*
-
 ###### Artículo 38.
+
+*REFORMADA P.O. 8741 SPTO. J, 13-JUNIO-2026*
 
 Los contratos que se otorguen en las enajenaciones de viviendas de interés social y de lotes de urbanización progresiva, provenientes de bienes del Estado o de los municipios, que realice el INVITAB, serán los instrumentos que acrediten la titularidad de derechos de propiedad, mismos que podrán ser inscritos de manera directa por el INVITAB en el Registro Público de la Propiedad y el Comercio.
 
@@ -913,17 +913,17 @@ II. Facilitar el pago de los créditos por parte de los beneficiarios, en los t�
 
 III. Generar los fondos que garanticen la administración y recuperación de los créditos en caso de fallecimiento de los beneficiarios u otros riesgos previstos en los contratos de crédito.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 48.
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 Para el otorgamiento del financiamiento destinado a los distintos tipos, modalidades y necesidades de vivienda, se fomentarán programas que incorporen el ahorro previo y otras aportaciones en especie, trabajo y suelo de los beneficiarios, aprovechando a las instituciones de crédito y a las instancias de captación de ahorro, particularmente las entidades de ahorro y crédito popular autorizadas por las leyes aplicables en la materia. Para tales efectos, el INVITAB concertará con las instituciones del sector financiero, las facilidades y estímulos para implementar los programas de ahorro, enganches y financiamiento para la adquisición de vivienda.
+
+###### Artículo 49.
 
 *REFORMADA P.O. 8717 SPTO. K, 21-MARZO-2026*
 
 *REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
-###### Artículo 49.
 
 El INVITAB podrá establecer programas que combinen el ahorro, con crédito, subsidios, estímulos o la combinación de éstos, según corresponda, sin perjuicio de los demás requisitos de elegibilidad que establezcan las disposiciones aplicables, considerando las condiciones socioeconómicas de ahorro de los beneficiarios; priorizando, en lo conducente, la atención a la población en situación de pobreza, vulnerabilidad y marginación, con énfasis en mujeres jefas de familia o víctimas de violencia de género, coordinando su ejecución con las instancias correspondientes.
 
@@ -967,9 +967,9 @@ Con base en la información proporcionada por los beneficiarios y demás instanc
 
 El INVITAB emitirá los lineamientos para la constitución, actualización, autenticidad, inalterabilidad, seguridad y difusión de la información del Padrón Único de Beneficiarios en materia de Vivienda.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 53.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El proceso de incorporación de los beneficiarios se apegará a los criterios de selección de localidades y de elegibilidad de beneficiarios que se establezcan en las reglas de operación de los programas de vivienda y/o desarrollo social, las cuales deben sujetarse a las disposiciones establecidas en el artículo 2 de la Constitución Local.
 
@@ -981,9 +981,9 @@ La incorporación de beneficiarios se podrá hacer a través de un levantamiento
 
 El proceso de incorporación a un programa de vivienda concluirá con el registro de las personas en función de los diagnósticos de rezago y necesidades que deben ser incorporados en los criterios de elegibilidad y de acuerdo con las asignaciones presupuestales del programa puedan ser atendidos, considerando las metas establecidas en los mismos. Lo anterior, sin menoscabo de la responsabilidad de las dependencias y entidades de la Administración Pública Estatal y Municipal que tengan a su cargo los programas, de contar con la documentación comprobatoria sobre el cumplimiento de los requisitos de elegibilidad por parte de los beneficiarios.
 
-*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 54.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 Cuando los beneficiarios proporcionen información socioeconómica errónea al gestionar los apoyos y servicios contenidos en los programas de vivienda y/o desarrollo social, las dependencias y entidades de la Administración Pública Estatal y Municipal procederán a verificar en primera instancia dicha información; posteriormente, de ser el caso, suspender la ministración de los mismos. En caso de que ya se hubieren otorgado, se valorarán los procedimientos para que los recursos sean reintegrados conforme a lo dispuesto en los ordenamientos legales correspondientes.
 
@@ -1259,9 +1259,9 @@ Tratándose de las comunidades rurales e indígenas, deberán ser reconocidas y 
 
 El INVITAB, fomentará en los programas y proyectos de producción social de vivienda, la inclusión de actividades productivas y el desarrollo de actividades generadoras de ingreso, orientadas al fortalecimiento económico de la población participante en ellos, de conformidad con lo establecido en las disposiciones aplicables.
 
-*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 89.
+
+*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 Las organizaciones que tengan por objeto la adquisición, mejoramiento, construcción o producción social de la vivienda, así como el otorgamiento de asesoría integral en la materia, serán objeto de acciones de fomento por parte de las dependencias y entidades de la Administración Pública Estatal, así como de los gobiernos municipales.
 
@@ -1269,15 +1269,15 @@ Las organizaciones que tengan por objeto la adquisición, mejoramiento, construc
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 90.
+
+*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 Las acciones de los desarrolladores privados en los programas de vivienda con participación del Estado y con apoyo federal, estará sujeta a la aprobación que determinen el INVITAB y las demás instancias competentes, en términos de la normatividad aplicable en cada orden de gobierno.
 
-*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 91.
+
+*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 Las acciones de vivienda que realicen los productores sociales en el Estado deberán registrarse ante el INVITAB y reportar los avances de las mismas. El INVITAB estará facultado para realizar supervisiones de manera aleatoria, además de apoyarlos y orientarlos cuando ejerzan recursos federales.
 
@@ -1359,9 +1359,9 @@ II. Beneficiarios por grupos de ingreso en veces el salario mínimo y modalidade
 
 III. Evaluación de los productos habitacionales en términos de su ubicación en los centros de población, respecto a las fuentes de empleo, habitabilidad de la vivienda y adaptabilidad a las condiciones culturales, sociales y ambientales de las regiones, evaluación de los precios de suelo, de las medidas de control para evitar su especulación y sus efectos en los programas habitacionales.
 
-*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 95.
+
+*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El INVITAB diseñará y promoverá mecanismos e instrumentos de acceso a la información que generen las instituciones públicas, sociales y privadas en materia de financiamiento para la vivienda, con el fin de que la población conozca las opciones que existen en materia habitacional.
 
@@ -1373,15 +1373,15 @@ El Ejecutivo del Estado, a través del INVITAB, los ayuntamientos, las organizac
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 97.
+
+*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 La vivienda rural es el espacio donde reside la población que habita en localidades y comunidades rurales conforme a la definición del Instituto Nacional de Estadística y Geografía, concebido como el sitio de habitación que está constituido por un conjunto de elementos culturales, socioeconómicos, materiales y naturales que integran de forma permanente o temporal una unidad doméstica, cuyas características y disposición corresponden a una expresión histórica específica.
 
-*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
-
 ###### Artículo 98.
+
+*REFORMADO P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 El Ejecutivo del Estado, a través del INVITAB y en coordinación con los ayuntamientos, establecerán y apoyarán programas colectivos de producción social, autoconstrucción y/o mejoramiento de vivienda, los cuales podrán realizarse en predios de los beneficiarios de las comunidades, en donde los integrantes de las mismas, participen en los trabajos respectivos de manera conjunta, de tal suerte que además de abatir los costos, se fomenten entre aquéllos los lazos de solidaridad, el tejido social y el espíritu comunitario, y se aprovechen de manera sustentable los materiales disponibles en la zona, fortaleciendo la economía local y utilizando ecotecnias compatibles con el medio ambiente.
 

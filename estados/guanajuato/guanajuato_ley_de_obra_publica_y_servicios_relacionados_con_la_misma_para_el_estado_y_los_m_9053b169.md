@@ -411,9 +411,9 @@ XIII. La coordinación que sea necesaria para resolver posibles interferencias y
 
 XIV. Las constancias que aseguren la legítima propiedad o posesión de los inmuebles en que se va a ejecutar la obra pública.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 21-1.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Unidad Estatal de Costos
 
@@ -423,9 +423,9 @@ La Unidad Estatal de Costos será presidida por quien sea titular de la Secretar
 
 Los trabajos de esta unidad serán coordinados por un área técnica especializada de la Secretaría y contará además con un consejo consultivo que fungirá como órgano de asesoría y consulta. La organización y funcionamiento de dicha unidad, así de su consejo consultivo, se establecerán en los lineamientos que emita quien sea titular de la Secretaría.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 21-2.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Unidad Estatal de Proyectos
 
@@ -505,9 +505,9 @@ P.O. 21 DE JULIO DE 2022)
 
 #### Capítulo IV · Portal Estatal Electrónico de Obra Pública
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 30-1.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Portal Estatal Electrónico de obra pública
 
@@ -517,9 +517,9 @@ El Portal deberá contener además los datos relativos al padrón único de cont
 
 Toda la información que genere la Secretaría en los procedimientos de contratación de obra será pública, con excepción de aquella información que sea de naturaleza reservada o confidencial de conformidad con la Ley de Transparencia y Acceso a la Información Pública para el Estado de Guanajuato.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 30-2.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Procedimientos de contratación a través de medios electrónicos
 

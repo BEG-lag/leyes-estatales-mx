@@ -67,17 +67,17 @@ XVII. Unidad: Unidad de Protección de Personas del Centro Estatal de Protecció
 
 XVIII. Vínculo afectivo: Relación que existe o ha existido entre las personas intervinientes en el proceso penal con aquéllas que tienen una íntima amistad o relación sentimental actual o pasada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 La Fiscalía, a través del Centro Estatal de Protección, es el órgano responsable de garantizar la protección y atención de personas protegidas.
 
 La administración y ejecución de las medidas de protección, serán independientes del desarrollo del proceso penal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Las dependencias y entidades de la administración pública estatal y de las municipales, en el ámbito de su competencia, están obligadas a prestar la colaboración que les requiera la Fiscalía, por conducto del Centro Estatal de Protección, para la aplicación de las medidas de protección previstas en esta Ley.
 
@@ -113,15 +113,15 @@ VI. Voluntariedad: La persona sujeta de protección, expresará por escrito su v
 
 #### CAPÍTULO TERCERO · CENTRO ESTATAL DE PROTECCIÓN
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 El Centro Estatal de Protección es el órgano especializado de la Fiscalía, con autonomía técnica y operativa para la aplicación de las medidas de protección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 El Centro Estatal de Protección estará a cargo de un Director, nombrado por el Fiscal, que deberá reunir los siguientes requisitos:
 
@@ -133,9 +133,9 @@ III. Contar con experiencia laboral en materia penal o afin; y,
 
 IV. No haber sido condenado por delito doloso.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 28 DE AGOSTO DE 2019*
 
 El Director, para el cumplimiento de la presente ley, contará con las siguientes atribuciones:
 
@@ -583,17 +583,17 @@ No será causa de responsabilidad civil, penal o administrativa, para los servid
 
 #### CAPÍTULO DÉCIMO TERCERO · TRANSPARENCIA DEL PROGRAMA DE PROTECCIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 El Director por conducto del Fiscal presentará por escrito al Congreso un informe anual sobre el resultado del programa de protección.
 
 Dicho informe se elaborará de modo que se ofrezca la relación estadística más detallada posible, sin que bajo ninguna circunstancia se asienten datos que pongan en riesgo la integridad de las personas protegidas.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 El órgano interno de control en la Fiscalía y la Auditoría Superior del Estado, podrán realizar todas las actividades de auditoría al programa de protección; su personal debe estar habilitado y suscribirá una carta compromiso en donde se establezca su obligación de confidencialidad, respecto a la operación del programa de protección, incluso una vez que se hubiese separado de su empleo, cargo o comisión.
 

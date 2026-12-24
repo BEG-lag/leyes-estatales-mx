@@ -20,51 +20,51 @@ numbering_gaps:
 
 #### CAPITULO I · De la Hacienda Pública Municipal
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Para atender las necesidades y la prestación de los servicios públicos del Municipio de San Francisco de los Romo, el Ayuntamiento percibirá los impuestos, contribuciones de mejoras, derechos, productos, aprovechamientos, participaciones y aportaciones a que se refiere la Ley de Ingresos del propio Municipio en los términos que reglamenta este Ordenamiento.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 La Hacienda Pública del Municipio de San Francisco de los Romo se administrará libremente por el Ayuntamiento y el único Órgano facultado para recibir los ingresos y canalizar los egresos, será la Dirección de Finanzas y Administración y sus cajas recaudadoras, además de las del Organismo Operador del Agua Potable.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Son impuestos las contribuciones establecidas en ley que deben pagar las personas físicas y morales que se encuentran en la situación jurídica o de hecho prevista por la misma y que sean distintas de las aportaciones de seguridad social, contribuciones de mejoras, derechos, productos y aprovechamientos.
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 3o A.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Son contribuciones de mejoras las establecidas en ley a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Son derechos, las contribuciones establecidas en ley por el uso o aprovechamiento de los bienes de dominio público, así como por recibir servicios que presta el Municipio en sus funciones de derecho público, excepto cuando se presten por organismos descentralizados u órganos desconcentrados cuando en esta (sic) último caso, se trate de contraprestaciones que no se encuentren previstas en las Leyes Fiscales respectivas. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del Municipio.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Son productos, las contraprestaciones por los servicios que preste el Municipio en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes de dominio privado.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Son aprovechamientos, los ingresos que percibe el Municipio por funciones de derecho público distintos de las contribuciones, de los ingresos derivados de financiamientos y de los que obtengan los organismos descentralizados y las empresas de participación estatal; así como las multas, recargos y gastos de ejecución.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Son Participaciones y aportaciones los recursos provenientes de las Entidades Federales y/o Estatales, señalados en las Leyes Fiscales y los Convenios celebrados al tenor de las mismas. Incluye los recursos destinados para la ejecución de programas federales a través de las entidades federativas mediante la reasignación de responsabilidades y recursos presupuestarios, en los términos de los convenios que celebre el Gobierno Federal con éstas.
 
@@ -76,9 +76,9 @@ Los acuerdos, disposiciones generales, reglamentos o convenios fiscales que se c
 
 La Hacienda Pública Municipal no puede afectarse a un fin específico. En el caso de que sea necesario establecer una tributación especial, se requiere la declaración expresa del Congreso del Estado, siempre y cuando medie una causa de orden público.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 A excepción de los ingresos provenientes de Aprovechamientos, ninguna autoridad fiscal del Municipio puede modificar la cuantía de los créditos hacendarios a favor del Ayuntamiento. Sólo el Presidente Municipal y el director de finanzas y administración están facultados para modificar el monto de un crédito fiscal proveniente de aprovechamiento.
 
@@ -86,9 +86,9 @@ A excepción de los ingresos provenientes de Aprovechamientos, ninguna autoridad
 
 Los créditos hacendarios a favor del Ayuntamiento, deberán liquidarse en los términos señalados por esta Ley. El Presidente Municipal podrá acordar el otorgamiento de un plazo o plazos mayores a los previstos por este Ordenamientos sin que la concesión exceda al ejercicio fiscal correspondiente, exigiendo que se garantice previamente el interés fiscal, por el tiempo que dure la prórroga.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 El Director de Finanzas y Administración queda facultado para aplicar el procedimiento administrativo de ejecución que previene el Código Fiscal del Estado.
 
@@ -208,9 +208,9 @@ II.- Analizar los cortes de caja formulados por la Dirección de Finanzas y Admi
 
 III.- Los demás que le confieren las leyes y reglamentos respectivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Son facultades del Director de Finanzas y Administración:
 
@@ -320,27 +320,27 @@ IV.- Poner a consideración del Director de Finanzas y Administración las direc
 
 V.- En general, ejecutar las facultades que expresamente les reconozcan las disposiciones fiscales y las que el Director de Finanzas y Administración les confiera.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Previo acuerdo respectivo, el Director de Finanzas y Administración puede delegar sus funciones de inspección, intervención y recaudación al servidor o servidores públicos que considere conveniente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 El Director de Finanzas y Administración está facultado para ordenar la verificación de los datos que los contribuyentes están obligados a proporcionar, para cuantificar concretamente el monto del crédito fiscal del caso.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Independientemente de la facultad de aplicar el procedimiento económico-coactivo, el Director de Finanzas y Administración está facultado para aplicar las medidas de apremio necesario para lograr la liquidación de los créditos fiscales. Tales medidas consisten en la amonestación, el apercibimiento, la multa y la clausura o cancelación.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Los acuerdos tomados por el Director de Finanzas y Administración con base en las facultades expresas que le otorga la Ley, tiene carácter obligatorio para los contribuyentes.
 
@@ -418,9 +418,9 @@ V.- Las personas físicas o morales que ofrezcan espectáculos y diversiones pú
 
 Para que una autorización o licencia expedida por la Presidencia Municipal y que apareje el nacimiento de una obligación fiscal o surta efectos, deberá ir acompañada del comprobante de pago respectivo.
 
-*REFORMADO, P.O. 9 DE FEBRERO DE 2009*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 9 DE FEBRERO DE 2009*
 
 El incumplimiento de las obligaciones señaladas por esta Ley, trae aparejada la imposición de una sanción económica, de un 25% a un 100% del monto total del crédito hacendario de que se trate.
 
@@ -562,9 +562,9 @@ VI.- Los funcionarios y empleados públicos que autoricen algún acto jurídico 
 
 ##### SECCION CUARTA · DE LA BASE
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2025*
 
 Será base para el pago de este impuesto, el valor catastral de los predios o de las construcciones, en su costo. En cuanto a los predios o construcción que no tengan valores catastrales o estos no se encuentren actualizados o vigentes, o estando actualizados o vigentes, estos no se hubiesen exhibido para su empadronamiento ante la Dirección de Finanzas y Administración, servirá de base el valor con que se encuentren fiscalmente empadronadas o el valor de operaciones de traslado de dominio que se registre, aun tratándose de ventas con reserva de dominio, éste es mayor que aquellos.
 
@@ -602,9 +602,9 @@ IV. Cualquier modificación que altere el valor catastral de los inmuebles o los
 
 Dichas manifestaciones deberán presentarse en las formas oficiales establecidas, acompañando a estas los documentos que en ellas se requieran, dentro de los quince días siguientes a la fecha de acto o contrato que la motive.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Cuando no sea posible determinar el valor catastral aplicable al inmueble la Dirección de Finanzas y Administración el Avaluó Catastral y/o (sic), con apoyo en los elementos de que disponga, determinará el valor que sirva de base el que deberá ser lo más apegado posible a su valor comercial, el valor así determinado surtirá los efectos de valor catastral.
 
@@ -686,9 +686,9 @@ Para los efectos de este impuesto, se estará a las definiciones que sobre diver
 
 ##### SECCION SEPTIMA · DE LA LIQUIDACION
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 La Dirección de Finanzas y Administración, deberá determinar el monto del impuesto, de conformidad con las respectivas bases, tasas o cuotas que al efecto establezca esta Ley, y la Ley de Ingresos del Municipio.
 
@@ -714,9 +714,9 @@ Quedan exceptuados de pago de este impuesto, los bienes de dominio público de l
 
 ##### SECCION NOVENA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Para los efectos de esta Ley, los sujetos de este impuesto están obligados a presentar los avisos correspondientes, dentro de los 30 días naturales siguientes al en que se celebren o se realicen según el caso, los contratos, permisos, hechos o actos siguientes:
 
@@ -728,15 +728,15 @@ III.- De fusión, subdivisión y fraccionamiento de predios.
 
 Se tendrá por cumplida esta obligación, respecto de la fracción I, con la presentación de los avisos exigidos por esta Ley, para el pago del impuesto sobre adquisición de inmuebles, y para las fracciones II y III, con los avisos que señala la Ley de Catastro del Estado.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Los sujetos del impuesto deberán manifestar a la Dirección de Finanzas y Administración sus cambios de domicilio, dentro de los quince días siguientes a aquél en que se efectúen; si no lo hicieren, se tendrá como domicilio, para todos los efectos legales, el que hubieren señalado anteriormente o, en su defecto, el predio mismo.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Las autoridades judiciales o administrativas previamente al remate del inmueble, recabarán de la Dirección de Finanzas y Administración un informe sobre los créditos fiscales que con motivo de tal inmueble se hayan originado hasta la fecha de la subasta.
 
@@ -754,9 +754,9 @@ Si transcurrido dicho plazo no se expresan los datos o no se presentan los docum
 
 DEL OBJETO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTICULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2010*
 
 Será objeto de este impuesto:
 
@@ -794,15 +794,15 @@ En la constitución, adquisición o extinción del usufructo o de la nuda propie
 
 DE LOS SUJETOS
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 61.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Están obligados al pago de este impuesto las personas físicas o morales que adquieran inmuebles que consistan en el suelo y las construcciones adheridas a él, ubicadas en el Municipio, por cualesquiera de las figuras enumeradas en el Artículo 60 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Será base para el pago de impuesto, el valor del inmueble consignado en el avalúo comercial, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere realizado dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo podrá ser a elección del adquirente:
 
@@ -924,9 +924,9 @@ El enajenante responde solidariamente del impuesto que deba pagar el adquirente.
 
 DE LAS OBLIGACIONES DE TERCEROS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Para los efectos del Artículo 66, los notarios públicos o quienes hagan sus veces y los funcionarios públicos, deberán dar aviso a la Dirección de Finanzas y Administración de los actos o contratos en que intervengan y que resulten gravados con este impuesto.
 
@@ -998,61 +998,61 @@ VI.- Las cantidades que se paguen por el derecho a reservar localidades en los e
 
 ##### SECCION QUINTA · OBLIGACIONES DE LOS CONTRIBUYENTES
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 75.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Las empresas de espectáculos o diversiones públicas deberán otorgar fianza, a satisfacción de la Dirección de Finanzas y Administración, cuando soliciten su permiso, la que perderán en caso de cancelar. Asimismo, exhibirán ante la Dirección de Finanzas el boletaje que se utilizará para permitir el acceso al público a efecto de que sea autorizado y sellado.
 
 En caso de que sorprenda un boletaje no autorizado por la Dirección de Finanzas y Administración, se impondrá al referido empresario una infracción consistente en el importe de diez a quinientas veces el valor diario de la unidad de medida y actualización al momento de cometerse la violación.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Los contribuyentes que utilicen sistemas mecánicos o electrónicos para la venta de boletaje que se utilice para permitir el acceso del público están obligados a permitir la inspección de las mismas por parte de los inspectores o interventores nombrados por la Dirección de Finanzas y Administración.
 
 ##### SECCION SEXTA · DE LA RESPONSABILIDAD SOLIDARIA
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 77.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Los propietarios de los inmuebles donde se autoricen a las empresas para celebrar espectáculos o diversiones públicas, son solidariamente responsables de los créditos fiscales que causen dichos eventos, por lo que deberán exigir a los empresarios que exhiban la autorización municipal y en su caso el comprobante de garantía que el Director de Finanzas y Administración les expida.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
-
 #### CAPÍTULO IV · De los Accesorios
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 77 A.
 
-La falta oportuna del pago de impuestos causará recargos en conceptos de indemnización al fisco municipal, a razón del porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
+
+La falta oportuna del pago de impuestos causará recargos en conceptos de indemnización al fisco municipal, a razón del porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente.
 
 ###### ARTICULO 77 B.
 
-Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y las morales estarán obligadas a pagar el porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente, del valor total de los rezagos por concepto de gastos de ejecución.
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
-*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
+Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y las morales estarán obligadas a pagar el porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente, del valor total de los rezagos por concepto de gastos de ejecución.
 
 ### TÍTULO SEGUNDO BIS · DE LAS CONTRIBUCIONES DE MEJORAS
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 #### CAPÍTULO ÚNICO · Contribuciones de Mejoras por Obras Públicas
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 77 C.
 
-Contribuciones de mejoras son las establecidas en Ley a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
+Contribuciones de mejoras son las establecidas en Ley a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
+
 ###### ARTICULO 77 D.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Los beneficiarios de las obras públicas municipales estarán obligados a pagar el porcentaje acordado y asentado en el acta de concertación de la obra que corresponda, firmada por el beneficiario y por el personal facultado del ayuntamiento.
 
@@ -1098,13 +1098,13 @@ La prestación de servicios por Subdivisión, Fusión y Relotificación, causar�
 
 La prestación de este servicio apareja un derecho que deberá liquidarse en la forma y términos previstos en la Ley de Ingresos del Municipio.
 
-*DEROGADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
-
 #### CAPITULO IV · De la Prestación del Servicio de Agua Potable
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
+*DEROGADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ##### SECCION UNICA
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 84.
 
@@ -1130,13 +1130,13 @@ La prestación de este servicio apareja un derecho que deberá liquidarse en la 
 
 (DEROGADO, P.O. 5 DE MARZO DE 2012)
 
-*DEROGADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
-
 #### CAPITULO V · De Servicios por la Conexión de Albañales
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
+*DEROGADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ##### SECCION UNICA
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 90.
 
@@ -1172,9 +1172,9 @@ Los fraccionamientos y desarrollos habitacionales que no hayan sido enterados a 
 
 ##### SECCION UNICA
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 96.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Los Fraccionadores deberán cubrir derechos sobre el precio de venta de lotes fraccionados, supervisión, mismos que deberán liquidarse de acuerdo a la tarifa que al efecto señale la Ley de Ingresos Municipal.
 
@@ -1210,9 +1210,9 @@ Los servicios que prestan los Rastros Municipales, causarán derechos de conform
 
 (DEROGADO, P.O. 29 DE DICIEMBRE DE 2023)
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 103.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Todos los derechos estipulados en este Capítulo, deberán pagarse antes de que se presten los servicios, en la Dirección de Finanzas y Administración o en sus oficinas recaudadoras autorizadas, en los lugares donde se presten tales servicios.
 
@@ -1310,9 +1310,9 @@ En los panteones únicamente se causarán los derechos relativos a los servicios
 
 Cuando se trate de cadáveres de personas que en vida hubiesen sido notoriamente indigentes y no hubiere quien (sic) interese en ellos, su inhumación se hará gratuitamente en el panteón que señale el Municipio.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2019*
-
 ###### ARTICULO 107.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2019*
 
 Cuando se trate de cadáveres cuyos deudos carezcan de recursos, podrá eximirse total o parcialmente del pago de los Derechos de Arrendamiento por seis años; excavaciones e inhumaciones que establece este Capítulo.
 
@@ -1434,13 +1434,13 @@ Estos derechos por cooperación de obras públicas se determinará una vez obten
 
 Los servicios prestados por la Dirección de Seguridad Pública y Vialidad, serán retribuidos conforme a las tarifas que al efecto señale la Ley de Ingresos del Municipio.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2006*
-
 #### CAPITULO XIV · Por Servicios de Alumbrado Público
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2006*
 
 ###### ARTICULO 122 A.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 El servicio de alumbrado público estará a cargo de este Municipio de San Francisco de los Romo y será suministrado dentro del territorio del mismo, conforme a lo siguiente:
 
@@ -1494,35 +1494,35 @@ I. El Municipio de San Francisco de los Romo determinara la forma de recaudació
 
 (DEROGADO, P.O. 18 DE FEBRERO DE 2019)
 
-*ADICIONADO CON LA SECCIÓN Y ARTÍCULO QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
-
 #### CAPITULO XV · Por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LA SECCIÓN Y ARTÍCULO QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ##### SECCION UNICA · Por Concesiones de Parques y Jardines
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 122 N.
 
-El valor por concesiones en parques y jardines, se fijará en los términos de los convenios que para tal efecto se celebren entre el Ayuntamiento y los interesados.
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
+El valor por concesiones en parques y jardines, se fijará en los términos de los convenios que para tal efecto se celebren entre el Ayuntamiento y los interesados.
 
 #### CAPITULO XVI · De los Accesorios
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 122 Ñ.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Recargos
 
 La falta oportuna del pago de derechos, causará recargos en conceptos de indemnización al fisco municipal, a razón del porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente.
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 122 O.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Gastos de Ejecución
 
@@ -1618,29 +1618,29 @@ VIII.- Garantías; y
 
 IX.- Otros no especificados.
 
+### TITULO QUINTO BIS · INGRESOS CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
+
 *ADICIONADO CON EL CAPÍTULO Y ARTÍCULO QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
-### TITULO QUINTO BIS · INGRESOS CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
+#### CAPITULO UNICO
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 5 DE MARZO DE 2012*
 
-#### CAPITULO UNICO
+###### ARTICULO 129 A.
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
-###### ARTICULO 129 A.
-
 Ingresos obtenidos por el municipio por concepto de Impuestos, Contribuciones, Derechos, Productos y Aprovechamientos causados en ejercicios fiscales anteriores, pendientes de liquidación y/o pago.
-
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE MARZO DE 2012*
 
 ### TITULO SEXTO · PARTICIPACIONES Y APORTACIONES
 
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE MARZO DE 2012*
+
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 130.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Quedan comprendidos dentro de esta clasificación, los ingresos que obtenga el Municipio por concepto de participaciones y aportaciones Federales y Estatales, de conformidad a lo dispuesto en las leyes que las concedan y en los convenios que, en su caso se celebren o se hayan celebrado; así como las que se fijen a diversos patrones u organismos legalmente constituidos y que legalmente dependan del Ayuntamiento.
 
@@ -1662,79 +1662,79 @@ Lo constituyen los ingresos provenientes de:
 
 Impuestos, Derechos y demás ingresos causados en ejercicios fiscales anteriores, pendientes de liquidación y/o pago.
 
-*ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
-
 ### TITULO OCTAVO · INGRESOS DE ORGANISMOS PÚBLICOS DESCENTRALIZADOS, ORGANISMO OPERADOR DE AGUA DEL MUNICIPIO
 
-*ADICIONADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 #### CAPITULO I · De la Prestación del Servicio de Agua Potable
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ##### SECCION UNICA
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 134.
 
-Son contribuyentes de este Derecho, las personas físicas o morales, que detenten, cualquiera que sea su título, el predio o la construcción objeto de la prestación del servicio de agua potable.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
+
+Son contribuyentes de este Derecho, las personas físicas o morales, que detenten, cualquiera que sea su título, el predio o la construcción objeto de la prestación del servicio de agua potable.
 
 ###### ARTICULO 135.
 
-Para los efectos de esta Ley, se considera objeto del servicio de agua potable, todo predio o construcción en que haya sido instalado. Las personas que sucesivamente detenten el predio o construcción, se consideran deudores de la Hacienda Pública del Municipio, en los casos en que se suscite morosidad en el pago de Derechos respectivos.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
+
+Para los efectos de esta Ley, se considera objeto del servicio de agua potable, todo predio o construcción en que haya sido instalado. Las personas que sucesivamente detenten el predio o construcción, se consideran deudores de la Hacienda Pública del Municipio, en los casos en que se suscite morosidad en el pago de Derechos respectivos.
 
 ###### ARTICULO 136.
 
-La prestación del servicio de agua potable deberá solicitarse en la forma y términos que prevenga el Código Municipal mediante la celebración del contrato de prestación de servicios, con las implicaciones previstas por la Ley.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
+
+La prestación del servicio de agua potable deberá solicitarse en la forma y términos que prevenga el Código Municipal mediante la celebración del contrato de prestación de servicios, con las implicaciones previstas por la Ley.
 
 ###### ARTICULO 137.
 
-Los propietarios, poseedores, arrendatarios o encargados del predio o establecimiento, se considerarán depositarios del aparato medidor de consumo de agua potable y como tales, están obligados a guardar de él en los términos que previene la Ley, sin perjuicio de la responsabilidad objetiva que se les pueda fincar.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
+Los propietarios, poseedores, arrendatarios o encargados del predio o establecimiento, se considerarán depositarios del aparato medidor de consumo de agua potable y como tales, están obligados a guardar de él en los términos que previene la Ley, sin perjuicio de la responsabilidad objetiva que se les pueda fincar.
+
 ###### ARTICULO 138.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Los propietarios o poseedores cualquiera que sea su título, de un predio o construcción objeto de la prestación del servicio de agua potable, son objetivamente responsables de los créditos fiscales no liquidados por el propietario o poseedor anterior.
 
 Los notarios y funcionarios públicos con injerencia en operaciones jurídicas de traslado de dominio, no deberán autorizarlo sin que previamente se muestre el recibo de pago por el servicio de agua potable.
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
-
 ###### ARTICULO 139.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Las personas físicas o morales, que en los términos del Código Municipal, estén obligadas a solicitar la prestación del servicio de agua potable, deberán hacerlo en la forma y términos que al efecto disponga el Director del Organismo Operador de Agua del Municipio y surtirá los efectos de contrato de prestación de servicios, con la (sic) implicaciones jurídicas del caso. Debiendo además, liquidar previamente en las cajas del propio Organismo Operador, lo señalado en la Ley de Ingresos.
 
-*ADICIONADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
-
 #### CAPITULO II · De Servicios por la Conexión de Albañales
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
+*ADICIONADO CON LA SECCIÓN Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ##### SECCION UNICA
 
-*ADICIONADO, P.O. 5 DE MARZO DE 2012*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE MARZO DE 2012*
 
 ###### ARTICULO 140.
 
-Por el servicio que preste el Municipio para la conexión de albañales de los predios con las tuberías de saneamiento o atarjeas en la vía pública, se causarán independientemente de los derechos de conexión estipulados en la Ley de Ingresos Municipal, derechos equivalentes al costo del servicio, que comprenderá el valor de los materiales empleados y la mano de obra.
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
+
+Por el servicio que preste el Municipio para la conexión de albañales de los predios con las tuberías de saneamiento o atarjeas en la vía pública, se causarán independientemente de los derechos de conexión estipulados en la Ley de Ingresos Municipal, derechos equivalentes al costo del servicio, que comprenderá el valor de los materiales empleados y la mano de obra.
 
 ###### ARTICULO 141.
 
-Es contribuyente de los derechos a que se refiere el Artículo anterior, el propietario y/o poseedor del predio cuyo albañal deba ser conectado con la atarjea; en caso de que lo haga una persona distinta del propietario y/o poseedor del predio, éstos deberán manifestar su consentimiento
-
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
+Es contribuyente de los derechos a que se refiere el Artículo anterior, el propietario y/o poseedor del predio cuyo albañal deba ser conectado con la atarjea; en caso de que lo haga una persona distinta del propietario y/o poseedor del predio, éstos deberán manifestar su consentimiento
+
 ###### ARTICULO 142.
+
+*ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
 Los derechos a que se refiere este capítulo, se causarán conforme a las cuotas que en cada caso fije el Municipio, teniendo en cuenta el costo de los materiales y la mano de obra y deberán de pagarse en el Organismo Operador de Agua del Municipio antes de que se preste el servicio.
 

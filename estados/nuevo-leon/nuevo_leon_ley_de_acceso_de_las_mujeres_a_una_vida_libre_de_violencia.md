@@ -83,9 +83,9 @@ X. La interculturalidad; y
 
 XI. El enfoque diferencial.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
 
 Para los efectos de la presente Ley de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderá por:
 
@@ -351,9 +351,9 @@ IV. En el de las instituciones públicas y privadas; y
 
 V. En el digital y mediático.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2025*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2025*
 
 Para los efectos de esta Ley y en correlación con las leyes aplicables, la violencia familiar, es el acto abusivo de poder u omisión intencional dirigido a dominar, someter, controlar o agredir de manera física, verbal, psicológica, sexual, patrimonial o económica a las mujeres, dentro o fuera del domicilio familiar, cuando el individuo que la ejerce, tiene o ha tenido relación de parentesco por consanguinidad, afinidad, de matrimonio, concubinato o mantengan o hayan mantenido cualquier otra relación afectiva de hecho.
 
@@ -363,9 +363,9 @@ También se considerará violencia familiar, la que se genere en el noviazgo y c
 
 La violencia laboral y docente, es la que se ejerce por las personas que tienen un vínculo laboral, docente o similar a éstos con la víctima, independientemente de la relación jerárquica, y consiste en un acto o una omisión en abuso de poder que daña la autoestima, salud, integridad, libertad o seguridad de la víctima, impide su desarrollo y atenta contra su derecho a la igualdad. Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño; también incluye el acoso o el hostigamiento sexual.
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
 
 Constituye violencia laboral: la negativa ilegal a contratar a la Victima o a respetar su permanencia o condiciones generales de trabajo; así como la percepción de un salario menor en el desempeño de un trabajo igual, en puesto, jornada y condiciones de eficiencia, en un mismo centro de trabajo; la descalificación del trabajo realizado, o la exclusión para acceder a puestos directivos; la negativa injustificada de afiliación y participación en organizaciones sindicales u análogas; las amenazas, la intimidación, las humillaciones, las conductas referidas en la Ley Federal del Trabajo, la explotación, el impedimento u omisión a las mujeres de ejercer el período de lactancia de dos reposos extraordinarios por día, de media hora cada uno y hasta por seis meses previsto en la Ley; así como la distinción, exclusión o restricción en contra de una mujer embarazada que vulnere, o tenga por objeto vulnerar sus derechos del producto o de su bebé, o pongan en riesgo la vida, salud tanto de la madre como del desarrollo del producto o del bebé; el impedimento de regresar al trabajo después del embarazo y todo tipo de discriminación por su género.
 
@@ -377,9 +377,9 @@ Constituyen violencia docente, las conductas que dañen la autoestima de las alu
 
 La violencia en la comunidad son los actos individuales o colectivos que transgreden los derechos humanos de las mujeres, y propician su denigración, discriminación, marginación o exclusión en el ámbito público o privado.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2025*
 
 La violencia institucional son los actos u omisiones de las y los servidores públicos de cualquier orden de gobierno que discriminen, utilicen estereotipos de género o tengan como fin dilatar, obstaculizar o impedir el goce y ejercicio de los derechos humanos de las mujeres, así como su acceso al disfrute de las políticas públicas destinadas a prevenir, atender, investigar, sancionar y erradicar los diferentes tipos de violencia.
 
@@ -389,9 +389,9 @@ El hostigamiento sexual es el ejercicio abusivo del poder en la relación de sub
 
 El acoso sexual es una forma de violencia en la que, si bien no existe la subordinación, hay un ejercicio abusivo de poder que conlleva de hecho a un estado de indefensión y de riesgo para la víctima, independientemente de que se realice en uno o varios eventos.
 
-*ADICIONADO. P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 14 BIS.
+
+*ADICIONADO. P.O. 21 DE OCTUBRE DE 2022*
 
 Son formas de acoso sexual: el acoso expresivo, verbal, físico, las persecuciones y el exhibicionismo con connotación lasciva sexual.
 
@@ -417,19 +417,19 @@ IV. El establecimiento de un banco de datos sobre las órdenes de protección y 
 
 V. El diseño de políticas públicas dirigidas al desarrollo de espacios y transportes públicos libre de todo tipo de violencia contra las mujeres.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 08 DE DICIEMBRE DE 2023*
-
 #### CAPITULO II BIS · DE LA VIOLENCIA EN EL NOVIAZGO
 
-*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 08 DE DICIEMBRE DE 2023*
 
 ###### ARTÍCULO 14 Bis 1.
 
-Se considera como violencia en el noviazgo al acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar, o agredir de manera física, verbal, psicológica, patrimonial, económica y sexual a las mujeres, en donde la persona agresora sostiene con la víctima una relación de noviazgo.
-
 *ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
+Se considera como violencia en el noviazgo al acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar, o agredir de manera física, verbal, psicológica, patrimonial, económica y sexual a las mujeres, en donde la persona agresora sostiene con la víctima una relación de noviazgo.
+
 ###### ARTÍCULO 14 Bis 2.
+
+*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 Para efectos de la violencia en el noviazgo, el Estado y los Municipios en función de sus atribuciones, y en colaboración con la sociedad civil, tomarán en consideración:
 
@@ -449,9 +449,9 @@ VII. Dar seguimiento a las políticas públicas dirigidas a prevenir, atender y 
 
 #### CAPÍTULO III · DE LOS MODELOS DE PREVENCIÓN, ATENCIÓN Y SANCIÓN DE LA VIOLENCIA CONTRA LAS MUJERES
 
-*REFORMADO, P.O. 24 DE MARZO DE 2025*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2025*
 
 Los modelos de prevención, atención y sanción que establezcan el Estado y los Municipios, son el conjunto de medidas y acciones para proteger a las víctimas de todo tipo de violencia, como una obligación del Estado y de los Municipios de garantizar a las mujeres su seguridad y el ejercicio pleno de sus derechos humanos, considerando la interseccionalidad, la interculturalidad y el enfoque diferenciado para ello, al formularse, deberán tener como objetivo:
 
@@ -511,9 +511,9 @@ V. Para los efectos de la fracción anterior, deberán sumarse las quejas anteri
 
 VI. Implementar sanciones administrativas para los superiores jerárquicos del agresor, cuando sean omisos en recibir o dar curso a una queja, denuncia o reporte.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 Para efectos de la violencia institucional todas las instancias del Estado y los municipios buscarán los mecanismos para prevenir, atender, investigar, sancionar y reparar el daño que les inflige, garantizando el derecho de las mujeres a una vida libre de violencia, mediante:
 
@@ -521,9 +521,9 @@ I. El acceso a la justicia de las víctimas de violencia institucional; y
 
 ll. El debido proceso para la determinación de la responsabilidad de las personas que hayan ejercido violencia institucional en los ámbitos de competencia involucrados.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2025*
-
 ###### Artículo 16 Bis I.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2025*
 
 Todas las dependencias e instituciones gubernamentales, así como las escuelas de todos los niveles educativos, deberán exhibir en lugares visibles de todas las áreas laborales, un violentómetro, donde se ejemplifiquen todo tipo de violencias en contra de las mujeres.
 
@@ -533,13 +533,13 @@ El Estado diseñará y establecerá un Banco Estatal de Datos e Información que
 
 Las dependencias y entidades del Estado y los Municipios, deberán modificar sus sistemas estadísticos para incorporar los indicadores de conformidad con los lineamientos que para tales efectos establezca el propio sistema.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 13 DE JUNIO DE 2022*
-
 #### CAPÍTULO III BIS · DE LA ALERTA DE VIOLENCIA DE GÉNERO CONTRA LAS MUJERES
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 13 DE JUNIO DE 2022*
 
 ###### Artículo 17 Bis 1.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La Alerta de Violencia de Género contra las Mujeres tendrá como objetivo fundamental garantizar la seguridad de las mismas, el cese de la violencia en su contra y eliminar las desigualdades producidas por una legislación que agravia sus derechos humanos, por lo que se deberá:
 
@@ -553,9 +553,9 @@ IV. Asignar los recursos presupuestales necesarios para hacer frente a la contin
 
 V. Hacer del conocimiento público el motivo de la alerta de violencia de género contra las mujeres, y la zona territorial que abarcan las medidas a implementar.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 17 Bis 2.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La declaratoria de Alerta de Violencia de Género contra las Mujeres, se emitirá cuando:
 
@@ -565,15 +565,15 @@ II. Exista un agravio comparado que impida el ejercicio pleno de los derechos hu
 
 III. Cuando lo soliciten los organismos de derechos humanos nacional o estatal y/u organizaciones sociales.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 17 Bis 3.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 Corresponderá al Gobierno federal, a través de la Secretaría de Gobernación, declarar la alerta de violencia de género contra las mujeres y notificarla al Poder Ejecutivo del Estado.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 17 Bis 4.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 Ante la violencia feminicida, el Gobierno del Estado y los Municipios, junto con el Gobierno Federal, participarán en el resarcimiento del daño, conforme a los parámetros establecidos en los derechos humanos reconocidos internacionalmente y considerar como reparación:
 
@@ -589,9 +589,9 @@ b) La investigación y sanción de los actos de autoridades omisas o negligentes
 
 c) El diseño e instrumentación de políticas públicas que eviten la comisión de delitos contra las mujeres.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 17 Bis 5.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 Al declararse la Alerta de Violencia de Género contra las Mujeres, el Sistema Estatal convocará a la integración del Grupo de Trabajo Interdisciplinario y Multidisciplinario, el cual procederá al diseño y formulación de una estrategia específica para el seguimiento y evaluación periódica de los avances de su implementación.
 
@@ -601,17 +601,17 @@ La estrategia contará con un cronograma del Grupo de Trabajo y los indicadores 
 
 El Grupo de Trabajo sesionará de manera ordinaria una vez cada tres meses y su titular podrá convocar a las sesiones extraordinarias que sean necesarias y sus sesiones serán públicas.
 
-*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 17 Bis 6.
+
+*ADICIONADO, P.O. 13 DE JUNIO DE 2022*
 
 La Secretaría Ejecutiva elaborará los lineamientos para la conformación, organización y funcionamiento del Grupo de Trabajo Interinstitucional y Multidisciplinario que dará seguimiento a la Declaratoria de Alerta de Violencia de Género contra las Mujeres y los presentará a los integrantes del Sistema Estatal para su aprobación.
 
 #### CAPÍTULO IV · DE LAS ÓRDENES DE PROTECCIÓN
 
-*REFORMADO, P.O. 08 DE ENERO DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2018*
 
 Las órdenes de protección serán de oficio tratándose de niñas, niños y adolescentes o incapaces y de urgente aplicación en función del interés superior de la víctima y de naturaleza precautorias y cautelares, en los términos de la Ley de la materia.
 
@@ -647,9 +647,9 @@ Quien en ejercicio de funciones públicas tenga conocimiento de la probable exis
 
 Quien tenga el deber jurídico de denunciar y no lo haga, será acreedor a las sanciones correspondientes.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Las órdenes de protección se deberán dictar e implementar con base en los siguientes principios:
 
@@ -673,9 +673,9 @@ IX. Principio pro persona: para interpretar lo referente al otorgamiento de las 
 
 X. Principio de igualdad y no discriminación: todas las mujeres y niñas tendrán acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de sus derechos y libertades. Estará prohibida toda distinción, exclusión o restricción basada en el origen étnico o nacional, sexo, identidad de género, edad, discapacidad, condición social o económica, condiciones de salud, embarazo, lengua, religión, opiniones, preferencias sexuales, estado civil, orientación sexual, características sexuales o cualquier otra que tenga por efecto impedir o anular el reconocimiento o ejercicio de los derechos y la igualdad de oportunidades de las mujeres y niñas.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 La solicitud para el otorgamiento de las órdenes de protección podrá ser oral o escrita. Deberá incluir una narración de los hechos y, de ser posible, la descripción del tipo de violencia, el contexto en el que la violencia ha ocurrido y el tipo de órdenes que se solicitan.
 
@@ -707,9 +707,9 @@ Las personas mayores de doce años de edad, podrán solicitar, a las autoridades
 
 El desacato o incumplimiento de las disposiciones de este artículo, será causa de responsabilidad administrativa y se sancionará conforme a la Ley de Responsabilidades Administrativas del Estado de Nuevo León.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Para dictar una orden de protección basta que existan indicios del posible riesgo o peligro en el que pueda encontrarse la mujer o niña, por lo que las órdenes de protección no deben ser condicionadas a que la vida de la mujer en situación de violencia esté comprometida, o a que la violencia sea extrema.
 
@@ -727,9 +727,9 @@ V. La persistencia del riesgo aún después de su salida de un refugio temporal,
 
 VI. La manifestación de actos o hechos previos de cualquier tipo de violencia que hubiese sufrido la víctima.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional competente, deberá ordenar la protección necesaria, considerando:
 
@@ -785,25 +785,25 @@ g) Pertenencia a autoridades policiales, a la milicia u otros cargos de autorida
 
 Las autoridades administrativas, el Ministerio Público y los órganos jurisdiccionales determinarán las órdenes de protección para denunciantes anónimas de violencia, privilegiando la integridad y la seguridad de las víctimas.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional que emita las órdenes de protección, realizará las gestiones necesarias para garantizar su cumplimiento, monitoreo y ejecución. Para lo anterior se allegará de los recursos materiales y humanos necesarios, asimismo, diversas instituciones competentes, podrán celebrar convenios de colaboración entre sí, para garantizar la eficacia de la ejecución, monitoreo y cumplimiento de las órdenes de protección.
 
 La autoridad responsable, deberá de realizar las gestiones necesarias para notificar a la persona agresora, para informar a las autoridades responsables de la implementación de la medida, así como para verificar que la misma se cumpla en los términos para los que fue dictada.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 1.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Durante los primeros seis días posteriores a la implementación de las órdenes, la autoridad que la emitió mantendrá contacto directo con la mujer víctima de violencia cada 24 horas. A partir del séptimo día, se establecerá un plan de seguimiento personalizado, de acuerdo a las circunstancias, la valoración del riesgo y el avance en la carpeta de investigación.
 
 La Fiscalía General de Justicia del Estado de Nuevo León celebrará convenios de colaboración que garanticen la efectiva protección de las mujeres y las niñas conforme a los principios rectores de las órdenes de protección.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 2.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Las órdenes de protección administrativas, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes:
 
@@ -871,9 +871,9 @@ XXIV. Las órdenes de protección señaladas en este artículo podrán ser ampli
 
 XXV. Prohibición de realizar cualquier manifestación o expresión de cualquier naturaleza que atente contra la víctima, realizada por la persona agresora o a través de terceras personas.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 3.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Las órdenes de naturaleza jurisdiccional, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones:
 
@@ -921,77 +921,77 @@ XV. Ordenar la suspensión temporal a la persona agresora del régimen de visita
 
 XVI. Las demás que se requieran para brindar una protección integral a la víctima.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 4.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Las autoridades competentes deberán de establecer los lineamientos básicos o protocolos interinstitucionales básicos para la implementación de las órdenes de protección en coordinación con las instancias responsables de atenderlas, implementarlas y supervisar su cumplimiento.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 5.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 La tramitación y otorgamiento de una orden de protección podrá contener una o varias medidas, atendiendo al principio de integralidad. No se necesita una orden para cada medida, una sola orden de protección podrá concentrar el número de medidas necesarias para garantizar la seguridad y bienestar de la mujer en situación de violencia y en su caso de las víctimas indirectas.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 6.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Las órdenes de protección deberán ser evaluadas para modificarse o adecuarse, en caso de que al momento de evaluar la efectividad de la orden se detecten irregularidades o incumplimiento, se sustanciará la comunicación correspondiente a los órganos internos de control de las dependencias involucradas.
 
 Previo a la suspensión de las órdenes de protección decretadas, las autoridades administrativas, ministeriales y órganos jurisdiccionales, fundamentarán y argumentarán las razones, para lo cual, deberán asegurarse bajo su más estricta responsabilidad que la situación de riesgo o peligro de la víctima ha cesado, realizando una nueva evaluación de riesgo y analizando los informes de implementación por parte de las autoridades responsables de su cumplimiento.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 7.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 En los casos donde la persona agresora pertenezca a los cuerpos policiacos, militares o de seguridad, ya sea de corporaciones públicas o privadas, la autoridad deberá retirar el arma de cargo o de cualquier otra que tenga registrada.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 8.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Al momento de dictarse sentencia las autoridades judiciales competentes determinarán las órdenes de protección y medidas similares que deban dictarse de manera temporal o durante el tiempo que dure la sentencia.
 
 Las órdenes de protección podrán ser dictadas de oficio o a solicitud de la mujer en situación de violencia, de su representante legal o del Ministerio Público, tratándose de niñas víctimas de un delito, la autoridad judicial se encuentra obligada a hacer la determinación del interés superior de la niñez, a fin de dictar órdenes de protección, aun cuando no exista una solicitud.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 9.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Por ninguna circunstancia las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional notificará de sus actuaciones a la persona agresora a través de la víctima. Cualquier notificación es responsabilidad exclusiva de la autoridad.
 
 Las autoridades que intervengan en el cumplimiento de una orden, también serán las responsables de informar a la autoridad ordenadora sobre su implementación de forma periódica.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 10.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que solicite orden de protección se le podrá requerir que acredite su situación migratoria, ni cualquier otro elemento que impida su derecho al acceso a la justicia y la protección.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 11.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Las órdenes de protección deberán ser registradas en el Banco Estatal de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 Bis 12.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 En caso de que la persona agresora incumpla la orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable. Asimismo, se reforzarán las acciones que se contemplaron en un primer momento con la finalidad de salvaguardar la vida y seguridad de las mujeres y niñas.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24 bis 13.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Tratándose de niñas y niños en situación de riesgo o violencia, las medidas siempre serán determinadas conforme al principio del interés superior de la infancia y serán informadas a las instancias creadas para la defensa de las niñas, niños y adolescentes.
 
 La Procuraduría de Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Nuevo León, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2025*
-
 ###### Artículo 24 Bis 14.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2025*
 
 Tratándose de violencia digital o mediática para garantizar la integridad de la víctima, el Ministerio Público, la jueza o el juez, ordenarán de manera inmediata, las medidas de protección necesarias, ordenando vía electrónica o mediante escrito a las empresas de plataformas digitales, de medios de comunicación, redes sociales, o páginas electrónicas, personas físicas o morales, la interrupción, bloqueo, destrucción, o eliminación de imágenes, audios o videos relacionados con la investigación previa satisfacción de los requisitos de Ley.
 
@@ -1013,9 +1013,9 @@ El Estado y los Municipios se coordinarán para la integración y funcionamiento
 
 Todas las medidas que lleve a cabo el Estado deberán ser realizadas sin discriminación alguna. Por ello, considerará el idioma, edad, condición social, preferencia sexual, o cualquier otra condición, para que puedan acceder a las políticas públicas en la materia.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2018*
 
 El Sistema Estatal se conformará por las o los titulares y representantes de las siguientes instancias:
 
@@ -1093,9 +1093,9 @@ La Secretaría Ejecutiva del Sistema elaborará el proyecto de Reglamento para e
 
 #### CAPÍTULO VI · DEL PROGRAMA ESTATAL PARA PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES
 
-*REFORMADO, P.O. 27 DE MARZO DE 2019*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 27 DE MARZO DE 2019*
 
 El Programa contendrá acciones con perspectiva de género para:
 
@@ -1173,9 +1173,9 @@ El Ejecutivo del Estado y los Municipios asignarán una partida presupuestaria p
 
 El Estado y los Municipios coadyuvarán para el cumplimiento de los objetivos de esta Ley, de conformidad con el siguiente enunciado de facultades y obligaciones, sin menoscabo de lo dispuesto en los demás instrumentos legales aplicables.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2025*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2025*
 
 Son facultades y obligaciones del Estado:
 
@@ -1267,9 +1267,9 @@ XXXI. Diseñar y actualizar el Modelo de Gestión Operativa de los Centros de Ju
 
 XXXII. Las demás aplicables a la materia, que le concedan las leyes u otros ordenamientos jurídicos.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2023*
 
 Le corresponde a la Secretaría de las Mujeres, las siguientes:
 
@@ -1397,9 +1397,9 @@ VI. Coadyuvar con los objetivos de esta Ley; y
 
 VII. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 Corresponde a la Secretaría de Seguridad Pública:
 
@@ -1445,9 +1445,9 @@ XII. Proponer al Consejo Nacional y Estatal de Seguridad Pública que los Centro
 
 XIII. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 Corresponde a la Fiscalía General de Justicia del Estado:
 
@@ -1603,9 +1603,9 @@ XIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 XIV. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2023*
 
 Corresponde a la Secretaría de Igualdad e Inclusión:
 
@@ -1635,9 +1635,9 @@ IX. Celebrar convenios de cooperación, coordinación y concertación en la mate
 
 X. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO, P.O. 12 DE ENERO DE 2022*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 12 DE ENERO DE 2022*
 
 Corresponde a la Secretaría del Trabajo:
 
@@ -1705,9 +1705,9 @@ IV. Coadyuvar con los objetivos de esta Ley; y
 
 V. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 42 Bis.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2023*
 
 Corresponde a la Secretaría de Cultura y al Consejo para la Cultura y las Artes de Nuevo León, en sus respectivas áreas de competencia:
 
@@ -1787,9 +1787,9 @@ XVI. Promover espacios y transportes públicos, libres de todo tipo de violencia
 
 XVII. La atención de los demás asuntos que en materia de violencia contra las mujeres les conceda esta Ley u otros ordenamientos jurídicos.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2020*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2020*
 
 Corresponde a la Comisión Estatal Electoral, de conformidad con esta Ley y acorde con la perspectiva de género, lo siguiente:
 
@@ -1799,9 +1799,9 @@ II. Incorporar la perspectiva de género al monitoreo de las transmisiones sobre
 
 III. Sancionar, de acuerdo con la normatividad aplicable, las conductas que constituyan violencia política contra las mujeres en razón de género.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2025*
-
 ###### Artículo 43 Bis I.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2025*
 
 Corresponde al Instituto de Movilidad y Accesibilidad:
 
@@ -1887,9 +1887,9 @@ El Estado y los Municipios se coordinarán con los sectores social y privado par
 
 Los Municipios buscarán realizar las acciones necesarias para contar en su territorio cuando menos con un refugio de atención a víctimas para lo cual podrán llevar a cabo los convenios pertinentes para su materialización.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2020*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2020*
 
 Las personas que laboren en los refugios deberán contar con la cédula profesional correspondiente a la especialidad en que desarrollen su trabajo. En ningún caso podrán laborar en los refugios personas que hayan sido sancionadas por ejercer algún tipo violencia.
 
@@ -1933,9 +1933,9 @@ IX. Todas aquellas inherentes a la prevención, protección y atención de las p
 
 Los refugios deberán ser lugares seguros para las víctimas, por lo que no se podrá proporcionar su ubicación a personas no autorizadas para acudir a ellos.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2020*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2020*
 
 Los refugios deberán prestar a las víctimas, sus hijas e hijos, o bien, de las niñas, niños, adolescentes, personas con discapacidad, adultos mayores, y personas con incapacidad jurídica legal y/o natural que habiten con ellas en el mismo domicilio, los siguientes servicios especializados y gratuitos:
 
@@ -1957,9 +1957,9 @@ VIII. Capacitación, para que puedan adquirir conocimientos para el desempeño d
 
 IX. Bolsa de trabajo, con la finalidad de que puedan tener una actividad laboral remunerada en caso de que lo soliciten.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2020*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2020*
 
 La permanencia de las víctimas en los refugios no podrá ser mayor a tres meses, a menos de que persista su inestabilidad física o psicológica o su situación de riesgo. Los refugios deberán contar con un modelo adecuado para el egreso y seguimiento de las víctimas, sus hijas e hijos, o bien, de las niñas, niños, adolescentes, personas con discapacidad, adultos mayores, y personas con incapacidad jurídica legal y/o natural, conforme a lo dispuesto por el Instituto Estatal de las Mujeres y el Reglamento al que hace referencia esta Ley.
 
@@ -1973,33 +1973,33 @@ Para efectos del artículo anterior, el personal médico, psicológico y jurídi
 
 En ningún caso se podrá mantener a las víctimas en los refugios en contra de su voluntad.
 
-*REFORMADO, P.O. 27 DE MARZO DE 2019*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 27 DE MARZO DE 2019*
 
 En los casos previstos en esta Ley, serán aplicables supletoriamente a esta Ley el Código Civil para el Estado de Nuevo León, el Código de Procedimientos Civiles para el Estado de Nuevo León, el Código Penal para el Estado de Nuevo León, el Código Nacional de Procedimientos Penales, la Ley de Prevención y Atención Integral de la Violencia Familiar en el Estado de Nuevo León, la Ley para la Igualdad entre Mujeres y Hombres del Estado de Nuevo León, la Ley del Instituto Estatal de las Mujeres y la Ley que Crea la Comisión Estatal de Derechos Humanos y las demás leyes relativas a la materia.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2022*
-
 #### CAPÍTULO X · PROTOCOLO ALBA
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JUNIO DE 2022*
 
 ###### Artículo 57.
 
-El Protocolo Alba es el mecanismo institucional que permite la coordinación de esfuerzos de los tres órdenes de gobierno comprometidos en la promoción y ejecución de actividades conducentes para la localización de mujeres y niñas con reporte de extravío.
-
 *ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
+El Protocolo Alba es el mecanismo institucional que permite la coordinación de esfuerzos de los tres órdenes de gobierno comprometidos en la promoción y ejecución de actividades conducentes para la localización de mujeres y niñas con reporte de extravío.
+
 ###### Artículo 58.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
 El Protocolo Alba tendrá como objetivo llevar a cabo acciones para realizar la búsqueda e investigación inmediata, exhaustiva, continua, especializada, con perspectiva de género, transversalidad y respeto a los derechos humanos, para Ia localización de mujeres y niñas desaparecidas, con el fin de proteger su vida, libertad personal e integridad, mediante un plan de atención y coordinación entre las autoridades de los tres niveles de gobierno, que involucren a medios de comunicación, sociedad civil, organismos públicos y privados, en todo el territorio del Estado y del País.
 
 El Protocolo Alba se activa de manera inmediata al reporte de desaparición y no se desactivará hasta encontrar a la mujer o niña desaparecida o no localizada.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
-
 ###### Artículo 59.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
 El funcionamiento del Protocolo Alba consta de tres fases:
 
@@ -2009,15 +2009,15 @@ II. Implementación del Protocolo Alba, donde un Grupo Técnico de Colaboración
 
 III. Al no ser localizada la mujer o niña desaparecida, el agente del Ministerio Público y sus auxiliares continúan la investigación con la presunción de un delito contra la misma.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
-
 ###### Artículo 60.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
 La autoridad a quien corresponderá dar inicio del expediente por la desaparición o no localización de una niña o mujer y la activación del Protocolo Alba, será a la Fiscalía General del Estado. En los casos en los que no haya certeza sobre la edad de la persona de paradero desconocido en cuanto a si es adolescente o adulta, debe asumirse siempre que es una persona menor de 18 años.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
-
 ###### Artículo 61.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
 Se integrará el Grupo Técnico de Colaboración del Protocolo Alba, el cual tiene el objetivo de brindar mayor cobertura en la implementación de los mecanismos de búsqueda y localización de niñas y mujeres desaparecidas.
 
@@ -2095,31 +2095,31 @@ V. Instituciones Policiales Internacionales.
 
 Se procurará que las responsabilidades que cada una de las autoridades y órganos asuman, sean cuando menos las que se les señalen en el apartado correspondiente del Protocolo Alba que emita la Fiscalía General del Estado para tal efecto, solicitará la designación de un enlace por cada una de las autoridades que conforman el Grupo Técnico de Coordinación y Colaboración.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
-
 ###### Artículo 62.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
 Al encontrar con vida a la mujer o niña desaparecida y/o ausente, por parte de autoridades correspondientes se les brindará atención médica, psicológica y legal, protegiendo en todo momento su integridad. Además, se solicitará apoyo del Instituto Estatal de Las Mujeres con la finalidad de brindar servicios de orientación a la niña, adolescente o mujer.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
-
 ###### Artículo 63.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2022*
 
 En el caso de la localización sin vida, se deberá investigar con base al protocolo de investigación ministerial, pericial y policial con perspectiva de género y derechos humanos del delito de feminicidio hasta descartar o confirmar el hecho.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN. P.O. DEL 23 DE JUNIO DE 2023*
-
 #### CAPÍTULO XI · DE LA MANUTENCIÓN
 
-*ADICIONADO, P.O. DEL 23 DE JUNIO DE 2023*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN. P.O. DEL 23 DE JUNIO DE 2023*
 
 ###### Artículo 64.
 
-El Estado y los Municipios para el cumplimiento de los objetivos de esta Ley, mediante la formulación y ejecución de acciones específicas, deberán garantizar que al menos el 2 por ciento del total de la plantilla laboral de la administración pública sea destinada a la contratación de mujeres que hayan acreditado ante la autoridad jurisdiccional su situación de violencia.
-
 *ADICIONADO, P.O. DEL 23 DE JUNIO DE 2023*
 
+El Estado y los Municipios para el cumplimiento de los objetivos de esta Ley, mediante la formulación y ejecución de acciones específicas, deberán garantizar que al menos el 2 por ciento del total de la plantilla laboral de la administración pública sea destinada a la contratación de mujeres que hayan acreditado ante la autoridad jurisdiccional su situación de violencia.
+
 ###### Artículo 65.
+
+*ADICIONADO, P.O. DEL 23 DE JUNIO DE 2023*
 
 Para ser beneficiaria de los derechos del artículo anterior, se deberán satisfacer los siguientes requisitos:
 
@@ -2129,9 +2129,9 @@ II. No contar con un ingreso diario incluyendo cualquier pago por derechos alime
 
 III. Cumplir con las asistencias de atenciones y actividades organizadas de conformidad con el Programa Integral para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres.
 
-*ADICIONADO, P.O. DEL 23 DE JUNIO DE 2023*
-
 ###### Artículo 66.
+
+*ADICIONADO, P.O. DEL 23 DE JUNIO DE 2023*
 
 En los casos que no se pueda alcanzar plena cobertura y existan solicitudes pendientes de atender, se atenderá a los siguientes criterios y en el orden en que se señalan:
 

@@ -428,9 +428,9 @@ Solamente se realizarán licitaciones públicas de carácter internacional cuand
 
 Podrá negarse la participación de proveedores extranjeros en licitaciones internacionales cuando su país de origen no conceda trato recíproco a los proveedores nacionales de bienes o servicios mexicanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 60 DE FECHA VIERNES 29 DE JULIO DE 2022*
-
 ###### Artículo 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 60 DE FECHA VIERNES 29 DE JULIO DE 2022*
 
 En las adquisiciones, arrendamientos y servicios que se lleven a cabo, no podrá solicitarse una marca específica o una empresa determinada, salvo que existan razones técnicas debidamente fundadas o que el proveedor sea guerrerense.
 

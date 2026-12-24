@@ -243,15 +243,15 @@ Los municipios, en el caso de la sanción a la infracción establecida en el art
 
 ### TÍTULO SEGUNDO · DE LA PREVENCIÓN Y COMBATE AL ABUSO DEL ALCOHOL
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2014*
-
 #### CAPÍTULO ÚNICO · ACCIONES PARA PREVENIR O COMBATIR EL USO Y ABUSO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2014*
 
 EN EL CONSUMO DEL ALCOHOL
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2014*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2014*
 
 La Secretaría de Educación implementará programas, acciones y campañas permanentes de difusión, tendientes a inhibir en los alumnos en su niñez y adolescencia el consumo de bebidas alcohólicas mediante el conocimiento de los efectos que el alcohol genera y se fomentará la participación de las asociaciones de padres de familia en esta campaña. Así mismo se realizarán campañas preventivas para concientizar a la juventud nuevoleonesa de los efectos nocivos del alcohol en la salud, especialmente en mujeres embarazadas o que desean concebir para que eviten el consumo de bebidas alcohólicas en su embarazo, por el daño que causan al ser que conciben y en el periodo de lactancia.
 
@@ -517,9 +517,9 @@ XI. Los demás requisitos establecidos en esta Ley y en cualquier otro ordenamie
 
 Además de los requisitos antes mencionados los solicitantes deberán cumplir con los Criterios Técnicos emitidos y publicados en el Periódico Oficial del Estado.
 
-*ADICIONADO, P.O. 04 DE DICIEMBRE DE 2020*
-
 ###### Artículo 33 Bis.
+
+*ADICIONADO, P.O. 04 DE DICIEMBRE DE 2020*
 
 La Licencias para microcervecerías, salas de degustación para la venta exclusiva de cerveza artesanal y tiendas de cerveza artesanal, se otorgarán a tarifa preferencial a fin de impulsar el desarrollo económico generado por el sector de la cerveza artesanal en el Estado.
 
@@ -661,9 +661,9 @@ Las licencias deberán refrendarse en forma anual a más tardar el 31 de marzo d
 
 Como requisito previo para la expedición de las licencias o los permisos especiales, cambio de domicilio o giro, se requiere la obtención de la correspondiente anuencia municipal.
 
-*ADICIONADO, P.O. 04 DE DICIEMBRE DE 2020*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO, P.O. 04 DE DICIEMBRE DE 2020*
 
 Las Anuencias Municipales para microcervecerías, salas de degustación para la venta exclusiva de cerveza artesanal y tiendas de cerveza artesanal, se otorgarán a tarifa preferencial a fin de impulsar el desarrollo económico generado por el sector de la cerveza artesanal en el Estado.
 
@@ -1101,9 +1101,9 @@ Cuando se trate de dos o más infracciones cometidas por la misma persona por un
 
 Con excepción de lo establecido en las fracciones L, LI, LII, LIII, LIV y LVII, en caso de reincidencia se aumentará hasta al doble el monto de la multa que corresponda. En caso de incurrir nuevamente en la violación, y tratándose de dueños u operadores de los establecimientos que cuenten con licencia para la venta de bebidas alcohólicas o permisos especiales o sus representantes, administradores o encargados de los establecimientos, se aplicarán las reglas para la clausura temporal o definitiva, de acuerdo con lo establecido en esta Ley.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 64 Bis.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Para los efectos del presente capítulo, una cuota será el equivalente al valor diario de la Unidad de Medida y Actualización.
 
@@ -1261,9 +1261,9 @@ d) En el caso que la resolución de la comisión confirme procedencia de la clau
 
 PROCEDIMIENTO PARA LA SUSPENSIÓN O CANCELACIÓN DE LA LICENCIA DE CONDUCIR
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
 
 Las autoridades municipales, al tener conocimiento de la comisión de infracciones que tengan como sanción la suspensión o cancelación de licencias de conducir:
 
@@ -1275,9 +1275,9 @@ III. Notificarán de inmediato la retención a la autoridad estatal competente e
 
 IV. Notificarán a la autoridad municipal competente, remitiéndole la licencia y copia del documento en el que consten las infracciones cometidas para efectos de que ésta sustancie el procedimiento correspondiente y emita la resolución que proceda.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
 
 La autoridad municipal dentro de los siguientes diez días hábiles, contados a partir de la fecha de la infracción, notificará al titular de la licencia a fin de que dentro del plazo de quince días hábiles manifieste lo que a su derecho convenga, presente las pruebas y genere los alegatos de su intención.
 
@@ -1285,9 +1285,9 @@ Vencido el término para su defensa, dicha autoridad resolverá en definitiva y 
 
 Posteriormente, la mencionada autoridad municipal notificará a la autoridad estatal competente en materia de expedición de licencias, sobre la resolución definitiva y en su caso le remitirá la licencia retenida, a fin de que ésta efectúe las anotaciones correspondientes en la Base de Datos donde se registren dichas sanciones, así como su cumplimiento, lo cual deberá tomarse en cuenta para determinar la reincidencia.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
 
 Dicha autoridad municipal podrá reactivar la licencia de conducir si el infractor demuestra haber cumplido la sanción, o en su caso, solicite y realice 30 horas de servicio en la comunidad por cada mes que se le haya decretado la suspensión de la licencia de conducir, informando de a la autoridad estatal competente de la procedencia de esta reactivación.
 

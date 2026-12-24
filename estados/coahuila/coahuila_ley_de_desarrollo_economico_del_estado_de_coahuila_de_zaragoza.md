@@ -16,15 +16,15 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021) (FE DE ERRATAS, P.O. 24 DE MARZO DE 2015*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021) (FE DE ERRATAS, P.O. 24 DE MARZO DE 2015*
 
 Las disposiciones de esta Ley son de orden público, de interés social y de observancia general en el territorio del Estado de Coahuila de Zaragoza y tiene por objeto establecer las bases para fomentar el desarrollo económico del Estado por medio de la competitividad, la planeación, generación de las condiciones económicas propicias y que permitan la creación, innovación, desarrollo y crecimiento de micro, pequeñas y medianas empresas, dentro del Estado; la instalación de la infraestructura necesaria para incentivar la inversión nacional y extranjera; y la generación de empleos permanentes y remunerativos, para lograr un entorno favorable para el desarrollo económico local, regional, nacional e internacional .
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La aplicación de esta Ley corresponde al titular del Ejecutivo Estatal por conducto de la Secretaría de Economía y Turismo, así como a las demás autoridades estatales y municipales, de conformidad con sus atribuciones y dentro del ámbito de sus respectivas competencias.
 
@@ -212,9 +212,9 @@ IX. Fomento e implementación de programas de apoyo a micro, pequeñas y mediana
 
 #### CAPÍTULO IV · LOS ESTÍMULOS E INCENTIVOS
 
-*REFORMADO, P.O. 19 DE MARZO DE 2019*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2019*
 
 Es facultad indelegable del Gobernador del Estado otorgar los estímulos e incentivos fiscales de carácter general, así como los apoyos específicos que sean necesarios para atraer inversiones al Estado, propuestos por la Secretaría y que sean aprobados por el gabinete legal, constituido en Consejo de Estado conforme a lo que establece la Ley Orgánica de la Administración Pública del Estado de Coahuila de Zaragoza.
 
@@ -462,9 +462,9 @@ La lista de las empresas a las cuales se les haya otorgado el Certificado, será
 
 #### CAPÍTULO VII · DE LOS CONSEJOS REGIONALES DE DESARROLLO ECONÓMICO
 
-*REFORMADO, P.O. 19 DE MARZO DE 2019*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2019*
 
 Por disposición de la presente Ley se crean los Consejos Regionales de Desarrollo Económico, como instancias de coordinación y cooperación con el objeto de impulsar acciones en materia de desarrollo económico, promoción de inversiones, generación de empleos, competitividad y vinculación con los sectores productivo y académico de cada una de las regiones del Estado.
 
@@ -472,9 +472,9 @@ Por disposición de la presente Ley se crean los Consejos Regionales de Desarrol
 
 Los Consejos Regionales funcionarán en las cinco regiones geográficas del Estado, Carbonífera, Centro – Desierto, Laguna, Norte y Sureste, como órganos técnicos y de consulta encargados de estudiar, analizar y proponer alternativas productivas de los municipios que integran cada una de las regiones.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2019*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2019*
 
 Los Consejos Regionales estarán integrados por:
 
@@ -510,15 +510,15 @@ La o el titular de la Secretaría Técnica será el responsable de llevar a cabo
 
 Los cargos a los que se refiere el presente capítulo, serán honoríficos, por lo que sus titulares no recibirán emolumento alguno por su desempeño.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2019*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2019*
 
 Los Consejos Regionales deberán mantener la confidencialidad de los datos que les proporcionen las autoridades y organismos públicos descentralizados, de las empresas que deseen establecerse en el Estado.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2019*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2019*
 
 Los Consejos Regionales de Desarrollo tendrán las siguientes atribuciones:
 
@@ -618,9 +618,9 @@ III. Las condiciones económicas de la empresa infractora, así como su tamaño;
 
 IV. La reincidencia, en cuyo caso el monto de la multa podrá ser hasta por dos veces el monto originalmente impuesto.
 
-*FE DE ERRATAS, P.O. 24 DE MARZO DE 2015*
-
 ###### Artículo 41.
+
+*FE DE ERRATAS, P.O. 24 DE MARZO DE 2015*
 
 Cuando la Secretaría tenga conocimiento de cualquiera de las infracciones señaladas en el artículo 38 de esta Ley, lo notificará a la empresa correspondiente, para que dentro del término de cinco días hábiles siguientes a su notificación, comparezca por escrito a defender sus derechos y, en su caso, a ofrecer las pruebas que estime pertinentes.
 
@@ -660,9 +660,9 @@ Si se recurre la imposición de una multa, se suspenderá el cobro de ésta hast
 
 Los recursos que sean interpuestos en los términos previstos por esta Ley, deberán ser resueltos por la autoridad que de ellos conozca en un plazo no mayor a treinta días hábiles, contados a partir de la fecha de su interposición.
 
-*ADICIONADO, P.O. 12 DE FEBRERO DE 2021*
-
 #### CAPÍTULO XI · DE LOS AGRUPAMIENTOS EMPRESARIALES ESTRATÉGICOS (CLUSTERS)
+
+*ADICIONADO, P.O. 12 DE FEBRERO DE 2021*
 
 ###### Artículo 50.
 

@@ -165,21 +165,21 @@ X. La transversalidad.
 
 XI. Los demás que resulten aplicables.
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 9.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 Es obligación de todo ciudadano denunciar ante la Fiscalía General del Estado o ante la autoridad correspondiente, la comisión de conductas que puedan ser constitutivas de delitos en contra de las personas con discapacidad, así como la omisión y falta de atención en su cuidado que pueda significar un riesgo en su vida, integridad física o patrimonio
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 10.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Fiscalía General del Estado, el Tribunal Superior de Justicia del Estado, la Comisión Estatal de los Derechos Humanos, así como los órganos de procuración de justicia, deberán elaborar, publicar y difundir manuales y material informativo dirigido a las personas con discapacidad para hacer de su conocimiento los procedimientos que se pueden iniciar en caso de violación a alguno de sus derechos fundamentales, así como qué autoridades son competentes para conocer de dichas violaciones.
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 11.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Fiscalía General del Estado deberá aplicar criterios de sensibilización en todas las diligencias y actuaciones en las que intervengan personas con discapacidad.
 
@@ -263,9 +263,9 @@ V. Los demás que tengan por objeto garantizar la prestación de servicios de as
 
 #### Capítulo II · Del Trabajo y Empleo
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 15.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Secretaría de Economía y del Trabajo conjuntamente con el Consejo Estatal, promoverá el derecho al trabajo de las personas con discapacidad, y para tal efecto formulará políticas públicas, mecanismos y estrategias para su incorporación al empleo, capacitación y readaptación laboral, considerando las siguientes acciones:
 
@@ -327,29 +327,29 @@ XII. Las demás que dispongan otros ordenamientos.
 
 El Ejecutivo del Estado y los municipios determinarán, a través de sus dependencias competentes respectivas, la adecuación y modernización de las instalaciones que ocupan sus oficinas y dependencias, destinadas a brindar servicios de salud, educación, administración y procuración de justicia, actividades deportivas, culturales, recreativas o sociales, a fin de garantizar la libre movilidad, el libre tránsito, la seguridad y el Derecho de Uso Exclusivo de estos espacios por parte de las personas con discapacidad.
 
-*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
-
 ###### Artículo 20.
+
+*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
 
 La Secretaría de Obras Públicas, el Instituto de la Infraestructura Física Educativa del Estado de Chiapas y las direcciones de desarrollo urbano o dependencias afines en los municipios, vigilarán que las construcciones o modificaciones públicas y privadas que se realicen en los espacios públicos y privados de uso público, cuenten con las facilidades arquitectónicas y de desarrollo urbano, adecuadas a las necesidades de las personas con discapacidad, de conformidad con las disposiciones aplicables en la materia.
 
-*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
-
 ###### Artículo 21.
+
+*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
 
 El Programa Estatal de Desarrollo Urbano, contendrá lineamientos generales que establezcan la obligatoriedad de incorporar facilidades arquitectónicas y de señalización en la planificación, construcción y remodelación de la infraestructura urbana de carácter público y privado de uso público a fin de facilitar el tránsito, libre acceso, desplazamiento y uso de estos espacios por las personas con discapacidad.
 
-*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
-
 ###### Artículo 22.
+
+*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
 
 Las personas con Discapacidad Visual acompañadas de perros guías tendrán libre acceso a todos los lugares públicos y privados de uso público, a los servicios públicos y de transporte y establecimientos comerciales, sin restricción alguna.
 
 El acceso del perro guía a los lugares con pago de entrada o de peaje no implicará un pago adicional, salvo que su movilización constituya la prestación de un servicio agregado.
 
-*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
-
 ###### Artículo 23.
+
+*Reforma publicada mediante P.O. Núm. 287 de fecha 14 de Junio del 2023*
 
 Los municipios, a través de sus áreas correspondientes, al autorizar los proyectos para la construcción, adaptación o remodelación, así como la apertura de espacios destinados a la prestación de servicios en los espacios públicos y privados de uso público, vigilarán que los mismos cuenten con instalaciones, servicios y señalamientos adecuados a las necesidades de las personas con discapacidad.
 
@@ -369,9 +369,9 @@ La Promotora de la Vivienda Chiapas, de acuerdo a la disponibilidad de presupues
 
 #### Capítulo V · Del Transporte
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 27.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Secretaría de Movilidad y Transporte establecerá acciones, mecanismos, facilidades y preferencias, que permitan a las personas con discapacidad el acceso al transporte y libre desplazamiento, contemplando como mínimo lo siguiente:
 
@@ -391,9 +391,9 @@ La Secretaría de Hacienda, expedirá las placas y calcomanías de identificaci�
 
 #### Capítulo VI · Del Desarrollo Social
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 29.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Secretaría de Bienestar incidirá positivamente en la elevación del nivel de la calidad de vida de las personas con discapacidad, así como el de sus familias, para lo cual deberá realizar como mínimo las siguientes acciones:
 
@@ -431,15 +431,15 @@ VIII. Otros bienes o servicios análogos, que se consideren necesarios para el m
 
 #### Capítulo VII · De la Igualdad de Género
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 31.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Secretaría de Igualdad de Género establecerá estrategias para la orientación de recursos a proyectos para contribuir al mejoramiento de las condiciones económicas, políticas, culturales y sociales de las mujeres con discapacidad.
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 32.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 Para prevenir y erradicar cualquier tipo de discriminación hacia las mujeres con discapacidad la Secretaría de Igualdad de Género y las autoridades competentes en el ámbito municipal, adoptarán como mínimo las siguientes medidas:
 
@@ -457,9 +457,9 @@ VI. Contar, por lo menos, con un traductor-interprete de la Lengua de Señas Mex
 
 #### Capítulo VIII · Del Deporte, Cultura y Turismo
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 33.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 El Instituto del Deporte y las dependencias municipales afines, en coordinación con el Consejo Estatal, establecerán acciones para que las personas con discapacidad se integren y puedan participar en las actividades deportivas en condiciones de igualdad.
 
@@ -471,21 +471,21 @@ El Consejo Estatal para las Culturas y las Artes de Chiapas, implementará mecan
 
 La Secretaría de Educación y el Consejo Estatal para las Culturas y las Artes de Chiapas, promoverán el desarrollo y la utilización de medios técnicos especiales para que la literatura, las películas cinematográficas y el teatro cuenten con estrategias de accesibilidad a las personas con discapacidad.
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 36.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 La Secretaría de Educación, el Instituto del Deporte y el Consejo Estatal para las Culturas y las Artes de Chiapas, en coordinación con el Consejo y las autoridades competentes, formularán y aplicarán acciones que otorguen las facilidades administrativas y los apoyos técnicos y humanos requeridos para la práctica de actividades deportivas y artísticas de las personas con discapacidad, que incluyan el otorgamiento de becas.
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 37.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 El Instituto del Deporte promoverá y difundirá las actividades de Deporte adaptado, así como la conformación de equipos deportivos representativos.
 
-*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
-
 ###### Artículo 38.
+
+*Reforma publicada mediante P.O. Núm. 132 de fecha 21 de octubre de 2020*
 
 El Instituto del Deporte deberá contar, por lo menos, con un traductor-interprete de la Lengua de Señas Mexicana, que auxilie a las personas con discapacidad en los servicios que requiera.
 

@@ -99,9 +99,9 @@ La Secretaría de Educación y Cultura del Estado definirá y dictará las medid
 
 La letra y música del Himno, serán autenticadas con su firma, por el Gobernador del Estado, el Presidente del H. Congreso del Estado y el Presidente del Tribunal Superior de Justicia del Estado, y se depositarán en el Archivo Histórico y en la Biblioteca Pública Central del Estado.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Las contravenciones a la presente Ley que no constituyan delito conforme a lo previsto en el Código Penal para el Estado, pero que impliquen desacato o falta de respeto al Himno al Estado de Veracruz de Ignacio de la Llave, se castigarán, según su gravedad y la condición del infractor, con multa hasta por el equivalente al valor diario de doscientas ochenta y cinco Unidades de Medida y Actualización. Si la infracción se comete con fines de lucro, la multa podrá imponerse hasta por el equivalente al valor diario de mil Unidades de Medida y Actualización.
 

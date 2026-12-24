@@ -158,9 +158,9 @@ El otorgamiento de un nuevo Documento de Disposiciones Previsoras revocará los 
 
 Si una persona ha otorgado un Documento de Disposiciones Previsoras y posteriormente emite un consentimiento informado eficaz que contraría, exceptúa o matiza las instrucciones contenidas en aquél, para la situación presente o el tratamiento en curso, prevalecerá lo manifestado mediante el consentimiento informado para ese proceso clínico, aunque a lo largo del mismo quede en situación de no poder expresar su voluntad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 Casos de Discapacidad.- Cuando el Autor del Documento de Disposiciones Previsoras sea una persona sorda, persona ciega, no sepa o no pueda firmar, se observará lo siguiente:
 

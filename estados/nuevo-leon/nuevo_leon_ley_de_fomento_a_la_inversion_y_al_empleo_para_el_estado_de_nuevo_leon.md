@@ -221,9 +221,9 @@ Por cada miembro titular del Consejo se deberá nombrar un suplente, mediante of
 
 En caso de ausencia del Presidente, será suplido por el Secretario Técnico y en esos casos, el suplente de éste, asumirá sus funciones.
 
-*REFORMADO, P.O. 05 DE MARZO DE 2025*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 05 DE MARZO DE 2025*
 
 El Consejo de Desarrollo Económico tendrá las siguientes atribuciones:
 
@@ -365,9 +365,9 @@ Adicionalmente a lo dispuesto por los tratados internacionales, ley de inversió
 
 Para tal efecto el Consejo deberá ponderar los beneficios señalados en el párrafo anterior, a aquellas empresas que se instalen en zonas que se encuentren fuera del área metropolitana, como un apoyo prioritario de las zonas rurales.
 
-*REFORMADO, P.O. 16 DE MAYO DE 2023*
-
 ###### Artículo 21 BIS.
+
+*REFORMADO, P.O. 16 DE MAYO DE 2023*
 
 Para el otorgamiento de los incentivos contemplados en el artículo 27, fracción I, inciso a) de la presente Ley, el Consejo deberá dar preferencia a:
 
@@ -591,13 +591,13 @@ Para el otorgamiento de incentivos, el Poder Ejecutivo del Estado podrá constit
 
 Este Fideicomiso se podrá complementar con aportaciones adicionales provenientes del gobierno federal, estatal, municipal, organismos descentralizados, de la iniciativa privada y/o cualquier otro recurso que sea lícito.
 
-*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE JUNIO DE 2020*
-
 #### CAPITULO TERCERO BIS · “DE LOS INCENTIVOS AL PRIMER EMPLEO DE LOS JOVENES”
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
+*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE JUNIO DE 2020*
 
 ###### Artículo 33 Bis.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Son beneficiarios de lo establecido en el presente capitulo:
 
@@ -605,9 +605,9 @@ I. Las y los jóvenes egresados de nivel Técnico Superior o de Educación Super
 
 II. Los patrones que estén sujetos al apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis I.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Los patrones que contraten a un Trabajador de Primer Empleo para ocupar puestos de nueva creación y lo inscriban ante el Instituto Mexicano del Seguro Social, y ante el padrón del Instituto Estatal de la Juventud, al que hace referencia el artículo 33 Bis II, gozarán de un estímulo que consiste en una reducción del cien por ciento sobre el pago del Impuesto Sobre Nóminas del Trabajador de Primer Empleo, por un periodo de veinticuatro meses a partir del registro.
 
@@ -615,9 +615,9 @@ Dicha reducción, se aplicará directamente a la tasa del impuesto que se cause 
 
 Transcurrido el plazo señalado, las empresas dejarán de gozar el beneficio fiscal al que hace referencia este artículo, sobre los puestos de nueva creación.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis II.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 El Instituto Estatal de la Juventud es el órgano competente para la creación y administración del Padrón Único de Registro de los beneficiarios de los incentivos del Primer Empleo y la Primera Empresa, así como de la inscripción de los solicitantes al padrón conforme a los procedimientos que para tal efecto disponga.
 
@@ -625,9 +625,9 @@ El Padrón de Beneficiarios de los incentivos del Primer Empleo y a la Primera E
 
 El Instituto Estatal de la Juventud informará mensualmente la Secretaría de Finanzas y Tesorería General del Estado sobre los registros del Padrón de Beneficiarios a fin de que la Secretaría realice los ajustes correspondientes al estímulo fiscal de los contribuyentes que cumplan con los requisitos para su obtención.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis III.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Para que la empresa que incorpore jóvenes trabajadores del primer empleo pueda obtener los beneficios establecidos en esta ley deberá cumplir con los siguientes requisitos:
 
@@ -653,9 +653,9 @@ X. Entregar informes, datos y documentación que les sea requerido con relación
 
 XI. Los demás que determine ésta Ley, el reglamento y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis IV.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Para acceder al estímulo al que hace referencia el artículo 33 Bis II, las empresas deberán garantizar que los aspirantes a un puesto de nueva creación, cumplan con los siguientes requisitos:
 
@@ -673,27 +673,27 @@ VI. No percibir otros ingresos económicos por concepto de subsidio o relación 
 
 VII. No ser beneficiario de subsidio al desempleo o similar por parte de otra instancia.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis V.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Las empresas que reciban el estímulo fiscal establecido en el artículo 33 Bis II de la presente Ley promoverán el acceso de las y los jóvenes egresados, tanto del nivel técnico superior como de una educación superior, que acrediten haber concluido su servicio social o prácticas profesionales, a los puestos de nueva creación.
 
-*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE JUNIO DE 2020*
-
 #### Capítulo Tercero Bis I · “De la Primera Empresa”
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
+*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE JUNIO DE 2020*
 
 ###### Artículo 33 Bis VI.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 El estímulo de Fomento a la Primera Empresa tiene por objeto propiciar la creación de nuevas entidades económicas empresariales, así como la autogeneración de empleos por jóvenes nuevoleoneses a través de la implementación de incentivos de apoyo.
 
 A las primeras empresas creadas por jóvenes, se les otorgará un estímulo del subsidio del cien por ciento del pago del Impuesto Sobre la Nómina durante 24 meses desde su creación.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis VII.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Para que los jóvenes que establezcan una Primera Empresa puedan obtener los beneficios establecidos en éste Capítulo, deberán cumplir con los siguientes requisitos:
 
@@ -707,9 +707,9 @@ IV. No haber estado inscrito previamente como persona moral o física con activi
 
 V. Inscribirse en el Padrón de la Primera Empresa ante el Instituto Estatal de la Juventud.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 33 Bis VIII.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 El Instituto Estatal de la Juventud y la Secretaría de Economía y Trabajo, promoverán el emprendimiento entre los Jóvenes del Estado y garantizarán la inversión pública para sus ideas y proyectos innovadores, para lo cual generarán:
 
@@ -837,9 +837,9 @@ Cualesquiera que se considere afectado en su interés jurídico por los actos qu
 
 #### CAPÍTULO SÉPTIMO · DE LOS AGRUPAMIENTOS EMPRESARIALES ESTRATÉGICOS (CLUSTERS)
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 El Poder Ejecutivo, a través de la Secretaría, promoverá la creación y fortalecimiento de agrupamientos empresariales estratégicos (CLUSTERS), Así como el establecimiento de oficinas de representación comercial en mercados clave para facilitar el comercio internacional de empresas de Nuevo León. Estas oficinas tendrán como objetivo la atracción de inversión, la promoción de productos locales y la facilitación de acuerdos comerciales en mercados emergentes.
 
@@ -875,19 +875,19 @@ VII. Difundir los casos de éxito de la industria o sector para aprovecharlos en
 
 VIII. Promover, en coordinación con el Consejo a nivel nacional e internacional la difusión de sus proyectos, programas, iniciativas y resultados.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 50.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 Los agrupamientos empresariales estratégicos deberán presentar ante el Consejo un informe anual que contenga los resultados obtenidos a partir de la aplicación de los objetivos enunciados en el artículo anterior, así como las propuestas de mejora, colaboración y coordinación con la Secretaría.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 16 DE MAYO DE 2023*
-
 #### Capitulo Octavo · La política estatal para el Desarrollo Económico y la Competitividad
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2023*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 16 DE MAYO DE 2023*
 
 ###### Artículo 51.
+
+*ADICIONADO, P.O. 16 DE MAYO DE 2023*
 
 Todas las acciones de fomento para el desarrollo económico que se realicen en el Estado se llevarán a cabo conforme a criterios de preservación, restauración, aprovechamiento sustentable de los recursos naturales y la biodiversidad, así como la prevención y mitigación del impacto ambiental.
 

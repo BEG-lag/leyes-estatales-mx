@@ -48,9 +48,9 @@ IV. Secretaría: La Secretaría de Finanzas y Planeación del Gobierno del Estad
 
 Las participaciones federales serán cubiertas a los municipios en efectivo, sin condicionamiento alguno; son inembargables; no pueden estar sujetas a retención y no pueden afectarse a fines específicos.
 
-*REFORMADO, PRIMER PÁRRAFO; 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 4.
+
+*REFORMADO, PRIMER PÁRRAFO; 16 DE DICIEMBRE DE 2013*
 
 Se exceptúan de lo señalado en el artículo anterior, las participaciones federales que se otorguen en garantía de pago de obligaciones contraídas por los municipios a favor de la Federación, el Estado, las instituciones de crédito que operen en territorio nacional, así como de personas físicas o morales de nacionalidad mexicana. De igual manera, cuando exista acuerdo o convenio entre el Estado y sus Municipios para hacer frente a las obligaciones fiscales que tengan estos últimos con el primero.
 
@@ -64,9 +64,9 @@ La Legislatura determinará los montos a distribuir a los municipios de las part
 
 Los municipios podrán dirigir sus inconformidades a la Legislatura del Estado respecto de la aplicación de la presente Ley. La Legislatura resolverá las inconformidades en los términos que corresponda.
 
-*REFORMADO G.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 6.
+
+*REFORMADO G.O. 12 DE NOVIEMBRE DE 2024*
 
 En la distribución de participaciones y aportaciones federales a cada municipio, corresponde a la Legislatura actualizar los cálculos con base en las fórmulas establecidas en esta Ley.
 
@@ -78,9 +78,9 @@ La negativa por parte de la Secretaría o de algún municipio a proporcionar opo
 
 #### CAPÍTULO II · De las participaciones
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 2022*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 2022*
 
 De las participaciones que le correspondan anualmente a la entidad de conformidad con la Ley de Coordinación Fiscal, cuando menos el 20% corresponderá a los municipios que la integran.
 
@@ -108,15 +108,15 @@ El retraso en las ministraciones dará lugar al pago de intereses en los términ
 
 En caso de incumplimiento en el pago de participaciones, el Municipio podrá solicitar a la Federación le entregue de manera directa dichas participaciones, en términos del artículo 6 de la Ley de Coordinación Fiscal.
 
-*ADICIONADO, G.O. 12 DE FEBRERO DE 2019*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, G.O. 12 DE FEBRERO DE 2019*
 
 El Gobierno del Estado, por conducto de la Secretaría, deberá publicar anualmente en la Gaceta Oficial, Órgano de Gobierno del Estado, el “Acuerdo por el que se da a conocer el calendario de entrega, porcentaje, fórmulas y variables utilizadas, así como los montos estimados que recibirá cada municipio del Estado de Veracruz de Ignacio de la Llave” mismo que señalará de manera clara y didáctica, la información completa y detallada de las participaciones que el Estado tenga obligación de participar a sus municipios, las variables, fuentes de información, valores y métodos de cálculo utilizados para distribuir las participaciones.
 
-*ADICIONADO, G.O. 12 DE FEBRERO DE 2019*
-
 ###### Artículo 8 b Ter.
+
+*ADICIONADO, G.O. 12 DE FEBRERO DE 2019*
 
 El Gobierno del Estado, por conducto de la Secretaría pondrá a disposición de los municipios que lo requieran, la información necesaria que les permita comprobar la correcta determinación de sus factores de participaciones e incentivos económicos derivados del convenio de colaboración administrativa en materia fiscal federal, así como el monto de los mismos.
 
@@ -138,9 +138,9 @@ a ) 50% con base en el Índice Municipal de Pobreza (IMP), y
 
 b) 50% con base en el Coeficiente de Participación Municipal (CPM).
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2024*
 
 El Índice Municipal de Pobreza (IMP) considera las siguientes variables:
 
@@ -188,9 +188,9 @@ https://www.inegi.org.mx/sistemas/Olap/Proyectos/bd/censos/cpv2020/PHV.asp? Sele
 
 Una vez determinado el IMP para todos los municipios de la entidad, se suman y se calcula su distribución porcentual multiplicando cada valor índice por cien.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 12.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2024*
 
 El Coeficiente de Participación Municipal (CPM) considera las siguientes variables:
 
@@ -250,17 +250,17 @@ TB= Suma de Bi
 
 En caso de integrarse un Fondo de Reserva de Contingencia de conformidad con el artículo 4 de la Ley de Coordinación Fiscal, se repartirá aplicando el Índice Municipal de Pobreza y el Coeficiente de Participación Municipal que corresponda a cada municipio en el ejercicio de que se trate.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 1 DE ENERO DE 2021*
-
 ###### Artículo 14.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 1 DE ENERO DE 2021*
 
 Los municipios recibirán como mínimo el 20% de la participación que le corresponda al Estado de los ingresos provenientes del Impuesto Especial sobre Producción y Servicios; el 20% de lo que recaude el Estado por concepto del Impuesto sobre automóviles nuevos; y, el 20% del incentivo de la recaudación derivada de los contribuyentes que tributen en términos del artículo 126 del Impuesto Sobre la Renta.
 
 La distribución de los conceptos señalados en el párrafo anterior, se hará aplicando el Índice Municipal de Pobreza y el Coeficiente de Participación Municipal en los porcentajes a que hace referencia el artículo 10 de esta Ley.
 
-*REFORMADO G.O. 09 DE JUNIO DE 2008*
-
 ###### Artículo 15.
+
+*REFORMADO G.O. 09 DE JUNIO DE 2008*
 
 El Estado participará a los municipios el 20% de la recaudación que efectúe la Secretaría por concepto del Impuesto Sobre Tenencia o Uso de Vehículos, sin incluir los accesorios. Las participaciones sobre dicho concepto serán distribuidas mediante la aplicación de los factores establecidos en la siguiente tabla:
 
@@ -718,9 +718,9 @@ b) Los derechos adicionales sobre la extracción de petróleo excluyendo el dere
 
 c) Los ingresos que deriven de convenios de colaboración celebrados con la Federación.
 
-*ADICIONADO, G.O. 12 DE FEBRERO DE 2019*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, G.O. 12 DE FEBRERO DE 2019*
 
 El Gobierno del Estado, a través de la Secretaría participará el 100% de la recaudación del impuesto sobre la renta, correspondiente a los municipios y a sus organismos municipales que lo hayan enterado a la Secretaría de Hacienda y Crédito Público, por salarios pagados con recursos propios o participaciones federales, de conformidad con lo dispuesto por el artículo 3-b de la Ley de Coordinación Fiscal.
 
@@ -738,13 +738,13 @@ La Secretaría ministrará a los municipios del Estado, los recursos que reciba 
 
 La Secretaría de conformidad con la Constancia de Compensación de Participaciones que recibe el Estado, informará a través del Sistema de Consulta de Participaciones para Municipios, la compensación que les corresponde del Fondo General de Participaciones, atendiendo a las cantidades faltantes que la Secretaría de Hacienda y Crédito Público haya anticipado, relacionadas a la potenciación del Fondo de Estabilización de los Ingresos de las Entidades Federativas, en la parte proporcional que de este fondo se hubieran beneficiado a los municipios, independientemente de los ajustes que realice el Gobierno Federal.
 
-*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
-
 #### CAPÍTULO II BIS · De la Distribución de los Recursos provenientes del Fondo Para Entidades Federativas y Municipios Productores de Hidrocarburos correspondiente a Regiones Marítimas
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2024*
+*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
 
 ###### Artículo 18 BIS.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2024*
 
 Los recursos provenientes del Fondo para Entidades Federativas y Municipios Productores de Hidrocarburos correspondientes al Estado de Veracruz, a que hace referencia la Ley de Ingresos sobre Hidrocarburos, ingresarán a través de la Secretaría.
 
@@ -766,9 +766,9 @@ En tal caso, los factores para tal fin serían:
 
 De esta manera, los factores de distribución resultantes de aplicar la fórmula propuesta serían:
 
-*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
-
 ###### Artículo 18 TER.
+
+*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
 
 Los municipios que reciban estos recursos los deberán aplicar, invertir y ejercer de conformidad con lo siguiente:
 
@@ -808,9 +808,9 @@ Con el fin de cumplir con sus obligaciones en términos de la Ley de Coordinaci�
 
 Los fideicomisos que se constituyan como mecanismos de captación, distribución, o ambos, no serán considerados, en ningún caso, parte de la administración pública estatal, por lo que no les serán aplicables las disposiciones de las entidades paraestatales.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 La Comisión Nacional del Agua podrá solicitar al Gobierno del Estado, a través de la Secretaría, previa acreditación del incumplimiento, la retención y pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, con cargo a los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y Demarcaciones Territoriales del Distrito Federal, que correspondan al municipio de que se trate, en términos de lo previsto en el artículo 51 de la Ley de Coordinación Fiscal Federal.
 
@@ -822,9 +822,9 @@ La Secretaría en su carácter de retenedor, estará facultada para efectuar las
 
 En caso de que los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y Demarcaciones Territoriales del Distrito Federal no sean suficientes para cubrir las obligaciones de pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, la Secretaría efectuará los depósitos de manera proporcional al monto del derecho y/o aprovechamiento. Sin perjuicio de lo anterior, los saldos pendientes deberán cubrirse conforme se reciban las aportaciones futuras de dicho Fondo.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 19 Ter.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Para efectos de lo dispuesto en el Artículo 51 de la Ley de Coordinación Fiscal Federal, se entenderá por:
 
@@ -832,9 +832,9 @@ I. Obligaciones de pago de derechos y aprovechamientos por concepto de agua y de
 
 II. Incumplimiento: la falta de pago total o parcial de las obligaciones a que se refiere la fracción anterior, que deban realizar los municipios, incluyendo sus organismos operadores de agua.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 19 Quater.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Las retenciones y pagos que se realicen con cargo a los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y Demarcaciones Territoriales del Distrito Federal, por adeudos que correspondan al municipio y a sus organismos operadores de agua, a que se refieren los artículos señalados anteriormente, sólo podrá solicitarse para el cobro de adeudos generados a partir del 1 de enero de 2014.
 

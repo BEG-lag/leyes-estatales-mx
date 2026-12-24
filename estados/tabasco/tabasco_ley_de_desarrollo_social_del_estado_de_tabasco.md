@@ -19,17 +19,17 @@ congress_last_reform: '2026-10-31'
 
 #### CAPÍTULO I · DEL OBJETO Y APLICACIÓN
 
-*REFORMADO P.O. 8781 “L” 31-OCT-2026*
-
 ###### ARTÍCULO 1.
 
+*REFORMADO P.O. 8781 “L” 31-OCT-2026*
+
 Las disposiciones de la presente Ley son de orden público e interés social y tienen por objeto establecer las bases normativas, mecanismos, instrumentos y sistemas para promover, proteger y garantizar el cumplimiento de los derechos sociales de todas las personas habitantes del Estado de Tabasco.
+
+###### ARTÍCULO 2.
 
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
-###### ARTÍCULO 2.
 
 La aplicación de esta Ley corresponde a las dependencias y entidades de la Administración Pública del Poder Ejecutivo y a los municipios en el ámbito de sus respectivas competencias.
 
@@ -37,9 +37,9 @@ La aplicación de esta Ley corresponde a las dependencias y entidades de la Admi
 
 Queda prohibida cualquier práctica discriminatoria en la prestación de los bienes y servicios contenidos en los programas para el desarrollo social.
 
-*REFORMADO P.O. 8781 “L” 31-OCT-2026*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 La Política de Desarrollo Social es el proceso de cambio en la sociedad tabasqueña que tiene como finalidad el mejoramiento de los niveles de vida, sustentado en los principios de equidad, libertad, igualdad, solidaridad, fraternidad, participación social, justicia social y transparencia.
 
@@ -131,13 +131,13 @@ Los gobiernos Estatal y Municipal deberán formular y aplicar programas compensa
 
 Las dependencias y entidades del Poder Ejecutivo y de los Municipios, en la medida de sus posibilidades, disponibilidad presupuestal y en el ámbito de sus competencias, impulsaran políticas públicas y acciones positivas que tengan por objeto facilitar la comprensión, garantizar el acceso y disfrute de los programas sociales disponibles a las personas con discapacidad visual o auditiva, priorizando la utilización de la Lengua de Señas Mexicana y el Sistema de Escritura Braille.
 
-*REFORMADO P.O. 8781 “L” 31-OCT-2026*
-
 #### CAPÍTULO III · DE LOS DERECHOS Y OBLIGACIONES DE LAS PERSONAS BENEFICIARIAS.
 
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 Son derechos de las personas beneficiarias de los programas de desarrollo social, los siguientes:
 
@@ -153,9 +153,9 @@ IV.- Contar con la confidencialidad de su información personal; y
 
 V.- Presentar sus denuncias y quejas por la falta del cumplimiento de esta Ley, ante las instancias que correspondan.
 
-*REFORMADO P.O. 8781 “L” 31-OCT-2026*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 Son obligaciones de las personas beneficiarias de los programas de desarrollo social, las siguientes:
 
@@ -233,15 +233,15 @@ VII. Los programas específicos y sus líneas de acción correspondientes; y
 
 VIII. Los indicadores para la evaluación de los resultados.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El programa estatal en la materia deberá ser elaborado por el Ejecutivo del Estado por conducto de la Secretaría, en el seno del Consejo Estatal, en los términos y condiciones que indique la Ley de Planeación.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 Para la ejecución de los programas, recursos y acciones de carácter estatal para el desarrollo social, el Ejecutivo del Estado creará mecanismos necesarios y reglas de operación para que preferentemente los municipios sean los ejecutores de dichos programas. Asimismo, podrá convenir con la federación que sus programas y recursos sean ejercidos por la instancia municipal, conforme a la Política de Desarrollo Social.
 
@@ -291,9 +291,9 @@ Deberá identificarse con el Escudo del Estado de Tabasco, la publicidad e infor
 
 #### CAPÍTULO III · DEL PRESUPUESTO Y GASTO PÚBLICO SOCIAL
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El presupuesto del Gobierno del Estado destinado al gasto social no podrá ser inferior, en términos reales al del año fiscal anterior. Este se deberá incrementar por lo menos en la misma proporción en que se prevea el crecimiento del Producto Interno Bruto a nivel estatal conforme a los Criterios Generales de Política Económica, en congruencia con la disponibilidad de recursos a partir de los ingresos que autorice el Congreso local.
 
@@ -313,9 +313,9 @@ En el Presupuesto General de Egresos del Estado se establecerán las partidas y 
 
 El Gobierno del Estado y los ayuntamientos, podrán establecer convenios de colaboración que contemplen la unificación de metas y la asignación compartida de recursos para abatir el rezago en materia de infraestructura básica social.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El Ejecutivo del Estado podrá establecer y administrar un fondo de contingencia para el bienestar de la población, como respuesta a fenómenos económicos y presupuestales imprevistos. Si no se aplicara en el ejercicio en que se establece, dicho fondo tendrá el carácter de refrendable para el siguiente ejercicio fiscal y deberá incrementarse en la misma proporción que se establece para el presupuesto destinado al gasto social previsto en el artículo 23 de la Ley.
 
@@ -325,11 +325,11 @@ El Ejecutivo del Estado podrá establecer y administrar un fondo de contingencia
 
 Las zonas de atención prioritaria son las áreas o regiones donde la población rural o urbana registran altos índices de pobreza y marginación.
 
+###### ARTÍCULO 30.
+
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
-###### ARTÍCULO 30.
 
 La determinación de las zonas de atención prioritaria, deberá atender los criterios de resultados que establezca el Instituto Nacional de Estadística y Geografía, así como los estudios que al efecto realice la Secretaría y el Consejo Consultivo.
 
@@ -341,9 +341,9 @@ El Consejo Estatal revisará anualmente la zona de atención prioritaria conside
 
 El Consejo Estatal hará la declaratoria de zonas de atención prioritaria que deberán publicarse en el Periódico Oficial del Estado.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 La Declaratoria de Zonas de Atención Prioritaria tendrá los efectos siguientes:
 
@@ -365,11 +365,11 @@ El Gobierno Federal, Estatal y Municipal, podrán convenir acciones y destinar r
 
 La medición de la pobreza y vulnerabilidad social, permitirá la planeación, el diseño y la evaluación del impacto en la aplicación de los programas de desarrollo social en la Entidad.
 
+###### ARTÍCULO 35.
+
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
-###### ARTÍCULO 35.
 
 Para la evaluación de la Política de Desarrollo Social y medición de la pobreza en el Estado, la Secretaría tomará en consideración el Informe anual sobre la situación de pobreza y rezago social de las entidades, municipios y demarcaciones territoriales del país, publicado por la Secretaría de Bienestar Federal y al menos sobre los siguientes indicadores:
 
@@ -529,9 +529,9 @@ VI. Informar a la ciudadanía sobre los avances y logros alcanzados en las accio
 
 Las organizaciones civiles y sociales, las instituciones académicas, las organizaciones empresariales y todas aquellas legalmente constituidas, cuyos objetivos sean comunes con el concepto de desarrollo social, podrán participar corresponsablemente con el Ejecutivo y los ayuntamientos en la ejecución de políticas de desarrollo social.
 
-*REFORMADO P.O. 8781 “L” 31-OCT-2026*
-
 ###### ARTICULO 43.
+
+*REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 Para garantizar el derecho de las personas beneficiarias y de la sociedad a participar de manera activa y corresponsable en la planeación, ejecución, evaluación y supervisión de las políticas públicas de desarrollo social, el Ejecutivo del Estado y los ayuntamientos establecerán los mecanismos necesarios para coordinar la participación de los sectores social, público y privado en:
 
@@ -561,9 +561,9 @@ La Secretaría será responsable de llevar a cabo la revisión y seguimiento al 
 
 #### CAPÍTULO IV · DE LA EVALUACIÓN DE LA POLÍTICA DE DESARROLLO SOCIAL
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 La evaluación de la política de desarrollo social estará a cargo de la Unidad de Evaluación del Desempeño del Poder Ejecutivo, cuya finalidad será la de evaluar anualmente el cumplimiento del objetivo social de los programas, metas y acciones de la Política Estatal para el Desarrollo Social, para corregirlos, modificarlos, adicionarlos y reorientarlos en el seno del Consejo Estatal.
 
@@ -575,21 +575,19 @@ Para la evaluación de resultados, los programas sociales de manera invariable d
 
 Los indicadores de resultados que se establezcan deberán reflejar el cumplimiento de los objetivos sociales de los programas, metas y acciones de la Política Estatal para el Desarrollo Social.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 Los indicadores de gestión y servicios que establezca la Unidad de Evaluación del Desempeño del Poder Ejecutivo deberán reflejar los procedimientos y la calidad de los servicios de los programas, metas y acciones de la Política Estatal para el Desarrollo Social.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 Las autoridades ejecutoras de los programas a evaluar, proporcionarán a la Unidad de Evaluación del Desempeño del Poder Ejecutivo todos los datos y las facilidades necesarias que requiera para rendir su informe trimestral, de conformidad con la fracción V del artículo 54 de la Ley.
 
 ### TÍTULO CUARTO · CONSEJO ESTATAL DE DESARROLLO SOCIAL
-
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 #### CAPÍTULO I · DEL CONSEJO ESTATAL Y SUS FUNCIONES
 
@@ -597,11 +595,13 @@ Las autoridades ejecutoras de los programas a evaluar, proporcionarán a la Unid
 
 ###### ARTÍCULO 51.
 
-El Ejecutivo del Estado, a través de la Coordinación General de Vinculación con el Comité de Planeación para el Desarrollo del Estado de Tabasco (COPLADET), en el seno del Comité de Planeación para el Desarrollo del Estado de Tabasco, instalará el Consejo Estatal, durante el primer semestre del inicio de la administración pública.
-
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
+El Ejecutivo del Estado, a través de la Coordinación General de Vinculación con el Comité de Planeación para el Desarrollo del Estado de Tabasco (COPLADET), en el seno del Comité de Planeación para el Desarrollo del Estado de Tabasco, instalará el Consejo Estatal, durante el primer semestre del inicio de la administración pública.
+
 ###### ARTÍCULO 52.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El Consejo Estatal estará integrado por:
 
@@ -673,9 +673,9 @@ El Consejo Estatal podrá invitar a los titulares de otras dependencias, entidad
 
 Asimismo, invitará al Presidente de la Comisión Ordinaria de Bienestar Social, Asuntos Indígenas, Atención a Grupos Vulnerables, Adultos Mayores y Personas con Discapacidades del Congreso del Estado, así como a los presidentes municipales, en este último caso, cuando se discutan asuntos relacionados con su competencia.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El Consejo Estatal realizará un diagnóstico sobre el desarrollo social en el Estado, mismo que deberá publicarse en el Periódico Oficial del Estado, en un plazo no mayor de 60 días naturales contados a partir de la fecha de su instalación, a fin de que sea un instrumento de orientación de la política social.
 
@@ -707,17 +707,17 @@ V. Reunirse trimestralmente para conocer los avances de la ejecución de los pro
 
 VI. Revisar las recomendaciones del Consejo Consultivo para la realización de estudios o investigaciones específicas y en caso de aprobarse, proponer la incorporación de los recursos fiscales ordinarios en el proyecto de Presupuesto General del Egresos del Estado, para su ejecución.
 
+###### ARTÍCULO 55.
+
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
-###### ARTÍCULO 55.
-
 El Consejo Estatal deberá utilizar como referente los criterios y lineamientos que establezca Instituto Nacional de Estadística y Geografía para la definición y medición de la pobreza, para realizar sus diagnósticos y evaluaciones.
 
-*ADICIONADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 55 BIS.
+
+*ADICIONADO P.O. 8057 “N” 23-NOV-2019*
 
 Al Secretario Técnico le corresponde:
 
@@ -733,9 +733,9 @@ V. Llevar el registro de los acuerdos que se tomen en las reuniones; y
 
 VI. Lo demás que le encomiende el Presidente.
 
-*ADICIONADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 55 TER.
+
+*ADICIONADO P.O. 8057 “N” 23-NOV-2019*
 
 Al Secretario Ejecutivo le corresponde:
 
@@ -745,33 +745,33 @@ II. Administrar, operar y controlar el Padrón; y
 
 III. Lo demás que le encomiende el Presidente.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 #### CAPÍTULO II · DEL CONSEJO CONSULTIVO DE DESARROLLO SOCIAL
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 ###### ARTÍCULO 56.
 
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
+
 El Consejo Estatal deberá constituir un Consejo Consultivo de participación ciudadana y conformación plural, con el objeto de analizar propuestas y programas que incidan en el mejor desarrollo y aplicación de la política estatal de desarrollo social, con énfasis en formas y mecanismos que impulsen y propicien la participación ciudadana.
+
+###### ARTÍCULO 57.
 
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
-###### ARTÍCULO 57.
-
 El Consejo Consultivo estará integrado por un Presidente que será la persona titular de la Secretaría, el Secretario Ejecutivo del Consejo Estatal, quien fungirá como Secretario Técnico y seis especialistas en temas relacionados con el desarrollo social y que pertenezcan a organizaciones sociales o privadas, a instituciones académicas de educación superior o de investigación científica o del sistema estatal de investigadores.
-
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 ###### ARTÍCULO 58.
 
-Los especialistas que se integren al Consejo Consultivo se incorporarán a través de convocatoria pública que emita el Consejo Estatal, mismo que aprobará su integración. Durarán en su comisión tres años, tendrán carácter honorario y podrán ser ratificados para un nuevo periodo trianual total o parcialmente.
-
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
+Los especialistas que se integren al Consejo Consultivo se incorporarán a través de convocatoria pública que emita el Consejo Estatal, mismo que aprobará su integración. Durarán en su comisión tres años, tendrán carácter honorario y podrán ser ratificados para un nuevo periodo trianual total o parcialmente.
+
 ###### ARTÍCULO 59.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El Consejo Estatal deberá cuidar que los especialistas sean designados en atención a su conocimiento en las siguientes materias:
 
@@ -787,9 +787,9 @@ V. Derechos Humanos y grupos vulnerables; y
 
 VI. Productividad y empleo.
 
-*REFORMADO P.O. 8057 “N” 23-NOV-2019*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 El Consejo Consultivo tendrá las funciones siguientes:
 

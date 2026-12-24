@@ -47,9 +47,9 @@ XII.- Los demás casos previstos por Leyes especiales.
 
 En los casos comprendidos en la enumeración del artículo 1o., previa declaración del Ejecutivo del Estado, procederá la expropiación, la ocupación temporal, total o parcial o la simple limitación de los derechos de dominio para los fines del Estado o en interés de la colectividad.
 
-*REFORMADO, P.O. 28 DE MARZO DE 1994*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 28 DE MARZO DE 1994*
 
 El Ejecutivo del Estado hará la declaratoria de expropiación, de ocupación temporal o de limitación de dominio, en su caso, una vez tramitado el expediente respectivo por conducto de la Secretaría General de Gobierno.
 
@@ -65,9 +65,9 @@ La declaratoria a que se refiere el artículo anterior se hará mediante acuerdo
 
 Los propietarios afectados podrán interponer, dentro de los quince días hábiles siguientes a la notificación del acuerdo, recurso administrativo de revocación contra la declaratoria correspondiente.
 
-*REFORMADO, P.O. 28 DE MARZO DE 1994*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 28 DE MARZO DE 1994*
 
 El recurso a que se refiere el Artículo anterior, se interpondrá por escrito ante la Secretaría General de Gobierno, señalándose el acto que se impugna y con expresión clara y precisa, en párrafos numerados, de los agravios correspondientes.
 
@@ -93,9 +93,9 @@ En los casos a que se refieran las Fracciones V, VI, IX, X y XI del artículo 1o
 
 Si los bienes que han originado una declaratoria de expropiación, de ocupación temporal o de limitación de dominio, no fueren destinados al fin que dió causa a la declaratoria respectiva, dentro del término de cinco años, el propietario afectado podrá reclamar la reversión del bien de que se trate, o la insubsistencia del acuerdo sobre ocupación temporal o limitación de dominio.
 
-*REFORMADO, P.O. 28 MARZO DE 1994) (F. DE., 2 DE MAYO DE 1994*
-
 ###### ARTICULO 10o.
+
+*REFORMADO, P.O. 28 MARZO DE 1994) (F. DE., 2 DE MAYO DE 1994*
 
 El precio que se fijará como indemnización a la cosa expropiada se basará en la cantidad que como valor fiscal de ella figure en las oficinas catastrales o recaudadoras, ya sea que este valor haya sido manifestado por el propietario o simplemente aceptado por él de un modo tácito por haber pagado sus contribuciones con esta base. Sobre la base referida, la Dirección de Catastro de la Secretaría de Finanzas y Tesorería General del Estado, expedirá, en el caso de que se trate, un avalúo actual real en los mismos términos que, conforme a la Ley, corresponda ser para efecto del pago del Impuesto Sobre Adquisición de Inmuebles o el pago de los tributos que genere una operación de compraventa, teniendo una vigencia de seis meses contados a partir de su expedición.
 
@@ -121,9 +121,9 @@ Los honorarios de cada perito serán pagados por la parte que deba nombrarlo y l
 
 El. Juez fijará un plazo que no excederá de sesenta días para que los peritos rindan dictamen.
 
-*REFORMADO, P.O. 28 DE MARZO DE 1994*
-
 ###### ARTICULO 16o.
+
+*REFORMADO, P.O. 28 DE MARZO DE 1994*
 
 Si los peritos estuvieren de acuerdo con el valor fijado en el avalúo actual real, el Juez hará de plano la declaratoria de ser ése el monto de la indemnización. En caso de inconformidad llamará al tercero, para que dentro del plazo que le fije, sin exceder de 30 días, rinda su dictamen.
 
@@ -137,17 +137,17 @@ Contra la resolución judicial que fije el monto de la indemnización, no cabrá
 
 Si la ocupación fuere temporal, el monto de la indemnización quedará a juicio de peritos y a resolución judicial, en los términos de esta Ley. Esto mismo se observará en el caso de limitación de dominio.
 
-*REFORMADO, P.O. 28 DE MARZO DE 1994*
-
 ###### ARTICULO 19o.
+
+*REFORMADO, P.O. 28 DE MARZO DE 1994*
 
 El importe de la indemnización será pagado por el Estado, por el municipio o por la persona distinta de ambos, según sea el patrimonio al que pase el bien expropiado, conforme a lo previsto en el Artículo 3o. de esta Ley.
 
 Lo anterior se aplicará, en lo conducente a los casos de ocupación temporal o de limitación al derecho de dominio.
 
-*REFORMADO, P.O. 28 DE MARZO DE 1994*
-
 ###### ARTICULO 20o.
+
+*REFORMADO, P.O. 28 DE MARZO DE 1994*
 
 El pago del importe de la indemnización a que se refiere el artículo anterior, se hará en la forma y plazos que fije el Ejecutivo del Estado, los que no abarcarán nunca un período mayor de diez años. Se pagará el costo financiero.
 

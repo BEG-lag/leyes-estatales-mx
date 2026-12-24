@@ -99,9 +99,9 @@ La Fiscalía y la Secretaría deberán coordinarse con los organismos garantes e
 
 El Instituto de Acceso a la Información Pública para el Estado de Guanajuato deberá coadyuvar con la Secretaría para la elaboración de lineamientos en los que se determinen las características y medidas de seguridad de los sistemas de reconocimiento de huellas dactilares, con los que deberán contar las casas de empeño para los fines señalados en la presente Ley, así como formatos y documentos que correspondan a la transmisión de huellas dactilares y datos personales.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
 
 Supletoriedad
 
@@ -137,9 +137,9 @@ Corresponde al Titular del Poder Ejecutivo expedir el permiso para el establecim
 
 Atribuciones de la Secretaría
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Corresponde a la Secretaría lo siguiente:
 
@@ -195,9 +195,9 @@ VII. Las demás que establezca la Ley y otros ordenamientos legales.
 
 Atribuciones de la Fiscalía
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Corresponde a la Fiscalía:
 
@@ -263,9 +263,9 @@ V. Las demás que establezca la presente Ley y otros ordenamientos legales.
 
 Reporte
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Las casas de empeño, dentro de los primeros cinco días de cada mes, deberán hacer de conocimiento de la Fiscalía los actos o hechos relacionados con las operaciones que realizan, atendiendo lo establecido por el artículo 65 bis 7 de la Ley Federal de Protección al Consumidor.
 

@@ -157,13 +157,13 @@ IV. Dar cuenta de las comisiones desempeñadas y su resultado.
 
 Todo lo anterior, en concordancia con el Plan de Trabajo presentado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 #### CAPÍTULO IV · La Junta de Coordinación Política
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La Junta de Coordinación Política es la competente para:
 
@@ -203,13 +203,13 @@ VIII. Las demás que sean necesarias para cumplir con las disposiciones del pres
 
 Los expedientes derivados de las quejas y procedimientos instaurados en los términos del presente Código, tendrán el carácter de reservados en términos de la Ley General de Transparencia y Acceso a la Información Pública, en tanto se emita la resolución, en su caso se publicará lo relativo en términos de la Fracción XVIII del Artículo 55 de la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 #### CAPÍTULO V · La Presentación, Emplazamiento y Audiencia de Descargo de la Queja
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 ###### ARTÍCULO 10.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Todo proceso iniciado y seguido en contra de los Legisladores, o bien un conjunto de ellos, con motivo del presente Código, deberá sujetarse a las reglas y principios del debido proceso; será pronto, expedito, oral en su desahogo y por escrito en sus determinaciones, continuo y continuado, basado en razones, público, económico y enfocado al asunto en disputa.
 
@@ -217,27 +217,27 @@ Las resoluciones de la Junta de Coordinación Política que tengan que ver con p
 
 Para los efectos del presente Código se entenderán todos los días como hábiles, salvo disposición expresa en contrario.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 11.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La investigación sobre conductas contrarias al presente Código, puede iniciar de oficio o a petición de parte de cualquier ciudadano, bajo su más estricta responsabilidad.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 12.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La Junta de Coordinación Política actuará de oficio por acuerdo de la mayoría de sus miembros, cuando tengan conocimiento de actos que contravengan las disposiciones de este Código.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 13.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La Junta de Coordinación Política actuará a petición de parte, por efecto de una queja presentada ante el mismo por cualquiera otra persona física o moral que considere que la conducta de algún Legislador, o un conjunto de ellos, atenta contra los principios éticos prescritos en el presente Código.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 14.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La parte quejosa deberá presentar su queja por escrito, la cual deberá contener lo siguiente:
 
@@ -255,9 +255,9 @@ VI. Las pruebas que ofrece para sustentar su queja; y
 
 VII. Los demás soportes que considere adecuados para sustentar y reforzar su queja.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 15.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Recibida la queja, el Presidente de la Junta de Coordinación Política la remitirá al Secretario General del Poder Legislativo del Estado, el cual deberá, dentro de los cinco días siguientes:
 
@@ -267,69 +267,69 @@ II. En caso de que la queja sea de una materia que no se encuentre dentro del á
 
 III. Si la queja se encuentra en las facultades de la Junta de Coordinación Política, abrirá el expediente y dará inicio al proceso que de dicha queja se derive. Toda acción que impulse, termine o canalice el proceso deberá estar debidamente basada en razones suficientes, estar en lenguaje simple, ser comunicada a quien lo solicite sin alguna negativa, indicando abiertamente el sentido de los votos de cada integrante con derecho de voto de la Junta de Coordinación Política.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 16.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Una vez abierto el expediente, el Presidente de la Junta de Coordinación Política ordenará se realice el Emplazamiento, notificando por escrito y de manera personal a los Legisladores, dentro de los tres días siguientes.
 
 El resto de las notificaciones, se realizarán por notificación electrónica y en su defecto por estrados del Congreso del Estado. Lo anterior salvo la resolución, que se realizará en términos del Artículo 25 de este Código.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 17.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El emplazamiento se realizará de manera personal, debiendo entregarles una copia del expediente que se haya formado con la queja y la documentación acompañada por la parte quejosa y documentos que formen parte del mismo.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 18.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 En cualquier momento del procedimiento, y de ser ello posible, derivado de la naturaleza de la queja, el Presidente y/o el Secretario de la Junta de Coordinación Política podrán intentar la conciliación entre las partes, observando en todo momento las reglas previstas para los procedimientos alternativos de solución de controversias.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 19.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Una vez hecho el emplazamiento, dentro de los cinco días siguientes, el Legislador deberá formular su respuesta a la Junta de Coordinación Política. La misma Junta de Coordinación Política fijará lugar, fecha y hora para llevar a cabo la audiencia de descargo, la cual se llevará a cabo dentro de los tres días siguientes a dicho plazo de respuesta, previa notificación.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 20.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 En la audiencia de descargo podrán intervenir las partes, por sí mismos, y mediante un representante designado por ellos mismos solo en casos de incapacidad física para hacerlo. Se les concederá el uso de la palabra por lapsos equitativos y alternados, para que cada uno exponga los motivos y razones que justifican su dicho. En esa misma audiencia, las partes podrán ofrecer y presentar otras pruebas que consideren pertinentes.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 21.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Una vez concluida la audiencia de descargo, si la Junta de Coordinación Política, mediante el voto de la mayoría de los integrantes con derecho de voto, considera que la queja es notoriamente improcedente, emitirá resolución definitiva en ese sentido y la notificará publicándola en los estrados del Congreso del Estado dentro de los tres días siguientes.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 22.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Las partes tienen la obligación de brindar la colaboración más amplia durante la investigación y presentarse ante la Junta de Coordinación Política a citación del mismo para el desahogo de cualquier diligencia que requiera su participación.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 #### CAPÍTULO VI · La Investigación, Resolución y Apelación de la Queja
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 ###### ARTÍCULO 23.
 
-Si de la audiencia de descargo no se deriva la resolución de improcedencia de la queja, la Junta de Coordinación Política declarará abierta la investigación por un período de hasta treinta días naturales y solicitará a las partes que aporten todas las pruebas de las que tengan conocimiento, debiendo desahogar todas aquellas que resulten idóneas. La Junta de Coordinación Política podrá ordenar la realización de las actuaciones y diligencias que considere necesarias, para informar debidamente su criterio.
-
 *ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
+
+Si de la audiencia de descargo no se deriva la resolución de improcedencia de la queja, la Junta de Coordinación Política declarará abierta la investigación por un período de hasta treinta días naturales y solicitará a las partes que aporten todas las pruebas de las que tengan conocimiento, debiendo desahogar todas aquellas que resulten idóneas. La Junta de Coordinación Política podrá ordenar la realización de las actuaciones y diligencias que considere necesarias, para informar debidamente su criterio.
 
 ###### ARTÍCULO 24.
 
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
+
 Concluido el plazo mencionado en el Artículo anterior, la Junta de Coordinación Política citará a las partes a una audiencia en la que se darán a conocer las conclusiones preliminares a las que se haya arribado. Las partes podrán solicitar la ampliación del plazo de investigación hasta por quince días naturales más, si señalan la existencia de pruebas supervinientes o no relacionadas previamente y solicitan su desahogo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 Concluido el plazo a que se refiere el artículo anterior, el Presidente de la Junta de Coordinación Política declarará cerrada la investigación y ordenará al Secretario General del Poder Legislativo del Estado que dentro de los tres días siguientes elabore el proyecto de resolución, mismo que enviará a los integrantes de la Junta de Coordinación Política para su revisión y comentarios, previo a la audiencia de resolución. Los integrantes de la Junta de Coordinación Política enviarán al Presidente sus comentarios u observaciones, en su caso, dentro de los tres días siguientes a la recepción del proyecto de resolución.
 
@@ -337,9 +337,9 @@ Concluido el plazo a que se refiere el artículo anterior, el Presidente de la J
 
 Aprobado el proyecto de resolución será hecho del conocimiento de la Mesa Directiva y publicado en los estrados del Congreso del Estado para los efectos conducentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 El Presidente del Congreso declarará agotada la investigación y el desahogo de pruebas, y citará a la audiencia final en la cual la Junta de Coordinación Política resolverá, en definitiva.
 
@@ -347,23 +347,23 @@ El Presidente del Congreso declarará agotada la investigación y el desahogo de
 
 La audiencia de resolución deberá realizarse dentro de los cinco días siguientes con la presencia de las partes. La notificación a las partes se hará de manera personal con al menos tres días de anticipación a la fecha de realización de la audiencia.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 27.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Si la resolución declara fundada la queja, en ella se establecerá la propuesta de sanción correspondiente en los términos del presente Código. El Presidente ordenará lo conducente conforme a las disposiciones de legislación orgánica, para su debido cumplimiento.
 
 En caso de que la Junta de Coordinación Política resuelva infundada la queja, el Presidente de la misma la hará del conocimiento de inmediato al Presidente de la Mesa Directiva del Congreso del Estado para los efectos conducentes.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 28.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La resolución podrá ser apelada por cualquiera de las partes dentro de los tres días siguientes, mediante escrito dirigido y presentado al Presidente de la Junta de Coordinación Política, quien turnará el expediente y la resolución apelada a la Mesa Directiva del Congreso para su análisis y resolución definitiva.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 29.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Los integrantes de la Junta de Coordinación Política deberán abstenerse, bajo responsabilidad, de conocer e intervenir en aquellos procedimientos de investigación que lleve a cabo la propia Junta de Coordinación Política, en los que tengan interés directo o indirecto en el resultado de la queja, de acuerdo con lo siguiente:
 
@@ -373,31 +373,31 @@ II. Si tienen parentesco de consanguinidad hasta el cuarto grado o de afinidad h
 
 III. Si tienen conflicto de intereses con los hechos y materias involucrados con la investigación.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 30.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El Legislador que sea objeto de una queja por la cual la Junta de Coordinación Política haya incoado el procedimiento, podrá recusar a cualquier miembro del mismo, cuando concurran algunas inhibitorias señaladas en el artículo anterior, hasta antes de la sesión en la que la Junta de Coordinación Política haya de votar por la resolución de sanción aplicable.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 31.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 A todo proceso de oficio o a petición de parte, deberá recaer una resolución a más tardar dentro de los noventa días naturales siguientes a aquel en que se realizó el emplazamiento.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 #### CAPÍTULO VII · Las Responsabilidades por Conductas contra la Ética Parlamentaria
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 ###### ARTÍCULO 32.
 
-La omisión de la observación y cumplimiento de los principios del servicio público de los Legisladores, y la violación a las disposiciones contenidas en el presente Código, constituyen conductas que atentan contra la ética parlamentaria, imputables a los Legisladores, sin menoscabo de las que correspondieron por disposición de otra normatividad aplicable.
-
 *ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
+La omisión de la observación y cumplimiento de los principios del servicio público de los Legisladores, y la violación a las disposiciones contenidas en el presente Código, constituyen conductas que atentan contra la ética parlamentaria, imputables a los Legisladores, sin menoscabo de las que correspondieron por disposición de otra normatividad aplicable.
+
 ###### ARTÍCULO 33.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Por la realización de las conductas señaladas en el Artículo anterior, los Legisladores, podrán:
 
@@ -405,21 +405,21 @@ I. Recibir amonestación pública o privada; o
 
 II. Recibir suspensión de la dieta, en los términos que marca el Artículo 178 Tercer Párrafo de la Ley Orgánica del Poder Legislativo del Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 34.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Si de la audiencia de descargo o bien una vez concluido el período de investigación y emitida la resolución definitiva, se deduce una intención dolosa por parte del quejoso para desacreditar al Legislador o bien a la institución misma, se hará publicación destacada de la correspondiente resolución y se dará lectura en la tribuna del Congreso del Estado, debiendo incluirse en el Orden del Día de la sesión respectiva. Si la parte quejosa fuese un Legislador, la resolución que pudiere ver recaído en algún Legislador calumniado, le será aplicada a dicha parte quejosa, por la interposición de una queja mal intencionada que hubiere resultado, además, infundada.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 35.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 En caso de que en un proceso se tenga evidencia que implique a otro Legislador, y ellos personalmente lo comuniquen así por escrito a la Junta de Coordinación Política, podrán acumularse los procesos. De no ser así, se les hará la notificación correspondiente a los Legisladores implicados y se iniciará de oficio otro proceso en contra del que o los que resultaren implicados, tomando como evidencia todo lo actuado hasta el momento en el expediente original. Si alguna actuación se desacreditará en un proceso posterior, los efectos de la desacreditación serán tomados en cuenta en todos los procesos en los que hubiera tenido algún efecto.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 36.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Será un elemento plausible para establecer buena fe de parte del Legislador acusado de violación al presente ordenamiento que voluntariamente provea cualquier prueba idónea que le exonere o le condene. Si el Legislador operará de mala fe para tratar de impedir una convicción justa contra él, ocultando o dificultado la provisión de pruebas, evidencia o razones que él pueda proveer sin dañar a inocentes, será este un elemento a tomar en cuenta para establecer la magnitud de la resolución.
 

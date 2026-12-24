@@ -61,9 +61,9 @@ XVI.DERECHOS HUMANOS: Aquellos derechos reconocidos por la Constitución Políti
 
 XVII.COMITÉ TÉCNICO. Comité Estatal Interinstitucional encargado de otorgar opinión técnica, realizar evaluación de políticas públicas y dar seguimiento a los compromisos derivados del mismo comité, en relación a temas de los TEA.
 
-(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 ###### Artículo 3.
+
+(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 Las dependencias facultadas en la aplicación y desarrollo de esta Ley son:
 
@@ -107,9 +107,9 @@ IV. Proporcionar atención médica, diagnóstico y prestación de servicios de s
 
 V. Proveer infraestructura a través de la gestoría social con organismos empresariales, no gubernamentales, fundaciones, asociaciones civiles; nacionales e internacionales, para facilitar la disponibilidad de espacios seguros para la recreación, la práctica del deporte y terapias dirigidas a las personas con algún grado de TEA, así como el mantenimiento de las mismas.
 
-(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 ###### Artículo 5.
+
+(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 La Secretaría de Educación será la instancia encargada de velar por el desarrollo educativo, propiciar la vinculación institucional con las dependencias y realizar las referencias necesarias en los casos de niñas y niños con sospecha de TEA, para la integración diagnostica, establecimiento de planes de manejo y apoyo necesario.
 
@@ -185,9 +185,9 @@ El gobierno estatal se podrá coordinar con el gobierno federal, mediante la cel
 
 #### CAPÍTULO III · DEL COMITÉ ESTATAL INTERINSTITUCIONAL PARA LA ATENCIÓN Y SEGUIMIENTO DE LOS TRASTORNOS DEL ESPECTRO AUTISTA
 
-(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 ###### Artículo 10.
+
+(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 Se crea el Comité Estatal Interinstitucional para la Atención y Seguimiento de los Trastornos del Espectro Autista, con la finalidad de crear un órgano de Evaluación y Diagnóstico multidisciplinario y de generar información para el registro de niños y adultos con TEA; integrado de la siguiente manera:
 
@@ -401,9 +401,9 @@ Los familiares de personas con TEA, deben ser informados, educados y capacitados
 
 El Estado, a través del Comité Técnico, desarrollará programas y acciones, con el propósito de promover y apoyar para que las personas con autismo puedan acceder y disfrutar de actividades culturales, recreativas, artísticas y de esparcimiento, así como también la utilización y el desarrollo de sus habilidades, aptitudes y potencial artístico, creativo e intelectual.
 
-(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 ###### Artículo 27.
+
+(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 El Estado, a través del Instituto del Deporte del Estado de Chiapas y del DIF Estatal, en coordinación con los Ayuntamientos, y DIF Municipales, desarrollará programas y acciones para la inclusión e integración de las personas con TEA a la práctica deportiva, mediante facilidades administrativas y las ayudas técnicas, humanas, económicas y financieras adecuadas.
 
@@ -417,27 +417,27 @@ El Estado, a través de la Secretaría del Trabajo, y las demás instancias dedi
 
 (ADICIÓN MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024) La Secretaría de Economía y del Trabajo, en coordinación con la Secretaría de Hacienda, coadyuvarán en el diseño de estrategias que permitan generar estímulos fiscales a los empleadores de personas con TEA.
 
-(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 #### Capítulo XII · Asistencia y Seguridad Pública
 
 (SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 ###### Artículo 29.
 
+(SE REFORMA MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
+
 El DIF Estatal en coordinación con los DIF Municipales, en el ámbito de sus respectivas competencias y su disponibilidad presupuestal, serán responsables de proporcionar atención a las personas con TEA y ejecutar acciones tendentes a la protección y desarrollo de los mismos.
 
-(ADICIÓN MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 ###### Artículo 30.
+
+(ADICIÓN MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 La Secretaría de Seguridad y Protección Ciudadana, en coordinación con la Secretaría de Salud, Secretaría de Educación e instancias especialistas en la materia, diseñará un protocolo de atención a personas con TEA, con la finalidad proporcionar el auxilio en situaciones de extravío, búsqueda y ubicación; así como regular la actuación del personal policial en situaciones de posible crisis.
 
 Para la aplicación del protocolo referido en el párrafo anterior, la Secretaría de Seguridad y Protección Ciudadana gestionará la capacitación del personal ante las instancias especializadas en la materia.
 
-(ADICIÓN MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
-
 ###### Artículo 31.
+
+(ADICIÓN MEDIANTE P.O. NUM. 366 DE FECHA 11 DE SEPTIEMBRE DE 2024)
 
 La ciudadanía tendrá derecho a recibir información relacionada con el TEA, a participar y a denunciar actos u omisiones que puedan atentar contra la integridad y los derechos de las personas que lo padecen.
 

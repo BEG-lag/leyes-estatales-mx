@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · Objeto, ámbito de aplicación y sujetos de la Ley
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 La presente Ley es de orden público, de observancia general en el Estado y tiene por objeto, en los términos señalados por la Ley General de Responsabilidades Administrativas, determinar las competencias de las autoridades estatales y municipales, para establecer las responsabilidades administrativas de los Servidores Público, sus obligaciones, las sanciones aplicables por los actos u omisiones en que estos incurran y las que correspondan a los particulares vinculados con faltas administrativas graves, o en situación especial, así como los procedimientos para su aplicación.
 
@@ -220,9 +220,9 @@ II. Revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públ
 
 III. Presentar denuncias por hechos que las leyes señalen como delitos ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 La Auditoría superior, será competente para investigar y substanciar el procedimiento por las faltas administrativas graves.
 
@@ -234,15 +234,15 @@ Cuando la Contraloría estime que ella debe instruir una investigación o proced
 
 En los casos en que, derivado de sus investigaciones, acontezca la presunta comisión de delitos, presentarán las denuncias correspondientes ante el Ministerio Público competente.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 El Tribunal, además de las facultades y atribuciones conferidas en su legislación orgánica y demás normatividad aplicable, estará facultado para resolver la imposición de sanciones por la comisión de faltas administrativas graves y de faltas de particulares, conforme a los procedimientos previstos en esta Ley, tratándose de sanciones administrativas.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Cuando las Autoridades investigadoras determinen que, de los actos u omisiones investigados, se desprenden tanto la comisión de faltas administrativas graves como no graves por el mismo servidor público, se substanciará el procedimiento en los términos previstos para las faltas Administrativas Graves a fin de que sea el Tribunal el que imponga la sanción a dicha falta. si el Tribunal determina que se cometieron tanto faltas administrativas graves como faltas administrativas no graves, al graduar la sanción que proceda tomará en cuenta la comisión de éstas últimas.
 
@@ -308,9 +308,9 @@ El Comité Coordinador del Sistema Estatal Anticorrupción, deberá establecer l
 
 #### Capítulo II · De la integridad de las personas morales
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Las personas morales serán sancionadas en los términos de esta Ley, cuando los actos vinculados con faltas administrativas graves, sean realizados por personas físicas que directa o indirectamente actúen a su nombre, representación y pretendan obtener mediante tales conductas, beneficios para dicha persona moral o sus socios, accionistas, propietarios o personas que ejerzan control sobre ella, incluyendo respecto a éstas últimas las personas previstas en el artículo 52 de esta Ley.
 
@@ -534,9 +534,9 @@ La declaración de intereses, deberá presentarse en los plazos a que se refiere
 
 *N. de E.: Ver Resolución recaída a la Acción de Inconstitucionalidad 69/2019 y sus acumuladas 71/2019 y 75/2019, dictada por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación, en fecha 01 de marzo de 2021.*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 ### TÍTULO TERCERO · DE LAS FALTAS ADMINISTRATIVAS DE LOS SERVIDORES PÚBLICOS Y ACTOS DE PARTICULARES VINCULADOS CON FALTAS ADMINISTRATIVAS GRAVES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 #### Capítulo I · De las faltas administrativas no graves de los Servidores Públicos
 
@@ -568,9 +568,9 @@ Para efectos de esta Ley, se entiende que un socio o accionista ejerce control s
 
 Lo señalado en el anterior párrafo únicamente será para identificar al accionista que ejerce el control sobre una sociedad, por lo que la determinación de sanciones sobre una persona moral recaerán de manera generalizada a las personas que cuentan con el puesto de representante, accionista, socio, propietario y persona que ejerza el control sobre la misma.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 También se considerará falta administrativa no grave, los daños y perjuicios que, de manera culposa o negligente y sin incurrir en alguna de las faltas administrativas graves señaladas en el capítulo siguiente, cause un servidor público a la Hacienda Pública o al patrimonio de un ente público.
 
@@ -580,13 +580,13 @@ En caso de que no se realice el reintegro de los recursos señalados en el párr
 
 La Autoridad resolutora podrá abstenerse de imponer la sanción que corresponda conforme al artículo 75 de esta Ley, cuando el daño o perjuicio a la Hacienda Pública o al patrimonio de los entes públicos no exceda de dos mil veces el valor diario de la Unidad de Medida y Actualización y el daño haya sido resarcido o recuperado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 #### Capítulo II · De las faltas administrativas graves de los Servidores Públicos
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 ###### Artículo 51.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Las conductas previstas en el presente Capítulo constituyen faltas administrativas graves de los Servidores Públicos, por lo que deberán abstenerse de realizarlas, mediante cualquier acto u omisión.
 
@@ -612,9 +612,9 @@ Para efectos del artículo anterior, se considera información privilegiada la q
 
 La restricción prevista en el artículo anterior, será aplicable, inclusive cuando el servidor público se haya retirado del empleo, cargo o comisión, hasta por un plazo de un año.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2020*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2020*
 
 Incurrirá en abuso de funciones el servidor público que ejerza atribuciones que no tenga conferidas o se valga de las que tenga, para realizar o inducir actos u omisiones arbitrarios, para generar un beneficio para sí o para las personas a las que se refiere el artículo 52 de esta Ley o para causar perjuicio a alguna persona o al servicio público; así como cuando realice por sí o a través de un tercero, alguna de las conductas descritas en la fracción VI del artículo 6, de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia.
 
@@ -640,15 +640,15 @@ Incurrirá en enriquecimiento oculto u ocultamiento de Conflicto de Interés el 
 
 Cometerá tráfico de influencias el servidor público que utilice la posición que su empleo, cargo o comisión le confiere para inducir a que otro servidor público efectúe, retrase u omita realizar algún acto de su competencia, para generar cualquier beneficio, provecho o ventaja para sí o para alguna de las personas a que se refiere el artículo 52 de esta Ley.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Será responsable de encubrimiento el servidor público que cuando en el ejercicio de sus funciones llegare a advertir actos u omisiones que pudieren constituir faltas administrativas, realice deliberadamente alguna conducta para su ocultamiento.
 
-*REFORMADO, P.O. 24 DE ENERO DE 2020*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 24 DE ENERO DE 2020*
 
 Cometerá desacato el servidor público que, tratándose de requerimientos o resoluciones de autoridades fiscalizadoras, de control interno, judiciales, del Congreso del Estado, electorales o en materia de defensa de los derechos humanos o cualquier otra competente, proporcione información falsa, así como no dé respuesta alguna, retrase deliberadamente y sin justificación la entrega de la información, a pesar de que le hayan sido impuestas medidas de apremio conforme a las disposiciones aplicables.
 
@@ -674,13 +674,13 @@ Los servidores públicos o particulares que denuncien una Falta administrativa g
 
 *DEROGADO TERCER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2021*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 #### Capítulo III · De los actos de particulares vinculados con faltas administrativas graves
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 ###### Artículo 65.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Los actos de particulares previstos en el presente capítulo, se consideran vinculados a faltas administrativas graves, por lo que su comisión será sancionada en términos de esta Ley.
 
@@ -740,9 +740,9 @@ Será responsable por el uso indebido de recursos públicos el particular que re
 
 También se considera uso indebido de recursos públicos, la omisión de rendir cuentas que comprueben el destino que se otorgó a dichos recursos.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Será responsable de contratación indebida de ex Servidores Públicos el particular que contrate a quien haya sido servidor público durante el año previo, que posea información privilegiada que directamente haya adquirido con motivo de su empleo, cargo o comisión en el servicio público, y directamente permita que el contratante se beneficie en el mercado o se coloque en situación ventajosa frente a sus competidores. En este supuesto también será sancionado el ex servidor público contratado.
 
@@ -824,13 +824,13 @@ II. No haya actuado de forma dolosa.
 
 La Contraloría o los órganos internos de control, dejarán constancia de la no imposición de la sanción a que se refiere el párrafo anterior.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 #### Capítulo II · Sanciones para los Servidores Públicos por faltas graves
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 ###### Artículo 78.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Las sanciones administrativas que imponga el Tribunal a los Servidores Públicos, derivado de los procedimientos por la comisión de faltas administrativas graves, consistirán en:
 
@@ -970,13 +970,13 @@ Para los fines de esta Ley, los entes públicos para incentivar la denuncia y sa
 
 Los hechos ilícitos cometidos por particulares contenidos en la presente Ley, serán perseguidos por la autoridad competente de oficio.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 #### Capítulo IV · Disposiciones comunes para la imposición de sanciones por faltas administrativas graves, y faltas de particulares
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 ###### Artículo 84.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Para la imposición de las sanciones por faltas administrativas graves y faltas de particulares, se observarán las siguientes reglas:
 
@@ -1032,9 +1032,9 @@ Si el presunto infractor confiesa su responsabilidad sobre los actos que se le i
 
 DISPOSICIONES ADJETIVAS
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 ### TÍTULO PRIMERO · DE LA INVESTIGACIÓN Y CALIFICACIÓN DE LAS FALTAS GRAVES Y FALTAS NO GRAVES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 #### Capítulo I · Inicio de la investigación
 
@@ -1046,25 +1046,25 @@ Igualmente, incorporarán a sus investigaciones, las técnicas, tecnologías y m
 
 Las autoridades investigadoras, de conformidad con las leyes de la materia, deberán cooperar con las autoridades internacionales a fin de fortalecer los procedimientos de investigación, compartir las mejores prácticas internacionales y combatir de manera efectiva la corrupción.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 La investigación por la presunta responsabilidad de faltas administrativas, iniciará de oficio, por denuncia o derivado de las auditorías practicadas por parte de las autoridades competentes o, en su caso, de auditores externos.
 
 Las denuncias podrán ser anónimas. A solicitud expresa del denunciante, las autoridades investigadoras, sustanciadoras y resolutoras mantendrán con carácter de confidencial la identidad de las personas que denuncien las presuntas infracciones.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Las autoridades investigadoras establecerán áreas de fácil acceso, para que cualquier interesado pueda presentar denuncias por presuntas faltas administrativas, de conformidad con los criterios establecidos
 
 en la presente Ley.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 La denuncia deberá contener los datos o indicios que permitan advertir la presunta responsabilidad administrativa por la comisión de faltas administrativas, podrán ser presentadas de manera electrónica a través de los mecanismos que para el caso establezcan las Autoridades investigadoras. Lo anterior, sin menoscabo de lo que determine para tal efecto la plataforma digital del Sistema Nacional Anticorrupción y/o del Sistema Estatal Anticorrupción.
 
@@ -1124,13 +1124,13 @@ La Auditoría Superior investigará y en su caso substanciará, en los términos
 
 En caso de que la Auditoría Superior tenga conocimiento de la presunta comisión de Faltas administrativas distintas a las señaladas en el artículo anterior, dará vista a la Contraloría o a los Órganos internos de control que correspondan, dentro de los 15 días hábiles siguientes al momento en el que se tuvo conocimiento del hecho, a efecto de que procedan a realizar la investigación correspondiente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 #### Capítulo III · De la calificación de faltas administrativas
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 ###### Artículo 100.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Concluidas las diligencias de investigación, las autoridades investigadoras procederán al análisis de los hechos, así como de la información recabada, a efecto de determinar la existencia o inexistencia de actos u omisiones que la ley señale como falta administrativa y, en su caso, calificarla como grave, no grave.
 
@@ -1834,9 +1834,9 @@ XI. La resolución, deberá notificarse personalmente al presunto responsable. E
 
 #### Capítulo III · Del procedimiento de responsabilidad administrativa cuya resolución corresponda al Tribunal
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 209.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 En los asuntos relacionados con faltas administrativas graves, o faltas de particulares, se deberá proceder de conformidad con el procedimiento previsto en este artículo.
 
@@ -1964,9 +1964,9 @@ Se exceptúan del párrafo anterior, los Agentes del Ministerio Público, perito
 
 Las resoluciones definitivas que emita el Tribunal, podrán ser impugnadas por la Contraloría, los Órganos Internos de Control o la Auditoría Superior del Estado interponiendo el recurso de revisión mediante escrito que se presente ante el propio Tribunal, dentro de los diez días hábiles siguientes a aquél en que surta sus efectos la notificación respectiva.
 
-*REFORMADO, P.O. 02 DE OCTUBRE DE 2026*
-
 ###### Artículo 221.
+
+*REFORMADO, P.O. 02 DE OCTUBRE DE 2026*
 
 La tramitación del recurso de revisión se sujetará a lo establecido en el capítulo XIV del Título Segundo de la Ley de Justicia Administrativa para el Estado y Municipios de Nuevo León.
 
@@ -1982,17 +1982,17 @@ La ejecución de las sanciones por faltas administrativas no graves se llevará 
 
 Tratándose de los Servidores Públicos de base, la suspensión y la destitución se ejecutarán por el titular del Ente público.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
-
 ##### Sección Segunda · Cumplimiento y ejecución de sanciones por faltas administrativas graves, y faltas de particulares
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE DICIEMBRE DE 2021*
 
 ###### Artículo 224.
 
 Las sanciones económicas impuestas por el Tribunal constituirán créditos fiscales a favor de la Hacienda Pública, o del patrimonio de los entes públicos, según corresponda. Dichos créditos fiscales se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Finanzas y Tesorería General del Estado o Tesorería Municipal correspondiente, a la que será notificada la resolución emitida por el Tribunal respectivo.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 225.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine la plena responsabilidad de un servidor público por faltas administrativas graves, el Tribunal, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de esta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -2022,9 +2022,9 @@ II. Cuando se decrete la disolución de la sociedad respectiva, los responsables
 
 *N. de E.: Ver Resolución recaída a la Acción de Inconstitucionalidad 69/2019 y sus acumuladas 71/2019 y 75/2019, dictada por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación, en fecha 01 de marzo de 2021.*
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### Artículo 228.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine que no existe una falta administrativa grave, o faltas de particulares, el Tribunal, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento. En los casos en que haya decretado la suspensión del servidor público en su empleo, cargo o comisión, ordenará la restitución inmediata.
 

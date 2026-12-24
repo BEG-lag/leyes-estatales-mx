@@ -29,9 +29,9 @@ II. Instituir, reconocer, promover, fomentar y consolidar los instrumentos de pa
 
 Lo no previsto en esta Ley será suplido por las disposiciones del Código Electoral para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2024*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2024*
 
 Todas las autoridades y la ciudadanía estarán obligadas a regir sus conductas con base en los principios y ejes rectores siguientes:
 
@@ -127,9 +127,9 @@ Para efectos de esta Ley son sujetos obligados a la aplicación y ejecución de 
 
 Durante los procedimientos de participación ciudadana, todos los plazos y términos se computarán en días y horas hábiles.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2024*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2024*
 
 La interpretación de las disposiciones de esta Ley, se hará tomando en cuenta los principios y ejes rectores de la participación ciudadana previstos en el Artículo 2o de esta Ley, y se hará conforme a los criterios gramatical, sistemático y funcional, y a los derechos humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado de Aguascalientes y en los Tratados e Instrumentos Internacionales, favoreciendo en todo momento a las personas con la protección más amplia y la progresividad de dichos derechos.
 
@@ -563,9 +563,9 @@ Una vez recibida la Iniciativa Ciudadana, la Mesa Directiva del Congreso del Est
 
 Una vez declarada la admisión de la Iniciativa Ciudadana se someterá al proceso legislativo que señala la Ley Orgánica del Poder Legislativo del Estado de Aguascalientes, debiendo ser analizada, dictaminada y votada, de manera preferente al resto de las iniciativas presentadas en el mismo periodo.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 En el proceso legislativo de dictamen, el Presidente de la Comisión, invitará al o los representantes que suscriben dicha iniciativa, para que expongan la propuesta de la misma, en los términos que para el efecto prescriban la Ley Orgánica del Poder Legislativo del Estado de Aguascalientes y su Reglamento.
 
@@ -667,9 +667,9 @@ El Instituto efectuará el cómputo del resultado y ordenará su publicación en
 
 #### CAPÍTULO VI · El Presupuesto Participativo
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 El Presupuesto Participativo es el instrumento mediante el cual la ciudadanía elige y define los proyectos, realización de obras o ejecución de programas a cargo del Presupuesto de Egresos Municipal o Estatal, bajo la administración, ejecución y responsabilidad de las autoridades correspondientes.
 
@@ -691,9 +691,9 @@ II. Colaborar en la integración de los habitantes de las colonias, barrios y co
 
 III. Propiciar una distribución equitativa de los recursos públicos, mediante un instrumento público, objetivo, transparente y auditable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 Los proyectos sujetos a Presupuesto Participativo Municipal serán presentados ante el Ayuntamiento, sobre los rubros generales siguientes:
 
@@ -711,9 +711,9 @@ VI. Infraestructura básica de salud y educativa.
 
 El Ayuntamiento vigilará que los proyectos presentados, se encuentren distribuidos proporcionalmente en todas zonas en que se divida el Municipio; debiendo privilegiar aquellas en situación de precariedad.
 
-*ADICIONADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 66 A.
+
+*ADICIONADO, P.O. 28 DE JUNIO DE 2021*
 
 Los proyectos sujetos a Presupuesto Participativo Estatal serán presentados ante el Poder Ejecutivo, sobre los rubros generales siguientes:
 
@@ -733,15 +733,15 @@ Los proyectos podrán ser presentados por cualquier persona a título de ciudada
 
 La autoridad correspondiente determinará la viabilidad de los proyectos presentados y generará una propuesta de tres proyectos que será presentada ante la ciudadanía.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Las autoridades correspondientes deben expedir su Reglamento en materia de presupuesto participativo, sin contravenir las disposiciones previstas en la Constitución del Estado y en esta Ley.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Los recursos del presupuesto participativo corresponderán al menos al cuatro por ciento del Presupuesto de Egresos aprobado por las autoridades del Estado de Aguascalientes.
 
@@ -757,9 +757,9 @@ I. Colaborar con las autoridades correspondientes a solicitud de éstas para la 
 
 II. Convenir con las autoridades correspondientes para dar asesoría y apoyo técnico en la organización, desarrollo, cómputo y declaración de sus resultados de los procesos de consulta de presupuesto participativo; así como para supervisar y validar dichos procesos, cuando se lo soliciten.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE AGOSTO DE 2024*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE AGOSTO DE 2024*
 
 Anualmente y a más tardar a los noventa días naturales contados a partir de la publicación en el Periódico Oficial del Estado, de los Presupuestos de Egresos Estatal y Municipal, y por lo menos treinta días hábiles antes de que se lleve a cabo la consulta, se publicara la convocatoria por las autoridades correspondientes en el Periódico Oficial, así como en lugares de concurrencia ciudadana, su página web, en la Gaceta Municipal respectiva o en los estrados de las oficinas del Ayuntamiento, según corresponda.
 
@@ -771,9 +771,9 @@ b). Las obras o programas que se someterán a consideración de la ciudadanía; 
 
 c). El monto de los recursos públicos que se destinarán a la ejecución de las obras o programas ganadores.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Los resultados obtenidos en las consultas de presupuesto participativo cuando la decisión que corresponda se tome al menos por el cincuenta por ciento de los ciudadanos participantes, serán vinculatorios para las autoridades correspondientes.
 
@@ -883,9 +883,9 @@ IV. El uno por ciento de los ciudadanos del Estado inscritos en el padrón elect
 
 V. El cincuenta por ciento más uno de los integrantes del Poder Legislativo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 La Consulta Ciudadana podrá ser relativa a cualquier tema de interés público (sic), excepto:
 
@@ -913,9 +913,9 @@ III. Foros, seminarios y reuniones públicas;
 
 IV. Cualquier medio o instrumento eficaz que propicie la participación social a fin de recopilar la opinión y las propuestas ciudadanas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 86.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 La solicitud por parte de la ciudadanía, se presentará ante el órgano de gobierno correspondiente al tema que se quiere someter a consulta. Una vez recibida la solicitud de consulta ciudadana, de forma inmediata se deberá remitir al Instituto el expediente completo de dicha solicitud.
 
@@ -995,15 +995,15 @@ II. Difundir los resultados completos de la aplicación de esos instrumentos met
 
 Los resultados de la Consulta Ciudadana se difundirán, en un plazo no mayor de diez días hábiles contados a partir de su celebración en el Periódico Oficial, lugares de concurrencia ciudadana, la página web del Ayuntamiento, en la Gaceta Municipal respectiva o en los estrados de las oficinas del Ayuntamiento, según corresponda
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 La Consulta Ciudadana podrá convocarse en cualquier tiempo, excepto durante el proceso electoral, desde el momento que inicia el de periodo precampañas y apoyo ciudadano hasta el día siguiente de la celebración de la jornada electoral.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 En caso de que la autoridad no oriente su decisión o sus actos con base en los resultados de la consulta ciudadana, deberá fundar y motivar su determinación y publicarla en su página web oficial.
 

@@ -22,9 +22,9 @@ audit_date: '2026-12-19'
 
 Las disposiciones de esta Ley son de orden público e interés social y tendrán aplicación en el territorio del Estado de Guerrero.
 
-*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 La aplicación de las disposiciones en materia de coordinación hacendaria corresponde al Congreso del Estado, por conducto de la Auditoría Superior del Estado, al Ejecutivo del Estado y a los ayuntamientos, quienes ejercerán sus atribuciones de manera concurrente y coordinada en el ámbito de sus respectivas competencias, por sí o a través de sus secretarías, dependencias y entidades, bajo las bases establecidas en la presente Ley.
 
@@ -112,15 +112,15 @@ II. Las Aportaciones, que correspondan a los Municipios, en términos de las dis
 
 III. Las reasignaciones y transferencias de gasto derivadas del Presupuesto de Egresos de la Federación y del Estado que se reciban, administren y ejerzan por el Estado y los Municipios, en términos de los convenios, acuerdos, anexos y demás documentos de naturaleza análoga que se suscriban.
 
-*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 Los recursos a que se refiere el artículo anterior, formarán parte del ingreso y del gasto estatal o municipal, según sea el caso, y su ejercicio deberá ser incorporado en las cuentas de las haciendas públicas estatal y municipales que se presenten ante el Congreso del Estado, a través de la Auditoría, independientemente de los informes que deban proporcionarse a la federación, en términos de las disposiciones legales aplicables.
 
-*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 El Ejecutivo Estatal, a través de sus secretarías, dependencias y entidades, y los ayuntamientos, en el ámbito de sus respectivas competencias, serán responsables de administrar, distribuir, ejercer y supervisar los recursos materia de esta Ley, de conformidad con la misma y demás disposiciones aplicables.
 
@@ -194,9 +194,9 @@ IV. Oficina Hacendaria.
 
 Las facultades, el alcance en la operación, los mecanismos de organización y el financiamiento de estos órganos, serán las que se establezcan en el Reglamento Interior que apruebe la Reunión Estatal.
 
-*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 La Reunión Estatal es el órgano supremo del Sistema, y está integrado por el titular del Poder Ejecutivo, quien podrá estar representado por el Secretario de Finanzas y Administración, los presidentes municipales, el Auditor Superior del Estado y los titulares de las entidades de carácter fiscal de la administración pública del Estado y los municipios. La presidencia de la Reunión Estatal estará a cargo del Secretario de Finanzas y Administración y podrá ser suplido por el Subsecretario de Ingresos o por el servidor público que éste designe.
 
@@ -232,9 +232,9 @@ Coordinación Hacendaria del Estado de Guerrero, y
 
 VIII. Las demás que le confiera la legislación aplicable a la materia, así como las que determine la propia Reunión Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 La Comisión Permanente estará integrada por el Secretario de Finanzas y Administración del Estado, el Auditor Superior del Estado, dos tesoreros municipales que representen a cada región fiscal y el Tesorero Municipal de Acapulco de Juárez. El Coordinador de la Comisión Permanente será el Secretario de Finanzas y Administración del Estado.
 
@@ -314,9 +314,9 @@ derogaciones o abrogaciones a la legislación Hacendaria local, para que éste, 
 
 XVI. Las demás que determine la Reunión Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 La Comisión Permanente celebrará reuniones ordinarias de manera cuatrimestral, cuya convocatoria deberá realizarse cuando menos con diez días de anticipación, y de manera extraordinaria las que convoque su Coordinador dentro de las cuarenta y ocho horas previas a la realización de la misma.
 
@@ -364,9 +364,9 @@ Cada Grupo contará con un Secretario Técnico, que será designado por el Secre
 
 El Sistema contará con un Secretariado Técnico que para tales efectos proponga el Presidente y ratifique la Comisión Permanente, cuyas funciones, estructura orgánica y operación estarán definidas en el Reglamento Interior.
 
-*ADICIONADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 22 Bis.
+
+*ADICIONADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 La Oficina Hacendaria, se establece como un órgano auxiliar de logística, consulta, análisis y desarrollo técnico en materia de hacienda pública, encargado de asesorar a las secretarias, dependencias, organismos públicos descentralizados, municipios y demás entes públicos del Estado.
 
@@ -464,9 +464,9 @@ I.- Derogada
 
 II.- Los que se establezcan en la Ley de Ingresos del Estado para un ejercicio determinado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
 
 Con las proporciones correspondientes al Fondo General de Participaciones, al Impuesto Especial sobre Producción y Servicios, del Impuesto sobre Automóviles Nuevos, el Fondo de Compensación del Impuesto Sobre Automóviles Nuevos, el Fondo de Fiscalización y Recaudación, al Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles, según la integración establecida en la Ley de Coordinación Fiscal, se constituirá un Fondo Común, así mismo formarán parte de este Fondo los conceptos señalados en el artículo anterior.
 
@@ -522,9 +522,9 @@ i
 
 La Secretaría, enterará a los Municipios las cantidades a que se refiere esta fracción, dentro de los primeros cinco días del mes siguiente en que se recauden o se reciban.
 
-*REFORMADA, P.O. EDICIÓN No. 103 ALCANCE III, DE FECHA MARTES 27 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 31.
+
+*REFORMADA, P.O. EDICIÓN No. 103 ALCANCE III, DE FECHA MARTES 27 DE DICIEMBRE DE 2022*
 
 El 100% del Fondo de Fomento Municipal se distribuirá en dos partes conforme a lo siguiente:
 
@@ -620,9 +620,9 @@ Las entidades paraestatales de la administración pública estatal, a efecto de 
 
 EN MATERIA DE INGRESOS
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN 102 ALCANCE I, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN 102 ALCANCE I, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 El ejecutivo del estado, por conducto de la Secretaría, podrá celebrar con los municipios de la Entidad, convenios de colaboración administrativa respecto de la Hacienda Pública Estatal y Municipal, así como en materia de Ingresos Federales Coordinados, a fin de promover acciones que permitan a los municipios obtener participaciones extraordinarias de los Ingresos Fiscales Propios que recaude el estado; convenir compensaciones en sus participaciones por el incumplimiento en el pago de sus obligaciones fiscales derivadas de contribuciones federales coordinadas o estatales a cargo, siempre que dicho incumplimiento haya sido determinado mediante resolución firme emitida por autoridad competente; así también, los municipios podrán celebrar convenios para ceder la potestad de cobro de sus ingresos propios como lo señala el Código Fiscal del Estado, a fin de mejorar e incrementar sus recaudaciones propias.
 
@@ -722,9 +722,9 @@ El Fondo de Aportaciones para la Infraestructura Social Municipal se enterará a
 
 El Titular del Poder Ejecutivo del Estado, emitirá los lineamientos complementarios a la normatividad Federal y Estatal sobre el uso de los recursos que reciban los Ayuntamientos del Fondo de Infraestructura Social Municipal, y deberán de ser publicados en el Periódico Oficial, a más tardar el último día hábil del mes de enero del ejercicio fiscal de que se trate, los cuales deberán ser aplicados en los procesos de fiscalización.
 
-*REFORMADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 El Fondo de Aportaciones para el Fortalecimiento de los municipios y de las Demarcaciones Territoriales de la Ciudad de México, se enterará a los municipios mensualmente, por partes iguales y por conducto de la Secretaría; será de manera ágil y directa, sin más limitaciones y restricciones, incluyendo las de carácter administrativo, que las correspondientes a los fines que establece el artículo 37 de la Ley de Coordinación Fiscal.
 
@@ -796,9 +796,9 @@ Las responsabilidades administrativas, civiles y penales en que incurran los ser
 
 #### CAPÍTULO II · DE LA COORDINACIÓN INTERGUBERNAMENTAL EN MATERIA DE GASTO
 
-*REFORMADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 El Estado, por conducto de las instancias competentes y los municipios, en ejercicio de las atribuciones que les otorga los artículos 115 de la Constitución Política de los Estados Unidos Mexicanos y 91 fracción XIX y 178 fracciones V y VI de la Constitución Política del Estado Libre y Soberano de Guerrero y demás leyes aplicables, podrán celebrar convenios de coordinación y colaboración administrativa en materia de gasto público para la ejecución de acciones y programas conjuntos, así como para la aplicación de recursos en la realización de obras, proyectos y prestación de servicios públicos, con el objeto de optimizar los recursos públicos, satisfacer las necesidades colectivas e impulsar el desarrollo de la entidad.
 
@@ -844,9 +844,9 @@ IX. En el caso que involucren recursos públicos Estatales que no pierden su nat
 
 X. De los recursos Estatales que se transfieran a los Municipios mediante Convenios y aquéllos mediante los cuales los recursos no pierdan el carácter de Estatal, se destinará un monto equivalente al uno al millar para la fiscalización de los mismos, en los términos que para tales efectos se establezcan en los propios acuerdos.
 
-*REFORMADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 Los recursos que se transfieran a través de los convenios para el cumplimiento de objetivos de programas estatales, no pierden el carácter Estatal, por lo que se comprobarán los gastos en los términos de las disposiciones aplicables; para ello los ejecutores del gasto se sujetarán en lo conducente a lo dispuesto en el artículo anterior, y deberán verificar que en los convenios se establezca el compromiso de los municipios de entregar los documentos comprobatorios del gasto. La Secretaría y la Secretaría de la Contraloría emitirán los lineamientos que permitan un ejercicio transparente, ágil y eficiente de los recursos, en el ámbito de sus competencias.
 

@@ -109,9 +109,9 @@ En materia penal la jurisdicción se ejercerá a través de las y los jueces aux
 
 El Juez de Control, observando las disposiciones que la materia disponen la Constitución Federal; los tratados internacionales; la Constitución Particular del Estado; y el Código Nacional de Procedimientos Penales del mismo, así como los sistemas normativos y tradiciones, resolverá lo conducente.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
 
 Las personas que ejerzan el cargo de juez auxiliar indígena serán nombradas en los términos establecidos por la Constitución Política del Estado y la Ley Orgánica del Poder Judicial del Estado, conforme a los sistemas normativos de las comunidades.
 
@@ -337,21 +337,21 @@ En los casos de desacato o resistencia a la ejecución de las resoluciones pronu
 
 #### CAPÍTULO VII · DE LA QUEJA ADMINISTRATIVA
 
-*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
 
 El Tribunal de Disciplina Judicial del Poder Judicial del Estado, conocerá de las quejas que se presenten contra las personas juezas auxiliares en el ejercicio de sus funciones.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
 
 La queja será presentada por conducto de cualquier persona juzgadora menor, de primera instancia o de control, quien la remitirá al Tribunal de Disciplina Judicial, dentro del término de setenta y dos horas siguientes a la presentación, junto con un informe sobre la materia de esta y los anexos conducentes.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 09 DE OCTUBRE 2025*
 
 El Tribunal de Disciplina Judicial dictará la resolución correspondiente, en un término que no excederá de quince días hábiles siguientes al de la recepción del informe en mención, aplicando en su caso las sanciones previstas en la Ley Orgánica del Poder Judicial del Estado.
 

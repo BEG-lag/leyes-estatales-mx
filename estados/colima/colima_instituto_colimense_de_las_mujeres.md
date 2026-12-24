@@ -209,9 +209,9 @@ XII.- Aprobar la aceptación de herencia, legados, donaciones y demás liberalid
 
 XIII.- Las demás que le confiera esta Ley y el Reglamento Interior.
 
-*ADICIONADO DECRETO 540, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO DECRETO 540, P.O. 71, 29 SEPTIEMBRE 2018*
 
 Para ocupar la Dirección General del Instituto se requiere:
 
@@ -227,9 +227,9 @@ V. Que no ostente cargo de dirigencia en algún partido político al día de su 
 
 VI. No haber sido condenada por delito doloso, ni contar con inhabilitación para algún cargo público.
 
-*REFORMADO DECRETO 540, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 11.
+
+*REFORMADO DECRETO 540, P.O. 71, 29 SEPTIEMBRE 2018*
 
 La Dirección General estará a cargo de una titular que será designada por el Gobernador del Estado a partir de una terna propuesta por el Consejo Directivo, con una duración de tres años, pudiendo ser ratificada, directamente por el Gobernador del Estado, para un periodo subsecuente de tres años, y tendrá las siguientes atribuciones:
 

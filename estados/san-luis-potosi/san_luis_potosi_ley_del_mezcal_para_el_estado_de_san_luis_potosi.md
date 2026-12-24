@@ -107,9 +107,9 @@ VII. Celebrar convenios de concertación, coordinación, cooperación y suscripc
 
 VIII. Implementar acciones para la investigación y transferencia de tecnología en el cuidado del medio ambiente, en los procesos de la cadena productiva del Mezcal, en coordinación con las instituciones públicas y privadas.
 
-*ADICIONADO, P.O. 18 DE NOVIEMBRE DE 2021*
-
 ###### ARTÍCULO 4º BIS.
+
+*ADICIONADO, P.O. 18 DE NOVIEMBRE DE 2021*
 
 Para efectos de la presente Ley corresponde a la Secretaría de Turismo:
 
@@ -197,9 +197,9 @@ En los municipios con Denominación de Origen Mezcal, la producción se llevará
 
 En los programas e incentivos para la cadena productiva del Mezcal se observarán los lineamientos que para tal efecto elaboren y publiquen las Secretarias de, Desarrollo Económico; y de Desarrollo Agropecuario y Recursos Hidráulicos, y demás dependencias competentes en acuerdo con los demás integrantes del Consejo, esto de conformidad a lo establecido en la Ley para el Desarrollo Económico Sustentable y la Competitividad del Estado de San Luis Potosí.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2021*
-
 ###### ARTÍCULO 11 BIS.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2021*
 
 La Secretaría de Desarrollo Agropecuario y Recursos Hidráulicos asesorará a los productores de Mezcal con la finalidad de promover un sistema mixto para la obtención de energía calorífica para la producción del mezcal.
 
@@ -233,9 +233,9 @@ La Secretaría de Desarrollo Económico en conjunto con el Consejo, serán los r
 
 Las acciones de fomento y de promoción, que contribuyan a respaldar y facilitar el cumplimiento de esta Ley y de la normatividad aplicable, estarán destinadas a fortalecer y consolidar la actividad de la cadena productiva del Mezcal.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2021*
-
 ###### ARTÍCULO 18.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2021*
 
 La Secretaría de Desarrollo Agropecuario y Recursos Hidráulicos en conjunto con el Consejo, promoverá sistemas de agricultura sustentable del Maguey (Agave Salmiana); considerando no dejar de lado la calidad de vida de los propietarios de los predios donde se produce.
 
@@ -243,9 +243,9 @@ La Secretaría de Desarrollo Agropecuario y Recursos Hidráulicos en conjunto co
 
 Para cumplir con esa finalidad, la Secretaría se coordinará con los ayuntamientos, en cuyas demarcaciones se produzca mezcal, y les brindará apoyo y asesoría para incorporarlo en sus planes y políticas de desarrollo agrícola. Además, se podrá coordinar con productores y con las instituciones educativas para realizar estudios y proyecciones en materia de sustentabilidad.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2021*
-
 ###### ARTÍCULO 19.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2021*
 
 La Secretaría de Desarrollo Agropecuario y Recursos Hidráulicos, promoverá la instrumentación de modelos de apoyos para los productores de mezcal, así como para los propietarios de los predios donde se extrae el Maguey (Agave Salmiana) y que inicien proyectos basados en agricultura sustentable, en los términos del artículo 14 de la Ley de Fomento al Desarrollo Rural Sustentable del Estado de San Luis Potosí.
 

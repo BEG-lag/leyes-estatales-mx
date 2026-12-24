@@ -22,31 +22,31 @@ numbering_gaps:
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PÁRRAFO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO PRIMER PÁRRAFO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Las disposiciones de la presente Ley son de orden público e interés general, y tienen por objeto establecer las bases de coordinación y competencia de los servicios públicos con los que cuenta el Estado, los Municipios y la Federación, para la atención de las personas generadoras y receptoras de violencia familiar, su prevención, erradicación o sanción en su caso; así como los lineamientos para la atención y sanción de la violencia familiar mediante los modelos de atención y la debida aplicación de los procedimientos, que desalienten la violencia familiar en el Estado de Colima.
 
 Las garantías y principios rectores tutelados por esta Ley son la vida, la integridad física, psicoemocional, sexual, patrimonial y económica de los miembros de la familia.
 
-*REFORMADO PRIMER PÁRRAFO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO PRIMER PÁRRAFO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Para los efectos de esta Ley, la atención, se entiende como una función del Estado, que tiene como fin, salvaguardar la integridad y los derechos de las personas receptoras y el tratamiento integral o sanción de las generadoras de la violencia familiar.
 
 En el caso de las personas receptoras de violencia familiar, todas las autoridades tendrán la Obligación de suplir la deficiencia de la queja.
 
-*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 El propósito de la prevención, es propiciar una cultura que favorezca y coadyuve a crear un marco objetivo de libertad e igualdad, entre las personas que integran la familia, eliminando las causas y patrones que generan y refuerzan la violencia familiar, con el fin de erradicarla.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 4.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 Las funciones de Atención, Prevención, Erradicación y Sanción, se realizarán en los ámbitos de su competencia, por las instituciones siguientes:
 
@@ -100,9 +100,9 @@ XIV. Direcciones Municipales de Seguridad Pública; y
 
 XV. Consejo Estatal para la Prevención y Atención de la Violencia Familiar.
 
-*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 4 BIS.
+
+*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
 
 El Consejo Estatal para la Prevención y Atención de la Violencia Familiar, como órgano honorario, estará integrado por:
 
@@ -144,9 +144,9 @@ n) Comisión de Niñez, Juventud, Adultos Mayores y Discapacidad del Congreso de
 
 Los titulares de las dependencias antes señaladas, podrán nombrar un representante, para que lo supla en las reuniones del Consejo.
 
-*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 4 BIS 1.
+
+*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
 
 El Presidente del Consejo tendrá las siguientes atribuciones:
 
@@ -172,15 +172,15 @@ X. Realizar todos los actos que fuesen necesarios para el eficiente funcionamien
 
 XI. Las demás que le encomiende el Consejo, le otorgue esta Ley, su Reglamento y otros ordenamientos legales.
 
-*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 4 BIS 2.
+
+*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
 
 El vicepresidente del Consejo tendrá las mismas facultades que el Presidente, y sólo podrá ejercerlas cuando supla las ausencias de aquél.
 
-*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 4 BIS 3.
+
+*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
 
 El Secretario Ejecutivo tendrá las atribuciones siguientes:
 
@@ -198,9 +198,9 @@ VI. Tener a su cargo y bajo su responsabilidad, el archivo y demás documentos y
 
 VII. Las demás facultades que le otorgue la presente Ley, su Reglamento y por el Presidente del Consejo.
 
-*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 4 BIS 4.
+
+*ADICIONADO DECRETO NO. 102, P.O. 33, 2, 11 JUNIO 2016*
 
 Los vocales del Consejo tendrán las atribuciones siguientes:
 
@@ -220,9 +220,9 @@ VII. Suscribir las actas de las sesiones a las que asistieren; y
 
 VIII. Las demás facultades que les sean expresamente señaladas por esta Ley y otras disposiciones legales aplicables.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 5.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 Para el cabal cumplimiento de los objetivos de esta Ley, las instituciones señaladas en el artículo anterior, dispondrán y programarán las acciones necesarias, con sus propias estructuras administrativas, humanas, presupuestales y operativas.
 
@@ -236,9 +236,9 @@ En lo no previsto por la presente Ley, se aplicarán supletoriamente las leyes c
 
 #### CAPITULO II · DE LA COORDINACION Y CONCERTACION
 
-*REFORMADO DECRETO 108, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO DECRETO 108, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Se crea el Consejo Estatal para la Prevención y Atención de la Violencia Familiar, como órgano honorario, siendo presidido por el Gobernador del Estado, integrándose con los representantes de las instituciones señaladas en el artículo 4 y otras organizaciones civiles debidamente registradas que trabajen la temática de la violencia Familiar.
 
@@ -336,9 +336,9 @@ III. Fijación del objeto, materia y alcances jurídicos, de los compromisos que
 
 IV. Expresión de las demás estipulaciones que de común acuerdo establezcan las partes.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 10.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Cada dos meses el Consejo sesionará en forma ordinaria y en forma extraordinaria cuando el Presidente lo considere necesario o a petición de la mayoría de sus miembros. Para cada sesión ordinaria deberá establecerse el orden del día con anticipación, la cual habrá de darse a conocer a los miembros del Consejo al menos con cinco días naturales de anticipación, excepto las extraordinarias, que podrán convocarse hasta con veinticuatro horas anteriores a su celebración.
 
@@ -352,15 +352,15 @@ El Presidente del Consejo podrá invitar a funcionarios de las administraciones 
 
 #### CAPITULO III · DE LAS FUNCIONES Y COMPETENCIAS
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 11.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Corresponde al H. Congreso del Estado por conducto de las Comisiones de Seguridad Publica Prevención y Readaptación Social; Protección Civil y de Derechos Humanos, Atención al Migrante; Niñez, Salud, Adultos Mayores y Discapacitados; promocionar la equidad de género y coadyuvar con las instituciones señaladas en el articulo 4° en todas las acciones necesarias para garantizar la operatividad de la presente Ley.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 12.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Compete al Supremo Tribunal de Justicia en el Estado, como representante del Poder Judicial y por conducto de sus Jueces, una vez avocados al conocimiento de causas penales o juicios civiles, referentes a delitos o asuntos que tengan su origen en la violencia familiar; incluir como objeto de prueba el esclarecimiento de la participación que cada uno de los involucrados haya tenido en la generación de dicha violencia, para efectos de su atención, prevención o sanción.
 
@@ -368,21 +368,21 @@ Por el mismo conducto, decretar la atención especializada que ofrece el Consejo
 
 De conformidad con la legislación procesal civil y penal vigente en el Estado y a la interpretación de los Tratados y Convenciones Internacionales que nuestro país ha firmado y ratificado, los jueces podrán practicar las diligencias que a su juicio sean necesarias, tomando en cuenta las pruebas preconstituidas, incluyendo los dictámenes, informes, opiniones y expedientes, que se hubieren integrado en las instituciones públicas o privadas, dedicadas a atender la violencia familiar.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 13.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Corresponde a los Jueces de Primera Instancia en materia familiar, Civil, Penal y Mixtos, librar las órdenes de protección que establece la presente legislación con la prioridad y urgencia que requieren las familias ante una situación de violencia familiar.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 14.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 En toda diligencia en materia familiar, que el actuario practique fuera del Juzgado, asentará en el acta respectiva las incidencias de violencia familiar que ocurran en su presencia, respecto de cualquiera de los que participen en ella.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 15.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Corresponde a la Secretaría General de Gobierno:
 
@@ -456,9 +456,9 @@ f) Impulsar la capacitación permanente del Ministerio Público y con mayor énf
 
 g) Practicar los dictámenes de psicología forense, que determinen los rasgos del generador de la violencia familiar, conforme lo establezca la legislación procesal penal vigente en el Estado.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 19.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 En los supuestos mencionados en el inciso d) del artículo anterior, según la urgencia del caso, se comisionará a personal del área de servicios sociales, que para efectos de seguridad podrá auxiliarse con elementos policíacos, para que se traslade al lugar de los hechos y recabe la información necesaria, solicitando, de proceder, la intervención directa de la Agencia del Ministerio Público Especializada, la que además de actuar conforme a su competencia, determinará de inmediato las providencias necesarias a que se refieren los artículos 35, 158 y demás aplicables del Código de Procedimientos Penales vigente en el Estado.
 
@@ -486,9 +486,9 @@ d) Llevar a la población, los beneficios de esta Ley, mediante promotoras y pro
 
 e) Promover la creación y funcionamiento de refugios temporales, en coordinación con el Instituto Colimense de las Mujeres e instituciones afines, para personas receptoras de violencia familiar y para sus hijos e hijas. Con la infraestructura que permita ofrecer la atención integral a que hace referencia esta Ley.
 
-*REFORMADO ARTÍCULO INCLUYENDO INCISOS, DECRETO 102, P.O. 33, SUP. 2 11 JUNIO 2016*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO ARTÍCULO INCLUYENDO INCISOS, DECRETO 102, P.O. 33, SUP. 2 11 JUNIO 2016*
 
 Corresponde a la Secretaría de Seguridad Pública:
 
@@ -516,15 +516,15 @@ e) Por conducto de la Dirección de Prevención y Reinserción Social Promover l
 
 f) Establecer los vínculos necesarios entre las instituciones mencionadas en el artículo 4º, de esta Ley para que las personas receptoras y generadoras de la violencia familiar sean incorporadas a los programas asistenciales que se requieran
 
-*REFORMADO DECRETO 108, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO DECRETO 108, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 La Comisión Estatal de Derechos Humanos, en razón de sus funciones proporcionará la orientación jurídica o de cualquier otra índole que resulten necesarias, canalizando a las personas receptoras y generadoras de violencia familiar a las instituciones adecuadas para su atención, además impulsará acciones y estrategias de prevención de la violencia familiar.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 22 Bis.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 El Instituto Colimense de las Mujeres fomentará las condiciones que posibiliten la no discriminación y la prevención de la violencia de género; el ejercicio pleno de los derechos de las mujeres, las niñas y las adolescentes.
 
@@ -558,9 +558,9 @@ f) Incorporarse a los programas estatales en materia de prevención, atención y
 
 g) Coordinar en vinculación con el Consejo Estatal para la Prevención y Atención a la Violencia Familiar, por conducto de las diversas Oficialías del Registro Civil cursos de sensibilización, derechos y ejercicio de los mismos para prevenir la violencia familiar que permita que las parejas aspiren a una vida libre de violencia.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 La Dirección de la Policía Estatal Preventiva, así como las Direcciones Municipales de Seguridad Pública, tendrán las funciones siguientes:
 
@@ -580,9 +580,9 @@ c) Proporcionar, en sus cursos de formación policíaca, capacitación sobre la 
 
 d) Auxiliar a las autoridades competentes, en la ejecución de las órdenes de protección, conforme a la normatividad aplicable.
 
-*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 La Secretaría Ejecutiva y el Consejo Estatal para la Prevención y Atención a la Violencia Familiar, tendrá como funciones desarrollar, ejecutar, impulsar y coordinar las políticas y programas de intervención en violencia familiar señaladas en el artículo 8° de la presente Ley.
 
@@ -692,9 +692,9 @@ EN LA VIOLENCIA FAMILIAR
 
 ##### SECCION PRIMERA · DE LA ATENCION
 
-*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 La atención especializada que se proporcione en materia de violencia familiar por cualquier institución, tendrá las siguientes características:
 
@@ -720,31 +720,31 @@ III. Se basará en modelos psicoterapéuticos adecuados y específicos para pers
 
 IV. Se basará en los criterios a observar en la detección, prevención, atención médica y la orientación que se proporciona a las y los usuarios de Ios servicios de salud en general y en particular a quienes se encuentren involucrados en situaciones de violencia familiar o sexual, establecidos en la NOM-046-SSA2-2005, así como todas las normas oficiales mexicanas aplicables vigentes y sus reformas.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 27.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 La atención a la que se refiere el artículo anterior se hará extensiva en los Centros de Reinserción Social y en lo conducente en el Instituto para el Tratamiento de Menores Infractores, relacionados con la violencia familiar, con la participación de los servicios médicos y de trabajo social integrándola al régimen educativo, con la participación de los servicios médicos y de trabajo social. Será obligatorio para dichos internos, participar en los grupos de reflexión contra la violencia familiar que ofrece el Consejo, como condición relevante para el otorgamiento, en su caso, de los beneficios institucionales.
 
 ##### SECCION SEGUNDA · DE LOS SERVIDORES PUBLICOS
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 28.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Los servidores públicos a quienes corresponda la atención, orientación, investigación, protección, prevención o sanción de la violencia familiar, deberán contar con la capacitación correspondiente y antecedentes personales de eficiencia, honradez, profesionalismo y respeto a la legalidad y a los derechos humanos y no haber sido sancionados penal o administrativamente por eventos de violencia familiar.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 30.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Los servidores públicos que, en razón de sus funciones, tengan conocimientos de casos de violencia familiar, cuya atención y prevención se encuentre fuera de sus atribuciones, orientarán y derivarán a los involucrados a las instituciones competentes.
 
 ##### SECCION TERCERA · DEL PROCEDIMIENTO
 
-*REFORMADO MEDIANTE DECRETO 344, P.O. 57, 16 DE SEPTIEMBRE DE 2023*
-
 ###### ARTICULO 31.
+
+*REFORMADO MEDIANTE DECRETO 344, P.O. 57, 16 DE SEPTIEMBRE DE 2023*
 
 Siempre que una o un servidor público de las dependencias señaladas por esta Ley, interviniere en el uso de sus funciones, con una persona que manifieste ser receptora de la violencia familiar, deberá:
 
@@ -778,31 +778,31 @@ VI. Proteger la identidad de la persona receptora de la violencia familiar, incl
 
 VII. Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 32.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 La información a que se refiere el párrafo final de la fracción III del artículo anterior, contendrá las manifestaciones de la persona receptora de la violencia familiar o, en su caso, de quien denuncie los hechos, la frecuencia de la conducta agresora, su severidad y los incidentes que de ella se han generado, las ocasiones en que se ha acudido a las autoridades, y sus resultados.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 33.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Cuando un Agente de la Policía Estatal Preventiva o de Seguridad Pública Municipal, intervenga en un incidente de violencia familiar, rendirá un informe por escrito de los hechos a sus respectivos directivos, en los términos del artículo que antecede; sin perjuicio de auxiliar a la persona receptora para que personalmente comparezca ante la autoridad correspondiente, para los efectos del artículo 31 de esta ley.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 En las Direcciones de la Policía Estatal o de Seguridad Pública Municipales, además de cumplir con lo señalado en el artículo anterior, se proveerán las acciones necesarias para garantizar a la persona receptora de violencia y a los miembros de su familia, en su caso, la más completa protección a su integridad y seguridad personal, con las medidas de protección adecuadas.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ##### SECCIÓN TERCERA · DE LAS ÓRDENES DE PROTECCIÓN.
 
-*REFORMADO DECRETO 468, P.O. 24 DE MARZO DE 2018*
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 ###### ARTICULO 35.
+
+*REFORMADO DECRETO 468, P.O. 24 DE MARZO DE 2018*
 
 Son órdenes de protección las especificadas en este artículo y serán decretadas y ejecutadas por los jueces familiares, civiles, mixtos y penales que correspondan, independientemente de las medidas provisionales contenidas en la legislación legal aplicable, siendo las siguientes:
 
@@ -846,41 +846,41 @@ X. Dictar cualquier otra medida que estime necesaria para el cumplimiento de los
 
 De las medidas dictadas se apercibirá a la parte generadora que en caso de incumplimiento a las órdenes de protección, se le impondrá cualquiera de las medidas de apremio a que se refiere el artículo 73 del Código de Procedimientos Civiles vigente para el Estado, independientemente del delito que se pueda configurar con esa conducta.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 36.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 Las medidas del artículo anterior serán, aplicables a quienes estén unidos en matrimonio y se harán extensivas a los miembros de la familia citados en la fracción II del artículo 25 de la presente Ley o cualquier otro tipo de relación familiar de hecho, o que lo hayan estado en el pasado
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 #### CAPITULO II · DEL PROCEDIMIENTO DE LAS ÓRDENES DE PROTECCIÓN
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 ###### ARTÍCULO 37.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Las Órdenes de Protección, podrán ser solicitadas por la persona interesada o por sus representantes, y por cualquier otra persona si se cumple lo previsto en el artículo 38 de esta Ley, directamente ante los Jueces Familiares, Civiles y Mixtos que conozcan de la materia y en su caso, ante las Agencias del Ministerio Público Especializadas en violencia familiar, o en turno.
 
 El derecho a solicitar la orden de protección no se afectará porque la persona receptora de Violencia Familiar haya abandonado la casa habitación compartida con la parte generadora, para evitar la consecución de la violencia.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 38.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Cualquier persona que tenga conocimiento de los hechos de violencia familiar, deberá de auxiliar a quienes son receptoras y de manera prioritaria cuando se trate de personas con impedimentos físico y mental; por su origen étnico o religión; por su edad o estado de salud y podrá solicitar una orden de protección a su favor, directamente a las autoridades señaladas en el artículo anterior.
 
 Para facilitar a las personas involucradas en violencia familiar el trámite de la orden de protección, los Juzgados y Ministerios Públicos dispondrán de personal capacitado para orientarlas y dar a conocer los servicios de prevención y atención especializada que ofrece la presente Ley.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 39.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Interpuesta la solicitud ante el Ministerio Público, éste valorará el estado de riesgo y el interés superior de la persona receptora de violencia familiar, debiendo solicitar la orden de protección ante el juzgador sin exceder de un término de 72 horas.
 
-*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 40.
+
+*REFORMADA DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Una vez que el Juez recibe la solicitud de parte del Ministerio Público o directamente de la persona receptora de violencia familiar y para emitir la orden de protección, el juzgador valorará pormenorizadamente la exposición de los hechos, la necesidad de la medida según el estado de riesgo señalado y las pruebas que se le acompañan; elementos que le permitirán definir la procedencia de la orden de protección sin exceder de un término de 72 horas, debiendo ejecutarse ésta, dentro de las veinticuatro horas siguientes.
 
@@ -890,61 +890,61 @@ En los casos de notoria urgencia, aún sin pruebas y según el criterio del juzg
 
 Por notoria urgencia se entenderá el estado de riesgo que se señale en la exposición de hechos contenida en la solicitud de emisión de una orden de protección.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 41.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 Según la gravedad del caso, y los riesgos de probables agresiones, durante la ejecución de las órdenes de protección, el juez podrá hacer uso de las medidas que resulten necesarias, inclusive el uso de la fuerza pública y el rompimiento de cerraduras de las puertas.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 42.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 En los Juzgados y en la Agencia Especializada del Ministerio Público en turno, ante quienes se promueva la orden de protección, se actuará con la celeridad y confidencialidad requerida bajo su responsabilidad.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 43.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 Las modificaciones, o inconformidades de las órdenes de protección, se substanciaran en los términos del artículo 94 y al Capítulo Único Del Título Decimosexto, De las Controversias Familiares del Código de Procedimientos Civiles vigente en el Estado. Estas se tramitarán incidentalmente por parte interesada, por escrito, corriéndose traslado a la parte contraria y se convocará a audiencia de pruebas y alegatos en un término de ocho días, y resolviéndose en un término de tres días.
 
-*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
-
 ###### ARTICULO 44.
+
+*REFORMADO DECRETO 279, P.O. 19, SUP. 1, 03 MAYO 2008*
 
 Los jueces que conozcan de Órdenes de Protección, rendirán a la Secretaria General Ejecutiva del Consejo, informe estadístico trimestral del estado procesal que guardan, de conformidad a los artículos 4º y 5º de esta Ley.
 
 ### TITULO CUARTO
 
-*CAPITULO DEROGADO INCLUYENDO ARTÍCULOS DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 #### CAPITULO ÚNICO · DEL PROCEDIMIENTO DE MEDIACIÓN
+
+*CAPITULO DEROGADO INCLUYENDO ARTÍCULOS DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 DEROGADO
 
-*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 45.
 
-DEROGADO.
-
 *DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
+
+DEROGADO.
 
 ###### ARTÍCULO 46.
 
+*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
+
 DEROGADO.
-
-*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
-*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 ###### ARTÍCULO 47.
 
-DEROGADO.
+*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 *DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
+DEROGADO.
+
 ###### ARTÍCULO 48.
+
+*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 DEROGADO.
 
@@ -964,23 +964,23 @@ El aumento referido, no se aplicará cuando el responsable se haya sometido al t
 
 Tampoco procederá el aumento, cuando la relación de familia constituya presupuesto, elemento o calificativa del delito de que se trate.
 
-*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 El supuesto a que se refiere el inciso b), de la fracción I del artículo 25, constituye por sí el delito de violencia familiar, que será sancionado con prisión de uno a cinco años y multa hasta por 60 unidades
 
 Este delito coexistirá con cualesquiera otros que resulten cometidos.
 
-*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTÍCULO 51.
+
+*DEROGADO MEDIANTE DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 DEROGADO.
 
-*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### ARTICULO 52.
+
+*REFORMADO DECRETO 102, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Las resoluciones judiciales respecto de los delitos de violencia familiar, serán comunicadas al Juez que haya emitido una orden de protección, para el efecto de la ratificación, modificación o revocación de las determinaciones procedentes.
 

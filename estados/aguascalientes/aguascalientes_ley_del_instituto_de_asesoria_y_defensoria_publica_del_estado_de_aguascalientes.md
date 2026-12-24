@@ -27,9 +27,9 @@ El Instituto de Asesoría y Defensoría Pública del Estado de Aguascalientes es
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 25 DE MARZO DE 2013*
-
 ###### ARTICULO 2°.
+
+*REFORMADO, P.O. 25 DE MARZO DE 2013*
 
 El Instituto tiene por objeto garantizar el acceso del particular a la justicia que imparte el Estado, como derecho humano fundamental y garantía individual contenida en la Constitución Política de los Estados Unidos Mexicanos, a través de la asesoría y defensoría pública gratuita.
 
@@ -203,9 +203,9 @@ XIII. Las demás que le otorgue esta Ley y otras disposiciones jurídicas aplica
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 9°.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 El Director General del Instituto será designado por el Gobernador del Estado en los términos de la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes.
 
@@ -303,11 +303,11 @@ IV. Contar con experiencia en las materias de su área, de cuando menos tres añ
 
 V. Gozar de buena reputación y prestigio profesional.
 
+###### ARTICULO 13.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 13.
 
 El Coordinador de Defensoría Pública, tendrá las siguientes obligaciones:
 
@@ -335,11 +335,11 @@ III. Proponer al Director General las políticas en materia de defensa penal y d
 
 IV. Las demás que sean necesarias para cumplir con los objetivos específicos del área a su cargo.
 
+###### ARTICULO 14.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 14.
 
 El Coordinador de Asesoría Jurídica, tendrá las siguientes obligaciones:
 
@@ -367,9 +367,9 @@ III. Proponer al Director General las políticas en las materias de su competenc
 
 IV. Las demás que sean necesarias para cumplir con los objetivos específicos del área a su cargo.
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
 
 Los servicios del Instituto se prestarán a través de:
 
@@ -469,19 +469,19 @@ V. Inducir a sus representados a celebrar acuerdos con la parte contraria, aprov
 
 VI. Incumplir cualquiera de las demás obligaciones que se establecen en las otras normas aplicables.
 
+###### ARTICULO 19.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 19.
 
 El Director General del Instituto, el Director Administrativo, los Coordinadores y los Jefes de Departamento, serán considerados servidores públicos de confianza.
 
 #### CAPITULO VI · De los Defensores Públicos
 
-*REFORMADO, P.O. 25 DE MARZO DE 2013*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 25 DE MARZO DE 2013*
 
 El Instituto contará con Defensores Públicos especializados en Sistema Penal Acusatorio Adversarial, Defensores Públicos especializados en adolescentes, Defensores Públicos especializados en trámites de Segunda Instancia y Amparo, Defensores Públicos especializados en Medidas Cautelares y Ejecución de Sanciones Penales, así como Defensores Públicos encargados de asesoría y representación en el procedimiento penal mixto, los cuales serán asignados inmediatamente por el Instituto, sin más requisitos que la solicitud formulada por el adolescente al que se le esté aplicando la Ley del Sistema de Justicia para Adolescentes, por el imputado en la investigación o proceso penal, el sentenciado y el Agente del Ministerio Público, el Agente del Ministerio Público Especializado en Adolescentes o el órgano jurisdiccional, según sea el caso.
 
@@ -489,11 +489,11 @@ El Instituto contará con Defensores Públicos especializados en Sistema Penal A
 
 De igual manera, el Instituto contará con Defensores Públicos especializados en responsabilidades administrativas, los cuales deberán asignarse inmediatamente sin más requisitos que la solicitud formulada por el presunto responsable, la autoridad substanciadora o la resolutora, según sea el caso, conforme a la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
+###### ARTICULO 21.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 3 DE AGOSTO DE 2015*
-
-###### ARTICULO 21.
 
 Los defensores públicos de la materia penal tendrán, las obligaciones siguientes:
 
@@ -509,9 +509,9 @@ V. Interponer los recursos e incidentes que procedan y, en su caso, el juicio de
 
 VI. Las demás que determinen las leyes y el reglamento.
 
-*ADICIONADO, P.O. 19 DE ABRIL DE 2021*
-
 ###### ARTICULO 22.
+
+*ADICIONADO, P.O. 19 DE ABRIL DE 2021*
 
 Los defensores públicos de la materia de responsabilidades administrativas, tendrán las obligaciones siguientes:
 
@@ -523,17 +523,17 @@ III.- Interponer los recursos e incidentes que procedan y, en su caso, el juicio
 
 IV.- Las demás que determinen las leyes y el reglamento.
 
+###### ARTICULO 22 BIS.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 3 DE AGOSTO DE 2015*
 
-###### ARTICULO 22 BIS.
-
 Los Defensores Públicos en materia de ejecución de penas y en materia de justicia penal para adolescentes, ejercerán las facultades asignadas por la legislación nacional única aplicable, así como las facultades administrativas en términos de las disposiciones reglamentarias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Las quejas que formulen los defensores públicos, los detenidos o internos de establecimientos de detención o reclusión por falta de atención médica, por tortura, por tratos crueles, inhumanos o degradantes, por golpes y cualquier otra violación a sus derechos humanos que provengan de cualquier servidor público, se denunciarán ante los jueces, el Ministerio Público, a la autoridad que tenga a su cargo los centros de reinserción social y a los organismos protectores de derechos humanos, según corresponda. Esto con el fin de que las autoridades adopten las medidas que pongan fin a tales violaciones, se prevenga su repetición y, en su caso, se sancione a quienes las hubiesen cometido, de conformidad con la legislación aplicable.
 
@@ -541,23 +541,23 @@ Las quejas que formulen los defensores públicos, los detenidos o internos de es
 
 Los defensores públicos deberán excusarse de aceptar o continuar la defensa de un inculpado cuando exista alguna de las causas de impedimento previstas en el Código Nacional de Procedimientos Penales para jueces y magistrados, o exista conflicto de interés o algún otro impedimento conforme a lo previsto en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*REFORMADA SU DENOMINACIÓN [N. DE E. ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN], P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO VII · De las Cauciones de Asistencia Social
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
+*REFORMADA SU DENOMINACIÓN [N. DE E. ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN], P.O. 25 DE MARZO DE 2013*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 ###### ARTICULO 23 BIS.
 
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
+
 El Instituto podrá, con cargo a un fondo público que le será asignado; apoyar a los imputados de escasos recursos con el otorgamiento de cauciones y fianzas de interés social.
+
+###### ARTICULO 23 TER.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
-###### ARTICULO 23 TER.
 
 Para que pueda ser tramitada una caución o una fianza de interés social es necesario que el Defensor Público verifique que el imputado satisface los siguientes requisitos:
 
@@ -569,9 +569,9 @@ III. Que el monto de la garantía económica fijado por un juez, quede comprendi
 
 IV. Los demás que se establezca (sic) la Junta de Gobierno del Instituto.
 
-*REFORMADA SU DENOMINACIÓN [N. DE E. REFORMADA SU NUMERACIÓN], P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO VIII · De los Asesores Jurídicos
+
+*REFORMADA SU DENOMINACIÓN [N. DE E. REFORMADA SU NUMERACIÓN], P.O. 25 DE MARZO DE 2013*
 
 ###### ARTICULO 24.
 
@@ -621,11 +621,11 @@ VI. Las personas que por cualquier razón social o económica tengan la necesida
 
 VII. En materia civil y mercantil ubicarse dentro de las cuantías que establezca el reglamento.
 
+###### ARTICULO 26.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 26.
 
 Para determinar si el solicitante de los servicios de asesoría jurídica reúne los requisitos establecidos para que se le otorgue el servicio, se le aplicará un estudio social y económico, elaborado por un Trabajador Social del Instituto.
 
@@ -657,11 +657,11 @@ IV. Desaparezcan las causas socioeconómicas que dieron origen a la prestación 
 
 V. El usuario autorice en el procedimiento judicial correspondiente a un abogado particular.
 
+###### ARTICULO 28.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 28.
 
 En caso de retiro, el asesor jurídico correspondiente deberá rendir un informe pormenorizado al Coordinador de Asesoría Jurídica del Instituto, en el que se acredite la causa que justifique el retiro del servicio, quien le notificará al interesado el informe, concediéndole un plazo de cinco días hábiles para que, por escrito, aporte los elementos que pudieren, a su juicio, desvirtuar el informe.
 
@@ -685,15 +685,15 @@ II. Sean deudores, socios, arrendatarios, herederos, tutores o curadores de la p
 
 El asesor jurídico expondrá por escrito su excusa a su superior jerárquico, el cual, después de cerciorarse que es justificada lo expondrá al solicitante designando a otro defensor.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO IX · La Unidad de Investigaciones
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 29 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 El Instituto contará con una Unidad de Investigaciones, que se integrará por un Jefe de Departamento de la Unidad, investigadores, técnicos y peritos, en función permanente, que determine la Junta de Gobierno con base al presupuesto, los cuales prestarán el servicio de recolección de datos de prueba, asesoría técnica y científica que sea necesaria para sustentar el caso y se ejerzan efectiva y debidamente los servicios de asesoría y defensoría.
 
@@ -735,11 +735,11 @@ IV. Aprobar los exámenes de ingreso y oposición correspondientes.
 
 V. (DEROGADA, P.O. 1 DE JULIO DE 2024)
 
+###### ARTICULO 29 TER.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
-###### ARTICULO 29 TER.
 
 Los investigadores que integren permanente o temporalmente la Unidad de Investigaciones del Instituto, contarán con las siguientes obligaciones:
 
@@ -763,11 +763,11 @@ IX. Consultar información en entidades públicas y privadas que manejen bases d
 
 X. Las demás que establezcan las leyes.
 
+###### ARTICULO 29 QUATER.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
-###### ARTICULO 29 QUATER.
 
 Los peritos o técnicos que integren permanente o temporalmente la Unidad de Investigaciones del Instituto, contarán con las siguientes obligaciones:
 
@@ -783,15 +783,15 @@ V. Intervenir en el procedimiento como perito o testigo experto para acreditaci�
 
 VI. Las demás que establezcan las leyes.
 
-*ADICIONADO [N. DE E. REFORMADA SU NUMERACIÓN], P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO X · De los Servicios Auxiliares
+
+*ADICIONADO [N. DE E. REFORMADA SU NUMERACIÓN], P.O. 25 DE MARZO DE 2013*
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 25 DE MARZO DE 2013*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 25 DE MARZO DE 2013*
 
 El Instituto contará con un fondo público para los casos en que las necesidades del servicio lo requieran y para la eficaz atención de los asuntos de su competencia, con el cual podrá contratar los servicios de personas e instituciones de reconocida probidad, capacidad y experiencia, de acuerdo con los criterios siguientes:
 
@@ -805,9 +805,9 @@ Los profesionistas e instituciones contratadas, deberán rendir los informes que
 
 El Instituto podrá firmar convenios de colaboración y apoyo pericial con Asociaciones, Colegios de Profesionistas, Universidades, Centros Hospitalarios del Estado y demás instituciones públicas o privadas, a fin de asistirse para el cumplimiento de los propósitos de la asesoría y defensa pública, incluidos los servicios de traductores e intérpretes necesarios para salvaguardar los derechos de las víctimas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ABRIL DE 2021*
-
 ###### ARTICULO 30 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ABRIL DE 2021*
 
 El instituto tendrá a su cargo la función de contratación de defensoría privada en materia penal y de responsabilidades administrativas, con cargo al fondo público. Para contratar defensores privados que apoyen en funciones de consultoría externa y representación en el procedimiento penal o en procedimientos de responsabilidades administrativas, deberán seguirse los lineamientos establecidos por la Junta de Gobierno del Instituto, además de los siguientes:
 
@@ -831,25 +831,25 @@ V. Todos aquellos defensores particulares que ingresen a la lista, deberán pres
 
 VI. Los defensores particulares contratados por el Instituto, podrán hacer donación a éste de una parte de los honorarios que les corresponda percibir por su actuación profesional. Dichas donaciones serán deducibles de impuestos en los términos que establezcan las disposiciones fiscales.
 
+###### ARTICULO 31.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 31.
 
 Para promover la participación de estudiantes de las universidades públicas y privadas tanto en los servicios de asesoría y defensoría pública, como en el resto de las actividades que desarrolla el Instituto, mismo que podrá celebrar convenios con éstas, para que aquéllos puedan prestar su servicio social y prácticas profesionales, de conformidad con los requisitos que al efecto establezcan las bases generales de organización y funcionamiento.
 
 Los estudiantes en todo momento estarán supervisados por el servidor público que para el efecto designe la Dirección General.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO XI · De la Unidad de Capacitación
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 25 DE MARZO DE 2013*
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 31 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 El Instituto contará con una Unidad de Estudios y Capacitación, que estará a cargo del Jefe de Departamento de la Unidad de Estudios y Capacitación dependiente de la Dirección General, que planeará, propondrá y ejecutará programas de estudio y capacitación de asesores, defensores públicos y demás personal de la institución; realizará investigaciones jurídicas de apoyo; desarrollará publicaciones jurídicas cuando sea procedente; desarrollará estudios legislativos y jurisprudenciales, y creará y actualizará un sistema de documentación para lograr una eficiente labor de asesoría y defensoría.
 
@@ -903,17 +903,17 @@ El ejercicio de los recursos del Instituto se ajustará siempre a los criterios 
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 35.
 
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
+
 El Instituto contará con un órgano de vigilancia a través de un Comisario Público y su respectivo suplente, quienes serán designados por la persona Titular del Poder Ejecutivo, quien escuchará y analizará las propuestas que le formulen la persona titular de la Secretaría General de Gobierno y la Contraloría del Estado, para tal efecto.
+
+###### ARTICULO 36.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
-###### ARTICULO 36.
 
 El Comisario del Instituto tendrá las siguientes facultades:
 
@@ -957,27 +957,27 @@ VI. Las demás que establece esta Ley, el estatuto y demás disposiciones legale
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 El personal del Instituto se regirá por las disposiciones del Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 El personal del Instituto estará incorporado en los términos de la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 39.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO, P.O. 20 DE NOVIEMBRE DE 2013)
 
-*REFORMADO, P.O. 19 DE ABRIL DE 2021*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 19 DE ABRIL DE 2021*
 
 Serán causas de responsabilidad de los servidores públicos del Instituto, las previstas en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
@@ -985,39 +985,39 @@ Serán causas de responsabilidad de los servidores públicos del Instituto, las 
 
 (DEROGADO, P.O. 19 DE ABRIL DE 2021)
 
-*REFORMADO, P.O. 19 DE ABRIL DE 2021*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 19 DE ABRIL DE 2021*
 
 El procedimiento para determinar la responsabilidad del Director General y demás miembros del Instituto, así como las sanciones aplicables, será el previsto en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO XII · (SIC)
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
 
 Del Servicio Profesional de Carrera
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### ARTICULO 42 BIS.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El ingreso y la promoción de los servidores públicos del Instituto de Asesoría y Defensoría se hará mediante un Sistema Profesional de Carrera, el cual se regirá por los principios de profesionalismo, objetividad, independencia, antigüedad, calidad y eficiencia.
 
+###### ARTICULO 42 TER.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
-###### ARTICULO 42 TER.
 
 El Servicio Profesional de Carrera del Instituto garantizará la igualdad de oportunidades laborales, así como la estabilidad, permanencia, remuneración adecuada, capacitación y garantías de seguridad social para los asesores y defensores públicos, investigadores, peritos y personal técnico, en los términos que señale la Ley del Servicio Civil de Carrera del Estado de Aguascalientes y demás disposiciones normativas aplicables.
 
+###### ARTICULO 42 QUATER.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
-###### ARTICULO 42 QUATER.
 
 Los procedimientos para la selección, ingreso, formación, capacitación, actualización, especialización, ascenso, adscripción, rotación, reingreso, estímulos, reconocimientos y retiro de los asesores y defensores públicos, serán regulados por las disposiciones normativas aplicables.
 

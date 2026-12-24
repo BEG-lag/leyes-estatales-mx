@@ -4015,11 +4015,11 @@ Si dentro de las veinticuatro horas siguientes a la privación, el autor del del
 
 Este delito se perseguirá de oficio solo en cuanto hace a personas menores de dieciocho años y personas que no tuvieren capacidad de comprender el significado del hecho o de decidir conforme a esa comprensión, o por cualquier circunstancia personal no puedan resistirlo.
 
-*REFORMADO SU DENOMINACIÓN, P.O. 05 DE JULIO DE 2019*
-
 *NOTA: EL 8 DE JUNIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 53/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 13 DE ABRIL DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO 242, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ### Título Quinto · Delitos contra la libertad y seguridad sexuales y el desarrollo de la personalidad.
+
+*REFORMADO SU DENOMINACIÓN, P.O. 05 DE JULIO DE 2019*
 
 #### Capítulo Primero · Pautas Específicas de Aplicación
 
@@ -4755,9 +4755,9 @@ Asimismo, se extinguirá la acción, o no se impondrá pena alguna o no se ejecu
 
 ### Título Décimo · Delitos contra los seres sintientes que afectan al derecho de una vida libre de violencia
 
-*REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
-
 #### Capítulo Único · Delitos de crueldad y violencia contra seres sintientes
+
+*REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
 

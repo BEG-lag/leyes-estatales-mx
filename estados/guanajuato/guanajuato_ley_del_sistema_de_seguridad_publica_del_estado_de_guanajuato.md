@@ -54,9 +54,9 @@ Los acuerdos y los convenios tendrán carácter obligatorio para todos los parti
 
 Concepto de seguridad pública
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 La seguridad pública es una función a cargo del Estado y los municipios, cuyos fines son salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas, así como contribuir a la generación y preservación del orden público y la paz social, para lo cual estos deberán:
 
@@ -180,9 +180,9 @@ VIII. La Unidad de Atención a la Violencia de Género.
 
 La Policía Procesal del Estado, formará parte de la estructura orgánica de las Fuerzas de Seguridad Pública del Estado, de conformidad con el reglamento respectivo.
 
-*ADICIONADO, P.O. 14 DE ENERO DEL 2025*
-
 ###### Artículo 8-1.
+
+*ADICIONADO, P.O. 14 DE ENERO DEL 2025*
 
 Modelo de formación policial para la prevención y atención de la violencia de género
 
@@ -254,9 +254,9 @@ XXV. Las demás atribuciones específicas que se establezcan en esta Ley.
 
 Convenios con otros órdenes de gobierno
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 El Estado podrá celebrar convenios con la Federación, las entidades federativas y los municipios, para la mejor prestación de la función de seguridad pública en la entidad.
 
@@ -316,9 +316,9 @@ X. Proveer la exacta observancia de las disposiciones de la presente Ley, y de l
 
 XI. Las demás que le confiera esta Ley y la Ley General del Sistema Nacional de Seguridad Pública.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2016*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2016*
 
 Atribuciones de la Secretaría
 
@@ -420,9 +420,9 @@ VIII. Ejecutar y hacer observar los acuerdos del Sistema y del Sistema Nacional,
 
 IX. Las demás que le confiera la presente Ley y otros ordenamientos jurídicos aplicables.
 
-*REFORMADO, P.O. 14 DE JUNIO DE 2022*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 14 DE JUNIO DE 2022*
 
 Informes
 
@@ -560,9 +560,9 @@ II. La planeación, definición y coordinación de políticas públicas en segur
 
 III. Dar seguimiento y cumplimiento a los acuerdos, lineamientos y políticas emitidos por el Consejo Nacional de Seguridad Pública y las Conferencias Nacionales del Sistema Nacional de Seguridad Pública, en su ámbito de competencia.
 
-*REFORMADO SU EPÍGRAFE, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO SU EPÍGRAFE, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Integración y funcionamiento del Consejo Estatal
 
@@ -776,9 +776,9 @@ Los programas municipales deberán vincularse con el Programa Nacional de Seguri
 
 Secretario Ejecutivo del Sistema
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 El Secretario Ejecutivo del Sistema de Seguridad Pública del Estado de Guanajuato, será el titular de la unidad técnica del Sistema, cuya naturaleza será la de órgano administrativo desconcentrado, jerárquicamente subordinado a la Secretaría de Gobierno, que se organizará y funcionará de conformidad a lo establecido en su respectivo reglamento.
 
@@ -806,9 +806,9 @@ V. Aprobar las evaluaciones de control y confianza; y
 
 VI. No haber sido sentenciado por delito doloso o inhabilitado como servidor público.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 34-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Obligación de informar
 
@@ -874,9 +874,9 @@ P.O. 14 DE NOVIEMBRE DE 2018)
 
 #### Capítulo V · Comisión Estatal de Secretarios de Seguridad Pública o sus equivalentes
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Integración
 
@@ -914,17 +914,17 @@ El Poder Ejecutivo a propuesta del Presidente emitirá el reglamento de la Comis
 
 Solo por causa justificada los integrantes de la Comisión podrán enviar un representante a las sesiones, los que deberán tener nivel de Subsecretario, en el caso del Secretario de Seguridad Pública del Estado, y de subdirector o su equivalente en el caso de los titulares de las dependencias encargadas de la Seguridad Pública de los municipios; dichos representantes contarán con derecho a voz y voto.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-2.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Invitados
 
 El Presidente podrá invitar a las sesiones de la Comisión a las personas e Instituciones que considere por razón de los asuntos a tratar.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-3.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Atribuciones de la Comisión
 
@@ -970,17 +970,17 @@ El Fondo Estatal para el Fortalecimiento de la Seguridad Pública Municipal se c
 
 En la Ley del Presupuesto General de Egresos del Estado de Guanajuato de cada ejercicio fiscal se hará la distribución de los recursos estatales que integran este Fondo entre los distintos rubros de gasto del Sistema Estatal de Seguridad Pública aprobados por el Consejo Estatal.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-5.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Asignación del Fondo Estatal
 
 El Ejecutivo Estatal, a través de la Secretaría de Finanzas, Inversión y Administración, destinará los recursos a los municipios, con base en los Lineamientos que el Consejo Estatal apruebe a propuesta de un Comité Técnico constituido para tal fin, utilizando para la distribución de los recursos, criterios que incorporen, el número de habitantes de los municipios, incidencia delictiva, características municipales y estado de fuerza, así como cualquier otro criterio que el Consejo Estatal determine de utilidad.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-6.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Lineamientos del Fondo Estatal en ejercicios posteriores
 
@@ -1000,25 +1000,25 @@ V. Homologar el servicio profesional de carrera policial, el consejo de honor y 
 
 VI. Las demás que le señalen las disposiciones legales y reglamentarias aplicables.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-7.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Publicación de la asignación del Fondo Estatal
 
 La información relacionada con las fórmulas y variables utilizadas en el cálculo para la distribución y el resultado de su aplicación que corresponderá a la asignación por municipio, deberá publicarse en el Periódico Oficial de Gobierno del Estado a más tardar a los treinta días naturales siguientes a la publicación en dicho medio de la Ley del Presupuesto General de Egresos del Estado de Guanajuato del ejercicio fiscal de que se trate.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-8.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Convenios del Fondo Estatal
 
 Los convenios celebrados entre el Ejecutivo del Estado y los municipios beneficiados del Fondo Estatal para el Fortalecimiento de la Seguridad Pública Municipal, deberán firmarse en un término no mayor a sesenta días, contados a partir de la publicación del resultado de la aplicación de las fórmulas y variables que refiere el artículo anterior. Dichos convenios establecerán los derechos, metas, obligaciones, y en su caso aportaciones municipales, en materia de seguridad pública.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 36-9.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Obligación de informar de los responsables del ejercicio
 
@@ -1032,9 +1032,9 @@ Los municipios deberán publicar bimestralmente y al término de cada ejercicio 
 
 #### Capítulo I · Generalidades
 
-*REFORMADO, P.O. 31 DE MARZO DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2017*
 
 Protección y seguridad de servidores públicos
 
@@ -1066,9 +1066,9 @@ La protección se otorgará por un periodo no mayor a tres años y en el caso de
 
 Previo al otorgamiento de la protección y seguridad personal, la Secretaría realizará un estudio de riesgo.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 37-1.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Protección y seguridad de servidores públicos municipales
 
@@ -1094,9 +1094,9 @@ Otros sujetos de medidas de protección y providencias
 
 De acuerdo a la naturaleza del riesgo, de la amenaza recibida o bien por las funciones que desempeña, también tendrán derecho a recibir las medidas de protección el cónyuge, concubina, concubinario, descendientes y ascendientes en primer grado, durante el mismo periodo de tiempo en que la reciba el servidor público.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2017*
 
 Protección y seguridad de otros servidores públicos
 
@@ -1138,17 +1138,17 @@ Instituciones de Seguridad Pública
 
 Derechos de los integrantes de las Instituciones de Seguridad Pública
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Son derechos de los integrantes de las Instituciones de Seguridad Pública los previstos por la Ley del Servicio Profesional y demás leyes, reglamentos y disposiciones aplicables.
 
 Obligaciones de los integrantes de las Instituciones de Seguridad Pública
 
-*REFORMADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 14 DE MARZO DE 2025*
 
 Con el objeto de garantizar el cumplimiento de los principios constitucionales de legalidad, objetividad, eficiencia, profesionalismo, honradez, respeto a los derechos humanos y perspectiva de género, los integrantes de las Instituciones de Seguridad Pública tendrán las obligaciones establecidas en la Ley del Servicio Profesional de Carrera Policial del Estado y Municipios de Guanajuato.
 
@@ -1174,9 +1174,9 @@ Las Instituciones Policiales deberán adoptar mecanismos permanentes de capacita
 
 Derogado. (P.O. 23 DE NOVIEMBRE DE 2021)
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 45-1.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Faltas graves
 
@@ -1218,9 +1218,9 @@ Las Instituciones Policiales de los municipios adoptarán, en su ámbito territo
 
 Atribuciones de las Instituciones Policiales de los municipios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Las Instituciones Policiales de los municipios tendrán las atribuciones siguientes:
 
@@ -1312,9 +1312,9 @@ Separación de las personas servidoras públicas de índole
 
 ministerial, pericial y de las Instituciones Policiales
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DEL 2026*
-
 ###### Artículo 50.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DEL 2026*
 
 Las personas servidoras públicas de índole ministerial y pericial, así como las de las Instituciones Policiales, podrán ser separadas de sus cargos si no cumplen con los requisitos que las leyes vigentes en el momento del acto señalen para permanecer en dicha Institución, o removidas por incurrir en responsabilidad en el desempeño de sus funciones.
 
@@ -1334,9 +1334,9 @@ La terminación del servicio será inscrita en los Registros Nacional y Estatal 
 
 #### Capítulo II · Centro de Evaluación y Control de Confianza del Estado de Guanajuato
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Naturaleza del Centro de Evaluación y Control de Confianza
 
@@ -1344,9 +1344,9 @@ El Centro de Evaluación y Control de Confianza del Estado de Guanajuato es un �
 
 El Titular del Centro de Evaluación y Control de Confianza del Estado, será designado y removido libremente por el Gobernador del Estado.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 51-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Objeto del Centro de Evaluación y Control de Confianza
 
@@ -1366,9 +1366,9 @@ El Centro de Evaluación y Control de Confianza del Estado tendrá la obligació
 
 Los integrantes de las Instituciones de Seguridad Pública tendrán derecho a recibir la constancia de resultado de la evaluación de control y confianza.
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2023*
-
 ###### Artículo 52-1.
+
+*ADICIONADO, P.O. 10 DE AGOSTO DE 2023*
 
 Vigencia de las Evaluaciones de Control y Confianza
 
@@ -1388,17 +1388,17 @@ Centros de evaluación y control de confianza de las instituciones de seguridad 
 
 Las instituciones de seguridad pública y de procuración de justicia podrán establecer centros de evaluación y control de confianza de conformidad con la normativa aplicable, los que, en todo caso, operarán en coordinación con el Centro de Evaluación y Control de Confianza del Estado de Guanajuato.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 53-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Emisión del Certificado Único Policial
 
 El Centro de Evaluación y Control de Confianza del Estado tendrá la obligación de expedir el Certificado Único Policial a los integrantes de las instituciones policiales.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 53-2.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Obligación de informar del Centro de Evaluación y Control de Confianza
 
@@ -1464,9 +1464,9 @@ El uso de la fuerza está en directa relación con los medios que emplean las pe
 
 Prestaciones complementarias de seguridad social para los integrantes de las Instituciones de Seguridad Pública
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 El Estado y los municipios garantizarán a los integrantes de sus Instituciones Policiales al menos las prestaciones previstas como mínimas para los trabajadores al servicio del Estado y los municipios.
 
@@ -1474,9 +1474,9 @@ Adicionalmente a fin de propiciar el fortalecimiento del sistema de seguridad so
 
 Las prestaciones adicionales establecidas en el párrafo anterior no forman parte del salario integrado.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 59-1.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Reglas para la remuneración y sistemas complementarios de seguridad social de las Instituciones Policiales
 
@@ -1486,9 +1486,9 @@ Las Instituciones Policiales municipales, considerarán las recomendaciones rela
 
 Cuando los elementos integrantes de las Instituciones de Seguridad Pública, en el cumplimiento de su deber sufran lesiones, tendrán derecho a recibir oportuna atención médica y trato adecuado, así como a contar con un seguro de vida, en términos de la Ley del Servicio Profesional.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 59-2.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Mecanismos para el otorgamiento de derechos para los integrantes de las Instituciones Policiales
 
@@ -1604,9 +1604,9 @@ Policía ministerial y especializada en adolescentes
 
 La policía ministerial y la especializada en adolescentes se sujetarán a lo dispuesto en la Ley Orgánica del Ministerio Público del Estado de Guanajuato, quedando a cargo de la Procuraduría General de Justicia la aplicación de las normas, supervisión y operación de los procedimientos relativos a su desarrollo policial.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 69-1.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 Unidad de Atención a la Violencia de Género
 
@@ -1870,9 +1870,9 @@ Los titulares de las Instituciones de Seguridad Pública determinarán, en su ca
 
 Los titulares de las Instituciones de Seguridad Pública a la que se encuentre adscrito la persona evaluada darán seguimiento a las restricciones, observaciones o recomendaciones contenidas en los resultados aprobatorios de la evaluación de control de confianza, y deberán informar sobre la atención otorgada al Centro de Evaluación y Control del Estado de Guanajuato, cuando le sea requerido por éste.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 10 DE AGOSTO DE 2023*
-
 ###### Artículo 88.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 10 DE AGOSTO DE 2023*
 
 Certificación de los integrantes de las Instituciones Policiales
 
@@ -2072,9 +2072,9 @@ Las relaciones jurídicas entre el personal ministerial y pericial y el Estado s
 
 Naturaleza del Instituto
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 El Instituto es un organismo público descentralizado, con personalidad jurídica y patrimonio propio, sectorizado a la Secretaría y tiene a su cargo la rectoría de la capacitación y profesionalización en materia de seguridad pública.
 
@@ -2082,9 +2082,9 @@ El Instituto es un organismo público descentralizado, con personalidad jurídic
 
 Objeto del Instituto
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 112.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 El Instituto tendrá por objeto la formación, profesionalización y certificación de los servidores públicos en el área de seguridad pública del estado y de otras entidades federativas, a través de la docencia, investigación y extensión; así como la impartición de programas académicos de nivel medio superior, superior y postgrado, en las diversas áreas de seguridad pública; además la validación y supervisión de los planes y programas de capacitación del personal de los prestadores de servicios de seguridad privada, acreditando a los instructores y a las empresas de capacitación en esta materia, conforme a los términos y condiciones que establezca la reglamentación respectiva, así como los lineamientos emitidos por éste.
 
@@ -2094,9 +2094,9 @@ Para efectos de la Ley General del Sistema Nacional de Seguridad Pública, el In
 
 (DEROGADO, P.O. 14 DE NOVIEMBRE DE 2018)
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 113-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Patrimonio del Instituto
 
@@ -2188,9 +2188,9 @@ XXIX. Proporcionar instrucción a los aspirantes y miembros de las instituciones
 
 XXX. El apoyo al servicio profesional de carrera policial, en la aplicación del proceso de evaluación permanente a los miembros de las Instituciones Policiales, mediante el cual se sustentará el concurso de promoción de ascensos dentro de sus estructuras jerárquicas.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2018*
-
 ###### Artículo 115-1.
+
+*ADICIONADO, P.O. 5 DE JULIO DE 2018*
 
 Recomendaciones sobre el tabulador de las Instituciones Policiales municipales
 
@@ -2348,9 +2348,9 @@ V. Los demás que las instancias competentes consideren necesarios para los fine
 
 La Secretaría, tendrá acceso a las bases de datos que contengan información sobre los vehículos automotores inscritos en el padrón vehicular estatal, así como a los datos de identificación y localización de los propietarios de dichos vehículos.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
-
 ###### Artículo 127-1.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 Registro Estatal de Licencias e Infracciones
 
@@ -2416,9 +2416,9 @@ VI. Protocolos para realizar los exámenes, así como para su evaluación.
 
 La Secretaría, mediante las disposiciones técnicas que emita su titular, normará las características, requisitos, condiciones y modalidades para el cumplimiento de las atribuciones contenidas en este artículo, que resulten necesarias conforme al interés público.
 
-*FE DE ERRATAS, ARTÍCULO ADICIONADO, P.O. 20 DE JUNIO DE 2024*
-
 ###### Artículo 127-3.
+
+*FE DE ERRATAS, ARTÍCULO ADICIONADO, P.O. 20 DE JUNIO DE 2024*
 
 Acreditación y obtención de licencias y permisos de conducir
 
@@ -2534,21 +2534,21 @@ Solicitud de información relacionada con la Seguridad Pública
 
 La Secretaría podrá solicitar por cuestiones de análisis e investigación cualquier información relacionada con la Seguridad Pública a los particulares que cuenten con sistemas de video vigilancia, grabación o cualquier otra análoga.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE NOVIEMBRE DE 2018*
-
 #### Capítulo III · Sistema Estatal de Evaluación, Seguimiento y Estadística Criminológica
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE NOVIEMBRE DE 2018*
 
 ###### Artículo 140.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Objetivo del Sistema
 
 El Sistema Estatal de Evaluación, Seguimiento y Estadística Criminológica es una herramienta metodológica que tendrá como finalidad orientar los procesos de planeación, organización, implementación, monitoreo, rendición de cuentas, evaluación de los objetivos, metas, estrategias y acciones del Estado y los municipios en materia político-criminal y de prevención social de la violencia y la delincuencia.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 140-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Funciones del Sistema
 
@@ -2568,9 +2568,9 @@ VII (SIC). Elaborar observaciones, recomendaciones y propuestas de mejora con re
 
 VIII. Contribuir a la transparencia y rendición de cuentas de los trabajos derivados de este Sistema, de conformidad con el marco normativo en la materia.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 141.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Obligación de suministrar información para el Sistema
 
@@ -2578,17 +2578,17 @@ Las Instituciones Policiales del Estado y de los municipios, la Coordinación Es
 
 Podrá recabar información de otras entidades federativas y de la federación, conforme a lo establecido en los acuerdos de colaboración correspondientes.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Celebración de convenios
 
 Para la integración del Sistema Estatal de Evaluación, Seguimiento y Estadística Criminológica y su vinculación con el Sistema Nacional de Seguridad Pública, el Consejo Estatal, a través de la Secretaría, promoverá la celebración de convenios para el suministro, intercambio, sistematización y actualización de información, mediante los instrumentos tecnológicos idóneos que permitan el fácil y rápido acceso a las autoridades que, conforme a esta Ley, puedan disponer de ella.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Reglamentación para la operación del Sistema
 
@@ -2598,9 +2598,9 @@ La Secretaría será la instancia responsable de recibir la información que int
 
 Obligación de mantener actualizadas las bases de datos
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Los titulares de las dependencias, entidades y de las Instituciones Policiales que suministren información al Sistema Estatal de Evaluación, Seguimiento y Estadística Criminológica deberán diseñar, registrar y mantener actualizadas las bases de datos correspondientes, conforme a los criterios de normalización definidos por la Secretaría.
 
@@ -2608,17 +2608,17 @@ Los titulares de las dependencias, entidades y de las Instituciones Policiales q
 
 Acceso a los registros e información del Sistema
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 145.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 El acceso a los registros y a la información generada por el Sistema Estatal de Evaluación, Seguimiento y Estadística Criminológica se hará bajo los más estrictos principios de confidencialidad y reserva, mismo que estará condicionado al cumplimiento de esta Ley, los acuerdos generales, los convenios y demás disposiciones que de la propia ley emanen.
 
 La información generada estará disponible únicamente para las instituciones policiales y áreas de seguridad pública del Estado y sus municipios, para el Poder Judicial del Estado y para la Procuraduría General de Justicia del Estado, en el ejercicio de sus funciones, siguiendo los procedimientos que el Ejecutivo del Estado establezca en la reglamentación respectiva. La información se proporcionará atendiendo al ámbito de competencia de la autoridad solicitante.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Responsabilidad de los servidores públicos del Sistema
 
@@ -2634,17 +2634,17 @@ La Secretaría a través del Sistema Estatal de Coordinación, Comando, Control,
 
 Prestación del Servicio de Atención de Emergencias
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Servicio telefónico de Emergencias Estatal operará las 24 horas, todos los días del año, bajo los dígitos 9-1-1; ningún otro código de tres dígitos podrá funcionar en el Estado para la atención de emergencias. Las instituciones y corporaciones de seguridad pública, tránsito, protección civil, bomberos, salud, no podrán establecer centrales de mando alternas, relacionadas con la prestación del Servicio de Atención de Emergencias.
 
 Centros de Atención de Emergencias Municipales
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Los municipios establecerán sus Centros de Atención de Emergencias Municipales donde se recibirán todos los reportes de la línea de emergencias 9-1-1 y se realizará el radio despacho de todos los cuerpos de emergencia de forma directa y desde el mismo recinto, para auxilios relacionados con la seguridad pública, salud, protección civil entre otras instituciones públicas y privadas que puedan coadyuvar. De igual forma se realizará el monitoreo de los sistemas de video vigilancia urbana en caso de contar con infraestructura para dicha actividad y alguna otra relacionada para monitorear.
 
@@ -2670,15 +2670,15 @@ Este Centro de Mando Unificado Estatal brindará el servicio telefónico de asis
 
 Operación, evaluación y certificación para los Centros de Atención de Emergencia Municipales
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría establecerá los modelos de operación, evaluación y certificación para los Centros de Atención de Emergencias Municipales 9-1-1.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Sanciones por el uso irresponsable del Servicio de Emergencias 9-1-1
 
@@ -2702,9 +2702,9 @@ La Secretaría establecerá y coordinará el servicio de denuncia anónima en el
 
 Canalización del Servicio de denuncia anónima
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 La Secretaría recibirá, atenderá y canalizará a la autoridad correspondiente, las denuncias anónimas recibidas a través del servicio referido en el presente capítulo, realizando el seguimiento de las mismas ante la autoridad que corresponda.
 
@@ -2802,13 +2802,13 @@ La Secretaría deberá establecer la coordinación necesaria con aquellas autori
 
 (DEROGADO, P.O. 14 DE NOVIEMBRE DE 2018)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE ABRIL DE 2021*
-
 ### Título Undécimo · Bomberos
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE ABRIL DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE ABRIL DE 2021*
 
 #### Capítulo I · Prestación del Servicio de Seguridad Privada
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE ABRIL DE 2021*
 
 ###### Artículo 177.
 
@@ -2892,21 +2892,21 @@ Los cuerpos de bomberos y las coordinaciones estatal y municipales de Protecció
 
 ### Título Duodécimo · Disposiciones Complementarias
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE NOVIEMBRE DE 2018*
-
 #### Capítulo Único · Servicio de Vigilancia de Tránsito y Seguridad en Vialidades
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE NOVIEMBRE DE 2018*
 
 ###### Artículo 193-1.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Vigilancia de Vialidades
 
 Para vigilar el tránsito y la seguridad en las carreteras, caminos y áreas de jurisdicción estatal y municipal, las autoridades estatales y municipales, en el ámbito de sus competencias, deberán establecer los sistemas que permitan desarrollar de manera efectiva las atribuciones materia de esta Ley, que garanticen el libre tránsito y el uso eficiente de las vías públicas estatales y municipales.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 193-2.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Vigilancia
 
@@ -2914,9 +2914,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 Los ayuntamientos, a través de la unidad administrativa que para el efecto designen, deberán llevar a cabo la vigilancia del tránsito en las vías de comunicación terrestre de jurisdicción municipal.
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 193-3.
+
+*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2018*
 
 Colaboración en materia de registro de antecedentes de tránsito
 
@@ -2984,9 +2984,9 @@ III. Garantizar la integridad física de los actores y partes procesales.
 
 (DEROGADO, P.O. 14 DE NOVIEMBRE DE 2018)
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE MARZO DE 2016*
-
 #### Capítulo IV · Servicio de Vigilancia de Tránsito y Seguridad en Vialidades
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE MARZO DE 2016*
 
 ###### Artículo 202-1.
 
@@ -3062,9 +3062,9 @@ III. Intervención en grandes concentraciones de masas, espectáculos públicos 
 
 IV. Aquellas actividades y estrategias aplicadas en el cumplimiento de la función de seguridad pública en las que por sus capacidades y habilidades les sea permitido participar.
 
-*CAPITULO ADICIONADO CON SU ARTÍCULO, P.O. 14 DE MARZO DE 2025*
-
 #### Capítulo VI · Grupo Especial de Protección a Personas Defensoras
+
+*CAPITULO ADICIONADO CON SU ARTÍCULO, P.O. 14 DE MARZO DE 2025*
 
 de Derechos Humanos y Periodistas
 
@@ -3136,9 +3136,9 @@ Contra las resoluciones emitidas por los Consejo de Honor y Justicia, únicament
 
 Faltas administrativas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 209.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El incumplimiento de lo dispuesto por esta Ley a cargo de los servidores públicos, será sancionado conforme a lo dispuesto por la Ley de Responsabilidades Administrativas para el Estado de Guanajuato, sin perjuicio de la responsabilidad civil o penal en que puedan incurrir.
 

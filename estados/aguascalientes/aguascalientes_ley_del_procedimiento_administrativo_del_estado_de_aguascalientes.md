@@ -19,9 +19,9 @@ congress_last_reform: '2019-12-30'
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2009*
-
 ###### ARTICULO 1º.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2009*
 
 Las disposiciones de esta ley son de orden e interés públicos y se aplicarán a los actos, procedimientos y resoluciones de las Administraciones Públicas centralizadas y descentralizadas del Estado de Aguascalientes, de los Municipios que lo integran, y de otras personas, cuando éstas actúen como autoridades.
 
@@ -33,9 +33,9 @@ Se reputarán como otras personas, a los prestadores de servicios públicos muni
 
 El presente ordenamiento no será aplicable a las materias de: responsabilidades de los servidores públicos, expropiación, electoral, justicias agrarias y laboral, así como al Ministerio Público en ejercicio de sus funciones constitucionales.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 2º.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2004*
 
 La presente ley se aplicará supletoriamente a las diversas leyes que regulan las materias administrativas. El Código de Procedimientos Civiles del Estado de Aguascalientes se aplicará supletoriamente a esta Ley.
 
@@ -43,9 +43,9 @@ La presente ley se aplicará supletoriamente a las diversas leyes que regulan la
 
 #### CAPITULO I · Del Acto Administrativo
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2009*
-
 ###### ARTICULO 3º.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2009*
 
 Para los efectos de esta ley, se entenderá por acto administrativo, toda declaración unilateral de voluntad, externa, concreta y generalmente ejecutiva, emanada de la Administración Pública del Estado de Aguascalientes, de las de sus Municipios y de otras personas, en el ejercicio de las facultades que les son conferidas por los ordenamientos jurídicos en su carácter de potestad pública, teniendo por objeto crear, reconocer, transmitir, modificar o extinguir derechos y obligaciones con la finalidad de satisfacer el interés general.
 
@@ -87,9 +87,9 @@ XIII.- Tratándose de actos administrativos recurribles deberá hacerse mención
 
 XIV.- Ser expedido señalando lugar y fecha de emisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 4-A.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 Las dependencias y entidades de la Administración Pública podrán recibir las solicitudes que en términos de ley, los particulares presenten por escrito, sin perjuicio que dichas solicitudes y documentos puedan ser presentadas a través de medios electrónicos; en estos casos se podrá emplear en sustitución de la firma autógrafa la firma electrónica certificada, en los términos y condiciones que lo permite la Ley Sobre el Uso de Medios Electrónicos para el Estado de Aguascalientes; en este caso podrá adjuntar los documentos que acrediten su personalidad y los demás que considere necesarios también en forma electrónica, manifestando bajo protesta de decir verdad que tales documentos son exactamente iguales a los originales que obran en su poder.
 
@@ -121,9 +121,9 @@ Si el acto administrativo requiere aprobación de órganos o autoridades distint
 
 #### CAPITULO III · De la Extinción del Acto Administrativo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 9º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2004*
 
 El Acto administrativo de carácter individual se extingue de pleno derecho, por cualquiera de las siguientes causas:
 
@@ -157,21 +157,21 @@ IX.- Por nulidad, declarada en la sentencia de un procedimiento judicial.
 
 Las disposiciones de este título son aplicables a los actos a través de los cuales se desenvuelve la función administrativa estatal y municipal, cuando dichos actos produzcan efectos en la esfera jurídica de los particulares.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 La actuación administrativa en el procedimiento se desarrollará con arreglo a los principios de economía, audiencia, celeridad, eficiencia, legalidad, publicidad y buena fe. El procedimiento se tramitará preferentemente a través de medios electrónicos, como se establece en el siguiente artículo.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 El procedimiento administrativo podrá iniciarse de oficio o a petición de la parte interesada; ésta última podrá optar porque el procedimiento se tramite a través de medios electrónicos.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2004*
 
 Las administraciones Públicas Estatal y Municipales, no podrán exigir más formalidades que las expresamente previstas en la ley.
 
@@ -181,9 +181,9 @@ El promovente deberá adjuntar a su escrito los documentos que acrediten su pers
 
 El promovente que hubiere optado porque el procedimiento se tramite a través de medios electrónicos, deberá señalarlo así en su escrito inicial, señalando igualmente su correo electrónico, en el que se le harán las notificaciones que sean necesarias en el procedimiento.
 
-*REFORMADO, P.O. 26 DE MARZO DE 2018*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 26 DE MARZO DE 2018*
 
 Salvo que las leyes específicas establezcan un plazo menor, no podrá exceder de tres meses el tiempo para que la autoridad administrativa resuelva lo que corresponda, transcurrido el cual sin que se notifique la resolución, a menos que la ley que rija la materia establezca lo contrario, el interesado podrá considerar que la autoridad resolvió negativamente e interponer los medios de defensa en cualquier tiempo posterior a dicho plazo, mientras no se dicte la resolución, o bien esperar a que ésta se dicte.
 
@@ -193,9 +193,9 @@ Se consideran medidas de seguridad las disposiciones que dicte la autoridad comp
 
 ##### SECCION II · De las Autoridades
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2009*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2009*
 
 Para efectos de esta ley deberá entenderse por autoridad administrativa toda dependencia o entidad de las Administraciones Públicas Centralizadas y Descentralizadas del Estado, de sus Municipios y otras personas, que estén facultados por los ordenamientos jurídicos para dictar, ordenar o ejecutar un acto administrativo; así como los funcionarios y servidores públicos de dichas administraciones, mediante los cuales se realicen los referidos actos administrativos.
 
@@ -253,23 +253,23 @@ Cuando en una solicitud, escrito o comunicación fungieren varios interesados, l
 
 ##### SECCION IV · Del Acceso a la Documentación e Información
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 Las partes en un procedimiento administrativo tendrán derecho de conocer en cualquier momento, el estado de su tramitación, recabando la oportuna información en las oficinas correspondientes, salvo cuando contengan información sobre la defensa y seguridad nacional, sean relativos a materias protegidas por el secreto comercial o industrial, y en los que el interesado no sea titular o causahabiente.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 Las partes podrán, previo el pago de los derechos correspondientes, solicitar les sea expedida a su costa, copia certificada de los documentos contenidos en el expediente administrativo en el que se actúa, salvo en los casos a que se refiere el artículo anterior. Las copias de referencia se podrán expedir en forma electrónica que ostente la firma y el sello electrónico de la Autoridad Administrativa.
 
 ##### SECCION V · De los Requisitos de las Promociones
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 Las promociones deberán hacerse por escrito autógrafamente firmado o por medio de comunicación electrónica con firma electrónica; en ambos casos deberán expresar:
 
@@ -291,17 +291,17 @@ h) La huella digital cuando el interesado no sepa o no pueda firmar;
 
 i) En su caso la firma electrónica certificada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 Cuando el escrito inicial no contenga los requisitos o no se acompañe de los documentos previstos en el Artículo anterior, la autoridad competente prevendrá por una sola vez al interesado o, en su caso, al representante legal, para que dentro del término de cinco días hábiles siguientes a la notificación de dicha prevención subsane la falta. En el supuesto de que en el término señalado no se subsane la irregularidad, la autoridad competente resolverá que se tiene por no presentada dicha solicitud.
 
 Contra el desechamiento o la negativa de dar trámite a las solicitudes o promociones, procederá el recurso de revisión.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
 
 En las promociones, actuaciones y resoluciones del procedimiento administrativo podrán utilizarse formas impresas o precodificadas autorizadas previamente y publicadas en los términos de esta ley; las cuales serán proporcionadas gratuitamente por las dependencias y entidades de la Administración Pública del Estado y de sus Municipios.
 
@@ -331,9 +331,9 @@ El servidor público que se encuentre en alguna de las circunstancias señaladas
 
 Cuando hubiere otro servidor público con competencia, el superior jerárquico turnará el asunto a éste, en su defecto, dispondrá que el servidor público que se hubiere excusado resuelva, bajo la supervisión de su superior jerárquico.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
 
 El superior jerárquico cuando tenga conocimiento de que alguno de sus subalternos se encuentra en alguna de las causales de impedimento a que se refiere el Artículo 26 de la presente ley, ordenará que se inhiba de todo conocimiento.
 
@@ -371,9 +371,9 @@ Tampoco se contarán en dichos plazos, los días en que tengan vacaciones genera
 
 No son vacaciones generales las que se otorguen en forma escalonada.
 
-*ADICIONADO, P.O. 26 DE MARZO DE 2018*
-
 ###### ARTICULO 32 A.
+
+*ADICIONADO, P.O. 26 DE MARZO DE 2018*
 
 La autoridad podrá, de oficio o a petición de parte interesada, habilitar días inhábiles, cuando así lo requiera el asunto.
 
@@ -437,9 +437,9 @@ Las notificaciones por edictos se realizarán haciendo publicaciones que contend
 
 En lo que se refiere a las notificaciones mediante correo electrónico, se practicarán observando los requisitos que establece la Ley Sobre el Uso de Medios Electrónicos para el Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 26 DE MARZO DE 2018*
-
 ###### ARTICULO 39 A.
+
+*ADICIONADO, P.O. 26 DE MARZO DE 2018*
 
 Las notificaciones por estrados se harán fijando durante cinco días el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación o publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezcan las autoridades fiscales; dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado o publicado según corresponda; la autoridad dejará constancia de ello en el expediente respectivo.
 
@@ -467,9 +467,9 @@ Toda notificación deberá efectuarse en el plazo máximo de 10 días, a partir 
 
 ##### SECCION I · De la Iniciación
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2004*
 
 Los escritos dirigidos a las Administraciones Públicas Estatal y Municipal, deberán presentarse directamente en sus oficinas autorizadas para tales efectos siempre que se trate del escrito inicial de cualquier procedimiento o instancia; las demás promociones podrán presentarse a través de las oficinas de correos, telégrafo, mensajería, telefax o cualquier medio de comunicación electrónica.
 
@@ -511,9 +511,9 @@ La Autoridad administrativa podrá usar la tramitación a través de medios elec
 
 Las cuestiones incidentales que se susciten durante el procedimiento no suspenderán la tramitación del mismo, incluyendo la recusación, en la inteligencia que de existir un procedimiento incidental de recusación, éste deberá resolverse antes de dictarse resolución definitiva o en la misma resolución.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2004*
 
 Los incidentes se tramitarán por escrito dentro de los cinco días siguientes a la notificación del acto que lo motive, expresando lo que a su derecho del promovente conviniere, anexando las pruebas que estime pertinentes y fijando los puntos sobre los que éstas versen. Una vez desahogadas las pruebas que hayan sido ofrecidas, el órgano administrativo resolverá el incidente planteado dentro del término de 10 días.
 
@@ -557,9 +557,9 @@ A quien se le solicite un informe u opinión, deberá emitirlo dentro del plazo 
 
 Si transcurrido el plazo a que se refiere el párrafo anterior, no se emite el informe y opinión solicitado, se entenderá que no existe objeción a las pretensiones del interesado.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 55.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2004*
 
 Antes de dictar resolución se pondrán las actuaciones a disposición de los interesados, por un plazo de cinco días hábiles, para que en su caso, formulen alegatos, los que serán tomados en cuenta por el órgano competente al dictar resolución.
 
@@ -605,9 +605,9 @@ Cuando se trate de procedimientos iniciados de oficio, se entenderán caducados 
 
 Las autoridades administrativas, para comprobar el cumplimiento de las disposiciones legales y reglamentarias, podrán llevar a cabo visitas de verificación, mismas que podrán ser ordinarias y extraordinarias, las primeras, se efectuarán en días y horas hábiles, y las segundas en cualquier tiempo, siempre que se notifique al particular la habilitación de días y horas inhábiles.
 
-*REFORMADO, P.O. 26 DE MARZO DE 2018*
-
 ###### ARTICULO 61.
+
+*REFORMADO, P.O. 26 DE MARZO DE 2018*
 
 Los verificadores, para practicar visitas, deberán estar provistos de orden escrita con firma autógrafa expedida por la autoridad competente, en la que deberá precisarse el lugar o zona que ha de verificarse, el objeto de la visita, el alcance que deba tener y estar debidamente fundada y motivada.
 
@@ -757,9 +757,9 @@ El plazo para interponer el recurso de revisión será de 15 días contados a pa
 
 ##### SECCION II · Tramitación del Recurso
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2013*
 
 El escrito de interposición del recurso de revisión o el mensaje de datos electrónico que lo contenga deberá presentarse o remitirse ante la autoridad que emitió el acto impugnado, debiendo expresar:
 
@@ -815,9 +815,9 @@ La autoridad deberá acordar, en su caso, la suspensión o la denegación de la 
 
 ##### SECCION III · De la Resolución del Recurso
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2004*
-
 ###### ARTICULO 87.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2004*
 
 El superior jerárquico de la autoridad que emitió el acto o resolución impugnada será el encargado de resolver el recurso, podrá:
 

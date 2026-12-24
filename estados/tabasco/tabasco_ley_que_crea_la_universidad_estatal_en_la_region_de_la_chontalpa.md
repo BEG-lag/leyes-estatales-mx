@@ -271,15 +271,15 @@ XII. Designar en los términos del reglamento respectivo, al personal Académico
 
 XIII. Las demás que le confiera la Junta Directiva y las disposiciones legales aplicables.
 
-*REFORMADO P.O. 27 DE OCTUBRE DE 1999*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 27 DE OCTUBRE DE 1999*
 
 Los Directores de División serán nombrados por la Junta Directiva a propuesta del Rector
 
-*REFORMADO P.O. 27 DE OCTUBRE DE 1999*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 27 DE OCTUBRE DE 1999*
 
 Para ser Director de División se requiere:
 
@@ -385,9 +385,9 @@ Las relaciones laborales entre “La Universidad” y su personal Académico, T�
 
 Los servidores públicos de base y de confianza de “La Universidad” gozarán de la seguridad social que otorga la Ley del Instituto de Seguridad Social del Estado de Tabasco, “ISSET”, quedando incorporados a dicho régimen.
 
-*REFORMADO P.O. 27 DE OCTUBRE DE 1999*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. 27 DE OCTUBRE DE 1999*
 
 Son considerados como personal de confianza: el Rector, los Secretarios, el Abogado General, los Directores de División, Subdirectores, Secretarios de Area y Jefes de Departamento; así como el personal de apoyo y de administración que defina el Rector.
 

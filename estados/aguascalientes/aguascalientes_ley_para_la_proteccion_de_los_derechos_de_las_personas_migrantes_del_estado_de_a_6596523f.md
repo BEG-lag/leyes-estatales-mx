@@ -89,9 +89,9 @@ XII. Secretaría: Secretaría de (sic) General de Gobierno.
 
 La aplicación de la presente Ley corresponde al Ejecutivo del Estado, por conducto del Instituto Aguascalentense de las Personas Migrantes y a los Ayuntamientos por medio del ente encargado para ello o las oficinas de enlace establecidas en los diferentes municipios del Estado, en el ámbito de sus respectivas competencias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
 
 Son sujetos de esta Ley, las personas migrantes, y tendrán las siguientes obligaciones y derechos por parte del Estado, mismos que se mencionan de manera enunciativa, más no limitativa y los cuales son los siguientes:
 
@@ -233,9 +233,9 @@ El Estado de Aguascalientes reconocerá, promoverá y garantizará a las persona
 
 Todas las personas migrantes, así como sus familias tienen el mismo derecho a recibir y ser beneficiarías de las acciones, apoyos, protección y programas gubernamentales a que se refiere esta ley, por lo que queda prohibida toda práctica discriminatoria en el otorgamiento y prestación de bienes y servicios derivados de las políticas, programas y acciones de atención a migrantes y sus familias.
 
-*REFORMADO, P.O. 5 DE MAYO DE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 5 DE MAYO DE 2025*
 
 Las personas migrantes podrán acceder a los servicios educativos, tendrán derecho a recibir cualquier tipo de atención médica, independientemente de su situación migratoria y conforme a las disposiciones legales y reglamentarias aplicables.
 
@@ -247,9 +247,9 @@ El Registro Civil del Estado de Aguascalientes no podrá negar a las personas mi
 
 Las personas, independientemente de su situación migratoria, tendrán derecho a la procuración e impartición de justicia, respetando en todo momento el derecho al debido proceso, así como a presentar quejas en materia de derechos humanos, de conformidad con las disposiciones contenidas en la Constitución Política de los Estados Unidos Mexicanos, los tratados y convenios internacionales en los que el Estado Mexicano sea parte, la Constitución Política del Estado de Aguascalientes y demás leyes aplicables.
 
-*REFORMADO, P.O. 5 DE MAYO DE 2025*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 5 DE MAYO DE 2025*
 
 En los procedimientos aplicables a niñas, niños y adolescentes migrantes, el Sistema Estatal para el Desarrollo Integral de la Familia en coordinación con el Sistema Nacional DIF, deberán brindar la protección que prevé la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Aguascalientes y demás disposiciones aplicables, a fin de que, bajo el principio de interés superior de la niñez, garanticen la pronta adopción de medidas y su mayor protección de los derechos de las Niñas, Niños y Adolescentes migrantes.
 
@@ -293,9 +293,9 @@ XVII. Los demás que establezcan esta Ley, la Ley de Migración y otros ordenami
 
 A toda persona migrante le serán respetados sus derechos humanos, sin distinción de sexo, edad, idioma, origen étnico, raza, color, credo religioso, preferencia sexual, ideología política, posición social o económica, o cualquier otra condición que atente contra la dignidad humana y tenga por objeto menoscabar o anular los derechos y libertades de las personas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
 
 Las personas migrantes y sus familias tendrán las siguientes obligaciones, las cuales son enunciativas mas no limitativas, siendo las siguientes:
 

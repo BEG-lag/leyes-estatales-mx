@@ -57,15 +57,15 @@ VIII. Garantizar la transparencia en el uso de recursos públicos destinados al 
 
 IX. Promover la denuncia ciudadana en materia de bienestar y desarrollo social.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 La aplicación de la presente Ley corresponde al Gobierno del Estado de Tlaxcala, a través de la Secretaría de Bienestar y a los municipios, en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Queda prohibida cualquier práctica discriminatoria en la prestación de los bienes y servicios contenidos en los programas para el bienestar y desarrollo social.
 
@@ -139,13 +139,13 @@ Los cuales deberán ser ejecutados con recursos propios, así como con las parti
 
 XVIII. Vulnerabilidad: Incapacidad de resistencia cuando se presenta un fenómeno amenazante, condición de debilidad ante las circunstancias del entorno y en el caso de los problemas sociales se expresa mediante la carencia en el acceso a los bienes, servicios o derechos fundamentales e indispensables para lograr un desarrollo y bienestar mínimos aceptables.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 #### CAPÍTULO II · DE LOS PRINCIPIOS DE BIENESTAR Y DESARROLLO SOCIAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 ###### ARTÍCULO 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
 
 La Política de Bienestar y Desarrollo Social del Estado de Tlaxcala se sujetará a los principios siguientes:
 
@@ -181,19 +181,19 @@ IX. Transparencia: La información relativa al bienestar y desarrollo social es 
 
 X. Perspectiva de género: Una visión científica, analítica y política sobre las mujeres y los hombres que se propone eliminar las causas de la opresión de género, como la desigualdad, la injusticia y la jerarquización de las personas basada en el género; que se plantea la equidad de género en el diseño y ejecución de las políticas públicas de bienestar y desarrollo social.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 ### TÍTULO SEGUNDO · DE LOS DERECHOS Y LAS OBLIGACIONES DE LOS SUJETOS DEL BIENESTAR Y DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 ###### ARTÍCULO 6.
 
-Son derechos para el bienestar y desarrollo social la educación de calidad; la alimentación nutritiva y suficiente; la protección de la salud; un medio ambiente sano; el acceso, disposición y saneamiento del agua; vivienda digna y decorosa; acceso a la cultura; trabajo digno; seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos y la particular del Estado.
-
 *REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
+Son derechos para el bienestar y desarrollo social la educación de calidad; la alimentación nutritiva y suficiente; la protección de la salud; un medio ambiente sano; el acceso, disposición y saneamiento del agua; vivienda digna y decorosa; acceso a la cultura; trabajo digno; seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos y la particular del Estado.
+
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Toda persona tiene derecho a participar y a beneficiarse de los programas de bienestar y desarrollo social, de acuerdo con los principios rectores de la Política de Bienestar y Desarrollo Social del Estado de Tlaxcala y en los términos que establezca la normatividad aplicable.
 
@@ -201,9 +201,9 @@ Toda persona tiene derecho a participar y a beneficiarse de los programas de bie
 
 Toda persona o grupo social en situación de vulnerabilidad habitante del Estado de Tlaxcala tiene derecho a recibir acciones y apoyos tendientes a disminuir su desventaja.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
 
 Los beneficiarios de los programas de bienestar y desarrollo social tienen los siguientes derechos y obligaciones:
 
@@ -229,21 +229,21 @@ VIII. Proporcionar la información socioeconómica que les sea requerida por las
 
 IX. Cumplir la normatividad de los programas de bienestar y desarrollo social.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 ### TÍTULO TERCERO · DE LA POLÍTICA DE BIENESTAR Y DESARROLLO SOCIAL DEL ESTADO DE TLAXCALA
+
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 #### CAPÍTULO I · OBJETIVOS
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 En la planeación estatal de bienestar y desarrollo social se deberá incorporar la Política de Bienestar y Desarrollo Social del Estado de Tlaxcala de conformidad con esta Ley y las demás disposiciones en la materia.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 La Política de Bienestar y Desarrollo Social del Estado de Tlaxcala, será coordinada por la Secretaría y deberá contemplar prioritariamente:
 
@@ -265,39 +265,39 @@ VIII. Programas y obras de infraestructura para agua potable, drenaje, electrifi
 
 #### CAPÍTULO II · DE LA PROGRAMACIÓN Y GASTO
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 El presupuesto estatal destinado a bienestar y gasto social no podrá ser inferior, en términos reales, al del año fiscal anterior.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 En el Presupuesto de Egresos del Estado, se establecerán las partidas presupuestales específicas para los Programas de Bienestar y Desarrollo Social del Estado y no podrán destinarse a fines distintos.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Los recursos destinados al bienestar y desarrollo social podrán complementarse con recursos provenientes de organismos internacionales y de los sectores público, privado y social.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La persona titular del Poder Ejecutivo deberá publicar en el Periódico Oficial del Gobierno del Estado la distribución de los recursos federales transferidos dentro del término de treinta días a partir de la aprobación del Presupuesto de Egresos del Estado. Dichos recursos podrán ser utilizados para financiar obras, acciones o programas en materia de bienestar y desarrollo social.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 El Gobierno del Estado y los municipios publicarán en el Periódico Oficial del Gobierno del Estado y en los medios oficiales de difusión las reglas de operación los Programas de Bienestar y Desarrollo Social, conforme a lo dispuesto en esta Ley, en un término de sesenta días a partir de la aprobación de sus presupuestos de egresos anuales respectivos.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La publicidad y la información relativa a todos los Programas de Bienestar y Desarrollo Social deberán identificarse con el escudo del Estado de Tlaxcala o del Municipio que corresponda y en los casos de participación conjunta con el de ambos.
 
@@ -305,15 +305,15 @@ La publicidad y la información relativa a todos los Programas de Bienestar y De
 
 El Gobierno del Estado publicará en el Periódico Oficial del Gobierno del Estado los convenios de coordinación con las autoridades federales y municipales.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 Con el propósito de asegurar la equidad y eficacia de los Programas de Bienestar y Desarrollo Social, la Secretaría integrarán un Padrón Único de Beneficiarios.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 Toda publicidad e información relativa a los Programas de Bienestar y Desarrollo Social deberá identificarse con la siguiente leyenda: “Este programa es público, ajeno a cualquier partido político. Queda prohibido su uso para fines distintos a los establecidos en el Programa.
 
@@ -321,9 +321,9 @@ Los términos y plazos fijados se sujetarán a lo dispuesto por la legislación 
 
 El uso indebido de los recursos de este programa será denunciado y sancionado por la autoridad correspondiente, de conformidad con la Ley General de Responsabilidades Administrativas y el Código Penal para el Estado de Tlaxcala.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 Las dependencias y entidades del Gobierno del Estado implementarán campañas de difusión de los programas y beneficios de los Programas de Bienestar y Desarrollo Social ejecutados con recursos estatales. Para ello, podrán coordinarse con la Coordinación de Comunicación del Gobierno del Estado.
 
@@ -333,33 +333,33 @@ Las dependencias y entidades estatales y municipales deberán realizar actividad
 
 #### CAPÍTULO III · DE LAS ZONAS DE ATENCIÓN PRIORITARIA
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Se consideran zonas de atención prioritaria las áreas o regiones, sean de carácter predominantemente rural o urbano, cuya población registra índices de pobreza y marginación indicativos de la existencia de marcadas insuficiencias y rezagos en el ejercicio de los derechos para el bienestar y desarrollo social establecidos en esta Ley.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 Las zonas de atención prioritaria serán integradas y propuestas anualmente por la Secretaría de Bienestar Federal, tomando en consideración los criterios de resultados que para tal efecto defina el CONEVAL.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 La persona titular del Poder Ejecutivo y los Municipios podrán convenir acciones y destinar recursos para la ejecución de programas especiales en las zonas de atención prioritaria.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 En caso de emergencia, la persona titular del Poder Ejecutivo podrá emitir programas y políticas de acción inmediata, con el objeto de dar atención urgente a las catástrofes, desastres naturales u otra circunstancia grave por la que atraviesa la población de un sector social, región o municipio del Estado.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 ### TÍTULO CUARTO · DEL SISTEMA PARA EL BIENESTAR Y DESARROLLO SOCIAL DEL ESTADO DE TLAXCALA
+
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 #### CAPÍTULO I · DEL OBJETO
 
@@ -403,9 +403,9 @@ IV. Las demás dependencias y organismos estatales vinculados al bienestar y des
 
 #### CAPÍTULO II · DE LA SECRETARÍA DE BIENESTAR DEL ESTADO DE TLAXCALA
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 La Secretaría coordinará el Sistema Estatal con la concurrencia de las dependencias y entidades estatales relacionadas en la materia, y contará con las siguientes atribuciones:
 
@@ -515,17 +515,17 @@ IX. Informar a la sociedad respecto a las acciones entorno al bienestar y desarr
 
 X. Las demás que le señala la Ley, su Reglamento y demás disposiciones aplicables.
 
-*REFORMADA, SU DENOMINACIÓN, P.O. 13 DE FEBRERO DE 2023*
-
 #### CAPÍTULO III · DEL COMITÉ CONSULTIVO DE
+
+*REFORMADA, SU DENOMINACIÓN, P.O. 13 DE FEBRERO DE 2023*
 
 BIENESTAR Y
 
 DESARROLLO SOCIAL
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 La Secretaría creará un Comité Consultivo de Bienestar y Desarrollo Social, de participación ciudadana y conformación plural, que tendrá por objeto analizar, evaluar y proponer programas y acciones que contribuyan al cumplimiento del Plan Estatal de Desarrollo.
 
@@ -615,9 +615,9 @@ XIX. Recomendar mecanismos que garanticen la correspondencia entre la política 
 
 XX. Las demás que señale esta Ley y su Reglamento.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 El Comité Consultivo estará integrado por:
 
@@ -637,9 +637,9 @@ VII. Dos representantes de instituciones académicas de educación superior, y
 
 VIII. Dos representantes del sector empresarial.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La designación de las personas integrantes del Comité Consultivo se hará por invitación de la persona titular de la Secretaría, con excepción de las y los miembros del Congreso del Estado. Todas las personas integrantes tendrán carácter honorífico.
 
@@ -651,21 +651,21 @@ El Comité tomará sus decisiones de manera colegiada y sesionará trimestralmen
 
 El Comité Consultivo podrá recibir la colaboración de otras dependencias y entidades de la administración pública estatal, de los Municipios, de organizaciones civiles y de particulares relacionados con el tema.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 #### CAPÍTULO IV · DE LOS PROGRAMAS DE BIENESTAR Y DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La Secretaría coadyuvará en el establecimiento del Plan Estatal de Desarrollo, en específico, en el eje correspondiente al bienestar y desarrollo social, el cual contendrá objetivos, estrategias, acciones, indicadores y metas en la materia y tendrá una vigencia de seis años.
 
 El Plan Estatal de Desarrollo deberá elaborarse dentro de los primeros seis meses del inicio de cada periodo constitucional de Gobierno y publicarse en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 Los Programas de Bienestar y Desarrollo Social deberán contemplar al menos la información siguiente:
 
@@ -693,37 +693,37 @@ VII. Metodología e indicadores para la evaluación de los resultados; y
 
 VIII. Las demás que establezca la Secretaría, esta Ley y sus respectivos Reglamentos.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 Los Planes Municipales de Desarrollo deberán elaborarse, aprobarse y publicarse en un plazo no mayor a cuarenta días naturales posteriores a la publicación del Plan Estatal de Desarrollo, cuando el inicio del periodo constitucional del Ejecutivo Estatal y la instalación de los ayuntamientos, sea concurrente. Los Planes Municipales de Desarrollo deberán elaborarse, aprobarse y publicarse en un plazo no mayor a cuatro meses a partir de la instalación del Ayuntamiento correspondiente, cuando dicha instalación dimane de un proceso electoral intermedio respecto al periodo constitucional del Ejecutivo Estatal.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 #### CAPÍTULO V · DE LOS INSTRUMENTOS DE LA POLÍTICA ESTATAL DE BIENESTAR Y DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 ###### ARTÍCULO 39.
 
-Las dependencias y entidades del Gobierno del Estado, y los Municipios en sus ámbitos de competencia, integrarán padrones de beneficiarios de los programas sociales a su cargo, con base en los Lineamientos para la integración del Padrón Único de Beneficiarios que emita la Secretaría para tal fin.
-
 *REFORMADO, P.O. 13 DE FEBRERO DE 2023*
+
+Las dependencias y entidades del Gobierno del Estado, y los Municipios en sus ámbitos de competencia, integrarán padrones de beneficiarios de los programas sociales a su cargo, con base en los Lineamientos para la integración del Padrón Único de Beneficiarios que emita la Secretaría para tal fin.
 
 ###### ARTÍCULO 40.
 
-La Secretaría coordinará la integración de un Padrón Único de Beneficiarios, y deberá contener, al menos: nombre, edad, sexo, municipio, nombre del programa de que es beneficiario y descripción del apoyo, así como el responsable de integrar el padrón con base en los Lineamientos para la integración del Padrón Único de Beneficiarios que emita la Secretaría para tal fin.
-
 *REFORMADO, P.O. 13 DE FEBRERO DE 2023*
+
+La Secretaría coordinará la integración de un Padrón Único de Beneficiarios, y deberá contener, al menos: nombre, edad, sexo, municipio, nombre del programa de que es beneficiario y descripción del apoyo, así como el responsable de integrar el padrón con base en los Lineamientos para la integración del Padrón Único de Beneficiarios que emita la Secretaría para tal fin.
 
 ###### ARTÍCULO 41.
 
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
+
 La Secretaría dará a conocer y publicará en el Periódico Oficial del Gobierno del Estado a más tardar el treinta de septiembre de cada año, los Lineamientos para la integración del Padrón Único de Beneficiarios y Desarrollo Social y deberá contener, al menos: nombre, edad, edad, sexo, municipio, nombre del programa de que es beneficiario y descripción del apoyo.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Los datos personales de los beneficiarios de los programas de bienestar y desarrollo social y demás información generada de los mismos, se regirá por lo estipulado en la Ley de Acceso a la Información Pública para el Estado de Tlaxcala, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Tlaxcala y demás normatividad en la materia.
 
@@ -731,9 +731,9 @@ Los datos personales de los beneficiarios de los programas de bienestar y desarr
 
 La Secretaría, las dependencias y entidades de la administración pública estatal y municipal ejecutoras de cada programa serán responsables, en el ámbito de su competencia, del resguardo y buen uso de los padrones de beneficiarios o participantes, los cuales en ningún caso podrán emplearse para propósitos de proselitismo político, religioso o comercial, ni para fin distinto al establecido en los lineamientos de operación del programa respectivo.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 Las reglas de operación de los Programas de Bienestar y Desarrollo Social deberán incluir, al menos:
 
@@ -765,9 +765,9 @@ VIII. Mecanismos de evaluación; y
 
 IX. Formas de participación social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 El Catálogo de Programas de Bienestar y Desarrollo Social, es un instrumento de transparencia y difusión de programas o acciones en la materia implementados por alguna dependencia o entidad de la administración pública del Gobierno del Estado, el cual será administrado y actualizado por la Secretaría y contendrá la información siguiente:
 
@@ -805,27 +805,25 @@ No podrá solicitarse ningún otro requisito para acceder a un programa social q
 
 El Catálogo de Programas de Bienestar y Desarrollo Social estará publicado en la página oficial de la Secretaría.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 El Plan de Comunicación considerará, por lo menos, el nombre del programa, la descripción del apoyo, la dependencia o entidad ejecutora, así como el domicilio o cualquier otro dato que facilite la localización de la dependencia o entidad.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 El Catálogo de Programas de Bienestar y Desarrollo Social y el Plan de Comunicación, deberá considerar la traducción en las lenguas originarias de los pueblos indígenas más representativos asentados en el territorio estatal. La implementación de esta traducción estará en función de la disponibilidad presupuestal de la Secretaría.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 Para crear un Programa de Bienestar y Desarrollo Social será necesario aplicar la metodología de marco lógico, la cual estará integrada en el Programa Operativo Anual correspondiente; en la cual se describirán objetivos generales y específicos, población objetivo al que va dirigido metas, actividades y estrategias a realizar para lograr dichas metas, así como indicadores medibles para ser monitoreados y evaluados.
 
 Las entidades y dependencias de la administración pública estatal que lleven a cabo los programas operativos anuales serán las encargadas de realizar la matriz de indicadores para resultados, a través de los procesos, períodos y formatos establecidos por la Coordinación General de Planeación e Inversión.
-
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2023*
 
 #### CAPÍTULO VI · DE LA CONTRALORIA SOCIAL
 
@@ -833,17 +831,19 @@ Las entidades y dependencias de la administración pública estatal que lleven a
 
 ###### ARTÍCULO 48 Bis.
 
-Se reconoce a la Contraloría Social como el mecanismo de las personas beneficiarias, de manera organizada, para verificar el cumplimiento de las metas y la correcta aplicación de los recursos públicos asignados a los Programas de Bienestar y Desarrollo Social.
-
 *ADICIONADO, P.O. 13 DE FEBRERO DE 2023*
+
+Se reconoce a la Contraloría Social como el mecanismo de las personas beneficiarias, de manera organizada, para verificar el cumplimiento de las metas y la correcta aplicación de los recursos públicos asignados a los Programas de Bienestar y Desarrollo Social.
 
 ###### ARTÍCULO 48 Ter.
 
-El Gobierno del Estado impulsará la Contraloría Social y le facilitará el acceso a la información necesaria para el cumplimiento de sus funciones.
-
 *ADICIONADO, P.O. 13 DE FEBRERO DE 2023*
 
+El Gobierno del Estado impulsará la Contraloría Social y le facilitará el acceso a la información necesaria para el cumplimiento de sus funciones.
+
 ###### ARTÍCULO 48 Quáter.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2023*
 
 Son funciones de la Contraloría Social:
 
@@ -857,15 +857,15 @@ IV. Atender e investigar las quejas y denuncias presentadas sobre la aplicación
 
 V. Presentar ante la autoridad competente las quejas y denuncias que puedan dar lugar al fincamiento de responsabilidades administrativas, civiles o penales relacionadas con los programas sociales.
 
-*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
-
 ### TÍTULO QUINTO · DE LA EVALUACIÓN DE LA POLÍTICA ESTATAL DE BIENESTAR Y DESARROLLO SOCIAL
+
+*REFORMADA DENOMINACIÓN, P.O. 08 DE FEBRERO DE 2022*
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2023*
 
 El Comité Consultivo coordinará la evaluación de los Programas de Bienestar y Desarrollo Social, con las dependencia y entidades de la administración pública estatal y los municipios, siendo la base para valorar el cumplimiento de las metas y objetivos planteados.
 
@@ -895,27 +895,27 @@ f) Disminución de los índices de pobreza o marginación, e
 
 g) Opinión de los beneficiados.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La persona titular del Comité Consultivo podrá emitir opiniones a las dependencias y entidades de la administración pública estatal, con base en los resultados de la evaluación para la creación, desaparición o modificación de los Programas de Bienestar y Desarrollo Social.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 La persona titular del Poder Ejecutivo podrá celebrar convenios de colaboración con el CONEVAL, con apoyo técnico del Comité Consultivo como Enlace Estatal, para que éste funja como órgano de consulta y asesoría de las dependencias y entidades de la administración pública estatal, en materia de evaluación de programas sociales y medición de pobreza.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La persona titular del Comité Consultivo podrá celebrar convenios con instituciones de educación superior, de investigación científica u organizaciones no lucrativas, para la gestión, ejecución, seguimiento o evaluación que contribuyan a la mejora continua de los Programas de Bienestar y Desarrollo Social.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 El Comité Consultivo coordinará la evaluación de los programas, obras y acciones en materia de bienestar y desarrollo social anualmente, posterior al cierre del ejercicio presupuestal.
 
@@ -923,15 +923,15 @@ El Comité Consultivo coordinará la evaluación de los programas, obras y accio
 
 En la evaluación se revisarán la eficacia, la eficiencia, la pertinencia, el impacto y la viabilidad de los programas sociales, considerando los indicadores de gestión y los criterios generales del CONEVAL.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 El Comité Consultivo hará una priorización de los Programas de Bienestar y Desarrollo Social a evaluar, considerando el presupuesto que se destina, el impacto, la disponibilidad de información para calcular los indicadores de gestión, así como los recursos financieros y humanos disponibles para realizar la evaluación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
 
 Los programas de bienestar y desarrollo social deberán evaluarse considerando los siguientes rubros:
 
@@ -949,21 +949,21 @@ V. Los demás que se consideren necesarios.
 
 #### CAPÍTULO I · DE LA DENUNCIA POPULAR
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 La Secretaría de la Función Pública es la instancia competente para conocer de las quejas y denuncias ciudadanas en materia de bienestar y desarrollo social, y las resoluciones que emita a favor o en contra se formularán atendiendo a los términos que establezca la normatividad aplicable.
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Cualquier persona u organización podrá denunciar ante la Secretaría de la Función Pública cualquier hecho, acto u omisión que a su juicio implique incumplimiento de las disposiciones que determina esta Ley o contravengan los demás ordenamientos que regulen materias relacionadas con el desarrollo social.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 2023*
 
 La denuncia popular podrá ejercitarse por cualquier persona, bastando que se presente por escrito y contenga:
 
@@ -977,9 +977,9 @@ IV. Las pruebas que en su caso ofrezca la persona denunciante.
 
 La denuncia popular podrá ser anónima, y se sujetará únicamente a lo dispuesto en la legislación aplicable en materia de responsabilidades administrativas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 08 DE FEBRERO DE 2022*
 
 Son atribuciones de la Secretaría de la Función Pública, para efectos de la aplicación de esta Ley, las siguientes:
 
@@ -999,9 +999,9 @@ V. Presentar ante la autoridad competente las quejas y denuncias que puedan dar 
 
 #### CAPÍTULO II · DE LAS RESPONSABILIDADES Y SANCIONES
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 La persona servidora pública estatal o municipal que, valiéndose de su función o del ejercicio de ésta, condicione los apoyos, haga proselitismo a favor de algún partido político, coalición o candidato y, en general, contravenga las disposiciones de esta Ley y su Reglamento, deberá ser sometido al procedimiento y, en su caso, se le impondrán las sanciones que correspondan en términos de la Ley General de Responsabilidades Administrativas y demás ordenamientos aplicables. En el caso de tratarse de persona servidora pública federal, se deberá informar lo conducente al órgano de control interno que corresponda.
 
@@ -1011,9 +1011,9 @@ Las dependencias y entidades de las administraciones públicas estatal y municip
 
 #### CAPÍTULO III · DEL RECURSO DE REVISIÓN
 
-*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. 08 DE FEBRERO DE 2022*
 
 Las personas afectadas por los actos o resoluciones dictadas con motivo de la aplicación de esta Ley y su Reglamento, podrán interponer el recurso de revisión, en los términos de la Ley de Procedimiento Administrativo del Estado de Tlaxcala y sus Municipios.
 

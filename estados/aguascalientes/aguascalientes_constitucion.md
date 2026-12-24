@@ -57,11 +57,11 @@ Toda persona tiene los deberes y las obligaciones correlativas a los derechos qu
 
 Queda prohibida toda discriminación motivada por el origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil, la condición o situación migratoria, los antecedentes penales o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2021*
-
 *NOTA: EL 10 DE OCTUBRE DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 72/2021 Y SU ACUMULADA 74/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 11 DE OCTUBRE DE 2022 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 2o A.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2021*
 
 El Estado de Aguascalientes reconoce y comparte la composición pluricultural, pluriétnica y plurilingüe de la Nación Mexicana. En tal tenor, esta Constitución asume a plenitud todos los derechos, prerrogativas y obligaciones de los pueblos y comunidades indígenas, así como las obligaciones de las instituciones públicas establecidas en la Constitución Federal y Tratados Internaciones (sic) celebrados por el Ejecutivo de la Unión con aprobación del Senado.
 
@@ -341,9 +341,9 @@ La ley que en materia municipal expida el Congreso del Estado determinará los r
 
 #### CAPITULO CUARTO · De los Habitantes del Estado.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
@@ -405,17 +405,17 @@ III.- Si son extranjeros, contribuir para los gastos públicos de la manera que 
 
 #### CAPITULO QUINTO · De la División de los Poderes.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 El Supremo Poder del Estado se divide, para su ejercicio, en Legislativo, Ejecutivo y Judicial. Nunca podrán reunirse dos o más de estos Poderes en un sólo individuo o corporación, ni depositarse el Legislativo en una persona.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 #### CAPITULO SEXTO · Del Poder Legislativo.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 15.
 
@@ -1009,9 +1009,9 @@ VII.- Las demás que le confiere esta Constitución.
 
 #### CAPITULO NOVENO · De la Iniciativa y Formación de las Leyes.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
@@ -1089,9 +1089,9 @@ Para su observancia, las Leyes y Decretos deberán publicarse en el Periódico O
 
 #### CAPITULO DECIMO · Del Poder Ejecutivo.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
@@ -2241,9 +2241,9 @@ IV. Las remuneraciones y sus tabuladores serán públicos, y deberán especifica
 
 V. El Congreso del Estado expedirá las leyes para hacer efectivo el contenido del presente artículo y las disposiciones constitucionales relativas, y para sancionar penal y administrativamente las conductas que impliquen el incumplimiento o la elusión por simulación de lo establecido en este Artículo.
 
-*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOQUINTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
-
 #### CAPITULO DECIMOSEXTO · Del Municipio.
+
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOQUINTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
 
 ###### Artículo 66.
 
@@ -2515,9 +2515,9 @@ Las personas titulares de las presidencias municipales, regidurías y sindicatur
 
 Las personas suplentes podrán ser electas para el período inmediato con el carácter de propietarias, siempre que no hubieren ejercido el cargo; pero las personas propietarias no podrán ser electas para el período inmediato con el carácter de suplentes.
 
-*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOSEXTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
-
 #### CAPITULO DECIMOSEPTIMO · De la Responsabilidad de los Servidores Públicos.
+
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOSEXTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
 
 ###### Artículo 73.
 
@@ -2701,9 +2701,9 @@ La comisión de delitos por parte de cualquier servidor público o particulares 
 
 V.- El Órgano Superior de Fiscalización o los órganos de control interno respectivos, cuando detecten alguna irregularidad provocada por hechos de corrupción de acuerdo a la normatividad, deberá presentar la denuncia correspondiente ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOSEPTIMO-, P.O. 8 DE NOVIEMBRE DE 2016]*
-
 #### CAPITULO DECIMOCTAVO · Prevenciones Generales.
+
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOSEPTIMO-, P.O. 8 DE NOVIEMBRE DE 2016]*
 
 ###### Artículo 83.
 
@@ -2811,9 +2811,9 @@ I.- Iniciada la reforma y aprobada por los votos de las dos terceras partes del 
 
 II.- Si transcurrieren quince días hábiles desde la fecha en que los Ayuntamientos hayan recibido el proyecto de reforma, sin que se hubiere recibido en el Congreso el resultado de la votación, se entenderá que aceptan la reforma o adición.
 
-*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMONONO-, P.O. 8 DE NOVIEMBRE DE 2016]*
-
 #### CAPITULO VIGÉSIMO · De la Inviolabilidad de esta Constitución.
+
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMONONO-, P.O. 8 DE NOVIEMBRE DE 2016]*
 
 ###### Artículo 95.
 

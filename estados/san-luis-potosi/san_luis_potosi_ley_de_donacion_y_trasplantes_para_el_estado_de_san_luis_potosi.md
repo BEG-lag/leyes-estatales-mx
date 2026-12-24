@@ -25,9 +25,9 @@ La presente Ley es de orden público e interés social; tiene por objeto dar cum
 
 Los bienes jurídicos que este Ordenamiento protege son, la vida; la salud; la dignidad humana; la libertad; la gratuidad; la voluntad; la equidad, e igualdad.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 2º.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 Los bienes jurídicos a que alude el artículo anterior, en los procedimientos de donación y trasplantes de órganos, tejidos y células, operarán bajo los principios de:
 
@@ -115,9 +115,9 @@ Toda persona con capacidad de ejercicio, de acuerdo a lo establecido en el Códi
 
 Toda persona con capacidad de ejercicio puede disponer de su cuerpo total o parcialmente, para después de su muerte, con fines terapéuticos, de enseñanza, o investigación.
 
-*REFORMADA SU DENOMINACION P.O. 03 DE OCTUBRE DE 2017*
-
 ### TÍTULO SEGUNDO · DE LAS AUTORIDADES EN MATERIA DE DONACIÓN Y TRASPLANTE DE ÓRGANOS, TEJIDOS Y CELULAS
+
+*REFORMADA SU DENOMINACION P.O. 03 DE OCTUBRE DE 2017*
 
 #### Capítulo I · Competencia de las Autoridades
 
@@ -139,17 +139,17 @@ Corresponde a la Secretaría de Salud, y al Centro Estatal de Trasplantes, emiti
 
 Asimismo, compete a la Secretaría la emisión de los instructivos, circulares y formas que se requieran para la aplicación de la presente Ley.
 
-*REFORMADA P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADA P.O. 03 DE OCTUBRE DE 2017*
 
 El titular del Poder Ejecutivo del Estado concurrirá con las autoridades federales en materia de donación y trasplantes de órganos, tejidos y células, a efecto de coadyuvar con sus objetivos, así como en las acciones y actividades implementadas por éstas.
 
 Asimismo, las autoridades sanitarias estatales procurarán el apoyo y la coordinación con; el Centro Nacional de Trasplantes; el Centro Estatal de Trasplantes; las instituciones de educación superior, a través de sus escuelas y facultades de medicina; los colegios y las academias legalmente reconocidos de medicina, cirugía y ciencias; y las instituciones de salud públicas, sociales y privadas con autorización legal y capacidad técnica para realizar, conforme a los ordenamientos legales y administrativos en vigor, la disposición de órganos con fines terapéuticos, de investigación, y docencia.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 Queda prohibido bajo cualquier circunstancia el comercio de órganos, tejidos y células.
 
@@ -501,9 +501,9 @@ IV. Gozar de buena reputación y no haber sido condenado por delito que amerite 
 
 El CETRA, en coordinación con el Centro Nacional de Trasplantes, operará y mantendrá actualizado el Registro Estatal de Trasplantes.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 El Registro Estatal de Trasplantes tiene por objeto primordial integrar y mantener actualizada la información pormenorizada de los procesos de donación y trasplante en el Estado, así como de las personas que hayan expresado su consentimiento u oposición expresos para la disposición de su cuerpo, total o parcialmente, de acuerdo con lo establecido en la Ley General de Salud y demás disposiciones respectivas. Las funciones del Registro son:
 
@@ -595,9 +595,9 @@ El CETRA, bajo su responsabilidad, garantizará la observancia de este artículo
 
 En los términos de, la Ley General de Salud; y la Ley Estatal de Salud, así como este Ordenamiento, los disponentes pueden ser originarios, y secundarios.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 Bajo ninguna circunstancia podrá participar en el proceso de extracción y trasplante de órganos, tejidos, o células, el médico que haya intervenido en la determinación de la muerte de un donante potencial, o personal del Centro Estatal de Trasplantes.
 
@@ -609,9 +609,9 @@ El donador o disponente originario podrá, en cualquier tiempo, revocar el conse
 
 En caso de que el disponente originario no haya revocado su consentimiento en vida, no tendrá validez la revocación que, en su caso, hagan los disponentes secundarios.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 El disponente originario o secundario, según sea el caso, otorgará el consentimiento para la disposición de cadáveres; así como de órganos, tejidos, y células, a través de escrito otorgado mediante cualquiera de los mecanismos siguientes:
 
@@ -633,9 +633,9 @@ Los notarios públicos ante quienes se haga constar o se ratifique la voluntad d
 
 En los casos de muerte con causa legal, el consentimiento del disponente secundario podrá ser otorgado mediante comparecencia que al efecto se rinda ante el Ministerio Público, en los términos del artículo 60 de la presente Ley.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 El documento en el que el donador o disponente originario exprese su voluntad para la disposición de sus órganos, tejidos y células debe contener:
 
@@ -751,9 +751,9 @@ III. Tener un estado de salud físico y mental capaz de tolerar el trasplante y 
 
 IV. Haber expresado su voluntad por escrito mediante el consentimiento informado específico para donante vivo y receptor de órganos, tejidos y células en los términos del reglamento, una vez enterado y comprendido el objeto de la intervención, sus riesgos y las probabilidades de éxito
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 El escrito donde se exprese el consentimiento informado al que se refiere la fracción IV del artículo anterior, debe contener:
 
@@ -895,23 +895,23 @@ Cuando por virtud de los avances de la ciencia el trasplante sea inútil, la Sec
 
 Los establecimientos a que alude el artículo anterior, que realicen actos de disposición de órganos con fines terapéuticos, rendirán un informe de sus actividades al CETRA, para que por su conducto, se ingrese dicha información al Registro Estatal de Trasplantes. Dicho informe deberá de realizarse en los términos y periodicidad que señale el CETRA.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 La selección del disponente originario y del receptor de órganos, tejidos o células, se hará siempre por prescripción y bajo control médico en los términos que fije el CETRA
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2017*
 
 Para la asignación de órganos, tejidos o células de donador no vivo, se tomará en cuenta la gravedad del receptor, la oportunidad del trasplante, los beneficios esperados, la compatibilidad con el receptor, y los demás criterios médicos aceptados, así como la ubicación hospitalaria e institucional del donador.
 
 Cuando no exista urgencia o razón médica para asignar preferentemente un órgano, tejido o componentes, ésta se sujetará estrictamente a la información que se encuentre ingresada en el Registro Nacional de Trasplantes, y el Registro Estatal de Trasplantes, de conformidad con lo señalado en el artículo 27 de esta Ley.
 
-*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
-
 ###### ARTÍCULO 52 BIS.
+
+*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
 
 En todos los casos en que se identifique a un paciente pediátrico con valoración médica por su médico tratante para la realización de un trasplante de órgano o tejido, la unidad médica que proporcione la atención será responsable de garantizar, con carácter obligatorio, la priorización en su evaluación, tratamiento y seguimiento, en estricto apego a los principios de equidad, necesidad médica y oportunidad terapéutica.
 
@@ -973,9 +973,9 @@ Los establecimientos de salud en los que se realicen los trasplantes a que se re
 
 El trasplante de órgano único no regenerable, esencial para la conservación de la vida, sólo podrá hacerse obteniéndolo de un cadáver.
 
-*REFORMADA SU DENOMINACION P.O. 03 DE OCTUBRE DE 2017*
-
 ### TÍTULO CUARTO · DE LA DISPOSICIÓN DE ÓRGANOS, TEJIDOS Y CELULAS DE CADÁVERES
+
+*REFORMADA SU DENOMINACION P.O. 03 DE OCTUBRE DE 2017*
 
 #### Capítulo I · De la Pérdida de la Vida
 
@@ -1055,9 +1055,9 @@ Realizada la disposición de órganos del donante, deberá remitirse el cadáver
 
 En los casos a que se refiere la fracción II de este artículo, los trámites correspondientes habrán de realizarse en el Estado en el cual haya sucedido el hecho probablemente constitutivo de delito.
 
-*ADICIONADO P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 60 BIS.
+
+*ADICIONADO P.O. 03 DE OCTUBRE DE 2017*
 
 El Ministerio Público podrá autorizar de manera excepcional y por única ocasión el traslado del cadáver con muerte encefálica de un establecimiento médico sin permiso para realizar procedimientos de donación y trasplante, a uno que si los pueda realizar.
 
@@ -1095,9 +1095,9 @@ VIII. El destino y uso específico que habrá de otorgarse a los órganos, tejid
 
 El Ministerio Público recibirá´ la solicitud debidamente requisitada y la integrará a la carpeta de investigación; para que el Ministerio Público esté en condiciones de dar anuencia por escrito, solicitará al médico legista informe si la toma de los órganos o tejidos que se indican en la solicitud, no son necesarios para el debido desarrollo de la autopsia, y si no interfiere la toma de éstos en el resultado de la misma; lo anterior, lo deberá´ informar de inmediato al Fiscal General del Estado, o al funcionario que éste designe, quien una vez analizadas las constancias levantadas para tales efectos, si resulta procedente, emitirá´ su conformidad con la disposición del cadáver.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2021*
 
 Para el caso de que la pérdida de la vida haya sido producto de la comisión de un delito, habrán de desahogarse todas y cada una de las diligencias necesarias para la adecuada integración de la averiguación previa, de conformidad con lo previsto por el Código Penal, y el Código Nacional de Procedimientos Penales.
 
@@ -1121,9 +1121,9 @@ La vigilancia sanitaria se realizará conforme a lo que establece la Ley General
 
 #### Capítulo Único
 
-*REFORMADO P.O. 02 DE MAYO DE 2022*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO P.O. 02 DE MAYO DE 2022*
 
 Las violaciones a las disposiciones contenidas en esta Ley serán sancionadas administrativamente por las autoridades competentes; lo anterior, sin perjuicio de las penas que correspondan cuando sean hechos constitutivos de delitos. Los funcionarios públicos que trasgredan la presente Ley, además de las sanciones antes referidas, serán sancionados en los términos de la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
@@ -1131,21 +1131,21 @@ Las violaciones a las disposiciones contenidas en esta Ley serán sancionadas ad
 
 Los procedimientos para la aplicación de las medidas de seguridad y sanciones se ajustarán a lo establecido en la Ley General de Salud, la Ley Estatal de Salud y demás ordenamientos aplicables.
 
-*REFORMADO P.O. 02 DE MAYO DE 2022*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO P.O. 02 DE MAYO DE 2022*
 
 Contra los actos y resoluciones definitivas emitidas por las autoridades en aplicación de esta Ley, procederán, de manera optativa, el Recurso de Revisión, o el juicio contencioso administrativo en términos de lo dispuesto por el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
-*ADICIONADO CON LOS CAPITULOS QUE LO INTEGRAN EN P.O. DEL 07 DE ENERO 2026*
-
 ### TÍTULO SEXTO · DEL FOMENTO A LA CULTURA DE DONACIÓN, INFORMACIÓN HOSPITALARIA, CAPACITACIÓN Y EVALUACIÓN PERMANENTE
+
+*ADICIONADO CON LOS CAPITULOS QUE LO INTEGRAN EN P.O. DEL 07 DE ENERO 2026*
 
 #### Capítulo I · Objeto del Título
 
-*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
-
 ###### ARTÍCULO 70.
+
+*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
 
 El presente Título tiene por objeto fortalecer el Sistema Estatal de Donación y Trasplantes mediante la educación, sensibilización social, generación de información oportuna, profesionalización del personal involucrado y mecanismos permanentes de evaluación, con el fin de incrementar la disponibilidad de órganos y tejidos y garantizar procesos de procuración y trasplante con criterios de equidad, oportunidad y eficiencia.
 
@@ -1169,9 +1169,9 @@ Para tal efecto, podrán desarrollarse materiales educativos, actividades escola
 
 #### Capitulo III · Campañas permanentes de promoción a la donación
 
-*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
-
 ###### ARTÍCULO 72.
+
+*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
 
 El Centro Estatal de Trasplantes deberá diseñar y ejecutar campañas permanentes de promoción y sensibilización sobre la donación y trasplante de órganos y tejidos, a través de medios digitales, impresos y actividades comunitarias.
 
@@ -1187,9 +1187,9 @@ IV. Incluir estrategias específicas para zonas de alta vulnerabilidad social.
 
 #### Capitulo IV · Reporte mensual de defunciones y potenciales donantes
 
-*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
-
 ###### Artículo 73.
+
+*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
 
 Los hospitales, clínicas y unidades médicas que cuenten con licencia sanitaria vigente para procuración o trasplante de órganos y tejidos, así como aquellas que integren el Sistema Estatal de Salud, deberán remitir al Centro Estatal de Trasplantes, dentro de los primeros cinco días hábiles de cada mes, un informe correspondiente al mes inmediato anterior que contenga, al menos, la siguiente información:
 
@@ -1207,9 +1207,9 @@ El CETRA deberá sistematizar esta información y elaborar reportes trimestrales
 
 #### Capitulo V · Capacitación y certificación del personal hospitalario
 
-*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
-
 ###### ARTÍCULO 74.
+
+*ADICIONADO EN P.O. DEL EDO. 07 DE ENERO DE 2026*
 
 Los Coordinadores Hospitalarios de Donación y Trasplantes deberán acreditar, al menos una vez cada seis meses, un curso de actualización en materia de donación.
 

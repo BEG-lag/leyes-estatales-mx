@@ -99,9 +99,9 @@ V. La protección y conservación de las zonas que sirvan de refugio a la fauna 
 
 La propiedad de los recursos forestales comprendidos dentro del territorio estatal, corresponde a los ejidos, las comunidades, pueblos y comunidades indígenas, personas físicas o morales y Los Municipios que sean propietarios de los terrenos donde aquéllos se ubiquen. Los procedimientos establecidos por esta Ley, no alterarán el régimen de propiedad de dichos terrenos.
 
-(REF. DEC. 304, P.O. 23, SUPL. 1, 10 MAYO 2014)
-
 ###### ARTÍCULO 5.
+
+(REF. DEC. 304, P.O. 23, SUPL. 1, 10 MAYO 2014)
 
 En lo no previsto en esta Ley, se aplicarán en forma supletoria y en lo conducente, las disposiciones de la Ley General de Desarrollo Forestal Sustentable, la Ley General de Equilibrio Ecológico y Protección al Ambiente, y Ley Ambiental para el Desarrollo Sustentable del Estado.
 
@@ -605,21 +605,21 @@ III. Cambios de uso del suelo en terrenos forestales.
 
 La Secretaría previo al otorgamiento de las autorizaciones para el aprovechamiento de los recursos forestales, deberá solicitar la opinión del Consejo, sin que ello implique la interrupción de los plazos señalados en la ley General, para emitir la autorización correspondiente.
 
-*ADICIONADO DECRETO 509, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 41 BIS.
+
+*ADICIONADO DECRETO 509, P.O. 47, 07 JULIO 2018*
 
 El aprovechamiento de recursos y materias primas forestales para uso doméstico, no requeriría autorización alguna, salvo en los casos que se especifiquen en las normas oficiales mexicanas u otras disposiciones legales aplicables, y será responsabilidad del dueño o poseedor del predio.
 
-*ADICIONADO DECRETO 509, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 41 TER.
+
+*ADICIONADO DECRETO 509, P.O. 47, 07 JULIO 2018*
 
 En terrenos comprendidos en zonas declaradas como áreas naturales protegidas, el aprovechamiento de recursos y materias primas forestales para uso doméstico deberá sujetarse a lo establecido en las disposiciones legales aplicables.
 
-*ADICIONADO DECRETO 509, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 41 QUÁTER.
+
+*ADICIONADO DECRETO 509, P.O. 47, 07 JULIO 2018*
 
 La leña para uso doméstico, deberá provenir de desperdicios de corta silvícola, limpia de monte, arbolado muerto, poda de árboles y poda o corta total de especies arbustivas y especies frutícolas. El aprovechamiento de arbustos y poda de árboles para la obtención de leña para uso doméstico y elaboración de carbón, no deberá realizarse en organismos que sirvan como refugio temporal o permanente de fauna silvestre. El reglamento dispondrá de las especificaciones correspondientes para la emisión de las constancias de legal procedencia para el traslado de leña y carbón para uso domestico.
 

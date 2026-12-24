@@ -181,9 +181,9 @@ Las Autoridades Municipales harán saber por escrito a los solicitantes el resul
 
 Las licencias que autoricen la venta y el consumo de bebidas alcohólicas tendrán vigencia anual.
 
-*REFORMADO DECRETO 403, P.O. NÚM. 15, SUPL. 02, 17 FEBRERO 2024*
-
 ###### ARTICULO 14.
+
+*REFORMADO DECRETO 403, P.O. NÚM. 15, SUPL. 02, 17 FEBRERO 2024*
 
 Durante los meses de enero, febrero y marzo de cada año, los titulares de las licencias respectivas deberán solicitar por escrito el refrendo de las mismas.
 
@@ -259,9 +259,9 @@ VII. Realizar barras libres que promuevan el consumo excesivo e indiscriminado d
 
 Para efectos del párrafo anterior, como barra libre debe entenderse a la modalidad comercial a través de la cual los usuarios, por medio de un pago único, tienen el derecho al consumo ilimitado de bebidas alcohólicas.
 
-*REFORMADA DEC. 196, P.O. 36, SUPL. 6, 30 DE ABRIL DE 2005*
-
 ###### Artículo 24.
+
+*REFORMADA DEC. 196, P.O. 36, SUPL. 6, 30 DE ABRIL DE 2005*
 
 Se prohíbe estrictamente la venta y suministro de cualquier clase de bebidas alcohólicas o sustancias que contengan alcohol para fines industriales o medicinales a los menores de 18 años de edad.
 
@@ -359,9 +359,9 @@ V. Vender cualquier clase de bebidas alcohólicas o cualquier sustancia que cont
 
 VI. En general, la violación a cualquiera de las disposiciones contempladas en esta Ley o en los Reglamentos Municipales.
 
-*REFORMADO DECRETO 489, P.O. 40, 02 JUNIO 2018*
-
 ###### Artículo 38.
+
+*REFORMADO DECRETO 489, P.O. 40, 02 JUNIO 2018*
 
 A quienes incurran en alguna de las infracciones que señalan las fracciones l y lll del artículo anterior, se les impondrá una multa cuyo importe no será menor al equivalente de 30 unidades de medida y actualización ni excederá de 200, independientemente del cierre o clausura del establecimiento.
 
@@ -369,9 +369,9 @@ En el caso de infracción a lo dispuesto por la fracción ll, se impondrá una s
 
 A quienes infrinjan a lo dispuesto por las fracciones IV y V del artículo anterior se les impondrá una multa, cuyo importe no será menor al equivalente a 65 ni mayor de 350 unidades de medida y actualización vigentes al momento de cometerse la infracción. En caso de reincidencia se procederá a la clausura definitiva del establecimiento y se le revocará su licencia municipal.
 
-*REFORMADO DECRETO 489, P.O. 40, 02 JUNIO 2018*
-
 ###### Artículo 39.
+
+*REFORMADO DECRETO 489, P.O. 40, 02 JUNIO 2018*
 
 A quien incurra en las hipótesis previstas por la fracción Vl del artículo 37 de esta Ley, se les impondrá una multa cuyo importe no será menor al equivalente de 30 unidades de medida y actualización ni excederá de 70. En caso de reincidencia se procederá de acuerdo con lo dispuesto por la última parte del artículo anterior.
 

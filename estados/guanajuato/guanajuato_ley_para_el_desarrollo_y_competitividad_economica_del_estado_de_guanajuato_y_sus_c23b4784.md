@@ -19,9 +19,9 @@ congress_last_reform: '2026-10-15'
 
 Naturaleza y objeto
 
-*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 La presente Ley es de orden público y de observancia general en el territorio del Estado de Guanajuato. Tiene por objeto establecer las bases para fomentar las actividades económicas, la atracción de inversiones productivas, fortalecer y aumentar el empleo, promover la cultura emprendedora e impulso a personas emprendedoras; así como incorporar la tecnología y la innovación en los procesos productivos para el desarrollo de actividades de mayor valor agregado en el marco de un desarrollo integral armónico, sostenible, sustentable y de equilibrio regional.
 
@@ -215,9 +215,9 @@ VI. Las personas titulares de las dependencias y entidades de la Administración
 
 Facultades de la persona titular del Poder Ejecutivo del Estado
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 Son facultades de la persona Titular del Poder Ejecutivo del Estado, las siguientes:
 
@@ -237,9 +237,9 @@ VI. Las demás que le señalen otras disposiciones jurídicas.
 
 Facultades del Secretario
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 Son facultades de la persona titular de la Secretaría:
 
@@ -327,9 +327,9 @@ Para el cumplimiento de los objetivos de la Ley, la persona titular del Poder Ej
 
 Identificación de zonas y regiones económicas
 
-*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 La persona titular de la Secretaría identificará, en coordinación con las personas titulares de las dependencias y entidades de la Administración Pública Estatal, las zonas y regiones económicas atendiendo a su desarrollo, así como a los criterios de metropolización y conurbación.
 
@@ -627,9 +627,9 @@ X. Fortalezca las cadenas productivas existentes o contribuya a la diversificaci
 
 Promoción del desarrollo sostenible, sustentable, equilibrado e integral
 
-*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 Para fomentar la descentralización y disminuir las desigualdades regionales de crecimiento económico y bienestar social, la persona titular del Poder Ejecutivo del Estado, promoverá el desarrollo sostenible, sustentable, equilibrado e integral con base en el reconocimiento de las limitaciones y potencialidades de los recursos naturales, patrimoniales y humanos, cuya planeación considerará las particularidades de cada zona o región económica, así como su integración a la globalización, mediante las siguientes acciones:
 
@@ -651,9 +651,9 @@ Para tal efecto, se coordinarán acciones entre las instituciones del sector pú
 
 Políticas de desarrollo regional y programas
 
-*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 Las políticas de desarrollo regional deberán orientarse a la búsqueda de esquemas de producción y comercialización rentables y competitivas que permitan a las personas productoras participar con sus ventajas comparativas en los diferentes mercados; y, a la implementación de aquellas, que permitan la permanencia de actividades económicas existentes cuyo impulso no haya sido abordada.
 
@@ -769,9 +769,9 @@ XII. (DEROGADA, P.O. 22 DE JULIO DE 2020)
 
 Recursos presupuestales
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 25 bis.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado deberá asignar recurso presupuestal para desarrollar acciones que fomenten la competitividad y sustentabilidad de los mercados y centrales de abastos en el Estado.
 
@@ -787,9 +787,9 @@ La Secretaría impulsará acciones para acercar productos financieros accesibles
 
 Políticas en materia de capacitación para el trabajo
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2025*
 
 La Secretaría, en el ámbito de su competencia y en coordinación con el Instituto responsable de la innovación en el estado de Guanajuato, el Instituto para el Desarrollo y Atención a las Juventudes del Estado de Guanajuato, la Secretaría de Educación, así como los organismos estatales que otorguen capacitación orientarán las políticas en materia de capacitación para el trabajo que se identifiquen con la problemática y el modelo de desarrollo económico de cada zona y región económica.
 
@@ -815,9 +815,9 @@ La Secretaría fomentará en coordinación con la Secretaría de Educación el u
 
 Capacitación y adiestramiento
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La Secretaría promoverá la capacitación y el adiestramiento de las personas trabajadoras, que les permite elevar su nivel de productividad.
 
@@ -839,9 +839,9 @@ Promoción del reconocimiento de certificaciones de competencia laboral
 
 La Secretaría promoverá el reconocimiento de las certificaciones de competencia laboral en los diferentes sectores, industrias, empresas y las instituciones educativas.
 
-*ADICIONADO, P.O. 14 DE OCTUBRE DE 2025*
-
 ###### Artículo 31 bis.
+
+*ADICIONADO, P.O. 14 DE OCTUBRE DE 2025*
 
 La Secretaría, promoverá la incorporación de estudiantes en proceso de realización del servicio social profesional en los sectores económicos, industrias, empresas e instituciones públicas de conformidad con la legislación de la materia.
 
@@ -849,9 +849,9 @@ La Secretaría, promoverá la incorporación de estudiantes en proceso de realiz
 
 Fomento del empleo
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2025*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2025*
 
 La Secretaría, en coordinación con los sectores social, privado y la comunidad académica, fomentará el empleo de manera permanente, la capacitación, prestación del servicio profesional y los programas de incremento a la productividad, orientándose preferentemente hacia el desarrollo de las vocaciones económicas de los municipios.
 
@@ -955,9 +955,9 @@ III. Inclusión de perspectiva de género en el marco de las acciones de promoci
 
 Fomento a la economía del conocimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
 
 El Instituto responsable de la innovación en el estado de Guanajuato en coordinación con la Secretaría, fomentará la economía del conocimiento buscando una mayor incorporación de la tecnología y la innovación que se traduzca en el desarrollo de actividades de mayor valor agregado y empleos bien remunerados, a efecto de conseguir los siguientes objetivos:
 
@@ -981,9 +981,9 @@ VI. Fomentar en el ámbito empresarial los procesos de investigación y transfer
 
 Impulso de acciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
 
 El Instituto responsable de la innovación en el estado de Guanajuato, y las demás dependencias y entidades de la Administración Pública Estatal en el ámbito de sus competencias, para los efectos del artículo anterior, impulsarán las siguientes acciones:
 
@@ -1003,9 +1003,9 @@ VII. Fomentar esquemas de financiamiento y capitalización de empresas basadas e
 
 Fomento de tecnologías limpias
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La Secretaría, con la colaboración de la Secretaría del Agua y Medio Ambiente, fomentará e incentivará el uso de nuevas tecnologías en materia ecológica, en los diversos sectores y ramas productivas, particularmente los que presentan altos consumos de agua, energía y emisiones contaminantes.
 
@@ -1013,17 +1013,17 @@ La Secretaría, con la colaboración de la Secretaría del Agua y Medio Ambiente
 
 Creación, desarrollo, ampliación y modernización de la infraestructura logística y de conectividad
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado a través de la Secretaría de Obra Pública promoverá la creación, desarrollo, ampliación y modernización de la infraestructura logística y de conectividad que facilite la operación de las empresas residentes en el Estado, agilizando el traslado de personas y mercancías, con el objetivo de incrementar la competitividad de la Entidad favoreciendo con ello el desarrollo de nuevas inversiones y mejorando la distribución y comercialización de los productos terminados.
 
 Acciones para potenciar la infraestructura logística y de conectividad
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La Secretaría de Obra Pública realizará las siguientes acciones:
 
@@ -1061,17 +1061,17 @@ El gobierno del estado se coordinará con el gobierno federal, los ayuntamientos
 
 Acciones para el establecimiento de nuevos desarrollos industriales
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado, por conducto de la Secretaría, promoverá y fomentará el desarrollo industrial, por lo que procurará todas las acciones para facilitar el establecimiento de nuevos desarrollos industriales sustentables e impulsar la modernización de los ya instalados, procurando la descentralización económica y la protección del medio ambiente.
 
 Coordinación en los programas de fomento sectorial y regional
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado, por conducto de la Secretaría, coordinará la elaboración y el seguimiento de los programas de fomento sectorial y regional en la materia, procurando las acciones para su debida ejecución, con base en las políticas marcadas por el Plan Estatal de Desarrollo vigente.
 
@@ -1085,17 +1085,17 @@ La Secretaría promoverá la creación, modernización, consolidación y promoci
 
 Fomento al comercio exterior
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 Corresponde a la persona titular del Poder Ejecutivo del Estado fomentar el comercio exterior de la Entidad para propiciar el incremento de la competitividad de la economía local, que permita contribuir a la comercialización eficiente de productos.
 
 Acciones para el fomento al comercio exterior
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2026*
 
 Corresponde a la persona titular del Poder Ejecutivo del Estado, por conducto de la Secretaría, realizar las siguientes acciones:
 

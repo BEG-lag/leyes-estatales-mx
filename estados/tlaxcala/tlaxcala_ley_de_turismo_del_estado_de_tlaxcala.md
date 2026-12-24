@@ -1189,9 +1189,9 @@ Mejoramiento de infraestructura.
 
 La Secretaría en coordinación con las instancias estatales competentes y en coordinación con los ayuntamientos establecerán acciones tendientes a la construcción y mejoramiento de infraestructura y servicios que incidan en una mejor calidad de atención al turista.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 #### CAPÍTULO XIV · DE LOS SERVICIOS TURÍSTICOS POR MEDIO DE PLATAFORMAS DIGITALES
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 *ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 

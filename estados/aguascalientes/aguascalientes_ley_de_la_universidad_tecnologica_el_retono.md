@@ -103,13 +103,13 @@ IX. Suscribir contratos y convenios con personas físicas o morales y con instit
 
 X. Impartir educación superior tecnológica con una duración no menor de dos años posteriores al bachillerato, conducente a la obtención del título de Técnico Superior Universitario; así como programas de continuidad de estudios para sus egresados y para los de otras instituciones de educación superior que impartan el mismo tipo educativo, que permitan a los estudiantes alcanzar el nivel académico de licenciatura y posgrados, conforme a las disposiciones aplicables, considerando para tal efecto, los planes y programas de estudio, carreras y modalidades educativas que apruebe la SEP, a través de la Dirección General de Universidades Tecnológicas y Politécnicas o de la autoridad competente adscrita a la propia SEP, los cuales deberán garantizar una formación profesional y una cultura científica y tecnológica.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPÍTULO III · Del Patrimonio de la Universidad, la Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### Sección Primera · El Patrimonio de la Universidad
+
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 8.
 
@@ -145,21 +145,21 @@ Los ingresos que obtenga la Universidad por concepto de colegiaturas y cuotas de
 
 El ejercicio de los recursos de la universidad se ajustará siempre a los criterios de racionalidad y disciplina presupuestal y al cumplimiento de las disposiciones legales aplicables en la materia.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### Sección Segunda · La Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 12 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 12 B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 

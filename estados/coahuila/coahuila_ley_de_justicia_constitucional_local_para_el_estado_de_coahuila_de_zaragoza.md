@@ -462,9 +462,9 @@ La sanción penal. Cuando en los términos de este capítulo, el Pleno del Tribu
 
 Si de la consignación hecha por el Tribunal Superior de Justicia del Estado, o durante la secuela del proceso penal, se presume la posible comisión de un delito distinto a aquel que fue materia de la propia consignación, se procederá en los términos dispuestos en la parte final del párrafo segundo del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos y en lo que sobre el particular establezcan las leyes de la materia.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El archivo de procedimientos constitucionales. Los procedimientos constitucionales no pueden archivarse sin que quede enteramente cumplida la sentencia dictada o se hubiere extinguido la materia de la ejecución. El Fiscal General del Estado cuidara del cumplimiento de esta disposición.
 
@@ -658,9 +658,9 @@ La admisión de la demanda. Si el magistrado instructor no encontrare motivo de 
 
 En los procedimientos por acciones en contra de leyes electorales, el plazo para rendir el informe que contengan las razones y fundamentos tendientes a sostener la inconstitucionalidad de la ley impugnada, será de seis días.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La intervención del Fiscal General del Estado. Salvo en los casos en que el Fiscal General del Estado hubiere ejercitado la acción, el magistrado instructor le dará vista con el escrito y con los informes a que se refiere el artículo anterior, a efecto de que hasta antes de la citación para sentencia, formule el pedimento que corresponda.
 

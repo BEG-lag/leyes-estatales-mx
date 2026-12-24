@@ -221,9 +221,9 @@ Son elementos de seguridad privada toda aquella persona que preste servicios de 
 
 Ningún elemento de las fuerzas armadas de la unión o cuerpos de seguridad pública, ya sean de la Federación, Estados o Municipios podrá desempeñarse como elemento de seguridad privada, cuando haya sido removido por alguna irregularidad o ilicitud cometida por éste en dichas Instituciones de seguridad pública.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Previamente a la contratación de los elementos de seguridad privada, los prestadores del servicio deberán presentar por escrito, ante la Secretaría, la relación de aspirantes, conteniendo su nombre completo y Clave Única de Registro Poblacional, para que haga las consultas indispensables ante la Fiscalía General del Estado, a la Fiscalía General de la República, al Sistema Nacional de Información en Seguridad Pública y a la Secretaría de Seguridad Pública Federal, sobre la información de los antecedentes de los aspirantes.
 

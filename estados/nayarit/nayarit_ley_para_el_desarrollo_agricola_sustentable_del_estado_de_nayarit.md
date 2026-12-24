@@ -345,9 +345,9 @@ Se mantendrá actualizada la participación como consejeras o consejeros a las y
 
 Con el objeto de promover y estimular el desarrollo agrícola sustentable en la entidad, así como de atender de manera adecuada los problemas fitosanitarios, se integrará un órgano de consulta, asesoría, opinión, colaboración y participación denominado Consejo Estatal para el Desarrollo Rural Sustentable, como instancia de participación de los productores y demás agentes del sector rural para la definición de prioridades regionales, la planeación y distribución de los recursos que la Federación, las entidades federativas y los municipios destinen al apoyo del proceso productivo y para el desarrollo agrícola sustentable.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 El Consejo Estatal para el Desarrollo Rural Sustentable estará integrado por una Presidenta o Presidente, una Secretaria o Secretario Técnico y Vocales, quienes se designarán de la siguiente forma:
 
@@ -473,9 +473,9 @@ X.- El mecanismo que permita atender las contingencias que se presenten por el a
 
 XI.- Las demás medidas que se consideren necesarias para el cumplimento de los programas del sector agrícola.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 Para la ejecución del Programa Sectorial para el Desarrollo Agrícola Sustentable a que alude el artículo anterior, la Secretaría se apoyará con la SADER, las autoridades municipales y auxiliares, para la aplicación de los programas y apoyos que se definan de manera concurrente o independiente; asimismo promoverá los mecanismos de coordinación para la ejecución de los proyectos territoriales Agrícolas, la integración e impulso de los proyectos de inversión, así como los servicios de apoyo a la producción, transformación, comercialización y asesoría técnica que permitan canalizar productivamente los recursos públicos al sector rural, según sea conveniente y se acuerde con los organismos coadyuvantes de influencia regional.
 
@@ -595,9 +595,9 @@ La Secretaría, las autoridades municipales y quienes participan como auxiliares
 
 Con el propósito de evitar incendios forestales, se evitará el uso del fuego como herramienta de trabajo en las actividades agrícolas, sobre todo en las áreas de cultivo cercanas a la frontera forestal, debiéndose aplicar estrictamente la norma oficial mexicana vigente referida al uso del fuego en prácticas agropecuarias.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría con la participación de los productores, la SEMARNAT y SDS, la Comisión Nacional Forestal y la del Estado de Nayarit, previo estudio y dictaminación del impacto ambiental, promoverán un programa permanente de reforestación para la restauración de las áreas degradadas por la agricultura, la cual será de observancia obligatoria para los posesionarios o usufructuarios de la tierra.
 
@@ -669,29 +669,29 @@ A efecto de especializar los procesos de producción y comercialización, los pr
 
 La Secretaría impulsará la participación de los productores y sus organizaciones en dicho tipo de comercialización, mediante la creación y modernización de los sistemas de acopio, construcción de infraestructura de comunicación, así como mediante el establecimiento de los mercados de origen y de destino, con el fin de integrar el padrón confiable de productores y la canalización adecuada de los apoyos a cada rama productiva ó Sistema-Producto.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con los productores organizados y las y los representantes de los Sistema-Producto, promoverán campañas publicitarias para la promoción de los productos de la entidad en el mercado local, nacional e internacional; asimismo impulsará prioritariamente los productos agrícolas que requieran certificarse con distintivo, grado o marcado de origen.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER y las autoridades municipales, impulsará y fomentará el valor agregado de los productos agrícolas, capitalizando recursos gubernamentales y privados que mitiguen y reduzcan la perecibilidad de los productos, las pérdidas postcosecha y que amplíen la estacionalidad de la oferta agropecuaria.
 
 #### Capítulo III · De la administración de riesgos
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER, el INIFAP, el Consejo y los organismos coadyuvantes, promoverá el cambio tecnológico, así como la reconversión de cultivos a través de las dependencias competentes, procurando proveer los instrumentos y recursos públicos necesarios a objeto de disminuir riesgos y mejorar la producción y productividad agrícola en beneficio de los productores de la entidad.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 El Gobierno Estatal promoverá ante la SADER apoyos directos al productor para el manejo en la administración de riesgos inherentes al cambio tecnológico, que coadyuven a cubrir las primas del servicio de aseguramiento de riesgos del cultivo, la producción, la inversión y el mercado. Los apoyos económicos se entregarán prioritariamente por conducto de las organizaciones o fondos de aseguramiento de los productores.
 
@@ -705,9 +705,9 @@ El servicio de aseguramiento deberá incluir los instrumentos para la cobertura 
 
 La Secretaría con el fin de facilitar el acceso de los productores al servicio de aseguramiento y ampliar su cobertura institucional, así como su involucramiento en fondos de financiamiento, inversión y la administración de otros riesgos, fomentará la utilización de coberturas de precios, incluyendo los tipos de cambio en los mercados de futuros.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 El Gobierno Estatal con la participación de la SADER, podrá contratar a través de empresas aseguradoras privadas y fondos de aseguramiento, un seguro de índole catastrófico para atender a la población rural en caso de que resulte afectada por contingencias climatológicas, con la finalidad de que los productores sean reincorporados a la actividad productiva de acuerdo con los programas de atención a desastres naturales.
 
@@ -841,9 +841,9 @@ El diseño de instrumentos económicos deberá contemplar prioritariamente los a
 
 #### Capítulo I · Desarrollo agrícola especializado y sustentable
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER, fomentará una agricultura sustentable en áreas con potencial productivo tanto en la modalidad de riego como de temporal, considerando la implementación de nuevas tecnologías que permitan incrementar la producción y productividad, considerando además los sistemas de producción en agricultura controlada, orgánica y labranza de conservación, entre otros.
 
@@ -869,9 +869,9 @@ La Secretaría considerará productos orgánicos, solo aquéllos que hayan obten
 
 La Secretaría integrará el padrón de productores dedicados a la agricultura orgánica a nivel estatal, lo que deberá incluirse en el Sistema Estatal de Información en términos del Reglamento.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría se coordinará con la SADER y el INIFAP a efecto de:
 
@@ -883,9 +883,9 @@ III.- Fomentar la introducción de variedades mejoradas y certificadas altamente
 
 IV.- Promover la cultura de aseguramiento agrícola a nivel de predio, de acuerdo a las condiciones agroclimáticas de las diferentes regiones del Estado, a fin de proteger las inversiones de los productores ante contingencias climatológicas, independientemente de los seguros catastróficos que se contraten por el gobierno estatal.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 Corresponde a la Secretaría la operación de los diferentes programas de fomento agrícola que se establezcan en la entidad, quien se constituirá en ejecutor de los diversos esquemas de apoyo que se contemplen en los programas en concurrencia con la SADER, de acuerdo a las diferentes regiones productoras de la entidad.
 
@@ -937,9 +937,9 @@ Los apoyos a que se refiere el presente capítulo se otorgarán siempre que se c
 
 #### Capítulo III · De la capacitación y asistencia técnica
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 En materia agrícola solo podrán impartir la capacitación y asistencia técnica, las instituciones de investigación, de educación superior y media superior de cobertura local y nacional, instituciones del sector especializadas en investigación y capacitación agrícola, así como profesionistas en agronomía capacitados y debidamente acreditados por entidades certificadoras a nivel nacional, cuyo desempeño será evaluado por el Centro Estatal de Capacitación y Seguimiento de la Calidad de los Servicios Profesionales o su similar, que podrá fortalecerse con técnicos especializados de las diferentes instituciones del ramo en los programas establecidos en concurrencia con la SADER.
 
@@ -1057,9 +1057,9 @@ Las actividades se orientarán a evitar la entrada de plagas y enfermedades a la
 
 Las acciones y programas que en este rubro lleven a cabo las autoridades estatales competentes, se ajustarán a lo que dispone la Ley Federal de Sanidad Vegetal.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER, el CESAVENAY y los organismos coadyuvantes, analizarán los criterios, especificaciones y procedimientos para la retención, disposición o destrucción de vegetales, productos o subproductos de viveros, siembras, cosechas de plantaciones, empaques, semillas y demás material vegetativo cuando sean portadores o que puedan diseminar plagas o enfermedades que los afecten, o cuando hayan sido tratados con productos químicos que no estén aprobados o registrados y rebasen los límites máximos de residuos previo a la cosecha y puedan causar daño a la salud humana o animal.
 
@@ -1071,9 +1071,9 @@ Para tales efectos, la Secretaría en coordinación con la SADER y el CESAVENAY,
 
 Mediante los puntos de verificación fitosanitarios, la Secretaría garantizará que se cumplan las normas aplicables a los productos vegetales, embalajes y bienes vegetales, que representen riesgos biológicos o de salud pública y de riesgo cuarentenario.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con el CESAVENAY, realizará campañas fitosanitarias y apoyarán la operación de los puntos de verificación interna interestatales conforme a los lineamientos y normas oficiales expedidas por la SADER, según los convenios y acuerdos de participación celebrados con ésta.
 
@@ -1081,17 +1081,17 @@ La Secretaría en coordinación con el CESAVENAY, realizará campañas fitosanit
 
 Con el objeto de promover el buen uso y manejo fitosanitario de los insumos agrícolas, la Secretaría en coordinación con la SADER y el CESAVENAY, desarrollará y ejecutará en forma permanente, programas de promoción, capacitación técnica y acreditación en materia de sanidad vegetal, según lo determine el Reglamento de esta Ley.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría, en coordinación con la SADER, el CESAVENAY y los organismos coadyuvantes relacionados en materia de sanidad vegetal, establecerán un Sistema Estatal de Información Fitosanitaria.
 
 En el Sistema Estatal de Información Fitosanitaria, se integrarán datos estatales, municipales y de distrito relativos a diagnosticar, prevenir y controlar la diseminación e introducción de plagas en los vegetales, sus productos o subproductos que representen un riesgo sanitario, así como a verificar la efectividad de los insumos y los métodos de control fitosanitarios establecidos en la entidad.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 Será responsabilidad de la Secretaría coordinar los esfuerzos estadísticos y de control, así como acopiar y sistematizar la información proporcionada por la SADER, el CESAVENAY, las demás autoridades competentes en la materia y los organismos coadyuvantes, sobre la sanidad vegetal en la entidad, en términos de lo que señale el Reglamento.
 
@@ -1111,9 +1111,9 @@ Con el propósito de evitar impactos adversos a la salud humana y al medio ambie
 
 Para tal efecto, la Secretaría establecerá lineamientos a los productores y expendedores para la eliminación adecuada de los envases usados de agroquímicos, fertilizantes y plásticos en general, con el fin de propiciar la preservación del medio ambiente y la protección de la salud humana, de acuerdo a lo que determine el Reglamento de esta Ley.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría fomentará el control biológico para el combate de plagas y enfermedades de los cultivos agrícolas o en su caso un control integrado de conformidad con la normatividad vigente, siempre bajo estricta vigilancia técnica y conforme a las normas oficiales emitidas por la SADER en la materia.
 
@@ -1127,9 +1127,9 @@ La Secretaría vigilará aleatoriamente el cumplimiento de las restricciones o p
 
 #### Capítulo III · Regulación y certificación de semillas y material vegetativo para plantaciones
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 Sobre la investigación, desarrollo, producción y comercialización de semillas y plantas, la Secretaría, en coordinación con la SADER, el SNICS y el INIFAP, además de la participación de productores a través del Consejo, se enfocará:
 
@@ -1159,15 +1159,15 @@ XI.- Apoyar a las organizaciones de productores en la producción y multiplicaci
 
 XII.- Solicitar la intervención del SNICS para que evalúe las semillas, cuando exista duda fundada sobre la veracidad de la información comercial con la cual sean ofrecidas o distribuidas.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER, establecerá medidas de vigilancia tendientes a evitar la comercialización de semillas cuando no se apeguen a lo dispuesto en la Ley Federal de Producción, Certificación y Comercio de Semillas.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER, vigilará y exigirá que los expendedores de semillas para siembra cumplan con las normas de calidad que garantice la germinación, vigor y características vegetativas de la variedad de semilla, señalando o acompañando esta información en las etiquetas adheridas al envase del producto.
 
@@ -1175,9 +1175,9 @@ Asimismo, promoverá la producción de semilla certificada a nivel oficial y par
 
 #### Capítulo IV · De la movilización de productos agrícolas
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría en coordinación con la SADER, el CESAVENAY y las Juntas Locales de Sanidad Vegetal, regulará y vigilará la movilización de productos y subproductos de origen agrícola a fin de que estos cumplan con los requisitos establecidos por esta ley y la Ley Federal de Sanidad Vegetal.
 
@@ -1195,9 +1195,9 @@ Para el caso de productos no cuarentenados, deberán presentar el certificado de
 
 #### Capítulo I · De la inspección y vigilancia
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La inspección y vigilancia que corresponda a la Secretaría en coordinación con la SADER y demás autoridades competentes, tendrán por objeto:
 
@@ -1213,9 +1213,9 @@ V.- Evitar el manejo y comercialización de agroquímicos prohibidos o restringi
 
 Se fomentará entre los productores frutícolas que la cosecha o el corte de su fruta se realice cuando ésta haya logrado su madurez fisiológica y obtenido las especificaciones de calidad exigidas por el mercado, a fin de evitar problemas en su comercialización y la posible desacreditación de la entidad como productora de frutas.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La Secretaría supervisará en coordinación con la SADER, cuando sea el caso, sobre las actividades agrícolas en las que se otorguen apoyos a productores, para verificar que dichos apoyos correspondan a los programados y aprobados por la propia dependencia.
 

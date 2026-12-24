@@ -443,9 +443,9 @@ XXIII.- Mantener informada a la población y a la Comisión Estatal acerca de lo
 
 XXIV.- Las demás que le confieran esta Ley, otras leyes y demás ordenamientos aplicables en la materia.
 
-(MODIFICADO DECRETO NO. 643, 23 SEPTIEMBRE 2009)
-
 ### TÍTULO CUARTO · DE LA POLÍTICA ESTATAL DE DESARROLLO SOCIAL Y HUMANO.
+
+(MODIFICADO DECRETO NO. 643, 23 SEPTIEMBRE 2009)
 
 #### CAPÍTULO I · DE LA POLÍTICA ESTATAL Y MUNICIPAL DE DESARROLLO SOCIAL.
 
@@ -489,9 +489,9 @@ IX.- Propiciar la participación de los migrantes colimenses, canalizando sus re
 
 X.- Promover y garantizar formas propias de organización y participación de la sociedad en la formulación, instrumentación, control, seguimiento, evaluación y actualización de los programas y las políticas de desarrollo social.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 27.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 La política de desarrollo social debe incluir, cuando menos, las siguientes vertientes:
 
@@ -507,15 +507,15 @@ V. Promoción y fomento de la participación ciudadana en el desarrollo social; 
 
 VI. Fomento del sector social de la economía.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 28.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 El Ejecutivo del Estado y los Ayuntamientos de los Municipios harán del conocimiento público, cada año, sus programas operativos de desarrollo social, a través de los medios más accesibles a la población, en un plazo máximo de 90 días a partir de la aprobación de sus presupuestos de egresos anuales respectivos.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 29.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 Son prioritarios y de interés público los programas sociales:
 
@@ -557,15 +557,15 @@ XVIII. Los programas dirigidos a migrantes; y
 
 XIX. Los programas para la protección del ambiente y preservación de los recursos naturales.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 30.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 Los programas sociales que se establezcan no deberán contar con los mismos objetivos y preferentemente tendrán una población objetivo distinto.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 31.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 Los programas de desarrollo social se definen como:
 
@@ -579,9 +579,9 @@ IV. Regionales: Los formulados para resolver problemas de inequidad en el desarr
 
 V. Comunitarios: Los formulados con el objeto de incorporar al desarrollo a comunidades en situaciones de desigualdad.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 32.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 Los programas de desarrollo social contendrán, al menos, los siguientes elementos:
 
@@ -595,31 +595,31 @@ IV. Bases de participación social organizada; y
 
 V. Mecanismos de evaluación y control.
 
-*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 33.
+
+*REFORMADO DECRETO 643, 26 SEPTIEMBRE 2009*
 
 Las dependencias y entidades que ejecuten programas sociales deberán incorporar al Padrón la información de aquellas personas y sus familias que se vean beneficiadas con los mismos, su situación socioeconómica y en general, toda la que se requiera dentro de sus reglas de operación.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 #### CAPÍTULO I Bis · DE LA POLÍTICA ESTATAL Y MUNICIPAL DE DESARROLLO HUMANO.
 
-*REFORMADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 ###### Artículo 34.
 
-Para efectos de esta Ley, por desarrollo humano se entiende como el proceso mediante el cual se amplían las oportunidades de los individuos a efecto de fortalecer y promover el desarrollo personal.
+*REFORMADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
+Para efectos de esta Ley, por desarrollo humano se entiende como el proceso mediante el cual se amplían las oportunidades de los individuos a efecto de fortalecer y promover el desarrollo personal.
 
 ###### Artículo 34 Bis.
 
-Corresponde al Estado en coordinación con los sectores académico, social, privado y de la sociedad en su conjunto, el fortalecimiento de las capacidades humanas, materiales y organizativas de los individuos, en particular, aquellos en desventaja, a fin de que puedan valerse por sí mismos, elevar la calidad de vida de sus familias y participar de manera corresponsable en la solución de sus propios problemas.
-
 *ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
+Corresponde al Estado en coordinación con los sectores académico, social, privado y de la sociedad en su conjunto, el fortalecimiento de las capacidades humanas, materiales y organizativas de los individuos, en particular, aquellos en desventaja, a fin de que puedan valerse por sí mismos, elevar la calidad de vida de sus familias y participar de manera corresponsable en la solución de sus propios problemas.
+
 ###### Artículo 34 Bis 1.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 Para los efectos de esta ley, el desarrollo humano implica:
 
@@ -631,9 +631,9 @@ c).- Procurar de manera productiva, equitativa, participativa y sostenible, las 
 
 d).- La libertad de que gozan los individuos para estar en aptitud de elegir entre distintas opciones y formas de vida, teniendo como factores fundamentales que permiten a las personas ser libres en ese sentido, la posibilidad de alcanzar una vida larga y saludable, poder adquirir conocimientos individual y socialmente valiosos y tener la capacidad de tener los recursos necesarios para disfrutar un nivel de vida decoroso.
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 2.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La política de desarrollo humano tendrá los siguientes objetivos:
 
@@ -651,9 +651,9 @@ VI.- Fortalecer la integralidad de las familias colimenses y de las que habitan 
 
 VII.- Instrumentar programas y acciones de desarrollo familiar y humano.
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 3.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 Corresponde al titular del Poder Ejecutivo del Estado en el ámbito de su competencia:
 
@@ -663,9 +663,9 @@ II.- Convenir programas, acciones y recursos con el Ejecutivo Federal y los Ayun
 
 III.- Incluir anualmente en el proyecto de Presupuesto de Egresos del Estado del ejercicio fiscal que corresponda, los recursos para la ejecución y cumplimiento de las metas y objetivos de los programas de desarrollo humano, así como la previsión de los apoyos a los municipios para el cumplimiento de sus programas en la materia.
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 4.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La Secretaría tendrá las siguientes atribuciones:
 
@@ -687,9 +687,9 @@ VIII.- Implementar los mecanismos de coordinación para ejercer los fondos y rec
 
 IX. Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 5.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La Secretaría de Salud tendrá las siguientes atribuciones:
 
@@ -705,9 +705,9 @@ V.- Llevar a cabo los Programas de Desarrollo Humano que implemente el Gobierno 
 
 VI.- Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 6.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La Secretaría de Educación tendrá las siguientes atribuciones:
 
@@ -725,9 +725,9 @@ VI.- Dar cumplimiento a los programas y acciones de desarrollo humano que se imp
 
 VII.- Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 7.
+
+*ADICIONADO DEC. 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La Secretaría de Fomento Económico tendrá las siguientes atribuciones:
 
@@ -749,9 +749,9 @@ VIII.- Promover en coordinación con la Secretaría y los Ayuntamientos las acti
 
 IX.- Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 8.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 El DIF, tendrá las siguientes atribuciones:
 
@@ -765,9 +765,9 @@ IV.- Dar cumplimiento a los programas de desarrollo humano que se implementen en
 
 V.- Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 9.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 Los Ayuntamientos tendrán las siguientes atribuciones:
 
@@ -791,27 +791,27 @@ IX. Promover la organización y la participación de la sociedad, en la elaborac
 
 X. Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 10.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 El Ejecutivo del Estado será la autoridad rectora en la planeación, ejecución y evaluación de las políticas y programas de desarrollo humano en la Entidad, y por su parte, los Ayuntamientos en sus respectivos ámbitos de competencia.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 11.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 Los programas en esta materia, serán formulados y ejecutados por las dependencias estatales de acuerdo con su competencia u objeto, en coordinación con la Secretaría, y en su caso, con la concurrencia de los Ayuntamientos y la participación de los sectores social y privado, en el marco del Sistema.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 12.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 El proceso de planeación del desarrollo humano en el ámbito estatal y municipal, deberá ser acorde con los principios, objetivos e instrumentos que establece esta Ley, ajustándose a lo dispuesto en la Ley de Planeación para el Desarrollo del Estado.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 13.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La planeación, programación y ejecución se llevará a cabo a través de:
 
@@ -823,15 +823,15 @@ III. El Plan Municipal de Desarrollo; y
 
 IV. El Programa Municipal de Desarrollo Humano.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 14.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La elaboración y actualización del diagnóstico y evaluación de la problemática relativa al desarrollo humano, corresponde a la Secretaría, quien la llevará a cabo en forma anual.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 15.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 Para los efectos del artículo anterior se deberá utilizar la información estadística e indicadora que genere el Sistema de Información Integral de Desarrollo Social en el Estado y los datos otorgados por los Ayuntamientos, para lo que deberá considerar cuando menos los siguientes indicadores:
 
@@ -865,15 +865,15 @@ X. Condición de desamparo por discapacidad; y
 
 XI. Grado de accesibilidad a carretera pavimentada.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 16.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 Se implementarán campañas de difusión para que la población en general tenga conocimientos del contenido, reglas de operación y beneficios de los programas de desarrollo humano que se apliquen en la Entidad, la que se dará a conocer a través de los medios de comunicación más accesibles.
 
-*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 34 Bis 17.
+
+*ADICIONADO DECRETO 643, P.O. 45, SUP.17, 26 SEPTIEMBRE 2009*
 
 La publicidad e información relacionada a los programas de desarrollo humano estatal y municipal deberán identificarse con el escudo estatal o toponímico municipal en los términos que señala la ley en la materia y deberán incluir las siguientes leyendas: “Este programa utiliza recursos públicos y es ajeno a cualquier partido e interés político.” “Queda prohibido el uso para fines distinto al desarrollo humano.” “Quien haga uso indebido de este programa deberá ser denunciado y sancionado conforme a lo que dispone la ley de la materia.”
 

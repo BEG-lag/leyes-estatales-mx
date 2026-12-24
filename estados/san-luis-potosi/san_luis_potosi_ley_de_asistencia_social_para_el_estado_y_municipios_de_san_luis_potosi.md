@@ -401,15 +401,15 @@ El DIF Estatal operará los establecimientos públicos de asistencia social en l
 
 Asimismo, supervisará las actividades y los servicios de asistencia social que prestan las instituciones de asistencia social pública y privada, conforme lo establece la Ley General de Salud, el presente Ordenamiento y las demás disposiciones señaladas en el párrafo que antecede.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2022*
 
 Con el objeto de procurar y proteger el interés superior de niñas, niños y adolescentes sujetos a adopción, que se encuentren albergados en centros de asistencia social públicos y privados autorizados, el DIF Estatal, constituirá e integrará el Comité Técnico de Adopción en términos de la normatividad vigente en la materia.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2022*
 
 El Comité Técnico de Adopción es el órgano colegiado de la Procuraduría de Protección de Niñas, Niños y Adolescentes, integrado por
 
@@ -441,9 +441,9 @@ IX. Sexta Consejería: Dirección de Integración Social de Personas con Discapa
 
 Quienes lo integren contarán con voz y voto y, en caso de empate, la Presidencia Honoraria tendrá voto de calidad. Para el mejor desempeño de sus funciones, la persona que presida el Comité Técnico de Adopciones, por conducto de la persona Titular de la Secretaria Técnica, podrá invitar a las sesiones a personas o instituciones que, en razón de su labor o profesión, posean conocimientos en la materia, quienes serán considerados como invitados especiales y participarán en las sesiones del Comité, con voz, pero sin voto.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2022*
 
 Las atribuciones del Comité Técnico de Adopción son las siguientes:
 

@@ -184,15 +184,15 @@ VIII. Mantener actualizado el padrón de productores de maíz criollo, y
 
 IX. Las demás atribuciones que le confiere la Ley Orgánica de la Administración Pública del Estado de San Luis Potosí.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026*
 
 Corresponde a la Secretaría de Salud, además de las atribuciones que le confiere la Ley de Salud para el Estado de San Luis Potosí, la coordinación con la SEDARH y SENASICA, para la implementación de campañas para el uso y aplicación de insumos químicos que afecten la salud humana.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026*
 
 Corresponde a la Secretaría de Ecología y Gestión Ambiental, además de las atribuciones que le confiere la Ley Ambiental del Estado de San Luis Potosí, coordinarse con la Secretaría de Salud, la SEDARH, y SENASICA para el uso y aplicación de insumos químicos que afecten la salud humana, el equilibrio ecológico y el medio ambiente.
 

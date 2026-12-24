@@ -578,9 +578,9 @@ III. Por la inspección ocular al predio se cobrará 3 UMA.
 
 Los actos que serán objeto de trámite administrativo a través de aviso notarial, entre otros, serán los siguientes: segregación o lotificación de predios, erección de casa, rectificación de medidas, rectificación de vientos, régimen de propiedad en condominio, disolución de copropiedad y renuncia de usufructo. Lo anterior es aplicable aun presentando un aviso
 
-*notarial en el que se contemplen dos o más actos. Por cada acto de los enunciados anteriormente, se cobrarán 3 UMA.*
-
 #### CAPÍTULO III · SERVICIOS PRESTADOS POR LA
+
+*notarial en el que se contemplen dos o más actos. Por cada acto de los enunciados anteriormente, se cobrarán 3 UMA.*
 
 PRESIDENCIA MUNICIPAL EN MATERIA DE DESARROLLO URBANO Y OBRAS PÚBLICAS Y ECOLOGÍA
 

@@ -112,9 +112,9 @@ Se entenderá que las acciones u omisiones se basan en elementos de género, cua
 
 Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 3 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Se consideran como conductas constitutivas de violencia política por razones de género, las siguientes:
 
@@ -138,9 +138,9 @@ IX. Dañar en cualquier forma el desarrollo de la campaña electoral en la que p
 
 #### CAPÍTULO SEGUNDO · DERECHOS Y OBLIGACIONES DE LOS CIUDADANOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Votar en las elecciones constituye un derecho y una obligación que se ejerce para integrar órganos del Estado de elección popular. También es derecho de los Ciudadanos y obligación para los partidos políticos la igualdad de oportunidades y la paridad entre hombres y mujeres para tener acceso a cargos de elección popular; así como brindar a las mujeres y grupos vulnerables las condiciones propicias para ejercer libremente sus derechos político-electorales; además de prevenir, atender, sancionar y en su caso erradicar la violencia política por razones de género.
 
@@ -152,9 +152,9 @@ Es derecho de los ciudadanos ser votado para todos los puestos de elección popu
 
 Aquellas personas que vivan con una discapacidad que las imposibilite para emitir su derecho al voto, podrán ser asistidas por una persona de su confianza, siempre y cuando no sea representante de casilla.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 Es derecho y obligación de los ciudadanos, votar en las consultas populares sobre temas de trascendencia, en los términos que determine la ley de la materia y en los demás procesos de participación ciudadana que estén previstos en la legislación correspondiente, conforme a los requisitos y procedimientos que se establecen en la Ley local respectiva y el Reglamento de la materia.
 
@@ -178,9 +178,9 @@ VI. Por condena en sentencia judicial que así lo disponga que haya causado ejec
 
 Para ser electo se requiere no estar en ninguno de los supuestos anteriores.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 Es derecho exclusivo de los ciudadanos participar como observadores electorales de los actos de preparación y desarrollo del proceso electoral, de todos los actos de la jornada electoral, que se realicen de conformidad con la legislación correspondiente, en la forma, términos y bases que determine la Ley General y demás normatividad aplicable.
 
@@ -254,9 +254,9 @@ A ninguna persona podrá registrársele como candidato a distintos cargos de ele
 
 Tampoco podrá ser candidato para un cargo estatal o municipal de elección popular y simultáneamente para un cargo de elección federal. En este supuesto, si el registro para el cargo de la elección estatal o municipal ya estuviere hecho, se procederá a la cancelación automática del registro respectivo.
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 13 BIS.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2022*
 
 No podrán ser postulados como aspirantes a cargos de elección popular quienes hayan sido condenados o sancionados mediante resolución o sentencia firme en los siguientes supuestos:
 
@@ -318,9 +318,9 @@ La convocatoria expedida para la celebración de elecciones extraordinarias, no 
 
 Los ciudadanos que resulten electos entrarán a ejercer su cargo a más tardar cuarenta y cinco días después de la elección.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
-
 #### CAPÍTULO SEGUNDO · DE LA ELECCIÓN DEL PODER LEGISLATIVO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
 ###### ARTÍCULO 19.
 
@@ -348,9 +348,9 @@ Por cada Diputado propietario se elegirá un suplente.
 
 Para efectos de la elección consecutiva a los suplentes se les contabilizará el periodo en caso de entrar en funciones.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
-
 #### CAPÍTULO TERCERO · DE LA ELECCIÓN DEL PODER EJECUTIVO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
 ###### ARTÍCULO 20.
 
@@ -394,9 +394,9 @@ Las personas físicas y morales que con motivo de sus actividades, cuenten con i
 
 Las resoluciones de los órganos electorales del Instituto se tomarán por mayoría de votos, salvo las excepciones señaladas en este Código. En caso de empate se someterá a nueva votación, de persistir, el presidente tendrá voto de calidad.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Los servidores públicos de los órganos electorales desempeñarán su función con autonomía y probidad, no podrán utilizar la información reservada o confidencial de que dispongan en razón de su cargo, salvo para el estricto ejercicio de sus funciones, ni divulgarla por cualquier medio, apegándose a lo establecido en la legislación que regule la transparencia, acceso a la información pública y protección de datos personales atinente.
 
@@ -416,15 +416,15 @@ Los secretarios podrán, dar fe de actos y hechos que les consten de manera dire
 
 #### CAPÍTULO SEGUNDO · DE LA ACREDITACIÓN DE LOS REPRESENTANTES
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 En el Consejo General y los consejos electorales de comité distrital o municipal, los partidos políticos y candidatos independientes ejercerán los derechos que este Código les otorga, por conducto de sus representantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 Los representantes de los partidos políticos se acreditarán con el nombramiento que les expida su partido, a través del órgano que autoricen sus estatutos; de la misma manera los candidatos independientes lo harán mediante el formato que al efecto les proporcione el Consejo General. Los representantes ante el Consejo General se podrán acreditar en cualquier momento; los representantes ante los consejos electorales distrital o municipal se acreditarán desde cinco días antes de que se instale el órgano respectivo y hasta diez días después de dicha instalación; los representantes generales y los representantes ante las mesas directivas de casillas lo harán en los términos de lo dispuesto en la Ley General.
 
@@ -494,9 +494,9 @@ De no reunirse, se citará a sesión dentro de las veinticuatro horas siguientes
 
 El Presidente será suplido en sus ausencias momentáneas por el Consejero que él mismo designe, y en el supuesto de que el Consejero Presidente no asista o se ausente en forma definitiva de la sesión, el Consejo designará a uno de los consejeros electorales presentes para que presida la sesión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Consejo General del Instituto tiene las siguientes atribuciones:
 
@@ -656,9 +656,9 @@ El Consejo General, de acuerdo con la disponibilidad presupuestal del Instituto,
 
 ##### SECCIÓN SEGUNDA · DEL PRESIDENTE Y DEL SECRETARIO EJECUTIVO
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
 
 Son atribuciones del Presidente del Consejo General las siguientes:
 
@@ -732,9 +732,9 @@ XXIV. Rendir un informe anual ante el Consejo General de las actividades que se 
 
 XXV. Las demás que le confiera la normativa aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Secretario Ejecutivo del Instituto tiene las siguientes atribuciones:
 
@@ -824,9 +824,9 @@ XXI. Conocer y resolver lo conducente respecto de las vistas que el Instituto Mi
 
 XXII. Las demás que le encomiende el Consejo General y la normativa aplicable.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 37 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En el ejercicio de la función de oficialía electoral, el Secretario Ejecutivo y durante los procesos electorales, los secretarios de los Órganos Desconcentrados, así como los demás funcionarios en quien se delegue esta función tendrán las siguientes atribuciones, las que deberán realizar de manera oportuna:
 
@@ -840,9 +840,9 @@ d) Las demás que establezca el Código y demás disposiciones aplicables.
 
 ##### SECCIÓN TERCERA · DE LA JUNTA ESTATAL EJECUTIVA
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 La Junta Estatal Ejecutiva será integrada por el Presidente del Consejo General, quien la presidirá, por el Secretario Ejecutivo, que será a la vez Secretario de la misma, por el Director Ejecutivo de Organización Electoral, por el Director Ejecutivo de Administración, Prerrogativas y Partidos Políticos, por el Director Ejecutivo de Educación Cívica y Participación Ciudadana, y por el Director Ejecutivo de Vinculación y Servicio Profesional Electoral.
 
@@ -898,15 +898,15 @@ XIII. Las demás que le encomiende el Consejo General y la normativa aplicable.
 
 Durante el tiempo que transcurra entre dos procesos la Junta Estatal Ejecutiva solamente realizará las actividades sustantivas que el presupuesto les permita.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Para ser Director Ejecutivo, deberá reunir los requisitos que para los consejeros electorales locales señala la Ley General, salvo la edad que no debe ser menor de veinticinco años, y deberá acreditarse experiencia en materia electoral, de cuando menos tres años.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Director Ejecutivo de Organización Electoral tiene las siguientes atribuciones:
 
@@ -968,9 +968,9 @@ XIV. Coadyuvar con la instancia competente del Instituto Nacional en la elaborac
 
 XV. Las demás que le encomiende el Consejo General y la normativa aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Director Ejecutivo de Administración, Prerrogativas y Partidos Políticos tiene las siguientes atribuciones:
 
@@ -1038,9 +1038,9 @@ XVIII. Hacer efectivas las multas derivadas de los procedimientos de responsabil
 
 XIX. Las demás que le encomiende el Consejo General y la normativa aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Director Ejecutivo de Educación Cívica y Participación Ciudadana tiene las siguientes atribuciones:
 
@@ -1112,9 +1112,9 @@ XVI. Rendir los informes que le sean solicitados por el Consejo General, los Con
 
 XVII. Las demás que le encomiende el Consejo General y la normativa aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Director Ejecutivo de Vinculación y Servicio Profesional Electoral tendrá las siguientes atribuciones:
 
@@ -1170,13 +1170,13 @@ XIII. Operar las actividades de capacitación que fortalezcan las competencias d
 
 XIV. Las demás que le encomiende el Consejo General y la normativa aplicable.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
-
 ##### SECCIÓN CUARTA · DE LA COORDINACIÓN DE FISCALIZACIÓN
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 La Coordinación de Fiscalización es el órgano técnico del Consejo General del Instituto que tendrá a su cargo, en su caso, la recepción y revisión integral de los informes que presenten los sujetos obligados respecto del origen y monto de los recursos que reciban por cualquier modalidad de financiamiento, así como sobre su destino y aplicación. Tendrá autonomía técnica y de gestión.
 
@@ -1246,9 +1246,9 @@ Los sujetos obligados a los que se refiere este artículo, serán determinados p
 
 Solamente en caso de que el Instituto Nacional delegue sus atribuciones en materia de fiscalización al Instituto, se justificará que entre en funciones la Coordinación de Fiscalización, como órgano técnico en la materia, la que podrá desempeñar sus funciones relativas, en los términos que establezca el acuerdo respectivo, debiendo sujetarse a lo previsto por la normativa aplicable.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
-
 ##### SECCIÓN QUINTA · DEL ÓRGANO INTERNO DE CONTROL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
@@ -1256,9 +1256,9 @@ APARTADO PRIMERO
 
 DE LA NATURALEZA DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 La Contraloría es el Órgano de Control Interno del Instituto que tendrá a su cargo la fiscalización de los ingresos y egresos, asi como de conocer de las responsabilidades de los servidores públicos del Instituto; en el ejercicio de sus atribuciones estará dotada de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones.
 
@@ -1282,9 +1282,9 @@ APARTADO SEGUNDO
 
 DEL TITULAR DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 Para ser Contralor deben reunirse los siguientes requisitos:
 
@@ -1302,9 +1302,9 @@ VI. No haber desempeñado cargo alguno de elección popular en los últimos cuat
 
 VII. No desempeñar ni haber desempeñado cargo de dirección nacional o estatal en algún partido político en los últimos cuatro años anteriores a la designación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 Son causas de responsabilidad del titular del Órgano Interno de Control, además de las que señala este Código para los servidores públicos del Instituto, las siguientes:
 
@@ -1318,9 +1318,9 @@ d) Conducirse con parcialidad en el desempeño de sus funciones; y,
 
 e) Incurrir en alguna de las causas mencionadas en la legislación de Responsabilidades de los Servidores Públicos.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 El titular del Órgano Interno de Control del Instituto deberá presentar al Consejo General, para su aprobación, un Programa Anual de Trabajo, que incluya lo relativo a la revisión y fiscalización, en el mes de enero de cada año, los resultados que se tengan de la aplicación de éste, deberán integrarse al informe anual de resultados de su gestión para entregarse al Consejo General, dentro de los tres meses siguientes a su conclusión.
 
@@ -1332,9 +1332,9 @@ APARTADO TERCERO
 
 DEL FUNCIONAMIENTO DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El titular del Órgano Interno de Control tendrá las siguientes facultades:
 
@@ -1496,9 +1496,9 @@ XVIII. Las demás que le confiera este Código, el Consejo General y otras dispo
 
 (DEROGADO, P.O. 1 DE JUNIO DE 2017)
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 54 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Instituto, cuando corresponda, para apoyarse en la organización de las elecciones, contratará mediante convocatoria pública, a través de los consejos electorales a los capacitadores asistentes electorales locales que sean necesarios para el desarrollo de su función, de acuerdo con los criterios que apruebe el Consejo General.
 
@@ -1532,9 +1532,9 @@ IV. Un representante por partido político y candidato independiente, en su caso
 
 El Presidente y Secretario del Consejo Electoral, lo será también del Comité que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 El Presidente, el Secretario y los vocales de los comités tendrán en el ámbito de su competencia y en lo conducente, las mismas atribuciones que señala este Código a los órganos ejecutivos del Instituto, así como las que específicamente señala el Reglamento Interior del Instituto Electoral de Michoacán. Por cada consejero electoral se designará un suplente.
 
@@ -1566,9 +1566,9 @@ VII. Gozar de buena reputación; y,
 
 VIII. No haber sido condenado por delito doloso que merezca pena corporal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 A más tardar ciento setenta días antes de la jornada electoral, los consejos electorales deberán ser instalados e iniciar sus sesiones y actividades. El Consejo General podrá, por causa plenamente justificada, modificar el plazo de instalación, debiendo fijarlo en el respectivo calendario electoral. A partir de su instalación y hasta el término del proceso, sesionarán por lo menos una vez al mes.
 
@@ -1588,9 +1588,9 @@ Los consejos electorales determinarán el horario de labores de sus comités, te
 
 El Tribunal Electoral del Estado de Michoacán es el órgano permanente, con autonomía técnica y de gestión e independencia en sus decisiones, máxima autoridad jurisdiccional en materia electoral; el cual es competente para conocer y resolver Recursos de Apelación, Juicios de Inconformidad, Juicios para la Protección de los Derechos Político-Electorales y Procedimientos Especiales Sancionadores.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 El Tribunal se regirá por los principios de certeza, legalidad, independencia, imparcialidad, objetividad, probidad y máxima publicidad.
 
@@ -2268,9 +2268,9 @@ c) Ser miembro en servicio activo de cualquier fuerza armada o policiaca, y,
 
 d) Ser agente del Ministerio Público federal o local.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
 
 Son obligaciones de los partidos políticos:
 
@@ -2350,9 +2350,9 @@ d) Usar las franquicias postales y telegráficas que sean necesarias para el cum
 
 #### CAPÍTULO CUARTO · DE LAS OBLIGACIONES DE LOS PARTIDOS POLÍTICOS EN MATERIA DE TRANSPARENCIA
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Los partidos políticos y candidatos independientes en los procesos electorales, se regirán en materia de acceso a la transparencia y protección de datos personales de conformidad a la Ley General y Estatal en materia de Transparencia.
 
@@ -2808,9 +2808,9 @@ DE 2017)
 
 (DEROGADO, P.O. 1 DE JUNIO DE 2017)
 
-*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE JUNIO DE 2017*
-
 #### CAPÍTULO SEGUNDO · DE LOS FRENTES
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE JUNIO DE 2017*
 
 ###### ARTÍCULO 144.
 
@@ -2880,9 +2880,9 @@ Los partidos políticos nacionales y locales de nuevo registro no podrán postul
 
 ### TÍTULO NOVENO · DE LA PÉRDIDA DEL REGISTRO DE LOS PARTIDOS POLÍTICOS
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE JUNIO DE 2017*
-
 #### CAPÍTULO PRIMERO · DE LA PÉRDIDA DEL REGISTRO
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE JUNIO DE 2017*
 
 ###### ARTÍCULO 153.
 
@@ -3082,9 +3082,9 @@ Sólo los partidos políticos y candidatos independientes podrán contratar espa
 
 El Consejo General, de manera fundada y motivada, determinará solicitar al órgano competente del Instituto Nacional la intervención legal correspondiente para la suspensión de cualquier propaganda política o electoral en radio o televisión que resulte violatoria de este Código; lo anterior sin perjuicio de las sanciones aplicables a los infractores, de acuerdo con lo establecido en este Código.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
-
 #### CAPÍTULO TERCERO · PROPAGANDA ELECTORAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
 ###### ARTÍCULO 169.
 
@@ -3132,9 +3132,9 @@ Los servidores públicos no deberán vincular su cargo, imagen, nombre, voz o cu
 
 En los casos de infracción a lo dispuesto en este artículo, será competente en todo momento el Instituto, quien conocerá y sancionará de manera pronta y expedita, sin menoscabo de las responsabilidades a que pueda ser acreedor.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 169 BIS.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2023*
 
 Los partidos políticos, aspirantes, precandidatos, candidatos incluidos los independientes, las organizaciones y agrupaciones de esta índole que publiquen propaganda política o electoral por cualquier medio y aparezcan niñas, niños y adolescentes, deberán cumplir con los lineamientos para la protección de los derechos de niñas, niños y adolescentes en materia político-electoral y demás normativa aplicable.
 
@@ -3142,17 +3142,17 @@ Los partidos políticos, aspirantes, precandidatos, candidatos incluidos los ind
 
 (DEROGADO, P.O. 1 DE JUNIO DE 2017)
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTICULO 170 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Los gastos que realicen los partidos políticos, las coaliciones, las candidaturas comunes y sus candidatos, en la propaganda electoral y las actividades de campaña, no deberán de rebasar los topes que para cada elección acuerde el Consejo General.
 
 El Consejo General determinará, dentro de los cinco días siguientes al inicio del proceso electoral, los topes de gastos para cada una de las campañas considerando, el tope autorizado para la elección anterior de que se trate, el cual podrá incrementar de acuerdo al factor de actualización de la UMA.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 171.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 Los partidos políticos, coaliciones, candidaturas comunes y candidatos, en la colocación de propaganda durante las precampañas de sus aspirantes y las campañas electorales, deberán observar lo siguiente:
 
@@ -3200,9 +3200,9 @@ Los partidos políticos, coaliciones o candidatos que decidan dentro de la campa
 
 #### CAPÍTULO CUARTO · DE LOS DEBATES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 172.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El Consejo General organizará dos debates obligatorios entre todos los candidatos para Gobernador del Estado y promoverá, a través de los consejos electorales de comités distritales y municipales, la celebración de debates entre candidatos a diputados y ayuntamientos, mismos que deberán llevarse a cabo a más tardar veinte días antes de la jornada electoral.
 
@@ -3262,15 +3262,15 @@ El Sistema Michoacano de Radio y Televisión estará obligado a la transmisión 
 
 #### CAPÍTULO ÚNICO · DE LA DIVISIÓN TERRITORIAL Y SECCIONES
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Las elecciones de Gobernador y diputados se harán con base en la división territorial del Estado en veinticuatro distritos electorales, conformados con la composición municipal y seccional que determine, con fundamento en sus atribuciones de geografía electoral, el Instituto Nacional.
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 174.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2020*
 
 La elección de diputaciones por el principio de representación proporcional se hará en una circunscripción plurinominal constituida por todo el Estado. La asignación de diputaciones por este principio, se realizará conforme a las disposiciones siguientes:
 
@@ -3290,9 +3290,9 @@ V. En la integración de la legislatura, el porcentaje de representación de un 
 
 VI. Para determinar los límites de la sub y sobre representación del porcentaje de representación de los partidos políticos por ambos principios en la integración de la legislatura, se utilizará el porcentaje obtenido de la votación estatal efectiva.
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2020*
 
 Para la asignación de diputaciones de representación proporcional se aplicarán los siguientes conceptos:
 
@@ -3350,9 +3350,9 @@ El Presidente del Consejo General del Instituto, podrá celebrar convenios para 
 
 Cuando los trabajos del Registro de Electores sean desarrollados por el Instituto Nacional, en el convenio respectivo se fijarán las modalidades y tiempos conforme a los cuales deban realizarse.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 La coordinación con el Instituto Nacional en materia de fiscalización de las finanzas de los sujetos obligados para superar los secretos bancario, fiduciario y fiscal, será obligatoria, de acuerdo con las bases establecidas en este Código, la Ley General y demás normatividad aplicable.
 
@@ -3378,15 +3378,15 @@ VI. La asunción y la atracción de la organización de los procesos electorales
 
 VII. Los que consideren necesarios el Instituto y el Instituto Nacional.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
-
 ### TÍTULO QUINTO · DEL PROCESO ELECTORAL Y MESAS DIRECTIVAS DE CASILLA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE JUNIO DE 2017*
 
 #### CAPÍTULO PRIMERO · DEL PROCESO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 El proceso electoral, para elecciones ordinarias de Gobernador, diputados y ayuntamientos, dará inicio en septiembre del año previo al de la elección, y concluye con la última declaración de validez, una vez resueltos en definitiva los medios de impugnación que se presenten o cuando se tenga constancia de que no se presentó ninguno, según sea el caso.
 
@@ -3438,15 +3438,15 @@ Podrán nombrarse un representante propietario y un suplente ante cada Mesa Dire
 
 Los representantes ante mesas directivas de casilla y generales, no sustituirán en sus atribuciones a los funcionarios de la misma.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2020*
-
 ### TÍTULO SEXTO · DEL REGISTRO DE CANDIDATOS, DOCUMENTACIÓN, MATERIAL ELECTORAL, APERTURA DE CASILLAS Y URNA ELECTRÓNICA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2020*
 
 #### CAPÍTULO PRIMERO · DEL REGISTRO DE CANDIDATOS
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. ANTES PÁRRAFO SEGUNDO], P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. ANTES PÁRRAFO SEGUNDO], P.O. 1 DE JUNIO DE 2017*
 
 La solicitud de registro de un candidato, fórmula, planilla o lista de candidatos presentada por un partido político o coalición, deberá contener lo siguiente:
 
@@ -3554,9 +3554,9 @@ VII. El Consejo General celebrará en los diez días siguientes al término de c
 
 VIII. El Secretario Ejecutivo del Instituto, solicitará la publicación en el Periódico Oficial de los registros aprobados, así como las posteriores cancelaciones o sustituciones que, en su caso, se presenten.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 191.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Los partidos políticos podrán sustituir libremente a sus candidatos dentro de los plazos establecidos para el registro. Transcurrido éste, solamente lo podrán hacer por causa de fallecimiento, inhabilitación, incapacidad o renuncia, en este último caso, deberá acompañarse al escrito de sustitución original de la renuncia. El Consejo General acordará lo procedente.
 
@@ -3574,9 +3574,9 @@ Un candidato a cargo de elección popular puede solicitar en todo tiempo la canc
 
 En el caso de las candidaturas independientes, solo procede la sustitución por renuncia o fallecimiento y serán sustituidos única y exclusivamente por su suplente o uno de los integrantes de la misma planilla; en el caso de diputaciones por su suplente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2020*
-
 #### CAPÍTULO SEGUNDO · DE LA DOCUMENTACIÓN, MATERIAL ELECTORAL Y URNA ELECTRÓNICA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2020*
 
 ###### ARTÍCULO 192.
 
@@ -3626,15 +3626,15 @@ c) Un solo espacio para cada planilla de candidatos a integrar los ayuntamientos
 
 d) Los distintivos con el color o combinación de colores que tengan registrados los partidos políticos, coaliciones o candidatos independientes, mismos que aparecerán en las boletas en el orden que les corresponda, de acuerdo con la antigüedad de su registro.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 193.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 Dentro de los treinta y cinco días anteriores a la jornada electoral, las boletas por ningún motivo podrán ser sustituidas, corregidas o reimpresas. En todo caso, los votos contarán para los partidos políticos y los candidatos que estuviesen registrados ante el Consejo General del Instituto Electoral, al momento de la elección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 194.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Las boletas para las elecciones por la Gubernatura, diputaciones y ayuntamientos deberán estar en poder de los consejos distritales y municipales, respectivamente, a más tardar quince días antes de la elección.
 
@@ -3666,15 +3666,15 @@ El paquete que contenga las boletas sobrantes inutilizadas será entregado por e
 
 El Consejo General dispondrá se provea a las mesas directivas de casilla de un porcentaje de plantillas braille.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 195.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Las actas en que se asiente lo relativo a la instalación, cierre de votación, escrutinio y cómputo, integración y remisión del paquete electoral del proceso, serán elaboradas conforme el formato que se apruebe para tal efecto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 196.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 Los consejos electorales de comités municipales por conducto del personal autorizado entregará a cada Presidente de las mesas directivas de casilla, dentro de los cinco días previos al anterior de la elección, mediante el recibo correspondiente, sin menoscabo de lo establecido el Instituto podrá convenir con el Instituto Nacional plazos y formas distintas para la entrega del material electoral.
 
@@ -3708,21 +3708,21 @@ El Consejo General, tomando las medidas que den certeza y seguridad, procurará 
 
 En su caso, el Consejo General encargará a una institución académica o técnica de reconocido prestigio la certificación de las características y calidad del líquido indeleble que ha de ser usado el día de la jornada electoral. El líquido seleccionado deberá garantizar plenamente su eficacia. Los envases que lo contengan deberán contar con elementos que identifiquen el producto.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 196 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La votación podrá recogerse por medio de instrumentos electrónicos, cuando sea factible técnica y presupuestalmente, y se garantice la vigencia de las disposiciones constitucionales y legales que amparan la libertad y secrecía del voto ciudadano.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 196 TER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El sistema electrónico para la recepción del voto que apruebe el Consejo General del Instituto Electoral de Michoacán deberá garantizar certeza, seguridad, transparencia y apego a los principios de la integridad del voto, así como ofrecer inmediatez en los resultados y trasmisión de los mismos.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 196 QUATER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Consejo General del Instituto Electoral, emitirá los lineamientos en el uso del sistema electrónico para la recepción del voto en urna electrónica, para cada proceso electoral, así como en el desarrollo de los mecanismos de participación ciudadana de conformidad con la Ley de Mecanismos de Participación Ciudadana del Estado de Michoacán de Ocampo.
 
@@ -3764,9 +3764,9 @@ Asimismo, se guardará en un sobre por separado para el programa de resultados e
 
 #### CAPÍTULO SEGUNDO · DE LA INFORMACIÓN PRELIMINAR DE LOS RESULTADOS
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 201.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
 
 Una vez clausurada la casilla, los paquetes electorales quedarán en poder del Presidente de la misma, quien por sí o auxiliándose del Secretario, los entregará con su respectivo expediente y con el sobre mencionado en el artículo anterior al Consejo Electoral correspondiente o en su caso, a los centros de acopio a que se refiere el presente artículo, dentro de los plazos siguientes:
 
@@ -3856,9 +3856,9 @@ Cada uno de los cómputos a que se refiere el presente artículo, se realizarán
 
 El cómputo de una elección es el procedimiento por el cual los consejos electorales de comités distritales o municipales determinan, mediante la suma de los resultados anotados en las actas de escrutinio y cómputo de las casillas, el resultado de la votación en un distrito electoral o en un municipio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 Abierta la sesión del Consejo Electoral del Comité Distrital se iniciará el cómputo de cada elección, sujetándose al procedimiento señalado en el Reglamento de Elecciones del Instituto Nacional y conforme a las reglas siguientes:
 
@@ -3980,9 +3980,9 @@ a) Cociente electoral; y,
 
 b) Resto Mayor.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 213.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 La asignación de regidores por el principio de representación proporcional se hará siguiendo el orden que ocupan los candidatos a este cargo en la planilla a integrar el Ayuntamiento. Los partidos políticos, coaliciones y candidatos independientes que participen de la asignación de regidores por el principio de representación proporcional, tendrán derecho a que se les asignen tantas regidurías como veces contenga su votación el cociente electoral.
 
@@ -4176,9 +4176,9 @@ XII. Los demás sujetos obligados en los términos del presente.
 
 #### CAPÍTULO SEGUNDO · DE LAS CAUSAS DE RESPONSABILIDAD ADMINISTRATIVA
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 230.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Son causas de responsabilidad administrativa las siguientes:
 
@@ -4440,9 +4440,9 @@ I. Con amonestación pública; y,
 
 II. Con multa de hasta diez mil veces al valor diario de la Unidad de Medida y Actualización, según la gravedad de la falta.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 232.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Cuando las autoridades estatales o municipales cometan alguna infracción contrarias a este Código, incumplan los mandatos de la autoridad electoral, omitan realizar o respetar las disposiciones respectivas en materia de mecanismos de participación ciudadana, no proporcionen en tiempo y forma la información que les sea solicitada, o no presten el auxilio y colaboración que les sea requerida por los órganos del Instituto o del Tribunal, se dará vista al superior jerárquico y, en su caso, presentará la queja ante la autoridad competente por hechos que pudieran constituir responsabilidades administrativas o las denuncias o querellas ante el agente del Ministerio Público que deba conocer de ellas, a fin de que se proceda en los términos de las leyes aplicables, y se estará a lo siguiente:
 
@@ -4486,9 +4486,9 @@ Cuando el Instituto tenga conocimiento de la comisión de una infracción por pa
 
 Cuando el Instituto tenga conocimiento de que algún concesionario o permisionario de radio o televisión incumple con cualquiera de las disposiciones electorales, procederá a informar de inmediato al Instituto Nacional, para los efectos previstos por la legislación federal aplicable.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 237 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En los casos en que los denunciados sean órganos del Estado, notarios públicos, extranjeros, ministros de culto, asociaciones vinculadas a iglesias o agrupaciones de cualquier religión o secta o se presuma la comisión de infracciones a la normativa electoral cometidas por dichos sujetos, la Secretaría Ejecutiva deberá integrar el expediente respectivo.
 
@@ -4496,9 +4496,9 @@ Si de los hechos investigados se advierte una posible violación a disposiciones
 
 Cuando se considere necesario que otras autoridades tengan conocimiento de las resoluciones aprobadas por el Consejo General, por su relación con sus efectos, se les remitirá copia certificada de ésta.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 237 TER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 De presentarse algún escrito de deslinde de responsabilidad derivado de cualquier circunstancia que pudiera vulnerar las normas constitucionales y legales en materia electoral, la Secretaría Ejecutiva deberá integrar el cuaderno respectivo.
 
@@ -4520,9 +4520,9 @@ e) Razonabilidad: si la acción implementada es la que de manera ordinaria se po
 
 El procedimiento para el conocimiento de las faltas y aplicación de sanciones administrativas podrá iniciar a instancia de parte o de oficio, cuando cualquier órgano del Instituto tenga conocimiento de la comisión de conductas infractoras. Las faltas administrativas que se demuestren durante los procesos electorales ordinarios o extraordinarios, o por revisión post electoral, por haber infringido principios constitucionales, serán vinculantes para la calificación de las elecciones de que se traten.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 239.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 La facultad de la autoridad electoral para fincar responsabilidades por infracciones administrativas, prescribe en el término de tres años.
 
@@ -4558,9 +4558,9 @@ VI. Ofrecer y aportar las pruebas con que cuente; o en su caso, mencionar las qu
 
 El promovente deberá relacionar las pruebas que ofrezca con cada uno de los hechos narrados en su escrito inicial de queja o denuncia.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 240 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La Secretaría Ejecutiva a través de los órganos desconcentrados en su caso, ordenará el desahogo de verificaciones y certificaciones de hechos, siempre y cuando:
 
@@ -4594,15 +4594,15 @@ e) Los nombres de las personas con las que, en su caso se entrevistó y la infor
 
 f) Se tomarán fotografías del lugar u objeto inspeccionado.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 240 TER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Cuando el denunciado sea un precandidato o candidato, deberá emplazarse a los partidos políticos que los postularon, o a los integrantes de la coalición postulante, a efecto de determinar su responsabilidad relacionada con el artículo 87, inciso a), del preste (sic) Código.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 240 QUATER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El escrito de contestación deberá cumplir con los siguientes requisitos:
 
@@ -4616,9 +4616,9 @@ IV. De acudir a través de representante, los documentos que sean necesarios par
 
 V. Ofrecer y aportar las pruebas con que cuente debiendo relacionar éstas con los hechos o, en su caso, mencionar las que habrán de requerirse por estar en poder de una autoridad y que no le haya sido posible obtener, cuando el promovente acredite que oportunamente las solicitó por escrito al órgano competente, y no le hubieren sido entregadas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 241.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Ante la omisión de cualquiera de los requisitos señalados en el artículo 240, la Secretaría Ejecutiva del Instituto prevendrá al denunciante para que la subsane dentro del plazo improrrogable de tres días. En caso de no enmendar la omisión, se tendrá por no presentada la denuncia. Si no se señala correo electrónico o domicilio en la capital del Estado de Michoacán, las notificaciones se harán por estrados.
 
@@ -4644,9 +4644,9 @@ III. En su caso, ordenar las diligencias necesarias para el desarrollo de la inv
 
 La Secretaría Ejecutiva contará con un plazo de cinco días para emitir el acuerdo de admisión o desechamiento, contado a partir del día en que reciba la queja o denuncia; o que hayan concluido las diligencias de investigación previas. En caso de que se hubiese prevenido al quejoso, el plazo contará a partir de la recepción del desahogo de la prevención o de la fecha en la que termine el período sin que se hubiese desahogado la misma.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 241 BIS.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La queja o denuncia será improcedente y por lo tanto se desechará sin prevención alguna, en los siguientes supuestos:
 
@@ -4672,9 +4672,9 @@ X. Cuando el escrito de queja no contenga firma autógrafa o huella dactilar de 
 
 XI. Cuando el denunciado haya fallecido.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 241 TER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Procederá el sobreseimiento de la queja o denuncia, cuando:
 
@@ -4690,9 +4690,9 @@ V. En los procedimientos ordinarios sancionadores el sobreseimiento se resolver�
 
 VI. En los procedimientos especiales sancionadores se resolverá, previa a su remisión al Tribunal, el acuerdo será dictado por el Secretario Ejecutivo del Instituto.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 241 QUATER.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La Secretaría Ejecutiva podrá escindir los procedimientos, cuando se sigan contra varias personas y existan elementos razonables y proporcionales que impidan continuar con la sustanciación paralela, respecto de todos los presuntos responsables o, cuando derivado de la tramitación de un procedimiento sea necesario formar otro diverso para resolver cuestiones en lo particular.
 
@@ -5110,13 +5110,13 @@ a) Declarar la inexistencia de la violación objeto de la queja o denuncia y, en
 
 b) Imponer las sanciones que resulten procedentes en términos de lo dispuesto en este Código.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE AGOSTO DE 2022*
-
 #### CAPÍTULO TERCERO BIS · DEL PROCEDIMIENTO ESPECIAL SANCIONADOR EN MATERIA DE VIOLENCIA POLÍTICA CONTRA LA MUJER EN RAZÓN DE GÉNERO
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE AGOSTO DE 2022*
 
 ###### ARTÍCULO 264 Bis.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Los hechos relacionados con violencia política contra la mujer en razón de género, serán sustanciados y resueltos mediante el procedimiento especial sancionador regulado en el presente capítulo, antes, durante y después de los procesos electorales.
 
@@ -5128,9 +5128,9 @@ El Tribunal será el competente para resolver el procedimiento, con base en las 
 
 El Instituto, por conducto del área competente, deberá brindar asesoría legal a las víctimas.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Ter.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Para la debida tramitación y sustanciación del procedimiento, el Instituto por conducto de la Secretaría Ejecutiva, deberá agotar todas las líneas de investigación necesarias y requerir información a cualquier autoridad, persona física o moral.
 
@@ -5142,17 +5142,17 @@ II. Multa que va desde las cincuenta hasta las cinco mil Unidades de Medida y Ac
 
 III. Auxilio de la fuerza pública.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Quater.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Podrán ser sujetos de responsabilidad de violencia política contra la mujer en razón de género los mismos sujetos a los que se refiere el presente Código, con excepción de lo establecido en la Constitución Local.
 
 Las sanciones que podrán imponerse a los infractores serán las mismas a las que se refiere este Código.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Quinquies.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Las quejas o denuncias deberán ser presentadas por escrito a instancia de parte, o de forma oral ante el Instituto por conducto del Órgano Central o sus Desconcentrados y deberán ser ratificadas en el mismo acto.
 
@@ -5182,9 +5182,9 @@ En caso de no presentarse ningún elemento que permita corroborar el consentimie
 
 Cuando se presenten ante el Instituto, vistas ordenadas por cualquier autoridad, se haya ordenado la escisión de un procedimiento o juicio diverso, o se remita al Instituto una queja o denuncia presentada ante instancia diversa por la posible comisión de hechos o conductas que puedan constituir violencia política contra las mujeres en razón de género se deberá prevenir a las presuntas víctimas para que en el plazo de tres días hábiles acudan ante los órganos del Instituto a fin de que manifiesten si es su deseo presentar queja y en su caso lo lleven a cabo, en los términos señalados en este capítulo.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Sexies.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 La queja o denuncia será improcedente, se desechará o se sobreseerá por la Secretaría Ejecutiva, sin prevención alguna, en los siguientes casos:
 
@@ -5208,9 +5208,9 @@ Cuando la parte quejosa se desista de la queja, la Secretaría Ejecutiva notific
 
 b) El sujeto a quién atribuir la conducta denunciada haya fallecido.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Septies.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Además de las pruebas a las que se refiere el presente capítulo, en el procedimiento especial sancionador regulado en el presente Código, se podrán ofrecer las pruebas relativas al reconocimiento o inspección ocular, así como la prueba pericial.
 
@@ -5246,9 +5246,9 @@ V. Tras lo anterior, previa calificación de la autoridad que desahogue el proce
 
 VI. Una vez respondido el cuestionario, dar vista del mismo a las partes, la denunciante y la denunciada, para que expresen lo que a su derecho convenga, lo cual ocurrirá en audiencia oral el mismo día, estando presentes las partes intervinientes.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Octies.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Las medidas cautelares serán dictadas por la Titular de la Secretaría a petición de parte o de forma oficiosa y deberán presumir, la apariencia del buen derecho y el peligro en la demora para otorgarlas, de lo contrario se negarán.
 
@@ -5294,9 +5294,9 @@ d) Medidas de no repetición.
 
 Las autoridades vinculadas en las medidas deberán dar cumplimiento en sus términos a las medidas que se dicten en los procedimientos y en caso de incumplimiento se impondrá una medida de apremio.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Nonies.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 La admisión, el emplazamiento y el desahogo de la audiencia de pruebas, alegatos, así como su remisión al Tribunal se seguirá conforme a lo establecido en el presente Código.
 
@@ -5320,9 +5320,9 @@ a) Declarar la inexistencia de la violación objeto de la queja o denuncia y, en
 
 b) Imponer las sanciones y medidas de reparación que resulten procedentes en términos de lo dispuesto en este Código.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 264 Decies.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2022*
 
 Las personas sentenciadas por la comisión de hechos de violencia política contra la mujer en razón de género deberán ser registradas en el Registro Nacional de Personas Sancionadas en Materia de Violencia Política Contra las Mujeres en Razón de Género, así como en el Registro que para tal efecto establezca el Instituto.
 
@@ -5940,9 +5940,9 @@ III. Para aspirantes a los Ayuntamientos será en la sede del Comité Municipal 
 
 Para el caso de las fracciones I y II del presente artículo, en los municipios que están conformados por dos o más distritos el respaldo se podrá recibir en cualquiera de los comités distritales dentro del Municipio.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 313.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
 
 Las autoridades electorales verificarán por medios idóneos, no se presenten los siguientes casos:
 
@@ -5992,9 +5992,9 @@ El Consejo General deberá emitir la declaratoria a que se refiere el artículo 
 
 Dicho acuerdo se notificará inmediatamente, a través de su publicación en los estrados y en la página de internet del Instituto.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 316.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Los aspirantes a candidatos independientes que tengan derecho a registrarse como tales, tendrán la obligación de presentar un informe detallado en el que acrediten el origen lícito de los recursos que hayan utilizado en la obtención de respaldo ciudadano, en los términos y condiciones que establece la Ley General.
 
@@ -6048,9 +6048,9 @@ III. Cuando no se haya satisfecho cualquiera de los requisitos para la procedenc
 
 #### CAPÍTULO CUARTO · DE LAS PRERROGATIVAS, DERECHOS Y OBLIGACIONES
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 321.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 Son prerrogativas y derechos de los candidatos independientes:
 
@@ -6084,9 +6084,9 @@ Para la etapa del período de obtención del respaldo ciudadano, los aspirantes 
 
 Las aportaciones que se realicen de manera individual serán proporcionales a los topes dispuestos para los candidatos de partido político.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 324.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Para el desarrollo de las campañas electorales, las candidaturas independientes podrán obtener financiamiento privado, de la forma siguiente:
 
@@ -6098,9 +6098,9 @@ II. Aportaciones del propio candidato independiente.
 
 El límite de financiamiento privado que pueden recibir las candidaturas independientes, por concepto de aportaciones de simpatizantes o el mismo candidato, en dinero o en especie, será el resultado de restarle al tope de gastos de campaña que les corresponda, el financiamiento público al que tienen derecho.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 325.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE JUNIO DE 2017*
 
 Los recursos utilizados por los candidatos independientes para sus campañas que provengan de las aportaciones de simpatizantes, se sujetará (sic) a las reglas siguientes:
 
@@ -6118,9 +6118,9 @@ c) Para el caso de candidatos independientes para el cargo de Gobernador del Est
 
 La Ley General determinará los mecanismos en base a los que, se podrán recibir las donaciones en especie para las campañas de candidatos independientes.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 326.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 Las personas que hayan logrado el registro de candidato independiente tendrán derecho a recibir financiamiento público para la obtención del voto durante la campaña electoral.
 
@@ -6148,17 +6148,17 @@ Los candidatos independientes que no utilicen la totalidad del financiamiento p�
 
 Los candidatos independientes que incumplan con la normatividad electoral que les resulte aplicable, podrán ser sancionados en términos de lo previsto en este Código.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 12 DE JUNIO DE 2023*
-
 ### TÍTULO TERCERO · DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS DE MICHOACÁN
 
 *REFORMADA SU DENOMINACIÓN, P.O. 12 DE JUNIO DE 2023*
 
 #### CAPÍTULO ÚNICO · DE LOS DERECHOS POLÍTICOS DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS DE MICHOACÁN
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE JUNIO DE 2023*
 
 ###### ARTÍCULO 330.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2023*
 
 Este código reconoce la composición pluricultural del Estado de Michoacán y en consecuencia la demodiversidad materializada en los diferentes sistemas, principios, normas, instituciones y prácticas democráticas y de gobierno de los pueblos y de las comunidades indígenas que se asienta (sic) en su territorio. En concordancia con el artículo 1° de la Constitución Política de los Estados Unidos Mexicanos y del artículo 1° de la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, las disposiciones de este Código tendrán en consideración los derechos políticos internacionalmente reconocidos a los pueblos y comunidades indígenas, para lo cual se aseguran los principios pro persona, de progresividad, buena fe, igualdad y no discriminación.
 
@@ -6228,9 +6228,9 @@ DE 2020)
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 331.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Para los efectos de garantizar la paridad de género, se entenderá por:
 
@@ -6250,27 +6250,27 @@ VII. Paridad de género vertical: La obligación de los partidos políticos de p
 
 VIII. Bloques: Para conformar los bloques correspondientes servirá como base el porcentaje de votación que cada partido político obtuvo en lo individual, independientemente que haya participado solo, en coalición o candidatura en común, tomada de la última elección ordinaria. Si existe un distrito en donde no se participó en la elección inmediata anterior, pero se desee participar, se va a contabilizar en ceros para efectos del bloque, y pasará en automático a pertenecer a la clasificación de baja.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 332.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En todos los registros de las candidaturas se observará la paridad horizontal, vertical y transversal.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 333.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 El Instituto, en el ámbito de su competencia y en cumplimiento a la obligación constitucional de promover, respetar, proteger y garantizar los derechos humanos; es responsable de establecer las condiciones de igualdad que contribuyan a la eliminación de cualquier clase de discriminación por razón de género, en el ejercicio de los derechos políticos electorales.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 334.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Todos los órganos del Instituto, en el ámbito de sus respectivas competencias, tienen la obligación de vigilar el estricto cumplimiento de la paridad de género.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 335.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Los partidos políticos tienen la obligación de no destinar exclusivamente un solo género a aquellos distritos o municipios en los que obtuvieron los porcentajes de votación más bajos. Por lo que no se admitirán criterios que tengan como resultado lo anterior.
 
@@ -6282,9 +6282,9 @@ DE 2020)
 
 #### CAPÍTULO SEGUNDO · DE LA PARIDAD DE GÉNERO EN CANDIDATURAS INDEPENDIENTES
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 336.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 La ciudadanía en cuanto a su pretensión de ser candidatos y candidatas independientes, tienen las siguientes obligaciones:
 
@@ -6294,9 +6294,9 @@ II. Promover y garantizar los principios de paridad y alternancia, en la integra
 
 III. Promover la participación política en igualdad de oportunidades y equidad entre mujeres y hombres.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 337.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En las solicitudes de registro de candidaturas independientes para la elección de diputaciones, las fórmulas se integrarán con personas del mismo género, salvo que el propietario sea hombre, su suplente podrá ser mujer. De conformidad con lo siguiente:
 
@@ -6306,9 +6306,9 @@ Propietario Mujer Hombre Hombre
 
 Suplente Mujer Hombre Mujer
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 338.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En el caso de las solicitudes de registro de candidaturas independientes para la elección de Ayuntamiento, si la planilla la encabeza un hombre, la fórmula para Sindicatura deberá estar compuesta por mujeres; para Regidurías deberán iniciar con una integrada por hombres y alternar el género hasta agotar el número de regidurías por municipio.
 
@@ -6320,9 +6320,9 @@ Si la planilla la encabeza una mujer, la fórmula para Sindicatura deberá estar
 
 #### CAPÍTULO TERCERO · DE LA PARIDAD DE GÉNERO EN LOS PROCESOS DE SELECCIÓN INTERNA DE LOS PARTIDOS POLÍTICOS
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 339.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En los procesos de selección interna de los partidos políticos se deberá atender lo previsto en la Constitución General, la Constitución Local, así como en la Ley General, la Ley de Partidos, el Reglamento de Elecciones del Instituto Nacional Electoral y en el Código; además se observará lo siguiente:
 
@@ -6340,23 +6340,23 @@ DE 2020)
 
 #### CAPÍTULO CUARTO · REGISTRO DE CANDIDATURAS
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 340.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 La solicitud y el registro de las candidaturas se realizará conforme a lo dispuesto en el Código y el Reglamento de Elecciones.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 341.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Las solicitudes de registro de candidaturas a cargos de elección popular, deberán presentarse en fórmulas de propietarios y suplentes del mismo género, según sea el caso.
 
 Asimismo, tanto en las listas de candidaturas a diputados por ambos principios, como en las planillas para integrar ayuntamientos, se deberá observar la alternancia de género.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 342.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En los distritos y municipios en que los Partidos Políticos no hubiesen registrado candidaturas en el proceso electoral local anterior, deberán cumplir con la homogeneidad en las fórmulas o planillas, la paridad horizontal, transversal y vertical, así como con la alternancia de género, debiendo mantener el porcentaje de 50% de cada género en la totalidad de sus registros.
 
@@ -6366,9 +6366,9 @@ En los distritos y municipios en que los Partidos Políticos no hubiesen registr
 
 #### CAPÍTULO QUINTO · METODOLOGÍA PARA GARANTIZAR LA PARIDAD DE GÉNERO
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 343.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Con la finalidad de evitar que a algún género le sean asignados los distritos o municipios, según el tipo de elección de que se trate, en aquellos en los que el partido político haya obtenido los porcentajes de votación más bajos y más altos en el Proceso Electoral Local anterior, las postulaciones se sujetarán a lo siguiente:
 
@@ -6404,9 +6404,9 @@ DE 2020)
 
 #### CAPÍTULO SEXTO · ELECCIÓN DE DIPUTACIONES
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 344.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Para la postulación de las candidaturas a diputaciones de mayoría relativa, con base en los bloques que para tal efecto hayan formado los partidos políticos, las reglas serán las siguientes:
 
@@ -6424,15 +6424,15 @@ b) Bloques con números impares:
 
 En la postulación de fórmulas de candidaturas a diputaciones de Mayoría Relativa, deberá cumplirse con la paridad horizontal y transversal.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 345.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En cada bloque de las postulaciones de candidaturas a diputaciones de Mayoría Relativa, los partidos tendrán libertad de seleccionar los distritos en que se postulen fórmulas de mujeres y hombres, tomando en consideración que se cumpla con la paridad.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 346.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Por lo que ve a las candidaturas de Diputados por el principio de Representación Proporcional, la lista que contenga la postulación, deberá cumplir con el cincuenta por ciento del género femenino y cincuenta por ciento del género masculino, con alternancia de género por fórmula.
 
@@ -6442,9 +6442,9 @@ DE 2020)
 
 #### CAPÍTULO SÉPTIMO · ELECCIÓN DE AYUNTAMIENTOS
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 347.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Para la postulación de las candidaturas a integrar los ayuntamientos, con base en los bloques que para tal efecto hayan formado los partidos políticos, deberán cumplir con lo siguiente:
 
@@ -6452,15 +6452,15 @@ a) Si los tres bloques son pares, los partidos políticos podrán determinar la 
 
 b) Si uno, dos o los tres bloques son impares, en éstos se dará preferencia a la postulación del género femenino siempre y cuando se cumpla con la paridad de género en su conjunto.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 348.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En la postulación de planillas de ayuntamientos, deberá cumplirse con la paridad horizontal, transversal y vertical.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 349.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En la verificación del principio de paridad que realice el Instituto de las fórmulas de regidores, ésta sólo se efectuará respecto de las postulaciones por el principio de Mayoría Relativa, con base en que éstos son los mismos que integran las fórmulas de regidores de representación proporcional.
 
@@ -6470,9 +6470,9 @@ DE 2020)
 
 #### CAPÍTULO OCTAVO · EN LAS COALICIONES Y CANDIDATURAS COMUNES
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 350.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Los partidos políticos podrán formar coaliciones flexibles, parciales y totales, de acuerdo con el número de distritos o municipios en los que decidan participar, al menos, de conformidad con lo siguiente:
 
@@ -6482,9 +6482,9 @@ Diputados 24 12 6
 
 Ayuntamientos 112 56 28
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 351.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Independientemente de las coaliciones o candidaturas comunes que integre cada partido político, en lo individual deberá cumplir con la paridad horizontal.
 
@@ -6500,15 +6500,15 @@ IV. Posteriormente se dividirá dicha lista en tres bloques, alta, media y baja.
 
 En cada uno de los bloques se deberá cumplir con la paridad transversal, es decir, deberán estar integrados por un número igual de mujeres y de hombres.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 352.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Para efectos de la paridad de género, la candidatura común o la coalición, se tomará como un todo, como si se tratara de un solo partido político.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 353.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Los porcentajes de votación que deberán considerarse para realizar los bloques por los partidos políticos que integren coaliciones o candidaturas comunes, serán bajo los siguientes supuestos:
 
@@ -6532,21 +6532,21 @@ DE 2020)
 
 #### CAPÍTULO NOVENO · VERIFICACIÓN DEL CUMPLIMIENTO DEL PRINCIPIO DE PARIDAD DE GÉNERO
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 354.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 Recibidas las solicitudes de registro de candidaturas, el Instituto verificará que los Partidos Políticos, Coaliciones, Candidaturas Comunes y Candidaturas Independientes cumplan con el principio de paridad de género.
 
-*REFORMADO, P.O. 2 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 355.
+
+*REFORMADO, P.O. 2 DE JUNIO DE 2023*
 
 Si al término de la verificación de las fórmulas de diputaciones y listas de planillas para integrar ayuntamientos, se advierte que algún partido político, coalición, candidatura común o candidatura independiente, omitió el cumplimiento de la paridad de género o la participación de los grupos vulnerables, el Instituto notificará de inmediato al Representante del partido político para que dentro del término de las 48 horas siguientes realice las modificaciones correspondientes en sus postulaciones, siempre que esto pueda realizarse antes de concluido el plazo con que cuenta el Consejo General, para resolver sobre el registro de candidatos. En caso de que el partido político no modifique su postulación o dicha modificación no cumpla con las reglas establecidas, se tendrá por no presentada.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 356.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En las sustituciones, los partidos políticos tienen la obligación de cumplir con las reglas de paridad en sus diversas vertientes; en caso de que no lo hicieren, el Instituto los prevendrá y requerirá para que desahoguen los requerimientos correspondientes.
 
@@ -6556,9 +6556,9 @@ En las sustituciones, los partidos políticos tienen la obligación de cumplir c
 
 #### CAPÍTULO DÉCIMO · ELECCIONES EXTRAORDINARIAS
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
-
 ###### ARTÍCULO 357.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2020*
 
 En el caso de que el Instituto organice un proceso electoral extraordinario, se atenderá lo siguiente:
 

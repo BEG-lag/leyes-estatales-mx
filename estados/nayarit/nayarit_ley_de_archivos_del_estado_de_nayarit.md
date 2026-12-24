@@ -342,9 +342,9 @@ El convenio o instrumento que dé origen a la coordinación que se refiere en el
 
 Los sujetos obligados que cuenten con oficinas regionales podrán habilitar unidades de resguardo del archivo de concentración regional.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2022*
 
 Catálogo de disposición documental. Los documentos de archivo deberán conservarse apegándose a los periodos de reserva y plazos de conservación que se establezcan en el catálogo de disposición documental. La documentación que se desprenda de los trabajos o funciones de los sujetos obligados, estará en posesión del Ente Público que los genera no de la persona física.
 
@@ -888,13 +888,13 @@ Acciones de coordinación. Las autoridades estatales y municipales deberán coad
 
 Copia de documentos o archivos de interés público. En caso de que el Archivo General del Estado de Nayarit lo considere necesario por la importancia o relevancia que tenga el documento en el Estado, podrá solicitar al Archivo General una copia de la versión facsimilar o digital que obtenga de los archivos de interés público que se encuentren en posesión de particulares.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 6 DE MARZO DE 2023*
-
 #### Capítulo Cuarto Bis · De la Coordinación y colaboración con el Registro Nacional de Archivos
 
-*REFORMADO, P.O. 6 DE MARZO DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE MARZO DE 2023*
 
 ###### Artículo 73 Bis.
+
+*REFORMADO, P.O. 6 DE MARZO DE 2023*
 
 Coordinación. Cada sujeto obligado, a través de sus áreas coordinadoras de archivo, deberán alimentar el Registro Nacional de Archivos sobre los documentos que obren en su poder y sobre los cambios en la información a que se lleguen a generar.
 
@@ -910,9 +910,9 @@ DEROGADO, P.O. 6 DE MARZO DE 2023
 
 #### Capítulo Primero · De la Organización y Funcionamiento
 
-*REFORMADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2022*
 
 Del Archivo General del Estado de Nayarit. El Archivo General del Estado de Nayarit es un Organismo Público Descentralizado, no sectorizado, con autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objeto y fines.
 
@@ -1024,9 +1024,9 @@ VII. No haber sido gobernador, magistrado, juez, diputado, fiscal general, secre
 
 Durante su gestión, el Director General del Archivo del Estado de Nayarit, no podrá desempeñar ningún otro empleo, cargo o comisión, con excepción de aquellos que puede desempeñar en las instituciones docentes, científicas o de beneficencia, siempre que sean compatibles con sus horarios, responsabilidades y actividades dentro del Archivo General del Estado de Nayarit.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 77 Bis.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Facultades. El Director General del Archivo General del Estado, además de lo previsto en la Ley Orgánica del Poder Ejecutivo del Estado de Nayarit, la Ley de la Administración Pública Paraestatal y las disposiciones reglamentarias correspondientes, tendrá las siguientes facultades:
 
@@ -1040,9 +1040,9 @@ IV. Nombrar y remover a los servidores públicos del Archivo General, cuyo nombr
 
 V. Las demás previstas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 77 Ter.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Integración del Archivo General del Estado de Nayarit. Para el cumplimiento de su objeto, el Archivo General del Estado de Nayarit contará con los siguientes órganos:
 
@@ -1058,9 +1058,9 @@ V. La estructura administrativa y órganos técnicos establecidos en su Reglamen
 
 El Consejo Técnico operará conforme a los lineamientos emitidos por la Junta de Gobierno para tal efecto.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 77 Quater.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Órgano de vigilancia. El Archivo General del Estado de Nayarit contará con un Órgano Interno de Control, de conformidad con lo dispuesto por la Ley Orgánica del Poder Ejecutivo del Estado de Nayarit y las disposiciones reglamentarias correspondientes; y ejercerá las facultades previstas en estos ordenamientos y los demás que le resulten aplicables.
 
@@ -1068,13 +1068,13 @@ El Consejo Técnico operará conforme a los lineamientos emitidos por la Junta d
 
 Relaciones Laborales. Las relaciones laborales entre el Archivo General del Estado de Nayarit y sus trabajadores deben sujetarse a lo dispuesto a la Ley Laboral Burocrática del Estado de Nayarit y las demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 #### Capítulo Primero Bis · De la Junta de Gobierno
 
 *ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 ###### Artículo 78 Bis.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Objeto y atribuciones de la Junta de Gobierno. La Junta de Gobierno es el cuerpo colegiado de administración del Archivo General del Estado de Nayarit que, además de lo previsto en la Ley Orgánica del Poder Ejecutivo del Estado de Nayarit y la Ley de la Administración Pública Paraestatal y las disposiciones reglamentarias, tendrá las atribuciones siguientes:
 
@@ -1084,9 +1084,9 @@ II. Emitir los lineamientos para el funcionamiento del Consejo Técnico, y
 
 III. Las demás previstas en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 78 Ter.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Integración de la Junta de Gobierno. La Junta de Gobierno estará integrada por un representante de las siguientes dependencias y entidades:
 
@@ -1202,9 +1202,9 @@ Responsabilidad de los usuarios. Los usuarios de los archivos deberán respetar 
 
 Delitos en Materia de Archivos
 
-*REFORMADO SU NUMERACIÓN, P.O. 19 DE ENERO DE 2022*
-
 #### Capítulo Primero · De las Infracciones Administrativas
+
+*REFORMADO SU NUMERACIÓN, P.O. 19 DE ENERO DE 2022*
 
 ###### Artículo 94.
 
@@ -1250,13 +1250,13 @@ Se considera grave el incumplimiento a las fracciones I, II, III, IV y V del art
 
 Responsabilidad civil o penal. Las sanciones administrativas señaladas en esta Ley son aplicables sin perjuicio de la responsabilidad civil o penal de quienes incurran en ellas. En caso de que existan hechos que pudieran ser constitutivos de algún delito, las autoridades estarán obligadas a realizar la denuncia ante el Ministerio Público correspondiente, coadyuvando en la investigación y aportando todos los elementos probatorios con los que cuente.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 #### Capítulo Segundo · De los Delitos Contra los Archivos
 
 *ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 ###### Artículo 98.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Delitos. Será sancionado con pena de tres a diez años de prisión y multa de tres mil a cinco mil veces la unidad de medida y actualización a la persona que:
 
@@ -1276,15 +1276,15 @@ Tratándose del supuesto previsto en la fracción III, la multa será hasta por 
 
 Será sancionado con pena de tres a diez años de prisión y multa de tres mil veces la unidad de medida y actualización hasta el valor del daño causado, a la persona que destruya documentos relacionados con violaciones graves a derechos humanos, alojados en algún archivo, que así hayan sido declarados previamente por autoridad competente.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 99.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Sanciones. Las sanciones contempladas en esta Ley se aplicarán sin perjuicio de las previstas en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2022*
-
 ###### Artículo 100.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2022*
 
 Competencia. Los Tribunales Estatales serán los competentes para sancionar los delitos establecidos en esta Ley.
 

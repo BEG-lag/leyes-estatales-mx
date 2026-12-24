@@ -349,9 +349,9 @@ III. Las demás medidas administrativas previstas en esta Ley.
 
 Podrá ordenarse el aseguramiento precautorio de colmenas, material apícola, productos y subproductos, cuando resulte necesario para impedir su movilización irregular.
 
-*REFORMADO, G.O. 10 DE JULIO DE 2026*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, G.O. 10 DE JULIO DE 2026*
 
 En caso de reincidencia, la multa podrá ser de hasta dos veces el monto originalmente impuesto y, atendiendo a la gravedad de la infracción, la Secretaría podrá ordenar se aplique lo dispuesto en la fracción II del artículo 32.
 
@@ -361,9 +361,9 @@ El importe de las multas será pagado ante la Oficina de Hacienda del Estado que
 
 Ante el incumplimiento del pago de las multas impuestas, se empleará el procedimiento administrativo de ejecución, previsto en el Código de Procedimientos Administrativos para el Estado.
 
-*REFORMADO, G.O. 10 DE JULIO DE 2026*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, G.O. 10 DE JULIO DE 2026*
 
 La Secretaría, por conducto de la Dirección, podrá retener o asegurar precautoriamente las colmenas, equipo, material apícola, productos y subproductos, en caso de incumplimiento de las disposiciones de esta Ley relativas a su movilización, propiedad, trazabilidad, o comercialización, siguiendo los protocolos y demás reglas de operación de las que disponga la Secretaría. La medida subsistirá hasta que la persona interesada acredite el cumplimiento de los requisitos correspondientes, sin perjuicio de las sanciones administrativas y responsabilidades penales que resulten procedentes.
 
@@ -383,9 +383,9 @@ III. El monto del beneficio, daño o perjuicio económico, si los hubiere, deriv
 
 IV. La reincidencia, en su caso.
 
-*REFORMADO, G.O. 10 DE JULIO DE 2026*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, G.O. 10 DE JULIO DE 2026*
 
 Se sancionará con multa equivalente de sesenta a doscientas cuarenta veces el valor diario de la Unidad de Medida y Actualización vigente, o con la cancelación del registro de sitio de pecoreo, del permiso de internación o del trámite administrativo que corresponda, según la gravedad de la infracción, el incumplimiento de lo dispuesto en los artículos 8, 9, 10, 14, 19, 21, 22, 27 y 29 de esta Ley.
 

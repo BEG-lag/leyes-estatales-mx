@@ -236,9 +236,9 @@ IV. Invitadores, y
 
 V. El personal administrativo necesario que permita el presupuesto al que se refiere el artículo 12 de la presente Ley.
 
-*REFORMADO, P.O. 11 SEPTIEMBRE 2023*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 11 SEPTIEMBRE 2023*
 
 Para ser titular de la Dirección del Centro Estatal se requiere:
 
@@ -852,9 +852,9 @@ En todos los casos se abrirá un expediente que se registrará como corresponda.
 
 En el auto de radicación, el Juez está obligado a notificar a las partes el derecho que tienen de acudir al Centro Estatal a efecto de tener acceso a los mecanismos alternativos de solución de la controversia, los cuales podrán aplicarse en cualquier momento del juicio hasta antes de que se dicte sentencia definitiva.
 
-*REFORMADO, P.O. 17 MAYO 2023*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 17 MAYO 2023*
 
 Si las partes deciden solucionar sus diferencias a través de algún mecanismo alternativo, deberán hacer del conocimiento de la Juez o el Juez, dicha circunstancia, y en los casos que así proceda, se invitará a las mismas para que acudan a dicho Centro Estatal a efecto de que se les de la información correspondiente, y una vez de que ambas partes acepten solucionar su conflicto ante el Centro Estatal, éste último notificará a la Juez o el Juez, para que decrete la suspensión del procedimiento, por un periodo que no exceda de cuarenta y cinco días, prorrogable por quince días más, siempre y cuando no se afecten los derechos de terceros, para que se lleve a cabo el procedimiento en el Centro Estatal.
 
@@ -1072,15 +1072,15 @@ Se podrá dar intervención al mandatario en los casos en que, por razones espec
 
 Cuando se permita que una de las partes se presente acompañada de diversa persona, deberá informarse de esta circunstancia al otro participante, para que pueda hacer uso de similar derecho. El acompañante limitará su participación a brindar la orientación técnica o profesional que se requiera, absteniéndose de cualquier otra clase de intervención. El incumplimiento de esta disposición dará motivo a que el mediador o conciliador suspenda o dé por concluida la sesión respectiva.
 
-*REFORMADO, P.O. 17 MAYO 2023*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 17 MAYO 2023*
 
 Las niñas, niños y adolescentes podrán ser oídos en los mecanismos alternativos siempre y cuando su intervención sea útil a juicio de la persona facilitadora, y no resulte dañina para aquellos, su participación.
 
-*REFORMADO, P.O. 17 MAYO 2023*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 17 MAYO 2023*
 
 Las niñas, niños y adolescentes podrán ser parte de los mecanismos alternativos, a juicio de la persona facilitadora, y previa autorización de quienes tengan la patria potestad o la tutela, o en su caso, de las instancias legalmente facultadas para representarlos, con la intervención de la o el Agente del Ministerio Público del Fuero Común.
 

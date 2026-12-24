@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 1o.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Esta Ley tiene por objeto establecer la organización y funcionamiento del Tribunal de Justicia Administrativa del Estado de Nuevo León, dotado de facultades para conocer y resolver los conflictos y controversias que se susciten entre los particulares y el Estado, los Municipios, sus organismos descentralizados y empresas de participación estatal y municipal cuando estas últimas realicen funciones administrativas de autoridad; el procedimiento para su resolución y ejecución; los recursos que los particulares y las autoridades podrán interponer en contra de los fallos que pronuncie.
 
@@ -28,31 +28,31 @@ Esta Ley tiene por objeto establecer la organización y funcionamiento del Tribu
 
 Asimismo, el Tribunal de Justicia Administrativa será el órgano competente, a través de la Sala Especializada en materia de Responsabilidades Administrativas, para imponer las sanciones a los servidores públicos por las responsabilidades administrativas que la ley determine como graves o que constituyan hechos de corrupción, así como a los particulares que participen en los actos vinculados con dichas responsabilidades, fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos estatales o municipales, así como conocer de los asuntos derivados de las sanciones administrativas que emitan otras autoridades.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 El Tribunal es un órgano formalmente administrativo materialmente jurisdiccional dotado de plena autonomía presupuestal, funcional, y con plena jurisdicción para dictar sus fallos.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 3o.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El Tribunal residirá en la capital del Estado, sin perjuicio de que pueda descentralizar sus oficinas en el territorio del Estado para la atención más oportuna de los asuntos de su competencia.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Todas las sesiones de la Sala Superior del Tribunal serán públicas, con excepción de los casos en que la moral, el interés público o la Ley exijan que sean privadas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE FEBRERO DE 2012*
-
 #### CAPITULO II · DE LA INTEGRACIÓN DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE NUEVO LEÓN
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE FEBRERO DE 2012*
 
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 El Tribunal se conformará por una Sala Superior, que funcionará colegiadamente y se integrará por tres Magistrados; así como de las demás Salas Ordinarias y unitarias que sean necesarias y por una Sala Especializada en materia de Responsabilidades Administrativas, pudiendo cualquiera de las Salas Ordinarias conocer del juicio oral, por acuerdo de la Sala Superior.
 
@@ -80,15 +80,15 @@ IV.- Actuarios, y
 
 V.- Personal jurídico y técnico administrativo.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 El Titular del Poder Ejecutivo del Estado propondrá a los Magistrados del Tribunal, para su designación por el Congreso del Estado o por la Diputación Permanente en los casos de receso de aquél, ante quien rendirán la protesta de Ley; con excepción del Magistrado de la Sala Especializada en Materia de Responsabilidad Administrativa, quién será designado por el Pleno del Congreso del Estado, en los términos que señala la Constitución Política del Estado y esta Ley.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 6° Bis.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 El Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas, será designado conforme al artículo 63 fracción XLV de la Constitución Política del Estado Libre y Soberano de Nuevo León, mediante convocatoria pública que emitirá el Congreso sujetándose al siguiente procedimiento:
 
@@ -102,21 +102,21 @@ IV. El Magistrado de la Sala Especializada en materia de Responsabilidades Admin
 
 Si en la segunda votación, ninguno de los dos candidatos obtiene el voto de las dos terceras partes de los integrantes de la Legislatura, se procederá a la insaculación de entre estos últimos dos.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 7o.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los Magistrados y demás servidores públicos adscritos al Tribunal percibirán iguales emolumentos que los que correspondan a los servidores públicos de igual categoría del Tribunal Superior de Justicia del Estado, los que no podrán ser disminuidos durante su encargo.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 8°.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 Para ser Magistrado del Tribunal de Justicia Administrativa y de la Sala Especializada en materia Responsabilidad Administrativa, se deberán reunir los requisitos establecidos en el artículo 98 de la Constitución Política del Estado Libre y Soberano de Nuevo León.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 9o.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los Magistrados del Tribunal serán nombrados por un período de diez años, los que se computarán a partir de la fecha de su nombramiento. Al concluir el período para el que fueron nombrados, podrán ser considerados para nuevo nombramiento.
 
@@ -140,35 +140,35 @@ La falta definitiva de cualquiera de los Magistrados o la actualización de algu
 
 Cuando existan circunstancias especiales, entendiéndose estas por exceso en la carga de trabajo o mandato de ley, que hagan necesaria la creación de una nueva sala ordinaria, la Sala Superior deberá comunicarlo por escrito al Gobernador del Estado para que, en caso de así estimarlo conveniente, envié la propuesta del nuevo nombramiento al Congreso.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Ninguna licencia podrá concederse por más de seis meses. Las de los Magistrados, cuando no excedan de un mes, serán concedidas con goce de sueldo por la Sala Superior sin intervención, en su caso, del solicitante de la licencia; las que excedan de ese tiempo, así como las del Presidente del Tribunal, las concederá el Congreso del Estado, sin goce de sueldo.
 
 No se autorizarán licencias que tengan como propósito ocupar o desempeñar algún otro cargo ya sea a nivel federal, estatal o municipal, sea o no de elección popular.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Las faltas temporales de los Magistrados serán cubiertas por el Secretario de Estudio y Cuenta adscrito al Magistrado ausente y será designado por el Presidente del Tribunal. Las faltas temporales del Presidente del Tribunal serán cubiertas por el Magistrado que designe el propio Presidente. Si las faltas de los Magistrados son definitivas, se aplicará lo dispuesto en este Artículo entre tanto se hace la designación del nuevo Magistrado en los términos del Artículo 6 de esta Ley. Se considera que la falta de un Magistrado es definitiva, cuando ocurre por fallecimiento o se prolonga por más de seis meses.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El Tribunal tendrá un Presidente, que también lo será de la Sala Superior, quien durará en la Presidencia dos años y no podrá ser reelecto para el período inmediato.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 La elección del Presidente del Tribunal, se efectuará por los Magistrados de la Sala Superior, en sesión extraordinaria anterior a la fecha en que deba concluir el ejercicio de la Presidencia.
 
-*REFORMADO P.O. 10 SEPTIEMBRE DEL 2003.*
-
 ###### Artículo 14.
+
+*REFORMADO P.O. 10 SEPTIEMBRE DEL 2003.*
 
 Para ser Secretario General de Acuerdos, Secretario de Estudio y Cuenta, y Actuario del Tribunal, se deberán reunir los mismos requisitos que se establecen para los Magistrados, a excepción del referente a la fracción II del Artículo 8 de esta Ley, en cuyo caso bastará con poseer título de Licenciado en Derecho.
 
@@ -176,9 +176,9 @@ Para ser Secretario General de Acuerdos, Secretario de Estudio y Cuenta, y Actua
 
 Tratándose del Secretario General de Acuerdos y de los Secretarios de Estudio y Cuenta, ellos deberán contar, además, con por lo menos dos años de ejercicio profesional o práctica jurisdiccional por el mismo lapso en el Tribunal o en algún otro órgano jurisdiccional.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 Los Secretarios, Actuarios y Escribientes del Tribunal tendrán el carácter de empleados de confianza.
 
@@ -186,13 +186,13 @@ Los Secretarios, Actuarios y Escribientes del Tribunal tendrán el carácter de 
 
 Los Magistrados, Secretarios, Actuarios y demás servidores públicos, estarán impedidos para desempeñar cualquier otro cargo o empleo de la Federación, Estados o Municipios, o cualquier entidad paraestatal o paramunicipal o de particulares. Quedan exceptuados los cargos de carácter docente u honorífico. También estarán impedidos para ejercer su profesión, salvo en causa propia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE FEBRERO DE 2012*
-
 #### CAPÍTULO III · DE LA COMPETENCIA
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE FEBRERO DE 2012*
 
 ###### Artículo 17.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El Tribunal será competente para conocer de los juicios que se promuevan en contra de los actos o resoluciones que se indican a continuación, dictados, ordenados, ejecutados o que se pretenda ejecutar, por autoridades administrativas, fiscales o entidades de la Administración Pública Paraestatal o de los Municipios del Estado de Nuevo León, cuando estas últimas actúen en carácter de autoridad:
 
@@ -250,9 +250,9 @@ XIV.- Los demás que se promuevan en contra de actos o resoluciones que por su n
 
 De igual manera, el Tribunal será competente, por medio de la Sala Superior o del Magistrado de la Sala Ordinaria, según sea el caso, para conocer y resolver los recursos de revisión y queja que se promuevan conforme a lo dispuesto en los Artículos 90, 91 y 92 de esta Ley.
 
-*REFORMADO, P.O. 18 DE ENERO DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 18 DE ENERO DE 2017*
 
 La Sala Superior tendrá las siguientes atribuciones:
 
@@ -302,9 +302,9 @@ XVIII.- Conocer y resolver el recurso de Apelación previsto en el artículo 215
 
 XIX.- Las demás que señale la Ley.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 La Sala Superior estará integrada por tres Magistrados, uno de los cuales será su Presidente y será elegido de entre los que la integren.
 
@@ -312,9 +312,9 @@ De conformidad con lo establecido en el Artículo 4o. de esta Ley, las sesiones 
 
 Las resoluciones de la Sala Superior serán aprobadas por unanimidad o por mayoría de votos de sus integrantes, quienes no podrán abstenerse de votar sino cuando tengan excusa o impedimento legal. El Magistrado que disintiere de la mayoría podrá formular voto particular, el cual se insertará al final de la resolución respectiva si fuere presentado dentro de los cinco días siguientes a la fecha del acuerdo.
 
-*ADICIONADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. 01 DE FEBRERO DE 2012*
 
 Son atribuciones de los Magistrados de la Sala Superior:
 
@@ -332,9 +332,9 @@ VI. A encomienda del Presidente, elaborar los proyectos de resolución que se le
 
 #### CAPITULO IV · DEL PRESIDENTE DEL TRIBUNAL
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Son atribuciones del Presidente del Tribunal y de la Sala Superior:
 
@@ -388,9 +388,9 @@ IX.- Atender los demás asuntos de carácter ordinario no reservados a la Sala S
 
 #### CAPITULO V · DEL PERSONAL DEL TRIBUNAL
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Corresponde al Secretario General de Acuerdos del Tribunal:
 
@@ -456,9 +456,9 @@ II.- Practicar las diligencias que les encomiende la Sala y levantar las actas r
 
 III.- Las demás que le atribuyan las disposiciones legales, o disponga el Presidente del Tribunal.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 23 Bis.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 En el Tribunal habrá una Dirección de Orientación y Consulta Ciudadana que tendrá como atribuciones proporcionar de oficio o a petición de parte orientación y asesoría a los ciudadanos, ésta puede incluir adicionalmente la correspondiente a los métodos alternos para la solución de los conflictos cuando exista sometimiento expreso a los mismos, y en su caso será la responsable de la prestación del servicio relativo conforme a lo dispuesto en esta Ley y en la Ley de Métodos Alternos para la Solución de Conflictos del Estado de Nuevo León.
 
@@ -490,15 +490,15 @@ El personal del Tribunal tendrá cada año los días inhábiles y los períodos 
 
 Antes de iniciar un período de receso, el Presidente del Tribunal designará al personal que provea los trámites de asuntos urgentes durante el receso.
 
-*REFORMADA SU DENOMINACION P.O. 20 DE FEBRERO DE 2009*
-
 ### TITULO SEGUNDO · DEL PROCEDIMIENTO ORDINARIO
+
+*REFORMADA SU DENOMINACION P.O. 20 DE FEBRERO DE 2009*
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los Magistrados de las Salas Ordinarias conocerán indistintamente de los juicios que se promuevan ante el Tribunal, en los casos a que se refieren las fracciones I a XIV del Artículo 17 de esta Ley, del cumplimiento de las sentencias pronunciadas, así como de los recursos de queja que se interpongan con motivo de sus resoluciones, quienes los substanciarán y resolverán con arreglo al procedimiento que señala esta Ley; a falta de disposición expresa y en cuanto no se oponga a lo que prescribe este ordenamiento, se estará a lo dispuesto en el Código de Procedimientos Civiles para el Estado de Nuevo León.
 
@@ -530,9 +530,9 @@ En la tramitación del juicio contencioso administrativo impera el principio de 
 
 Las demandas, contestaciones, ocursos, informes y, en general, toda clase de actuaciones deberán redactarse en castellano. Los documentos que se presentaren en idioma extranjero deberán ser acompañados con la correspondiente traducción.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 Las diligencias que deban practicarse fuera del recinto del Tribunal, se encomendarán a los Actuarios o a los Secretarios. Las que deban practicarse fuera del Estado se hará mediante exhorto que se envíe al Órgano Jurisdiccional Administrativo Competente, o en su defecto, a la autoridad judicial respectiva, con residencia en aquel lugar, quien actuará conforme lo ordene su legislación.
 
@@ -548,9 +548,9 @@ Cuando las leyes o reglamentos establezcan algún recurso o medio de defensa adm
 
 Cuando la resolución recaída a un recurso administrativo no satisfaga el interés jurídico del recurrente y este la controvierta en juicio ante el Tribunal, siempre que ésta se haya pronunciado en el fondo, se entenderá que simultáneamente impugna la resolución recurrida, pudiendo hacer valer agravios no planteados en el recurso, en caso contrario, será requisito que primero se pronuncie sobre la procedencia del recurso, para que el juicio proceda contra la resolución objeto del recurso.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 Los Magistrados de oficio o a petición de parte, para hacer cumplir sus determinaciones podrán hacer uso, indistintamente, de los siguientes medios de apremio:
 
@@ -566,9 +566,9 @@ III.- Arresto hasta por treinta y seis horas; y
 
 IV.- Auxilio de la fuerza pública.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 31 Bis 1.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los Magistrados tienen el deber de mantener el buen orden y de exigir que se les guarde el respeto y consideración debidos, tanto a ellos, como a los demás servidores públicos del Tribunal, sancionando, en el acto, las faltas que se cometieren, con multas que podrán ser de cinco a ciento veinte cuotas, observando lo dispuesto por los Artículos 21 y 22 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -580,15 +580,15 @@ Pueden emplear también el uso de la fuerza pública.
 
 Si las faltas pudieren constituir delitos, se procederá contra quienes las cometieren, con arreglo a lo dispuesto en la legislación Penal del Estado.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 31 Bis 2.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Podrá el Magistrado imponer, por resolución escrita y fundada, correcciones disciplinarias a los abogados, apoderados de las partes, así como de los directores, secretarios y demás personal del Tribunal, por las faltas que cometan en el desempeño de su actividad.
 
-*ADICIONADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 31 Bis 3.
+
+*ADICIONADO, P.O. 20 DE FEBRERO DE 2009*
 
 Se entenderá por corrección disciplinaria:
 
@@ -638,9 +638,9 @@ a) La persona que pudiera ser afectada de manera directa la esfera jurídica de 
 
 b) Quien se apersone en el juicio como coadyuvante de las autoridades administrativas o fiscales, con un interés jurídico directo en la modificación o anulación de un acto favorable a un particular, o en la confirmación de uno que le es desfavorable.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Ante el Tribunal no procederá la gestión de negocios. Quien promueva a nombre de otro particular deberá acreditar que la representación le fue otorgada.
 
@@ -670,9 +670,9 @@ Cuando se trate de citación para la práctica de alguna actuación procesal, se
 
 Desde el primer escrito que presenten, los particulares deberán señalar domicilio en cualquier municipio del área metropolitana de Monterrey, comunicando el cambio del mismo para que se hagan las notificaciones personales indicadas en esta Ley. En caso de que los particulares no cumplan con las anteriores prevenciones, las notificaciones que deban ser personales se harán en la forma prevista en la fracción IV del Artículo 38 de esta Ley.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Para los efectos de esta Ley, son días hábiles todos los del año excepto los sábados y domingos; el 1° de enero, el primer lunes de febrero en conmemoración del 5 de febrero, el tercer lunes de marzo en conmemoración del 21 de marzo, el 1° y 5 de mayo, el 16 de septiembre, el 12 de octubre, el tercer lunes de noviembre en conmemoración del 20 de noviembre, el 25 de diciembre así como aquéllos en los que se suspendan las labores por acuerdo de la Sala Superior o por determinación de otras disposiciones legales.
 
@@ -792,9 +792,9 @@ Por ser de orden público el Tribunal podrá hacer valer de oficio la incompeten
 
 #### CAPITULO V · DE LA DEMANDA
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 La demanda deberá formularse por escrito y presentarse directamente ante la Oficialía de Partes del Tribunal, o por correo certificado cuando el actor tenga su domicilio fuera de los municipios de Apodaca, Juárez, General Escobedo, García, Guadalupe, Monterrey, San Pedro Garza García, San Nicolás de los Garza y Santa Catarina, Nuevo León, que integran el área metropolitana de Monterrey, en cuyo caso se tomará como fecha de presentación de la demanda, la del depósito de la misma ante la oficina de correos.
 
@@ -846,9 +846,9 @@ IX.- La manifestación de someterse o no a algún método alterno para la soluci
 
 Cuando se omitan estos requisitos, el Magistrado que conozca del asunto requerirá mediante notificación personal al demandante para que los proporcione en un plazo de cinco días, apercibiéndolo de que de no hacerlo, se tendrá por no presentada la demanda. Cuando no obstante el apercibimiento se omitiere señalar el nombre y domicilio del tercero perjudicado o los motivos por los cuales deba ser llamado con ese carácter, el Magistrado resolverá lo que corresponda en los términos de la fracción IV del Artículo 33 de esta Ley. Si no se hiciere manifestación respecto de someterse o no a un método alterno para la solución de conflictos, se entenderá que no hay voluntad para someterse a alguno de ellos, pudiéndolo hacer en cualquier etapa del procedimiento; y cuando se omitiere ofrecer o acompañar pruebas, solamente se tendrá por perdido el derecho de ofrecerlas.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 El plazo para interponer la demanda será de treinta días hábiles. Dicho término se contará desde el día siguiente al en que haya surtido efectos, conforme a la ley del acto, la notificación al accionante de la resolución o acuerdo que reclame, o al en que haya tenido conocimiento de ellos o de su ejecución, o al en que se hubiere ostentado sabedor de los mismos.
 
@@ -914,9 +914,9 @@ I.- Si encontrare motivo manifiesto o indudable de improcedencia; y
 
 II.- Si fuera obscura o irregular y habiéndose prevenido al actor para subsanarla, éste no lo hiciere en el plazo de cinco días.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 No encontrándose irregularidades en la demanda o subsanadas éstas, se admitirá y correrá traslado de ella a la parte demandada y a los terceros, emplazándolos para que la contesten dentro del término de treinta días hábiles, apercibiéndolos de que de no hacerlo se presumirán ciertos los hechos que el actor le impute de manera precisa al demandado, salvo prueba en contrario, o que por hechos notorios resulten desvirtuados.
 
@@ -954,9 +954,9 @@ Si la parte actora no da cumplimiento a un Convenio validado, la autoridad deman
 
 #### CAPITULO VI · DE LA CONTESTACION
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 El plazo para contestar la demanda será de treinta días hábiles, y para la ampliación de ésta, será de quince días hábiles y correrá individualmente a partir del día siguiente al en que surta efectos el emplazamiento. Pero si con motivo de la ampliación se incorpora a juicio como autoridad demandada alguna que no estuviere comprendida entre las señaladas en la demanda original, se le concederá un plazo de treinta días para contestar.
 
@@ -1014,15 +1014,15 @@ V.- Una copia de la contestación de la demanda y sus anexos, para el actor y, e
 
 Cuando no se adjunten los documentos, cuestionarios e interrogatorios a que se refiere este Artículo, el Magistrado los requerirá para que los presenten dentro del plazo de 5 días, apercibiéndolos que en caso de no hacerlo en tiempo se tendrá por no contestada la demanda si se trata de las referidas en las fracciones I y V de este Artículo; pero tratándose de las señaladas en las fracciones II y III, se tendrán por no ofrecidas las pruebas.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 El tercero perjudicado podrá ser señalado por las partes o comparecer por sí mismo al juicio e interponer defensas y excepciones, aportar las pruebas que considere pertinentes y formular alegatos. En todo caso deberá acreditar el interés jurídico que le asiste.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 Si la parte emplazada no contesta la demanda dentro del término legal, el Tribunal tendrá por admitidos los hechos que el actor le atribuya en forma precisa a la contraparte, salvo prueba en contrario, o que por hechos notorios resulten desvirtuados.
 
@@ -1030,9 +1030,9 @@ Si la parte emplazada no contesta la demanda dentro del término legal, el Tribu
 
 No obstante existir tercero perjudicado, los demandados podrán allanarse a la demanda, en cuyo caso se dictará la resolución correspondiente sin mayor trámite.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 En el auto en que se admita la contestación de la demanda o se tenga por no contestada, siempre y cuando ninguna de las pruebas admitidas requiera especial desahogo, se concederá a las partes un término común de diez días a fin de que formulen alegatos. Transcurrido dicho término, con alegatos o sin ellos, quedará el juicio en estado de sentencia.
 
@@ -1040,9 +1040,9 @@ Si en el caso del párrafo anterior alguna de las partes objetare de falso un do
 
 #### CAPITULO VII · DE LA IMPROCEDENCIA Y DEL SOBRESEIMIENTO
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El juicio ante el Tribunal es improcedente:
 
@@ -1110,9 +1110,9 @@ Estas causas determinan la excusa forzosa de los Magistrados.
 
 Las partes podrán recusar a los Magistrados, a los Secretarios o a los peritos del Tribunal, cuando estén en alguno de los casos de impedimento a que se refiere el Artículo anterior.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El Magistrado del Tribunal que se considere impedido para conocer de algún asunto, hará en autos la manifestación a que se refiere el Artículo anterior, y si ésta resulta procedente, la Sala Superior designará a quien deba sustituirlo en el conocimiento de dicho asunto.
 
@@ -1154,9 +1154,9 @@ II.- Cuando siendo diferentes las partes el acto impugnado sea el mismo, ya sea 
 
 III.- Cuando se impugnen actos o resoluciones que sean antecedente o consecuencia de otros, independientemente de que las partes sean o no las mismas y los agravios sean o no diversos.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 Las partes podrán promover el incidente de acumulación hasta antes de que se pronuncie la sentencia del juicio. La acumulación podrá tramitarse de oficio; sin que esta proceda respecto de juicios que se encuentren en diversa instancia.
 
@@ -1200,9 +1200,9 @@ La suspensión podrá ser revocada o modificada por el Magistrado instructor en 
 
 La suspensión se limitará a los actos, procedimientos o resoluciones que se impugnen y sus efectos. Al concederla, el Magistrado instructor procurará precisar la situación en que habrá de quedar las cosas y tomará las medidas pertinentes para conservar la materia del juicio hasta su terminación.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 Cuando a juicio del Magistrado fuera necesario garantizar el interés fiscal, la suspensión del acto reclamado se concederá previo aseguramiento del mismo, mediante certificado de depósito expedido por la Secretaría de Finanzas y Tesorería General del Estado, o con fianza otorgada por institución autorizada.
 
@@ -1214,9 +1214,9 @@ II.- Cuando se trate de persona distinta del obligado directamente al pago;
 
 III.- Cuando de acuerdo a la apreciación del Magistrado y tratándose del cobro de sumas, éstas excedan de la posibilidad del quejoso;
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 En los casos en que proceda la suspensión y pueda ocasionar daños o perjuicios a terceros, se concederá si el actor otorga garantía bastante, en las formas previstas en el artículo anterior, para reparar el daño e indemnizar los perjuicios que con aquélla se causaren, si no se obtiene sentencia favorable en el juicio.
 
@@ -1234,17 +1234,17 @@ En todos los casos, el Magistrado podrá requerir al interesado o a las partes e
 
 Para hacer efectivas las garantías otorgadas con motivo de la suspensión, el interesado deberá solicitarlo dentro de los treinta días siguientes a que cause ejecutoria la sentencia; si no lo hiciere dentro de ese término, se procederá a la devolución o cancelación de la garantía. La solicitud correspondiente se tramitará en la vía incidental.
 
-*ADICIONADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 70 Bis.
+
+*ADICIONADO, P.O. 01 DE FEBRERO DE 2012*
 
 Cuando la autoridad demandada no cumpliere la suspensión concedida, a petición de parte se le requerirá el cumplimiento. Si dentro del día siguiente al requerimiento la autoridad no cumpliere con la medida cautelar, se procederá a imponerle las medidas de apremio previstas en el Artículo 96 de esta Ley.
 
 #### CAPITULO XI · DE LAS PRUEBAS
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 En el juicio contencioso administrativo son admisibles todas las pruebas que tengan relación directa con los hechos controvertidos, excepto la confesional por posiciones a cargo de la autoridad y la petición de informes salvo que éstos se limiten a hechos que consten en documentos que obren en poder de las autoridades y las que fueren contrarias a la moral o al derecho.
 
@@ -1268,9 +1268,9 @@ a).- Cuando sea el oferente quien deba permitir el acceso, se le apercibirá que
 
 b).- Para el caso de que sea algunas de las contrapartes del oferente de la prueba, la que deba permitir el acceso, se le apercibirá que de no cumplir con tal obligación se tendrán por ciertos los hechos que se pretendan acreditar con la prueba ofrecida.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 El Magistrado instructor está facultado para calificar la pertinencia de las pruebas ofrecidas por las partes, y desechará aquellas que no se relacionen con los puntos controvertidos.
 
@@ -1280,15 +1280,15 @@ No se citará para audiencia en aquellos casos en que las pruebas ofrecidas y ad
 
 La parte que asista tardíamente a una audiencia se incorporará al procedimiento en la etapa en que ésta se encuentre, sin perjuicio de la facultad del Juez en materia de conciliación.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los Magistrados podrán decretar en todo tiempo el desahogo de cualquier diligencia probatoria que estimen necesaria para mejor proveer.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los hechos notorios no requieren de prueba y los Magistrados podrán invocarlos en sus resoluciones, aún cuando las partes no lo hubieran hecho.
 
@@ -1306,9 +1306,9 @@ Las pruebas que lo ameriten se desahogarán en la audiencia del juicio. Si no fu
 
 Cuando el desahogo de las pruebas deba realizarse fuera del Area Metropolitana de Monterrey, el Magistrado de la causa por conducto del Tribunal Superior de Justicia lo solicitará al Juez de Primera Instancia más próximo al de la localidad referida, girándole el exhorto correspondiente, acompañando los documentos, interrogatorios o cuestionarios correspondientes, debidamente calificados.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 La prueba pericial tendrá lugar en las cuestiones relativas a alguna ciencia o arte; admitida que fuera la prueba pericial se fijará un mismo plazo de diez días hábiles para que las demás partes designen al perito de su intención, así como para que todas las partes presenten a sus peritos, personalmente o por escrito, a fin de que comprueben si reúnen los requisitos legales, manifiesten que no tienen impedimento legal para emitir su dictamen y acepten el cargo, con el apercibimiento que de no hacerlo solo se considerará el peritaje de quien haya cumplido; en la inteligencia de que los peritos deberán tener título en la especialidad a que pertenezca el asunto sobre el que habrán de dictaminar, si estuviera legalmente reglamentada; si no lo estuviera, o si estándolo no fuera posible designar un perito titulado, podrán ser nombrados al efecto personas entendidas en la ciencia o arte que deberán dictaminar; debiéndose acreditar el conocimiento en la ciencia, arte u oficio con la exhibición de documentos originales o debidamente certificados.
 
@@ -1354,9 +1354,9 @@ Cuando por el enlace lógico de las pruebas rendidas y de las presunciones forma
 
 #### CAPITULO XII · DE LA AUDIENCIA DEL JUICIO
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Articulo 82.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 La audiencia del juicio deberá ser presidida, bajo pena de nulidad, por el Magistrado de la Sala Ordinaria o el Magistrado de la Sala Especializada en materia de Responsabilidad Administrativa según sea el caso o por quien los supla legalmente, y tiene por objeto:
 
@@ -1370,9 +1370,9 @@ III.- Recibir los alegatos que se formulen por escrito o de forma verbal y breve
 
 La falta de asistencia de las partes no impedirá la celebración de la audiencia.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009)(F. DE E. P.O. 20 DE MARZO DE 2009*
-
 ###### Artículo 82 Bis.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009)(F. DE E. P.O. 20 DE MARZO DE 2009*
 
 La audiencia de pruebas y alegatos deberá celebrarse en la hora y fecha señaladas para tal efecto y únicamente podrá diferirse en los supuestos siguientes:
 
@@ -1384,9 +1384,9 @@ II.- En caso fortuito o de fuerza mayor; y
 
 III.- Cuando las partes lo soliciten con cuarenta y ocho horas de anticipación siempre y cuando sea por causa grave, plenamente justificada y acordada favorablemente.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Abierta la audiencia el día y hora señalados para ello, el Magistrado, ante la fe del Secretario actuante, procederá al desahogo de la misma en el orden citado, para lo cual llamará a los litigantes, peritos, testigos y demás personas que por disposición de la Ley deban intervenir en el juicio y se determinará quiénes deban permanecer en la sala en que se celebra y quiénes en lugar separado para ser introducidos en su oportunidad.
 
@@ -1394,9 +1394,9 @@ Abierta la audiencia el día y hora señalados para ello, el Magistrado, ante la
 
 Quienes asistan a la audiencia deberán permanecer respetuosamente y en silencio mientras no estén autorizados para exponer o deban responder a las preguntas que se le formulen. No podrán provocar molestia, ofensa o adoptar comportamiento intimidatorio o provocativo contrario al decoro, ni producir disturbios o expresar de modo alguno manifestaciones o sentimientos.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009)(F. DE E. P.O. 20 DE MARZO DE 2009*
-
 ###### Artículo 83 Bis.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009)(F. DE E. P.O. 20 DE MARZO DE 2009*
 
 La audiencia del juicio una vez iniciada sólo podrá suspenderse en los siguientes casos:
 
@@ -1430,23 +1430,23 @@ IV.- Si alguna de las partes objetare de falso un documento o firma, el Magistra
 
 Tratándose de la prueba pericial, testimonial, confesional por absolución de posiciones, o cualquiera otra que requiera de especial desahogo, la audiencia podrá suspenderse cuando medie causa justificada que impida su desahogo.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Desahogadas las pruebas correspondientes en la audiencia, se recibirán los alegatos que formulen las partes.
 
 #### CAPITULO XIII · DE LA SENTENCIA
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El Magistrado deberá dictar sentencia dentro de un plazo no mayor a veinte días hábiles, contados a partir de la fecha en que se hubiere concluido la audiencia, o a partir de que hubiere concluido el término de alegatos en los casos a que se refieren los Artículos 49 y 55 de esta Ley.
 
-*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2023*
 
 Las sentencias deberán ser debidamente fundadas y motivadas, congruentes y exhaustivas.
 
@@ -1508,9 +1508,9 @@ Cuando se impugne una disposición administrativa de carácter general y el conc
 
 Si se interpuso el recurso de revisión en el caso previsto en la fracción V del Artículo 90 de esta Ley, se suspenderá el efecto de la sentencia hasta que se dicte la resolución o se ponga fin a la controversia.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 88 Bis.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las partes podrán formular Excitativa de Justicia ante el Presidente del Tribunal cuando el Magistrado Instructor no dicte sentencia dentro del plazo señalado en la ley.
 
@@ -1526,9 +1526,9 @@ Si se estima que la excitativa de justicia fue interpuesta sin motivo, se impond
 
 #### CAPITULO XIV · DE LOS RECURSOS
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 En los juicios contencioso administrativos proceden, en sus respectivos casos, los siguientes recursos:
 
@@ -1580,9 +1580,9 @@ IX.- Se dicten para la ejecución de la sentencia definitiva, en cuyo caso sólo
 
 La impugnación contra violaciones procesales que afecten las defensas del recurrente y trasciendan al sentido del fallo, o contra las demás resoluciones que se pronuncien durante el procedimiento; se hará valer como agravio en caso de que el agraviado por aquéllas interponga el recurso de revisión en términos de lo establecido en las fracciones V y VII de este precepto.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 El recurso de revisión deberá ser interpuesto por escrito con expresión de agravios, dentro del término de diez días siguientes al en que surta efectos la notificación de la resolución que se impugna. Se presentará ante el Magistrado del que emane la resolución combatida con las copias necesarias para que éste corra traslado a las demás partes en el juicio y las emplazará para que dentro de igual término expongan ante la Sala Superior del Tribunal lo que a su derecho convenga, mediante argumentos tendientes a desvirtuar los agravios expuestos por el recurrente o a mejorar las consideraciones vertidas por el Magistrado en la resolución de que se trate. Cuando no se presenten las copias a que hace referencia este Artículo, el Magistrado formulará requerimiento al recurrente para que las exhiba en un plazo de 3 días, si no obstante el requerimiento no se presentaren las copias requeridas, el Magistrado remitirá el escrito del recurso a la Sala Superior quien lo tendrá por no interpuesto.
 
@@ -1596,9 +1596,9 @@ Si al resolver el recurso de revisión se consideran fundados los agravios expue
 
 La Sala Superior, al resolver el recurso de revisión relativo a la suspensión de los actos impugnados, podrá analizar de oficio, por ser de orden público, que la concesión de la medida cautelar no cause perjuicio al interés social ni contravenga disposiciones de orden público.
 
-*ADICIONADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 91 Bis.
+
+*ADICIONADO, P.O. 01 DE FEBRERO DE 2012*
 
 Cuando a juicio de la Sala Superior resulten fundados los agravios formulados en el recurso de revisión interpuesto contra la resolución en la que se decrete el sobreseimiento, y no se actualice alguna otra causa de improcedencia o sobreseimiento, se revocará el sobreseimiento decretado y se remitirá a la Sala Ordinaria el asunto de que se trate, para el efecto de que analice y resuelva con plenitud de jurisdicción los agravios expresados en la demanda que no hayan sido estudiados con motivo del sentido de la resolución revocada.
 
@@ -1654,15 +1654,15 @@ III.- Las pronunciadas en revisión.
 
 No será necesario hacer declaración alguna para que las resoluciones causen ejecutoria en los términos del Artículo anterior.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Articulo 94.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 Cuando haya causado ejecutoria una sentencia en que se haya declarado la nulidad, el Magistrado de la Sala Ordinaria o en su caso el Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas lo comunicaran por oficio y sin demora alguna a las autoridades que hayan dictado, ejecutado, tratado de ejecutar el acto impugnado o sustituir a la autoridad que lo hizo, así como a cualquier otra autoridad que, por sus funciones, tenga que intervenir en la ejecución, para su debido cumplimiento, previniéndolas para que informen, dentro del término de quince días sobre el cumplimiento que den a la sentencia respectiva.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 En aquellos casos en que la sentencia decrete la nulidad del acto reclamado y dicha nulidad implique la cuantificación de alguna prestación económica para resarcir al accionante en su derecho violentado con el acto nulificado, la cuantificación de tales prestaciones deberá de tramitarse mediante un incidente de liquidación promovido a instancia de parte e incluso de oficio.
 
@@ -1676,9 +1676,9 @@ Una vez que obre en autos la información requerida se le dará vista al acciona
 
 Formulada que haya sido la propuesta de liquidación, se le dará vista a la parte demandada para que dentro del término de 5-cinco días hábiles formule las objeciones que considere pertinentes a la misma, aportando las probanzas que apoyen su oposición. Una vez desahogada la vista anterior, o bien transcurrido que haya sido el término concedido para ello, el Magistrado resolverá de plano el incidente dentro de los 5-cinco días siguientes.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 20 DE FEBRERO DE 2009*
 
 Si dentro del término de los quince días siguientes al en que haya causado ejecutoria una sentencia que declare la nulidad, ésta no se cumpliere, el Magistrado de oficio o a petición de parte requerirá a las autoridades señaladas en el artículo 94 que informen dentro de los cinco días siguientes, respecto al cumplimiento de la sentencia.
 
@@ -1704,135 +1704,135 @@ Las sanciones mencionadas en este Capítulo también serán procedentes cuando n
 
 #### CAPITULO XVI · DE LOS CRITERIOS DE INTERPRETACION
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los criterios de interpretación de la Ley, sustentados por la Sala Superior, serán obligatorios para el Tribunal, siempre que lo resuelto se sustente en tres sentencias no interrumpidas por otra en contrario.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Para la modificación de los criterios a que se refiere el Artículo anterior, se observarán las mismas reglas establecidas para su formación, pero perderá su obligatoriedad un criterio sustentado en tres resoluciones cuando se dicte una nueva sentencia en contrario por la Sala Superior, siempre y cuando se establezcan en ella las razones que motivaron el cambio de criterio.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Cuando los Magistrados de las Salas Ordinarias sustenten tesis contradictorias, cualesquiera de ellas o las partes que intervinieron en los asuntos correspondientes, podrán denunciar la contradicción ante la Sala Superior. Al recibir la denuncia se designará al Magistrado que formule la ponencia respectiva, a fin de decidir si efectivamente existe la contradicción, y en su caso, cuál será el criterio de interpretación que deba adoptarse.
 
 La resolución que se dicte en estos casos no afectará las situaciones jurídicas concretas derivadas de las sentencias contradictorias que fueron pronunciadas.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Los criterios de interpretación que sustente la Sala Superior, así como aquéllos que constituyan precedente y se considere de importancia, se publicarán para su vigencia en el Periódico Oficial del Estado o en el Órgano Oficial de difusión del Tribunal.
 
-*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 ### TITULO TERCERO · DEL PROCEDIMIENTO ORAL
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 #### CAPITULO I · Disposiciones generales
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 102.
 
-la Sala Ordinaria que conozca el juicio oral, substanciará y resolverá, conforme a las normas que regulan el procedimiento oral, las controversias a que se refiere el artículo 1 º de esta Ley, que se susciten por los actos administrativos referidos en el artículo 17.
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+la Sala Ordinaria que conozca el juicio oral, substanciará y resolverá, conforme a las normas que regulan el procedimiento oral, las controversias a que se refiere el artículo 1 º de esta Ley, que se susciten por los actos administrativos referidos en el artículo 17.
 
 ###### Artículo 103.
 
-El procedimiento oral se realizará fundamentalmente con base en los principios de oralidad, inmediación, abreviación, publicidad, contradicción, concentración y continuidad. En lo no previsto en este Título, y en cuanto no se oponga a lo dispuesto por el mismo, se aplicarán las disposiciones comunes de esta Ley, y de forma supletoria lo dispuesto en el Código de Procedimientos Civiles del Estado de Nuevo León.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+
+El procedimiento oral se realizará fundamentalmente con base en los principios de oralidad, inmediación, abreviación, publicidad, contradicción, concentración y continuidad. En lo no previsto en este Título, y en cuanto no se oponga a lo dispuesto por el mismo, se aplicarán las disposiciones comunes de esta Ley, y de forma supletoria lo dispuesto en el Código de Procedimientos Civiles del Estado de Nuevo León.
 
 ###### Artículo 104.
 
-Las resoluciones de carácter jurisdiccional pronunciadas en las audiencias se tendrán por notificadas, sin necesidad de formalidad alguna, a quienes estén presentes o debieron haber estado.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+
+Las resoluciones de carácter jurisdiccional pronunciadas en las audiencias se tendrán por notificadas, sin necesidad de formalidad alguna, a quienes estén presentes o debieron haber estado.
 
 ###### Artículo 105.
 
-El escrito de la demanda y de la contestación se ajustarán a las formalidades previstas, respectivamente, en los capítulos V y VI del Título Segundo de esta Ley.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
+El escrito de la demanda y de la contestación se ajustarán a las formalidades previstas, respectivamente, en los capítulos V y VI del Título Segundo de esta Ley.
+
 ###### Artículo 106.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Contestada la demanda, o transcurrido el plazo para hacerlo, el Magistrado fijará la fecha y hora para la Audiencia Preliminar, ordenando notificarla con copia de ésta, a las partes por lo menos cinco días antes de dicha audiencia, apercibiéndolos de las consecuencias previstas en el artículo 104 de esta Ley para el caso de no comparecer.
 
 Si en el escrito de contestación se hiciere valer alguna cuestión incidental, el Magistrado proveerá lo conducente en el auto respectivo, otorgándole el término de tres días a la contraparte del incidentista para que manifieste lo que a su derecho convenga, mandando en su caso, preparar las pruebas ofrecidas que así lo requieran.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 106 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2019*
 
 En el supuesto de que las pruebas ofrecidas por las partes, no requieran de un desahogo especial, se procederá a la calificación y desahogo de las mismas, en el mismo auto se les propondrá a las partes la solución de los conflictos, a través de los métodos alternos, en el entendido de que dicho derecho, se podrá solicitar mientras no se dicte sentencia, así también se concederá a las partes, el término común de diez días, para que formulen sus alegatos por escrito, transcurrido dicho término, con alegatos o sin ellos, quedará el juicio en estado de sentencia, la cual deberá dictarse bajo los términos del Capítulo XIII del Título Segundo de esta Ley.
 
 En caso de que las partes hicieran valer una cuestión incidental, o bien alguna de las mismas, objetaran de falso un documento o firma, dentro de los primeros cinco días del término para alegar, se señalará fecha para audiencia, en que deberán desahogarse las pruebas y formularse los alegatos por escrito, respecto de la objeción, hecho lo cual, quedará el juicio en estado de sentencia, si ya ha concluido el término para alegar.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 107.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La recusación será admisible hasta antes de la calificación de las pruebas en la Audiencia Preliminar.
 
 Si la recusación se declara fundada, será nulo lo actuado a partir del momento en que se interpuso la recusación.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO II · REGLAS COMUNES PARA LAS AUDIENCIAS
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 108.
 
-Las audiencias serán presididas por el Magistrado bajo pena de nulidad; serán públicas, salvo las excepciones previstas en el artículo 29 de ésta Ley y en la Ley de Acceso a la Información Pública del Estado; y se desarrollarán oralmente en lo relativo a toda intervención de quienes participen en ellas.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+
+Las audiencias serán presididas por el Magistrado bajo pena de nulidad; serán públicas, salvo las excepciones previstas en el artículo 29 de ésta Ley y en la Ley de Acceso a la Información Pública del Estado; y se desarrollarán oralmente en lo relativo a toda intervención de quienes participen en ellas.
 
 ###### Artículo 109.
 
-Salvo lo dispuesto en este Título, las promociones de las partes deberán formularse oralmente durante las audiencias.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+
+Salvo lo dispuesto en este Título, las promociones de las partes deberán formularse oralmente durante las audiencias.
 
 ###### Artículo 110.
 
-El Magistrado proveerá, en el momento y oralmente, toda cuestión que le sea planteada durante el desarrollo de las audiencias, con excepción de lo dispuesto en este Título.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
+El Magistrado proveerá, en el momento y oralmente, toda cuestión que le sea planteada durante el desarrollo de las audiencias, con excepción de lo dispuesto en este Título.
+
 ###### Artículo 111.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Se negará el acceso a cualquier persona que se presente en forma incompatible con la seriedad y los propósitos de la audiencia. Se prohibirá el ingreso a personas armadas. Así mismo no está permitido la introducción de equipo de video grabación, audio o cualquier otro medio de reproducción, incluidos los teléfonos celulares.
 
 El Magistrado que preside el debate podrá limitar el ingreso del público a una cantidad determinada de personas.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 112.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El Magistrado ejercerá el poder de policía y disciplina de la audiencia, pudiendo ordenar el desalojo de personas por razones de orden, higiene, decoro o eficacia del debate, pudiendo solicitar en su caso el auxilio de la fuerza pública.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Quienes asistan a la audiencia deberán permanecer respetuosamente y en silencio mientras no estén autorizados para exponer o deban responder a las preguntas que se les formulen.
 
 No podrán provocar molestia, ofensa o adoptar comportamiento intimidatorio o provocativo contrario al decoro, ni producir disturbios ó expresar de cualquier modo manifestaciones o sentimientos.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 114.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las partes podrán comparecer a la audiencia en forma personal, a través de un representante legal o abogado autorizado a que se refiere el artículo 34 de esta Ley, quienes deberán contar con facultades expresas para someter la solución del conflicto a un método alterno, conciliar ante el Magistrado, y suscribir, en su caso, el convenio correspondiente.
 
@@ -1840,29 +1840,29 @@ Las personas morales comparecerán por medio de sus representantes legales o por
 
 Las autoridades que sean parte del juicio podrán comparecer por sí mismas o a través de cualquiera de los Delegados acreditados en los términos del artículo 34 de la presente Ley. A éstos delegados, deberán conferírsele por escrito las mismas facultades que correspondan a los representantes legales o abogados autorizados de los particulares para la sujeción a los métodos alternos.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 115.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El Magistrado, al ordenar la citación para las audiencias, hará saber a las partes su obligación de asistir a las audiencias del procedimiento, apercibiéndolas de las consecuencias previstas en esta Ley, para el caso de no comparecer.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 116.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El Magistrado determinará el inicio y la conclusión de cada una de las etapas de las audiencias conforme a las reglas establecidas en esta ley, se tendrán por precluídos los derechos procesales que debieron ejercitarse en las anteriores, cuando no se hayan ejercitado en tiempo.
 
 La parte que asista tardíamente a una audiencia se incorporará al procedimiento en la etapa en que ésta se encuentre.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 117.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La fecha y hora de las audiencias se deberá fijar con la mayor proximidad posible para procurar la continuidad del procedimiento.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 118.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El procedimiento se desarrollará en audiencia continua y podrá prolongarse en sesiones sucesivas, hasta su conclusión. Si por la hora o por la naturaleza de las pruebas ofrecidas se determina la suspensión de la audiencia, ésta se reanudará al día siguiente hábil, continuando durante los días consecutivos que fueren necesarios hasta su conclusión.
 
@@ -1882,83 +1882,83 @@ En todos estos casos, el Magistrado decidirá la suspensión y anunciará el dí
 
 Cuando exista causa de fuerza mayor en el funcionamiento del Tribunal, la Sala Superior razonará el período de la suspensión de las audiencias en trámite y publicará el período de suspensión y la fecha de reanudación en el Periódico Oficial del Estado.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 119.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las audiencias se registrarán por video grabación, audio grabación o cualquier medio idóneo, a juicio del Magistrado, para dar fe pública, haciendo posible garantizar la fidelidad e integridad de la información, la conservación y reproducción de su contenido, y su acceso al mismo de quienes de acuerdo a la Ley tuvieren derecho a ello.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 120.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Al inicio de cada audiencia el secretario hará constar oralmente en el registro a que hace referencia el artículo anterior, la fecha, hora y el lugar de realización, el nombre del Magistrado y los demás servidores públicos de la Sala y personas que intervendrán.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 121.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las partes que intervengan en el desarrollo de las audiencias deberán rendir previamente protesta de que se han conducido y se conducirán con verdad durante el procedimiento; para tal efecto, el secretario dará lectura íntegra de las disposiciones del Código Penal que tipifican y sancionan el delito de falsedad en declaraciones y en informes dados a una autoridad, apercibiéndolos de las penas que se imponen a quienes declaran con falsedad; igualmente les hará saber que en caso de conducirse con falsedad, el Magistrado procederá de oficio a dar vista al Ministerio Público, a fin de que inicie la averiguación correspondiente.
 
 La protesta así rendida surtirá efectos en todas las intervenciones que realice quien protestó durante las actuaciones del procedimiento.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 122.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Durante el desarrollo de las audiencias el Magistrado deberá imponer el orden y, en su caso, las correcciones disciplinarias a que se refiere el artículo 31 Bis 3 de esta Ley, oyendo en ese mismo acto en defensa a las personas a quienes se les impongan, resolviendo enseguida el confirmar, modificar o dejar sin efecto dicha medida.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 123.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El secretario deberá certificar mediante acta el medio óptico o magnético en donde se encuentre grabada la audiencia respectiva, así como identificar dicho medio con el número de expediente. Asimismo, deberá tomar las medidas necesarias para evitar que pueda alterarse.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 124.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las partes podrán solicitar copia simple o certificada, de las actas o los registros, o parte de ellos, que obren en el procedimiento, la que deberá ser certificada mediante acta que para tal efecto se levante.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 125.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La conservación de los registros estará a cargo de la Sala Ordinaria que los haya generado. Cuando por cualquier causa se dañe el soporte material del registro afectando su contenido, el Magistrado ordenará reemplazarlo, en todo o en parte, por una copia fiel, que obtendrá de quien la tuviere si no dispone de ella directamente.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 126.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La nulidad de una actuación deberá reclamarse en la misma audiencia y a más tardar en la audiencia subsecuente bajo pena de quedar validada de pleno derecho. La producida en la Audiencia de Juicio deberá reclamarse durante ésta, antes de que el Magistrado pronuncie la sentencia definitiva.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 127.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El Magistrado tendrá, durante la celebración de las audiencias la facultad de decretar un receso por el tiempo que estime conveniente, para solucionar los problemas técnicos que para el registro electrónico del juicio se presenten, así como para solventar cualquiera otra contingencia que se llegare a suscitar.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO III · DE LA AUDIENCIA PRELIMINAR
+
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 Artículo 104.
 
-*REFORMADO P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 128.
+
+*REFORMADO P.O. 27 DE JUNIO DE 2014*
 
 La Audiencia Preliminar se llevará a cabo con o sin la asistencia de las partes, sancionando con una multa hasta por el monto establecido en el artículo 31 Bis 1 de esta Ley, a quien no comparezca sin justa causa calificada por el Magistrado.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 129.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La audiencia preliminar no podrá suspenderse o diferirse, salvo en los casos previstos en los artículos 118 y 164 de esta Ley.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 130.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La Audiencia Preliminar tendrá por objeto:
 
@@ -1972,37 +1972,37 @@ IV.- Establecer los acuerdos probatorios y calificar las pruebas ofrecidas por l
 
 V.- Fijar fecha y hora para la Audiencia de Juicio.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 131.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Al inicio de la audiencia preliminar, una vez que el secretario lleve a cabo lo referido en el artículo 120 de esta Ley, cada parte expondrá a manera de alegato de apertura una síntesis de su pretensión y las consideraciones en las que se sustenta, iniciando el actor, continuando las demás partes en el orden que precise el Magistrado.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 132.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Si asisten las partes, el Magistrado les propondrá someterse a un método alterno de solución de conflictos, y únicamente si están de acuerdo con esta vía, se procederá conforme a la Ley de Métodos Alternos para la Solución de Conflictos suspendiéndose en este momento la audiencia, solicitando a la Dirección de Orientación y Consulta Ciudadana su intervención con forme a lo dispuesto en los artículos 23 Bis fracción IV y 49 de esta Ley.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 133.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Si las partes no llegan a un convenio que establezca la solución total del conflicto, a través de un método alterno o de conciliación ante el Magistrado, se procederá, aún de oficio, a establecer la procedencia o improcedencia del juicio, para lo cual calificará, en su caso, las pruebas relativas a las causales de improcedencia y sobreseimiento a que se refieren los artículos 56 y 57 de esta Ley.
 
 En caso de que las pruebas no requieran diligencia especial, se escucharán los alegatos, primero, del actor y, de existir, del tercero perjudicado y posteriormente, del demandado. Si con motivo de las causales de improcedencia y sobreseimiento, el juicio se sobreseyere total o parcialmente, el Magistrado dará a conocer dentro de los tres días siguientes la sentencia interlocutoria correspondiente y ordenará que ésta se engrose con las consideraciones sostenidas en la audiencia, dentro de los tres días siguientes, la cual deberá ser notificada a las partes en los términos del artículo 38 de esta Ley.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 134.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 En caso de que resulten infundadas total o parcialmente las causales de improcedencia y sobreseimiento o si no se propone o advierte alguna, el Magistrado procederá a desahogar las pruebas relacionadas con las cuestiones incidentales que en su caso las partes hubieren planteado; para posteriormente escuchar sus alegatos, y, en su oportunidad, dictar la resolución correspondiente al incidente de que se trate, en los términos previstos en el artículo anterior.
 
 Si el incidente de que se trata tiene relación con las pruebas que atañen al fondo del asunto planteado en el juicio principal, las pruebas que en su caso se hayan admitido dentro de dicho incidente, se desahogarán después de que hayan sido calificadas las del principal.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 135.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Depurado el procedimiento tanto de las causales de improcedencia como de las cuestiones incidentales planteadas por las partes, el Magistrado podrá formular proposiciones a las partes para que concreticen acuerdos probatorios.
 
@@ -2010,31 +2010,31 @@ Las partes podrán solicitar al Magistrado que tenga por acreditados ciertos hec
 
 Una vez efectuado lo anterior, el Magistrado precisará los acuerdos probatorios a los que hayan llegado las partes, fijará el objeto del procedimiento y los hechos controvertidos.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 136.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Una vez que hayan sido fijados los hechos controvertidos que no hayan sido materia de un acuerdo probatorio previo, el Magistrado procederá a calificar únicamente las pruebas ofrecidas por las partes que se refieran al fondo de la controversia, admitiendo, para su trámite, las que considere pertinentes de acuerdo con los artículos 71 y 72 de esta Ley.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 137.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Si no hay pruebas que requieran de diligencia especial para su desahogo o habiéndolas se puedan desahogar en la propia audiencia, el Magistrado dará por concluida la Audiencia Preliminar, y de ser posible iniciará de inmediato la Audiencia de Juicio. En caso contrario, mandará preparar aquéllas que requieran de diligencia especial, y una vez hecho lo anterior, fijará la fecha y hora para la Audiencia de Juicio, a la que deberán concurrir las partes, así como los testigos y peritos, en caso de que se hayan ofrecido y admitido las pruebas respectivas.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 138.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Dentro de la etapa de preparación de las pruebas, podrá desahogarse la inspección judicial y la pericial, así como solicitarse los informes y enviar los exhortos para el desahogo de aquellas probanzas que lo requieran.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO IV · DE LA AUDIENCIA DE JUICIO ORAL
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 139.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La Audiencia de Juicio tendrá por objeto:
 
@@ -2052,15 +2052,15 @@ IV.- Escuchar los alegatos que verbalmente formulen las partes del juicio.
 
 V.- Derogada. P.O. 01 DE FEBRERO DE 2012
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 La Audiencia de Juicio se llevará a cabo con o sin la asistencia de las partes, sancionando con una multa hasta por el monto establecido en el artículo 31 Bis 1 de esta Ley, a quien no comparezca sin justa causa calificada por el Magistrado.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 141.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La Audiencia de juicio se sujetará a las siguientes reglas:
 
@@ -2076,31 +2076,31 @@ V.- El Magistrado ordenará la práctica de las pruebas, dirigirá el debate y e
 
 VI.- El Magistrado deberá impedir que las alegaciones se desvíen hacia aspectos no pertinentes o inadmisibles pero sin coartar los derechos de las partes. También podrá limitar el tiempo de uso de la palabra a las partes que debieren intervenir durante el juicio, fijando límites máximos igualitarios para todas ellas o interrumpiendo a quienes hicieren uso manifiestamente abusivo de su facultad, también aplicará las correcciones disciplinarias, a que se refiere el artículo 31 Bis 3 de esta Ley, para mantener el orden y el decoro durante el debate y garantizar la eficaz realización del mismo.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 142.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Dentro de la Audiencia de Juicio se desahogarán las pruebas y las partes formularán su alegato de clausura en forma oral, hecho lo cual, quedará el negocio en estado de sentencia, dictándose el fallo dentro de los cinco días hábiles siguientes, notificándose a las partes en los términos del artículo 38 de esta Ley.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO V · REGLAS GENERALES PARA LAS PRUEBAS
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 143.
 
-Las partes no podrán invocar, leer, ni incorporar como prueba al procedimiento oral, antecedente alguno relacionado con la proposición, discusión, aceptación o rechazo, procedencia, o revocación de un método alterno hecho valer.
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
-*REFORMADA, P.O. 01 DE FEBRERO DE 2012*
+Las partes no podrán invocar, leer, ni incorporar como prueba al procedimiento oral, antecedente alguno relacionado con la proposición, discusión, aceptación o rechazo, procedencia, o revocación de un método alterno hecho valer.
 
 ###### Artículo 144.
 
+*REFORMADA, P.O. 01 DE FEBRERO DE 2012*
+
 Las diligencias de desahogo de pruebas que deban verificarse fuera de la oficina de la Sala Ordinaria de Juicio Oral, podrán ser realizadas por el Magistrado Instructor o por el funcionario del Tribunal que éste designe, videograbadas por personal técnico adscrito al Tribunal y certificadas de conformidad con lo dispuesto para el desarrollo de las audiencias en la Sala.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 145.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El ofrecimiento, la admisión, el desahogo y la valoración de las pruebas, se sujetará a las reglas establecidas para ello en esta Ley, salvo lo dispuesto en este Título.
 
@@ -2108,19 +2108,19 @@ Las pruebas serán valoradas por el Magistrado según la sana crítica, pero no 
 
 La valoración de la prueba en la sentencia requerirá el señalamiento del o de los medios de prueba mediante los cuales se dieren por acreditados cada uno de los hechos y circunstancias que se dieren por probados. Esta motivación deberá permitir la reproducción del razonamiento utilizado para alcanzar las conclusiones a que llegare la sentencia.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO VI · DE LA PRUEBA CONFESIONAL
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 146.
 
-La prueba confesional por posiciones deberá sujetarse a lo dispuesto en el artículo 71 de esta Ley, misma que deberá ser ofrecida desde el escrito de demanda o contestación, exhibiéndose el pliego por duplicado cada uno de ellos en un sobre cerrado; en caso de incumplimiento se procederá en los términos de la última parte del artículo 47 de esta Ley.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
+La prueba confesional por posiciones deberá sujetarse a lo dispuesto en el artículo 71 de esta Ley, misma que deberá ser ofrecida desde el escrito de demanda o contestación, exhibiéndose el pliego por duplicado cada uno de ellos en un sobre cerrado; en caso de incumplimiento se procederá en los términos de la última parte del artículo 47 de esta Ley.
+
 ###### Artículo 147.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Llegado el momento para el desahogo de la prueba confesional, estando presentes las partes, la oferente formulará, en forma oral, únicamente las posiciones a que se refiere el artículo anterior y oyendo previamente a la parte absolvente, el Magistrado procederá a la calificación individual de las posiciones en el acto mismo en que se formulen, procediendo el absolvente a responder las posiciones calificadas de legales.
 
@@ -2128,13 +2128,13 @@ En caso de que la absolvente no asista, el Magistrado abrirá el pliego y la ten
 
 En el supuesto de que el oferente de la prueba confesional no comparezca a la audiencia de juicio, en forma personal o a través de representante legal o abogado autorizado, en los supuestos a que se refiere el artículo 113 de esta Ley, no se desahogará la prueba confesional, perdiendo el derecho de hacerlo con posterioridad.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO VII · DE LA PRUEBA TESTIMONIAL
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 148.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Al ofrecerse la prueba testimonial, no será necesario acompañar interrogatorio escrito. El desahogo de la prueba testimonial se sujetará a las siguientes formalidades:
 
@@ -2152,9 +2152,9 @@ V.- La omisión de objeción se entenderá como renuncia al derecho de objetar l
 
 VI.- Una vez concluido el interrogatorio de las partes, el Magistrado podrá, si así lo considera pertinente, dirigir al testigo todas aquellas preguntas destinadas a obtener aclaraciones o adiciones a su dicho.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 149.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Los testigos deberán ser presentados a la audiencia por la parte oferente; y únicamente cuando ésta manifieste su imposibilidad para hacerlo, lo comunicará oralmente al Magistrado, razonando su dicho, en la audiencia preliminar, resolviendo el Magistrado, en ese momento, lo procedente.
 
@@ -2162,9 +2162,9 @@ Cuando se trate de testigos que deban ser citados por el Magistrado, la citació
 
 No obstante lo anterior, si no fuera posible hacer que el testigo comparezca a rendir su declaración, la prueba testimonial no será desahogada, declarándose deserta la misma.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 150.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Una vez que el testigo rinda su declaración, sólo podrá ausentarse del recinto oficial cuando el Magistrado lo autorice.
 
@@ -2172,9 +2172,9 @@ En la audiencia, los testigos no podrán comunicarse entre sí, ni ver, oír o s
 
 La comparecencia del testigo a la audiencia a que fuere citado, constituirá justificación cuando su presencia fuere requerida simultáneamente para dar cumplimiento a obligaciones laborales, educativas o de otra naturaleza y no le ocasionará consecuencias jurídicas adversas bajo circunstancia alguna.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 151.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 En el procedimiento oral no existirán testigos inhábiles.
 
@@ -2184,19 +2184,19 @@ Todo testigo dará razón pormenorizada de los hechos sobre los cuales declarare
 
 La declaración de una sola persona se valorará, en lo conducente conforme a las reglas previstas en esta Ley.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO VIII · DE LA PRUEBA INSTRUMENTAL
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 152.
 
-Es instrumento público el registro del procedimiento oral; probará el modo en que se desarrolló la audiencia o diligencia correspondiente, la observancia de las formalidades, las personas que hubieran intervenido, las resoluciones pronunciadas por el Magistrado y los actos que se llevaron a cabo; y tendrá valor probatorio para los efectos del procedimiento, de los recursos y requerimientos que correspondan, excepto si se prueba que fue alterado.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
+Es instrumento público el registro del procedimiento oral; probará el modo en que se desarrolló la audiencia o diligencia correspondiente, la observancia de las formalidades, las personas que hubieran intervenido, las resoluciones pronunciadas por el Magistrado y los actos que se llevaron a cabo; y tendrá valor probatorio para los efectos del procedimiento, de los recursos y requerimientos que correspondan, excepto si se prueba que fue alterado.
+
 ###### Artículo 153.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Los documentos que presenten las partes podrán ser impugnados vía incidental en los términos previstos en los artículos 164 y 165 de esta Ley.
 
@@ -2204,13 +2204,13 @@ Los documentos que presenten las partes podrán ser impugnados vía incidental e
 
 Derogado. P.O. 01 DE FEBRERO DE 2012.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO IX · DE LA PRUEBA PERICIAL
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 155.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 La prueba pericial se desahogará con la intervención del perito nombrado por la parte oferente.
 
@@ -2218,67 +2218,67 @@ La designación de perito por la parte oferente deberá efectuarse desde la dema
 
 Admitida la prueba pericial, en la Audiencia Preliminar, las demás partes podrán, sin ser obligatorio, designar el perito de su intención, para que rinda el dictamen por separado.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 156.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 De no cumplirse los requisitos del artículo anterior, se tendrá por no hecha la designación del perito, precluyendo el derecho para hacerla posteriormente y por lo tanto será desestimada la prueba.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 157.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Los peritos designados por las partes deberán comparecer a aceptar el cargo conferido, en un plazo de tres días hábiles, contados a partir del día siguiente al en que se tenga por admitida dicha prueba.
 
 De no cumplirse con lo anterior, se tendrá por no hecha la designación del perito, precluyendo el derecho para nombrar otro con posterioridad.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 158.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Sin perjuicio del deber del perito o peritos de concurrir a declarar ante el Magistrado acerca de su dictamen, éste deberá entregarse por escrito, con la finalidad de ponerlo en conocimiento de la parte contraria, por lo menos diez días antes de la celebración de la audiencia de juicio.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 159.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Los peritos se sujetarán a las disposiciones establecidas en los artículos 149 y 151 de la presente Ley.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 160.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Los peritos no podrán ser inhabilitados.
 
 No obstante, durante la audiencia podrán dirigírseles preguntas orientadas a determinar su objetividad e idoneidad, así como el rigor técnico o científico de sus conclusiones.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 161.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Si a la audiencia mencionada en el artículo anterior los peritos designados por las partes, que habiendo aceptado el cargo, no asisten o no rinden su dictamen en el plazo fijado, se tendrá por no ofrecido dicho dictamen.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 162.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 No será aplicable al procedimiento oral lo dispuesto en el artículo 84, fracción II de esta Ley.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 #### CAPÍTULO X · DE LOS INCIDENTES
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 163.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Son cuestiones incidentales todas aquellas que, no constituyendo una causal de improcedencia o de sobreseimiento, en los términos de los artículos 56 y 57 de esta Ley, son accesorias del litigio principal y constituyen un obstáculo cuya previa resolución es indispensable para posteriormente resolver la controversia en cuanto al fondo.
 
 Ningún incidente suspenderá el procedimiento principal y todos se substanciarán en la misma pieza de autos.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 164.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Cuando se trate de cuestiones, hechos o circunstancias que pudieran llegar a constituir materia de un incidente y que puedan advertirse desde la notificación de la demanda o de la contestación, deberán necesariamente plantearse en el escrito de contestación de demanda, tratándose de las autoridades demandadas o del tercero perjudicado; y dentro del término de tres días siguientes al de la notificación del auto en que se tenga por contestada la demanda y se fije fecha y hora para la Audiencia Preliminar, por lo que corresponde al demandante.
 
@@ -2298,9 +2298,9 @@ En la etapa a que se refiere el párrafo anterior, el Magistrado instructor mand
 
 III.- Las pruebas admitidas deberán desahogarse en la Audiencia Preliminar, dentro de la etapa relativa a las cuestiones incidentales, debiendo observarse en su caso, lo previsto en el segundo párrafo del artículo 135 de esta Ley. Concluido el desahogo de dichas pruebas, el Magistrado escuchará los alegatos de las partes, en el orden que determine. Enseguida dictará la resolución correspondiente si fuere posible; en caso contrario, citará a las partes para dictarla dentro del término de tres días.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 165.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Cuando dentro del desarrollo de las Audiencias se susciten cuestiones, hechos o circunstancias, distintas de las previstas en el primer párrafo del artículo anterior, y que ameriten la interposición de un incidente, se procederá como sigue:
 
@@ -2316,17 +2316,17 @@ V.- Desahogadas las pruebas, el Magistrado escuchará los alegatos de las partes
 
 Las cuestiones incidentales planteadas por las partes, notoriamente dilatorias, frívolas e improcedentes, se desecharán de plano y además se sancionará con multa de cincuenta a trescientas cuotas.
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
-
 ###### Artículo 166.
+
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
 
 Si se opone la incompetencia de la Sala Ordinaria que, en su caso, conozca, del Juicio Oral, alegando que quien debe conocer del asunto lo es una de las otras Salas Ordinarias, el Magistrado turnará a la Sala Superior del Tribunal el escrito respectivo para que ésta proceda en los términos de lo previsto en el Artículo 18 fracción VII de esta Ley.
 
 La Sala Superior dictará resolución, en un término de diez días, en la que determinará cuál de las Salas Ordinarias es la competente para conocer del asunto.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 167.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 En caso de que se haga valer la acumulación de juicios, o ésta se advierta de oficio, el Magistrado informará de inmediato al Magistrado que conoce del procedimiento que se pretende acumular, para efecto de que no se pronuncie sentencia definitiva, en tanto no quede resuelta la misma.
 
@@ -2334,23 +2334,23 @@ En caso de que se haga valer la acumulación de juicios, o ésta se advierta de 
 
 Cuando dentro del incidente de acumulación, se advierta que uno de los juicios, respecto de los cuales se invoque la conexidad de causa, no corresponda a la competencia de la Sala Ordinaria que, en su caso, conozca del Juicio Oral, y de proceder dicho incidente se ordenará que se acumule al juicio que se sigue en forma escrita.
 
-*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
-
 ### Titulo Cuarto · DEL TRIBUNAL VIRTUAL ADMINISTRATIVO
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
+*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 #### Capitulo Único · Disposiciones generales
 
-*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2009*
 
 ###### Artículo 168.
 
+*REFORMADO, P.O. 01 DE FEBRERO DE 2012*
+
 Se entenderá por Tribunal Virtual Administrativo el sistema de procesamiento de información, electrónico o virtual, que permite la substanciación de asuntos jurisdiccionales ante el Tribunal; conforme a los lineamientos de operación previstos en esta Ley o en el Código de Procedimientos Civiles para el Estado, de aplicación supletoria.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 169.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 El promovente, al presentar su demanda, podrá hacer la solicitud expresa de substanciar el procedimiento mediante el Tribunal Virtual Administrativo.
 
@@ -2360,9 +2360,9 @@ Las partes podrán solicitar la autorización por sí o persona autorizada en lo
 
 De igual manera el demandado y en su caso los terceros perjudicados, al contestar su demanda, podrán hacerlo mediante el Tribunal Virtual Administrativo con la reserva antes enunciada. Las partes se reservarán la posibilidad de presentar en cualquier momento algún otro tipo de promoción por escrito ante la autoridad que conozca el asunto.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 170.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Para efectos de presentar cualquier tipo de promoción mediante el Tribunal Virtual Administrativo se deberán observar los siguientes requisitos:
 
@@ -2376,9 +2376,9 @@ IV. Tratándose de varios interesados se deberá señalar sus respectivos nombre
 
 V. Deberá presentarse una solicitud por expediente.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 171.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Para efecto de la presente Ley, se deberán tomar en cuenta las siguientes definiciones:
 
@@ -2400,51 +2400,51 @@ Notificación Electrónica: proceso mediante el cual se dan a conocer las actuac
 
 Expediente Electrónico: Es el conjunto de documentos digitalizados, promociones electrónicas y resoluciones realizadas en los sistemas del Tribunal, almacenados en sus bases de datos siendo una copia fiel del expediente físico.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 172.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las actuaciones jurisdiccionales que se archiven electrónicamente, serán autentificadas mediante dispositivo físico o digital que provean las autoridades jurisdiccionales con respecto de los mismos.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 173.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las promociones que se presenten por las partes a través del Tribunal Virtual Administrativo en días u horas inhábiles, se tendrán por recibidas al momento hábil siguiente, exceptuándose de lo anterior, las promociones sujetas a término legal.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 174.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Las copias certificadas de constancias jurisdiccionales, obtenidas del Tribunal Virtual Administrativo, serán autorizadas por el secretario que las expida.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
-
 ###### Artículo 175.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2009*
 
 Los registros electrónicos generados y publicados en el Tribunal Virtual Administrativo, harán fe una vez cotejados los mismos con los que obren en el expediente electrónico del cual se refiera haber sido obtenidos por el oferente.
 
-*ADICIONADO, CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2013*
-
 ### TITULO QUINTO · DEL PROCEDIMIENTO CONTENCIOSO
+
+*ADICIONADO, CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2013*
 
 ADMINISTRATIVO MUNICIPAL
 
-*ADICIONADO, LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2013*
-
 #### CAPITULO ÚNICO
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
+*ADICIONADO, LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2013*
 
 ###### ARTÍCULO 176.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 El Tribunal de Justicia Administrativa Municipal, fungirá como Órgano Descentralizado de la Administración Pública Municipal, materialmente Jurisdiccional, con autonomía plena y Jurisdicción para dictar fallos.
 
 La integración, funcionamiento y atribuciones del Tribunal de Justicia Administrativa Municipal, se sujetará a lo establecido en el presente Capítulo y a esta Ley.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 177.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Los Municipios que así lo determinen, y cuenten con capacidad económica, técnica y humana, podrán constituir un Tribunal de Justicia Administrativa Municipal, mediante acuerdo de las dos terceras partes de los integrantes del Ayuntamiento que decida su creación, debiendo garantizar el cumplimiento de los elementos y principios necesarios para que se administre justicia en el orden municipal, como son:
 
@@ -2460,9 +2460,9 @@ El Tribunal Municipal residirá en el Municipio de que se trate y su domicilio s
 
 El Municipio que no tenga su propio Tribunal de Justicia Administrativa, deberá sujetarse a la competencia del Tribunal de Justicia Administrativa del Estado.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 178.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 El Tribunal Municipal será uninstancial y estará integrado de la siguiente forma:
 
@@ -2474,35 +2474,35 @@ Conforme su presupuesto lo permita, para el debido cumplimiento de sus funciones
 
 El Tribunal Municipal constituido como Sala Ordinaria Colegiada tendrá un Presidente designado entre los Magistrados que integren la Sala y durará en la Presidencia un año y no podrá ser electo por los dos años siguientes a su designación. El cargo de la Presidencia del Tribunal Municipal será rotativo entre sus miembros.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 179.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Los Magistrados del Tribunal de Justicia Administrativa, serán propuestos por el Presidente Municipal, aprobados por las dos terceras partes de los integrantes del Ayuntamiento, y ratificados por las dos terceras partes de los integrantes del Congreso del Estado; si la propuesta realizada por el Presidente Municipal es rechazada por el Congreso del Estado, el Presidente Municipal deberá realizar una nueva propuesta en un término no mayor de 15 días naturales, siguiendo el procedimiento señalado en este Artículo.
 
 Los Magistrados del Tribunal de Justicia Administrativa Municipal no representan a quienes los designa, por lo que ejercerán su función con independencia e imparcialidad.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 180.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Los Magistrados del Tribunal Municipal recibirán un emolumento que no excederá las dos terceras partes de lo que perciba el Presidente Municipal del Ayuntamiento de que se trate; los demás servidores públicos adscritos al Tribunal percibirán los ingresos que acuerde el Tribunal y no podrán ser disminuidos durante su encargo.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 181.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Para ser Magistrado del Tribunal de Justicia Administrativa Municipal, se deben cumplir los requisitos establecidos en las fracciones I, II, III y IV del Artículo 8 de la presente Ley; así como no haber desempeñado algún cargo de elección popular en el Ayuntamiento, de Secretario o Director en la Administración Municipal de que se trate, cuando menos los dos años previos al día de su nombramiento.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 182.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Los Magistrados del Tribunal serán nombrados por un período de cinco años, los que se computarán a partir de la fecha de su nombramiento. Al concluir el período, podrán ser considerados por única vez para nuevo nombramiento, para lo cual deberán ser ratificados por el Congreso del Estado.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 183.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Son causas de terminación del cargo de Magistrado, las siguientes:
 
@@ -2518,15 +2518,15 @@ V. Cumplir setenta y cinco años de edad.
 
 Con la anticipación de tres meses para concluir el cargo de Magistrado que deba ser sustituido, el Presidente Municipal presentará propuesta de designación del nuevo Magistrado, al Ayuntamiento, para que el Congreso del Estado decida lo que corresponda conforme al procedimiento establecido en la presente Ley. De no presentarse la propuesta, el Congreso del Estado requerirá al Ayuntamiento para que formule su propuesta.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 184.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 El Tribunal de Justicia Administrativa Municipal, una vez que esté constituido e instalado será el único competente para conocer y resolver las controversias que los particulares planteen y que se refieran a actos de la Autoridad Municipal, con excepción de los casos en que el Magistrado Unitario se excuse de conocer de algún asunto, quien lo turnará a la Oficialía de Partes del Tribunal de Justicia Administrativa del Estado de Nuevo León.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 185.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Las licencias de los Magistrados del Tribunal Municipal, cuando no excedan de un mes serán con goce de sueldo y concedidas por acuerdo de sus integrantes sin la intervención del solicitante, en el caso del Magistrado Unitario su licencia será concedida por el Ayuntamiento; las que excedan de ese tiempo serán concedidas sin goce de sueldo. Ninguna licencia podrá concederse por más de seis meses.
 
@@ -2534,9 +2534,9 @@ No se autorizarán licencias que tengan como propósito ocupar o desempeñar alg
 
 Ante la falta definitiva de cualquiera de los Magistrados, se procederá conforme a lo dispuesto en el Artículo 183 de esta Ley.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 186.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Al Tribunal de Justicia Administrativa Municipal, le es aplicable todo lo previsto en la presente Ley, respecto a la organización, atribuciones y funcionamiento del Tribunal de Justicia Administrativa del Estado de Nuevo León, en cuanto sea de su competencia y que no se oponga a lo previsto en este Capítulo.
 
@@ -2548,15 +2548,15 @@ Las atribuciones de la Sala Superior del Tribunal Estatal, las de su Presidente,
 
 Las resoluciones interlocutorias y definitivas se resolverán en Pleno.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 187.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 El Magistrado Unitario conocerá de todos los juicios que se promuevan ante el Tribunal; en el caso de los Magistrados de la Sala Ordinarias Colegiada, conocerán por ponencia y turno.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 188.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 El Procedimiento Administrativo, incluyendo todas sus etapas procesales, los términos legales que habrán de servir de base para el desarrollo del procedimiento, el procedimiento de ejecución de las sentencias, los Incidentes, así como la suspensión de los actos impugnados, deberá estarse a lo previsto en esta Ley.
 
@@ -2564,31 +2564,31 @@ El Tribunal Municipal procurará el uso de los métodos alternos para la soluci�
 
 Este servicio será prestado de acuerdo con los lineamientos que establezca el Tribunal Municipal, quien podrá instaurar el procedimiento establecido en el Capítulo de la Audiencia de Juicio Oral de la presente Ley.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 189.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 Desde el primer escrito que presenten, los particulares deberán señalar domicilio en el Municipio donde resida el Tribunal, comunicando el cambio del mismo para que se hagan las notificaciones personales indicadas en esta Ley. En caso de que los particulares no cumplan con la prevención anterior, las notificaciones que deban ser personales se harán en la forma prevista en la fracción IV del Artículo 38 de esta Ley.
 
 Los escritos de las partes se presentarán directamente en la Oficialía de Partes del Tribunal.
 
-*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 190.
+
+*ADICIONADO, P.O. 12 DE ABRIL DE 2013*
 
 En los juicios promovidos ante los Tribunales Municipales, no procede recurso alguno.
 
-*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
-
 ### TITULO SEXTO · DE LA SALA ESPECIALIZADA EN MATERIA DE RESPONSABILIDAD ADMINISTRATIVA
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
+*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
 
 #### CAPITULO ÚNICO
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
 
 ###### Artículo 191.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 El Tribunal de Justicia Administrativa, a través de la Sala Especializada en materia de Responsabilidades Administrativas, será el órgano competente, para imponer las sanciones a los servidores públicos por las responsabilidades administrativas que la ley determine como faltas administrativas graves, así como a los particulares que participen en los actos vinculados con dichas responsabilidades, fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o al patrimonio de los entes públicos estatales o municipales, así como conocer de los asuntos derivados de las sanciones administrativas que emitan otras autoridades.
 
@@ -2596,35 +2596,35 @@ En los asuntos relacionados con Faltas administrativas graves o Faltas de partic
 
 Bajo ninguna circunstancia se entenderá que la atribución del Tribunal para imponer sanciones a particulares por actos u omisiones vinculadas con faltas administrativas graves, se contrapone o menoscaba la facultad que cualquier ente público posea para imponer sanciones a particulares en los términos de la legislación aplicable.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 192.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 La Sala Especializada en materia de Responsabilidades Administrativas impondrá a los particulares vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, de conformidad con lo establecido en la Ley General de Responsabilidades Administrativas.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 193.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Las sanciones administrativas aplicables a las personas jurídicas, se extenderán en el ámbito administrativo a los propietarios, tenedores, y administradores y personas con poder de mando. También podrá ordenarse la suspensión de actividades, disolución o intervención de la persona jurídica cuando se trate de faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos, estatales o municipales, siempre que se acredite la participación de sus órganos de administración, decisión o vigilancia, o de sus socios, accionistas, dueños o personas con poder de mando, en aquellos casos en que se advierta que la persona jurídica es utilizada de manera sistemática para participar en la comisión de hechos de corrupción o faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea definitiva.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Articulo 194.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Para sancionar las faltas administrativas graves en que se acredite la participación particulares y personas jurídicas, la ley considerará la capacidad económica de los responsables y la cuantía de la afectación.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Articulo 195.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Los órganos encargados de la investigación y sanción deberán guardar la confidencialidad de las denuncias ciudadanas y el anonimato de los denunciantes, serán resguardados con las medidas de índole técnico y organizativo necesarias que garanticen la seguridad de los datos personales y eviten su alteración, perdida, transmisión y acceso no autorizado, dichas medidas serán adoptadas en relación con el menor o mayor grado de protección que ameriten los datos personales conforme a la ley de la materia.
 
 Además, no le serán oponibles las disposiciones dirigidas a proteger la secrecía de la información en materia fiscal o la relacionada con operaciones de depósito, administración, ahorro e inversión de recursos monetarios.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018) (F. DE E. P.O. 09 DE MARZO DE 2018*
-
 ###### Artículo 196.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018) (F. DE E. P.O. 09 DE MARZO DE 2018*
 
 La Sala Especializada en materia de Responsabilidad Administrativa, además de lo señalado en la fracción VI del artículo 17 de esta Ley, tendrá las siguientes facultades:
 
@@ -2662,9 +2662,9 @@ XV. (DEROGADA, P.O. 02 DE OCTUBRE DE 2026)
 
 XVI. Las señaladas en las demás leyes como competencia exclusiva de la sala especializada en materia responsabilidad administrativa.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 197.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 El Magistrado de la Sala especializada en materia de Responsabilidad Administrativa, formará parte del Comité Coordinador del Sistema Estatal Anticorrupción; y para efectos de esta Ley tendrá las siguientes atribuciones:
 

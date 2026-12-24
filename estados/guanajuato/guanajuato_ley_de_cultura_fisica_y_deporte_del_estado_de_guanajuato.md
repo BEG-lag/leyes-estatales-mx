@@ -819,9 +819,9 @@ La construcción de instalaciones deportivas deberá realizarse con las especifi
 
 Instalaciones deportivas para personas con discapacidad y para adultos mayores
 
-*REFORMADO, P.O. 30-10-2025*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 30-10-2025*
 
 El estado y los municipios, deberán revisar que en la construcción y acondicionamiento de las instalaciones y espacios para la realización del deporte, se garantice el acceso y servicio para las personas con discapacidad, el deporte adaptado, inclusivo y de adultos mayores, en los términos de las leyes en la materia.
 

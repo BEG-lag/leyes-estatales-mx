@@ -179,9 +179,9 @@ II. Multa.
 
 La amonestación se aplicará a las autoridades que de manera involuntaria incurran en infracciones a la presente Ley, siempre y cuando sea la primera vez que cometa la falta.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 La multa se aplicará a las autoridades que reincidan en alguna infracción a la presente Ley, así como a las personas que incumplan lo establecido en los artículos 6, 7 y 8 de este ordenamiento legal, misma que podrá ser hasta por el equivalente a mil veces el valor diario de la Unidad de Medida y Actualización y se procederá al decomiso de los artículos que reproduzcan ilícitamente el Escudo.
 
@@ -189,9 +189,9 @@ La multa se aplicará a las autoridades que reincidan en alguna infracción a la
 
 Las sanciones pecuniarias que se apliquen constituirán créditos fiscales a favor del erario público estatal.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 En caso de que las personas reincidan en la infracción a los artículos 6, 7 y 8 de la presente Ley, se duplicará la multa impuesta con anterioridad, hasta por el equivalente a dos mil veces el valor diario de la Unidad de Medida y Actualización.
 

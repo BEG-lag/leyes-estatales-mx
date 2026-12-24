@@ -400,9 +400,9 @@ La obligación fiscal nace cuando se realizan las situaciones jurídicas o de he
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 34 bis.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
 
 Se causarán honorarios por concepto de entrega de notificaciones por requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales. Serán pagados por el notificado por un monto equivalente a 1.215 UMAs.
 
@@ -460,9 +460,9 @@ La falta de pago de un crédito fiscal en la fecha o dentro del plazo establecid
 
 Las contribuciones o aprovechamientos cuyo pago se haya omitido y que las autoridades fiscales determinen como consecuencia del ejercicio de sus facultades de comprobación, así como de los demás créditos fiscales, deberán pagarse o garantizarse, junto con sus accesorios, dentro de los quince días siguientes a aquél en que haya surtido efectos su notificación.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 40.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
 
 Los adeudos por contribuciones o accesorios podrán pagarse a plazos, en una sola exhibición o en parcialidades, previa autorización de las Autoridades Fiscales, a solicitud por escrito de los obligados. El plazo que al efecto se autorice no podrá ser mayor de veinticuatro meses.
 
@@ -1160,9 +1160,9 @@ Cuando por un acto o una omisión se incurra en varias infracciones a las que co
 
 Los ingresos que el Municipio obtenga por la aplicación de multas y sanciones establecidas en disposiciones reglamentarias, así como en otros ordenamientos de carácter hacendario, se enterarán de conformidad con los montos que establezcan los ordenamientos que las contengan.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 93.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 La infracción en cualquier forma a las disposiciones fiscales, diversa a las previstas en este Capítulo, se sancionará con multa de 6.07 a 121.53 UMAs.
 
@@ -1352,9 +1352,9 @@ c) Imprima u ordene imprimir formas de control fiscal o emita u ordene la emisi�
 
 d) Altere documentación oficial o expida una falsa en cualquier tipo de trámite del orden fiscal.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 112.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 Se impondrá prisión de seis meses a tres años y se impondrá multa de 36.46 a 607.65 UMAs, a quien entregue u ofrezca dinero o dádivas a los servidores públicos municipales, para incurrir en alguno de los delitos previstos por este Título.
 
@@ -1438,9 +1438,9 @@ El pago del Impuesto Predial será semestral y se realizará dentro de los meses
 
 (REFORAMADO, G.O. 31 DE DICIEMBRE DE 2018) Por acuerdo de Cabildo el plazo para el pago del impuesto predial podrá prorrogarse durante el mes de febrero, comunicándolo al H. Congreso, con un descuento hasta del 20% a quienes realicen el pago anual en una sola exhibición.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Están exentos del pago del Impuesto Predial los bienes de dominio público de la Federación, del Estado y del Municipio, salvo que estos bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines distintos de los de su objeto público.
 
@@ -1460,9 +1460,9 @@ Las personas mayores de sesenta años, contribuyentes de este impuesto, que no s
 
 El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento del cincuenta por ciento en el pago de esta contribución a madres solteras que sean jefas de familia, así como a las víctimas indirectas de los delitos de desaparición forzada de personas y desaparición cometida por particulares, siempre que reúnan los requisitos señalados en el párrafo anterior. En este caso, la tesorería municipal informará al Congreso del Estado y al Órgano de Fiscalización Superior sobre el acuerdo referido. A estos descuentos no se podrá adicionar el descuento señalado en el artículo 118 de este Código.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 122.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
 
 El impuesto anual a pagar no podrá ser menor a 6.08 UMAs, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -1828,9 +1828,9 @@ VI. Retener y enterar el impuesto que corresponda, conforme a los artículos 154
 
 VII. Proporcionar constancia de retención de impuestos a la persona que obtenga el premio.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 159.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 No causarán este impuesto la Federación, los Estados, los Municipios, los Partidos Políticos en los términos de la legislación electoral correspondiente, los organismos públicos descentralizados de la Administración Pública Estatal y Federal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública, y las asociaciones de asistencia y beneficencia pública legalmente constituidas, así como las asociaciones religiosas. Tampoco se causará este impuesto cuando los premios en forma global no superen el valor equivalente a 486.12 UMAs.
 
@@ -1898,9 +1898,9 @@ La Tesorería podrá nombrar interventores para vigilar el cumplimiento de las o
 
 #### CAPÍTULO VI · DE LA CONTRIBUCIÓN ADICIONAL SOBRE INGRESOS MUNICIPALES
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 169.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 Es objeto de esta contribución, la realización de pagos por concepto de impuestos, derechos y productos que establece este Código.
 
@@ -1946,9 +1946,9 @@ Son sujetos de este impuesto las personas físicas o morales que obtengan ingres
 
 La base de este impuesto será el valor catastral del inmueble o el valor de operación consignado en escritura pública, si este último es mayor.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 177.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Este impuesto se causará, liquidará y pagará aplicando a la base gravable determinada la tasa de dos punto cinco al millar.
 
@@ -1956,9 +1956,9 @@ Este impuesto se causará, liquidará y pagará aplicando a la base gravable det
 
 El pago de este impuesto deberá efectuarse en la Tesorería correspondiente al domicilio del bien a fraccionar, dentro de los veinte días siguientes a la fecha en que se hubiere causado.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 179.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 Las disposiciones de este Capítulo afectarán exclusivamente el suelo objeto de la enajenación.
 
@@ -2082,9 +2082,9 @@ Derogado.
 
 ##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 200.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse de propietario y del domicilio señalado en los mismos.
 
@@ -2694,9 +2694,9 @@ VI. Por uso de frigoríficos, después de transcurridas veinticuatro horas del i
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas, fosas o nichos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
-
 ###### Artículo 229.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2019*
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten la prestación de los servicios que señala el artículo anterior, quienes pagarán, en Unidades de Medida y Actualización, las cuotas siguientes:
 
@@ -3038,13 +3038,13 @@ VII. Por ocupación temporal de la vía pública o áreas municipales a vendedor
 
 El estacionamiento en la vía pública se pagará mediante utilización de parquímetros, por hora o fracción a razón de 0.152 UMAs.
 
-*ADICIONADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 #### CAPÍTULO XIV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
+*ADICIONADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 ###### Artículo 247 Bis.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
 Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en UMAs, los siguientes derechos:
 
@@ -4778,9 +4778,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 445.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 

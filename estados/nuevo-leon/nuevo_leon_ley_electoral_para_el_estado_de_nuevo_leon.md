@@ -127,15 +127,15 @@ VI. Estar prófugo de la justicia, desde que se dicte la orden de aprehensión h
 
 VII. Estar condenado por sentencia que haya causado ejecutoria, a la suspensión o pérdida de los derechos políticos, en tanto no exista rehabilitación.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Son elegibles para los cargos de Diputados, Gobernador y para ser miembro de un Ayuntamiento los ciudadanos que reúnan los requisitos contenidos en los artículos 47, 82 y 122 y que no se encuentren contemplados en los supuestos de los artículos 48, 84 y 124 párrafo segundo de la Constitución Política del Estado de Nuevo León, así como que no hayan sido sentenciado por el delito de violencia política contra las mujeres en razón de género, de violencia familiar, delitos sexuales y por delitos que atenten contra la obligación alimentaria, en los términos del artículo 38 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Para formar parte de la planilla propuesta para integrar un Ayuntamiento, se deberán cumplir, al momento del registro, los requisitos que establezca la Constitución Política del Estado para ser miembro de dicho cuerpo colegiado.
 
@@ -147,9 +147,9 @@ Para el caso de los aspirantes a integrar un Ayuntamiento, quienes ocupen un car
 
 Los municipios son la base de la división territorial y de la organización política de los Estados gobernado cada una por un ayuntamiento de elección popular y directa a través de planillas integradas por un Presidente Municipal y el número de regidores y síndicos que establezca la Ley. Cada municipio ejerce de forma libre su gobierno a través de ayuntamientos que son autónomos entre sí, por lo que las elecciones de cada Ayuntamiento están desvinculadas entre sí y las candidaturas registradas en uno no pueden afectar a las candidaturas registradas en otro.
 
-*ADICIONADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 10 bis.
+
+*ADICIONADO, P.O. 10 DE JULIO DE 2017*
 
 No se considera desvío de recursos públicos para el beneficio electoral de su candidatura en términos de lo establecido en el artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, el uso del personal, vehículos, equipo y demás elementos de seguirdad (sic) necesarios, que estén designados para la protección de funcionarios públicos que se encuentren en los casos previstos en el artículo 124 párrafo primero de la Constitución Política del Estado de Nuevo León.
 
@@ -1087,13 +1087,13 @@ VI. Haber dejado de cumplir con los requisitos necesarios para obtener el regist
 
 VII. Las demás que establezca esta Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 10 DE JULIO DE 2017*
-
 #### CAPITULO TERCERO · DE LAS COALICIONES, CANDIDATURAS COMUNES, LOS FRENTES Y LAS FUSIONES
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 10 DE JULIO DE 2017*
 
 ###### Artículo 73.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 En los procesos electorales, los partidos tendrán derecho a postular candidatos, fórmulas o planillas en coalición con otros partidos en los términos establecidos en la Ley General de Partidos Políticos y en esta Ley.
 
@@ -1165,9 +1165,9 @@ En el caso de coalición, independientemente de la elección para la que se real
 
 Los partidos políticos coaligados deberán presentar los escritos de protesta y los medios de impugnación señalados en esta Ley y en las leyes generales aplicables, a través de un representante común. Tratándose de asuntos no relacionados con la coalición, esta disposición no restringe los derechos de los partidos políticos para actuar en lo particular contra actos o resoluciones que consideren les cause agravio.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 El convenio de coalición, para la elección de Gobernador, de Diputados Locales o de uno o varios Ayuntamientos contendrá, además de lo establecido en la Ley General de Partidos Políticos, lo siguiente:
 
@@ -1205,27 +1205,27 @@ En lo relativo a la revisión y aprobación de los gastos efectuados en las prec
 
 Los partidos políticos locales que formen parte de una coalición, conservarán su registro en los términos que establece la Ley General de Partidos Políticos y demás disposiciones legales.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Los partidos de nuevo registro no podrán convenir coaliciones o candidaturas comunes con otro partido político antes de la conclusión de la primera elección inmediata posterior a su registro según corresponda.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 1.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 La candidatura común es la unión de dos o más partidos políticos, sin mediar coalición, para postular al mismo candidato a Gobernador, o planillas para Ayuntamiento, cumpliendo los requisitos de esta Ley.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 2.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Los partidos políticos tendrán derecho a postular candidaturas comunes para la elección de Gobernador o para planillas de Ayuntamientos, para lo cual deberán suscribir un convenio firmado por sus representantes y dirigentes, mismo que presentarán para su registro ante el Presidente de la Comisión Estatal Electoral, a más tardar treinta días antes del inicio del periodo de precampaña de la elección de que se trate.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 3.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 El convenio de candidatura común deberá contener:
 
@@ -1239,9 +1239,9 @@ IV. Indicar las aportaciones en porcentajes de cada uno de los partidos para gas
 
 V. Para las elecciones de los Ayuntamientos, determinar el partido político al que pertenecerán las candidaturas en caso de resultar electas.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 4.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Al convenio de candidatura común se acompañará lo siguiente:
 
@@ -1249,23 +1249,23 @@ I. El compromiso por escrito de que los partidos políticos postulantes de la ca
 
 II. Las actas que acrediten que los partidos aprobaron de conformidad con sus estatutos, la firma del convenio de candidatura común para la elección que corresponda.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 5.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 La Comisión Estatal Electoral, dentro de los cinco días siguientes a la presentación de la solicitud de registro del convenio de candidatura común, deberá resolver lo conducente sobre la procedencia del mismo y publicará su acuerdo en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 6.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Los partidos políticos que postulen candidaturas comunes no podrán postular candidatos propios ni de otros partidos políticos para la elección que convinieron la candidatura común.
 
 Los partidos políticos que postulen candidaturas comunes deberán sujetarse en materia de prerrogativas, obligaciones, financiamiento, gastos de campaña, representación, y asignación de tiempo en radio y televisión a las reglas generales de coaliciones establecidas en esta ley y en las leyes generales en materia electoral.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 81 bis 7.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Para los efectos de la representación ante los órganos electorales, del financiamiento, asignación de tiempos de radio y televisión y de la responsabilidad en materia electoral, civil y penal, los partidos políticos que postulen candidaturas comunes mantendrán su autonomía y serán responsables de sus actos.
 
@@ -1405,9 +1405,9 @@ La etapa de la jornada electoral se inicia a las ocho horas del día de la elecc
 
 La etapa de resultados y de declaración de validez de las elecciones se inicia con la remisión de los paquetes que contienen la documentación electoral a las Comisiones Municipales Electorales y a la Comisión Estatal Electoral, y concluye con los cómputos y declaraciones que realicen ambos organismos electorales, o las resoluciones que, en su caso, emita el Tribunal Electoral del Estado, una vez que causen ejecutoria.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 La Comisión Estatal Electoral abrirá su período ordinario de actividad electoral durante los primeros siete días de octubre del año anterior al de la jornada electoral y lo hará mediante una sesión pública en la que se procederá a:
 
@@ -1729,9 +1729,9 @@ La Comisión Estatal Electoral designará bajo su dependencia una Mesa Auxiliar 
 
 En cada municipio se designará una mesa auxiliar de cómputo por cada cabecera distrital que la autoridad electoral competente determine.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Las Mesas Auxiliares de Cómputo serán integradas por tres ciudadanos y un suplente común, designados por la Comisión Estatal Electoral. Estos deberán reunir los requisitos que se establecen para los integrantes de las Comisiones Municipales Electorales. Los partidos políticos y coaliciones contendientes en cada Municipio podrán nombrar un representante y un suplente en cada Mesa Auxiliar de Cómputo, por lo menos quince días antes de la jornada electoral. Los representantes de los partidos políticos y coaliciones deberán ser sufragantes en el Municipio de que se trate.
 
@@ -1927,9 +1927,9 @@ Los integrantes de las Mesas Directivas de Casilla deberán rendir ante la autor
 
 En los casos de elecciones extraordinarias, para la integración, ubicación y designación de las Mesas Directivas de Casilla se estará a lo previsto para las elecciones ordinarias conforme a la legislación aplicable y las disposiciones normativas que al efecto establezcan el Instituto Nacional Electoral y la Comisión Estatal Electoral.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Cada partido político podrá acreditar dos representantes propietarios y un suplente común ante las Mesas Directivas de las Casillas, quienes tendrán a su cargo la función de vigilar el desarrollo de la jornada electoral desde la instalación de la casilla hasta el escrutinio y cómputo, así como del levantamiento de las actas correspondientes, teniendo además derecho a firmar y a recibir un ejemplar legible de las mismas para el partido y para cada uno de los candidatos o fórmulas de candidatos correspondientes. En caso de coaliciones y candidaturas comunes cada partido conservará su propia representación ante las Mesas Directivas de Casilla.
 
@@ -2111,9 +2111,9 @@ La Comisión Estatal Electoral observará los demás reglamentos y acuerdos que 
 
 #### CAPITULO SEGUNDO · DEL REGISTRO DE CANDIDATOS
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 El derecho de solicitar el registro de candidaturas a cargos de elección popular corresponde a los partidos políticos, así como a los ciudadanos que soliciten su registro como candidatos independientes en los términos de la presente Ley. Ningún ciudadano podrá registrarse para diferentes cargos de elección popular en un mismo proceso.
 
@@ -2123,17 +2123,17 @@ Las campañas darán inicio sesenta y tres días antes de la jornada electoral.
 
 La conclusión de las campañas será tres días antes del día de la jornada electoral y solamente podrán realizarlas los candidatos que cuenten con el registro debidamente aprobado por la Comisión Estatal Electoral, y se encuentren dentro de los plazos de campaña.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 143 bis.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 Los partidos políticos promoverán y garantizarán la paridad entre los géneros en la postulación de candidaturas a los cargos de elección popular para la integración del Congreso del Estado y de los Ayuntamientos, en los términos establecidos en la presente Ley.
 
 La Comisión Estatal Electoral, en el ámbito de sus competencias, tendrá facultades para rechazar el registro del número de candidaturas de un género que exceda la paridad, fijando al partido un plazo improrrogable para la sustitución de las mismas. En caso de que no sean sustituidas no se aceptarán dichos registros.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 143 bis 1.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 Para garantizar la paridad entre géneros en el caso de la postulación de candidaturas a los cargos de elección popular para la integración del Congreso del Estado, no podrá haber más del cincuenta por ciento de candidaturas de un mismo género.
 
@@ -2147,9 +2147,9 @@ Para el caso de las diputaciones plurinominales, los partidos políticos postula
 
 Las coaliciones deberán observar las mismas reglas de paridad de género que los partidos políticos, aún cuando se trate de coaliciones parciales o flexibles, en cuyo caso, las candidaturas que registren individualmente como partido no serán acumulables a las de la coalición y consecuentemente, las que registren como coalición, no serán acumulables a las que registren individualmente como partido político para cumplir con el principio de paridad.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 La solicitud de registro de candidaturas deberá señalar el partido político, coalición o candidatura común que las postulen y los siguientes datos de los candidatos:
 
@@ -2177,9 +2177,9 @@ La Comisión Estatal Electoral podrá contar con herramientas tecnológicas que 
 
 En el Estado sólo serán válidas las acciones afirmativas que se establecen en esta ley.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2021*
-
 ###### Artículo 144 bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2021*
 
 Los partidos políticos y coaliciones deberán postular cuando menos una fórmula de candidatas o candidatos propietario y suplente a Diputados al Congreso del Estado, integrada por personas con discapacidad.
 
@@ -2191,9 +2191,9 @@ Las entidades políticas deberán presentar ante la Comisión Estatal Electoral,
 
 En caso de que la postulación de las candidaturas a las que refiere este artículo se realice a través de una coalición, se tendrá por cumplida la obligación para los partidos políticos integrantes de dicha coalición.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 144 bis 1.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Cada partido político o coalición, en su caso, deberá postular cuando menos una fórmula de candidaturas a Diputaciones al Congreso del Estado de Nuevo León, integrada por personas propietarias y suplente que se autodescriben como indígenas.
 
@@ -2221,9 +2221,9 @@ Los partidos políticos y en su caso, candidaturas independientes, deberán cump
 
 En caso de que la postulación de las candidaturas a las que refiere este artículo se realice a través de una coalición, se tendrá por cumplida la obligación para los partidos políticos integrantes de dicha coalición.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 144 bis 2.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 Los partidos políticos y coaliciones deberán postular cuando menos el veinte por ciento del total de sus candidaturas para las elecciones de Diputaciones Locales y Ayuntamientos a personas que tengan entre veintiuno a treinta y cinco años.
 
@@ -2235,9 +2235,9 @@ En todo caso, en el conjunto de postulaciones realizadas por un partido polític
 
 Para el caso de los partidos políticos que participan en coalición podrán ser acumulables las postulaciones de candidaturas que realicen a través de la coalición y las que realicen en lo individual.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 144 bis 3.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 Los partidos políticos y coaliciones deberán postular cuando menos una fórmula de candidatos propietario y suplente a Diputados al Congreso del Estado, integrada por personas que se autoadscriban como integrantes de la comunidad LGBTTTIQ+.
 
@@ -2265,15 +2265,15 @@ No se considerará que ejercen su derecho de reelección previsto en el artícul
 
 Los Diputados que pretendan ejercer el derecho de elección consecutiva podrán hacerlo por cualquier principio, pero en el caso de ser un Diputado de mayoría relativa que pretende ser postulado de nuevo por mayoría relativa, deberá hacerlo por el mismo distrito electoral por el que contendió con excepción de lo previsto en el artículo 145 bis de esta ley.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2023*
-
 ###### Artículo 145 bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2023*
 
 Cuando el Instituto Nacional Electoral realice procesos de Distritación, en los términos establecidos por la Constitución y la Ley General de la materia, y se modifiquen de cualquier forma los distritos electorales locales; los diputados locales electos por el principio de mayoría relativa podrán acceder al derecho de elección consecutiva en el proceso electoral inmediato por cualquier distrito electoral que abarque cuando menos una sección electoral que haya formado parte del distrito anterior por el cual fue electo.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Las candidaturas para la renovación de Ayuntamientos se registrarán por planillas ordenadas, completas e integradas por los nombres de los candidatos a Presidente Municipal, Regidores y Síndicos, con los respectivos suplentes de éstos dos últimos, en el número que dispone la Ley de Gobierno Municipal del Estado de Nuevo León y observando lo que establece el artículo 10 de esta Ley.
 
@@ -2281,9 +2281,9 @@ Las candidaturas para la renovación de Ayuntamientos se registrarán por planil
 
 Los partidos políticos y coaliciones deberán cumplir con la paridad de forma vertical, horizontal y transversal en la postulación de candidaturas a los ayuntamientos del estado en los términos de esta Ley. Los aspirantes a una candidatura independiente deberán cumplir con la paridad vertical en los mismos términos.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 146 bis.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 La paridad vertical en la postulación de candidaturas para los ayuntamientos del estado consiste en que en ningún caso la postulación de candidaturas a regidurías y sindicaturas para la renovación de un ayuntamiento deberá contener más del cincuenta por ciento de personas candidatas propietarias de un mismo género, con excepción del supuesto en que cuando el resultado de la suma de regidurías y sindicaturas sea impar, el género mayoritario será diferente al de la candidatura a la Presidencia Municipal.
 
@@ -2293,15 +2293,15 @@ Las listas de candidaturas de las planillas para Ayuntamientos se integrarán po
 
 Para el caso de aquellos municipios a los que les correspondan dos sindicaturas, la postulación podrá realizarse sin seguir la alternancia que se determinó desde las regidurías, pero respetando en estas el principio de paridad de género.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 146 bis 1.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 La paridad horizontal en la postulación de candidaturas para los ayuntamientos del estado consiste en que los partidos políticos deberán registrar un cincuenta por ciento de la totalidad de postulaciones que realicen de candidaturas a las presidencias municipales con géneros distintos; con la salvedad de que cuando sea un número impar, la candidatura excedente será para el género femenino.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 146 bis 2.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 La paridad transversal en la postulación de candidaturas para los ayuntamientos del estado consiste en que en ningún caso será admitido que, en la postulación de candidaturas a presidencias municipales, tenga como resultado que ni al género femenino, ni masculino le sean asignados exclusivamente aquellos municipios en los que el partido haya obtenido los porcentajes de votación más bajos.
 
@@ -2317,9 +2317,9 @@ III. Para los partidos políticos que participan por primera vez en la elección
 
 Las coaliciones deberán observar las mismas reglas de paridad de género que los partidos políticos, aun cuando se trate de coaliciones parciales o flexibles, en cuyo caso, las candidaturas que registren individualmente como partido no serán acumulables a las de la coalición y consecuentemente, las que registren como coalición, no serán acumulables a las que registren individualmente como partido político para cumplir con el principio de paridad.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 147.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 La Comisión Estatal Electoral recibirá de los partidos políticos, de las coaliciones, candidaturas comunes y de los candidatos independientes las listas de los candidatos con su documentación correspondiente, devolviendo sellado y fechado el duplicado de las listas.
 
@@ -2417,9 +2417,9 @@ La propaganda de los candidatos, partidos políticos o coaliciones en los medios
 
 Los partidos políticos, las coaliciones y los candidatos que realicen propaganda electoral deberán evitar que en ella se infiera ofensa, difamación o calumnia que denigre a los candidatos, partidos políticos, coaliciones, instituciones o terceros.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 La propaganda que en el curso de una campaña difundan por medios gráficos o impresos los partidos políticos, las coaliciones y sus candidatos deberán de abstenerse de expresiones que calumnien a las personas, discriminen o constituyan actos de violencia política contra las mujeres en razón de género en términos de esta Ley y demás aplicables. La Comisión Estatal Electoral está facultada para solicitar al órgano competente federal la suspensión inmediata de los mensajes en radio y televisión contrarios a esta disposición, así como el retiro de cualquier otra propaganda por dichos medios.
 
@@ -2713,9 +2713,9 @@ II. Obtención del respaldo ciudadano; y
 
 III. Declaratoria de procedencia, en su caso, para quienes tendrán derecho a ser registrados como candidatos independientes.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 197.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Dentro de los treinta días posteriores a la primera sesión que inicia la etapa de preparación del proceso electoral, la Comisión Estatal Electoral aprobará los Lineamientos y la Convocatoria para que los interesados que lo deseen y cumplan con los requisitos correspondientes, participen en el procedimiento de registro para contender como aspirantes a candidatos independientes a un cargo de elección popular.
 
@@ -2807,9 +2807,9 @@ La Comisión Estatal Electoral aprobará el formato de la cédula de respaldo ci
 
 El formato de la cédula de respaldo ciudadano será entregado a los aspirantes a candidato independiente el día previo al inicio de la etapa de obtención de dicho respaldo.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 204.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Para Gobernador, la cédula de respaldo que presenten los aspirantes a candidatos independientes deberá contener la firma de una cantidad de ciudadanos que representen al menos el equivalente al uno punto cinco por ciento de la lista nominal del Estado, con corte al treinta de septiembre del año previo al de la elección, y dicho respaldo deberá estar conformado por electores de por lo menos veintiséis Municipios del Estado, que representen al menos el uno por ciento de ciudadanos que figuren en la lista nominal de cada uno de ellos.
 
@@ -2945,9 +2945,9 @@ Los aspirantes que sin haber obtenido la declaratoria para registrarse como cand
 
 CANDIDATURAS INDEPENDIENTES
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 212.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Para obtener su registro, los aspirantes a candidatos independientes que hayan obtenido la declaratoria en los términos del Capítulo anterior, de manera individual en el caso de Gobernador, mediante fórmulas o planillas para el caso de Diputados o integrantes de los Ayuntamientos, respectivamente, deberán presentar su solicitud dentro de los plazos establecidos a que haya lugar para los candidatos de los partidos políticos o coaliciones que correspondan.
 
@@ -3415,15 +3415,15 @@ A las dieciocho horas del día siguiente al de la jornada electoral, las Comisio
 
 Cuando hubiere necesidad de trasladar los paquetes electorales por haberse instalado en diverso inmueble la Mesa Auxiliar de Cómputo, la Comisión Municipal Electoral deberá levantar acta circunstanciada y solicitar el apoyo de los elementos de Seguridad Pública, así como hacerlo oportunamente del conocimiento de los representantes de los partidos políticos, a fin de que quienes así lo quieran, presencien el desarrollo de este procedimiento.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 257.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Cuando la totalidad de las secciones electorales de un municipio sean parte del mismo distrito electoral, el cómputo parcial se hará en la Mesa Auxiliar de Cómputo de dicho municipio.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 258.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 En el caso de los municipios que tienen secciones electorales que corresponden a distritos cuyas cabeceras se ubican en municipio diverso, las Comisiones Municipales Electorales entregarán los paquetes electorales de las elecciones de Diputados y Gobernador a la Mesa Auxiliar de Cómputo correspondiente a la cabecera del distrito.
 
@@ -3549,9 +3549,9 @@ III. El partido político que hubiere obtenido el mayor número de diputaciones 
 
 IV. Conforme al segundo párrafo del artículo 46 de la Constitución Política del Estado, a ningún partido político se le podrán asignar más de veintiséis Diputaciones por ambos principios; además tampoco a ningún partido se le podrán asignar más de catorce diputaciones por el principio de representación proporcional.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 264.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Entre los partidos con derecho a Diputaciones de representación proporcional se asignarán hasta dieciséis representantes de ese carácter en el Congreso del Estado.
 
@@ -3599,9 +3599,9 @@ Además, a ningún partido se le podrán asignar más de catorce diputaciones po
 
 En la integración de la Legislatura, el porcentaje de representación de un partido político no podrá ser menor al que hubiere recibido menos ocho puntos porcentuales.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 267.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Si en la aplicación de los diferentes elementos de asignación, algún partido o coalición hubiere alcanzado veintiséis diputaciones o un porcentaje del total de la legislatura que exceda en ocho puntos su votación efectiva, su votación dejará de ser considerada al momento de completarlas, rehaciendo las operaciones de cálculo de los elementos de asignación a efecto de seguir la repartición de las Diputaciones restantes entre los demás partidos.
 
@@ -3665,9 +3665,9 @@ La Comisión Municipal Electoral computará en sesión plenaria la suma de los r
 
 ##### SECCIÓN 2 · DE LA CALIFICACIÓN
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 270.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Declarada electa la planilla que hubiere obtenido la mayoría, se asignarán de inmediato las regidurías de representación proporcional que señala el artículo 121 de la Constitución Política del Estado, a las planillas que:
 
@@ -3717,9 +3717,9 @@ III. Si después de aplicar el Cociente Electoral quedaran Regidurías por aplic
 
 Exclusivamente a las planillas que no obtengan la mayoría ni la primera minoría se les asignará una Regiduría más, si hubieren obtenido más de dos veces el porcentaje mínimo, siempre y cuando la cantidad total de Regidores de representación proporcional no sea superior a los de mayoría, ni que la planilla que haya obtenido la primera minoría resulte con igual o menor número de Regidores de representación proporcional que otra planilla.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 271 bis.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 Una vez concluido el ejercicio de distribución de regidurías de representación proporcional, habiendo asignado los géneros en el orden de las listas, la Comisión Municipal Electoral verificará si existiera alguna desigualdad en el número de hombres y mujeres en la integración total del Ayuntamiento por ambos principios, mayoría relativa y representación proporcional.
 
@@ -3731,9 +3731,9 @@ En caso de empate entre varias opciones políticas susceptibles de ajuste dentro
 
 La única excepción para que no se efectué el ajuste por género a que se refiere el presente artículo, es el caso en que la postulación derive de un convenio de coalición en el que el partido político de que se trate sólo haya postulado una candidatura en la lista de regidurías de la planilla, y no cuente con alguna otra de género distinto con la que pueda efectuarse la compensación correspondiente.
 
-*REFORMADO, P.O. 10 DE JULIO DE 2017*
-
 ###### Artículo 272.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2017*
 
 Si en la asignación de las Regidurías por repartir éstas resultaran insuficientes, se dará preferencia a la planilla que haya obtenido el mayor número de votos.
 
@@ -4375,9 +4375,9 @@ La contravención a los imperativos de la presente Ley por cualquier persona, pa
 
 Cuando alguno de los sujetos señalados en este artículo sea responsable de las conductas relacionadas por violencia política contra las mujeres en razón de género, contenidas en el artículo 333 Bis, así como en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia y Ley General de Acceso de las Mujeres a una Vida Libre de Violencia será sancionado en los términos de lo dispuesto en el artículo 348 Bis según corresponda.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 333 Bis.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 La violencia política contra las mujeres en razón de género, dentro del proceso electoral o fuera de éste, constituye una infracción a la presente Ley por parte de los sujetos de responsabilidad señalados en el artículo 333 de esta Ley, y se manifiesta, entre otras, a través de las siguientes conductas:
 
@@ -4585,9 +4585,9 @@ Los aspirantes, precandidatos o candidatos que sean sancionados con la negativa 
 
 En caso de pérdida de la candidatura, los partidos conservaran el derecho de realizar las sustituciones que procedan.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 348.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 En los términos de la Ley de Responsabilidades Administrativas del Estado de Nuevo León, el superior jerárquico, Contraloría u órgano interno de control correspondiente impondrá multa de quinientos a mil quinientos días de salario mínimo general vigente para la ciudad de Monterrey, al servidor público que:
 
@@ -4619,9 +4619,9 @@ VII. La difusión, por cualquier medio, de propaganda gubernamental dentro del p
 
 El superior jerárquico a que se refiere este artículo, deberá comunicar a la Comisión Estatal Electoral las medidas que haya adoptado en el caso, así como la sanción que de encontrar responsabilidad se haya aplicado.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 348 Bis.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 A quien cometa violencia política contra las mujeres en razón de género, dentro del proceso electoral o fuera de éste, será sancionado según corresponda conforme a lo siguiente:
 
@@ -4997,9 +4997,9 @@ El Secretario Ejecutivo de la Comisión Estatal Electoral podrá solicitar a las
 
 Las diligencias que se realicen en el curso de la investigación deberán ser efectuadas por la Dirección Jurídica, a través del servidor público o por el apoderado legal que éste designe, quienes serán responsables del debido ejercicio de la función indagatoria.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 369.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2022*
 
 Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Dirección Jurídica pondrá el expediente a la vista del quejoso y del denunciado para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, la Dirección Jurídica remitirá el expediente al Tribunal Electoral para que en un término no mayor a diez días contados a partir del desahogo de la última vista emita resolución.
 
@@ -5117,9 +5117,9 @@ II. La Dirección Jurídica ejercerá, en lo conducente, las facultades señalad
 
 III. Celebrada la audiencia, la Dirección Jurídica deberá turnar al Tribunal Electoral de forma inmediata el expediente completo, exponiendo las diligencias que se hayan llevado a cabo así como un informe circunstanciado en términos de lo dispuesto en esta Ley.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 374 Bis.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 En los procedimientos relacionadas con violencia política contra las mujeres en razón de género, la Dirección Jurídica de Ia Comisión Estatal Electoral, ordenará en forma sucesiva iniciar el procedimiento, así como resolver sobre las medidas cautelares y de protección que fueren necesarias. Cuando las medidas de protección sean competencia de otra autoridad, la Comisión Estatal Electoral dará vista de inmediato para que proceda a otorgarlas conforme a sus facultades y competencias.
 
@@ -5175,9 +5175,9 @@ I. Declarar la inexistencia de la violación objeto de la queja o denuncia y, en
 
 II. Imponer las sanciones que resulten procedentes en términos de lo dispuesto en esta Ley.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 377.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 Las medidas cautelares que podrán ser ordenadas por infracciones que constituyan violencia política contra las mujeres en razón de género, son las siguientes:
 
@@ -5191,9 +5191,9 @@ d) Ordenar la suspensión del cargo partidista, de la persona agresora, y
 
 e) Cualquier otra requerida para la protección de la mujer víctima, o a quien ella solicite.
 
-*ADICIONADO, P.O. 04 DE MARZO DE 2022*
-
 ###### Artículo 378.
+
+*ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 En la resolución de los procedimientos sancionadores, por violencia política en contra de las mujeres por razón de género, la autoridad resolutora deberá considerar ordenar las medidas de reparación integral que correspondan considerando al menos las siguientes:
 

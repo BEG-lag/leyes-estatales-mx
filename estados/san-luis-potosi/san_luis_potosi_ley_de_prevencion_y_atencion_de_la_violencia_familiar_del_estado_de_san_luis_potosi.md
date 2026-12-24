@@ -247,17 +247,17 @@ f) Sensibilizar a la comunidad del área de influencia de los hospitales regiona
 
 g) Las demás que establezcan los ordenamientos aplicables.
 
-*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 12.
+
+*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Además de las que le señalen los ordenamientos legales aplicables, en materia de prevención de la violencia familiar, la Procuraduría General de Justicia del Estado o la Fiscalía General del Estado, deberá coadyuvar con las autoridades competentes, instituciones y organizaciones de la sociedad civil, y ejecutar las acciones que le sean propias, a través de las áreas correspondientes.
 
 Asimismo, proporcionará al Consejo Estatal, la información estadística sobre casos de violencia familiar de los que tenga conocimiento.
 
-*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 13.
+
+*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Corresponde a la Procuraduría de Protección, las siguientes atribuciones:
 
@@ -289,9 +289,9 @@ IX. Remitir a las autoridades competentes, los informes o constancias que solici
 
 X. Las demás que le confieren los ordenamientos legales aplicables.
 
-*REFORMADO EN EL P.O. DEL EDO. 23 DE JUNIO 2025*
-
 ###### ARTICULO 14.
+
+*REFORMADO EN EL P.O. DEL EDO. 23 DE JUNIO 2025*
 
 Corresponde a la Secretaría de las Mujeres e Igualdad Sustantiva:
 
@@ -331,9 +331,9 @@ III. Crear por lo menos una Unidad de Atención.
 
 #### CAPITULO I · Del Consejo Estatal para la Prevención y Atención de la Violencia Familiar
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 El Consejo Estatal es la instancia responsable del apoyo normativo, consulta, seguimiento, evaluación y coordinación con los organismos facultados, para la realización de las tareas y acciones en materia familiar.
 
@@ -385,11 +385,11 @@ XI. El Centro de Justicia para las Mujeres, y
 
 XII. Las asociaciones civiles, cuyo fin sea la prevención y atención de la violencia familiar; cuya representación será designada por las mismas.
 
+###### ARTÍCULO 19.
+
 *REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2021*
-
-###### ARTÍCULO 19.
 
 El Consejo Estatal contará con un Secretario Técnico, que será el Procurador de Protección de Niñas, Niños, y Adolescentes, quien tendrá a su cargo la organización interna del mismo, de acuerdo con las siguientes atribuciones:
 
@@ -437,9 +437,9 @@ VIII. Coordinar a las autoridades e instituciones facultadas por la ley, que por
 
 IX. Las demás que le señalen los ordenamientos legales aplicables en la materia.
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 Las personas que integran el Consejo Estatal deberán tener conocimiento en materia de violencia familiar, y mantener continuidad en su participación, a efecto de lograr una permanente representatividad que permita dar puntual seguimiento a las acciones desarrolladas por éste.
 
@@ -485,17 +485,17 @@ X. Las acciones de coordinación de las instituciones integrantes del Consejo co
 
 XI. Las demás propuestas que acuerde el Consejo Estatal.
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 El Programa Estatal para la Prevención y Atención de la Violencia Familiar, se revisará y actualizará cada año, con la aprobación de la mayoría de las y los integrantes que asistan a la sesión del Consejo Estatal.
 
 #### CAPITULO III · De las Unidades de Atención
 
-*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 26.
+
+*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Los ayuntamientos, a través del Sistema Municipal para el Desarrollo Integral de la Familia, contarán al menos una Unidad de Atención, como órgano especializado, para desarrollar los esquemas y modelos preventivos y de atención, que permitan sensibilizar a la comunidad para erradicar conductas violentas al interior del núcleo familiar, que perjudiquen la integridad de cualquiera de sus miembros. Dichas unidades de atención se ajustarán normativamente a los lineamientos que, en materia de violencia familiar, señalen el Consejo Estatal, y la Procuraduría de Protección.
 
@@ -581,9 +581,9 @@ El personal de las Unidades de Atención deberá ser seleccionado, a fin de cont
 
 #### CAPITULO I · Generalidades
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 Las Unidades de Atención serán las competentes para conocer de los hechos en materia de violencia familiar, así como dar seguimiento al trámite y solución de esos conflictos.
 
@@ -593,9 +593,9 @@ Las Unidades de Atención dictarán y aplicarán las medidas que estimen necesar
 
 La facilitación de servicios de atención, no exime al padre, a la madre, o a la persona responsable de resguardar los derechos de las personas afectadas, de sus deberes de cuidado, y de garantizar el bienestar de los mismos.
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 En la tramitación del procedimiento en materia de violencia familiar, rigen los principios de, legalidad, imparcialidad, gratuidad, reserva, breve trámite, y oralidad.
 
@@ -617,9 +617,9 @@ Quienes tienen a su cargo la investigación o estén conociendo de un proceso de
 
 Las niñas, niños y adolescentes podrán ser citados a fin de recabar su opinión; en caso de ser necesario, la Unidad de Atención solicitará el apoyo de la autoridad competente, con la debida intervención del Ministerio Público.
 
-*DEROGADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 41.
+
+*DEROGADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Las diligencias sobre notificaciones y citatorios podrán practicarse personalmente, por conducto del servidor público autorizado de las Unidades de Atención, o por las policías Estatal, Ministerial o Municipal, y según las circunstancias podrá efectuarse por correo, telégrafo u otro medio, previa constancia razonada del medio empleado.
 
@@ -681,15 +681,15 @@ f) Designación por la autoridad competente de familiar idóneo que asuma la res
 
 Las medidas cautelares serán tramitadas ante los juzgados de lo Familiar; y en los lugares en que no los hubiere, ante los juzgados civiles de Primera Instancia, Mixtos o Menores.
 
-*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 44.
+
+*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Los juzgados competentes, la Procuraduría General de Justicia del Estado o la Fiscalía General del Estado, la Procuraduría de Protección, y las Unidades de Atención, a fin de prevenir la repetición de los hechos, deberán canalizar a las personas receptoras de violencia familiar, a los organismos competentes, para que reciban atención psicoterapéutica y de rehabilitación.
 
-*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 45.
+
+*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Las Unidades de Atención proveerán de servicios de protección, directamente a las niñas, niños, adolescentes, mujeres, personas con discapacidad o de la tercera edad, que estén en riesgo inminente de ser victimas de la violencia familiar, y no tengan domicilio o persona que se haga cargo de su cuidado, o promoverán contratos, o acuerdos con organismos e instituciones que los presten.
 
@@ -703,9 +703,9 @@ Las Unidades de Atención son las encargadas de canalizar a las personas recepto
 
 Cuando la Unidad de Atención tenga conocimiento de un caso de violencia familiar, ya sea en forma anónima o directa, deberá canalizarlo a trabajo social, donde se determinará si se requiere apoyo jurídico o psicológico. En los casos que resulten procedentes, se brindará asesoría al receptor de la violencia familiar, para promover la denuncia ante el Ministerio Público.
 
-*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 48.
+
+*REFORMADO P.O. 24 DE SEPTIEMBRE DE 2015*
 
 Tratándose de niñas, niños y adolescentes, se realizarán las investigaciones de trabajo social necesarias, y una vez que se acrediten elementos que hagan presumir la existencia de la violencia familiar, se turnará de inmediato al Ministerio Público, por la presunta comisión del delito.
 
@@ -725,9 +725,9 @@ Las funciones del personal de las Unidades de Atención, serán determinadas en 
 
 (DEROGADO P.O. 28 DE FEBRERO DE 2017)
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 El especialista de la Unidad de Atención que se ocupe del caso y que tenga conocimiento de conflictos o conductas de violencia que constituyan delito que se persigue de oficio, lo comunicará de inmediato a la autoridad competente.
 
@@ -743,9 +743,9 @@ El especialista de la Unidad de Atención que se ocupe del caso y que tenga cono
 
 (DEROGADO P.O. 28 DE FEBRERO DE 2017)
 
-*REFORMADO P.O. 28 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO P.O. 28 DE FEBRERO DE 2017*
 
 En los casos en que se considere que una persona es generadora de violencia familiar, se le canalizará al programa de terapia familiar aprobado por el Consejo Estatal.
 

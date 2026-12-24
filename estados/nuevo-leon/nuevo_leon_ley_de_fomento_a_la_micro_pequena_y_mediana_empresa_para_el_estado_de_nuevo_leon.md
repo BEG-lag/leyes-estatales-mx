@@ -16,15 +16,15 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2022*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2022*
 
 La presente Ley es de observancia general e interés público, y tiene por objeto promover la productividad y el empleo en el Estado y sus municipios a través del fomento a la creación, desarrollo, expansión y sustentabilidad de las micro, pequeñas y medianas empresas, así como de los emprendimientos realizados por personas físicas, sin menoscabo de lo dispuesto por las leyes federales de la materia.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 La aplicación de la presente Ley corresponde al Poder Ejecutivo del Estado, por conducto de la Secretaría de Economía.
 
@@ -32,9 +32,9 @@ La aplicación de la presente Ley corresponde al Poder Ejecutivo del Estado, por
 
 El Poder Ejecutivo del Estado celebrará convenios para establecer los procedimientos de coordinación en materia de apoyo a la micro, pequeña y mediana empresa, con las autoridades federales y municipales, así como con particulares. La Secretaría de Economía se coordinará con las dependencias y entidades de la Administración Pública Estatal para la implementación de los programas correspondientes.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -204,9 +204,9 @@ XXI. Fomentar e impulsar la inclusión de los microemprendimientos realizados po
 
 La Secretaría será la autoridad responsable de elaborar la política integral de apoyo a las MIPYMES, en el marco de la normativa aplicable, tomando en consideración los objetivos y criterios establecidos en la presente Ley, así como las recomendaciones que emita el Consejo. Dicha política deberá realizarse dentro de los primeros 180 días naturales contados a partir del primer día de ejercicio de cada periodo de gobierno en el Estado.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 La planeación y ejecución de las políticas y acciones de fomento para la competitividad de las MIPYMES debe atender, los siguientes criterios:
 
@@ -240,9 +240,9 @@ VIII. Orientar las acciones de acuerdo con el potencial, las necesidades y las v
 
 IX. Diseñar, ejecutar, dar seguimiento y evaluar políticas de largo plazo que incluyan mecanismos de capacitación, supervisión, financiamiento y apoyos necesarios para prevenir el cierre prematuro de MIPYMES y fortalecer su rentabilidad y participación en los mercados.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Para la ejecución de las políticas y acciones contenidas en el artículo anterior, deberán considerarse los siguientes rubros:
 
@@ -296,9 +296,9 @@ III. Los mecanismos y esquemas mediante los cuales se ejecutarán las líneas es
 
 IV. Los objetivos a lograr, respecto de los indicadores cualitativos y cuantitativos creados para su medición, así como los criterios para dar seguimiento a la evolución y desempeño de los beneficios previstos, conforme a los términos de lo que establezca el reglamento y la presente Ley.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 La Secretaría promoverá y coordinará acciones para fomentar la creación, desarrollo, consolidación y competitividad de las micro, pequeñas y medianas empresas. Para tal efecto, implementara las siguientes acciones:
 
@@ -366,15 +366,15 @@ VII. Cursos y capacitaciones en donde se genere una conciencia tributaria y se i
 
 VIII. Promover el desarrollo de las MIPYMES, Empresas Emergentes o Startups del Estado para que sus productos o servicios generados tengan oportunidad de comercializarse en grandes cadenas comerciales y en empresas de mayor tamaño; para ello, se deberá observar lo dispuesto por el artículo 21, fracción IV, inciso c) de la presente Ley.
 
-*REFORMADO, P.O. 05 DE JUNIO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 05 DE JUNIO DE 2019*
 
 La Secretaría deberá concertar con los gobiernos municipales y las instituciones de educación superior, la integración de una red estatal de incubadoras de nuevos proyectos, con el fin de apoyar el desarrollo económico de las MIPYMES, así como celebrar convenios para informar a los emprendedores sobre temas fiscales y de seguridad social.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2020*
 
 Se crea el Fondo al Fomento a la Micro, Pequeña, y Mediana Empresa, con la partida presupuestal que en su caso apruebe el Poder Legislativo a propuesta del Poder Ejecutivo, en la Ley de Egresos del Estado para el ejercicio correspondiente, cuyo monto se procurará que no sea menor al 1% del total de los ingresos autorizados en la Ley de Ingresos antes del financiamiento y tendrá los siguientes objetivos:
 
@@ -384,9 +384,9 @@ II. Otorgar financiamiento a Micros, Pequeñas, y Medianas Empresas, que por su 
 
 III. Otorgar financiamiento a Incubadoras y Aceleradoras de negocios públicas y privadas.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2020*
 
 El Fondo operará conforme a los siguientes principios:
 
@@ -404,9 +404,9 @@ VI. El Fondo podrá aumentarse en caso de emergencias sanitarias, desastres natu
 
 La Secretaría informará al Consejo sobre las acciones a que se refiere el presente artículo, conforme a la Ley de Transparencia y de Acceso a la Información Pública del Estado de Nuevo León.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
 
 La Secretaría está obligada a considerar y a razonar las decisiones de los apoyos en base a los siguientes criterios:
 
@@ -432,17 +432,17 @@ VIII. Fomentar la generación de empleos en las MIPYMES del Estado; y
 
 IX. Apoyar a las incubadoras, los espacios de emprendimiento, aceleradoras, talleres especializados; a través de mecanismos para vincular a las MIPYMES con las universidades, así como los centros de investigación científicos y tecnológicos del Estado.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 Además del Fondo de Fomento a la Micro, Pequeña y Mediana Empresa, el Poder Ejecutivo del Estado y los Municipios, podrán otorgar incentivos a las MIPYMES, tomando en consideración los objetivos y criterios establecidos en la presente Ley y otras disposiciones aplicables.
 
 Las resoluciones que conforme a este artículo se dicten, deberán señalar el tipo de incentivo otorgado, el monto, porcentaje o proporción de los beneficios, los plazos que se concedan, las condiciones aplicables, los requisitos que deberán cumplir los beneficiarios y los mecanismos de evaluación.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 15 Bis 1.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 Los incentivos fiscales que se podrán otorgar consistirán en:
 
@@ -642,19 +642,19 @@ Cuando el Titular del Poder Ejecutivo asista a las sesiones del Consejo, fungir�
 
 De toda empresa que reciba algún tipo de apoyo de los estipulados en la presente Ley, o de aquellos que deriven de los programas o acciones de fomento a las MIPYMES en el estado, se llevará un registro ante la Secretaría, en el formato que establezca el reglamento de la presente Ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 09 DE OCTUBRE DE 2019*
-
 #### CAPÍTULO TERCERO BIS · DEL PREMIO ESTATAL DEL EMPRENDEDOR
 
-*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 09 DE OCTUBRE DE 2019*
 
 ###### Artículo 27 Bis.
 
-El Premio Estatal del Emprendedor es el máximo reconocimiento que anualmente otorgará el Gobierno del Estado de Nuevo León que tiene por objeto reconocer a las ideas y modelos de negocios más innovadores impulsados por emprendedores del estado que busquen contribuir a la generación de nuevos empleos en la entidad.
-
 *ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
 
+El Premio Estatal del Emprendedor es el máximo reconocimiento que anualmente otorgará el Gobierno del Estado de Nuevo León que tiene por objeto reconocer a las ideas y modelos de negocios más innovadores impulsados por emprendedores del estado que busquen contribuir a la generación de nuevos empleos en la entidad.
+
 ###### Artículo 27 Bis 1.
+
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
 
 La convocatoria para el proceso de participación, selección y entrega del Premio será emitida por el Consejo durante el mes de septiembre de cada año, cuyas bases deberán contener como mínimo la siguiente información:
 
@@ -674,15 +674,15 @@ VI. Criterios y procesos de evaluación; y
 
 VII. Mecanismos para atender las inconformidades.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27 Bis 2.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 Corresponde al Consejo la selección, de no menos de 3 y no más de 7 miembros del jurado el cual deberá estar integrado observando el principio de paridad de género, para definir la entrega del Premio Estatal del Emprendedor.
 
-*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
-
 ###### Artículo 27 Bis 3.
+
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
 
 Los integrantes del jurado deberán reunir los siguientes requisitos:
 
@@ -696,31 +696,31 @@ IV. Contar con experiencia en áreas de innovación y emprendimiento; y
 
 V. Desempeñar el cargo de forma honorífica.
 
-*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
-
 ###### Artículo 27 Bis 4.
+
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
 
 Una vez entregado el premio de carácter económico, así como el reconocimiento y la medalla alusiva, la Secretaría elaborará una semblanza de los ganadores y la publicará en el Portal de Internet Oficial del Gobierno del Estado, en el Periódico Oficial del Estado y en al menos uno de los diarios de mayor circulación en la entidad.
 
-*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
-
 ###### Artículo 27 Bis 5.
+
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2019*
 
 El Premio Estatal del Emprendedor se financiará del presupuesto destinado a la Secretaría de Economía y Trabajo, en el ejercicio fiscal correspondiente.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE ENERO DE 2020*
-
 #### CAPÍTULO TERCERO BIS I · DEL FINANCIAMIENTO PARA MIPYMES
 
-*ADICIONADO, P.O. 17 DE ENERO DE 2020*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE ENERO DE 2020*
 
 ###### Artículo 27 BIS 6.
 
-La Secretaría, con la aprobación del Consejo, generará una serie de estímulos y programas, en el marco de la política integral de apoyo a las MIPYMES que facilite el financiamiento a este segmento de empresas.
-
 *ADICIONADO, P.O. 17 DE ENERO DE 2020*
 
+La Secretaría, con la aprobación del Consejo, generará una serie de estímulos y programas, en el marco de la política integral de apoyo a las MIPYMES que facilite el financiamiento a este segmento de empresas.
+
 ###### Artículo 27 BIS 7.
+
+*ADICIONADO, P.O. 17 DE ENERO DE 2020*
 
 La Secretaría podrá fomentar esquemas de crédito directo a empresas o indirecto mediante intermediarios financieros.
 
@@ -728,47 +728,47 @@ La Secretaría podrá fomentar esquemas de crédito directo a empresas o indirec
 
 También podrá establecer alianzas con empresas e inversionistas del Estado para promover esquemas de financiamiento no bancario exclusivo para MIPYMES y emprendedores, las cuales deberán estar sujetas a las mejores condiciones que brinde el mercado financiero, como plazos adecuados y pago de créditos con intereses bajos o de ser posible sin intereses.
 
-*ADICIONADO, P.O. 17 DE ENERO DE 2020*
-
 ###### Artículo 27 BIS 8.
+
+*ADICIONADO, P.O. 17 DE ENERO DE 2020*
 
 Dichos esquemas de crédito directo o indirecto mediante intermediarios financieros y alianzas con empresas e inversionistas del estado, deberán de seguir los principios de equidad, proporcionalidad, sustentabilidad, revolvencia y transparencia.
 
-*ADICIONADO, P.O. 17 DE ENERO DE 2020*
-
 ###### Artículo 27 BIS 9.
+
+*ADICIONADO, P.O. 17 DE ENERO DE 2020*
 
 La política integral y apoyo a las MIPYMES contará con esquemas de capacitación sobre cultura financiera para las empresas.
 
 En coordinación con el sector bancario, la Secretaría implementará una plataforma que conjuntará la oferta de financiamiento para la micro, pequeña y mediana empresas, bajo un esquema de búsqueda y selección acorde a las características de las empresas.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 02 DE NOVIEMBRE DE 2025*
-
 #### Capítulo Tercero Bis II · Del Distintivo de Producción Local y
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 02 DE NOVIEMBRE DE 2025*
 
 el Reconocimiento a la Producción Local
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27 Bis 10.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 La Secretaría en coordinación con los municipios, instituciones educativas, organismos empresariales y sociales establecerá esquemas para otorgar el Distintivo de Producción Local otorgando el reconocimiento oficial para productos y servicios originados en el Estado, con el fin de incentivar su comercialización, desarrollo y posicionamiento competitivo.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27 Bis 11.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 La Secretaria podrá otorgar el Distintivo de Producción Local de manera oficial a productos o servicios originados en el Estado que cumplan con criterios de calidad, legalidad, sostenibilidad y arraigo productivo, con el objeto de promover su posicionamiento comercial y contribuir al fortalecimiento de la economía local.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27 Bis 12.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 El Distintivo de Producción Local podrá ser implementado mediante programas institucionales ya existentes o por crearse, su operación estará sujeta a lineamientos emitidos por la secretaria, aprobados por el Consejo Estatal.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27 Bis 13.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 Los programas de reconocimiento a la producción local a las Micro Pequeñas y Medianas Empresas que cuenten con el Distintivo de Producción Local incluirían como mínimo los siguientes beneficios:
 
@@ -780,9 +780,9 @@ III. Inclusión en catálogos oficiales de oferta estatal o regional; y
 
 IV. Otros apoyos de carácter no económico que contribuyan a su inserción en cadenas de valor o su posicionamiento.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27 Bis 14.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
 Los criterios de elegibilidad, permanencia, difusión y suspensión del reconocimiento al Distintivo de Producción Local serán definidos en los lineamientos emitidos del programa correspondiente.
 

@@ -20,9 +20,9 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, 28 DE MAYO DE 2015*
-
 #### CAPÍTULO I · DEL OBJETO DEL CÓDIGO
+
+*REFORMADO, 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 1.
 
@@ -238,17 +238,17 @@ DE 2015)
 
 #### CAPÍTULO II · DE LA PLANEACIÓN DEL ORDENAMIENTO DEL TERRITORIO Y DESARROLLO URBANO SUSTENTABLE
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La planeación y regulación del ordenamiento territorial de los asentamientos humanos y del desarrollo urbano de los centros de población forman parte del Sistema Nacional de Planeación Democrática, como una política que coadyuva al logro de los objetivos de los planes nacionales, estatales y municipales de desarrollo.
 
 La planeación a que se refiere el párrafo anterior, estará a cargo de manera concurrente de la Federación, del Estado de Michoacán y de sus municipios, de acuerdo a la competencia que les determina la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Ter.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 El ordenamiento y la regulación de los asentamientos humanos, la planeación del desarrollo urbano, la ordenación del territorio y la coordinación metropolitana deberán considerar los siguientes principios básicos:
 
@@ -278,21 +278,21 @@ DE 2015)
 
 #### CAPÍTULO III · DE LA ESTRATEGIA TERRITORIAL ESTATAL INTERSECTORIAL
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Quater.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La Estrategia Territorial Estatal Intersectorial y los planos y/o programas de desarrollo urbano, serán el sustento territorial para la formulación de la planeación económica y social en el Estado y sus municipios, para concretar los objetivos, estrategias, metas y prioridades del desarrollo, ajustándose a los criterios de ubicación espacial y las prioridades definidas en dichos planes o programas.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Quinquies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La Estrategia Territorial Estatal Intersectorial y los programas a que se refiere el Artículo 62, tendrán como objetivo definir y orientar la inversión pública, así como inducir las obras, acciones e inversiones de los sectores privado y social.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Sexies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La Estrategia Territorial Estatal Intersectorial con visión de largo plazo, representará la dimensión territorial del desarrollo Estatal, organizará el sistema urbano del Estado y definirá el marco para ordenar las actividades sociales y económicas en el territorio desde una perspectiva integral y sustentable, atendiendo los aspectos sociales, económicos, ambientales y físico-espaciales.
 
@@ -312,9 +312,9 @@ VI. Definir los elementos genéricos de infraestructura, equipamientos y servici
 
 VII. Lograr una mayor sustentabilidad, al propiciar un desarrollo más ordenado, más compacto, que reduzca la ocupación urbana de tierras agrícolas, áreas con valor ambiental y reservas naturales, propicie un uso racional del agua y de la energía, y contribuya a respetar la capacidad de carga de los sumideros locales y globales, en concordancia con la legislación ambiental aplicable.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Septies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La Estrategia Territorial Estatal Intersectorial podrá ser modificada cada diez años tomando como base el Censo de Población y Vivienda o cuando ocurran cambios socio-espaciales profundos en el país y el Estado. Su elaboración y modificación seguirán el siguiente proceso:
 
@@ -324,9 +324,9 @@ II. La propuesta será puesta en consulta de los municipios del Estado para reci
 
 III. Elaborada la propuesta definitiva será sometida al Congreso del Estado para su aprobación.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Octies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 El contenido de la Estrategia Territorial Estatal Intersectorial deberá establecer:
 
@@ -348,21 +348,21 @@ DE 2015)
 
 #### CAPÍTULO IV · PARTICIPACIÓN CIUDADANA Y DERECHOS URBANOS FUNDAMENTALES
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Nonies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La participación ciudadana se concibe como una forma para atender y resolver la problemática, con las decisiones y acciones de gobierno, con el fin de construir un desarrollo urbano sustentable, que deberá promoverse de manera esencial para la consulta, propuestas, elaboración de programas, aportaciones de mano de obra y de recursos materiales y económicos, en la ejecución y vigilancia de las acciones de desarrollo urbano, regional y vivienda previstas en este Código.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Decies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Toda persona, agrupación u organización social tiene el derecho de participar en estas acciones de forma libre y directa, mediante los mecanismos que se establezcan por la Secretaría, el Instituto, los municipios y las disposiciones reglamentarias.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Undecies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Se reconocen como derechos urbanos fundamentales de los residentes de asentamientos humanos en centros urbanos y rurales de población en el Estado, los siguientes:
 
@@ -388,9 +388,9 @@ X. A presentar, de forma colectiva o individual, denuncias urbanas e impugnacion
 
 XI. El colectivo a la preservación de bienes considerados como patrimonio cultural. Los derechos urbanos fundamentales reconocidos en este ordenamiento otorgan interés jurídico individual o colectivo para ser exigibles y reparables mediante mecanismos y procedimientos de restitución de garantías urbanísticas, sean de naturaleza jurisdiccional, administrativa o constitucional.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7 Duodecies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La participación ciudadana en materia de asentamientos humanos comprenderá:
 
@@ -680,9 +680,9 @@ En todos los casos en que las autoridades lo estimen necesario, solicitarán la 
 
 La Comisión Estatal, es un órgano de consulta y opinión en materia de planeación, operación urbana y vivienda, la cual funcionará en forma permanente y tendrá por sede la Capital del Estado y jurisdicción en toda la Entidad. Esta comisión, en su caso, funcionará dentro del Comité de Planeación para el Desarrollo del Estado de Michoacán, en los asuntos que tengan que ver con su materia, a efecto de evitar duplicidades.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 13 DE NOVIEMBRE DE 2017*
 
 La Comisión Estatal se integrará de la siguiente forma:
 
@@ -726,9 +726,9 @@ X. Un representante de la Universidad Michoacana de San Nicolás de Hidalgo, pre
 
 XI. Cinco representantes del sector social y cinco del sector privado.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
 
 Podrán participar como invitados a las sesiones de la Comisión Estatal, representantes de las dependencias y entidades de la Administración Pública Estatal y Federal o a quien se considere necesario, que su opinión contribuya a los asuntos relacionados con este organismo.
 
@@ -736,9 +736,9 @@ Podrán participar como invitados a las sesiones de la Comisión Estatal, repres
 
 Por cada representante propietario se designará un suplente, que lo sustituirá en sus faltas temporales y, en todo caso, será el Secretario Técnico quien supla las faltas del Presidente de la Comisión Estatal.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
 
 Los integrantes de la Comisión Estatal, tendrán voz y voto, los invitados, solo con voz.
 
@@ -746,9 +746,9 @@ Los integrantes de la Comisión Estatal, tendrán voz y voto, los invitados, sol
 
 Las decisiones de la Comisión Estatal, se tomarán por mayoría de votos. El Presidente tendrá voto de calidad en caso de empate.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
 
 La Comisión Estatal, se regirá por lo dispuesto en este Código y por su Reglamento Interior.
 
@@ -958,33 +958,33 @@ Los vocales representantes sociales que integren las comisiones estatal y munici
 
 Dentro de los primeros seis meses del inicio de su gestión gubernamental las autoridades estatal y municipales deberán proceder a su renovación.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO III · DE LOS INSTITUTOS MUNICIPALES DE PLANEACIÓN
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 47 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los Institutos Municipales de Planeación son instancias municipales constituidas por mandato de ley para aquellos municipios que lo requieran por su crecimiento, siendo el área que realizará actividades de planeación y gestión del desarrollo social, urbano, entre otros aspectos.
 
 Los ayuntamientos del Estado deberán llevar al cabo las funciones que garanticen la planeación y operación urbanas, y en la medida de sus posibilidades implementar para el caso, sus Institutos Municipales de Planeación.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 47 Ter.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los municipios promoverán la creación de Institutos Municipales de Planeación, como instancias técnicas descentralizadas de la administración pública municipal, con personalidad jurídica, creado por acuerdo de Cabildo para la planeación integral del territorio municipal el cual será responsable de coordinar el proceso de planeación estratégica del desarrollo integral del Municipio, con una visión de largo plazo, integrando a los sectores público, social y privado con el propósito de mejorar la calidad de vida de sus habitantes.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 47 Quater.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 El Instituto Municipal de Planeación (IMPLAN) tendrá por objeto principal contribuir con el Ayuntamiento y la Administración Pública Municipal en el diseño, instrumentación, identificación, gestión, preparación, establecimiento y evaluación de planes, programas, proyectos, políticas, estrategias, acciones, normas, principios y bases para la integración y funcionamiento permanente de un sistema de planeación participativa, que promueva el desarrollo integral del Municipio y sus habitantes.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 47 Quinquies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 El Poder Ejecutivo, a través del (sic) Secretaría y los ayuntamientos a través de los Institutos Municipales de Planeación o el área encaminada a la planeación estratégica y gestión del desarrollo urbano en el territorio Municipal, deberán como mínimo:
 
@@ -1008,27 +1008,27 @@ IX. Operar el Observatorio Urbano Municipal, para realizar investigaciones; anal
 
 X. Las demás atribuciones que le confieran otros ordenamientos legales, y en caso de los municipios el Ayuntamiento y la Junta de Gobierno de los Institutos Municipales de Planeación como su autoridad máxima.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO IV · DE LOS OBSERVATORIOS URBANOS ESTATAL Y MUNICIPALES
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 47 Sexies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 El Gobierno Estatal a través de la Secretaría y los ayuntamientos promoverán la creación y funcionamiento de observatorios urbanos, constituidos como redes de información, con la participación plural de la sociedad y el Gobierno, para el estudio, investigación, organización y difusión de conocimientos sobre los problemas de los municipios, así como los nuevos modelos de políticas urbanas ambientales sustentables y de gestión pública.
 
 Los ayuntamientos del Estado deberán llevar al cabo las funciones que garanticen la planeación y operación urbanas, y en la medida de sus posibilidades implementar para el caso, sus Observatorios Urbanos.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 47 Septies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los Observatorios Urbanos tendrán a su cargo las tareas de difundir de manera sistemática y periódica, a través de indicadores, mediante sistemas de información geográfica, la información relativa a ordenamiento territorial y desarrollo urbano sustentable, así como la evolución de los fenómenos y problemas urbanos y metropolitanos de la entidad y de cada Municipio.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 47 Octies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los Observatorios Urbanos tendrán entre sus funciones operativas como mínimo:
 
@@ -1046,15 +1046,15 @@ VI. Cooperar con otros Observatorios Urbanos Locales para intercambiar conocimie
 
 VII. Producir un informe anual sobre el estado de la ciudad, que incluirá análisis comparativos de indicadores y una presentación de mejores prácticas.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 47 Nonies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los indicadores urbanos son los instrumentos de gestión que permiten identificar la realidad urbana, y servir de base para la formulación de políticas, programas y proyectos que la mejoren en forma continuada, y sostenible.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO V · DEL AUXILIO DE OTRAS AUTORIDADES
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 *REUBICADO, P.O. 28 DE MAYO DE 2015*
 
@@ -1062,9 +1062,9 @@ Los indicadores urbanos son los instrumentos de gestión que permiten identifica
 
 La Tesorería General del Estado, el Registro Público de la Propiedad Raíz en el Estado y del Comercio y las dependencias del Catastro Estatal y Municipal, de acuerdo a sus competencias, coadyuvarán a la observancia de las disposiciones de este Código y de los programas que se expidan en materia de desarrollo urbano y de vivienda estatales y municipales, en sus actos administrativos.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO VI · DE LA DENUNCIA CIUDADANA
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 *REUBICADO, P.O. 28 DE MAYO DE 2015*
 
@@ -1124,53 +1124,53 @@ Tratándose de bienes de propiedad de la Federación, el Estado o Municipio, se 
 
 ### TÍTULO CUARTO · DE LA PLANEACION DEL DESARROLLO URBANO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO I · DEL SISTEMA ESTATAL DE PLANEACIÓN DEL ORDENAMIENTO TERRITORIAL Y EL DESARROLLO URBANO SUSTENTABLE
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 55 Bis.
 
-El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable es el conjunto de instrumentos técnicos, jurídicos y administrativos que nos permiten conducir, inducir e imponer el ordenamiento urbano deseado que nos permita un desarrollo equilibrado y sustentable de los centros de población en el Estado.
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
+El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable es el conjunto de instrumentos técnicos, jurídicos y administrativos que nos permiten conducir, inducir e imponer el ordenamiento urbano deseado que nos permita un desarrollo equilibrado y sustentable de los centros de población en el Estado.
 
 ###### ARTÍCULO 56.
 
-El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable estará a cargo en forma coordinada del Gobierno del Estado y de los ayuntamientos, de acuerdo a lo dispuesto en los artículos 27, 115 y 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Asentamientos Humanos, la Ley General de Cambio Climático, este Código y demás normatividad aplicable.
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
+El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable estará a cargo en forma coordinada del Gobierno del Estado y de los ayuntamientos, de acuerdo a lo dispuesto en los artículos 27, 115 y 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Asentamientos Humanos, la Ley General de Cambio Climático, este Código y demás normatividad aplicable.
 
 ###### ARTÍCULO 56 Bis.
 
-El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable en el Estado, tiene como objetivo establecer, alcanzar y preservar el ordenamiento urbano, que impulse el desarrollo urbano y el desarrollo integral de los centros de población, a través de los Institutos Municipales de Planeación o áreas de planeación estratégica establecidas para tal efecto.
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
+El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable en el Estado, tiene como objetivo establecer, alcanzar y preservar el ordenamiento urbano, que impulse el desarrollo urbano y el desarrollo integral de los centros de población, a través de los Institutos Municipales de Planeación o áreas de planeación estratégica establecidas para tal efecto.
 
 ###### ARTÍCULO 57.
 
-El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable, se integra por los Institutos Municipales de Planeación, los Observatorio (sic) Urbanos, el Sistema de Información para el Ordenamiento Territorial y el Desarrollo Urbano Sustentable, los instrumentos de planeación urbana y los mecanismos de coordinación y concertación.
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
+El Sistema Estatal de Planeación del Ordenamiento Territorial y el Desarrollo Urbano Sustentable, se integra por los Institutos Municipales de Planeación, los Observatorio (sic) Urbanos, el Sistema de Información para el Ordenamiento Territorial y el Desarrollo Urbano Sustentable, los instrumentos de planeación urbana y los mecanismos de coordinación y concertación.
 
 #### CAPÍTULO II · DEL SISTEMA ESTATAL DE INFORMACIÓN PARA EL ORDENAMIENTO TERRITORIAL Y EL DESARROLLO URBANO SUSTENTABLE
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 58.
 
-Se establece el Sistema, como un instrumento de apoyo para las autoridades y los sectores de la sociedad, en la realización de actividades de planeación, investigación, académicas, evaluación, gestión y proyectos en materia de ordenamiento territorial, desarrollo urbano sustentable de los centros de población y vivienda. Que se obtendrá a través del trabajo, acción e investigación de los observatorios urbanos los cuales serán vigilados, administrados y ejecutados por la Secretaría y los ayuntamientos a través de su área encargada de la planeación urbana.
-
 *REFORMADO, P.O. 28 DE MAYO DE 2015*
+
+Se establece el Sistema, como un instrumento de apoyo para las autoridades y los sectores de la sociedad, en la realización de actividades de planeación, investigación, académicas, evaluación, gestión y proyectos en materia de ordenamiento territorial, desarrollo urbano sustentable de los centros de población y vivienda. Que se obtendrá a través del trabajo, acción e investigación de los observatorios urbanos los cuales serán vigilados, administrados y ejecutados por la Secretaría y los ayuntamientos a través de su área encargada de la planeación urbana.
 
 ###### ARTÍCULO 59.
 
-El Sistema se integra con la participación de las autoridades estatales y municipales, así como por sus dependencias y entidades, que cuenten con información relacionada con el ordenamiento territorial, el desarrollo urbano sustentable y vivienda.
-
 *REFORMADO, P.O. 28 DE MAYO DE 2015*
 
+El Sistema se integra con la participación de las autoridades estatales y municipales, así como por sus dependencias y entidades, que cuenten con información relacionada con el ordenamiento territorial, el desarrollo urbano sustentable y vivienda.
+
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 El Sistema deberá identificar, registrar, procesar, difundir y mantener actualizada la información en materia de ordenamiento territorial y desarrollo urbano del Estado.
 
@@ -1188,9 +1188,9 @@ Lo anterior es aplicable también para el caso de la aprobación de cambios de u
 
 #### CAPÍTULO III · DE LOS INSTRUMENTOS DE PLANEACIÓN
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 La planeación y regulación del ordenamiento territorial de los asentamientos humanos y del desarrollo urbano sustentable y de los centros de población, se llevarán a cabo a través de los siguientes instrumentos:
 
@@ -1226,15 +1226,15 @@ Los programas a que se refiere este artículo, se regirán por las disposiciones
 
 La Federación, el Estado y los municipios deberán convenir mecanismos de coordinación para el ordenamiento territorial y urbano de los municipios ubicados en dos o más entidades, cuando se trate de áreas conurbadas o zonas metropolitanas de acuerdo con la legislación federal y este Código.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los programas mencionados en el Artículo 62 deberán ser verticalmente complementarios y congruentes entre ellos, y en sentido transversal congruentes con los demás sectores involucrados, como lo son el Plan de Desarrollo Integral del Estado de Michoacán, los Programas de Ordenamiento Ecológico del Territorio, los atlas de riesgos, los programas de vivienda, con los planes o programas que expidan con base en la Ley General de Asentamientos Humanos, la Ley General de Planeación, la Ley Federal de Vivienda, la Ley General del Equilibro Ecológico y Protección al Ambiente, la Ley General de Cambio Climático y la Ley General de Responsabilidad Ambiental así como sus correspondientes estatales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Los programas de desarrollo urbano previstos en este Código, se sujetarán a las guías metodológicas expedidas por la Secretaría en congruencia con las normas establecidas por la Secretaría de Desarrollo Agrario Territorial y Urbano, mismas que dentro de su estructura general contendrán los elementos que hagan posible su congruencia y uniformidad metodológica para su debida ejecución técnica, jurídica y administrativa integrando para ello los siguientes componentes básicos:
 
@@ -1326,13 +1326,13 @@ Para el caso de los programas municipal y de centro de población, se deberán a
 
 La planeación, coordinación y concertación de acciones, se realizará a través del Subcomité correspondiente del Comité de Planeación para el Desarrollo del Estado de Michoacán o del Comité de Planeación para el Desarrollo del Municipio, a efecto de evitar duplicidades.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO V · DEL PROGRAMA ESTATAL DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 El Programa Estatal es un instrumento técnico-jurídico y administrativo de la planeación urbana, para el ordenamiento y regulación de los asentamientos humanos en el estado, que establece las políticas para el ordenamiento territorial y de desarrollo urbano (fundación, mejoramiento y crecimiento) de los centros de población en el Estado.
 
@@ -1396,9 +1396,9 @@ El proyecto de programa será formulado, ejecutado, controlado y evaluado por la
 
 #### CAPÍTULO VI · DE LOS PROGRAMAS REGIONALES DE DESARROLLO URBANO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas Regionales de Desarrollo Urbano son instrumentos técnico-jurídicos y administrativos de la planeación urbana, que tiene como finalidad coordinar y compatibilizar los objetivos y políticas para el ordenamiento y regulación de los asentamientos humanos en una región homogénea, estableciendo políticas específicas para el ordenamiento territorial y de desarrollo urbano (fundación, mejoramiento y crecimiento) de los centros de población en dicha región estratégicamente establecida, y contendrán además de los elementos básicos a que se refiere el artículo 64 de este Código, los siguientes:
 
@@ -1438,9 +1438,9 @@ Los programas regionales serán formulados, ejecutados, controlados y evaluados 
 
 #### CAPÍTULO VII · DE LOS PROGRAMAS DE ZONAS CONURBADAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas (sic) Zonas Conurbadas son instrumentos técnico- jurídicos y administrativos de la planeación urbana, que tienen como finalidad conciliar los objetivos, políticas y acciones para el ordenamiento y regulación de los centros de población conurbados de dos o más municipios, a través de acciones de fundación, conservación, mejoramiento y crecimiento de interés común y contendrán además de los elementos básicos a que se refiere el artículo 64 de este Código, los siguientes:
 
@@ -1464,9 +1464,9 @@ VII. (DEROGADA, P.O. 28 DE MAYO DE 2015)
 
 VIII. (DEROGADA, P.O. 28 DE MAYO DE 2015)
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas de Zonas Conurbadas, se regirán por lo dispuesto en la Ley General de Asentamientos Humanos, este Código, el convenio de conurbación respectivo y en su caso la legislación en la materia de otras entidades, cuando se trate de conurbaciones interestatales.
 
@@ -1474,13 +1474,13 @@ Los Programas de Zonas Conurbadas, se regirán por lo dispuesto en la Ley Genera
 
 Los programas de zonas conurbadas serán formulados, aprobados, ejecutados, controlados y evaluados por la Comisión de Zona Conurbada respectiva, en coordinación con los ayuntamientos integrantes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO VIII · DE LOS PROGRAMAS MUNICIPALES DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO SUSTENTABLE
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 74.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas Municipales de Ordenamiento Territorial y Desarrollo Urbano Sustentable son instrumentos técnico-jurídicos y administrativos de la planeación urbana, para el ordenamiento y regulación de los asentamientos humanos en el Municipio no contemplados a nivel Estatal, que establece complementariamente los lineamientos de política para el ordenamiento territorial y de desarrollo urbano (fundación, mejoramiento y crecimiento) de los centros de población en el Municipio y contendrán además de los elementos básicos a que se refiere el artículo 64 de este Código los siguientes:
 
@@ -1498,9 +1498,9 @@ Los programas municipales, serán formulados, aprobados, ejecutados, controlados
 
 #### CAPÍTULO IX · DE LOS PROGRAMAS DE DESARROLLO URBANO DE LOS CENTROS DE POBLACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 El Programa de Desarrollo Urbano de Centro de Población es un instrumento integrado por el conjunto de disposiciones y normas técnico-jurídicas administrativos para ordenar, regular y conducir el ordenamiento y regulación de las áreas que integran y delimitan un centro de población dentro del territorio de un Municipio, sus aprovechamientos predominantes, las reservas usos y destinos, así como las bases para la programación de las acciones de conservación, mejoramiento y crecimiento, y contendrán además de los elementos básicos a que se refiere el artículo 64 de este Código los siguientes:
 
@@ -1528,9 +1528,9 @@ Los Programas de Desarrollo Urbano de Centros de Población, serán formulados, 
 
 #### CAPÍTULO X · DE LOS PROGRAMAS PARCIALES DE DESARROLLO URBANO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas Parciales de Desarrollo Urbano son instrumentos técnico-jurídicos y administrativos de la planeación urbana, para la inducción y precisión del ordenamiento y regulación, en la consolidación de un área específica estratégicamente determinada dentro de un centro de población, sus usos y destinos, así como la determinación de las acciones de conservación, mejoramiento y crecimiento requeridas y contendrán además de los elementos básicos que señala el artículo 64 de este Código, los siguientes:
 
@@ -1566,9 +1566,9 @@ Los Programas Parciales serán formulados, aprobados, ejecutados, controlados y 
 
 #### CAPÍTULO XI · DE LOS PROGRAMAS SECTORIALES DE DESARROLLO URBANO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas Sectoriales de Desarrollo Urbano son instrumentos técnico-jurídicos y administrativos de la planeación urbana, para la inducción y precisión del ordenamiento y regulación de los elementos y componentes del desarrollo urbano y contendrán además de los elementos básicos que señala el artículo 64 de este Código, los siguientes:
 
@@ -1596,9 +1596,9 @@ Los programas sectoriales serán formulados por las dependencias competentes y e
 
 Una vez elaborados los proyectos de programas, se someterán a la opinión de la Comisión Estatal o Municipal de Desarrollo Urbano, según corresponda, en caso de ser opinados favorablemente, serán presentados para su aprobación al Gobernador o al Ayuntamiento, respectivamente.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 82 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los Programas de Ordenación y Regulación de Zonas Metropolitanas son instrumentos técnico-jurídicos y administrativos de la planeación urbana, que tienen como finalidad conciliar los objetivos, políticas y acciones para el ordenamiento y regulación de los centros de población que constituyen una zona metropolitana de dos o más municipios, a través de acciones de fundación, conservación, mejoramiento y crecimiento de interés común y contendrán además de los elementos básicos que señala el artículo 64 de este Código, los siguientes:
 
@@ -1620,9 +1620,9 @@ Las autoridades estatales en coordinación determinaran estratégicamente los ce
 
 El Gobernador y los ayuntamientos correspondientes, acordarán cuando lo consideren conveniente para la planeación conjunta, la dimensión y los límites de una zona metropolitana, considerando el área de influencia dominante de un centro de población como conurbación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 El Gobernador y los ayuntamientos respectivos, podrán acordar y convenir que se declare una zona de conurbación o metropolitana cuando:
 
@@ -1634,9 +1634,9 @@ II. (DEROGADA, P.O. 28 DE MAYO DE 2015)
 
 III. (DEROGADA, P.O. 28 DE MAYO DE 2015)
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los convenios de coordinación que se celebran para las zonas conurbadas y metropolitanas, contendrán:
 
@@ -1650,27 +1650,27 @@ IV. La planeación, y gestión de las zonas conurbadas y zonas metropolitanas qu
 
 V. Las demás acciones que para el efecto convengan la Federación, las entidades federativas y los municipios respectivos.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Cada Ayuntamiento con centro de población comprendido en una zona conurbada o metropolitana, aplicará las prioridades, directrices y políticas de inversión pública, atendiendo a los criterios del Programa de Zona Conurbada o Metropolitana.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los ayuntamientos de los municipios que formen parte de una zona conurbada o metropolitana, deberán elaborar o actualizar los programas municipales de desarrollo urbano y de centro de población debiendo guardar congruencia con el programa de ordenación y regulación de Zona Conurbada o Metropolitana.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Aprobado el programa deberá publicarse en el Periódico Oficial del Estado, e inscribirse en el Registro Público de la Propiedad Raíz en el Estado y del Comercio, en el Sistema de Información Estadística Geográfica y en el Registro Agrario Nacional.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 La operación del programa de Zona Conurbada o Metropolitana, se hará a través de la Comisión correspondiente, la administración del ordenamiento corresponderá a los ayuntamientos respectivos. La Comisión correspondiente deberá expedir su Reglamento Interior en un plazo no mayor de treinta días naturales, contados a partir de la fecha de su inicio de funciones a propuesta de su Presidente.
 
@@ -1680,9 +1680,9 @@ La operación del programa de Zona Conurbada o Metropolitana, se hará a través
 
 #### CAPÍTULO XII BIS · DE LOS ESQUEMAS DE DESARROLLO URBANO
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 90 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Son esquemas de ordenamiento básico en aquellos asentamientos humanos que tienen una función en el ordenamiento del territorio pero presentan un proceso de urbanización mínimo o nulo y contendrán además de los elementos básicos que señala el artículo 64 de este Código, los siguientes:
 
@@ -1692,13 +1692,13 @@ II. La determinación de los centros de población como ámbito y jurisdicción 
 
 III. La determinación de la zonificación primaria y secundaria en el marco de la jerarquía vigente y de acuerdo a las expectativas de crecimiento estimadas y nivel de equipamiento sustentable y sostenible correspondiente, como instrumento para conducir la primera fase del ordenamiento básico urbano general y previniendo cualquier desequilibrio del ordenamiento que pueda provocar una dinámica de crecimiento considerable de su población o de las actividades económicas que por su impacto requieran de la elaboración de un programa de desarrollo urbano.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO XII TER · DE LA ACTUALIZACIÓN DE LOS PROGRAMAS DE DESARROLLO URBANO
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 90 Ter.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los programas de desarrollo urbano podrán actualizarse sin necesidad de cursar por los procedimientos de consulta institucional y pública establecidos en el presente Código en los siguientes casos:
 
@@ -1706,13 +1706,13 @@ I. Cuando las actualizaciones resulten de la conciliación de objetivos, políti
 
 II. Cuando se requiera ampliar el límite de las reservas urbanas, siempre y cuando la propuesta se encuentre dentro de las provisiones establecidas con anterioridad en el ordenamiento urbano del programa de centro de población vigente. Debiendo contar con un estudio técnico justificativo para su incorporación y aprobado por el cabildo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### CAPÍTULO XIII · DEL PROCEDIMIENTO DE FORMULACIÓN, MODIFICACIÓN TOTAL O PARCIAL, CONSULTA Y APROBACIÓN DE LOS PROGRAMAS DE DESARROLLO URBANO
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 En la formulación o en su modificación total o parcial de los programas de desarrollo urbano establecidos en este Código, la autoridad competente deberá realizar el procedimiento siguiente:
 
@@ -1744,21 +1744,21 @@ El Estado, los ayuntamientos y las comisiones de áreas Conurbadas y Zonas metro
 
 (DEROGADO, P.O. 28 DE MAYO DE 2015)
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los programas de desarrollo urbano tendrán vigencia indefinida y solo podrán ser modificados por cambios necesarios en las políticas del ordenamiento del territorio y consecuentemente de la imagen objetivo del desarrollo urbano en los centros de población o por incongruencias entre ellos.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015) (F. DE E., P.O. 12 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015) (F. DE E., P.O. 12 DE JUNIO DE 2015*
 
 Para la modificación parcial o total de un programa, se aplicará el procedimiento dispuesto en el artículo 91 y demás formalidades dispuestas en este Código.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los ayuntamientos deberán remitir a la Secretaría sus programas para que esta emita sus observaciones o sugerencias con fundamento y motivación en un plazo no mayor a cuarenta días a partir del inicio de la etapa de consulta pública. En su caso, las respuestas a los planteamientos que resultaron improcedentes o las modificaciones que den lugar, deberán fundamentarse y notificarse a la Secretaría por parte del Ayuntamiento correspondiente dentro de los diez días hábiles siguientes a la conclusión de la etapa de consulta pública.
 
@@ -1766,21 +1766,21 @@ Los ayuntamientos deberán remitir a la Secretaría sus programas para que esta 
 
 (DEROGADO, P.O. 28 DE MAYO DE 2015)
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 La Secretaría deberá solicitar la opinión sobre los programas sectoriales a las dependencias o entidades públicas o sectores social y privado relacionados con el sector correspondiente.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los proyectos de programa de desarrollo urbano que se emitan para opinión, deberá (sic) contener un documento técnico en versión completa y un anexo grafico y una síntesis de las propuestas y modificaciones principales.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 En los programas regionales, de zonas conurbadas, de zonas metropolitanas y sectoriales el Gobernador, promoverá los convenios de coordinación con los ayuntamientos involucrados para su ejecución.
 
@@ -1792,21 +1792,21 @@ Una vez aprobados los programas de desarrollo urbano dentro de los siguientes 30
 
 A partir de la fecha en que entre en vigor un programa, las autoridades que correspondan sólo podrán expedir constancias, licencias, permisos, autorizaciones o convenios de su competencia, relativas a la utilización de las áreas y predios que resulten comprendidos, si las solicitudes están de acuerdo con el programa respectivo; las que se expidan en contravención a lo anterior, serán nulas.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los programas de desarrollo urbano, serán obligatorios para los particulares y para las autoridades, debiendo estar a disposición permanente para su consulta y deberán publicarse en una página web según corresponda.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 103 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La autoridad municipal deberá remitir la información del ordenamiento urbano establecida en sus programas de desarrollo urbano de centro de población y parciales así como sus actualizaciones o modificaciones parciales en la Dirección de Catastro Estatal.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 103 Ter.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La Dirección de Catastro Estatal deberá considerar y establecer en todas sus resoluciones los aprovechamientos y condicionantes a que están sujetos los predios en cuestión.
 
@@ -1822,9 +1822,9 @@ Será causa de responsabilidad para las autoridades que expidan los programas de
 
 Todas las acciones, inversiones y obras relativas al aprovechamiento del territorio que se realicen por los gobiernos Federal, Estatal y los ayuntamientos, deberán sujetarse a lo dispuesto en los programas de desarrollo urbano; para tal efecto, la propuesta de gasto de inversión contenida en el programa operativo anual estatal o municipal, deberá incluir una exposición de la vinculación entre las acciones, inversiones, servicios y obras de que se trate y los objetivos y metas con las contenidas en los programas de desarrollo urbano, según corresponda.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Para evaluar los resultados obtenidos en la administración y operación urbana para alcanzar el ordenamiento urbano establecido en los programas de desarrollo urbano, la Secretaría en coordinación con la Comisión Estatal, de zona conurbada o de zona metropolitana; y el Ayuntamiento en coordinación con la Secretaría y el Consejo Municipal y/o el Instituto Municipal de Planeación, evaluarán durante el último año de gestión constitucional los mismos, presentando un informe al Gobernador o al Ayuntamiento según corresponda.
 
@@ -1832,9 +1832,9 @@ Para evaluar los resultados obtenidos en la administración y operación urbana 
 
 El resultado de las evaluaciones de los programas a que se refiere el artículo anterior, serán entregadas a las autoridades entrantes, para que en su caso determinen las modificaciones totales o parciales de los programas de desarrollo urbano.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015) (F. DE E., P.O. 22 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015) (F. DE E., P.O. 22 DE JUNIO DE 2015*
 
 Los programas de desarrollo urbano, sólo podrán ser modificados parcialmente, siempre y cuando no se alteren las políticas del ordenamiento del territorio y la imagen objetivo del desarrollo urbano en los centros de población establecidos y cuando existan proyectos de inversión pública o privada de impacto estatal, regional o municipal. Sujeto al procedimiento dispuesto en el artículo 91 y demás formalidades dispuestas en este Código.
 
@@ -1844,9 +1844,9 @@ Los programas de desarrollo urbano, sólo podrán ser modificados parcialmente, 
 
 #### CAPÍTULO XIV · DE LAS GUÍAS METODOLÓGICAS PARA LA ELABORACIÓN DE LOS PROGRAMAS DE DESARROLLO URBANO
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 109 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La Secretaría deberá elaborar, revisar y actualizar las guías metodológicas para la elaboración de los programas de desarrollo urbano, tomando en consideración los lineamientos y guías existentes en vigencia de orden Federal, cumpliendo con los alcances establecidos en el presente Código, cuidando siempre la complementariedad y congruencia que debe existir entre ellos, así como, implementando acciones para la adaptación, conforme a las disposiciones establecidas por la normatividad aplicable.
 
@@ -1938,15 +1938,15 @@ VI. Tratándose de asentamientos humanos establecidos en tierras de régimen eji
 
 VII. Las autorizaciones de regularización que expidan los ayuntamientos, se tipificarán como fraccionamientos habitacionales urbanos de tipo popular y de urbanización progresiva.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 Cuando para proceder a una regularización de un asentamiento humano irregular, sólo falte cubrir el requisito de entregar las áreas de donación y no existan terrenos baldíos en el asentamiento o sean insuficientes las mismas o el faltante, según corresponda, se podrá convenir con el Ayuntamiento, la entrega de la superficie correspondiente, en ubicación distinta al asentamiento.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 120.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
 
 Sólo podrán ser beneficiarios de la regularización:
 
@@ -1976,15 +1976,15 @@ Los ayuntamientos al tener conocimiento por sí o por denuncia ciudadana, presen
 
 El Ayuntamiento al tener conocimiento de un asentamiento humano irregular o la formación de éste, procederá a la suspensión o clausura de cualquier obra o ventas de terrenos que se realicen ilícitamente, fijando en los lugares públicos y visibles copias del acuerdo correspondiente, pudiendo publicarlo en los periódicos de mayor circulación de la localidad.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2017*
 
 Cuando el asentamiento irregular se localice en terrenos no aptos para el desarrollo urbano, se procurará su reubicación, en todo caso, se seguirán los requisitos que señala este Código.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 124 BIS.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2017*
 
 La Secretaría y los Ayuntamientos implementarán y mantendrán actualizado un Registro de Asentamientos Humanos, con el propósito de conocer el número, problemática y factibilidad de su regularización.
 
@@ -2250,9 +2250,9 @@ Los sobrantes de alineamiento resultantes de la rectificación de una vía públ
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 13 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 161.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 13 DE NOVIEMBRE DE 2017*
 
 Se declara de utilidad pública e interés social, la investigación, protección, conservación, restauración, mejoramiento, recuperación e identificación del patrimonio cultural del Estado, relativo a poblaciones, zonas o los bienes inmuebles, espacios culturales o naturales que les son inherentes a las comunidades, los grupos y en algunos casos a los individuos, en los términos de la Ley de Desarrollo Cultural del Estado.
 
@@ -2544,9 +2544,9 @@ IV. Áreas de Donación; y
 
 V. Procedimientos, tiempos y requisitos para las licencias de uso de suelo, vistos buenos de lotificación y vialidad y autorizaciones definitivas de Desarrollos y desarrollos en condominio.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 199.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2022*
 
 La Secretaría difundirá las normas técnicas de desarrollo urbano para que todas las autorizaciones que expidan los ayuntamientos, en materia de ordenamiento territorial de los asentamientos humanos, de desarrollo urbano, uso de suelo y factibilidad de prestación de servicios públicos, sean congruentes con los programas de desarrollo urbano y demás normatividad aplicable.
 
@@ -2554,17 +2554,17 @@ La Secretaría difundirá las normas técnicas de desarrollo urbano para que tod
 
 Derivado de los trabajos contenidos en el artículo anterior, la Secretaría orientará a los ayuntamientos sobre las autorizaciones otorgadas por en (sic) contravención a las normas estatales previstas en este Capítulo o de los programas de desarrollo urbano de ámbito estatal y demás legislación aplicable.
 
-*DEROGADO CON EL TÍTULO, CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2015*
-
 ## LIBRO SEGUNDO
 
-*DEROGADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2015*
+*DEROGADO CON EL TÍTULO, CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2015*
 
 ### TITULO ÚNICO
 
-*DEROGADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2015*
+*DEROGADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2015*
 
 #### CAPÍTULO I
+
+*DEROGADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 201.
 
@@ -2854,9 +2854,9 @@ Derivado de los trabajos contenidos en el artículo anterior, la Secretaría ori
 
 (DEROGADO, P.O. 28 DE MAYO DE 2015)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE MAYO DE 2015*
-
 ##### SECCIÓN V
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE MAYO DE 2015*
 
 ###### ARTÍCULO 257.
 
@@ -3112,9 +3112,9 @@ II. Resolver los casos no previstos en el presente ordenamiento; y,
 
 III. Las demás que las leyes y reglamentos de la materia le confieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 277.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JULIO DE 2013*
 
 La dependencia municipal, previo acuerdo del Ayuntamiento, tendrá las atribuciones siguientes:
 
@@ -3272,9 +3272,9 @@ g. Otras normas específicas de carácter general que se consideren necesarias;
 
 XII. La clasificación de los directores responsables de obra, que intervendrán en la elaboración de los proyectos urbanísticos y ejecutivos y los requisitos profesionales que deberán acreditar.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 281 Bis.
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2014*
 
 Previo a la expedición de licencia de uso de suelo por parte de la Dependencia Municipal, las estaciones de servicio de gasolina y diesel, deberán observar, como mínimo los lineamientos siguientes:
 
@@ -3304,9 +3304,9 @@ VIII. Los demás que para el efecto establezcan las Secretarías de Energía, la
 
 La expedición de la licencia de uso de suelo no es motivo para dar inicio a construcción, adaptación o modificación de obra, hasta en tanto se obtenga la licencia de construcción correspondiente.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 281 Ter.
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2014*
 
 Previo a la expedición de licencia de uso de suelo por parte de la Dependencia Municipal, las estaciones de servicio de gas carburación y establecimientos dedicados al almacenamiento, expendio o distribución de gas L.P., deberán observar, como mínimo los lineamientos siguientes:
 
@@ -3584,9 +3584,9 @@ X. Servicios urbanos complementarios. Se clasifican en cementerios, basureros, g
 
 #### CAPÍTULO VI · DE LA COMPATIBILIDAD E INCOMPATIBILIDAD DE FUNCIONES DE LOS USOS Y DESTINOS DEL SUELO EN ÁREAS O PREDIOS
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 288.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Para los fines que se precisan en este capítulo, la compatibilidad e incompatibilidad de las funciones de los usos y destinos del suelo en áreas o predios, se sujetarán a lo dispuesto por los programas de desarrollo urbano, normatividad y reglamentación aplicables al caso concreto, entendiéndose por funciones lo siguiente:
 
@@ -3598,9 +3598,9 @@ II. FUNCIONES DE COMPATIBILIDAD CONDICIONADA. Son aquellas que pueden desarrolla
 
 III. FUNCIONES INCOMPATIBLES. Son aquellas que no pueden desarrollarse en predios, sino que preferentemente se ubicarán en áreas urbanas específicas.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### ARTÍCULO 288 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Las compatibilidades condicionadas estarán sujetas a las disposiciones normativas establecidas en el programa de desarrollo urbano respectivo, en congruencia con el sistema normativo de equipamiento urbano y criterios de desarrollo urbano de la SEDESOL, SEDATU así como a las normas oficiales mexicanas.
 
@@ -3694,9 +3694,9 @@ La construcción de vivienda multifamiliar o edificios habitacionales dentro de 
 
 Las construcciones en los desarrollos en condominio, además de cumplir con lo dispuesto en el párrafo anterior, deberán respetar lo previsto en este Código, en cuanto a las densidades y características de las obras, continuidad de vialidades existentes y las previstas en los programas de desarrollo urbano, así como a la extensión de las áreas libres, de estacionamiento y de uso común.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 297.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2022*
 
 Las áreas de donación en los desarrollos o desarrollos en condominio, en ningún caso podrán ser objeto de enajenación.
 
@@ -3780,9 +3780,9 @@ Para los efectos de la fracción que antecede, los ayuntamientos que no cuenten 
 
 Los espacios jardinados que conforman una sección vial, tanto en andadores, camellones y banquetas, no se pueden considerar como área de donación para área verde, a excepción de aquellos casos en que el diseño de estas áreas cumpla con las características y condiciones anteriormente señaladas.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 298.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2022*
 
 En los desarrollos la caseta de vigilancia será considerada como parte de la superficie que el fraccionador está obligado, a su cargo, a entregar al Ayuntamiento mediante escritura pública en donación o comodato vitalicio, adicional a los porcentajes o cantidades previstas para donación en el presente Código, excepto en los desarrollos en condominio, donde formará parte del área común conforme a la Ley Sobre el Régimen de Propiedad en Condominio. El Ayuntamiento fijará sus especificaciones, dimensiones y ubicación. Es obligación del fraccionador construir la caseta.
 
@@ -4118,9 +4118,9 @@ Este tipo de fraccionamientos se deberán ubicar fuera de los límites de las á
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 11 DE MAYO DE 2018*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 323.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE NOVIEMBRE DE 2016*
 
 Los desarrollos comerciales deberán ajustarse a las especificaciones que en cada caso fije el Ayuntamiento, de acuerdo con las normas generales siguientes:
 
@@ -4226,9 +4226,9 @@ Previo a la autorización de fraccionamientos Industriales por parte del Ayuntam
 
 ##### SECCIÓN CUARTA · ÁREAS DE DONACIÓN
 
-*REFORMADO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 329.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2013*
 
 Para obtener la autorización definitiva de un conjunto habitacional, fraccionamiento habitacional de cualquier tipo, condominio con uso habitacional de estructura horizontal, vertical o mixto, de uso comercial, industrial en un predio o para cementerios, las personas físicas o morales tendrán la obligación de donar en los términos del artículo 297 del presente Código y conforme a lo siguiente:
 
@@ -4264,9 +4264,9 @@ Quedan exentos de las donaciones señaladas en las fracciones anteriores los cas
 
 Las superficies de donación para equipamiento urbano y para áreas verdes se entregarán en los lugares y áreas que de acuerdo al tipo de fraccionamiento o condominio autorizado le sean señalados, debidamente urbanizadas y mediante escritura pública inscrita en el Registro Público de la Propiedad Raíz y del Comercio que costeará el interesado a favor del Municipio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 330.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2022*
 
 En el caso de nuevos condominios habitacionales, comerciales o industriales de estructura horizontal, vertical o mixto, o nuevas lotificaciones o subdivisiones en fraccionamientos, que sean compatibles, que hayan sido establecidos con anterioridad, que cumplieron con la obligación de donar terrenos para equipamiento urbano o de donar terrenos para áreas verdes y que se ajusten a las determinaciones sobre el uso y la densidad habitacional del suelo que señalen los programas de desarrollo urbano vigentes para cada caso, no están obligados a hacer las donaciones a que se refiere el artículo precedente. La comprobación de haber satisfecho lo anterior, será acreditada por la autoridad estatal o municipal, por medios fehacientes y verificables. Para efectos del presente artículo, en el caso de las nuevas lotificaciones en fraccionamientos, éstas no podrán superar el 50% de la superficie total del propio fraccionamiento y quedarán exentas en una sola ocasión.
 
@@ -4434,9 +4434,9 @@ VII. Uso del suelo, lote tipo y densidad máxima; y,
 
 VIII. Diseño de las vialidades.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 346 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
 
 Los ayuntamientos, en coadyuvancia con el Gobierno del Estado, cada uno en su ámbito de competencia, establecerán las acciones correspondientes a cada uno para favorecer la prestación de los servicios públicos.
 
@@ -4642,9 +4642,9 @@ IV. Las previsiones y medidas de salubridad, seguridad y protección civil.
 
 #### CAPÍTULO IV · DE LOS DESARROLLOS EN CONDOMINIO
 
-*REFORMADO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 361.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2013*
 
 La realización de los desarrollos en condominio a que se refiere este Capítulo se sujetará a lo dispuesto en la legislación civil del Estado de Michoacán y la Ley Sobre el Régimen de Propiedad en Condominio del Estado de Michoacán, debiendo cumplir asimismo con lo dispuesto en el presente Código y demás disposiciones legales de la materia.
 
@@ -4656,9 +4656,9 @@ III. (DEROGADA, P.O. 16 DE JULIO DE 2013)
 
 IV. (DEROGADA, P.O. 16 DE JULIO DE 2013)
 
-*REFORMADO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 362.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2013*
 
 Los condominios de acuerdo con sus características de estructura y de uso, podrán ser:
 
@@ -5016,9 +5016,9 @@ Cuando se suspenda o cancele el registro al Director Responsable de Obra el frac
 
 #### CAPÍTULO IX · DE LA MUNICIPALIZACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 407.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2022*
 
 La municipalización es el acto formal mediante el cual se realiza la entrega por parte del fraccionador al Ayuntamiento y sus dependencias o entidades, de los bienes inmuebles, áreas de donación, equipo e instalaciones destinados a los servicios públicos y de las obras de urbanización de un Desarrollo, y en su caso, desarrollo en condominio, cuando se encuentren en posibilidad de operar suficiente y adecuadamente, y por ende sea posible que el Ayuntamiento y sus dependencias o entidades en la esfera de su competencia, presten los servicios públicos necesarios.
 
@@ -5172,9 +5172,9 @@ Cuando en una subdivisión de un predio rústico, las fracciones resultantes ten
 
 (DEROGADO, P.O. 16 DE JULIO DE 2013)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 428.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JULIO DE 2013*
 
 Los propietarios de predios objeto de subdivisión, estarán exentos de transferir áreas de donación en los casos siguientes:
 
@@ -5196,9 +5196,9 @@ IV. Las parcelaciones que se realicen por causa de herencia, donación, comprave
 
 V. Cuando sea necesaria la subdivisión de un predio por disolución de una copropiedad.
 
-*REFORMADO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 429.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2013*
 
 Las subdivisiones de predios mayores a 1,000 metros cuadrados, estarán sujetas a una donación obligatoria a favor del Ayuntamiento correspondiente del tres por ciento única y exclusivamente de la fracción o fracciones a separar y aprovechar respecto al predio de origen.
 
@@ -5376,9 +5376,9 @@ VIII. A quienes sin contar con la autorización correspondiente se anuncien o po
 
 En el caso de que los infractores fuesen los Directores Responsables de Obra, se procederá además a la cancelación de su registro del padrón correspondiente.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 444.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2017*
 
 Son infracciones de los Servidores Públicos de la Secretaría y de los ayuntamientos:
 
@@ -5392,9 +5392,9 @@ IV. Exigir o solicitar bajo título de cooperación, colaboración, ayuda u otro
 
 Las sanciones serán impuestas a los servidores públicos por los funcionarios que correspondan en los términos de la Ley de Responsabilidades de los Servidores Públicos, salvo que en los casos en que la infracción constituya violación a las normas estatales a que se refiere el Título Noveno del Libro Primero de este Código las que serán impuestas por la Auditoria Superior de Michoacán.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 445.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 A los responsables a que se refiere el artículo anterior, se les impondrá una sanción equivalente de 15,000 a 20,000 veces el valor diario de la Unidad de Medida y Actualización, independientemente de las correcciones disciplinarias que establezcan las Condiciones Generales del Trabajo correspondientes y la Ley de Responsabilidades y Registro Patrimonial de los Servidores Públicos del Estado de Michoacán y sus Municipios, sin perjuicio de la responsabilidad penal en que hubieren incurrido.
 
@@ -5412,9 +5412,9 @@ III. Inscribir o registrar resoluciones que contravengan este Código, los progr
 
 IV. Proporcionar informes, datos o documentos relativos a los programas de desarrollo urbano, decretos o resoluciones a que se refiere la fracción anterior, alterados o falsificados. Las infracciones aquí contenidas serán impuestas a los empleados y funcionarios estatales por la Secretaría de la Contraloría y en el caso de los municipales por las contralorías municipales.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 447.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 A los responsables a que se refiere el artículo anterior, se les impondrá una multa de 1,500 a 2,000 veces el valor diario de la Unidad de Medida y Actualización, independientemente de las correcciones disciplinarias que establezcan las Condiciones Generales del Trabajo correspondientes y la Ley de Responsabilidades y Registro Patrimonial de los Servidores Públicos del Estado de Michoacán y sus Municipios, sin perjuicio de la responsabilidad penal en que hubieren incurrido.
 

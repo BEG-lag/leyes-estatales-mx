@@ -30,15 +30,15 @@ III. Fomentar valores de respeto, solidaridad, protección y cuidado hacia el ad
 
 IV. Promover la participación activa de los adultos mayores en la vida productiva, social, política y económica de nuestra sociedad.
 
-*ARTICULO REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 2.
+
+*ARTICULO REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Es responsabilidad de la Administración Pública Estatal, que la planeación y aplicación de las políticas públicas se adecúen a los principios, objetivos y programas, así como a los compromisos internacionales adquiridos por el gobierno mexicano, con respecto a los derechos de las Personas Adultas Mayores.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Son autoridades para el cumplimiento de esta Ley:
 
@@ -90,9 +90,9 @@ XIV. Procuraduría: la Procuraduría para la Defensa del Menor y la Familia.
 
 XV. Violencia contra las personas adultas mayores: La violencia contra las personas adultas mayores comprende cualquier acción u omisión que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual, o la muerte, tanto en el ámbito privado como en el público
 
-*ADICIONADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 La violencia que puede generarse en contra de las personas adultas mayores, de manera enunciativa y no limitativa, puede expresarse en:
 
@@ -110,9 +110,9 @@ VI. Violencia sexual. Es cualquier acto que degrada o daña el cuerpo y/o sexual
 
 VII. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, la integridad o libertad de las personas adultas mayores.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ### TITULO SEGUNDO · DE LOS PRINCIPIOS, LOS DERECHOS Y OBLIGACIONES DE LAS PERSONAS ADULTAS MAYORES
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 #### CAPITULO I · DE LOS PRINCIPIOS.
 
@@ -146,9 +146,9 @@ VIERNES 23 DE OCTUBRE DE 2026)
 
 #### CAPITULO II · DE LOS DERECHOS
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Son derechos las Personas Adultas Mayores:
 
@@ -266,9 +266,9 @@ I. A ser sujetos de programas de asistencia social, cuando se encuentren en situ
 
 II. A la habilitación para que participe plena y eficazmente en la vida económica, política y social de su comunidad, ya sea mediante trabajo remunerado o voluntario.
 
-*ADICIONADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 6-Bis.
+
+*ADICIONADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Las personas adultas mayores, tendrán las siguientes obligaciones:
 
@@ -294,9 +294,9 @@ controles de sanidad que las institución en salud dispongan para la población 
 
 #### CAPITULO UNICO
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 7.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Estado, a través de la administración pública estatal, sus órganos descentralizados y paraestatales, garantizará la plena observación de los derechos de las personas adultas mayores, con el establecimiento de condiciones óptimas en la prestación de servicios de salud, educación, nutrición, vivienda, desarrollo integral y seguridad social.
 
@@ -304,35 +304,35 @@ El Estado, a través de la administración pública estatal, sus órganos descen
 
 De igual forma, promoverá una coordinación interinstitucional entre los tres niveles de gobierno, la sociedad civil, el sector privado y las propias personas de edad, para que los programas y acciones se transformen en medidas prácticas. Así como el establecimiento de los mecanismos que garanticen a los trabajadores transitar hacia un retiro y envejecimiento favorable.
 
-*ADICIONADO, P.O. EDICIÓN No. 85 ALCANCE II, VIERNES 23 DE OCTUBRE DE 2026*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 85 ALCANCE II, VIERNES 23 DE OCTUBRE DE 2026*
 
 Las autoridades estatales y municipales competentes deberán prevenir, atender, sancionar y erradicar la violencia contra las personas adultas mayores, de conformidad con esta Ley, la legislación penal, la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Guerrero, la Ley de Víctimas y demás ordenamientos aplicables, garantizando en todo momento la protección integral y el acceso efectivo a la justicia.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 8.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 La Administración Pública, los órganos descentralizados y paraestatales, darán publicidad y difusión a la presente Ley, estableciendo programas educativos para que los trabajadores, la sociedad y las familias, conozcan y entiendan los derechos de las Personas Adultas Mayores y su vinculación con los diferentes órganos de gobierno.
 
-*ADICIONADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Estado, a través del IGATIPAM, establecerá un sistema de información que contenga datos estadísticos de las Personas Adultas Mayores, con referencia a su situación económica, civil, patrimonial, geográfica, de vivienda, salud y familiar.
 
 El Instituto deberá coordinarse con el INEGI para la formación de tabuladores que permitan tener una programación estadística de las próximas Personas Adultas Mayores.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 9.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Estado, a través de la Comisión Técnica de Transporte y Vialidad, de acuerdo a las facultades que le concede la Ley de Transporte del Estado, garantizará que en el transporte público, existan asientos preferenciales debidamente identificados para las Personas Adultas Mayores, así como la existencia de condiciones adecuadas para su ascenso y descenso en las paradas y terminales. Promoviendo lo conducente ante las autoridades federales, para que el servicio público de transporte federal otorgue las mismas condiciones a las personas adultas mayores.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 10.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Poder Ejecutivo, a través del Instituto garantizará que toda Institución Pública o Privada que brinde servicios al público, cuente con pasamanos, rampas, pisos antiderrapantes, evitando en lo posible los escalones o desniveles en el área de atención al público, así como asientos preferenciales y otras condiciones que garanticen la seguridad y comodidad de las Personas Adultas Mayores; además de brindarles los recursos necesarios para que se realicen los procedimientos alternativos en los trámites administrativos.
 
@@ -340,21 +340,21 @@ El Poder Ejecutivo, a través del Instituto garantizará que toda Institución P
 
 Las Instituciones Públicas y Privadas a cargo de Programas sociales para las Personas Adultas Mayores, deberán proporcionar información y asesoría tanto sobre las garantías consagradas en esta Ley como sobre los derechos establecidos en otras disposiciones a favor de las Personas Adultas Mayores.
 
-*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 Ninguna Persona Adulta Mayor podrá ser socialmente marginada o discriminada en ningún espacio público o privado por razón de su edad, género, creencia religiosa, condición social, origen étnico o nacional, discapacidad, salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar sus derechos y libertades.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 13.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Las Personas Adultas Mayores deben permanecer integradas a su núcleo familiar y a su comunidad, participando activamente en la formulación y ejecución de políticas que afecten directamente su bienestar y sólo en el caso de enfermedad, decisión personal o de comprobarse que han sido víctimas de agresión, cual sea el tipo de violencia ejercida, podrá solicitar su ingreso en alguna institución de asistencia pública o privada dedicada al cuidado de Personas Adultas Mayores.
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 75, 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 75, 18 DE SEPTIEMBRE DE 2012*
 
 La familia de la Persona Adulta Mayor deberá velar por cada persona de edad que forme parte de ella, siendo el primer responsable de proporcionar los satisfactores necesarios para su atención y desarrollo integral, teniendo las siguientes obligaciones para con ellos:
 
@@ -474,9 +474,9 @@ XXVII. Fomentar la atención de las personas adultas mayores en centros de atenc
 
 #### CAPITULO UNICO
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 16.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 En su formulación y ejecución, el Plan Estatal de Desarrollo, deberá ser congruente con los principios, objetivos e instrumentos que se señalan en esta Ley y en los programas de atención integral a las Personas Adultas Mayores.
 
@@ -506,9 +506,9 @@ VII.- El establecimiento de convenios de colaboración con las instituciones pú
 
 VIII.- La asesoría jurídica y legal en materia laboral a través de personal capacitado.
 
-*ADICIONADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 Corresponde a la Secretaría del Trabajo y Previsión Social garantizar a las personas adultas mayores:
 
@@ -560,9 +560,9 @@ VI.- El fomento entre toda la población estudiantil y el profesorado de una cul
 
 VII.- La institución de becas estudiantiles para Personas Adultas Mayores y celebrar convenios de colaboración con Instituciones privadas a fin de que otorguen el mismo beneficio.
 
-*ADICIONADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 Corresponde a la Secretaría de Cultura, garantizar a las personas adultas mayores:
 
@@ -664,9 +664,9 @@ IX.- El impulso y promoción del reconocimiento y ejercicio de los derechos de l
 
 La Administración Pública del Gobierno del Estado de Guerrero, establecerá programas para que las Personas Adultas Mayores se beneficien en el uso del transporte público del Estado, que se ajusten a las necesidades de las Personas Adultas Mayores;
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 24.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Las Personas Adultas Mayores que cuenten con identificación oficial, tendrán descuentos especiales en el transporte público urbano y foráneo o bien tarifas bajas de conformidad con lo dispuesto en la Ley de la materia.
 
@@ -690,15 +690,15 @@ La Administración Pública del Estado, deberá promover y organizar descuentos 
 
 #### CAPITULO III · ATENCION PREFERENCIAL
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 29.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Es obligación de las Secretarías y demás Dependencias que integran la Administración Pública, así como los Ayuntamientos Municipales, Órganos Desconcentrados y Entidades Paraestatales del Estado, vigilar y garantizar la defensa de los derechos de las Personas Adultas Mayores otorgándoles atención preferencial que acelere los trámites y procedimientos administrativos a realizar a través de ventanillas especiales y atención expedita, especialmente cuando se trate de personas enfermas y/o discapacitadas.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 30.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Poder Ejecutivo, por conducto de las Secretarías de Desarrollo Económico y de Gobierno, promoverá la celebración de convenios de concertación con la iniciativa privada, a fin de que la atención preferencial para las Personas Adultas Mayores, también sea proporcionada en Instituciones bancarias, tiendas de autoservicio y otras empresas mercantiles, a través de ventanillas especiales y atención expedita, especialmente cuando se trate de personas enfermas y/o discapacitadas.
 
@@ -740,9 +740,9 @@ En todo momento las Instituciones públicas, privadas y sociales deberán garant
 
 Todas las Instituciones públicas, privadas y sociales que presten asistencia a las Personas Adultas Mayores, deberán contar con personal que posea vocación, capacidad y conocimientos orientados a la atención de éstas.
 
-*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 36.
+
+*REFORMADO P. O. No. 75, DE FECHA MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Toda contravención a lo establecido en la presente Ley, por las Instituciones de asistencia privada, será hecha del conocimiento del Consejo Directivo del IGATIPAM o ante la Procuraduría, para que se actúe en consecuencia.
 
@@ -864,9 +864,9 @@ II. Un Director General, y
 
 III. Un Comisario Público y las estructuras administrativas que establezca el Reglamento Interior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 73, 10 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 73, 10 DE SEPTIEMBRE DE 2021*
 
 El Consejo Directivo será la máxima autoridad del Organismo y estará integrado por las personas titulares siguientes de:
 
@@ -1034,9 +1034,9 @@ XI. Las demás que le confieran esta Ley, su reglamento interno y otros ordenami
 
 #### CAPÍTULO III · DEL CONTROL Y EVALUACIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 El Organismo contará con un Comisario Público, designado y removido, en su caso, por la Secretaría de Contraloría y Transparencia Gubernamental, y actuará como órgano de vigilancia.
 
@@ -1060,9 +1060,9 @@ V. Rendir un informe bimestral a la Secretaría de Contraloría y Transparencia 
 
 #### CAPÍTULO IV · DEL CONSEJO CIUDADANO DE ADULTOS MAYORES
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 56.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Organismo contará con un Consejo Ciudadano de Adultos Mayores, que tendrá por objeto participar en la verificación de la ejecución del Programa, la correcta aplicación de los recursos y el cumplimiento de metas, así como la difusión de sus informes al respecto.
 
@@ -1102,15 +1102,15 @@ El Instituto administrará libremente su patrimonio en el cumplimiento de sus ob
 
 Se instituye el Programa “Pensión Guerrero”, de carácter público y de observancia general en el Estado de Guerrero, como un acto de justicia social a favor de las Personas Adultas Mayores.
 
-*REFORMADO, P.O. EDICIÓN No. 69, DE FECHA VIERNES 27 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. EDICIÓN No. 69, DE FECHA VIERNES 27 DE AGOSTO DE 2021*
 
 El Programa “Pensión Guerrero”, como un acto de justicia social, tiene por objeto garantizar el otorgamiento de un apoyo económico a manera de pensión, a favor de las Personas Adultas Mayores que no se encuentren en el padrón de beneficiarios de los programas similares de carácter federal o municipal en el estado de Guerrero, conforme a lo dispuesto en el artículo 62 de la presente Ley.
 
-*REFORMADO, P.O. EDICIÓN No. 69, DE FECHA VIERNES 27 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. EDICIÓN No. 69, DE FECHA VIERNES 27 DE AGOSTO DE 2021*
 
 El Programa Pensión Guerrero, será de carácter permanente, público y de observancia general en el Estado de Guerrero y tenderá, en coordinación y de manera complementaria con los programas federales y municipales a la cobertura universal. Su fondo de operación será aprobado por el Poder Legislativo en el Presupuesto de Egresos de cada año y, una vez aprobado el monto del Fondo, éste será intransferible hasta el cumplimiento de sus metas.
 
@@ -1128,15 +1128,15 @@ El programa pensión Guerrero se regirá con base a las reglas de operación que
 
 Los Ayuntamientos se coordinarán con el Gobierno del Estado, a través del Instituto Guerrerense para la Atención de las Personas Adultas Mayores y con el Comité Técnico, para la ejecución del Programa “Pensión Guerrero”.
 
-*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 65.
+
+*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Se crea el Programa “Siempre es Tiempo de Estudiar” cuyo objeto será estimular la participación de las Personas Adultas Mayores en los programas de alfabetización, educación básica, media, media superior, técnica y superior.
 
-*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 66.
+
+*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Corresponde a la Secretaría de Educación Guerrero y de Desarrollo Social, asesorar en el diseño y la instrumentación del Programa “Siempre es Tiempo de Estudiar” que contendrá entre otros, el acceso a becas estudiantiles, tutorías y facilidades en los trámites administrativos para el ingreso.
 
@@ -1144,15 +1144,15 @@ Corresponde a la Secretaría de Educación Guerrero y de Desarrollo Social, ases
 
 Se instituye el Programa “Fomento a la Creación de Organizaciones Productivas” cuyo objeto será el propiciar la organización de las Personas Adultas Mayores en grupos productivos de diferente orden, sobre todo en el ámbito rural.
 
-*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 Corresponde a las Secretarías de Desarrollo y Bienestar Social y de Agricultura, Ganadería, Pesca y Desarrollo Rural, asesorar para expedir las reglas de operatividad y lineamientos con que deba conducirse el funcionamiento y organización del Programa “Fomento a la Creación de Organizaciones Productivas”.
 
-*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 69.
+
+*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Instituto Guerrerense para la Atención Integral de las Personas Adultas Mayores, ejecutará y vigilará la correcta ejecución de los Programas Especiales Permanentes Pensión Guerrero, “Siempre es Tiempo de Estudiar” y “Fomento a la Creación de Organizaciones Productivas”.
 
@@ -1166,9 +1166,9 @@ El Congreso del Estado aprobara en el Presupuesto de Egresos de cada año a prop
 
 Para la operación del Programa Pensión Guerrero, se crea un Comité Técnico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 73, 10 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 73, 10 DE SEPTIEMBRE DE 2021*
 
 El Comité Técnico del Programa de Pensión Guerrero, estará integrado por:
 
@@ -1264,15 +1264,15 @@ Las relaciones de trabajo entre el Instituto y sus trabajadores se regirán por 
 
 #### CAPÍTULO I · DE LA DENUNCIA POPULAR
 
-*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 77.
+
+*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Toda persona, grupo social, organizaciones no gubernamentales, asociaciones o sociedades, deberá denunciar ante el Instituto, la Procuraduría, la Comisión de Defensa de los Derechos Humanos y demás órganos competentes, todo hecho, acto u omisión que produzca o pueda producir daño o afectación a los derechos y garantías que establece la Constitución Política de los Estados Unidos Mexicanos, la presente Ley o que contravenga cualquier otra de sus disposiciones o de los demás ordenamientos que regulen materias relacionadas con las Personas Adultas Mayores.
 
-*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 78.
+
+*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 La denuncia podrá ser verbal, escrita, vía telefónica, vía electrónica, incluso anónima, por lo que las autoridades competentes están obligadas a investigar de los hechos denunciados, dando parte de ello al IGATIPAM. Toda denuncia deberá contener por lo menos los siguientes elementos:
 
@@ -1286,21 +1286,21 @@ IV. Las pruebas que tuviera para acreditar los hechos denunciados.
 
 Cualquier persona que tenga conocimiento del maltrato o violencia contra las Personas Adultas Mayores deberá denunciarlo ante las autoridades competentes.
 
-*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 79.
+
+*REFORMADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 La Comisión Estatal de Derechos Humanos deberá ser informada de las quejas que se presenten por actos cometidos en agravio de las personas adultas mayores, considerados como violatorios de derechos humanos y que atenten a su dignidad humana, por parte de autoridades y servidores o públicos estatales y municipales.
 
-*DEROGADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 80.
+
+*DEROGADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Derogado.
 
-*DEROGADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 81.
+
+*DEROGADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Derogado.
 
@@ -1310,15 +1310,15 @@ Derogado.
 
 Las infracciones a lo dispuesto en esta Ley serán sancionadas en el caso de que fuesen cometidas por servidores públicos de conformidad con lo establecido en la Ley de Responsabilidades de los Servidores Públicos del Estado y tratándose de particulares de acuerdo a lo establecido en la legislación aplicable tomando en cuenta la conducta realizada.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 83.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El Instituto a petición del adulto mayor podrá asesorar y/o representarlo en el procedimiento judicial o administrativo en el que sea parte.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 84.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Las infracciones a las disposiciones de esta Ley se sancionarán con:
 
@@ -1328,9 +1328,9 @@ II. Multa de 30 a 180 días de salario mínimo general vigente en el Estado. Si 
 
 III. Arresto por hasta treinta y seis horas.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 85.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Para la aplicación de las sanciones previstas en esta Ley, se tomaran en cuenta:
 
@@ -1342,31 +1342,29 @@ III. Las condiciones socioeconómicas del infractor; y
 
 IV. La reincidencia del infractor.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 86.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 La Secretaría de Finanzas y Administración del gobierno del estado, realizará el cobro de las multas impuestas, mediante el procedimiento económico coactivo previsto en el Código Fiscal del Estado de Guerrero.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 87.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 El servidor público que resulte responsable de actos ejecutados en perjuicios de los intereses de un adulto mayor, será sancionada de conformidad con la Ley de Responsabilidades de los Servidores Públicos del Estado de Guerrero, independientemente de que el hecho sea constitutivo de delito.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 88.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Cuando el infractor sea servidor público de alguna dependencia citada en esta Ley como institución que preste servicios a la población adulta mayor, la sanción impuesta no deberá ser menor a la inhabilitación definitiva para desempeñar funciones en las mismas.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 89.
 
-Para la aplicación de las sanciones la Autoridad respectiva, deberá tomar en cuenta las medidas de apremio previstas en el Código Procesal Civil vigente en el Estado de Guerrero.
-
 *ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
+
+Para la aplicación de las sanciones la Autoridad respectiva, deberá tomar en cuenta las medidas de apremio previstas en el Código Procesal Civil vigente en el Estado de Guerrero.
 
 #### CAPITULO III · DEL PROCEDIMIENTO
 
@@ -1374,73 +1372,75 @@ Para la aplicación de las sanciones la Autoridad respectiva, deberá tomar en c
 
 ###### Artículo 90.
 
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
+
 Corresponde a la Procuraduría de Defensa del Menor y la Familia del Estado, conocer e investigar las denuncias de abandono, desamparo, marginación, abuso, explotación y maltrato a personas adultas mayores, ejecutando las medidas necesarias para su adecuada protección.
 
 La Procuraduría dispondrá de un plazo no mayor de cinco días para realizar las investigaciones pertinentes y hasta 30 días para resolver sobre su procedencia.
 
-*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. EDICIÓN No. 73, DE FECHA VIERNES 10 DE SEPTIEMBRE DE 2021*
 
 Para determinar si la persona adulta mayor ha sido víctima de abandono, desamparo, marginación, abuso, explotación o maltrato, la Procuraduría se auxiliará, con la práctica de los exámenes médicos o psicológicos que sean necesarios, debiendo solicitar el auxilio y colaboración de la Dirección de Servicios Periciales de la Fiscalía General del Estado.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 92.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Para la realización de las diligencias de investigación, la Procuraduría, podrá auxiliarse de la fuerza pública, cuando considere que se pueda ver afectada la seguridad de los funcionarios y del adulto mayor.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 93.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Radicada la denuncia correspondiente, la procuraduría dará vista al probable infractor para que en un plazo no mayor de diez días, contados a partir del día siguiente de su notificación, comparezca a expresar lo que en su derecho convenga, ofreciendo las pruebas que estime convenientes y formulando sus alegatos. La notificación deberá realizarse de manera personal, por medio de un oficio, en el que se le indicarán los actos u omisiones que se le imputen.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 94.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Transcurrido el término señalado en el artículo anterior, si el probable infractor hubiese ofrecido pruebas, la Procuraduría fijará un plazo que no excederá de diez días para la celebración de la audiencia de desahogo de pruebas.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 95.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Una vez celebrada la audiencia de desahogo de pruebas, la Procuraduría deberá emitir resolución en un término no mayor de diez días, en la que deberá determinar la procedencia de los actos imputados, el responsable y la aplicación de la sanción que corresponda.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 96.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Cuando a criterio de la Procuraduría existan motivos fundados que hagan presumir un peligro inmediato e inminente a la salud o seguridad del adulto mayor, podrá decretar como medida preventiva la separación de su hogar o del lugar donde comúnmente habite.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 97.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Para los efectos del artículo anterior, la Procuraduría podrá tener la custodia de las personas adultas mayores en los establecimientos de asistencia social a que hace referencia esta Ley. Si en los hechos se prevé la comisión de algún delito, deberá dar vista al Ministerio Público, para su intervención legal.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 98.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Los términos y plazos que se aluden en este Capítulo siempre se computarán en días hábiles.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 99.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Lo previsto en este Capítulo, se estará a lo establecido en la Ley para la Prevención y Tratamiento de la Violencia Familiar para el Estado de Guerrero.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 100.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Cuando la denuncia se presente en contra de alguna de las autoridades señaladas en esta Ley, será presentada ante la Comisión Estatal de Derechos Humanos.
 
-*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 101.
+
+*ADICIONADO P. O. No. 75, MARTES 18 DE SEPTIEMBRE DE 2012*
 
 Si la queja o denuncia presentada fuera competencia de otra autoridad, deberá remitirla en un plazo no mayor de cuarenta y ocho horas, a la autoridad competente para su trámite y resolución, notificando al denunciante esta situación.
 

@@ -489,9 +489,9 @@ La Comisión deberá reintegrar los gastos en términos de lo previsto en la fra
 
 #### CAPÍTULO IV · MEDIDAS EN MATERIA DE PROTECCIÓN
 
-*REFORMADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 21 DE ABRIL DEL 2026*
 
 Medidas u órdenes de protección
 
@@ -541,9 +541,9 @@ Afectaciones y consecuencias del hecho
 
 victimizante, y principios generales de la Ley General
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Comisión Ejecutiva, la Secretaría de Seguridad y Paz, la Secretaría de Educación de Guanajuato, la Secretaría del Nuevo Comienzo y demás entidades obligadas, así como en aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la Ley General y en particular el enfoque diferencial para los grupos expuestos a un mayor riesgo de violación de sus derechos humanos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
 
@@ -567,9 +567,9 @@ Las instituciones del sistema educativo estatal impartirán educación de manera
 
 Apoyos especiales a escuelas en pro de la víctima
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Educación de Guanajuato otorgará apoyos especiales a las escuelas que, por la particular condición de la asistencia y atención a víctimas, enfrenten mayor posibilidad de atrasos o deserciones, debiendo promover las acciones necesarias para compensar los problemas educativos derivados de dicha condición.
 
@@ -593,9 +593,9 @@ El Ejecutivo del Estado a través de sus dependencias, entidades y organismos de
 
 Apoyos a víctimas para acceder a programas académicos
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 El Ejecutivo del Estado a través de la Secretaría de Educación y la Universidad de Guanajuato en el marco de su autonomía, establecerán los apoyos para que las víctimas participen en los procesos de selección, admisión y matrícula que les permitan acceder a los programas académicos ofrecidos por estas instituciones, para lo cual incluirán medidas de exención del pago de formulario de inscripción y de derechos de grado.
 
@@ -1141,9 +1141,9 @@ Las funciones del Consejo Consultivo estarán previstas en el Reglamento de la p
 
 Elección del presidente de la Comisión
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Comisión estará a cargo de una presidenta o presidente elegido por el voto de las dos terceras partes de los integrantes presentes del Congreso del Estado, de la terna que enviará la persona titular del Poder Ejecutivo, previa expedición de convocatoria.
 
@@ -1987,9 +1987,9 @@ El Fondo Estatal será fiscalizado anualmente por la Auditoría Superior del Est
 
 Subrogación en los derechos de las víctimas
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 138.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Finanzas se subrogará en los derechos de las víctimas para cobrar el importe que por concepto de compensación haya erogado en su favor con cargo al Fondo Estatal. Para tal efecto, se aportarán los medios de prueba idóneos para el ejercicio de los derechos derivados de la subrogación.
 
@@ -2001,9 +2001,9 @@ En el caso de las compensaciones por error judicial, éstas se cubrirán con car
 
 Procedimiento económico coactivo y la subrogación
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Finanzas ejercerá el procedimiento económico coactivo para hacer efectiva la subrogación del monto de la reparación conforme a las disposiciones aplicables, sin perjuicio de que dicho cobro pueda reclamarse por la víctima en la vía civil, para cobrar la reparación del daño del sentenciado o de quien esté obligado a cubrirla, en términos de las disposiciones que resulten aplicables.
 

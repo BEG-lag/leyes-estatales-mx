@@ -119,9 +119,9 @@ VIII. Los demás ingresos que perciba con motivo del ejercicio de sus atribucion
 
 …(PÁRRAFO DEROGADO P.O. 28 DE SEPTIEMBRE DE 2022)
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 El patrimonio del Tribunal el cual se compone del total de sus bienes, activos, cuentas bancarias y demás recursos que lo integran, son inembargables e imprescriptibles. En ningún caso serán sujetos de medidas cautelares, ejecución judicial o administrativa, y quedará sujeto al régimen que establece la legislación estatal aplicable al patrimonio.
 
@@ -151,9 +151,9 @@ VIII. Elaborará el catálogo e inventario de sus bienes muebles e inmuebles de 
 
 IX. En las acciones relativas a la adquisición, arrendamiento, incorporación, desincorporación y enajenación de bienes que realice, se deberán cumplir los requisitos y formalidades que las entidades públicas deben satisfacer en términos de las leyes aplicables.
 
-*REFORMADO P.O. 01 DE MAYO DE 2024*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 01 DE MAYO DE 2024*
 
 En el proceso de entrega-recepción que con motivo de la conclusión del mandato de la Presidencia del Tribunal se realice, participará el Instituto de Fiscalización Superior del Estado de San Luis Potosí, a través del personal que éste comisione, en términos de la Ley de Entrega Recepción de los Recursos Públicos del Estado y Municipios de San Luis Potosí, y demás legislación aplicable. Asimismo, deberá de dar cumplimiento al proceso aplicable en la referida Ley, en caso contrario, se estará a lo dispuesto en la Ley de Responsabilidades.
 
@@ -335,9 +335,9 @@ Serán públicas las sesiones del Pleno, cuando su objeto sea emitir resolución
 
 #### CAPÍTULO III · De la Presidencia
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Los integrantes del Pleno elegirán de entre ellos al titular de la Presidencia, quien lo será también del Tribunal, por un periodo de dos años, sin posibilidad de ser reelecto para el año inmediato siguiente.
 
@@ -1117,9 +1117,9 @@ XV. Las demás que le confiera esta Ley, el Reglamento Interior y la Presidencia
 
 #### CAPITULO ÚNICO
 
-*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
 
 El Tribunal, en el ámbito de su competencia, podrá imponer a la o el servidor público encargado de cumplir con la resolución, partidos políticos, candidatas y candidatos independientes, o a la persona física o moral responsable, multas o medidas de apremio, las cuales se harán efectivas por el propio Tribunal o mediante convenio celebrado con la autoridad competente, para asegurar el cumplimiento de sus determinaciones, esto mediante el procedimiento administrativo de ejecución previsto en el Código Fiscal del Estado, el cual será aplicado supletoriamente.
 
@@ -1155,27 +1155,27 @@ II. Los rendimientos que, bajo cualquier modalidad, generen los recursos propios
 
 Las multas impuestas bajo el régimen sancionador electoral, no formarán parte del Fondo, y se entregarán periódicamente y en porcentajes similares a las instituciones de educación pública, que tenga por objeto la promoción, fomento y desarrollo de la ciencia, tecnología e innovación.
 
-*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La administración del Fondo estará a cargo de la Comisión del Fondo Para la Administración y Aprovechamiento de Multas o medidas de apremio y sus Rendimientos Impuestas por el Tribunal Electoral del Estado de San Luis Potosí, organismo que será formado con las y los servidores públicos del propio Tribunal que determine el Pleno, quienes de conformidad con los propios lineamientos del Fondo, efectuarán la operación del mismo, su administración, así como el aprovechamiento y aplicación de sus recursos.
 
-*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Los recursos del Fondo de Apoyo para la Administración y Aprovechamiento de Multas o medidas de apremio y sus Rendimientos Impuestas por el Tribunal Electoral del Estado de San Luis Potosí, se destinarán a cubrir todos aquellos gastos que no estén comprendidos en el presupuesto anual, o respecto de los cuales el presupuesto asignado sea insuficiente, o que en su caso, el Pleno determine, y que están en relación directa con la consecución de los fines del Tribunal, preferentemente, construcción de infraestructura, adquisición de bienes, equipamiento, apoyo para actividades de promoción de la cultura democrática, o desarrollo político electoral.
 
-*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Los recursos derivados de multas impuestas dentro de procedimientos sancionadores electorales serán entregados por el Tribunal, con la periodicidad y bajo los mecanismos que se determinen en el convenio que para ese efecto suscriban con las instituciones mencionadas en el artículo 69 de esta Ley.
 
-*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Dirección de administración del Tribunal, en coordinación con la Secretaría general de Acuerdos, elaborarán durante el mes de diciembre de cada año, un informe financiero respecto de la administración y utilización de los recursos que durante el año haya recibido y aplicado el Fondo, mismo que someterán a la aprobación del Pleno.
 
@@ -1609,15 +1609,15 @@ IV. Conducir con parcialidad los procedimientos de supervisión e imposición de
 
 V. Incurrir en alguna de las infracciones señaladas en la Ley de Responsabilidades Administrativas.
 
-*REFORMADO P.O. 01 DE MAYO DE 2024*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO P.O. 01 DE MAYO DE 2024*
 
 El órgano interno de control contará con la autoridad investigadora, con las atribuciones, y en los términos que establece la Ley de Responsabilidades; así como con la estructura orgánica, personal y recursos que apruebe el Pleno, a propuesta de su titular, de conformidad con el reglamento respectivo.
 
-*REFORMADO P.O. 01 DE MAYO DE 2024*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO P.O. 01 DE MAYO DE 2024*
 
 El órgano interno de control contará con la autoridad substanciadora, con las atribuciones, y en los términos que establece la Ley de Responsabilidades; así como con la estructura orgánica, personal y recursos que apruebe el Pleno, a propuesta de su titular, de conformidad con el reglamento respectivo.
 

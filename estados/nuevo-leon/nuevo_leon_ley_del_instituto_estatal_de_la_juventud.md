@@ -361,9 +361,9 @@ IV. Las demás facultades que le sean expresamente señaladas por el Director Ge
 
 ##### Sección Segunda · De la Junta de Gobierno
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2025*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2025*
 
 La Junta de Gobierno del Instituto Estatal de la Juventud estará integrada por:
 
@@ -481,9 +481,9 @@ VI. Las demás que le correspondan.
 
 ##### Sección Tercera · Del Director General del Instituto
 
-*REFORMADO, PO. 18 DE ENERO DE 2017*
-
 ###### Artículo 21.
+
+*REFORMADO, PO. 18 DE ENERO DE 2017*
 
 El Director General será nombrado por el Titular del Poder Ejecutivo del Estado. Para ser Director General del Instituto se requiere tener como edad máxima la de 29 años al día de su nombramiento, ser ciudadano Nuevoleonés o residencia en el Estado por más de tres años al día de su nombramiento, estudios de nivel superior y acreditar experiencia en áreas de atención a la juventud, la designación será por un periodo de hasta seis años sin posibilidad de reelección.
 
@@ -539,9 +539,9 @@ XXIII. Las demás que establezca esta Ley, otros ordenamientos legales, el Regla
 
 ##### Sección Cuarta · Del Comisario
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Articulo 22.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 A propuesta de la Contraloría y Transparencia Gubernamental, en los términos de la legislación aplicable, el Gobernador del Estado designara y removerá a un Comisario, quien deberá llevar a cabo las funciones de vigilancia y control interno del Instituto, en los términos de la Ley de Administración Financiera para el Estado de Nuevo León.
 
@@ -591,19 +591,19 @@ V. Con los demás ingresos, créditos, derechos y bienes muebles e inmuebles que
 
 El Instituto queda sometido a las reglas de contabilidad, presupuesto y gasto público aplicables a la Administración Pública Estatal, de conformidad con lo establecido por la Ley de Administración Financiera para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales del Organismo con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 
-*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE JUNIO DE 2022*
-
 #### CAPÍTULO V · DE LA CREACIÓN Y FOMENTO DE PROGRAMAS Y POLÍTICAS DE JUVENTUD EN MATERIA DE DESARROLLO SOSTENIBLE
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
+*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE JUNIO DE 2022*
 
 ###### Artículo 28.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Con la finalidad de asegurar que la juventud adopte y promueva una cultura de sostenibilidad y sea partícipe del desarrollo e implementación de la misma, el Instituto, atendiendo a la disponibilidad presupuestal, creará y fomentará programas que tengan la participación de los jóvenes para atender problemáticas en alguno o varios de los siguientes rubros:
 
@@ -621,15 +621,15 @@ VI. Vida de ecosistemas terrestres; y
 
 VII. Paz, justicia e instituciones sólidas.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 29.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 El Instituto deberá generar un informe anual en el que indique los programas o políticas que implementó con relación a los objetivos plasmados en el artículo anterior, en el que indique las actividades o acciones específicas llevadas a cabo, la cantidad de jóvenes que participaron, y los resultados obtenidos con las mismas.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 30.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Con la finalidad de impulsar el desarrollo de una cultura de sostenibilidad, el Instituto deberá priorizar alianzas con las instituciones públicas y privadas de educación media superior y superior, para la consolidación de los programas referidos en el artículo 28 de la presente ley.
 

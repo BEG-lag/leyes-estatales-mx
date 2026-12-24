@@ -17,9 +17,9 @@ congress_last_reform: '2026-11-09'
 
 ### TÍTULO PRIMERO · GENERALIDADES
 
-*REFORMADA SU NUMERACIÓN, P.O. 29 DE ABRIL DE 2025*
-
 #### CAPÍTULO I · Disposiciones Generales
+
+*REFORMADA SU NUMERACIÓN, P.O. 29 DE ABRIL DE 2025*
 
 ###### Artículo 1°.
 
@@ -33,9 +33,9 @@ Tiene por objeto garantizar el ejercicio del derecho humano a la ciencia conform
 
 Toda persona de forma individual y colectiva, tiene derecho a participar y acceder al progreso humanístico, científico y tecnológico, así como a gozar de sus beneficios sociales, en los términos de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 2º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
 
 La presente Ley tiene por objetivos:
 
@@ -101,9 +101,9 @@ XVI. Establecer los fines, principios y bases de las políticas públicas en mat
 
 XVII. Fomentar y promover el uso responsable, ético y seguro de la inteligencia artificial en el estado de Aguascalientes, en el ámbito de sus competencias y en coordinación con la Federación.
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 3º.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2024*
 
 La investigación humanística, científica y tecnológica, el desarrollo tecnológico, la innovación y el emprendimiento son actividades prioritarias que corresponden al Gobierno del Estado, centros e instituciones de educación, de investigación y desarrollo tecnológico no gubernamentales; a los sectores académicos, privado, social y empleadores de las Entidades y a las comunidades emprendedoras, científicas y tecnológicas.
 
@@ -261,9 +261,9 @@ XXXII. Vinculación: A la relación formal y estructurada de intercambio cientí
 
 XXXIII. Repositorio Estatal: Repositorio Estatal en Materia de Humanidades, Ciencias, Tecnologías, Innovación y Emprendimiento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 Los apoyos que proporcionen los Gobiernos Federal, Estatal y Municipales, así como la iniciativa privada a través del Instituto para fomentar y desarrollar la investigación humanística, científica, tecnológica y de innovación se regirá por lo siguiente:
 
@@ -299,21 +299,21 @@ X. Los apoyos que otorgue el Instituto deberán definirse con base a los logros 
 
 XI. Los apoyos que otorgue el Instituto deberán realizarse con base a los principios de igualdad sustantiva y perspectiva de género, para contribuir a la consolidación y transformación de una Sociedad del Conocimiento.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ABRIL DE 2025*
-
 #### CAPÍTULO II · Las Obligaciones del Estado
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ABRIL DE 2025*
 
 ###### Artículo 6° Bis.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 El Estado debe fomentar que la formación, la investigación, la divulgación y el desarrollo de proyectos en materia de humanidades, ciencias, tecnologías e innovación se realice bajo los siguientes principios: rigor epistemológico, igualdad y no discriminación, libertad académica, inclusión, pluralidad y equidad epistémicas, interculturalidad, diálogo de saberes, producción horizontal y transversal del conocimiento, trabajo colaborativo, solidaridad, beneficio social y precaución.
 
 Las autoridades competentes en la aplicación de la presente Ley deben vigilar que dichas actividades cumplan con los lineamientos establecidos en la normativa aplicable, especialmente la relacionada con el principio precautorio, la seguridad, salud, responsabilidad ética, social y ambiental o cualquier otra causa de interés público, social o general.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 6° Ter.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 El Estado debe garantizar un entorno favorable para la promoción, desarrollo y comunicación de las humanidades, las ciencias, las tecnologías y la innovación y adoptará medidas que promuevan la calidad técnica de la investigación, la disposición social y el acceso universal al conocimiento humanístico y científico y a sus beneficios sociales en todo el Estado, así como la adecuación cultural y la seguridad humana y ambiental a través de sus aplicaciones tecnológicas.
 
@@ -333,9 +333,9 @@ V. Manifestar sus opiniones, sin censura alguna, respecto de la institución en 
 
 VI. Discutir ideas de manera libre e informada.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 6° Quinquies.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 El Estado debe garantizar la promoción, desarrollo y comunicación de las humanidades, las ciencias, las tecnologías y la innovación a través de los siguientes medios:
 
@@ -355,13 +355,13 @@ VII. Los mecanismos e instrumentos públicos de fomento y apoyo; y
 
 VIII. El Sistema Nacional de Información y el REICyTEA.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 29 DE ABRIL DE 2025*
-
 #### CAPÍTULO III · Fines, principios y bases de las políticas públicas
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 29 DE ABRIL DE 2025*
 
 ###### Artículo 6° Sexies.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 Para cumplir con el objeto de esta Ley, el Estado y los municipios, a través de las instituciones correspondientes, deben aplicar políticas públicas dirigidas a realizar, fomentar y apoyar la formación, investigación, difusión, divulgación y desarrollo de proyectos, en materia de humanidades, ciencias, tecnologías e innovación, así como el acceso abierto a la información que derive de dichas actividades, con el fin de contribuir al avance del conocimiento universal, al fortalecimiento de la soberanía del Estado, al desarrollo integral y sostenible del mismo, al bienestar de las generaciones presentes y futuras, a la preservación, restauración, protección y mejoramiento del ambiente, y a la consecución de los objetivos constitucionales del Estado.
 
@@ -375,15 +375,15 @@ El Instituto es un Organismo Descentralizado de la Administración Pública del 
 
 El Instituto es el organismo rector en el Estado en materia de Ciencia, Tecnología, Innovación y Emprendimiento; sus actividades no tendrán fin lucrativo, ya que todos los servicios que presta a la comunidad tienen un fin educativo y de desarrollo económico sustentable e incluyente para lograr que el Estado se consolide como sede de la Sociedad del Conocimiento.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 8°.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El Instituto es la entidad especializada del Poder Ejecutivo Estatal para articular las políticas públicas del Gobierno Estatal y tiene por objeto promover el desarrollo de la innovación, la investigación humanística, científica y tecnológica, el emprendimiento, la divulgación y la modernización tecnológica del Estado.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 8° Bis.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2025*
 
 Las políticas públicas en la materia estarán sujetas a:
 
@@ -1047,15 +1047,15 @@ Las relaciones de trabajo entre el Instituto y su personal se regirán por el Es
 
 Para efectos del presente Capítulo se estará en lo dispuesto por el Reglamento, con la observancia a lo previsto en otras disposiciones legales y normativas aplicables, según sea el caso.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
-
 ### TÍTULO TERCERO · FINANCIAMIENTO, FONDOS, ESTÍMULOS FISCALES Y FOMENTO DE LAS HUMANIDADES, LAS CIENCIAS, LAS TECNOLOGÍAS Y LA INNOVACIÓN.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
 
 #### CAPÍTULO I · Financiamiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 La persona titular del Poder Ejecutivo, aportará recursos destinados a financiar la realización de proyectos de emprendimiento, investigación científica, humanística, innovación, desarrollo tecnológico, así como actividades directamente vinculadas al fomento de una cultura emprendedora, científica y tecnológica y a la formación de recursos en una cantidad no menor al dos por ciento de la recaudación fiscal del Estado, sujeto a que exista la disponibilidad presupuestaria.
 
@@ -1063,17 +1063,17 @@ En el entendido de que dicho porcentaje se aplicará adicionalmente al presupues
 
 El Instituto gestionará ante los órganos de finanzas, organismos públicos y privados, nacionales e internacionales, apoyos económicos que deberán aplicarse a proyectos de emprendimiento, innovación, ciencia y tecnología.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
 
 Cada dependencia o entidad de la Administración Pública Estatal, podrá aportar anualmente al Instituto recursos económicos, en atención a la prioridad, el costo y el impulso que el correspondiente sector determine para sus proyectos de inversión en desarrollo del ecosistema emprendedor, innovación, ciencia y tecnología, con el fin de aplicarse en el apoyo a proyectos de innovación, investigación humanística, investigación científica, desarrollo tecnológico, inteligencia artificial y ciberseguridad de su sector, bajo la administración del Instituto y la estructura del fondo que más convenga a la inversión.
 
 La constitución, inversión y manejo de los fondos financieros del Instituto serán presentados en el presupuesto anual para aprobación de la Junta de Gobierno, los cuales se sujetarán a los acuerdos tomados por ésta y se conformarán con las aportaciones hechas por el Poder Ejecutivo del Estado, las diferentes dependencias estatales y/u organismos públicos descentralizados estatales y organismos constitucionales autónomos, para la atención de las prioridades de innovación, investigación y desarrollo tecnológico que cada una haya presentado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 El establecimiento, aplicación y operación de los diversos fondos que se constituyan para el desarrollo del ecosistema emprendedor, la investigación humanística, científica, tecnológica e innovación, se sujetarán a los siguientes criterios:
 
@@ -1099,9 +1099,9 @@ II. La canalización de recursos se considerará como erogaciones devengadas del
 
 III. Los beneficiarios podrán ser las personas físicas o jurídicas colectivas que previamente hayan sido seleccionadas por la institución, dependencia o entidad otorgante, previa opinión favorable del Instituto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
 
 La concurrencia de los recursos provenientes del sector público o privado, destinados al financiamiento de las actividades de emprendimiento, ciencia, tecnología, innovación, inteligencia artificial y ciberseguridad que se realicen en el Estado, serán intransferibles a otra actividad distinta por lo que deberá aplicarse exclusiva y obligatoriamente al fomento de las actividades directamente vinculadas a la realización de proyectos específicos de emprendimiento, investigación humanística, científica, modernización, innovación, inteligencia artificial, ciberseguridad y desarrollos tecnológicos; becas y formación de recursos humanos especializados; divulgación de ciencia y la tecnología; creación, desarrollo o consolidación de grupos o centros de investigación, fortalecimiento del ecosistema emprendedor, así como para otorgar estímulos y reconocimientos a personas dedicadas al emprendimiento, la innovación, la inteligencia artificial, la ciberseguridad, la investigación o al desarrollo de tecnología.
 
@@ -1133,9 +1133,9 @@ Las reasignaciones de recursos de un proyecto que por necesidades del servicio r
 
 #### CAPÍTULO II · Fondos
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 El objeto de cada fondo invariablemente será el otorgamiento de apoyos y financiamientos para: actividades directamente vinculadas al desarrollo del ecosistema emprendedor del estado, así como de la investigación humanística, científica, tecnológica e innovación; becas y formación de recursos humanos especializados, inteligencia artificial y ciberseguridad; desarrollo al impulso del fomento a las vocaciones emprendedoras, innovadoras, científicas y tecnológicas; realización de proyectos específicos de emprendimiento de alto impacto económico, social, ecológico, de investigación científica, modernización, innovación, y desarrollos tecnológicos; divulgación de casos de éxito emprendedor, de la ciencia, la tecnología e innovación; creación, desarrollo o consolidación de grupos o centros de investigación, así como otorgar estímulos y reconocimientos a personas dedicadas al emprendimiento, la innovación, y la investigación, así como a personas dedicadas al desarrollo de tecnología, en ambos casos asociados a la evaluación de sus actividades y resultados.
 
@@ -1149,9 +1149,9 @@ Dicho estímulo fiscal consistirá en reconocer un veinticinco por ciento de los
 
 Para los efectos del presente artículo, se consideran como gastos e inversiones realizados en el ejercicio, en materia de investigación, desarrollo de tecnología y ciencia, aquellos que acrediten el cumplimiento de los Lineamientos que expida la Secretaría de Finanzas del Estado, y que a su vez estén destinados exclusivamente a las actividades estipuladas en el artículo 51 de la presente Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
-
 ### TÍTULO CUARTO · INSTRUMENTOS DE APOYO AL EMPRENDIMIENTO, LA INNOVACIÓN, LA INVESTIGACIÓN HUMANÍSTICA, CIENTÍFICA Y TECNOLÓGICA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
 
 #### CAPÍTULO I · Divulgación, Difusión y Fomento de la Cultura Emprendedora, Innovadora y Científica
 
@@ -1181,9 +1181,9 @@ Para incrementar la divulgación y difusión de emprendimiento, ciencia, tecnolo
 
 #### CAPÍTULO II · Jornadas de Divulgación de la Cultura Científica y Fomento al Emprendimiento y la Innovación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 El Gobierno del Estado, a través del Instituto llevará a cabo Jornadas de Divulgación de la Cultura Humanística, Científica, la Innovación Tecnológica y el Emprendimiento, con el objetivo de propagar el conocimiento, despertar vocaciones emprendedoras y fomentar la investigación en materia de ciencia y tecnología, en los niveles de educación básica, media superior y superior en el Estado.
 
@@ -1193,15 +1193,15 @@ Para la adecuada realización de las Jornadas de Divulgación de la Cultura Huma
 
 #### CAPÍTULO III · Formación de Recursos Humanos
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El Instituto formulará las políticas que normarán los criterios para la elaboración de programas que tengan por objeto la formación de recursos humanos de alto nivel académico en las diversas áreas del humanismo, emprendimiento, la ciencia, la tecnología e innovación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 Para la formación de recursos humanos orientados al emprendimiento, la investigación humanística, científica, tecnológica e innovación, el Instituto garantizará la igualdad de oportunidades y la transparencia en el uso de los recursos, para lo cual deberá:
 
@@ -1221,13 +1221,13 @@ IV. Apoyar la integración de las comunidades emprendedoras, innovadoras, cient�
 
 V. Promover la creación de programas de apoyo y becas para mujeres con la finalidad de fortalecer a este sector poblacional, contribuyendo a la consolidación y transformación de perspectiva de género del Estado de Aguascalientes en una Sociedad del Conocimiento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
-
 #### CAPÍTULO IV · Programa del Sistema de Humanidades, Ciencia, Tecnología, Innovación y Emprendimiento del Estado de Aguascalientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
 
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 Corresponde a la Junta de Gobierno aprobar el programa contemplando las propuestas que presenten las dependencias y entidades de la administración pública local que fomenten, realicen o apoyen actividades de investigación humanística o científica, desarrollo tecnológico e innovación. De igual manera, se tomarán en cuenta las opiniones que emitan los órganos internos consultivos, las universidades, las instituciones de educación superior, los centros de investigación y la comunidad en general, así como los sectores social y privado del Estado.
 
@@ -1237,9 +1237,9 @@ El diseño e implementación del Programa deberá contemplar como punto de parti
 
 *DEROGADO TERCER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El Programa será elaborado por la Dirección General del Instituto, deberá tener los siguientes elementos, además de los previstos en la legislación local aplicable:
 
@@ -1249,13 +1249,13 @@ II. Las propuestas, alternativas, lineamientos, estrategias, acciones, metas, in
 
 III. Las consideraciones y proyecciones de las estrategias y acciones para el desarrollo en el Estado de las bases de las políticas públicas con una prospectiva de por lo menos veinte años.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
-
 #### CAPÍTULO V · Registro de Investigación Humanística, Científica y Tecnológica del Estado de Aguascalientes
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2025*
 
 ###### Artículo 63.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El REICyTEA estará integrado con la información, datos, estudios e investigaciones destinadas a difundir, divulgar, promover y fomentar la ciencia y la tecnología en general, como instrumento para desarrollar de manera armónica y sustentable las capacidades científicas y tecnológicas del Estado y para su integración y operación se deberán aplicar las especificaciones del Sistema Nacional de Información previstas en la Ley General.
 
@@ -1279,9 +1279,9 @@ El Instituto formulará las bases de organización y funcionamiento del REICyTEA
 
 Las bases proveerán lo necesario para que el REICyTEA favorezca la vinculación entre la investigación y sus formas de aplicación y generación.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2023*
-
 ### TÍTULO QUINTO · DE LA VINCULACIÓN, INNOVACIÓN, DESARROLLO TECNOLÓGICO Y ACCESO A INTERNET GRATUITO PARA EL ESTADO DE AGUASCALIENTES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2023*
 
 #### CAPÍTULO I · Relaciones entre la Investigación y el Sector Productivo
 
@@ -1291,9 +1291,9 @@ Las dependencias y entidades de la Administración Pública Estatal, Institucion
 
 El personal de dependencias y entidades de la Administración Pública Estatal, Instituciones públicas de educación superior, así como centros de investigación que tengan la calidad de servidores públicos e incurran en conflicto de intereses, serán sancionados conforme a lo establecido por la Ley de Responsabilidades Administrativas independientemente de las responsabilidades en que incurran conforme a los ordenamientos legales vigentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 El proceso de vinculación deberá ser multidisciplinario e interinstitucional; en él se buscará la coordinación de esfuerzos conjuntos en materia de humanismo, emprendimiento, innovación, ciencia y tecnología.
 
@@ -1305,9 +1305,9 @@ Las Unidades de Vinculación, y Transferencia de Tecnología y Conocimiento o la
 
 Los recursos que le sean asignados presupuestariamente deberán de destinarse exclusivamente a generar y ejecutar proyectos en materia de desarrollo emprendedor, tecnológico, investigación e innovación, así como a promover su vinculación con los sectores productivos del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
 
 Las instituciones de educación, los Centros Públicos de Investigación, las entidades de la administración pública y las organizaciones de la sociedad civil que realicen actividades de fortalecimiento al ecosistema emprendedor, investigación humanística, científica, desarrollo tecnológico, innovación, inteligencia artificial y ciberseguridad, promoverán conjuntamente con los sectores público y privado la conformación de asociaciones estratégicas, alianzas tecnológicas, consorcios, unidades de vinculación y transferencia de conocimiento, nuevas empresas privadas de base tecnológica y redes regionales de innovación en las cuales se incorporarán los desarrollos tecnológicos e innovaciones realizadas en dichas instituciones de educación, centros y entidades, así como del personal académico, de investigación y especializado adscritos a la institución, centro o entidad, que participen en la parte sustantiva del proyecto.
 
@@ -1399,61 +1399,61 @@ Los apoyos a que se refiere el Artículo anterior se otorgarán por un tiempo de
 
 #### CAPÍTULO II · Relaciones entre el Emprendimiento, la Investigación y la Educación
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El emprendimiento, la innovación y la investigación humanística, científica y tecnológica que el Gobierno del Estado apoye buscará contribuir significativamente a desarrollar la economía local, así como a fortalecer el sistema de educación y de capacitación de alta calidad.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2026*
 
 El Estado promoverá el uso ético y transparente de la Inteligencia Artificial en la investigación. Los centros de investigación, organizaciones e instituciones especializadas y las instituciones de educación superior deberán anunciar el uso de Inteligencia Artificial y garantizar la veracidad de los datos. La omisión de citas y referencias de las fuentes originales consultadas vía Inteligencia Artificial se considerará una falta a la integridad científica, siendo obligatorio el uso de estándares internacionales de citación.
 
 La investigación apoyada por el Estado deberá anunciar el uso de Inteligencia Artificial y aplicar estrictamente normas de citación técnica. El autor es responsable de verificar la veracidad de la información y respetar los derechos de propiedad intelectual de las fuentes consultadas.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El Gobierno del Estado, a través del Instituto reconocerá los logros sobresalientes de quienes realicen proyectos de emprendimiento o investigación humanística, científica y tecnológica, además procurará apoyos para que su actividad contribuya a mantener y fortalecer el desarrollo económico.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 El Gobierno del Estado, a través del Instituto, promoverá ante los sectores social y privado, la creación de centros, grupos, consorcios y redes de investigación y desarrollo tecnológico para el fomento del ecosistema emprendedor e innovador, de la investigación humanista, científica, tecnológica, de la inteligencia artificial, la ciberseguridad y la solución de problemas en el sector productivo.
 
 #### CAPÍTULO III · Coordinación y Desconcentración
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 La persona titular del Poder Ejecutivo, a través del Instituto, podrá suscribir convenios de coordinación, integración, cooperación y colaboración con los Municipios, con el Gobierno Federal y con los Gobiernos de otros Estados, o con Instituciones Públicas o Privadas de Investigación y Enseñanza a fin de establecer programas y apoyos específicos de carácter local para impulsar el emprendimiento y la innovación, así como la desconcentración de la investigación científica, humanística y tecnológica.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2025*
 
 El Instituto convendrá con las entidades y dependencias de la administración pública federal, estatal o municipal a efecto de lograr acciones coordinadas que fomenten las actividades en materia de humanismo, emprendimiento, innovación, ciencia y tecnología.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE MAYO DE 2023*
-
 #### CAPÍTULO IV · Del Programa Estatal “Acceso a Internet Gratuito para el Estado de Aguascalientes”
 
-*ADICIONADO, P.O. 30 DE MAYO DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE MAYO DE 2023*
 
 ###### Artículo 77 Bis.
+
+*ADICIONADO, P.O. 30 DE MAYO DE 2023*
 
 Se crea el Programa denominado Acceso a Internet Gratuito para el Estado de Aguascalientes, el cual tiene por objeto facilitar el acceso de internet a la población del Estado de Aguascalientes de manera gradual mediante el establecimiento de puntos de conexión públicos, sin costo para el usuario y de acuerdo a la disponibilidad presupuestaria.
 
 Es atribución de la Secretaria de Innovación y Gobierno Digital, diseñar e implementar el Programa mencionado en el párrafo anterior, y suscribir los convenios de coordinación con las dependencias y entidades de la administración pública estatal o municipal que sean necesarios, así como con el sector privado, de acuerdo a la normatividad aplicable.
 
-*ADICIONADO, P.O. 30 DE MAYO DE 2023*
-
 ###### Artículo 77 Ter.
+
+*ADICIONADO, P.O. 30 DE MAYO DE 2023*
 
 El Programa denominado Acceso a Internet Gratuito para el Estado de Aguascalientes, deberá contemplar lo siguiente:
 
@@ -1465,9 +1465,9 @@ III. Establecer los mecanismos de coordinación entre las dependencias, entidade
 
 Es obligación del Estado, garantizar puntos de conexión inalámbricos conforme a las capacidades de red disponible para tal efecto.
 
-*ADICIONADO, P.O. 30 DE MAYO DE 2023*
-
 ###### Artículo 77 Quater.
+
+*ADICIONADO, P.O. 30 DE MAYO DE 2023*
 
 La Administración Pública Estatal instalará puntos de conexión de internet gratuito en las sedes de sus dependencias y entidades, en donde habitualmente exista concurrencia de público en general. Además, el Programa deberá señalar el método y el procedimiento, el aprovechamiento de los siguientes lugares como puntos de conexión:
 
@@ -1481,37 +1481,37 @@ IV. Parques públicos; y
 
 V. Principales puntos turísticos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE NOVIEMBRE DE 2025*
-
 #### CAPÍTULO V · De la Inteligencia Artificial
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 77 Quinquies.
 
-Las disposiciones establecidas en esta ley para el desarrollo tecnológico y la investigación científica, serán aplicables en lo que corresponda al desarrollo de la inteligencia artificial en el Estado.
-
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
+
+Las disposiciones establecidas en esta ley para el desarrollo tecnológico y la investigación científica, serán aplicables en lo que corresponda al desarrollo de la inteligencia artificial en el Estado.
 
 ###### Artículo 77 Sexies.
 
-El desarrollo, creación, investigación y uso de la inteligencia artificial en el Estado, se realizará con los principios fundamentales de apego a la ética, el respeto a los derechos humanos, la perspectiva de género, y sin discriminación alguna.
-
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
+
+El desarrollo, creación, investigación y uso de la inteligencia artificial en el Estado, se realizará con los principios fundamentales de apego a la ética, el respeto a los derechos humanos, la perspectiva de género, y sin discriminación alguna.
 
 ###### Artículo 77 Septies.
 
-Ninguna entidad pública o privada, podrá hacer mal uso de la Inteligencia Artificial con fines de manipulación social, discriminación o violación al estado de derecho.
-
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
+
+Ninguna entidad pública o privada, podrá hacer mal uso de la Inteligencia Artificial con fines de manipulación social, discriminación o violación al estado de derecho.
 
 ###### Artículo 77 Octies.
 
-El Poder Ejecutivo del Estado, los Organismos Descentralizados, el Instituto de Educación de Aguascalientes y los Ayuntamientos, en su caso, promoverán el desarrollo, aplicación y utilización de la inteligencia artificial para beneficio y fortalecimiento de la economía, así como de la sociedad en general.
-
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
 
+El Poder Ejecutivo del Estado, los Organismos Descentralizados, el Instituto de Educación de Aguascalientes y los Ayuntamientos, en su caso, promoverán el desarrollo, aplicación y utilización de la inteligencia artificial para beneficio y fortalecimiento de la economía, así como de la sociedad en general.
+
 ###### Artículo 77 Novies.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2025*
 
 Las personas, empresas e instituciones que desarrollen o utilicen sistemas de inteligencia artificial, deberán cumplir con los principios éticos y demás disposiciones que establezcan los reglamentos y las leyes aplicables.
 

@@ -313,13 +313,13 @@ Las relaciones entre el Instituto y su personal se regularán por las disposicio
 
 Serán trabajadores de confianza del Instituto el Director General, los Directores de Area, los Directores de Plantel y los que se mencionan en el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios y Organismos Descentralizados.
 
-*REFORMADA LA DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPITULO VI · De las alumnas y los alumnos del Instituto de Capacitación para el Trabajo del Estado de Aguascalientes
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
+*REFORMADA LA DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Serán alumnas y alumnos del Instituto de Capacitación para el Trabajo del Estado de Aguascalientes, quienes habiendo cumplido con los procedimientos y requisitos de selección e ingreso, sean admitidos para cursar cualquiera de las especialidades que se impartan y tendrán los beneficios y obligaciones que esta Ley y las disposiciones reglamentarias que se expidan les confieran.
 

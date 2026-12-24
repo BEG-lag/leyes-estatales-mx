@@ -109,9 +109,9 @@ Corresponde a la Secretaría de los Jóvenes:
 
 l. Llevar a cabo programas de prevención de la obesidad y de los trastornos de la conducta alimentaria, a través de campañas de información permanentes, líneas de orientación y asesoría y mediante la realización de festivales de salud y autocuidado personal dirigido a los jóvenes del Estado de Michoacán en coordinación con la Secretaría de Salud, la Secretaría de Educación y los gobiernos municipales sobre todo en aquellos municipios con alta incidencia de obesidad y trastornos alimentarios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
 
 Corresponde a la Secretaría de Desarrollo Social y Humano y el DIF Estatal:
 

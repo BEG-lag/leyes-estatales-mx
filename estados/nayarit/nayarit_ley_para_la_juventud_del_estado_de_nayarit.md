@@ -81,17 +81,17 @@ X.- Impulsar el acceso a una educación donde se promueva el fortalecimiento de 
 
 ##### Sección Primera · Del derecho al estudio y al trabajo
 
-*REFORMADO, [Párrafo Primero] P.O. 15 DE JULIO DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, [Párrafo Primero] P.O. 15 DE JULIO DE 2025*
 
 Las y los jóvenes tienen derecho a acceder al sistema educativo del Estado, a un trabajo digno y bien remunerado que les permita continuar con su educación y que al mismo tiempo posibilite el mejoramiento de su calidad de vida; asimismo tienen derecho a elegir libremente el oficio, empleo, arte o profesión que sea de su interés y que les sean respetados en su integridad los derechos que la legislación laboral consigna a su favor.
 
 Tratándose de jóvenes en edad de trabajar y en situación de desventaja social, el Instituto promoverá los mecanismos de colaboración y fomentará programas de protección para los jóvenes menores de edad que tengan necesidad de trabajar, en los términos de la Ley Federal del Trabajo y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 4 bis.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 La Secretaría de Educación del Estado, promoverá el desarrollo de competencias laborales, teniendo como finalidad la inclusión de los recién egresados en los sectores productivos.
 
@@ -99,9 +99,9 @@ La Secretaría de Educación del Estado, promoverá el desarrollo de competencia
 
 Las políticas de atención de las juventudes en materia educativa promoverán una estrategia de desarrollo integral, transversal y permanente, con la finalidad de que las personas jóvenes, cuenten con competencias laborales.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 4 ter.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 Los poderes del Estado, los ayuntamientos, los organismos constitucionales autónomos, en los ámbitos de sus competencias, así como el sector social y privado, impulsarán el servicio social y las prácticas profesionales del sector educativo, como vínculo para generar el desarrollo profesional y laboral de los jóvenes, acercándolos a la oportunidad de conseguir su primer empleo.
 
@@ -109,15 +109,15 @@ Los poderes del Estado, los ayuntamientos, los organismos constitucionales autó
 
 El Instituto deberá promover la creación y protección del empleo de la juventud bajo el principio de igualdad de oportunidades, consolidando su incorporación a la actividad económica mediante una ocupación específica y formal. Para ello celebrará convenios con empresas e industrias del sector público o privado a fin de implementar un programa permanente de bolsa de trabajo bajo una perspectiva que permita al joven trabajar sin necesidad de abandonar o suspender sus estudios.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 5 bis.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 El Estado y los ayuntamientos en sus ámbitos de competencia fomentarán planes y programas, estrategias y líneas de acción para impulsar el empleo juvenil, bolsas de trabajo, capacitación laboral, financiamiento para proyectos productivos, el autoempleo, así como políticas públicas en coordinación con el gobierno federal, que promuevan la oportunidad de trabajo para los jóvenes.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 5 ter.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 El Estado y los ayuntamientos dentro de sus respectivas competencias fomentarán el desarrollo de políticas públicas que permitan a los jóvenes acceder a su primer empleo, atendiendo de manera especial a quienes se encuentren temporalmente desocupados.
 
@@ -127,23 +127,23 @@ Las empresas que contraten a jóvenes en la modalidad de primer empleo podrán r
 
 El Ejecutivo del Estado, a través de la Secretaría del Trabajo, Productividad y Desarrollo Económico y los ayuntamientos en los ámbitos que les corresponden, impulsarán programas, acciones e instrumentos necesarios, para la capacitación adecuada, así como para la inserción laboral, acordes a las necesidades de las y los jóvenes residentes en la entidad, asimismo podrán fomentar acuerdos con organismos públicos, empresas privadas y organizaciones de la sociedad civil, a fin de crear más y mejores espacios para la realización de su servicio social y prácticas profesionales.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 5 quáter.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 Las políticas de empleo juvenil que formulen el Estado y los ayuntamientos, dirigidas a menores de edad, deberán observar las normas de protección especial y supervisión exhaustiva que impone la legislación nacional e internacional.
 
 Bajo ninguna circunstancia se permitirá a los menores de edad desempeñar un empleo que obstaculice o retarde su desarrollo físico, mental o emocional.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 5 quintus.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 Las dependencias y entidades de los gobiernos estatal y municipales, impulsarán los proyectos productivos y empresariales de los jóvenes; adoptando las medidas apropiadas para promover y proteger los derechos de los jóvenes trabajadores conforme a la Ley Federal del Trabajo.
 
-*ADICIONADO, P.O. 7 DE MARZO DE 2017*
-
 ###### Artículo 5 sextus.
+
+*ADICIONADO, P.O. 7 DE MARZO DE 2017*
 
 Las políticas de promoción del empleo juvenil se dirigirán al logro de los siguientes objetivos:
 
@@ -181,9 +181,9 @@ El Instituto coadyuvará con las autoridades competentes en la divulgación de i
 
 El Instituto es responsable de coadyuvar con la difusión de los derechos sexuales y reproductivos de los jóvenes, así como para establecer los mecanismos que permitan el acceso expedito de la juventud a los servicios de información y atención, relacionados con el ejercicio de sus derechos sexuales y reproductivos.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 8 bis.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2023*
 
 La juventud tiene derecho a la salud mental, garantizando su bienestar en los elementos cognoscitivos, afectivos y conductuales, de acuerdo a lo establecido por la Ley de Salud para el Estado de Nayarit.
 
@@ -215,9 +215,9 @@ El Instituto ofrecerá y fomentará la creación de espacios para la recreación
 
 El Instituto en coordinación con el Instituto Nayarita del Deporte brindará apoyo a los jóvenes para que tengan acceso a la práctica deportiva y al disfrute de espectáculos deportivos; de igual forma promoverá y procurará el apoyo a iniciativas deportivas juveniles.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 El Instituto instrumentará mecanismos para que la persona joven con discapacidad pueda ser autosuficiente en lo cultural y/o deportivo, teniendo como fin su participación activa en la sociedad.
 

@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 08 DE ABRIL DE 2016*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 08 DE ABRIL DE 2016*
 
 Esta Ley tiene por objeto establecer los marcos de referencia, los mecanismos, instrumentos y lineamientos del programa para fomentar y promover en el Estado de Nuevo León los valores universales y trascendentes del ser humano, el correcto uso del lenguaje, así como la promoción de una cultura de la legalidad que robustezca el Estado de Derecho y el respeto a las reglas de convivencia armónica en la sociedad.
 
@@ -50,9 +50,9 @@ VII.- Recinto: Recinto de los Hombres y Mujeres Ilustres del Estado de Nuevo Le�
 
 VIII.-Valores: Cualidades del ser humano que modelan su comportamiento y que son estimados, en virtud de que su práctica se orienta al bienestar personal y social; siempre de acuerdo con la naturaleza de las personas y con el carácter universal e inmutable de éstas.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 3.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2009*
 
 El Estado Impulsará y apoyará la participación de las instituciones públicas; privadas y sociales, para la realización de acciones orientadas a la promoción de una cultura de valores universales y de la legalidad que defina y fortalezca la identidad y la solidaridad de todas las personas que habitan en el Estado de Nuevo León, así como el reconocimiento, después de su muerte, de las personas que se hayan distinguido por su obra trascendente, relevante y ejemplar, por sus acciones sociales, cívicas, políticas o por sus aportaciones en el campo de las ciencias, el arte, la educación y la cultura, en beneficio de la sociedad.
 
@@ -72,9 +72,9 @@ Las acciones que se realicen al amparo de la presente Ley deberán efectuarse co
 
 Se crea con el carácter de institución de participación ciudadana de interés público, el Consejo Estatal para la Promoción de Valores y Cultura de la Legalidad, en el que se integrarán los grupos y organizaciones más representativos de los sectores público, privado y social.
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El Consejo será un órgano de naturaleza consultiva, mayoritariamente ciudadano, paritario, autónomo e independiente, propositivo, incluyente, plural y democrático, de carácter honorifico y se integrará con los representantes de los siguientes sectores de la sociedad:
 
@@ -186,9 +186,9 @@ XVII. Proponer políticas públicas, programas y acciones de fomento de valores 
 
 XVIlI. Las demás que determinen el Reglamento Interior del Consejo y otras disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 21 DE JUNIO DE 2017*
-
 #### CAPÍTULO III · DEL PROGRAMA PARA LA PROMOCIÓN DE VALORES Y LA CULTURA DE LA LEGALIDAD Y NO VIOLENCIA.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE JUNIO DE 2017*
 
 ###### Articulo 10.
 
@@ -208,15 +208,15 @@ Además, se establecerán elementos que refuercen la no violencia en la sociedad
 
 El Comité a que se refiere el Artículo 10 será de carácter permanente para dar seguimiento y evaluar el grado de cumplimiento del Programa, así como para proponer los ajustes o modificaciones que sean necesarios como resultado del análisis de su ejecución. Para estos efectos sus integrantes serán miembros del Consejo.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 08 DE ABRIL DE 2009*
-
 #### CAPITULO IV · DEL RECINTO DE LOS HOMBRES Y MUJERES ILUSTRES
+
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 08 DE ABRIL DE 2009*
 
 DEL ESTADO DE NUEVO LEÓN
 
-*REFORMADO P.O. 26 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 26 DE ABRIL DE 2017*
 
 El "Recinto de los Hombres y Mujeres Ilustres del Estado de Nuevo León", será un espacio de honor destinado a rendir homenaje póstumo a los nuevoleoneses que, habiendo transcurrido 10 años como mínimo de su fallecimiento, en el transcurso de su vida se hayan distinguido por su obra trascendente, relevante, ejemplar y por sus acciones cívicas o políticas o por sus aportaciones en los campos de la ciencia, de la educación, de las artes, de la cultura y demás actividades humanas, en beneficio de la sociedad, con independencia de su género, posiciones ideológicas, filosóficas o políticas, conforme a las bases y procedimientos aquí regulados.
 
@@ -226,9 +226,9 @@ Para efectos de esta Ley, en el Estado sólo habrá un Recinto para los fines se
 
 Excepcionalmente, podrán ser objeto de reconocimiento en vida, personajes destacados en las disciplinas a que se refiere el párrafo anterior.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 13.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 El Consejo designará una Comisión que tendrá por objeto llevar a cabo las investigaciones pertinentes para aportar los antecedentes, informes, opiniones especializadas y demás elementos de juicio necesarios para determinar la procedencia del homenaje al Recinto, de los personajes que hayan sido considerados conforme a esta Ley. La Comisión estará integrada de la siguiente forma:
 
@@ -258,9 +258,9 @@ Los integrantes de la Comisión contarán con voz y voto. Su participación ser�
 
 La Comisión podrá invitar a sus sesiones a otras personas físicas o morales que por su actividad u objeto social, sea importante consultar para el debido cumplimiento de las atribuciones que le confiere esta Ley. En todo caso, los invitados a que se refiere este párrafo sólo tendrán derecho a voz, sin poder votar los acuerdos.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 14.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 La Comisión tendrá las siguientes atribuciones:
 
@@ -286,29 +286,29 @@ VIII. Proponer al Consejo la realización de concursos públicos para la elabora
 
 IX. Las demás que le asigne el Consejo para el cumplimiento de sus fines.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 15.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 Previa convocatoria expedida por el coordinador General, que le deberá ser notificada a sus integrantes con un mínimo de cinco días de anticipación, la Comisión sesionará de manera ordinaria, en la fecha y lugar que al efecto determinen el Presidente Ejecutivo del Consejo y el propio Coordinador General, en la que se acordará la fecha de publicación de la convocatoria para invitar a la comunidad a participar con propuestas.
 
 Podrán celebrase sesiones extraordinarias cuando se considere necesario y siempre que medie previa convocatoria, notificada con veinticuatro horas de anticipación.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 16.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 Las sesiones serán válidas con la asistencia de la mayoría de sus integrantes y serán presididas por el Presidente Ejecutivo del Consejo y en su ausencia, por el Coordinador General; y en segunda convocatoria, con la asistencia del Coordinador General y los miembros que asistan.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 17.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 Los integrantes de la Comisión asistirán y participarán en las sesiones con voz y voto y las decisiones se tomarán por consenso.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 18.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 Los ciudadanos podrán proponer conforme a la convocatoria que al efecto se expida, al candidato cuyas acciones consideren que lo hacen merecedor de homenaje en el Recinto, debiendo acompañar a su propuesta:
 
@@ -318,39 +318,39 @@ II. El documento que contenga la valoración y significación para el Estado de 
 
 III. En su caso, el señalamiento de las instituciones que pueden ser consultadas o la información que puede ser obtenida por el Consejo Consultivo para emitir el dictamen correspondiente respecto al candidato propuesto.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 19.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 La Comisión hará el análisis de cada candidato propuesto y podrá encomendar la elaboración de estudios e investigaciones que considere convenientes para emitir su opinión.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 20.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 La Comisión dará la más amplia difusión a las propuestas sobre los personajes que tenga en estudio para propiciar la participación de la sociedad, con el objeto de integrar con mayor grado de veracidad y objetividad sus investigaciones.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 21.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 La Comisión propondrá al Pleno del Consejo, el nombre o los nombres de candidatos a ser homenajeados en las diversas categorías, previa comprobación de los requisitos establecidos en la convocatoria respectiva.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2011*
 
 El Congreso del Estado, una vez que haya recibido la propuesta o propuestas de candidatos a ser homenajeados y formar parte del Recinto, procederá a su análisis y designación correspondiente.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 23.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 Los estudios y dictámenes que realice la Comisión, serán conservados por el Archivo General del Estado y podrán publicarse trabajos relacionados con los mismos, con la participación de la Secretaría de Educación y del Consejo para la Cultura y las Artes de Nuevo León, mismos que serán depositados en el Archivo referido y en la Biblioteca Central del estado “Fray Servando Teresa de Mier”, en los términos de la Ley para la Integración del Acervo Bibliográfico en el Estado de Nuevo León.
 
-*ADICIONADO P.O. 08 DE ABRIL DE 2009*
-
 ###### Artículo 24.
+
+*ADICIONADO P.O. 08 DE ABRIL DE 2009*
 
 La construcción, administración y cuidado del Recinto corresponderá al Ejecutivo del Estado. Los gastos que se eroguen con motivo de los homenajes que se lleven a cabo serán a cargo al presupuesto estatal.
 

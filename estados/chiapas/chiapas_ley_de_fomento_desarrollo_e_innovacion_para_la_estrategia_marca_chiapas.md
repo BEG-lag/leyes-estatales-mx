@@ -29,15 +29,15 @@ II. Las disposiciones que determinan las funciones y atribuciones de carácter g
 
 III. Los elementos de coordinación y vinculación entre los diferentes actores del sector privado, público y social involucrados en la Estrategia Marca Chiapas; el establecimiento de una marca territorial y el uso del sello distintivo México Chiapas Original.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 2.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 Son sujetos obligados a observar los preceptos dispuestos en este ordenamiento, las dependencias y entidades de la Administración Pública Estatal, los Ayuntamientos, así como las personas físicas y morales, que ostenten o deseen obtener el Signo Distintivo México Chiapas Original.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 3.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 Para efectos de la presente Ley, se entenderá por:
 
@@ -77,17 +77,17 @@ Las dependencias y entidades de la administración pública estatal y los ayunta
 
 La Secretaría, a través de organismo designado para tal efecto, llevará a cabo las acciones de coordinación y seguimiento, relacionadas con la Estrategia Marca Chiapas y el cumplimiento de los objetivos previstos en la Ley.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 #### CAPITULO II · DE LA ESTRATEGIA MARCA CHIAPAS Y DEL SIGNO DISTINTIVO
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 ###### Artículo 6.
 
 La Estrategia Marca Chiapas se sustentará en un esquema de vinculación y coordinación entre el Consejo, el Comité, y aquellos órganos colegiados que para tal efecto se adhieran, con la participación que corresponda a los sectores social, privado y gubernamental, a través de la instrumentación de sistemas, programas, mecanismos y acciones que se requieran para el logro de los objetivos previstos en esta Ley, y los que se establezcan en las disposiciones derivadas de la misma.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 7.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 El Signo Distintivo se constituye como una de las principales líneas de acción de la Estrategia Marca Chiapas, el cual es conferido bajo los lineamientos establecidos por el Consejo.
 
@@ -107,15 +107,15 @@ V. Turismo;
 
 VI. Cultura;
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 9.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 En el caso de los productos y servicios no contemplados en el artículo anterior, el Consejo establecerá los lineamientos específicos a que deberán sujetarse para la obtención del Signo Distintivo.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 10.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 Las solicitudes de productos y servicios susceptibles de obtener el Signo Distintivo que sean presentadas por los interesados, Dependencias, Entidades competentes, serán receptuadas en la Ventanilla Universal o las Ventanillas Especializadas, para ser evaluadas y posteriormente sometidas a consideración del Consejo con vistas a su aprobación, conforme a la normatividad aplicable.
 
@@ -125,15 +125,15 @@ Las solicitudes de productos y servicios susceptibles de obtener el Signo Distin
 
 Las Dependencias y Entidades del Ejecutivo Estatal, Organismos Autónomos, así como los Ayuntamientos, deberán considerar en sus planes y programas de desarrollo, políticas, objetivos y estrategias con metas factibles para coadyuvar al fortalecimiento y consolidación de la Estrategia Marca Chiapas, al igual que el presupuesto necesario para el cumplimiento de estos fines, en apego a la disponibilidad presupuestal y a las medidas de austeridad y disciplina del gasto de la administración pública aplicables en el Estado de Chiapas.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 12.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 Los Ayuntamientos, entre otras acciones, considerarán en sus programas de desarrollo económico, fomentar e incentivar la adhesión a los esquemas y mecanismos de la Estrategia Marca Chiapas; procurando espacios dentro de sus eventos, ferias y mercados públicos, así como la creación de una ventanilla informativa de la Marca Chiapas para impulsar la comercialización de los productos que ostenten el Signo Distintivo; así como su difusión entre los agentes económicos locales.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 13.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 La Administración Pública Estatal, centralizada y paraestatal, así como los Poderes Legislativo, Judicial y los Ayuntamientos, promoverán el consumo de productos y servicios chiapanecos, preferentemente los que ostenten el Signo Distintivo o se encuentren vinculados con la Estrategia Marca Chiapas.
 
@@ -153,9 +153,9 @@ Las Dependencias y Entidades de la administración pública estatal, así como l
 
 #### CAPÍTULO V · DEL CONSEJO REGULADOR DE LA MARCA CHIAPAS
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 17.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 El Consejo es una asociación civil sin fines de lucro, que contempla dentro de sus objetivos la regulación, administración y otorgamiento del Signo Distintivo a los diferentes productos y servicios que cumplan con los requerimientos establecidos para tal efecto, y los demás que se prevén en sus estatutos y reglas de operación.
 
@@ -181,9 +181,9 @@ Los actos o resoluciones que el Consejo emita con base en sus estatutos y a lo p
 
 #### CAPÍTULO VI · DEL COMITÉ TÉCNICO DE LA ESTRATEGIA MARCA CHIAPAS
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 19.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 El Comité es un organismo que tiene por objeto, facilitar la concurrencia, sinergia y corresponsabilidad de las diferentes dependencias federales, estatales y municipales, organismos privados y sociales que promueven el desarrollo económico y social, a través del fomento y desarrollo de la Estrategia Marca Chiapas, así como el apoyo y fortalecimiento a los empresarios asociados y personas físicas o morales que deseen obtener el Signo Distintivo o acceder a los beneficios de los sistemas, programas y mecanismos que se instrumenten para fortalecer y consolidar dicha estrategia.
 
@@ -203,9 +203,9 @@ Los cargos de los integrantes del Comité tendrán carácter honorífico, por lo
 
 Los integrantes del Comité contarán con voz y voto; los invitados especiales asistirán únicamente con derecho a voz.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 23.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 El quórum requerido para las sesiones del Comité, será con la concurrencia mínima del 50% más uno de los integrantes, entre los cuales deberá encontrarse el Presidente y el Secretario Técnico.
 
@@ -225,9 +225,9 @@ II. El Comité sesionará ordinariamente cuando menos dos veces al año y de man
 
 Las dependencias, entidades, instituciones y organismos autónomos que formen parte del Comité, incluirán en el desarrollo de sus programas, proyectos y acciones que consideren prioritarias para el fortalecimiento del mismo, así como aquellas que se estimen necesarias para coadyuvar con el fomento, desarrollo y consolidación de la Estrategia Marca Chiapas, con la finalidad de beneficiar a los empresarios asociados, así como a los que soliciten su adhesión a dicha estrategia.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 26.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 La presidencia del Comité Técnico será asumida por el Presidente del Consejo Ciudadano Consultivo del Sistema para el Desarrollo Integral de la Familia del Estado de Chiapas o el funcionario público que designe el Titular del Poder Ejecutivo del Estado, quien deberá tener un nivel mínimo de Secretario de Estado, quien tendrá voto de calidad y podrá designar por escrito a un suplente con funciones de propietario.
 
@@ -251,9 +251,9 @@ VII. Presentar un informe anual de las actividades del Comité, ante el Titular 
 
 VIII. Las demás que le confieran el Reglamento de la Ley, y los lineamientos que al respecto se emitan.
 
-*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
-
 ###### Artículo 28.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 El Secretario Técnico será el Titular de la Secretaría de Economía y del Trabajo, quien podrá designar por escrito a un suplente con funciones de propietario, y tendrá a su cargo las siguientes atribuciones:
 

@@ -21,11 +21,11 @@ congress_last_reform: '2026-12-12'
 
 La presente Ley es de orden público y de observancia general en el Estado de Tabasco, y tiene por objeto regular la venta, distribución y consumo de bebidas alcohólicas.
 
+###### Artículo 2.
+
 *REFORMADA EN SU TOTALIDAD P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADA EN SU TOTALIDAD P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
-###### Artículo 2.
 
 Para los efectos de esta Ley se entiende por:
 
@@ -145,9 +145,9 @@ XLVIII. Venta vía telefónica: es la actividad de comercialización de bebidas 
 
 XLIX. Tienda de Conveniencia: Establecimiento que cuenta con sistema de autoservicio, cuya función principal es expender al público productos de uso y consumo.
 
-*REFORMADO P.O. SPTO. 8092 “E” 20 DE MARZO DE 2020*
-
 ###### Articulo 3.
+
+*REFORMADO P.O. SPTO. 8092 “E” 20 DE MARZO DE 2020*
 
 La venta, distribución y consumo de bebidas alcohólicas, en los establecimientos a los que se refiere esta ley, solo podrá realizarse cuando se cuente con la licencia o permiso correspondiente en los términos que establece la presente Ley.
 
@@ -169,11 +169,11 @@ En términos de lo dispuesto por la Ley Orgánica del Poder Ejecutivo, cuando lo
 
 #### CAPITULO II · DE LOS ESTABLECIMIENTOS
 
+###### Artículo 5.
+
 *REFORMADA EN SU TOTALIDAD P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
-###### Artículo 5.
 
 La venta o distribución de bebidas alcohólicas en envase cerrado, únicamente podrá hacerse conforme a lo siguiente:
 
@@ -215,29 +215,29 @@ III. En las boticas y farmacias solo podrá venderse alcohol desnaturalizado y s
 
 IV. En las tlapalerías sólo se expenderá alcohol para usos industriales.
 
-*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### Artículo 5 Bis.
+
+*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 Tratándose de venta en línea o venta vía telefónica, el Establecimiento que cuente con la Licencia de Funcionamiento correspondiente, deberá tramitar ante la Secretaría un Permiso adicional y tendrá la obligación de respetar las disposiciones que para estos tipos de ventas establece la Ley Federal de Protección al Consumidor, la Norma Oficial Mexicana (NOM) correspondiente, esta Ley y su Reglamento.
 
-*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### Artículo 5 Ter.
+
+*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 El Establecimiento que obtenga el Permiso adicional deberá de ajustarse al horario de la Licencia de Funcionamiento correspondiente, para la entrega de las bebidas alcohólicas.
 
 En ningún caso podrán entregar fuera del horario autorizado en la Licencia de Funcionamiento.
 
-*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### Artículo 5 Quáter.
+
+*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 Para la obtención de un Permiso complementario, en cualquiera de sus modalidades, el Licenciatario deberá cumplir con las disposiciones establecidas en esta Ley y su Reglamento; así como, acreditar que durante un año inmediato anterior no ha sido sancionado por infracciones a esta Ley por más de tres ocasiones.
 
-*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### Artículo 5 Quinquies.
+
+*ADICIONADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 El permiso especial, a que refiere el artículo 17 Ter, solo podrá ser tramitado por personas físicas o jurídicas colectivas que presten el servicio de paquetería y mensajería, o por medio de Plataforma digital de entrega a domicilio, de conformidad con la normatividad aplicable.
 
@@ -345,19 +345,19 @@ V. (se deroga)
 
 VI. (se deroga)
 
-*DEROGADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### Artículo 9.
 
+*DEROGADO P.O. 8793 12 DE DICIEMBRE DE 2026*
+
 Se deroga.
+
+###### Artículo 10.
 
 *REFORMADO EN SU TOTALIDAD P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 *REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 *REFORMADO P.O. SPTO. “E” 01 DE MAYO DE 2010*
-
-###### Artículo 10.
 
 Cuando se pretenda modificar el giro del establecimiento a uno diferente de lo estipulado en la licencia original, el licenciatario deberá solicitar por escrito, la autorización del cambio a la Secretaría, el cual deberá contener los requisitos que exige el Código Fiscal del Estado de Tabasco para tales efectos y especificar las causas que motivan el cambio de giro.
 
@@ -391,9 +391,9 @@ Los giros de las actividades reguladas en los términos y condiciones de esta Le
 
 #### CAPITULO III · DÍAS Y HORAS DE FUNCIONAMIENTO
 
-*REFORMADO P.O. SPTO. “E” 01 DE MAYO DE 2010*
-
 ###### Artículo 11.
+
+*REFORMADO P.O. SPTO. “E” 01 DE MAYO DE 2010*
 
 La venta, distribución y consumo de bebidas alcohólicas en envase cerrado o abierto, tendrá los horarios siguientes:
 
@@ -485,13 +485,13 @@ XIII. Las fábricas de bebidas alcohólicas, todos los días, de ocho a veinte h
 
 XIV. Productor de bebidas alcohólicas artesanales de lunes a domingo, de las diez a las dieciocho horas.
 
+###### Artículo 12.
+
 *REFORMADO P.O. EXTRAORDINARIO 301 19-SEP- 2025*
 
 *REFORMADO P.O. SPTO. 8599 “I” 1-FEB-2025*
 
 *REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
-###### Artículo 12.
 
 Los licenciatarios a los que se refieren las fracciones I, III, IV, V, VIII, IX, X, XI, XII, XIII y XIV del artículo 11, podrán solicitar a la Secretaría la ampliación de sus horarios de funcionamiento hasta por un máximo de dos horas. De autorizarse la ampliación, se deberá cubrir el importe de los derechos correspondientes en los términos previstos por la Ley de Hacienda del Estado de Tabasco.
 
@@ -503,11 +503,11 @@ Los establecimientos a los que se refiere la fracción II, del artículo 11 podr
 
 Se deroga.
 
+###### Articulo 13.
+
 *DEROGADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADA EN SU TOTALIDAD P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
-###### Articulo 13.
 
 Se deroga.
 
@@ -521,13 +521,13 @@ En los establecimientos y locales a los que se refiere la presente Ley, no podr�
 
 Por razones de orden público o de interés social, el Ejecutivo del Estado, por conducto de la Secretaría tiene la facultad de modificar los horarios y las fechas para la venta, distribución y consumo de bebidas alcohólicas, dándolo a conocer, con la debida anticipación a través de los principales medios de comunicación.
 
-*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
 #### CAPITULO IV · EXPEDICIÓN Y REFRENDO DE LA LICENCIA O PERMISO
 
 *REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 ###### Artículo 16.
+
+*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 La licencia tendrá una vigencia de un año, la cual deberá ser refrendada por la Secretaría a partir del mes de septiembre y hasta diciembre de cada año.
 
@@ -535,9 +535,9 @@ La licencia tendrá una vigencia de un año, la cual deberá ser refrendada por 
 
 Se deroga.
 
-*REFORMADO EN SU TOTALIDAD P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### Artículo 17.
+
+*REFORMADO EN SU TOTALIDAD P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Los interesados para obtener una licencia nueva, previamente deberán solicitar el estudio de prefactibilidad anexando identificación con fotografía de quien pretenda ser titular o representante legal de éste, croquis de la ubicación del establecimiento propuesto, fotografías del interior y del exterior del local.
 
@@ -577,9 +577,9 @@ n) Acreditar estar al día en el pago de sus contribuciones fiscales, mediante l
 
 La secretaría revisará la documentación antes señalada, y en caso de existir inconsistencia o faltar algún documento, le notificará al interesado para que en un plazo no mayor a 15 días hábiles solvente las observaciones. Cuando el titular cumpla con todos los requisitos efectuará el pago correspondiente señalado en la Ley de Hacienda del Estado, previa autorización de la Secretaría.
 
-*ADICIONADA P.O. SPTO. “E” 01 DE MAYO DE 2010*
-
 ###### Artículo 17-Bis.
+
+*ADICIONADA P.O. SPTO. “E” 01 DE MAYO DE 2010*
 
 Los interesados en obtener una licencia nueva, permiso temporal, cambio de giro o cambio de domicilio deberán presentar por escrito al Ayuntamiento, la solicitud de anuencia municipal con el fin de cumplir con el artículo 17 de esta Ley.
 
@@ -587,11 +587,11 @@ Los interesados en obtener una licencia nueva, permiso temporal, cambio de giro 
 
 El Ayuntamiento tendrá un plazo de 45 días naturales para resolver y otorgar por escrito, la anuencia municipal o la negación de la misma.
 
+###### Artículo 17 Ter.
+
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *ADICIONADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
-###### Artículo 17 Ter.
 
 Los permisos podrán tramitarse de acuerdo con la actividad que se pretenda realizar, los cuales se clasifican en temporales, complementarios y especiales.
 
@@ -665,11 +665,11 @@ Las empresas de plataformas digitales y de servicio de entrega a domicilio, solo
 
 En ningún caso, podrán entregar fuera del horario establecido.
 
+###### Artículo 18.
+
 *REFORMADA EN SU TOTALIDAD P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 *ADICIONADA P.O. SPTO. “E” 01 DE MAYO DE 2010*
-
-###### Artículo 18.
 
 La licencia es propiedad del Estado, y se concesionará a quien lo solicite y cumpla lo establecido en el artículo 17 de esta ley.
 
@@ -699,9 +699,9 @@ Para el caso de fallecimiento del titular de la licencia y este no haya designad
 
 Cuando el establecimiento no cumpla con lo estipulado en esta Ley y su Reglamento se llevará a efecto la suspensión preventiva de la actividad comercial de bebidas alcohólicas.
 
-*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
 ###### Artículo 20.
+
+*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 El licenciatario deberá solicitar por escrito a la Secretaría, el refrendo de su licencia durante los cuatro últimos meses de su vigencia. La Secretaría, con estricto apego a la presente Ley, dará respuesta en término no mayor a sesenta días naturales a partir de la fecha de recepción de la solicitud.
 
@@ -713,9 +713,9 @@ La Secretaría, para el otorgamiento del refrendo considerará las sanciones imp
 
 Si el licenciatario no obtuviere respuesta de la Secretaría, transcurrido el plazo de sesenta días naturales a que se refiere el artículo anterior, sobre la revalidación de la licencia, se entenderá que la resolución es en sentido negativo y a partir de ese plazo, contará el correspondiente para que, de así considerarlo, interponga los medios de defensa que estime pertinentes.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### Artículo 22.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 En el tiempo durante el cual se encuentre pendiente de emitirse el fallo que resuelva el medio de defensa interpuesto, el establecimiento no podrá seguir operando, hasta que concluya el proceso en cuestión.
 
@@ -791,9 +791,9 @@ En caso de que al practicarse una inspección, el establecimiento de que se trat
 
 #### CAPITULO VI · CAMBIO DE DOMICILIO DE LOS ESTABLECIMIENTOS
 
-*REFORMADO EN SU TOTALIDAD P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### Artículo 26.
+
+*REFORMADO EN SU TOTALIDAD P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Cuando se pretenda modificar el domicilio del establecimiento a uno diferente de lo autorizado en la licencia original, el licenciatario deberá solicitar por escrito, la autorización del cambio a la Secretaría, el cual deberá contener los requisitos que exige el Código Fiscal del Estado de Tabasco, para tales efectos y especificar las causas que motivan el cambio de domicilio.
 
@@ -829,9 +829,9 @@ La secretaría revisará la documentación antes señalada, y en caso de existir
 
 La Secretaría, dentro de los treinta días naturales siguientes a la fecha en que se haya presentado la solicitud de cambio de domicilio, dará respuesta en los términos que corresponda.
 
-*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
 #### CAPITULO VII · OBLIGACIONES DEL LICENCIATARIO
+
+*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 ###### Artículo 28.
 
@@ -867,9 +867,9 @@ VII.- El licenciatario deberá solicitar por escrito el cambio de denominación 
 
 VIII. Las demás que le señale la presente ley.
 
-*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
 ###### Artículo 29.
+
+*REFORMADA P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 Toda persona física o moral que cuente con una licencia para la venta, distribución o consumo de bebidas alcohólicas, podrá solicitar por escrito a la Secretaría el cierre temporal del establecimiento hasta por 90 días. La Secretaría determinará por escrito el periodo del cierre temporal.
 
@@ -897,9 +897,9 @@ Se deroga.
 
 Salvo la Distribuidora podrá distribuir bebidas alcohólicas exclusivamente a establecimientos autorizados y que cuenten con licencia o permiso temporales en el horario establecido por esta Ley y Reglamento.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### Artículo 31.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Queda estrictamente prohibida la venta y consumo de bebidas alcohólicas a menores de edad, a las personas que no estén en pleno goce de sus facultades mentales, a los que se encuentren en notorio estado de ebriedad, o bajo los efectos psicotrópicos, a personas armadas, así como a los elementos del ejército, armada y policía.
 
@@ -915,9 +915,9 @@ En los términos de la presente Ley, queda estrictamente prohibido el otorgamien
 
 Por lo anterior las personas que expendan bebidas alcohólicas en casa-habitación, sin perjuicio de las sanciones administrativas a que haya lugar, serán responsables en los términos del Código Penal vigente.
 
-*ADICIONADO P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
-
 ###### Artículo 32 Bis.
+
+*ADICIONADO P.O. SPTO. 7439 “K” 21 DE DICIEMBRE DE 2013*
 
 No podrán coexistir dos licencias de funcionamiento en el mismo domicilio.
 
@@ -955,11 +955,11 @@ Trimestralmente, informaran a la Secretaría la cantidad de bebidas alcohólicas
 
 La Secretaría en el ámbito de su competencia podrá cotejar estos informes para verificar el cumplimiento de la Ley.
 
+###### Artículo 35.
+
 *DEROGADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
-###### Artículo 35.
 
 Se deroga.
 
@@ -1107,9 +1107,9 @@ XI. Vender o permitir el consumo de bebidas alcohólicas a menores de edad y per
 
 XII. No efectuar el refrendo anual de la licencia dentro del término de ley.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 #### CAPITULO X · DEL PROCEDIMIENTO PARA LA APLICACIÓN DE SANCIONES, REUBICACIÓN, REGULARIZACIÓN Y REVOCACIÓN DE LA LICENCIA
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### Artículo 39.
 
@@ -1151,9 +1151,9 @@ La imposición de las sanciones administrativas establecidas en esta Ley, se apl
 
 Son responsables de las infracciones que se cometan a la presente ley, los titulares de la licencia o permiso, independientemente de quién o quiénes cometan la infracción.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### Artículo 44.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 El pago de las sanciones económicas impuestas a los licenciatarios o permisionarios por violaciones a la ley, se hará dentro del término de treinta días hábiles contados a partir de que fue notificada dicha sanción.
 
@@ -1165,19 +1165,19 @@ Sin estos requisitos no se tendrá por realizado el pago.
 
 La Secretaría, para hacer efectivo el cobro de las sanciones económicas impuestas por violaciones a la presente Ley, aplicará lo relativo al Procedimiento Administrativo de Ejecución señalado en el Código Fiscal del Estado de Tabasco.
 
+###### Artículo 46.
+
 *REFORMADO P.O. SPTO. 8092 “E” 20 DE MARZO DE 2020*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
-###### Artículo 46.
 
 Son autoridades que auxiliarán el cumplimiento de la presente Ley: los Presidentes Municipales o Primeros Concejales en su caso, la Secretaría de Seguridad y Protección Ciudadana, la Secretaría de Salud, la Fiscalía General del Estado y demás autoridades competentes en la materia.
 
 #### CAPITULO XI · DEL RECURSO DE RECONSIDERACIÓN
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### Artículo 47.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 El recurso de reconsideración se interpondrá por escrito ante la Secretaría, dentro de los cinco días hábiles siguientes a la notificación de la resolución cuyos efectos se impugne. Cuando opere la negativa ficta el plazo para interponer dicho recurso será de diez días hábiles y empezará a correr a partir del día siguiente al en que opere.
 

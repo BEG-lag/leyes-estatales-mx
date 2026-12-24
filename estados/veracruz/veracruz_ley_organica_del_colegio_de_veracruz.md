@@ -17,17 +17,17 @@ congress_last_reform: '2020-07-30'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, G.O. 30 DE JULIO DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2020*
 
 La presente Ley es de orden público e interés social, y tiene por objeto regular la organización y funcionamiento de la institución de educación superior denominada El Colegio de Veracruz, en adelante EL COLVER, como organismo descentralizado de la administración pública del Estado de Veracruz de Ignacio de la Llave, con personalidad jurídica y patrimonio propios, autonomía técnica, presupuestal y de gestión. Estará sectorizado a la Secretaría de Educación de Veracruz.
 
 ##### SECCIÓN PRIMERA · De los fines de EL COLVER
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE JULIO DE 2020*
-
 ###### Artículo 2.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE JULIO DE 2020*
 
 Son fines de EL COLVER, como institución de educación superior:
 
@@ -489,21 +489,21 @@ Al efecto, todo aquel que desempeñe un empleo, cargo o comisión en EL COLVER, 
 
 ##### SECCIÓN ÚNICA · Del Órgano Interno de Control
 
-*REFORMADO, G.O. 30 DE JULIO DE 2020*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2020*
 
 EL COLVER contará con un Órgano Interno de Control dependiente de la Contraloría General del Estado. El nombramiento de su titular, la designación de su personal, y sus funciones y atribuciones deberán realizarse de acuerdo a la normatividad aplicable.
 
-*DEROGADO, G.O. 30 DE JULIO DE 2020*
-
 ###### Artículo 33.
+
+*DEROGADO, G.O. 30 DE JULIO DE 2020*
 
 Se deroga.
 
-*DEROGADO, G.O. 30 DE JULIO DE 2020*
-
 ###### Artículo 34.
+
+*DEROGADO, G.O. 30 DE JULIO DE 2020*
 
 Se deroga.
 

@@ -671,9 +671,9 @@ Los sujetos obligados deberán proteger la validez jurídica de los documentos d
 
 Integración y colaboración
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 22 DCIEMBRE 2022*
-
 ###### Artículo 50.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 22 DCIEMBRE 2022*
 
 En cada sujeto obligado deberá existir un Grupo Interdisciplinario integrado por los titulares de las áreas siguientes:
 
@@ -1071,9 +1071,9 @@ Naturaleza
 
 Sin perjuicio de lo dispuesto por el artículo 84 de la Ley General de Archivos, los documentos que se consideren patrimonio cultural del Estado son propiedad estatal, de dominio e interés público y, por lo tanto, inalienable, imprescriptible, inembargable y no están sujetos a ningún gravamen o afectación de dominio al ser bienes muebles con la categoría de bien patrimonial documental, en los términos de las disposiciones aplicables en la materia.
 
-*REFORMADO, P.O. 22 DICIEMBRE 2022*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 22 DICIEMBRE 2022*
 
 Conformación
 
@@ -1211,9 +1211,9 @@ Obligaciones de los usuarios
 
 Los usuarios de los archivos deberán respetar las disposiciones legales para la consulta y conservación de los documentos.
 
-(SE ADICIONA UN TÍTULO SEXTO DENOMINADO ARCHIVO GENERAL DEL ESTADO, INTEGRADO DE SIETE CAPÍTULOS Y LOS ARTÍCULOS 96-1, 96-2, 96-3, 96-4, 96-5, 96-6, 96-7, 96-8, 96-9, 96-10 Y 96-11, P.O. 22 DICIEMBRE 2022)
-
 ### TÍTULO SEXTO · ARCHIVO GENERAL DEL ESTADO
+
+(SE ADICIONA UN TÍTULO SEXTO DENOMINADO ARCHIVO GENERAL DEL ESTADO, INTEGRADO DE SIETE CAPÍTULOS Y LOS ARTÍCULOS 96-1, 96-2, 96-3, 96-4, 96-5, 96-6, 96-7, 96-8, 96-9, 96-10 Y 96-11, P.O. 22 DICIEMBRE 2022)
 
 #### Capítulo I · Organización y funcionamiento
 

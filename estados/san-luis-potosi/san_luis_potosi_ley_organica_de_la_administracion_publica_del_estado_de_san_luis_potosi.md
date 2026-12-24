@@ -73,9 +73,9 @@ El Gobernador del Estado contará con las unidades de asesoría y de apoyo técn
 
 El Gobernador del Estado contará con un Secretario Particular y el personal de apoyo que sea necesario, para la atención, trámite y acuerdo de los asuntos que correspondan a su despacho.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2019*
-
 ###### ARTICULO 8º.
+
+*REFORMADO, P.O. 3 DE OCTUBRE DE 2019*
 
 La o el titular del Poder Ejecutivo de la Entidad, nombrará y removerá libremente a las personas titulares de las secretarías del Despacho; de la Oficialía Mayor; así como a las y los demás servidores públicos del gabinete ampliado, cuyo nombramiento y remoción no estén atribuidos expresamente por la ley a otra autoridad.
 
@@ -207,9 +207,9 @@ Sólo por reforma de los reglamentos interiores se podrá modificar la estructur
 
 #### CAPITULO III · DE LAS ATRIBUCIONES DE LAS DEPENDENCIAS DE LA ADMINISTRACION PUBLICA CENTRALIZADA
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2003*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2003*
 
 Para el estudio, planeación y despacho de los asuntos y negocios de la administración pública estatal, el Ejecutivo contará con las siguientes dependencias:
 
@@ -599,9 +599,9 @@ IX. En el ámbito de sus atribuciones, diseñar y coordinar políticas y program
 
 X. Las demás que le señalen las leyes y reglamentos vigentes en el Estado.
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2003*
-
 ###### ARTICULO 36.
+
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2003*
 
 A la Secretaría de Desarrollo Urbano, Vivienda y Obras Públicas corresponde el despacho de los siguientes asuntos:
 
@@ -679,9 +679,9 @@ XXVII. (DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2003);
 
 XXVIII. (DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2003);
 
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2003*
-
 ###### ARTICULO 36 BIS.
+
+*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2003*
 
 A la Secretaría de Comunicaciones y Transportes corresponde el despacho de los siguientes asuntos:
 
@@ -1031,9 +1031,9 @@ XXXIII. Diseñar, implementar y supervisar, en coordinación con su órgano inte
 
 XXXIV. Las demás que le señalen las leyes y reglamentos vigentes en el Estado.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2003*
-
 ###### ARTICULO 40 BIS.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2003*
 
 A la Secretaría de Turismo corresponde el despacho de los siguientes asuntos:
 
@@ -1103,9 +1103,9 @@ XXVII. Diseñar, instrumentar, ejecutar y evaluar, los programas de investigaci�
 
 XXVIII. Las demás que le señalen las leyes y reglamentos vigentes en el Estado.
 
-*ADICIONADA, P.O. 13 SEPTIEMBRE 2003*
-
 ###### ARTICULO 40 TER.
+
+*ADICIONADA, P.O. 13 SEPTIEMBRE 2003*
 
 A la Secretaría del Trabajo y Previsión Social le corresponde el despacho de los siguientes asuntos:
 
@@ -1227,9 +1227,9 @@ XXVI. Expedir certificaciones y constancias respecto de los documentos o datos q
 
 XXVII. Las demás que le señalen las leyes y reglamentos vigentes en el Estado.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2003*
-
 ###### ARTICULO 41 BIS.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2003*
 
 A la Secretaría de Cultura le corresponde el despacho de los siguientes asuntos:
 
@@ -1273,9 +1273,9 @@ XVII. Instrumentar anualmente su programa de operación, el cual será sometido 
 
 XVIII. Las demás que le señalen otras disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 41 TER.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2004*
 
 A la Secretaría de Salud corresponde el despacho de los siguientes asuntos:
 
@@ -1325,9 +1325,9 @@ XIX. Promover, organizar y participar en conferencias, convenciones, encuentros 
 
 XX. Las demás que le confieran las leyes y reglamentos vigentes.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 41 QUÁTER.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 A la Secretaría de Seguridad y Protección Ciudadana, dependencia de carácter civil, disciplinado, y profesional, le corresponde el despacho de los siguientes asuntos:
 
@@ -1385,9 +1385,9 @@ XXVI. Vigilar y coordinar, a través de la Coordinación Especializada en Justic
 
 XXVII. Las demás que les sean encomendadas por el titular del Poder Ejecutivo del Estado, le confiera esta Ley y otras disposiciones legales aplicables.
 
-*ADICIONADO P.O. DEL EDO. EL 05 MARZO 2025*
-
 ###### ARTICULO 41 QUINQUIES.
+
+*ADICIONADO P.O. DEL EDO. EL 05 MARZO 2025*
 
 A la Secretaría de las Mujeres e Igualdad Sustantiva le corresponde el despacho de los siguientes asuntos:
 
@@ -1485,9 +1485,9 @@ XXXVIII. Las demás que le confiera la Constitución Política de los Estados Un
 
 (DEROGADO, P.O. 20 DE AGOSTO DE 2018)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 11 DE ABRIL DE 2017*
-
 #### CAPITULO IV · DEL SISTEMA ESTATAL DE CONTROL INTERNO DEL EJECUTIVO ESTATAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 11 DE ABRIL DE 2017*
 
 *REFORMADO, P.O. 11 DE ABRIL DE 2017*
 
@@ -1495,9 +1495,9 @@ XXXVIII. Las demás que le confiera la Constitución Política de los Estados Un
 
 Los actos de los servidores públicos de la administración pública del Estado, se sujetarán a un Sistema Estatal de Control, mediante el cual se vigila su apego a la normatividad establecida y la transparente aplicación de los recursos del erario.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2017*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2017*
 
 Para efecto de lo establecido en el artículo inmediato anterior, el Gobernador del Estado contará con la Contraloría General del Estado, a la que le corresponde el derecho de los siguientes asuntos:
 
@@ -1583,9 +1583,9 @@ XXXIX. Recibir, tramitar y resolver las inconformidades o impugnaciones que form
 
 XL. Las demás que le encomienden expresamente las leyes y reglamentos;
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
-
 ###### ARTICULO 44. BIS.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
 
 Los titulares de los órganos de control de las dependencias y entidades de la Administración Pública Estatal y de sus áreas de auditoría, quejas y responsabilidades, serán responsables de mantener el control interno de la dependencia o entidad a la que se encuentren adscritos. Asimismo, tendrán como función apoyar la política de control interno y la toma de decisiones relativas al cumplimiento de los objetivos y políticas institucionales, así como al óptimo desempeño de servidores públicos y órganos, a la promoción de la innovación gubernamental, mejora de la gestión pública y desarrollo eficiente de la gestión administrativa y al correcto manejo de los recursos públicos.
 
@@ -1593,33 +1593,33 @@ Los órganos internos de control de las entidades que cuenten con un régimen es
 
 Los órganos internos de control, en ejercicio de su función de auditoría, se regirán por las leyes y disposiciones sobre adquisiciones, obra pública, presupuesto, contabilidad, procedimiento administrativo, transparencia y acceso a la información, responsabilidades, combate a la corrupción y otras afines a la materia y por las bases y principios de coordinación que emitan el Comité Coordinador del Sistema Estatal Anticorrupción la Contraloría General del Estado respecto de dichos asuntos, así como sobre la organización , funcionamiento y supervisión de los sistemas de control interno, mejora de gestión en las dependencias y entidades de la Administración Pública Estatal y presentación de informes por parte de dichos órganos.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
-
 ###### ARTICULO 44. TER.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
 
 Las unidades encargadas de la función de auditoría de la Contraloría General del Estado y los órganos internos de control de la Administración Pública Estatal formarán parte del Sistema Estatal de Fiscalización e incorporarán en su ejercicio las normas técnicas y códigos de ética, de conformidad con la Ley del Sistema Estatal Anticorrupción y las mejores prácticas que considere el referido sistema.
 
 Las unidades a que se refiere el párrafo anterior y los órganos internos de control formularán en el mes de noviembre su plan anual de trabajo.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
-
 ###### ARTICULO 44 QUÁTER.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
 
 Los titulares de las unidades encargadas de la función de auditoría de la Contraloría General del Estado y de los órganos internos de control, en los meses de mayo y noviembre entregarán informes al titular de dicha Contraloría, sobre los hallazgos en la gestión y recomendaciones en relación con las acciones correctivas, preventivas y oportunidades de mejora respecto de la calidad y eficiencia de los distintos procesos internos y sobre la relación de los procedimientos por faltas administrativas y de sanciones aplicadas por los órganos internos de control; las acciones de responsabilidad presentadas ante el Tribunal Estatal de Justicia Administrativa y las sanciones correspondientes; las denuncias por actos de corrupción que presenten ante la Fiscalía Especializada en materia de Delitos relacionados con Hechos de Corrupción; así como un informe detallado del porcentaje de los procedimientos iniciados por los órganos internos de control que culminaron con una sanción firme y a cuánto ascienden, en su caso, las indemnizaciones efectivamente cobradas durante el periodo del informe.
 
 Con base en dichos informes, así como de las recomendaciones y las bases y principios de coordinación que emita el Comité Coordinador del Sistema Estatal Anticorrupción, tanto las dependencias y entidades, así como la Contraloría General del Estado, implementarán las acciones pertinentes para mejora de la gestión.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
-
 ###### ARTICULO 44 QUINQUE.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2017*
 
 Conforme a lo dispuesto en las leyes en la materia, así como en las bases y principios de coordinación emitidas por el Comité Coordinador del Sistema Estatal Anticorrupción, los titulares de los órganos internos de control encabezarán comités de control y desempeño institucional para el seguimiento y evaluación general de la gestión.
 
 #### CAPITULO V · DE LA CONSEJERIA JURIDICA
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2016*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2016*
 
 A la Consejería Jurídica del Estado corresponde el despacho de los siguientes asuntos:
 
@@ -1649,9 +1649,9 @@ XII. Intervenir en los juicios laborales, civiles y administrativos en que el Go
 
 XIII. Las demás que le atribuyan expresamente las leyes y reglamentos.
 
-*ADICIONADO, P.O. 18 DE NOVIEMBRE DE 2016*
-
 ###### ARTICULO 45 BIS.
+
+*ADICIONADO, P.O. 18 DE NOVIEMBRE DE 2016*
 
 La Consejería Jurídica del Estado estará a cargo de un Consejero Jurídico designado y removido libremente por el Gobernador del Estado, quien deberá cumplir con los requisitos para ser Magistrado del Supremo Tribunal de Justicia del Estado que se establecen en el artículo 99 de la Constitución Política del Estado.
 

@@ -75,9 +75,9 @@ El Estado deberá asegurar, que los integrantes de las comunidades indígenas go
 
 Los pueblos indígenas y sus comunidades, tienen derecho a determinar libremente su existencia como tales, y a que en la ley y en la práctica se les reconozca esa forma de identidad social y cultural. Asimismo, tienen derecho a determinar conforme a la tradición de cada uno, su propia composición, y a ejercer con autonomía todos los derechos que esta ley reconoce a dichos pueblos y sus comunidades.
 
-*Reformada P.O. 8630 Spto. “L” 21-Mayo-2025*
-
 ###### Artículo 7.
+
+*Reformada P.O. 8630 Spto. “L” 21-Mayo-2025*
 
 Se reconoce a los pueblos y comunidades indígenas como sujetos de derecho público con personalidad jurídica y patrimonio propio.
 
@@ -303,9 +303,9 @@ El Poder Ejecutivo del Estado directamente o en colaboración con los Ayuntamien
 
 El Poder Ejecutivo del Estado y los Ayuntamientos o Concejos Municipales, impulsarán una educación integral indígena, respetando el quehacer educativo dentro de su propio espacio cultural. La asignación de los recursos financieros, materiales y humanos, para instrumentar y llevar a cabo las acciones educativas y culturales que se determinen, deberá hacerse de conformidad con el presupuesto asignado.
 
-*Reformada P.O. 8630 Spto. “L” 21-Mayo-2025*
-
 ###### Artículo 40.
+
+*Reformada P.O. 8630 Spto. “L” 21-Mayo-2025*
 
 El Gobierno del Estado, debe garantizar y fortalecer a los pueblos y comunidades indígenas reconocidos en el Estado de Tabasco, su derecho a una educación indígena intercultural y plurilingüe, basada en el respeto, promoción y preservación del patrimonio histórico y cultural, gratuita y de excelencia, mediante:
 
@@ -599,9 +599,9 @@ V.- Que sin serlo, se ostente como indígena o representante de los indígenas.
 
 Para los efectos de este artículo se entiende como discriminación grave, toda acción u omisión que implique marginación, deshonra, descrédito, daño moral o perjuicio a la dignidad del indígena o su familia.
 
-*Reformada P.O. 7808, 05-Julio-2017*
-
 ###### Artículo 96.
+
+*Reformada P.O. 7808, 05-Julio-2017*
 
 Las infracciones se sancionarán con "multa" de cien hasta quinientas veces el valor diario de la Unidad de Medida y Actualización, que podrá duplicarse en caso de reincidencia.
 

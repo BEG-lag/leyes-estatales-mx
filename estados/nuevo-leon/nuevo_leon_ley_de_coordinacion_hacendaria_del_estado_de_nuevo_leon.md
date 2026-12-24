@@ -460,9 +460,9 @@ Las cifras de recaudación del Impuesto Predial deberán ser enviadas por los Mu
 
 Para efectos de determinar la base gravable del impuesto predial de cada Municipio, se tomará la información de los expedientes catastrales que obran en el Instituto Registral y Catastral del Estado, respecto al ejercicio fiscal t-1. En caso contrario, se tomarán provisionalmente los datos más recientes de que disponga dicho Instituto.
 
-*ADICIONADO, P.O. 11 DE ENERO DE 2023*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO, P.O. 11 DE ENERO DE 2023*
 
 La autoridad que incumpla en la entrega de las participaciones y aportaciones federales que les corresponden a los Municipios, se actualizará la falta establecida en el artículo 57 de la Ley de Responsabilidades Administrativas del Estado de Nuevo León, misma que deberá ser investigada y sancionada por la Auditoría Superior del Estado; lo anterior con independencia de que se generen a favor de los Municipios los intereses a que haya lugar.
 
@@ -510,9 +510,9 @@ Dicha participación se realizará mensualmente a los Municipios durante los pri
 
 De no efectuarse la entrega de estos recursos dentro del plazo referido, a partir del día 6 el retraso dará lugar al pago de intereses, a la tasa de recargos que se establece en el Código Fiscal del Estado para los casos de pagos a plazos de contribuciones, además de representar una causa de responsabilidad administrativa del funcionario que en forma injustificada retrase la entrega de dichos recursos.
 
-*ADICIONADO, P.O. 11 DE ENERO DE 2023*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. 11 DE ENERO DE 2023*
 
 La autoridad que incumpla en la entrega de las participaciones estatales que les corresponden a los municipios, se actualizará la falta establecida en el artículo 57 de la Ley de Responsabilidades Administrativas del Estado de Nuevo León, misma que deberá ser investigada y sancionada por la Auditoría Superior del Estado; lo anterior con independencia de que se generen a favor de los municipios los intereses a que haya lugar.
 
@@ -526,9 +526,9 @@ En caso de que alguna de las reglas contenidas en los artículos 14 y 16 de esta
 
 La Secretaría deberá de publicar en el Periódico Oficial del Estado a más tardar el último día del mes de enero la calendarización mensual de los recursos presupuestados a distribuir entre los Municipios durante el ejercicio fiscal en curso.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Durante el ejercicio fiscal que corresponda, los Municipios recibirán por concepto del total de participaciones federales y estatales a que se refieren los artículos 14 y 16 de esta Ley, con la salvedad de las excepciones establecidas en la fracción I del artículo 14, por lo menos la misma suma percibida en términos reales durante el ejercicio fiscal del año previo, conforme al siguiente procedimiento:
 
@@ -724,9 +724,9 @@ De no cumplirse con la entrega de los recursos señalados en el presente artícu
 
 #### CAPITULO QUINTO · DEL FONDO DE SEGURIDAD PARA LOS MUNICIPIOS
 
-*ADICIONADO, P.O. 23 DE ENERO DE 2017*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. 23 DE ENERO DE 2017*
 
 El Gobierno del Estado constituirá el Fondo denominado Fondos de Seguridad para los Municipios esta aportación tendrá como destino la prestación de seguridad pública de los municipios y podrá ser destinado a capacitación, equipamiento, prevención del delito, inversión y cualquier otro tipo de gasto en seguridad.
 

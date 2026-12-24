@@ -18,15 +18,15 @@ audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controver
 
 #### Capítulo Primero · Disposiciones Generales
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 La presente Ley es de orden público e interés social y tiene como finalidad regular la mediación y la conciliación como formas de autocomposición asistida de las controversias entre interesados, cuando recaigan sobre derechos de los cuales sus titulares puedan disponer libremente.
 
-*ADICIONADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 1 Bis.
+
+*ADICIONADO, P.O. 21 DE JUNIO DE 2011*
 
 Para efectos de la presente Ley se entenderá por:
 
@@ -52,15 +52,15 @@ VII. Sede: cualquiera de las sedes regionales o itinerantes con las que cuente e
 
 VIII. Solicitante: las personas físicas o jurídicas que estén en controversia y que acuden ante el Centro para iniciar un procedimiento de mediación y conciliación.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 1 Ter.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 En lo conducente, a falta de regulación suficiente en la presente Ley, son de aplicación supletoria las normas relativas de la legislación civil y penal del Estado y la Ley sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Guanajuato y sus Municipios.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Los procedimientos de mediación y conciliación en sede judicial estarán a cargo del Centro, a través de los mediadores y conciliadores adscritos al mismo.
 
@@ -78,9 +78,9 @@ Las instituciones privadas deberán contar con previa autorización; los mediado
 
 Para los efectos del párrafo anterior, el Poder Judicial del Estado y la Fiscalía General del Estado deberán celebrar convenios de coordinación.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 En materia civil, el Director del Centro o, en su caso, el Subdirector de la sede correspondiente, podrá elevar a categoría de cosa juzgada los convenios que celebren los interesados en controversia. Si la mediación y conciliación se inició en un asunto sometido a proceso judicial, se deberá remitir el convenio al juez ante quien esté planteado el asunto para los efectos legales correspondientes.
 
@@ -88,15 +88,15 @@ En materia civil, el Director del Centro o, en su caso, el Subdirector de la sed
 
 (DEROGADO, P.O. 30 DE DICIEMBRE DE 2020)
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2006*
-
 ###### Artículo 5 Bis.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2006*
 
 En el sistema integral de justicia para adolescentes, la mediación y conciliación se realizara con base en las disposiciones previstas en la Ley que lo regula, aplicando, en lo conducente, el presente ordenamiento, en lo que no se le oponga.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Los servicios de mediación y conciliación se regirán por los principios de celeridad, confidencialidad, equidad, flexibilidad, honestidad, imparcialidad, legalidad, neutralidad, profesionalismo y voluntariedad. Los servicios de mediación y conciliación a cargo del Estado serán gratuitos.
 
@@ -122,17 +122,17 @@ La mediación y la conciliación son procedimientos que se podrán realizar sin 
 
 Se realizará la mediación y conciliación en línea cuando los interesados así lo acuerden.
 
-*REFORMADA SU DENOMINACION, P.O. 21 DE JUNIO DE 2011*
-
 #### CAPÍTULO SEGUNDO · Mediación y conciliación oficiales
 
-*ADICIONADA, P.O. 21 DE JUNIO DE 2011*
+*REFORMADA SU DENOMINACION, P.O. 21 DE JUNIO DE 2011*
 
 ##### SECCIÓN PRIMERA · Procedimiento ante el Centro
 
-*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
+*ADICIONADA, P.O. 21 DE JUNIO DE 2011*
 
 ###### Artículo 8.
+
+*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
 
 La mediación y la conciliación ante el Centro podrá iniciarse a petición de persona o institución interesada con capacidad para obligarse, mediante solicitud verbal o escrita en la que se precisará la controversia que se pretenda resolver y el nombre y domicilio de la persona con la que se tenga la controversia, a fin de que ésta sea invitada a asistir a una audiencia inicial en la que se le hará saber en qué consisten los procedimientos de mediación y conciliación y se le informará y explicará los alcances de lo dispuesto en el artículo 6.
 
@@ -146,53 +146,53 @@ Siempre se radicará un expediente debidamente identificado.
 
 En caso de que la solicitud de intervención del Centro se refiera a una controversia ya planteada ante un juez, el solicitante informará el número de radicación del expediente, así como los datos de identificación del juzgado.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Recibida la solicitud verbal o escrita de uno de los interesados para que el Centro preste sus servicios de mediación y conciliación, se examinará la controversia y se determinará si la naturaleza de ésta permite ser resuelta a través de estos medios. En su caso, se extenderá una constancia de que el Centro acepta intervenir y se invitará a los demás interesados a la audiencia inicial mencionada en el artículo 8.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 La audiencia inicial se llevará a cabo con la sola presencia del invitado, quien podrá asistir acompañado de su asesor jurídico o persona de su confianza. En caso de que el solicitante formule petición para estar presente en ella, el Centro resolverá lo conducente.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Cuando el invitado acepte participar en los procedimientos de mediación y conciliación, firmará el formato respectivo o estampará su huella digital, firmando a su ruego otra persona, o tratándose de la mediación y conciliación en línea mediante la firma electrónica certificada, hecho lo cual se señalará lugar, fecha y hora para la audiencia de mediación y conciliación que se desarrollará en una o varias sesiones, a las que podrán acudir los interesados acompañados de persona de su confianza o de su asesor jurídico, si así lo desean. El Centro informará lo anterior al juzgado correspondiente, en su caso, para efectos de la suspensión de los plazos y términos judiciales, siempre que no se contravengan otras disposiciones legales.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Después de explicar suficientemente a los interesados el propósito de la audiencia de mediación y conciliación, se pedirá a éstos que expresen sus razones respecto al origen de la controversia y los motivos por los cuales éste no ha sido solucionado hasta ese momento. Primero intervendrá el solicitante y después el invitado. El mediador buscará la forma de evitar toda muestra de agresividad o animadversión entre los interesados y propiciará un ambiente de cordialidad y respeto mutuo, procurando que éstos lleguen por sí mismos a un acuerdo.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 En caso de que los interesados no puedan resolver sus controversias con base en sus propias propuestas, se procederá a la conciliación, en la que el Centro propondrá alternativas de solución viables que armonicen sus intereses con la mayor equidad posible, enfatizando las ventajas de una solución consensuada y los riesgos o desventajas que se corren con la persistencia de la controversia.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Cuando una audiencia no baste para que los interesados lleguen a un acuerdo, se procurará conservar el ánimo de transigir y se les citará a otra u otras audiencias de mediación o conciliación en el plazo más corto posible, tomando en cuenta las actividades del Centro y las necesidades de los interesados.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 En caso de que alguna audiencia concluya con un acuerdo de los interesados, se redactará un convenio que refleje con toda exactitud dicho acuerdo, el cual será firmado por los interesados, o tratándose de la mediación y conciliación en línea será mediante la firma electrónica certificada, para tal efecto, los mediadores y conciliadores oficiales tendrán fe pública para constatar que el convenio celebrado ante ellos contiene la manifestación de voluntad exteriorizada por quienes lo suscriban o estampen su huella digital. Dicho convenio se ratificará ante el Director del Centro o el Subdirector correspondiente. Si alguno de los interesados no sabe firmar, estampará su huella digital, firmando a su ruego otra persona, cuyos datos aparecerán en el lugar correspondiente.
 
 El Director y los Subdirectores del Centro tendrán fe pública para constatar que la ratificación que se realice en su presencia, o mediante la mediación y conciliación en línea, constituye la reiteración de la manifestación de la voluntad real de los intervinientes, así como para expedir copia certificada del convenio, de la ratificación y del acuerdo que lo eleva a la categoría de cosa juzgada, cuando estos documentos fueren solicitados por los interesados o por las autoridades facultadas para ello.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
 
 El convenio deberá constar por escrito, o por medio electrónico para el caso de la mediación y conciliación en línea, y contendrá:
 
@@ -230,9 +230,9 @@ IX. La firma del mediador o conciliador que haya intervenido en el trámite y el
 
 El convenio se levantará en el número de ejemplares que sea necesario. Cada uno de estos ejemplares contendrá firmas autógrafas o, tratándose de la mediación y conciliación en línea mediante la firma electrónica certificada.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 El procedimiento de mediación o conciliación concluirá:
 
@@ -250,9 +250,9 @@ VI. Porque se haya dictado sentencia ejecutoriada en la controversia respectiva,
 
 VII. Por resolución del Director de Centro o del Subdirector de la sede correspondiente, cuando de la conducta de los mediables o conciliables se desprenda que no hay voluntad para llegar a un arreglo.
 
-*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 21 DE JUNIO DE 2011*
-
 ##### SECCIÓN SEGUNDA · Procedimiento ante el Ministerio Público
+
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 21 DE JUNIO DE 2011*
 
 ###### Artículo 17 Bis.
 
@@ -272,9 +272,9 @@ VII. Por resolución del Director de Centro o del Subdirector de la sede corresp
 
 #### Capítulo Tercero · De los mediadores y conciliadores
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Los mediadores y conciliadores podrán ser oficiales o privados. Oficiales son aquellos que se encuentren adscritos al Centro. Privados son las personas físicas que hayan sido autorizadas mediante una certificación por el Centro para desempeñar estas funciones, las cuales podrán realizar en forma individual o como integrantes de una institución de mediación y conciliación privada.
 
@@ -320,9 +320,9 @@ VII. Propiciarán soluciones que armonicen los intereses en controversia, buscan
 
 VIII. Se excusarán de intervenir en asuntos en los que pudiera verse afectada su imparcialidad, aplicándose en lo conducente el Código de Procedimientos Civiles para el Estado de Guanajuato.
 
-*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
 
 Los mediadores y conciliadores adscritos al Centro, estarán sujetos a la responsabilidad administrativa y, en su caso, a los procedimientos disciplinarios establecidos en la Ley Orgánica del Poder Judicial del Estado de Guanajuato.
 
@@ -330,9 +330,9 @@ Los mediadores y conciliadores adscritos al Centro, estarán sujetos a la respon
 
 #### Capítulo Cuarto · De los mediables y conciliables
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Los mediables y conciliables pueden ser personas físicas, jurídicas o instituciones públicas; deberán estar en pleno ejercicio de sus derechos, tener capacidad y legitimación en los procedimientos y, en su caso, estar constituidas conforme a las leyes aplicables.
 
@@ -374,9 +374,9 @@ II. Cumplir con las obligaciones de dar, hacer o no hacer establecidas en el con
 
 #### Capítulo Quinto · De la mediación y conciliación privadas
 
-*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
 
 Las instituciones de mediación y conciliación privadas, estarán atendidas por uno o más mediadores o conciliadores certificados por el Centro y registrados ante éste.
 
@@ -410,9 +410,9 @@ II. Contar con un registro de mediadores y conciliadores certificados por el Cen
 
 III. Contar con un reglamento interno debidamente autorizado por el Centro.
 
-*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PARRAFO, P.O. 21 DE JUNIO DE 2011*
 
 Los convenios celebrados ante las instituciones privadas de mediación y conciliación o ante las personas físicas que presten esos servicios, sólo adquirirán el carácter de cosa juzgada cuando sean elevados a tal rango por el Director del Centro o por el Subdirector de la sede correspondiente.
 
@@ -422,9 +422,9 @@ Corresponderá a los mediadores y conciliadores privados promover la solicitud p
 
 No serán elevados a categoría de cosa juzgada los convenios que a juicio del Director del Centro o del Subdirector de la sede correspondiente, afecten intereses de orden público o hayan recaído sobre derechos respecto de los cuales los interesados no tengan la libre disposición.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Los mediadores y conciliadores adscritos a instituciones privadas legalmente autorizadas por autoridades de otros Estados que realicen actos de mediación o conciliación en el Estado de Guanajuato, deberán registrar sus certificaciones ante el Centro y asentar en los convenios que se celebren ante ellos, el número de registro que en tal virtud se les haya concedido.
 
@@ -434,9 +434,9 @@ El procedimiento ante los mediadores y conciliadores privados se ajustará en lo
 
 #### Capítulo Sexto · De los efectos de los convenios y del procedimiento de mediación y conciliación
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Siempre que no se contravengan otras disposiciones legales, en materia civil del fuero común, los procedimientos de mediación y conciliación suspenden todos los plazos y términos judiciales dentro del juicio, a partir del día en que se informe que en dichos procedimientos se haya señalado lugar, fecha y hora para la audiencia de mediación o conciliación, hasta aquél en que se comunique la conclusión de los mismos. Para ambos extremos, el Centro deberá informar al juez lo conducente.
 

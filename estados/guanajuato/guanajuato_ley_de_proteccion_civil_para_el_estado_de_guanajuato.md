@@ -477,19 +477,19 @@ XI.- Suplir al secretario ejecutivo en sus ausencias; y
 
 XII.- Las demás funciones que le confieran el reglamento interno, los acuerdos del consejo, el presidente o el secretario ejecutivo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO TERCERO · DE LA COORDINACIÓN ESTATAL DE PROTECCIÓN CIVIL
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 22.
 
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
+
 La coordinación estatal de protección civil, es responsable de elaborar, instrumentar y dirigir la ejecución de los programas de protección civil en el Estado, coordinando sus acciones con las dependencias y entidades del sector público; instituciones y organismos de los sectores social, privado y académico, así como con los grupos voluntarios y la población en general.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación estatal de protección civil estará integrada por un director y el personal de apoyo que su propia estructura funcional requiera; dependerá administrativamente del Secretario de Seguridad Pública y para el desempeño de sus funciones se constituirá por:
 
@@ -501,9 +501,9 @@ III.- Bases regionales que se establezcan conforme al programa estatal de protec
 
 El reglamento interior de la Secretaría, determinará su estructura orgánica, atribuciones específicas y procedimientos de operación.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 24.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Compete a la coordinación estatal de protección civil, ejecutar las acciones de prevención, auxilio y recuperación o restablecimiento, conforme a los reglamentos, programas y acuerdos que autorice el consejo estatal, desarrollando las siguientes funciones:
 
@@ -561,9 +561,9 @@ XXI.- Elaborar y ejecutar en coordinación con las autoridades correspondientes,
 
 XXII.- Las demás que le asigne el reglamento interior de la Secretaría o el consejo estatal.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Corresponde al titular de la coordinación de protección civil:
 
@@ -583,9 +583,9 @@ V.- Ordenar la práctica de verificaciones en la forma y términos que establece
 
 VI.- Las demás que le confieran esta Ley, su reglamento y otras disposiciones legales.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación estatal de protección civil, administrará las instalaciones, equipo y materiales necesarios para su eficaz funcionamiento, los cuales serán proporcionados por el Ejecutivo del Estado, por dependencias o personas físicas o morales, a través de los contratos y convenios que celebre para su adquisición o uso.
 
@@ -639,33 +639,33 @@ IV.- Sanidad y salud; y
 
 V.- Rescate y otros.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 El registro de grupos voluntarios se verificará ante la coordinación estatal o municipal de protección civil que corresponda, conforme a las categorías descritas en los artículos 30 y 31 de esta Ley y en los términos que establezca el reglamento respectivo.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 · Las personas que deseen desempeñar labores de rescate y auxilio, deberán constituirse en grupos voluntarios debidamente organizados conforme a las disposiciones establecidas en esta Ley o integrarse a un grupo ya existente, a fin de recibir información y participar en los programas de capacitación que realiza en forma coordinada la coordinación de protección civil que corresponda.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación estatal o municipal de protección civil expedirá un certificado en el que se asentará el número de registro, nombre del grupo voluntario, actividades a las que se dedica y domicilio. El registro deberá revalidarse anualmente.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Al obtener su registro de grupos voluntarios de protección civil, podrán celebrar con la coordinación estatal o municipal, convenios en los que se establecerán los apoyos y estímulos que otorgará la propia coordinación para facilitar el cumplimiento de los fines constitutivos del grupo voluntario y las obligaciones que éste asuma para coadyuvar en el propósito de proteger a la población frente a riesgos, siniestros o desastres.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Los grupos voluntarios con registro están facultados para actuar como verificadores honorarios de la coordinación estatal o municipal, conforme a lo establecido en el reglamento respectivo.
 
@@ -743,9 +743,9 @@ c) Las autoridades municipales auxiliares, a invitación del presidente municipa
 
 d) Los representantes de los cuerpos de apoyo y clubes de servicio, y personas que estén en condiciones de coadyuvar con los objetivos del sistema municipal, cuya participación dentro de este órgano, será coordinada por el presidente del consejo municipal.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento de sus fines, el consejo municipal tendrá las siguientes atribuciones:
 
@@ -801,17 +801,17 @@ Estas empresas están obligadas a colaborar con la coordinación estatal y las u
 
 Es obligación de las empresas, ya sean industriales, comerciales o de servicios, capacitar a su personal en materia de protección civil e implementar la unidad interna en los casos en que esta Ley lo determine, para que atienda las demandas propias en materia de prevención y atención de riesgos.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Los administradores, gerentes, poseedores, arrendatarios o propietarios de edificaciones que por su uso y destino reciban una afluencia masiva de personas, están obligados a elaborar un programa específico de protección civil, contando para ello con la asesoría técnica de la coordinación estatal o municipal, en su caso.
 
 La coordinación estatal o municipal de protección civil, en su caso, podrá señalar quien, de las personas indicadas en el párrafo anterior, deberán cumplir con la preparación y aplicación del programa específico.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación estatal y las unidades municipales de protección civil, asesorarán gratuitamente a las empresas, asociaciones, organismos y entidades de los sectores privado y social, para integrar sus unidades internas u organizar grupos voluntarios, atendiendo a la distribución de actividades que se defina en el reglamento de la coordinación estatal de protección civil y los acuerdos que celebre el Ejecutivo Estatal con los ayuntamientos.
 
@@ -845,9 +845,9 @@ Los espacios oficiales en los medios de difusión, podrán ser utilizados, previ
 
 #### CAPITULO TERCERO · DE LA QUEJA CIVIL
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Toda persona deberá denunciar ante la coordinación estatal o municipal de protección civil, todo hecho, acto u omisión que cause o pueda causar situaciones de riesgo o de alto riesgo.
 
@@ -875,9 +875,9 @@ Las unidades de protección civil competentes en los términos de esta Ley, aten
 
 De la queja y de todo el procedimiento referido en este capítulo, se levantará acta circunstanciada; la unidad de protección civil respectiva tendrá la obligación de informar al denunciante del trámite dado a su queja.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Los funcionarios de la unidad de protección civil que no cumplan con lo establecido en el artículo anterior, incurrirán en responsabilidad oficial, debiendo ser sancionados conforme a lo que establezca la Ley de Responsabilidades Administrativas para el Estado de Guanajuato.
 
@@ -897,9 +897,9 @@ Los sistemas municipales contarán con su programa en los mismos términos y ser
 
 Tanto el programa estatal como los municipales se ajustarán a los lineamientos que establece esta Ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 66.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación estatal de protección civil formulará el proyecto de programa estatal y lo someterá a consideración del consejo Una vez aprobado, el Titular del Poder Ejecutivo del Estado ordenará su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -1017,9 +1017,9 @@ IV.- Las suspensiones o restricciones de actividades públicas y privadas que as
 
 V.- Las instrucciones dirigidas a la población, de acuerdo al programa estatal.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 80.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Cuando la gravedad del siniestro lo requiera, el titular de la coordinación estatal de protección civil solicitará al Titular del Poder Ejecutivo del Estado, el auxilio de las dependencias y entidades de la administración pública estatal.
 
@@ -1033,9 +1033,9 @@ El Titular del Poder Ejecutivo del Estado, una vez que la situación de emergenc
 
 En lo conducente se aplicará a nivel municipal las disposiciones de este capítulo, siendo responsable de llevar a cabo la declaratoria formal de emergencia el presidente municipal en sesión de cabildo.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación estatal establecerá los mecanismos y sistemas para la coordinación de elementos y recursos para hacer frente a la situación de emergencia.
 
@@ -1079,9 +1079,9 @@ La declaratoria formal de zona de desastre de aplicación de recursos estatales 
 
 #### CAPITULO PRIMERO · DE LAS VERIFICACIONES
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La Secretaría, a través de la coordinación estatal de protección civil y los ayuntamientos, ejercerán las funciones de vigilancia y verificación, y aplicarán las sanciones que en este ordenamiento se establecen.
 
@@ -1115,9 +1115,9 @@ Transcurrido el plazo a que se refiere la fracción VI del artículo anterior, l
 
 En caso de riesgo, las dependencias y entidades de la administración pública estatal y municipal ejecutarán las medidas de seguridad que les competan a fin de proteger la vida de la población y sus bienes, la planta productiva y el medio ambiente, garantizando el normal funcionamiento de los servicios vitales de la Entidad.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 93.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Cuando de la verificación se advierta que existe un alto riesgo, la coordinación estatal pondrá en marcha las siguientes medidas de seguridad:
 
@@ -1159,9 +1159,9 @@ IV.- Arresto administrativo, en los casos de infracciones que determinen los reg
 
 Para la aplicación de las sanciones pecuniarias a que se hace referencia en este capítulo, la autoridad que las imponga, tomará en cuenta la gravedad de la infracción, la capacidad económica y otras condiciones del infractor, así como lo dispuesto por el reglamento de esta Ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 97.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Las sanciones pecuniarias que se establecen en este capítulo se consideran créditos fiscales y se harán efectivos por la Secretaría de Finanzas, Inversión y Administración o la Tesorería Municipal, a solicitud de la coordinación estatal o la unidad municipal, según corresponda.
 

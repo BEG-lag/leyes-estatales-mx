@@ -272,9 +272,9 @@ Las personas físicas y morales señaladas en las fracciones anteriores, serán 
 
 Los empleados, trabajadores, o servidores que demuestren que solamente recibían órdenes, no serán responsables por los daños causados.
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024*
 
 Cuando a consecuencia de una prolongada exposición a una fuente generadora de ruido, se acredite que una persona o grupo de personas han sufrido daños en su salud, medibles y determinables por la autoridad sanitaria o por médicos privados; los responsables de la fuente generadora, deberán pagar todos los gastos médicos de los afectados, así como las indemnizaciones correspondientes en los términos de la ley, con independencia de las responsabilidades que resulten de la aplicación y observancia de la Ley de Responsabilidad Ambiental del Estado de Coahuila de Zaragoza.
 
@@ -320,9 +320,9 @@ En ningún caso se concederá permiso para utilizar bocinas, alto parlantes o eq
 
 #### Capítulo Quinto · Participación Ciudadana
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024*
 
 En cada municipio se conformará un Consejo Ciudadano de Combate al Ruido; sus objetivos serán:
 
@@ -414,9 +414,9 @@ d) El resultado final de las acciones de la autoridad.
 
 No formular las listas señaladas con los datos especificados, importará sanciones para los responsables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE ENERO DE 2024*
-
 #### Capítulo Séptimo · Infracciones, Sanciones y Mecanismos Alternos de Solución de Conflictos
+
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE ENERO DE 2024*
 
 ###### ARTÍCULO 19.
 
@@ -486,9 +486,9 @@ Lo anterior sin perjuicio de los ilícitos penales y civiles que puedan configur
 
 Las sanciones que imponga la Secretaría y los municipios se determinarán considerando los aspectos establecidos en el Artículo 173 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, en lo que sea conducente.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las sanciones económicas se aplicarán de conformidad a lo siguiente:
 

@@ -60,9 +60,9 @@ l).- Las Dependencias de la Universidad de Coahuila.
 
 m).- Cualesquiera otros organismos o instituciones que a juicio del Patronato puedan utilizar las instalaciones con los fines anotados en la presente Ley.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 4o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2021*
 
 La solicitud de que se trata la fracción III del artículo anterior, deberá presentarse ante el presidente del Patronato y será resuelta por él mismo. La resolución que conceda o niegue el permiso, será comunicada a los interesados en un plazo máximo de cinco días.
 

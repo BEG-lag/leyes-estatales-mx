@@ -94,9 +94,9 @@ VII. Los dictámenes, peritajes, avalúos y revisiones técnico-normativas, apli
 
 VIII. Todos aquéllos de naturaleza análoga.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 89 DE FECHA VIERNES 04 DE NOVIEMBRE DE 2016.*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 89 DE FECHA VIERNES 04 DE NOVIEMBRE DE 2016.*
 
 Como órgano de Asesoría y Consulta para la aplicación de esta Ley, se crea la Comisión Consultiva de la Obra Pública, que se integrará por:
 

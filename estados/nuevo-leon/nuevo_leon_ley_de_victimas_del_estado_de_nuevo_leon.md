@@ -389,9 +389,9 @@ Las víctimas recibirán atención, asistencia y protección oportunas o de urge
 
 Todas las medidas de atención, asistencia y protección contempladas en la presente Ley, son de carácter enunciativo y no limitativo. Se brindarán garantizando un enfoque transversal de género y diferencial, y durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de necesidad inmediata.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2022*
 
 Las víctimas de delitos o de violaciones de derechos contra la libertad y la integridad, así como de desplazamiento interno, recibirán atención médica y psicológica de emergencia en los términos de la presente Ley.
 
@@ -433,15 +433,15 @@ La gravedad del daño sufrido por las víctimas será el eje que determinará la
 
 Las medidas de atención, asistencia y protección que se proporcione a las víctimas estarán libres de prejuicios motivados por origen étnico o nacional, género, edad, discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otro que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las víctimas y estarán regidas bajo el principio de igualdad.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2022*
 
 Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, personas adultas mayores, personas con discapacidad, personas en situación de migración, personas indígenas, personas defensoras de derechos humanos, periodistas, personas en situación de desplazamiento interno, entre otros. Las medidas previstas en el presente Capítulo podrán cubrirse con cargo al Fondo, cuando corresponda en coordinación con las autoridades correspondientes en el ámbito de su competencia.
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE ENERO DE 2022*
-
 ##### SECCIÓN I BIS · MEDIDAS DE ATENCIÓN EN MATERIA DE SALUD
+
+*ADICIONADA LA SECCIÓN, P.O. 26 DE ENERO DE 2022*
 
 ###### Artículo 16.
 
@@ -835,9 +835,9 @@ Cuando se trate de resoluciones judiciales que determinen la compensación a la 
 
 Sólo en caso de que no se actualicen los supuestos descritos en el párrafo anterior, se estará a lo dispuesto en el artículo 50 de esta Ley.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2022*
 
 Se podrá determinar el monto del pago de una compensación subsidiaria, cuando esta se encuentre dentro de los supuestos establecidos para acceder al fondo, en los términos de la presente Ley y su Reglamento, tomando en cuenta:
 
@@ -1095,9 +1095,9 @@ Para la operación del Sistema Estatal y el cumplimiento de sus atribuciones, el
 
 La Comisión será la responsable de la ejecución de los instrumentos, políticas, servicios y acciones estatales en materia de ayuda, asistencia, atención y reparación a las víctimas, por lo cual estará a cargo del Registro Estatal de Víctimas, del Fondo, la Asesoría jurídica y victimológica, así como de la coordinación y asesoría técnica y operativa, para los mismos fines, con el Sistema Estatal de Víctimas.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2022*
 
 Con el fin de cumplir el objetivo de esta Ley y hacer plenamente accesibles los servicios brindados por la Comisión, ésta podrá contar con uno o más Centros de Atención a Víctimas, en puntos geográficos estratégicos que permitan la rápida, fácil y diligente proximidad con quienes requieran su atención en cualquier momento. Estos centros contarán con los recursos, la infraestructura y los Asesores Jurídicos y Victimológicos capacitados con enfoque de derechos humanos y perspectiva de género, para atender a víctimas en el ámbito de sus respectivas competencias, conforme a esta Ley, así como derivar a las instituciones competentes a las víctimas para que reciban la atención, asistencia y protección apropiada y especializada.
 
@@ -1209,9 +1209,9 @@ XXVII. Las demás que se deriven del reglamento de esta Ley y demás normativida
 
 A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, se contará con un Fondo, una asesoría victimológica y un registro de víctimas, el cual dependerá de la Comisión, los cuales operarán a través de las instancias correspondientes, para la atención a víctimas en los términos dispuestos por esta Ley.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 76 bis.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 La Comisión contará con un Comité Interdisciplinario Evaluador, el cual estará integrado a cargo de un titular y personal especializado, que será designado por la titular de la Comisión, el cual tendrá las siguientes facultades:
 
@@ -1251,9 +1251,9 @@ VI. Los mecanismos para adecuar las tareas previstas en casos de emergencia o cu
 
 Se establece el Registro Estatal de Víctimas, como mecanismo administrativo y técnico que soporta los procesos de ingreso, registro y atención a las víctimas del delito y de violaciones de derechos humanos. Tiene como finalidad complementaria generar una base de datos que favorezca identificar, cuantitativa y cualitativamente, los fenómenos delictivos o de violaciones a derechos humanos que inciden en el aumento del número de víctimas, así como aportar elementos para el diseño y evaluación de políticas públicas encaminadas a combatir eficaz y efectivamente dichos fenómenos, a partir del estudio y manejo de información estadística, en beneficio de la sociedad en general y de aquellas personas que, por su perfil y situación particular, potencialmente podrían convertirse en víctimas.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 ###### Artículo 78 BIS.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
 
 Respecto a las víctimas indirectas que sean menores de edad y hayan quedado en la orfandad como consecuencia de la comisión del delito de homicidio o feminicidio, se realizará un registro especial que formará parte del Registro Estatal de Víctimas.
 
@@ -1557,9 +1557,9 @@ La organización y funciones del Comité, serán establecidas en el Reglamento d
 
 El Comité aprobará el Reglamento de Administración y Operación del Fondo, mismo que se publicará en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2022*
 
 La aplicación del Fondo será autorizada por el Comité siguiendo criterios de transparencia, oportunidad, eficiencia, rendición de cuentas y racionalidad.
 
@@ -1583,9 +1583,9 @@ IV. Presentar periódicamente informes y rendición de cuentas ante el Sistema E
 
 Los recursos del Fondo se aplicarán para el auxilio, asistencia, protección y reparación integral de las víctimas en los términos de esta Ley y su respectivo Reglamento.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2022*
 
 Para que la víctima acceda a los recursos del Fondo, además de los requisitos que al efecto establezca esta Ley y su Reglamento, deberán estar inscritas en el Registro a efecto de que la Comisión realice una evaluación integral de su entorno familiar y social con el objeto de contar con los elementos suficientes para determinar las medidas de atención, asistencia y protección, así como a la reparación integral, incluyendo de ser procedente la compensación.
 
@@ -1625,17 +1625,17 @@ Todo servidor público, en cumplimiento de sus responsabilidades de atención a 
 
 Los servidores públicos, en el ámbito de sus respectivas competencias, realizarán las acciones necesarias para preservar la vida e integridad de las víctimas, como principal objetivo en sus actuaciones.
 
-*REFORMADA, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 111.
+
+*REFORMADA, P.O. 26 DE ENERO DE 2022*
 
 Los propios servidores, en el cumplimiento de sus responsabilidades, deberán contar con la debida capacitación y profesionalización para el desempeño de sus actuaciones, la cual deberá ser con enfoque de derechos humanos y perspectiva de género.
 
 #### CAPÍTULO II · SANCIONES POR INCUMPLIMIENTO DE LOS SERVIDORES PÚBLICOS FRENTE A LAS VÍCTIMAS
 
-*REFORMADA, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 112.
+
+*REFORMADA, P.O. 26 DE ENERO DE 2022*
 
 Independientemente de las sanciones que se apliquen conforme a la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de Nuevo León, se impondrá multa de quinientas a mil veces la Unidad de Medida y Actualización, sin perjuicio de las demás responsabilidades en que incurren conforme a otras leyes, a los servidores públicos encargados de la atención a las víctimas regulados por esta Ley cuando:
 
@@ -1655,29 +1655,29 @@ Se aplicará la misma sanción al Juez o Tribunal, que en la sentencia que ponga
 
 Las autoridades competentes verificarán bajo su estricta responsabilidad el cumplimiento de lo ordenado en este Título, principalmente la correcta aplicación de las sanciones.
 
-*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE ENERO DE 2022*
-
 ### TITULO SÉPTIMO
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE ENERO DE 2022*
+*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE ENERO DE 2022*
 
 #### CAPITULO UNICO · DIRECCIÓN DE LA ASESORIA JURIDICA ESTATAL
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE ENERO DE 2022*
 
 ###### Artículo 115.
 
-La Comisión Ejecutiva Estatal de Atención a Víctimas del Estado, contará con la Dirección de la Asesoría Jurídica Estatal para la atención a víctimas del delito y de violaciones de derechos humanos.
-
 *ADICIONADO, P.O. 26 DE ENERO DE 2022*
+
+La Comisión Ejecutiva Estatal de Atención a Víctimas del Estado, contará con la Dirección de la Asesoría Jurídica Estatal para la atención a víctimas del delito y de violaciones de derechos humanos.
 
 ###### Artículo 116.
 
-La Dirección de la Asesoría Jurídica Estatal contará con todo el personal que requiera para el ejercicio de sus funciones. Entre ellos, por asesores jurídicos de atención a víctimas, peritos y profesionales técnicos de diversas disciplinas que se requieran para la defensa de los derechos de las víctimas.
-
 *ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
+La Dirección de la Asesoría Jurídica Estatal contará con todo el personal que requiera para el ejercicio de sus funciones. Entre ellos, por asesores jurídicos de atención a víctimas, peritos y profesionales técnicos de diversas disciplinas que se requieran para la defensa de los derechos de las víctimas.
+
 ###### Artículo 117.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 La Dirección de la Asesoría Jurídica Estatal tendrá las siguientes funciones:
 
@@ -1693,17 +1693,17 @@ V. Proponer a la titular de la Comisión la celebración de convenios de coordin
 
 VI. Las demás que se requiera para la defensa de los derechos de las víctimas.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 118.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 Las víctimas tendrán el derecho a un Asesor Jurídico gratuito en términos del artículo 168 de la Ley General de Víctimas, así como del artículo 17 del Código Nacional de Procedimientos Penales.
 
 El Asesor Jurídico será asignado inmediatamente por la Comisión Ejecutiva, sin más requisitos que la solicitud formulada por la víctima o a petición de alguna institución, organismo de derechos humanos u organización de la sociedad civil.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 119.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 Los Asesores Jurídicos que pertenezcan a la Dirección de la Asesoría Jurídica Estatal, tendrán las siguientes funciones:
 
@@ -1727,9 +1727,9 @@ IX. Vigilar la efectiva protección y goce de los derechos de las víctimas en l
 
 X. Las demás que se requieran para la defensa integral de los derechos de las víctimas
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 120.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 Para ingresar y permanecer como Asesor Jurídico requerirá lo siguiente:
 
@@ -1741,9 +1741,9 @@ III. En su caso, aprobar los exámenes de ingreso; y
 
 IV. No haber enfrentado una condena por algún delito doloso con sanción privativa de libertad mayor de un año.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 121.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 La persona que encabece la Dirección de la Asesoría Jurídica Estatal deberá ser nombrada por la persona titular de la Comisión Ejecutiva Estatal de Atención a Víctimas, quien deberá de reunir los requisitos siguientes:
 
@@ -1755,9 +1755,9 @@ III. Gozar de buena reputación, prestigio profesional y no haber sido condenado
 
 La Comisión procurará preferir, en igualdad de circunstancias, a quien se haya desempeñado dentro de la dirección de asesoría jurídica Estatal.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2022*
-
 ###### Artículo 122.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
 La persona titular de la Dirección de la Asesoría Jurídica Estatal tendrá, las siguientes atribuciones:
 

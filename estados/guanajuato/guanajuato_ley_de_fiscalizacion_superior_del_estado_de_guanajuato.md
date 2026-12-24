@@ -19,9 +19,9 @@ congress_last_reform: '2024-01-08'
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. 08 Enero 2024*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 08 Enero 2024*
 
 Objeto de la ley
 
@@ -75,9 +75,9 @@ XI. Las demás que se desprendan de esta ley u otros ordenamientos.
 
 Autonomía
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 El Congreso del Estado ejercerá las funciones técnicas de fiscalización a través de la Auditoría Superior del estado de Guanajuato, la cual tendrá autonomía técnica, de gestión y presupuestaria, en el ejercicio de sus atribuciones y para decidir sobre su organización interna, funcionamiento y resoluciones, en los términos que señalan la Constitución Política para el Estado de Guanajuato, esta ley y demás ordenamientos jurídicos.
 
@@ -151,9 +151,9 @@ En el Reglamento, los lineamientos, los manuales y las guías se establecerán l
 
 La Auditoría Superior determinará los procedimientos y métodos de auditoría que estime adecuados para el ejercicio de su función, los cuales deberán publicarse en su página electrónica institucional, así como en el Periódico Oficial del Gobierno del Estado.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 6 bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Supletoriedad
 
@@ -165,9 +165,9 @@ Principios rectores
 
 La función de fiscalización se desarrollará conforme a los principios de objetividad, definitividad, confiabilidad, imparcialidad, independencia, transparencia, legalidad y profesionalismo.
 
-*REFORMADO, P.O. 08 Enero 2024*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 08 Enero 2024*
 
 Auditorías concomitantes
 
@@ -175,9 +175,9 @@ La Auditoría Superior podrá solicitar al Congreso auditorías sobre actos del 
 
 Las auditorías concomitantes instruidas por el Congreso se incorporarán al Programa Anual de Fiscalización correspondiente, durante los 5 días hábiles siguientes a su resolución o notificación.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Inicio de la auditoría concomitante
 
@@ -215,9 +215,9 @@ Conflicto de intereses
 
 Los servidores públicos de la Auditoría Superior tendrán la obligación de abstenerse de conocer por sí o por interpósita persona, asuntos referidos a los sujetos de fiscalización en los que hubiesen prestado servicios, de cualquier índole o naturaleza, o con los que hubieran mantenido cualquier clase de relación contractual, durante el periodo de tiempo que abarque la fiscalización de que se trate, o bien, cuando exista relación de matrimonio, concubinato o parentesco con los titulares y obligados a integrar y remitir la cuenta pública de los sujetos de fiscalización, por consanguinidad sin limitación de grado en línea recta o hasta el cuarto grado en línea colateral, por afinidad hasta el segundo grado, o cuando se trate de parientes adoptivos.
 
-*REFORMADO, P.O 08 DE ENERO DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O 08 DE ENERO DE 2024*
 
 Representantes
 
@@ -231,9 +231,9 @@ Las personas a que se refiere este artículo tendrán el carácter de representa
 
 La Auditoría Superior implementará mecanismos para garantizar que las personas comisionadas o habilitadas no se encuentren en un supuesto de conflicto de interés, respecto del sujeto u objeto del acto de fiscalización a realizar, para lo cual deberán firmar la declaratoria de integridad correspondiente.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Recusación del personal designado
 
@@ -241,9 +241,9 @@ El sujeto de fiscalización podrá rechazar la designación del personal comisio
 
 La presentación de la recusación se deberá realizar dentro de los tres días hábiles posteriores a la notificación de la orden de inicio o, en su caso, del instrumento mediante el cual se notifique la incorporación del personal al acto de fiscalización.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2020*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2020*
 
 Uso de medios electrónicos y firma electrónica
 
@@ -251,9 +251,9 @@ La entrega de la cuenta pública, la información financiera trimestral y cualqu
 
 La Auditoría Superior facilitará, a los sujetos de fiscalización el acceso a los mecanismos o herramientas referidos en este artículo.
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 15 Bis.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Actos de fiscalización a través de medios digitales o electrónicos
 
@@ -273,9 +273,9 @@ Los sujetos de fiscalización podrán presentar solicitudes o darán atención a
 
 Los actos de fiscalización, realizados de manera electrónica, deberán conservarse en ese mismo formato y se proporcionará una copia en archivo electrónico a la persona con quien se atienda la diligencia; quien deberá guardar reserva sobre la información generada hasta en tanto el resultado sea aprobado por el Congreso.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 15 Ter.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Acciones de fiscalización a través de medios electrónicos
 
@@ -291,9 +291,9 @@ IV. Las notificaciones electrónicas, se tendrán por realizadas cuando se gener
 
 V. Ante la falta de consulta de la notificación digital, esta se tendrá por realizada al tercer día hábil siguiente del día en que fue enviado el referido aviso. Será responsabilidad de los sujetos de fiscalización, mantener vigente la cuenta de correo electrónico señalada, para efectos de notificación de los actos derivados de la auditoría por medios electrónicos.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 15 Quáter.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Grabaciones en audio o video
 
@@ -301,9 +301,9 @@ La Auditoría Superior podrá grabar en audio o video, las reuniones de trabajo 
 
 La información y datos que se generen como resultado de las reuniones estarán afectos exclusivamente al objeto de esta Ley.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 15 Quinquies.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Acuerdo de días y horas inhábiles
 
@@ -323,9 +323,9 @@ La Auditoría Superior establecerá un Programa General de Fiscalización, seña
 
 El Auditor Superior hará del conocimiento de la Comisión, el Programa General de Fiscalización.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Mecanismos de participación ciudadana
 
@@ -339,9 +339,9 @@ El Programa General de Fiscalización podrá ser adicionado por acuerdo de las d
 
 El acuerdo señalará el sujeto de fiscalización, tipo, alcance, periodo y el momento en que la auditoría deba iniciarse.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Notificación de las modificaciones
 
@@ -355,9 +355,9 @@ El Programa General de Fiscalización deberá emitirse en el primer bimestre del
 
 #### Capítulo III · Cuenta Pública e Información Financiera
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2016) (F. DE E., P.O. 2 DE DICIEMBRE DE 2016*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2016) (F. DE E., P.O. 2 DE DICIEMBRE DE 2016*
 
 Integración, publicación y difusión de la cuenta pública
 
@@ -437,9 +437,9 @@ Los hechos que la Auditoría Superior conozca con motivo del proceso de fiscaliz
 
 Con motivo de su función, la Auditoría Superior podrá compulsar información y documentación que obre en sus archivos con aquélla que posean los sujetos de fiscalización o terceros.
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Actas circunstanciadas
 
@@ -629,17 +629,17 @@ VI. Emitido el acuerdo correspondiente por el Congreso, la Auditoría Superior n
 
 VII. En su caso, la Auditoría Superior, iniciará las acciones de responsabilidad conducentes en los términos de las leyes aplicables, y promoverá el seguimiento a observaciones y recomendaciones.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 37 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Comunicación con el sujeto de fiscalización
 
 La Auditoría Superior informará al sujeto de fiscalización sobre los criterios que servirán de fundamento a sus opiniones y lo mantendrán al tanto de los objetivos, metodología y resultados de la función de fiscalización, debiendo dejar constancia en el expediente respectivo.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 37 Ter.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Análisis de comprobantes fiscales digitales
 
@@ -647,19 +647,19 @@ Dentro de los alcances de las revisiones que efectúe la Auditoría Superior, pr
 
 Observaciones por el Congreso al informe de resultados
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 El informe de resultados sólo podrá ser observado por las dos terceras parles (sic) de los diputados integrantes del Congreso, cuando no se observen las formalidades esenciales del proceso de fiscalización.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 08 DE ENERO DE 2024*
-
 #### Capítulo III · Denuncia de Situación Excepcional
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 08 DE ENERO DE 2024*
 
 ###### Artículo 39.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Presentación de la denuncia
 
@@ -683,17 +683,17 @@ VI. Firma autógrafa del promovente.
 
 Cuando no se señale domicilio para recibir notificaciones o se detecte que el domicilio es erróneo o inexistente, se procederá a notificar en los estrados de las oficinas de la Auditoría Superior el acuerdo que recaiga sobre la denuncia presentada, así como las notificaciones subsecuentes.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Garantía de anonimato
 
 Toda denuncia de situación excepcional por parte de la ciudadanía recibirá tratamiento de anónima, salvo que la persona interesada exprese su intención de que puedan ser divulgados los datos personales que hubiere proporcionado durante su presentación.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 39 Ter.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Remisión de denuncia
 
@@ -703,9 +703,9 @@ La denuncia de situación excepcional cuya tramitación no corresponda a las atr
 
 Derogado.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 40 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Plazo para la determinación de la denuncia
 
@@ -729,9 +729,9 @@ III. Cuando los hechos denunciados se contengan en una cuenta pública ya aproba
 
 IV. Cuando se trate de hechos notoriamente improcedentes.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 41 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Información al denunciante
 
@@ -739,9 +739,9 @@ La Auditoría Superior implementará el uso de medios electrónicos que permitan
 
 Asimismo, la Auditoría Superior difundirá información estadística y analítica relativa a las denuncias que reciba.
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Procedencia de la denuncia de situación excepcional
 
@@ -771,9 +771,9 @@ IV. Archivar el expediente cuando se detecte que no existen elementos para aprob
 
 V. En el supuesto de que la denuncia se sustente en hechos derivados de una cuenta pública no presentada, se remitirá el expediente de la denuncia al Congreso para que determine lo conducente, en términos del artículo 8 de esta ley.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Conclusión de la revisión
 
@@ -787,9 +787,9 @@ Opiniones, solicitudes y quejas
 
 Cualquier ciudadano podrá presentar opiniones, solicitudes y quejas ante la Auditoría Superior, por hechos probablemente irregulares y que tengan relación inmediata y directa con recursos públicos que administran y ejercen los sujetos de fiscalización.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Mecanismos de participación
 
@@ -801,9 +801,9 @@ I. La información y retroalimentación derivados de la función de fiscalizaci�
 
 II. La denuncia que reciba la Auditoría Superior.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 44 Ter.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Análisis ciudadano de los informes
 
@@ -827,9 +827,9 @@ Para la recepción de opiniones, solicitudes y quejas, la Auditoría Superior po
 
 Requisitos de las solicitudes, opiniones y quejas
 
-*REFORMADO ACÁPITE, P.O. 12 DE OCTUBRE DE 2020*
-
 ###### Artículo 47.
+
+*REFORMADO ACÁPITE, P.O. 12 DE OCTUBRE DE 2020*
 
 La Auditoría Superior sólo estará obligada a hacer del conocimiento sobre el trámite que se le dio a la información proporcionada, cuando las solicitudes, opiniones y quejas sean presentadas por escrito, conteniendo los siguientes requisitos:
 
@@ -1011,9 +1011,9 @@ El análisis de la información financiera trimestral no computará para el plaz
 
 #### Capítulo VIII · Seguimiento
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Seguimiento
 
@@ -1035,9 +1035,9 @@ II. La atención de las recomendaciones.
 
 Atención de recomendaciones
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Tratándose de recomendaciones, el sujeto de fiscalización presentará un plan de acción para su atención dentro del plazo de cuarenta y cinco días hábiles siguientes al de la notificación del informe de resultados respectivo, a través del mecanismo o herramienta electrónica o digital desarrollada para el efecto por la Auditoría Superior, en la que le dará seguimiento hasta la total atención de las mismas.
 
@@ -1077,9 +1077,9 @@ La expedición de la constancia aludida en el presente artículo no exime a la A
 
 #### Capítulo X · Denuncias Administrativas
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Acciones de responsabilidad administrativa
 
@@ -1101,17 +1101,17 @@ El incumplimiento a lo previsto en este artículo será objeto de la imposición
 
 Solicitud de información a los órganos de control
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 La Auditoría Superior solicitará a los órganos de control información relativa a las investigaciones y procedimientos de responsabilidad administrativa que se hayan iniciado derivados del proceso de fiscalización regulado en esta ley.
 
 #### Capítulo XI · Denuncias Penales
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Presentación de denuncias penales por parte de la Auditoría Superior
 
@@ -1125,13 +1125,13 @@ Presentación de denuncias
 
 Cuando durante el proceso de la auditoría se detecten elementos que acrediten algún ilícito penal, la Auditoría Superior promoverá para que los sujetos de fiscalización presenten las denuncias penales ante las instancias correspondientes.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE OCTUBRE DE 2020*
-
 #### Capítulo XII · Informes al Congreso
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE OCTUBRE DE 2020*
 
 ###### Artículo 74 Bis.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Contenido del informe general de resultados de la función de fiscalización
 
@@ -1195,9 +1195,9 @@ XI. Las demás actividades institucionales llevadas a cabo en el periodo corresp
 
 Información de seguimiento
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2020*
-
 ###### Artículo 74 Ter.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2020*
 
 La Auditoría Superior deberá solicitar la información suficiente que le permita rendir aquella señalada en el artículo 74 Bis de la presente Ley.
 
@@ -1217,9 +1217,9 @@ b) Uso de la fuerza pública; y
 
 c) Promoción de las responsabilidades a que haya lugar.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 75 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Imposición de multas
 
@@ -1239,9 +1239,9 @@ VI. Las multas que se impongan en términos de este artículo son independientes
 
 No procederá la imposición de sanciones ante el surgimiento de un caso fortuito o de fuerza mayor debidamente acreditado.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 75 Ter.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Negativa a entregar información y actos de simulación
 
@@ -1249,9 +1249,9 @@ La negativa injustificada a entregar información a la Auditoría Superior, así
 
 Cuando los servidores públicos y las personas físicas o morales, públicas o privadas aporten información falsa, serán sancionados penalmente conforme a lo previsto por el Código Penal del Estado de Guanajuato.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Cuantía
 
@@ -1409,17 +1409,17 @@ Ejercicio y administración del presupuesto
 
 La Auditoría Superior ejercerá autónomamente su presupuesto aprobado, de conformidad con las disposiciones legales y administrará sus recursos de forma que se garantice que todas sus direcciones y áreas cuenten con los elementos necesarios para el adecuado cumplimiento de sus funciones.
 
-*REFORMADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 08 DE ENERO DE 2024*
 
 Presentación del informe general al Congreso
 
 La Auditoría Superior deberá presentar el informe general de resultados de la función de fiscalización al Congreso en el mes de febrero del año siguiente al de su ejecución, mismo que deberá difundirse en la página institucional de la Auditoría Superior.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 86 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Explicación y aclaración de los informes
 
@@ -1599,9 +1599,9 @@ Estructura
 
 El Auditor Superior para el eficaz desempeño de sus funciones será auxiliado por dos auditores especiales: de Cumplimiento Financiero, y de Evaluación y Desempeño, respectivamente; una Dirección General de Asuntos Jurídicos y la Dirección General de Administración, así como las demás unidades administrativas que establezca el reglamento interior.
 
-*ADICIONADO, P.O. 08 DE ENERO DE 2024*
-
 ###### Artículo 96 Bis.
+
+*ADICIONADO, P.O. 08 DE ENERO DE 2024*
 
 Unidad de Laboratorio de Obra Pública
 
@@ -1627,9 +1627,9 @@ VI. No haber sido candidato de elección popular, ni representante de partido an
 
 Nombramiento
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2017*
 
 Los auditores especiales y directores generales de la Auditoría Superior serán nombrados por el Auditor Superior y podrán ser removidos por las causas graves a que se refieren las fracciones I a IV del artículo 95 de esta ley.
 
@@ -1641,9 +1641,9 @@ Los servidores públicos de la Auditoría Superior son trabajadores del Poder Le
 
 El Auditor Superior, los auditores especiales y los directores generales, gozarán de las mismas prestaciones a las que tienen derecho los servidores públicos descritos en los artículos 59, fracción VI y 233, fracción VI de la Ley Orgánica del Poder Legislativo del Estado de Guanajuato.
 
-*ADICIONADO TÍTULO CUARTO, CON LOS CAPÍTULOS I, II Y III Y LOS ARTÍCULOS 100, 101, 102, 103, 104, 105, 106, 107 Y 108, P.O. 08 DE ENERO DE 2024*
-
 ### TÍTULO CUARTO · COLABORACIÓN, PREVENCIÓN Y TRANSPARENCIA PARA LA FISCALIZACIÓN
+
+*ADICIONADO TÍTULO CUARTO, CON LOS CAPÍTULOS I, II Y III Y LOS ARTÍCULOS 100, 101, 102, 103, 104, 105, 106, 107 Y 108, P.O. 08 DE ENERO DE 2024*
 
 #### Capítulo I · Colaboración
 

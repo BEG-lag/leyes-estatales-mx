@@ -319,9 +319,9 @@ Si no se logra la mayoría simple para elegir a los miembros de la Directiva, se
 
 Una vez efectuada la elección de los integrantes de la Mesa Directiva, el Secretario General del Congreso la comunicará mediante circular a los Titulares de los Poderes Ejecutivo y Judicial, a los organismos autónomos, a los Ayuntamientos de la entidad, a la Secretaría de Gobernación, a las Cámaras del Congreso de la Unión y a los Congresos de los Estados.
 
-*REFORMADO DECRETO 81, P.O. 07 MAYO 2022*
-
 ###### Artículo 24.
+
+*REFORMADO DECRETO 81, P.O. 07 MAYO 2022*
 
 Artículo 24. La Presidencia y Vicepresidencia de la Mesa Directiva se renovarán mensualmente dentro de un periodo ordinario, pudiendo reelegirse por única ocasión para ese cargo en el mismo Periodo Ordinario de Sesiones, por lo que, en la última sesión de cada mes, deberán elegirse a las Diputadas o Diputados que ocuparán la Presidencia y Vicepresidencia de la Mesa Directiva o, en su caso, serán reelectos los que están en funciones. La elección se efectuará en los términos del artículo anterior. Las Secretarías y Suplencias durarán en su cargo todo el periodo ordinario de sesiones para el que fueron electas.
 
@@ -337,9 +337,9 @@ En caso de ausencia de uno o los dos Secretarios a una sesión, entrarán en su 
 
 Cuando a una sesión no concurran el Presidente ni el Vicepresidente, antes de que se inicie esta, los Diputados designarán de entre ellos, siguiendo el procedimiento del artículo 23 de este Reglamento a un Presidente y a un Vicepresidente que fungirán sólo durante esa sesión. Mientras se efectúa la elección, presidirá uno de los Secretarios, quien previamente verificará la existencia del quórum legal.
 
-*REFORMADO DECRETO 81, P.O. 36, 07 MAYO 2022*
-
 ###### Artículo 27.
+
+*REFORMADO DECRETO 81, P.O. 36, 07 MAYO 2022*
 
 Si la ausencia del Presidente y del Vicepresidente se presenta en la primera sesión del mes y fuere motivada por la falta de la elección a que se refiere el artículo 24 de este Reglamento, continuarán en sus cargos los designados para el mes inmediato anterior, hasta en tanto se elija a los que deberán ocuparlos en ese mes.
 
@@ -375,9 +375,9 @@ IX. Las demás que determine este Reglamento o los acuerdos que internamente emi
 
 Cuando el Presidente haga uso de la palabra para ejercer las funciones y atribuciones que le son propias, lo hará sin pedirla. Si desea tomar parte en las deliberaciones de algún asunto en particular, se sujetará a las reglas prescritas para los demás Diputados y a lo dispuesto por el artículo 25 de este Reglamento, debiendo ser suplido momentáneamente en el presídium por el Vicepresidente.
 
-*REFORMADO DECRETO 81, P.O. 36,07 mayo 2022*
-
 ###### Artículo 31.
+
+*REFORMADO DECRETO 81, P.O. 36,07 mayo 2022*
 
 Cuando se materialice la hipótesis prevista por el artículo 43 de la Ley concerniente al Presidente, o en su caso, la prevista por artículo 46 de la Ley relativa a los Secretarios, un Diputado presentará la moción correspondiente, a la que por lo menos deberán adherirse tres Diputados más; de reunirse este requisito, el Presidente la someterá a discusión del Pleno y de ser aprobada por el voto nominal de las mayoría absoluta, se procederá a su remoción, siendo sustituido inmediatamente por el Vicepresidente, quien ocupará la Presidencia por el resto del mes correspondiente, y en el caso de remoción de Secretarios, serán sustituidos por el o los suplentes.
 
@@ -573,9 +573,9 @@ Las comisiones se encargarán de estudiar y analizar los asuntos de su competenc
 
 Cuando alguna Comisión estime conveniente demorar o suspender el curso de un expediente por más tiempo del señalado por los artículos 125 de la Ley, y 51 y 52 de este Reglamento o no pudiere despacharlo en ese término, dará cuenta a la Mesa Directiva para que esta resuelva lo conducente.
 
-*REFORMADO DECRETO 168, APROBADO 19 SEPTIEMBRE 2025*
-
 ###### Artículo 54.
+
+*REFORMADO DECRETO 168, APROBADO 19 SEPTIEMBRE 2025*
 
 Las Comisiones del Congreso serán colegiadas, integradas por tres diputadas y diputados, quedando el primero de los nombrados como Presidente y los dos siguientes como Secretarios, a excepción de las Comisiones de Responsabilidades; de Desarrollo Económico, Innovación, Tecnología e Inteligencia Artificial; de Educación, Cultura y Ciencia; de Salud y Deporte; de Estudios Legislativos y Puntos Constitucionales; de Hacienda, Fiscalización y Cuenta Pública; de Presupuesto y Disciplina Financiera; de Vigilancia del Órgano Superior de Auditoría y Fiscalización Gubernamental del Estado; de Anticorrupción y Transparencia Gubernamental; de Peticiones y Participación Ciudadana; de Protección y Derecho al Agua, y de Desarrollo Portuario, Logística y Comercio Exterior que se integrarán por cinco diputadas y diputados, en estas las y los diputados restantes tendrán el carácter de vocales.
 
@@ -613,9 +613,9 @@ La Presidencia de las Comisiones permanentes respectivas, serán las responsable
 
 Los Diputados que tengan algún interés personal o que interese de la misma manera a su cónyuge, parientes consanguíneos en línea recta, colaterales dentro del cuarto grado y afines, dentro del segundo grado, se abstendrán de participar en el estudio, análisis y dictamen del asunto de que se trate. El Diputado que contravenga esta disposición incurrirá en responsabilidad administrativa en los términos de la Ley General de Responsabilidades Administrativas.
 
-*REFORMADO DECRETO 219, APROBADO 06 DICIEMBRE 2022*
-
 ###### Artículo 62.
+
+*REFORMADO DECRETO 219, APROBADO 06 DICIEMBRE 2022*
 
 Las reuniones de las Comisiones podrán ser públicas o privadas, según lo estimen conveniente los integrantes en conjunto, cuando tengan el carácter de públicas, deberán transmitirse a través de medios electrónicos de comunicación del Congreso. Asimismo, podrán celebrarse reuniones de información y audiencia con representantes de grupos sociales interesados en el tema, peritos y personas que por sus conocimientos puedan aportar datos de interés sobre la materia en estudio, debiéndose extender invitación expresa. También podrán convocar a foros de consulta pública para tal finalidad.
 
@@ -783,9 +783,9 @@ III. Los relativos a incompatibilidades en el servicio público de los Diputados
 
 IV. Los demás que le otorguen la Ley, este ordenamiento o los acuerdos y disposiciones internas aprobadas por el Congreso.
 
-*REFORMADO DECRETO 62, APROBADO 19 DICIEMBRE 2024*
-
 ###### Artículo 71.
+
+*REFORMADO DECRETO 62, APROBADO 19 DICIEMBRE 2024*
 
 A la Comisión de Educación, Cultura y Ciencia le corresponde conocer de los siguientes asuntos:
 
@@ -859,9 +859,9 @@ VII. Los relativos a coadyuvar y vigilar que se cumplan las reglas en materia de
 
 VIII. Los demás que le otorguen la Ley, este ordenamiento o los acuerdos y disposiciones internas aprobadas por el Congreso.
 
-*REFORMADO DECRETO 62, APROBADO 19 DICIEMBRE 2024*
-
 ###### Artículo 74.
+
+*REFORMADO DECRETO 62, APROBADO 19 DICIEMBRE 2024*
 
 Comisión de Desarrollo Económico, Innovación, Tecnología e Inteligencia Artificial le corresponde conocer de los siguientes asuntos:
 
@@ -1083,9 +1083,9 @@ VIII. Los referentes a impulsar una agenda para implementar la política de gobi
 
 XII. Las demás que le otorguen la Ley, este ordenamiento o los acuerdos y disposiciones internas aprobadas por el Congreso.
 
-*ARTÍCULO ADICIONADO DECRETO 62, APROBADO 19 DICIEMBRE 2024*
-
 ###### Artículo 82 BIS.
+
+*ARTÍCULO ADICIONADO DECRETO 62, APROBADO 19 DICIEMBRE 2024*
 
 A la Comisión de Turismo le corresponde conocer de los siguientes asuntos:
 
@@ -1107,9 +1107,9 @@ VIII. En el ámbito de su competencia legislativa, promover el fortalecimiento d
 
 IX. Los demás que le otorguen la ley, este ordenamiento o los acuerdos y disposiciones internas aprobadas por el Congreso.
 
-*ARTÍCULO ADICIONADO DECRETO 69, APROBADO 26 FEBRERO 2025*
-
 ###### Artículo 82 TER.
+
+*ARTÍCULO ADICIONADO DECRETO 69, APROBADO 26 FEBRERO 2025*
 
 A la Comisión de Protección y Derecho al Agua le corresponde conocer de los siguientes asuntos:
 
@@ -1193,9 +1193,9 @@ La Comisión Permanente podrá celebrar sus reuniones en el Recinto Legislativo 
 
 GUBERNAMENTAL DEL ESTADO
 
-*FE DE ERRATAS, P.O. 36, 07 MAYO 2022.*
-
 ###### Artículo 91.
+
+*FE DE ERRATAS, P.O. 36, 07 MAYO 2022.*
 
 El Órgano Superior de Auditoría y Fiscalización Gubernamental del Estado ejecutará sus funciones de revisión y fiscalización en coordinación, en lo que corresponda, con la Comisión de Hacienda, Fiscalización y Cuenta Pública del Congreso y, su vigilancia y supervisión estará a cargo de la Comisión de Vigilancia de dicho órgano. Sus atribuciones y facultades estarán consignadas en la Ley de Fiscalización Superior y Rendición de Cuentas del Estado y el Reglamento respectivo.
 
@@ -1389,9 +1389,9 @@ IV. Tener contacto permanente con los diferentes medios de comunicación tanto n
 
 V. Las demás que le confieran la Ley, el Pleno, la Directiva o la Junta de Gobierno.
 
-*REFORMADO DECRETO 356, APROBADO 19 OCTUBRE DE 2023*
-
 ###### Artículo 100.
+
+*REFORMADO DECRETO 356, APROBADO 19 OCTUBRE DE 2023*
 
 La Unidad de Igualdad y Equidad de Género es el área administrativa dependiente de la Secretaría General encargada de proporcionar acompañamiento en los casos de acoso sexual o cualquier otra forma de violencia sexual y/o de género presentados en el entorno laboral del Poder Legislativo del Estado de Colima, así como, de generar acciones con perspectiva de género para prevenir dichas conductas.
 
@@ -1695,9 +1695,9 @@ Para la discusión de los temas señalados en este artículo, la Presidencia de 
 
 #### CAPÍTULO II · DE LAS INICIATIVAS
 
-*REFORMADO PRIMER PÁRRAFO DECRETO 151, APROBADO 29 AGOSTO 2022*
-
 ###### Artículo 126.
+
+*REFORMADO PRIMER PÁRRAFO DECRETO 151, APROBADO 29 AGOSTO 2022*
 
 Toda iniciativa deberá presentarse con un lenguaje incluyente y no sexista, por escrito y en medio electrónico, firmada por quienes la presenten, y dirigirse a los Secretarios del Congreso, debiéndose publicar en la Gaceta Parlamentaria.
 
@@ -1779,9 +1779,9 @@ Las iniciativas no dictaminadas al término de una legislatura, se tendrán por 
 
 #### CAPÍTULO III · DE LOS DICTÁMENES
 
-*REFORMADO DECRETO 151, APROBADO 29 AGOSTO 2022*
-
 ###### Artículo 135.
+
+*REFORMADO DECRETO 151, APROBADO 29 AGOSTO 2022*
 
 Las Comisiones a las que se turnen las iniciativas, rendirán su dictamen al Pleno por escrito y por medio electrónico, con un lenguaje incluyente y no sexista, en la forma y términos que señalan los artículos 124 y 125 de la Ley y 51 y 52 de este Reglamento
 
@@ -1791,9 +1791,9 @@ En los casos en que la Ley, este Reglamento o cualquier otra disposición normat
 
 Si la Comisión o Comisiones estimaren necesario hacer modificaciones a la iniciativa que les haya sido turnada para su estudio, tendrán el derecho a hacerlas, y las darán a conocer en su dictamen, exponiendo los razonamientos lógico-jurídicos en que se apoyen.
 
-*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 137.
+
+*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 Para conocimiento de las y los miembros del Congreso y de la población en general, los dictámenes deberán publicarse en la Gaceta Parlamentaria al menos veinticuatro horas antes del inicio de la sesión en que vayan a ser puestos a consideración del Pleno.
 
@@ -1821,9 +1821,9 @@ Una vez presentado un dictamen al Pleno y concluida su lectura, el Presidente lo
 
 Siempre que se haya cumplido con lo dispuesto en el artículo 137 de este Reglamento, el Pleno podrá acordar, por mayoría, omitir la lectura del dictamen o, en su caso, leerlo de manera resumida, con la obligación de insertar íntegramente el documento en el diario de los debates.
 
-*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 142.
+
+*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 Si un dictamen presentado al Pleno no fuere aprobado en lo general, se regresará al seno de la Comisión o Comisiones para que se realice un nuevo estudio en términos de lo previsto por el artículo 156 del Reglamento, pero no podrá presentarse nuevamente en el mismo período ordinario de sesiones.
 
@@ -1869,9 +1869,9 @@ Toda resolución emitida por el Presidente se considerará como trámite y, en c
 
 #### CAPÍTULO V · DE LA DISPENSA DE TRÁMITES
 
-*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 147.
+
+*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 En caso de notoria urgencia, o en asuntos que no ameriten mayor examen, siempre que se justifique, y sea así aprobado por mayoría de votos de los Diputados y Diputadas presentes, puede el Pleno dispensar los trámites que para cada asunto que determine este Reglamento, sin que se omita en ningún caso el traslado al Poder Ejecutivo.
 
@@ -1895,9 +1895,9 @@ I. Dispensar que pase a Comisión un asunto devuelto con observaciones por el Po
 
 II. Discutir con preferencia cualquier dictamen de los designados en el orden del día de la sesión correspondiente.
 
-*DEROGADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 152.
+
+*DEROGADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 Derogado
 
@@ -1979,9 +1979,9 @@ Las intervenciones de cada Diputado no serán mayores a tres minutos cada una, i
 
 VI. Cuando un Diputado creyere que se ha infringido algún artículo de este Reglamento o cuando se viertan injurias contra alguna persona o corporación, podrá hacer una moción para que se restablezca el orden, indicando en su intervención la forma en que a su juicio deba procederse. No podrán discutirse dos o más mociones a un mismo tiempo y respecto a estas se observará el trámite de las proposiciones.
 
-*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 155.
+
+*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 El voto particular deberá contener los siguientes elementos:
 
@@ -1991,9 +1991,9 @@ ll. Una parte integrada por los resolutivos a los que han llegado el o los promo
 
 III. Las firmas de las diputadas y de los diputados que exponen el voto particular.
 
-*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 156.
+
+*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 Cuando un dictamen no haya sido aprobado en lo general por el Pleno, volverá a la Comisión o Comisiones conjuntas para que se reforme en el sentido de la discusión; si se hubieren manifestado en el debate diversas opiniones, la reforma se hará en el sentido expresado por la mayoría. Si no hubiere discusión, la Comisión estudiará de nuevo su dictamen, ampliará los fundamentos para la mejor ilustración del Pleno y lo presentará reformado en los términos que estime convenientes.
 
@@ -2081,9 +2081,9 @@ Ningún ocurso o proposición de las que se refiere la fracción III del artícu
 
 Cuando se presente a la deliberación del Pleno un manifiesto, exposición, informe o cualquier otro documento similar, se someterá todo a discusión y votación en un solo acto, a menos que un Diputado pida que se examine separadamente algún párrafo, en cuyo caso, previa aprobación del Pleno, se procederá en los términos establecidos por el artículo siguiente.
 
-*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
-
 ###### Artículo 168.
+
+*REFORMADO DECRETO 325, APROBADO 01 JUNIO 2023*
 
 Podrá permitirse que toda una Ley se vote en lo general y en lo particular en un solo acto, sin dividirla en libros, títulos, capítulos, secciones o artículos, siempre que no haya sido impugnada o que las y los Diputados no se hayan reservado para discutir y votar por separado algún libro, título, capítulo, sección o artículo de la misma; la proposición que se haga en tal sentido será admitida por la Mesa Directiva previa aprobación, en forma económica, y por mayoría del Pleno, debiéndose proceder en términos de la fracción IV, inciso b) del artículo 154 de este Reglamento.
 

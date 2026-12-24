@@ -19,9 +19,9 @@ congress_last_reform: '2017-04-26'
 
 Se crea el Consejo Estatal de Adopciones como un órgano de colaboración, técnico y de consulta, el cual tendrá como objetivo general procurar y proteger el interés superior del menor de edad susceptible de adopción.
 
-*REFORMADO, P.O. 26 DE ABRIL DE 2017*
-
 ###### Artículo 2o.
+
+*REFORMADO, P.O. 26 DE ABRIL DE 2017*
 
 El Consejo Estatal tendrá las siguientes atribuciones:
 
@@ -79,9 +79,9 @@ XIV.- Establecer y operar un banco de datos de adopciones realizadas en el Estad
 
 XV.- Las demás que le confiera ésta y otras leyes.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 1997*
-
 ###### Artículo 3o.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 1997*
 
 El Consejo Estatal de Adopciones se integrará por:
 
@@ -153,9 +153,9 @@ A propuesta del Presidente Ejecutivo del Consejo, cuando así se estime convenie
 
 DEROGADO. (P.O. 05 DE JULIO DE 2011)
 
-*REFORMADO P.O. 28 DE ABRIL DE 2004*
-
 ###### Artículo 8o.
+
+*REFORMADO P.O. 28 DE ABRIL DE 2004*
 
 El Consejo determinará en sesión plenaria, cuáles son las instituciones públicas y privadas competentes para realizar las evaluaciones referidas en el Artículo 390 fracción V del Código Civil para el Estado de Nuevo León.
 

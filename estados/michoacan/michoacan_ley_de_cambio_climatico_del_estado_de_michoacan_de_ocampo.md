@@ -256,9 +256,9 @@ XVI. Vigilar, a través de la Procuraduría, en el ámbito de su competencia, el
 
 XVII. Las demás que le señale esta Ley y otras disposiciones jurídicas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2017*
 
 Corresponde a los Gobiernos Municipales, las siguientes atribuciones:
 
@@ -388,9 +388,9 @@ La política estatal de mitigación debe incluir, a través de los instrumentos 
 
 Esta política deberá establecer planes, programas, acciones, instrumentos económicos, de política, regulatorios y de inspección y vigilancia para el logro gradual de metas de reducción de emisiones específicas, por sectores y actividades tomando como referencia los escenarios de línea base y líneas de base por sector que se establezcan en los instrumentos previstos por la presente Ley.
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2017*
 
 Los objetivos de la política estatal para la mitigación del cambio son:
 
@@ -1062,15 +1062,15 @@ Deberán además indicar al infractor las acciones que debe llevar a cabo para s
 
 #### CAPÍTULO DÉCIMO NOVENO · SANCIONES
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 En caso de que las personas físicas o morales responsables de las fuentes emisoras sujetas a reporte no entreguen la información, datos o documentos requeridos por la Procuraduría o los Ayuntamientos en el plazo señalado, se les impondrá una multa de 300 a 2000 veces el valor diario de la Unidad de Medida y Actualización, sin menoscabo del cumplimiento inmediato de dicha obligación.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 En caso que la información proporcionada, sea incompleta, falsa o alterada, la Procuraduría o los Ayuntamientos, podrán aplicar una multa de 500 y hasta 3000 veces el valor diario de la Unidad de Medida y Actualización. La multa será independientemente de cualquier otra responsabilidad de los órdenes civil y penal que pudieran derivarse. La Procuraduría y los Ayuntamientos tendrán la obligación de hacer del conocimiento de las autoridades competentes dichos actos.
 

@@ -117,9 +117,9 @@ VI.- Difusión de los procedimientos, normas, reglas, programas, apoyos e incent
 
 #### CAPÍTULO III · Las Autoridades y Órganos Competentes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
 
 La aplicación de la presente Ley corresponde a la persona Titular del Ejecutivo del Estado por conducto de las siguientes dependencias, en el ámbito de sus respectivas competencias:
 
@@ -141,9 +141,9 @@ IV.- La Secretaría de Desarrollo Social; y
 
 V.- El Instituto de Ciencia y Tecnología.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
 
 Corresponde a la Secretaría de Desarrollo Económico, Ciencia y Tecnología:
 
@@ -179,9 +179,9 @@ XII.- Celebrar convenios de colaboración con empresas, instituciones académica
 
 XIII.- Promover la entrega del Premio Anual al Emprendimiento Sobresaliente, destinado a reconocer a personas físicas o morales constituidas por socios o accionistas jóvenes, cuya iniciativa emprendedora haya generado un impacto económico, social o ambiental relevante en el Estado, mediante un estímulo económico o en especie, el cual deberá destinarse al proyecto de inversión del beneficiario, conforme a las reglas de operación que para tal efecto se emitan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Corresponde al Instituto Aguascalentense de la Juventud:
 
@@ -207,9 +207,9 @@ III.- Impulsar y fomentar la cultura empresarial y la formación emprendedora me
 
 IV.- Fomentar y fortalecer el acercamiento de las instituciones educativas a los diversos organismos que impulsan y desarrollan programas educativos profesionales que orientan al estudiante a entender el sistema de economía de mercado con contenido social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Corresponde a la Secretaría de Desarrollo Social:
 
@@ -225,9 +225,9 @@ III.- Promover programas y cursos de capacitación en coordinación con la Secre
 
 IV.- Promover en su caso, en los distintos medios masivos de comunicación social los diversos apoyos oficiales disponibles para los jóvenes emprendedores.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2023*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2023*
 
 El Instituto de Ciencia y Tecnología del Estado de Aguascalientes impulsará y fomentará en la materia, la investigación y el desarrollo, la innovación y tecnología, así como la cultura y economía del conocimiento.
 
@@ -277,9 +277,9 @@ Para efectos del proceso de análisis, selección y evaluación de los proyectos
 
 #### CAPÍTULO V · Los Incentivos Fiscales
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 La Secretaría de Desarrollo Económico, Ciencia y Tecnología en conjunto con el Instituto Aguascalentense de la Juventud, en el marco de sus respectivas atribuciones y para el cumplimiento de esta Ley, gestionará ante las instancias correspondientes la obtención de incentivos fiscales para jóvenes emprendedores.
 

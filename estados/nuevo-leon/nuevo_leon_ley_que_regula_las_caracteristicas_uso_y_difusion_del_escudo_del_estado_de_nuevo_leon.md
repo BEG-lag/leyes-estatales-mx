@@ -43,23 +43,23 @@ Como timbre, un yelmo de plata bruñida, terciado y con rejillas.
 
 Toda reproducción del Escudo del Estado deberá corresponder fielmente al modelo a que se refiere el artículo anterior, en consecuencia, no podrán suprimirse figuras ni añadirse elementos que rompan la estética y armonía que tradicionalmente ha guardado el emblema oficial.
 
-*REFORMADO, P.O. 04 DE JULIO DE 2007*
-
 ###### ARTICULO 4.
+
+*REFORMADO, P.O. 04 DE JULIO DE 2007*
 
 El escudo del Estado podrá figurar en oficinas, vehículos, medallas, papelería oficial y similares, utilizados o expedidos por cualquiera de los Poderes del Estado, o por los Ayuntamientos integrantes del mismo y los organismos autónomos; pero queda prohibido utilizarlo en documentos particulares.
 
 Podrá figurar también en la indumentaria, pendones o distintivos de organizaciones deportivas, instituciones educativas y culturales del Estado de Nuevo León y podrá ser utilizado por ciudadanos nuevoleoneses que representen a la entidad en justas deportivas, educativas y culturales; quienes tendrán la obligación de portarlo con respeto y honor.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 4 Bis.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
 
 Con el propósito de fomentar el respeto a los símbolos patrios, fortalecer la identidad nacional y promover los valores patrióticos, en términos de esta Ley, se impulsará la instalación de la Bandera Nacional en las instituciones gubernamentales.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 4 Bis 1.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
 
 Al izar la Bandera Nacional para su colocación, deberán cumplirse con lo establecido en el artículo 14 de la Ley Sobre el Escudo, la Bandera y el Himno Nacionales.
 

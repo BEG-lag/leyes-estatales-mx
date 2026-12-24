@@ -147,9 +147,9 @@ El Rector y el Comisario participarán en las sesiones del Consejo con voz pero 
 
 Los asuntos a ser resueltos por el Consejo se votarán por mayoría simple y en caso de empate el Presidente tendrá voto de calidad.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Para llevar a cabo las labores de vigilancia de la operación de la Universidad, habrá un Comisario Propietario y un suplente designados por el Ejecutivo del Estado a propuesta en terna de la Contraloría y Transparencia Gubernamental, en los términos del Artículo 157 de la Ley de Administración Financiera del Estado de Nuevo León y tendrán las funciones y obligaciones que le asignan las disposiciones legales aplicables.
 

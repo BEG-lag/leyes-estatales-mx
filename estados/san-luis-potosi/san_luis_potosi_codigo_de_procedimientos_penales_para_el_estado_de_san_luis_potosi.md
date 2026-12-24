@@ -101,9 +101,9 @@ V. Declarar de oficio el sobreseimiento, o resolver lo procedente si fuere a pet
 
 VI. Las demás que fijen las leyes.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 5º.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 La ejecución de las penas y medidas de seguridad corresponde, en el ámbito jurisdiccional al Poder Judicial, a través del juez de ejecución y, en el aspecto penitenciario, al Poder Ejecutivo por conducto de la Dirección General de Prevención y Reinserción Social, de conformidad con las leyes aplicables.
 
@@ -129,9 +129,9 @@ Todo inculpado se presumirá inocente mientras no se pruebe en el proceso su cul
 
 El estado de duda implica la obligación legal de absolver al acusado cuando no existan elementos racionales respecto a si cometió o no el delito que se le imputa.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 Todo individuo tiene derecho a ser juzgado en los plazos señalados por el artículo 20, fracción VII, apartado B, de la Constitución Política de los Estados Unidos Mexicanos. La prisión preventiva no podrá prolongarse por más tiempo del que fije la ley como máximo para el delito de que se trate, salvo los casos en que el inculpado por sí o a través de su defensor, solicite mayor plazo para su defensa.
 
@@ -167,9 +167,9 @@ También será competente para conocer de un asunto, un juez perteneciente a un 
 
 Cuando el Ministerio Público inicie el ejercicio de la acción penal ante un órgano jurisdiccional incompetente, éste en prevención, deberá dictar auto de radicación y llevar a cabo todos los actos inherentes a la preinstrucción, hasta dictar el auto de procesamiento o de libertad por falta de elementos para procesar, dentro del plazo previsto en la fracción II del artículo 3º de este Código. Una vez pronunciado el auto de formal prisión, ordenará se remita el expediente al Juez que considere competente, poniendo a su disposición al inculpado, para que continúe la substanciación del proceso. En este caso, será válido todo lo actuado por el Juez incompetente.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 La competencia por grado, territorio y cuantía de los órganos jurisdiccionales, se sujetará a las disposiciones de la Ley Orgánica del Poder Judicial del Estado.
 
@@ -209,9 +209,9 @@ Las actuaciones podrán practicarse a toda hora y aún en los días inhábiles, 
 
 Los magistrados, jueces y agentes del Ministerio Público estarán acompañados, en todas las diligencias que practiquen, de sus secretarios si los tuvieren, o de dos testigos de asistencia debidamente identificados, que darán fe de todo lo que en aquellas pase.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2011*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 Una vez que el Ministerio Público del fuero común reciba denuncia o querella, la radicará y ordenará su registro en el sistema electrónico de control y seguimiento de averiguaciones y en el libro de gobierno con el número único progresivo que le corresponda, dando aviso a su superior, e iniciará la averiguación previa; en cuya integración deberá atender lo dispuesto en este Código, la Ley Orgánica de la propia institución y su reglamento.
 
@@ -295,9 +295,9 @@ V. La condena o absolución que proceda, así como los demás puntos resolutivos
 
 #### CAPITULO III · INTERPRETES
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 Cuando el inculpado, el sentenciado, el ofendido o el denunciante, los testigos o los peritos no hablen o no entiendan suficientemente el idioma español, se les nombrará a petición de parte o de oficio, uno o más intérpretes, quienes deberán traducir fielmente las preguntas y contestaciones que hayan de transmitir. Cuando lo solicite cualquiera de las partes, podrá escribirse la declaración en el idioma, lengua o dialecto del declarante, sin que esto obste para que el intérprete haga la traducción.
 
@@ -491,9 +491,9 @@ Se formará un inventario de los objetos que se recojan relacionados con el deli
 
 Si el inculpado estuviere presente, se le mostrarán los objetos recogidos para que los reconozca y se levantará el acta correspondiente en la que pondrá su firma o rúbrica, si puede y sabe hacerlo, y si no supiere firmar o tuviere impedimento físico, sus huellas digitales. En cualquier caso, se unirán a ellos una tira de papel que se sellará en la juntura de los dos extremos y se invitará al inculpado a que firme o ponga sus huellas digitales. En todos los casos se hará constar esta circunstancia así como si no pudiere firmar o poner sus huellas digitales, o se negare a ello.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2012*
-
 ###### ARTICULO 76 BIS.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2012*
 
 En caso de que la pérdida de la vida del donante de órganos, tejidos o componentes esté relacionada con la averiguación del delito o un proceso penal, el Ministerio Público acudirá a la autoridad judicial competente solicitando su intervención a través del funcionario que tenga fe pública para que esté presente durante la extracción de los mismos, en los términos del artículo 328 de la Ley General de Salud. Al término de la extracción levantará acta circunstanciada en presencia del Ministerio Público, de los profesionales de las disciplinas para la salud que intervinieron, y de los donadores secundarios, en su caso.
 
@@ -687,9 +687,9 @@ La probable responsabilidad del inculpado se tendrá por comprobada cuando de lo
 
 Para resolver sobre la probable responsabilidad del inculpado, la autoridad deberá constatar si no existe acreditada en favor de aquél, alguna excluyente de responsabilidad penal u otra causa extintiva de la misma.
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 107 BIS.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
 Cuando se trate del delito de narcomenudeo, el Ministerio Público o el Juez de la causa, solicitarán la elaboración del dictamen pericial correspondiente, sobre los caracteres organolépticos o químicos de la sustancia considerada como narcótico. El dictamen será rendido dentro de las 48 y 72 horas, respectivamente, cuando hubiere detenido.
 
@@ -711,9 +711,9 @@ No se practicará la necropsia cuando el Ministerio Público o el juez, en su ca
 
 En los casos de aborto, el tipo penal se tendrá por comprobado en los mismos términos que el del homicidio; pero además los peritos practicarán el reconocimiento médico a la madre, describirán las lesiones que presenta y dictaminarán si el producto nació viable o no.
 
-*ADICIONADO, P.O. 21 DE ENERO DE 2011*
-
 ###### ARTICULO 111 BIS.
+
+*ADICIONADO, P.O. 21 DE ENERO DE 2011*
 
 En los casos de secuestro y privación ilegal de la libertad, ante la ausencia de otro u otros medios de prueba, el tipo penal y la probable responsabilidad penal se tendrán por comprobados con la denuncia de la víctima u ofendido, y los dictámenes rendidos en la averiguación previa por los peritos en el área de salud física y psicológica en los términos que preceptúa este Código, cuando en la primera se contenga la imputación directa y una narración de los hechos para establecer la responsabilidad del o los responsables del ilícito.
 
@@ -741,17 +741,17 @@ El cuerpo del delito de los delitos de robo, fraude, abuso de confianza, abigeat
 
 Cuando tratándose de delito de ataques a las vías de comunicación, no fuere posible practicar inspección porque para evitar perjuicios al servicio público haya sido necesario repararlas inmediatamente, el cuerpo del delito se podrá comprobar con las demás pruebas practicables.
 
-*REFORMADO, P.O. 04 DE AGOSTO DE 2011*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 04 DE AGOSTO DE 2011*
 
 Para integrar el cuerpo del delito de violencia familiar, deberán acreditarse las calidades especificas y circunstancias de los sujetos señalados en los artículos 177 y 178 del Código Penal del Estado, además de agregarse a la averiguación previa el dictamen médico o psicológico que acrediten el daño a la salud física o mental de la víctima, expedido por perito el correspondiente, de acuerdo a lo que dispone el artículo 247 y demás relativos de este Ordenamiento.
 
 Los profesionales que presten sus servicios en las instituciones legalmente constituidas, especializadas en atención de problemas relacionados con la violencia familiar, deberán rendir los informes por escrito que les sean solicitados por las autoridades. Asimismo, dichos profesionistas podrán colaborar en calidad de peritos, sujetándose a lo dispuesto por este Código.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2012*
-
 ###### ARTICULO 116 BIS.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2012*
 
 Para integrar el cuerpo del delito y la probable responsabilidad de los ilícitos a los que se refiere el Título Vigésimo del Código Penal del Estado, el Ministerio Público podrá realizar consultas o solicitar peritajes, dictámenes u opiniones técnicas a la Secretaría de Ecología y Gestión Ambiental, a instituciones académicas; centros de investigación científica; entidades y dependencias federales, así como especialistas certificados.
 
@@ -797,9 +797,9 @@ Si a pesar de haberse tomado las providencias que señala este artículo no se l
 
 Las prendas de vestir se describirán minuciosamente en el expediente y se conservarán en depósito seguro para que puedan ser presentados a los testigos de identidad.
 
-*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2015*
 
 Los cadáveres, previa inspección y descripción minuciosas realizada por el Agente del Ministerio Público que practique las primeras diligencias, serán entregados a los peritos médicos para que practiquen la necropsia cuando proceda, mismos que deberán ser trasladados preferentemente en vehículos oficiales, con las medidas de seguridad necesarias; y posteriormente se entregarán a sus familiares o a quienes invoquen título o motivo suficiente para reclamarlos.
 
@@ -965,15 +965,15 @@ También están obligados los funcionarios y agentes de la policía ministerial 
 
 Si el que inicia una investigación no tiene a su cargo la función de proseguirla, dará inmediata cuenta al que corresponda legalmente practicarla.
 
-*REFORMADO, P.O. 01 DE JUNIO DE 2002*
-
 ###### ARTICULO 145.
+
+*REFORMADO, P.O. 01 DE JUNIO DE 2002*
 
 Es necesaria la querella del ofendido o la víctima en los casos en que así lo determine el Código Penal o la ley aplicable.
 
-*REFORMADO, P.O. 01 DE JUNIO DE 2002*
-
 ###### ARTICULO 146.
+
+*REFORMADO, P.O. 01 DE JUNIO DE 2002*
 
 En los casos en que el ofendido sea menor de edad o mayor incapacitado, la querella será presentada por conducto de quien ejerza la patria potestad o la tutela o por quien tenga el carácter de víctima del delito. En los casos de menores de edad pero, mayores de dieciséis años, lo podrá hacer por sí mismo.
 
@@ -1009,11 +1009,11 @@ En ambos casos se iniciará la investigación, si el delito denunciado fuere de 
 
 Si el delito es de los que solamente pueden perseguirse por querella de parte, se admitirá la intervención del apoderado jurídico sólo en el caso de que el poder contenga cláusula especial o compruebe que su mandante le dio instrucciones concretas para formular la querella.
 
+###### ARTICULO 153.
+
 *REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 *REFORMADO, P.O. 27 DE AGOSTO DE 2013*
-
-###### ARTICULO 153.
 
 El Ministerio Público podrá disponer la libertad provisional bajo caución del inculpado en los supuestos y cumpliendo con los requisitos aplicables establecidos en el Código Penal del Estado y en el presente Ordenamiento. El Ministerio Público fijará caución suficiente para garantizar que no se sustraiga a la acción de la justicia, ni al pago de los daños y perjuicios que pudieren serle exigidos, conforme a los lineamientos previstos al efecto.
 
@@ -1047,9 +1047,9 @@ En los casos en que el conocimiento de la averiguación sea competencia del Mini
 
 Si hubiese detenidos, la remisión se hará sin demora y se observarán las disposiciones relativas a la retención ministerial por flagrancia.
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 154 BIS.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
 Es responsabilidad directa de los servidores públicos, la preservación de los indicios, huellas, vestigios o evidencias del hecho delictuoso, así como los instrumentos, objetos o productos del delito.
 
@@ -1059,9 +1059,9 @@ Los lineamientos para la preservación de los indicios, huellas, vestigios o evi
 
 La cadena de custodia iniciará donde se descubra, encuentre o levante la evidencia física, y finalizará por orden de autoridad competente.
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 154 TER.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
 Cuando el perito facultado para la preservación del lugar de los hechos o del hallazgo, descubra indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito, en el lugar de los hechos o del hallazgo, deberá;
 
@@ -1073,9 +1073,9 @@ III. Recolectar, levantar, embalar técnicamente y etiquetar los indicios, huell
 
 IV. Entregar al Ministerio Público del fuero común todos los indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito, sus respectivos contenedores y las actas, partes policiales o documentos donde se haya hecho constancia de su estado original, y de lo dispuesto en las fracciones anteriores para efectos de la averiguación y la práctica de las diligencias periciales que éste ordene. En dichos documentos deberá constar la firma autógrafa de los servidores públicos que intervinieron en el procedimiento.
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 154 QUATER.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
 El Ministerio Público del fuero común se cerciorará de que se han seguido los procedimientos para preservar los indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito.
 
@@ -1083,9 +1083,9 @@ Tratándose de los indicios, huellas o vestigios del hecho delictuoso, el Minist
 
 En caso de que la recolección, levantamiento y traslado de los indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito no se haya hecho como lo señala el artículo anterior, el Ministerio Público lo asentará en la averiguación previa y, en su caso, dará vista a la superioridad para efectos de las responsabilidades a las que haya lugar.
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 154 QUINQUE.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
 Los peritos se cerciorarán del correcto manejo de los indicios, huellas o vestigios del hecho delictuoso, así como de los instrumentos, objetos o productos del delito, y realizarán los peritajes que se le instruyan.
 
@@ -1093,11 +1093,11 @@ Los dictámenes respectivos serán enviados al Ministerio Público del fuero com
 
 Los peritos darán cuenta por escrito al Ministerio Público cuando los indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito no hayan sido debidamente resguardados, de conformidad con lo dispuesto en los artículos anteriores y demás aplicables, sin perjuicio de la práctica de los peritajes que se les hubieren instruido.
 
+###### ARTICULO 155.
+
 *REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 *REFORMADO, P.O. 04 DE AGOSTO DE 2011*
-
-###### ARTICULO 155.
 
 Tratándose de delitos que se persigan por querella, excepto el de violencia familiar, el Ministerio Público actuará de acuerdo a lo que establecen los artículos, 24 de este Ordenamiento; y 22, 23 y 24 del Código Penal del Estado; debiendo además desahogar las siguientes diligencias:
 
@@ -1213,9 +1213,9 @@ Si los peritos médicos consideran que la muerte fue natural, así lo harán sab
 
 Si de las diligencias practicadas no resultan elementos suficientes para hacer la consignación al juez y no parece que se puedan aportar otros, pero con posterioridad pudieran allegarse datos para proseguir la averiguación; se reservara el expediente hasta que aparezcan esos datos y entre tanto se ordenará a la Policía que haga investigaciones tendientes a lograr el esclarecimiento de los hechos.
 
-*ADICIONADO, P.O. 21 DE ENERO DE 2011*
-
 ###### ARTICULO 166 BIS.
+
+*ADICIONADO, P.O. 21 DE ENERO DE 2011*
 
 En los casos de delitos de querella necesaria y aquéllos en los cuales no estén en riesgo la vida y la libertad humanas, tendrá lugar la caducidad cuando la víctima o parte ofendida no proporcionen datos suficientes, o no cumplan con las cargas procesales que les impone este Código, en un período de seis meses.
 
@@ -1223,11 +1223,11 @@ Dicho plazo correrá a partir de que el Ministerio Público notifique el requeri
 
 Lo anterior sin perjuicio de que la parte interesada decida replantear nuevamente su denuncia o querella y le dé seguimiento, en tanto la acción penal no prescriba.
 
+###### ARTICULO 167.
+
 *REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 *REFORMADO, P.O. 07 DE FEBRERO DE 2017*
-
-###### ARTICULO 167.
 
 Cuando en vista de la averiguación previa, el Ministerio Público determine que no es de ejercitarse la acción penal por los hechos que se hayan denunciado como delictuosos o por los que se hubiera presentado querella, enviará las diligencias a la Fiscalía General dentro del término de quince días para que, el titular o funcionario autorizado mediante acuerdo general, oyendo el parecer de sus agentes auxiliares, decida en definitiva si confirma o revoca tal determinación.
 
@@ -1343,9 +1343,9 @@ El tribunal que reciba la consignación del inculpado que haya sido detenido en 
 
 En el caso de que se aboque al conocimiento, le hará saber al detenido que se encuentra a su disposición, que en audiencia pública y dentro del término de cuarenta y ocho horas en presencia de su defensor, se le tomará su declaración preparatoria; para ello fijará día y hora.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2011*
-
 ###### ARTICULO 181.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 Tratándose de consignaciones sin detenido, el tribunal ante el cual se ejercite la acción penal, radicará el asunto dentro del término de dos días siguientes a la misma, salvo lo previsto en el párrafo segundo de este artículo y abrirá el expediente, en el que resolverá conforme a derecho y practicará sin demora alguna todas las diligencias que promuevan las partes.
 
@@ -1667,9 +1667,9 @@ Cuando se haya dictado auto de formal prisión o de sujeción a proceso, en su c
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 228.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Se admitirá como prueba en los términos del artículo 20 de la Constitución Política de los Estados Unidos Mexicanos, todo aquello que se ofrezca como tal, siempre que pueda ser pertinente, y no vaya contra el derecho, a juicio del juez o tribunal. Cuando la autoridad judicial lo estime necesario, podrá por algún otro medio de prueba, establecer su autenticidad.
 
@@ -1783,9 +1783,9 @@ Cuando hubiere versiones distintas acerca de la forma en que ocurrieron los hech
 
 #### CAPITULO IV · PERICIAL
 
-*REFORMADO, P.O. 30 DE JULIO DE 2011*
-
 ###### ARTICULO 247.
+
+*REFORMADO, P.O. 30 DE JULIO DE 2011*
 
 Siempre que para el examen de personas, hechos u objetos se requieran conocimientos especiales de determinadas ciencias, técnicas o artes, se procederá con la intervención de peritos, quienes deberán contar con título oficial en la ciencia, técnica o arte relativos al punto sobre el cual dictaminarán, si el ejercicio de su profesión está reglamentado; de lo contrario, deberán nombrarse peritos prácticos en la materia.
 
@@ -1973,9 +1973,9 @@ Concluida la diligencia se leerá al testigo su declaración o la leerá él mis
 
 Si de lo actuado apareciera que algún testigo se ha conducido con falsedad, se mandarán compulsar las constancias conducentes para la investigación de ese delito y se dará vista al Ministerio Público para los efectos a que haya lugar; si en el momento de rendir su declaración el testigo, apareciere que es manifiesta la comisión del delito de falsedad, aquél será detenido desde luego y puesto sin demora a disposición del Ministerio Público.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2013*
-
 ###### ARTICULO 283.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2013*
 
 Cuando una persona que tenga que declarar como testigo tuviere que ausentarse del lugar en que se practiquen las diligencias, el juzgador, a solicitud de cualquiera de las partes, procederá a examinarlo desde luego, si fuere posible.
 
@@ -2213,9 +2213,9 @@ En el primer caso de la parte final del artículo anterior, deberá fijar en pro
 
 Si las conclusiones fueren de no acusación, si en las formuladas no se comprendiere algún delito que resulte probado de la instrucción o se omitiere petición por cuanto a la reparación del daño; si fueren contrarias a las constancias procesales o si en ellas no se cumpliere con lo dispuesto en el artículo anterior, el tribunal las enviará con el proceso, al Procurador General de Justicia, señalando cuál es la omisión o contradicción que se observa en su contenido.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2011*
-
 ###### ARTICULO 325.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 El Procurador General de Justicia o subprocurador autorizado, oyendo el parecer de sus auxiliares y dentro de los quince días siguientes al de la fecha en que se haya recibido el proceso, resolverá si son de confirmarse, revocarse o modificarse las conclusiones. Si transcurrido este plazo no se recibe respuesta del funcionario primeramente enunciado, se entenderá que han sido confirmadas.
 
@@ -2713,6 +2713,8 @@ Si se declara fundada la solicitud de reconocimiento de la inocencia del sentenc
 
 #### CAPITULO I · LIBERTAD PROVISIONAL BAJO CAUCION
 
+###### ARTICULO 407.
+
 *REFORMADO PRIMER PARRAFO, P.O. 15 DE OCTUBRE DE 2002*
 
 *REFORMADO, P.O. 05 DE JULIO DE 2007*
@@ -2730,8 +2732,6 @@ Si se declara fundada la solicitud de reconocimiento de la inocencia del sentenc
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2011*
-
-###### ARTICULO 407.
 
 Todo inculpado tendrá derecho a ser puesto en libertad bajo caución, siempre que no se trate de los siguientes delitos considerados como graves en el Código Penal:
 
@@ -2831,9 +2831,9 @@ Tampoco se otorgará libertad caucional al inculpado cuando éste se encuentre s
 
 Cuando el delito merezca pena alternativa o no privativa de la libertad, se dispondrá la libertad sin necesidad de caución.
 
-*ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 407 BIS.
+
+*ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2011*
 
 Se concederá al inculpado la libertad sin caución alguna, por el Ministerio Público o por el juez, cuando el término medio aritmético de la pena de prisión no exceda de tres años, siempre que:
 
@@ -2847,9 +2847,9 @@ IV. Tenga un trabajo lícito, y
 
 V. No haya sido condenado por delito intencional.
 
-*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 408.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2011*
 
 Cuando en los términos de este Código sea procedente, inmediatamente que se solicite la libertad provisional, ésta se decretará en la misma pieza de autos.
 
@@ -2859,9 +2859,9 @@ La libertad caucional procesal señalada en el artículo 407, se substanciará d
 
 Si se negare la libertad caucional, podrá solicitarse de nuevo y concederse por causas supervenientes.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2011*
-
 ###### ARTICULO 410.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2011*
 
 El monto de la caución se fijará tomando en consideración los siguientes requisitos y elementos:
 
@@ -2883,15 +2883,15 @@ VII. Las condiciones económicas del inculpado, y
 
 VIII. La naturaleza de la garantía que se ofrezca.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 411.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 La naturaleza de la caución quedará a elección del inculpado, quien al solicitar la libertad manifestará la forma que elige, para los efectos de la fracción V del artículo anterior. En caso de que el inculpado, su representante o su defensor no hagan la manifestación mencionada, el Ministerio Público o la autoridad judicial, de acuerdo con el artículo que antecede, fijarán las cantidades que correspondan a cada una de las formas de la caución.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 412.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 La caución consistente en depósito en efectivo se hará por el inculpado o por terceras personas ante el Ministerio Público o la autoridad judicial, en cuyo caso, el primero remitirá el certificado o comprobante que en estos casos se expide, a la Dirección de Administración de la Procuraduría General de Justicia del Estado, para su depósito en el Fondo de Apoyo para la Procuración de Justicia, y la segunda los remitirá a la Secretaría de Administración del Poder Judicial del Estado para su depósito en el Fondo de Apoyo para la Administración de la Justicia, en ambos casos, asentando razón de ello en autos de la averiguación previa o proceso, según se trate.
 
@@ -2919,27 +2919,27 @@ VI. Es admisible también fianza personal bastante que podrá constituirse en el
 
 VII. Póliza de compañía afianzadora legalmente constituida y autorizada con domicilio legal en el Estado.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 413.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 La fianza personal solamente podrá admitirse cuando el monto de la caución no exceda de cien veces el salario mínimo vigente en la zona económica correspondiente, el fiador tenga su residencia en el Estado y acredite su solvencia e idoneidad.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 414.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 Cuando la fianza sea por cantidad mayor a la señalada en el anterior artículo, se regirá por lo dispuesto en el capítulo relativo a la fianza del Código Civil del Estado, con la salvedad de que, tratándose de empresas afianzadoras legalmente constituidas y autorizadas, deberán contar con domicilio en el Estado, sin que sea necesario que éstas tengan bienes raíces inscritos en el Registro Público de la Propiedad.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 415.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 El fiador propuesto, excepto cuando se trate de las empresas mencionadas en la fracción VII del artículo 412 de este Código, declarará ante el Ministerio Público o la autoridad judicial, bajo protesta de decir verdad, si ha otorgado con anterioridad alguna otra fianza y, en su caso, la cuantía y circunstancias de la misma, para que esa declaración se tome en cuenta al calificar su solvencia.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 416.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 Al ordenarse la libertad caucional se le hará saber al inculpado que contrae las siguientes obligaciones: presentarse ante el Ministerio Público o la autoridad judicial, cuantas veces sea citado o requerido para ello; comunicarles los cambios de domicilio que tuviere; presentarse ante el Ministerio Público o la autoridad judicial que conozca de su causa, el día que se le señale y no ausentarse del lugar de residencia sin permiso de aquellos, el cual no se podrá conceder por tiempo mayor de un mes. También se le hará saber las causas de revocación de su libertad caucional. En la notificación se hará constar que se hicieron saber al inculpado las anteriores obligaciones.
 
@@ -2975,9 +2975,9 @@ II. Cuando aquél pida que se le releve de la obligación y presente al inculpad
 
 III. Cuando con posterioridad se demuestre la insolvencia del fiador.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 419.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 En Averiguación Previa, en los casos de las fracciones, I, III, y VII del artículo 417 de este Código, el Ministerio Público hará efectiva la caución, y ordenará a la Dirección de Administración de la Procuraduría General de Justicia del Estado, para su depósito en el Fondo de Apoyo para la Procuración de Justicia y, en su caso, remitirá el testimonio de la hipoteca, para que se ejerciten las acciones procedentes a fin de hacer efectivo tal crédito hipotecario.
 
@@ -2989,9 +2989,9 @@ En los casos de las fracciones, IV del 417 y ll del 418, se remitirá el acuerdo
 
 En los casos de las fracciones V y VI del artículo 417 y III del 418 de este Código, se ordenará la reaprehensión del inculpado. En los casos de las fracciones IV del artículo 417 y II del 418 se remitirá al acusado al establecimiento que corresponda.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 421.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 La autoridad judicial ordenará la devolución del depósito o mandará cancelar la garantía.
 
@@ -3011,15 +3011,15 @@ Cuando por cualquier causa no se ejercite acción penal, el Ministerio Público 
 
 El Ministerio Público o la autoridad judicial deberán notificar a los interesados, que cuentan con el plazo de noventa días para su reclamación. Una vez concluido y, en caso de no hacerlo, prescribirá a favor del patrimonio del fondo de que se trate.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 422.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 Cuando un tercero haya constituido depósito, fianza o hipoteca para garantizar la libertad de un inculpado, las órdenes para que comparezca éste se entenderán con aquél. Si no pudiera desde luego presentar al inculpado, el Ministerio Público o la autoridad judicial, le otorgarán un plazo hasta de quince días para que lo haga presente. Si concluido el plazo concedido al fiador no se obtiene la comparecencia del acusado, se hará efectiva la garantía en los términos del artículo 419 de este Código, y la autoridad judicial ordenará la reaprehensión del inculpado.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2012*
-
 ###### ARTICULO 423.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2012*
 
 Para revocar la libertad caucional siempre se deberá oír al Ministerio Público, cuando tal decisión corresponda a la autoridad judicial. También se oirá, en su caso, al procesado o a su defensor o al fiador, en las hipótesis previstas en las fracciones, I y III del artículo 417; y III del 418, de este Código.
 
@@ -3307,25 +3307,25 @@ El incidente sobre separación de autos se substanciará por separado, en la mis
 
 Cuando varios jueces conocieren de procesos cuya separación no hubiere decretado, el que primero pronuncie sentencia ejecutoria procederá en los términos del artículo 459 de este Código.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE JUNIO DE 2002*
-
 #### CAPITULO V · REPARACION DE DAÑO
 
-*REFORMADO, P.O. 01 DE JUNIO DE 2002*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE JUNIO DE 2002*
 
 ###### ARTICULO 471.
 
-El Juez, de oficio debe ordenar la substanciación del incidente de reparación de daño exigible al inculpado, exhortando al ofendido o a la víctima para que comparezcan al mismo, a hacer valer sus derechos y a aportar los elementos de prueba tendientes a comprobar la procedencia de la reparación del daño; pero además de tomarse en cuenta las pruebas que se aporten, la autoridad judicial debera recabar de oficio todas aquellas que puedan beneficiar a la víctima o al ofendido; y acordar las diligencias que estime necesarias para precisar sus derechos.
+*REFORMADO, P.O. 01 DE JUNIO DE 2002*
 
-*ADICIONADO, P.O. 01 DE JUNIO DE 2002*
+El Juez, de oficio debe ordenar la substanciación del incidente de reparación de daño exigible al inculpado, exhortando al ofendido o a la víctima para que comparezcan al mismo, a hacer valer sus derechos y a aportar los elementos de prueba tendientes a comprobar la procedencia de la reparación del daño; pero además de tomarse en cuenta las pruebas que se aporten, la autoridad judicial debera recabar de oficio todas aquellas que puedan beneficiar a la víctima o al ofendido; y acordar las diligencias que estime necesarias para precisar sus derechos.
 
 ###### ARTICULO 471 BIS.
 
+*ADICIONADO, P.O. 01 DE JUNIO DE 2002*
+
 La acción para exigir la reparación del daño a personas distintas del inculpado, debe ejercitarse por quien tenga derecho a ello ante el juez que conozca del procedimiento penal; pero deberá intentarse y seguirse ante los tribunales civiles cuando haya recaído sentencia irrevocable en la causa penal, sin haberse intentado dicha acción. Esto último se observará también cuando concluida la instrucción, no hubiere lugar al juicio en materia penal por falta de acusación del Ministerio Público y se promueva posteriormente la acción civil.
 
-*REFORMADO, P.O. 01 DE JUNIO DE 2002*
-
 ###### ARTICULO 472.
+
+*REFORMADO, P.O. 01 DE JUNIO DE 2002*
 
 Todos los incidentes sobre reparación de daño exigible al inculpado o a terceras personas que se sigan ante los tribunales, se tramitarán y se decidirán conforme a lo que disponga el Código de Procedimientos Civiles.
 
@@ -3369,15 +3369,15 @@ La resolución que se dicte será apelable en efecto devolutivo.
 
 Cuando en el curso del proceso, el inculpado manifieste, conforme a dictámenes periciales, demencia o cualquier otro trastorno mental que requiera tratamiento, se suspenderá el procedimiento en los términos del artículo 450 fracción III, de este Código remitiéndose al procesado a un establecimiento adecuado para su tratamiento.
 
-*REFORMADA SU DENOMINACION, P.O. 18 DE JUNIO DE 2011*
-
 ### TITULO OCTAVO · EJECUCION DE PENAS Y MEDIDAS DE SEGURIDAD
+
+*REFORMADA SU DENOMINACION, P.O. 18 DE JUNIO DE 2011*
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 481.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 La ejecución de las penas y medidas de seguridad se realizará una vez que la sentencia haya causado ejecutoria, debiéndose ajustar a los siguientes lineamientos:
 
@@ -3391,9 +3391,9 @@ IV. Las decisiones inherentes a la ejecución de las sanciones penales, tendrán
 
 V. El expediente personal de los sentenciados tendrá tratamiento confidencial y sólo podrán imponerse de su contenido las autoridades competentes, el interno y su defensor, o las personas directamente interesadas en la tramitación del caso.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 482.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 Toda resolución condenatoria que cause ejecutoria, se comunicará de manera inmediata al juez de ejecución, enviando copia de la sentencia, del auto que la declaró ejecutoriada, de los datos de identificación del sentenciado, y demás documentos que sean necesarios dejando a su disposición al sentenciado, comunicando lo anterior al responsable del Centro de Reinserción.
 
@@ -3401,55 +3401,55 @@ Recibidas las constancias anteriores, el Juez de Ejecución dictará las disposi
 
 El juez de ejecución llevará un registro y formará un expediente particular a cada sentenciado, a fin de darle seguimiento hasta que esté en aptitud de obtener los beneficios o tratamientos que la ley le concede, o hasta la extinción de la pena, y decretará de oficio todas las diligencias y comunicaciones que se requieran para dar total cumplimiento al fallo.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 483.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 La autoridad judicial, en la ejecución de las penas y medidas de seguridad, tendrá las atribuciones que señala la Ley Orgánica del Poder Judicial del Estado.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 484.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 Es obligación del Ministerio Público vigilar que las sentencias sean estrictamente cumplidas y, para tal efecto, gestionará ante el juez de ejecución lo que proceda.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 485.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El defensor conservará tal carácter y sus facultades durante el proceso de ejecución de la sanción penal, sin perjuicio del derecho del sentenciado a nombrar nuevo defensor o, en su defecto, se le nombrará un defensor público.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 486.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 La práctica de las diligencias que deriven de la función del juzgado de ejecución, deberá realizarse por conducto de sus propios órganos o, en su caso, del juzgado que actúe en auxilio de aquél.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 487.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución podrá proponer a las partes la mediación y la conciliación, como medio para restaurar las relaciones humanas y sociales afectadas por el delito.
 
-*REFORMADA SU DENOMINACION, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO II · SUSPENSION CONDICIONAL Y SUSTITUCION DE PENAS
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
+*REFORMADA SU DENOMINACION, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 488.
 
-El sentenciado que considere que al dictarse el fallo reúne las condiciones fijadas para obtener los beneficios de la suspensión condicional, o la sustitución de la pena, o esté en aptitud de cumplir los requisitos que para tal efecto establece el Código Penal, si por inadvertencia de su parte o de los tribunales no obtuvo en la sentencia el otorgamiento de estos beneficios, podrá solicitarlos ante el juez de ejecución.
-
 *REFORMADO, P.O. 18 DE JUNIO DE 2011*
+
+El sentenciado que considere que al dictarse el fallo reúne las condiciones fijadas para obtener los beneficios de la suspensión condicional, o la sustitución de la pena, o esté en aptitud de cumplir los requisitos que para tal efecto establece el Código Penal, si por inadvertencia de su parte o de los tribunales no obtuvo en la sentencia el otorgamiento de estos beneficios, podrá solicitarlos ante el juez de ejecución.
 
 ###### ARTICULO 489.
 
-Cuando después de concedidos los beneficios a que se refiere el artículo anterior, el sentenciado infrinja alguno de los requisitos establecidos para su otorgamiento, el juez de ejecución procederá a celebrar una audiencia en la cual, oyendo al Ministerio Público, al sentenciado y su defensor, resolverá si se comprobó la existencia de dicha causa y, en su caso, revocará el beneficio concedido, ordenando la ejecución de la sanción impuesta.
-
 *REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
+Cuando después de concedidos los beneficios a que se refiere el artículo anterior, el sentenciado infrinja alguno de los requisitos establecidos para su otorgamiento, el juez de ejecución procederá a celebrar una audiencia en la cual, oyendo al Ministerio Público, al sentenciado y su defensor, resolverá si se comprobó la existencia de dicha causa y, en su caso, revocará el beneficio concedido, ordenando la ejecución de la sanción impuesta.
+
 ###### ARTICULO 490.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 Cuando al sentenciado que goza de libertad se le haya concedido un sustitutivo penal, se le hará saber por el juez de la causa que cuenta con un plazo de treinta días naturales para adherirse al mismo, los que correrán a partir del día siguiente al que se le notifique que ha causado ejecutoria la sentencia, salvo que se encuentre privado de la libertad, en cuyo caso podrá hacerlo hasta antes de compurgar la pena de prisión impuesta.
 
@@ -3457,115 +3457,115 @@ El Órgano Jurisdiccional, discrecionalmente, a petición del sentenciado que se
 
 Si el sentenciado no se adhirió al sustitutivo dentro del plazo concedido, se ordenará su reaprehensión por el juez de ejecución, para que sea puesto a su disposición en el centro de reinserción social correspondiente.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 491.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución determinará las condiciones para el cumplimiento de los sustitutivos de la pena concedidos al sentenciado, a que se refiere el Código Penal del Estado.
 
 #### CAPITULO III · REHABILITACION DE DERECHOS
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 492.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El sentenciado que haya sido inhabilitado en el goce y ejercicio de los derechos previstos específicamente por la ley y la sentencia, podrá solicitar su rehabilitación.
 
 La rehabilitación de los derechos políticos se otorgará en la forma y términos que prevé el artículo 38 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 493.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 La rehabilitación de los derechos civiles o políticos no procederá mientras el sentenciado esté extinguiendo la sanción privativa de libertad.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 494.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El sentenciado que hubiere extinguido la sanción privativa de libertad o al que se le hubiera dictado sentencia absolutoria firme, podrá solicitar al juez de ejecución la rehabilitación de sus derechos políticos o civiles, acompañando los documentos justificativos.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 495.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución, con audiencia de las partes, emitirá la declaración respectiva y la comunicará a las autoridades correspondientes.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO IV
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 *ADICIONADA SU DENOMINACION, P.O. 18 DE JUNIO DE 2011*
 
 EJECUCION DE LAS PENAS
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 496.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de la causa o Tribunal, al dictar la sentencia respectiva, deberá hacer el cómputo de la pena y abonará el tiempo de la prisión cumplidos por el sentenciado, para determinar con precisión la fecha en la que finalizará la condena.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 497.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2011*
 
 El cómputo será siempre modificable, aún de oficio por el juez de ejecución, bajo su más estricta responsabilidad, si se comprueba un error o cuando nuevas circunstancias lo tornen necesario.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 498.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Tratándose de pena privativa de libertad, el juez de ejecución ordenará las providencias necesarias para que se cumpla la sentencia.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 499.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Si el sentenciado se encuentra en libertad y no se le concedió ningún beneficio, el juez de ejecución dispondrá lo necesario para que sea puesto a su disposición.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 500.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 La pena de prisión se compurgará en el centro de reinserción que designe el Ejecutivo del Estado.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 501.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Cuando en la sentencia penal se condene al pago de la reparación del daño y al de la sanción pecuniaria, el juez de ejecución requerirá al sentenciado para que realice el pago correspondiente, en los términos dispuestos por el juez de la causa o el Tribunal.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 502.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Si el sentenciado no cumple con reparar el daño y pagar la sanción pecuniaria, se estará a lo dispuesto por las disposiciones aplicables del Código Penal.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 503.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución cuidará el debido cumplimiento de las penas de: suspensión, privación e inhabilitación de derechos; así como de funciones, empleos, profesiones u oficios, de la conducción de vehículos y de personas morales.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 504.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Cuando en la sentencia se decrete el decomiso de los instrumentos, objetos, dinero y valores relacionados con la comisión del delito, el juez de ejecución cuidará que sean destinados para los fines que se señala en el Código Penal del Estado.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO V · EJECUCION DE LAS MEDIDAS DE SEGURIDAD
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 505.
 
-El juez de ejecución cuidará la aplicación de las medidas de seguridad previstas en el Código Penal del Estado.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
+El juez de ejecución cuidará la aplicación de las medidas de seguridad previstas en el Código Penal del Estado.
+
 ###### ARTICULO 506.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución examinará periódicamente la situación del sentenciado que cumple una medida de seguridad. Fijará un plazo no mayor de tres meses entre cada examen, previo informe del Director del Centro de Reinserción Social y de los peritos. La decisión versará sobre la cesación o continuación de la medida y, en este último caso, podrá ordenar la modificación del tratamiento.
 
@@ -3573,25 +3573,25 @@ Cuando el juez tenga conocimiento, por informe fundado, de que desaparecieron la
 
 Las reglas establecidas en este artículo regirán para las medidas de seguridad en lo que sean aplicables.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 507.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución amonestará al sentenciado en los términos previstos en el Código Penal del Estado.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 508.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución establecerá las modalidades para la ejecución del tratamiento en libertad, trabajo a favor de la comunidad, y vigilancia de la autoridad, en concordancia con las disposiciones del Código Penal del Estado.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO VI · DEL TRATAMIENTO PRELIBERACIONAL
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 509.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El tratamiento preliberacional es un beneficio que permite la libertad anticipada y condicionada del interno, cuyo otorgamiento corresponde al juez de ejecución.
 
@@ -3609,9 +3609,9 @@ V. Que, en su caso, haya hecho el pago de la reparación del daño a las víctim
 
 VI. Que una persona solvente y honesta, con arraigo en el lugar donde habrá de radicar, se obligue a presentarlo siempre que sea requerido, y a pagar la cantidad que se fije de garantía, la que no será menor al equivalente a quince días de salario mínimo.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 510.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Cumplidos los anteriores requisitos, el juez de ejecución podrá aprobar la solicitud de libertad preparatoria, con sujeción a las siguientes condiciones:
 
@@ -3621,15 +3621,15 @@ II. Que el liberado se abstenga del uso de bebidas embriagantes y drogas, a exce
 
 III. Que se sujete el liberado al tratamiento y a las medidas de orientación y supervisión que le sean dictadas.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 511.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Cuando el resultado del estudio integral de personalidad, emitido por el Consejo Técnico correspondiente, no revele la efectiva readaptación del interno, éste permanecerá bajo tratamiento en clasificación de conformidad al modelo de reinserción social.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 512.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Conforme al avance del interno dentro de las actividades del modelo de reinserción social, el tratamiento preliberacional podrá tener las siguientes modalidades:
 
@@ -3637,21 +3637,21 @@ I. Permiso de salida el fin de semana o diaria con reclusión nocturna, o bien, 
 
 II. Trabajar en el exterior y reportarse e informar de sí mismo, en los momentos en que la autoridad así lo determine.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 513.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El tratamiento preliberacional se funda en la confianza del sentenciado, por lo que el juez de ejecución atendiendo a las características personales del sujeto y al estudio de personalidad, fijará la modalidad y condiciones en que habrá de cumplirse y que faciliten la reinserción social del liberado.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 514.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez de ejecución podrá otorgar la ampliación del tratamiento preliberacional o modificar las condiciones de su cumplimiento, si así lo considera prudente, previa solicitud de parte interesada y mediante la plena justificación de la medida.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 515.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El tratamiento preliberacional será suspendido por el juez de ejecución, previa audiencia, escuchando la opinión del sentenciado y del agente del Ministerio Público, en los siguientes casos:
 
@@ -3663,19 +3663,19 @@ III. Cuando esté demostrado que el liberado realiza conductas no acordes al tra
 
 IV. Cuando el liberado viole las condiciones establecidas en este Ordenamiento, salvo que la autoridad judicial determine dar una nueva oportunidad, apercibiendo al sentenciado de que en caso de un nuevo incumplimiento se hará efectiva en su totalidad la pena por compurgar.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 516.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El liberado a quien se haya suspendido el tratamiento preliberacional, reingresará al centro de reinserción y deberá cumplir la totalidad de su sentencia.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO VII · DE LA LIBERTAD PREPARATORIA
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 517.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Se concederá libertad preparatoria al sentenciado que haya cumplido la mitad de la pena si se trata de delitos culposos y, en caso de delitos dolosos, cuando haya cumplido las dos terceras partes de la misma, y acredite los siguientes requisitos y condiciones:
 
@@ -3697,15 +3697,15 @@ b) Que el liberado se abstenga del consumo de bebidas embriagantes y drogas, a e
 
 c) Que se sujete el liberado al tratamiento y a las medidas de orientación y supervisión que le sean dictadas.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 518.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Concedida la libertad preparatoria, deberá enviarse copia de la resolución a la Dirección General, para que disponga la vigilancia de la conducta del sentenciado en forma discreta, y pueda informar así al juez de ejecución de su resultado.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 519.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 La libertad preparatoria será revocada por el juez de ejecución en los siguientes casos:
 
@@ -3717,13 +3717,13 @@ III. Cuando esté demostrado que el liberado realiza conductas no acordes al tra
 
 IV. Cuando el liberado viole las condiciones establecidas en este Ordenamiento, salvo que la autoridad judicial determine dar una nueva oportunidad, apercibiendo al sentenciado de que en caso de un nuevo incumplimiento se hará efectiva en su totalidad la pena por compurgar.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO VIII · DEL MONITOREO ELECTRONICO A DISTANCIA
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 520.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El beneficio de tratamiento preliberacional mediante el programa de monitoreo electrónico a distancia, es un medio para extinguir la sanción penal hasta en tanto se alcance la libertad definitiva y, se sujetará a los requisitos y condiciones establecidos en este Código para obtener la libertad preparatoria, además de los siguientes:
 
@@ -3737,31 +3737,31 @@ IV. Si el preliberado deteriora el dispositivo de vigilancia responderá penalme
 
 V. El preliberado deberá informar acerca de la inoperancia o cualquier desperfecto involuntario que llegara a presentar el dispositivo, de lo contrario se podrá dejar sin efecto el beneficio.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO IX · DE LA REMISION PARCIAL DE LA PENA
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 521.
 
-Por cada dos días de trabajo, se hará la remisión de un día de prisión, siempre y cuando el interno demuestre buena conducta y haya cumplido con la sanción pecuniaria.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+Por cada dos días de trabajo, se hará la remisión de un día de prisión, siempre y cuando el interno demuestre buena conducta y haya cumplido con la sanción pecuniaria.
 
 ###### ARTICULO 522.
 
-Para los efectos de la remisión parcial de la pena, se considerará también como trabajo, el desarrollo de actividades artísticas, culturales, deportivas, profesionales, intelectuales y productivas, aprobadas por el Consejo Técnico Interdisciplinario.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+Para los efectos de la remisión parcial de la pena, se considerará también como trabajo, el desarrollo de actividades artísticas, culturales, deportivas, profesionales, intelectuales y productivas, aprobadas por el Consejo Técnico Interdisciplinario.
 
 ###### ARTICULO 523.
 
-El liberado mediante remisión parcial de la pena, quedará bajo la vigilancia y control del juez de ejecución durante el tiempo que le falte para cumplir su pena, para lo cual se apoyará de la Dirección General de Prevención y Reinserción Social.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
+El liberado mediante remisión parcial de la pena, quedará bajo la vigilancia y control del juez de ejecución durante el tiempo que le falte para cumplir su pena, para lo cual se apoyará de la Dirección General de Prevención y Reinserción Social.
+
 ###### ARTICULO 524.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 La remisión parcial de la pena será revocada por el juez de ejecución en los siguientes casos:
 
@@ -3773,81 +3773,81 @@ III. Cuando esté demostrado que el liberado realiza conductas no acordes al tra
 
 IV. Cuando el liberado viole las condiciones establecidas en este Ordenamiento, salvo que la autoridad judicial determine dar una nueva oportunidad, apercibiendo al sentenciado de que en caso de un nuevo incumplimiento se hará efectiva en su totalidad la pena por compurgar.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO X · REGLAS COMUNES DE LOS BENEFICIOS
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 525.
 
-No tendrán derecho a los beneficios señalados en los capítulos anteriores, los sentenciados por los delitos de: homicidio simple intencional; homicidio calificado; parricidio; privación ilegal de la libertad; secuestro; secuestro express; robo de infante; tráfico de menores; asalto; violación; violación equiparada; abuso sexual calificado; corrupción de personas menores de dieciocho años, o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; pornografía de personas menores de dieciocho años, o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; turismo sexual de personas menores de dieciocho años, o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; lenocinio de personas menores de dieciocho años o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; trata de personas de menores de dieciocho años o personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo; trata de personas a que se refieren los artículos, 188 Bis, 188 Ter, y 188 Quáter, del Código Penal; robo calificado a que se refieren las fracciones I, VI, VIII, XI, XIII, XIV, XV, XVI y XVII. Tratándose de la fracción III cuando el valor de lo robado exceda de 1500 veces el salario mínimo; robo equiparado que señala el artículo 195 Bis del Código Penal del Estado; extorsión previsto en los artículos 212 y 212 bis de la ley sustantiva penal; rebelión; motín; terrorismo; asociación delictuosa; evasión; tortura.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+No tendrán derecho a los beneficios señalados en los capítulos anteriores, los sentenciados por los delitos de: homicidio simple intencional; homicidio calificado; parricidio; privación ilegal de la libertad; secuestro; secuestro express; robo de infante; tráfico de menores; asalto; violación; violación equiparada; abuso sexual calificado; corrupción de personas menores de dieciocho años, o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; pornografía de personas menores de dieciocho años, o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; turismo sexual de personas menores de dieciocho años, o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; lenocinio de personas menores de dieciocho años o personas que no tienen capacidad para comprender el significado del hecho, o de personas que no tienen capacidad para resistirlo; trata de personas de menores de dieciocho años o personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo; trata de personas a que se refieren los artículos, 188 Bis, 188 Ter, y 188 Quáter, del Código Penal; robo calificado a que se refieren las fracciones I, VI, VIII, XI, XIII, XIV, XV, XVI y XVII. Tratándose de la fracción III cuando el valor de lo robado exceda de 1500 veces el salario mínimo; robo equiparado que señala el artículo 195 Bis del Código Penal del Estado; extorsión previsto en los artículos 212 y 212 bis de la ley sustantiva penal; rebelión; motín; terrorismo; asociación delictuosa; evasión; tortura.
 
 ###### ARTICULO 526.
 
-En caso de revocación de alguno de los beneficios contemplados en el presente Título, el juez de ejecución librará la orden de reaprehensión y una vez que el sentenciado sea puesto a su disposición, continuará compurgando la pena impuesta.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+En caso de revocación de alguno de los beneficios contemplados en el presente Título, el juez de ejecución librará la orden de reaprehensión y una vez que el sentenciado sea puesto a su disposición, continuará compurgando la pena impuesta.
 
 ###### ARTICULO 527.
 
-La autoridad que resuelva la amnistía, el indulto, o el reconocimiento de la inocencia del sentenciado, comunicará su resolución al juez de ejecución, quien realizará las actuaciones necesarias para su cumplimiento y otorgando, en su caso, la libertad al sentenciado.
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
+La autoridad que resuelva la amnistía, el indulto, o el reconocimiento de la inocencia del sentenciado, comunicará su resolución al juez de ejecución, quien realizará las actuaciones necesarias para su cumplimiento y otorgando, en su caso, la libertad al sentenciado.
 
 #### CAPITULO XI · DEL PROCEDIMIENTO
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 528.
 
-Los internos que consideren tener derecho a cualquiera de los beneficios establecidos en los artículos anteriores, presentarán su solicitud ante el juez de ejecución, éste deberá tramitar lo conducente conforme a los requisitos señalados para cada uno de ellos.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+Los internos que consideren tener derecho a cualquiera de los beneficios establecidos en los artículos anteriores, presentarán su solicitud ante el juez de ejecución, éste deberá tramitar lo conducente conforme a los requisitos señalados para cada uno de ellos.
 
 ###### ARTICULO 529.
 
-Acordado el inicio del procedimiento por parte del juez de ejecución, recabará los informes de la autoridad del centro de reinserción respectivo, conjuntamente con el estudio integral de personalidad elaborado por el Consejo Técnico Interdisciplinario, los cuales deberán remitirse en un lapso no mayor de diez días hábiles.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
+Acordado el inicio del procedimiento por parte del juez de ejecución, recabará los informes de la autoridad del centro de reinserción respectivo, conjuntamente con el estudio integral de personalidad elaborado por el Consejo Técnico Interdisciplinario, los cuales deberán remitirse en un lapso no mayor de diez días hábiles.
+
 ###### ARTICULO 530.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 Una vez recibidos los documentos señalados en el artículo anterior, el juez de ejecución llevará a cabo una audiencia en la que escuchará a las partes, y emitirá resolución en un plazo que no excederá de quince días hábiles, concediendo o negando el beneficio.
 
 La resolución será notificada el día de su emisión a las partes, así como a la Dirección de Prevención y Reinserción Social.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
-
 #### CAPITULO XII · DE LOS MEDIOS DE IMPUGNACION
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 531.
 
-Las resoluciones emitidas por los jueces de ejecución de penas, en donde se determine sobre el otorgamiento o negativa de un beneficio de libertad anticipada, suspensión condicional, sustitución de la pena, o modificación de sanción, serán impugnables mediante el recurso de apelación, en el efecto devolutivo.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+Las resoluciones emitidas por los jueces de ejecución de penas, en donde se determine sobre el otorgamiento o negativa de un beneficio de libertad anticipada, suspensión condicional, sustitución de la pena, o modificación de sanción, serán impugnables mediante el recurso de apelación, en el efecto devolutivo.
 
 ###### ARTICULO 532.
 
-La apelación podrá interponerse en el acto de la notificación, o por escrito o comparecencia dentro de los tres días siguientes de notificada la resolución.
-
 *ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+
+La apelación podrá interponerse en el acto de la notificación, o por escrito o comparecencia dentro de los tres días siguientes de notificada la resolución.
 
 ###### ARTICULO 533.
 
-Tienen derecho a apelar, el Agente del Ministerio Público, el sentenciado o su defensor. El ofendido o sus legítimos representantes, únicamente podrán hacerlo sobre actos para efecto de la reparación del daño.
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
+Tienen derecho a apelar, el Agente del Ministerio Público, el sentenciado o su defensor. El ofendido o sus legítimos representantes, únicamente podrán hacerlo sobre actos para efecto de la reparación del daño.
 
 #### CAPITULO XIII · DEL RECURSO DE REVISION
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2011*
 
 ###### ARTICULO 534.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 La revisión ante el juez de ejecución procederá contra las determinaciones del Director General de Prevención y Reinserción Social, o de los directores o alcaides de los Centros de Reinserción del Estado, que afecten los derechos o beneficios de los internos en relación con el régimen y el tratamiento penitenciario, o en la aplicación de sanciones disciplinarias, y tendrá por objeto valorar su legalidad.
 
@@ -3873,9 +3873,9 @@ IV. Agotado el término de prueba, inmediatamente el juez de ejecución fijará 
 
 V. Una vez cerrada la audiencia, el juez de ejecución resolverá dentro del término de cinco días hábiles.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 536.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 La resolución determinará si el derecho del interno o visitante ha sido violado y, en su caso:
 
@@ -3883,9 +3883,9 @@ I. La restitución al agraviado en el goce de su derecho, y
 
 II. La adopción de medidas generales para evitar la repetición de los actos u omisiones impugnados, para lo cual se prevendrá a las autoridades penitenciarias.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
-
 ###### ARTICULO 537.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2011*
 
 El juez en su resolución solicitará a la autoridad penitenciaria que informe del cumplimiento de su medida, en un plazo de cinco días hábiles a partir de la notificación.
 

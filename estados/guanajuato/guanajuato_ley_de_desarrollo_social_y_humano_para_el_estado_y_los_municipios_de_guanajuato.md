@@ -131,9 +131,9 @@ II. Los Ayuntamientos, por conducto del área encargada del desarrollo social mu
 
 Las autoridades estatales y municipales ejercerán sus atribuciones de manera coordinada, de conformidad con lo previsto en esta Ley.
 
-*PÁRRAFO REFORMAD0, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 5.
+
+*PÁRRAFO REFORMAD0, P.O. 13 DE NOVIEMBRE DE 2025*
 
 Corresponde a la persona titular del Poder Ejecutivo del Estado en el ámbito de su competencia:
 
@@ -279,15 +279,15 @@ XI. Informar a la sociedad sobre las acciones en torno al desarrollo social y hu
 
 XII. Las demás que les señalen esta Ley y las disposiciones jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ### TÍTULO SEGUNDO · De las políticas públicas estatal y municipales para el desarrollo social y humano
+
+*REFORMADA SU DENOMINACIÓN, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 #### Capítulo I · Disposiciones generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Las políticas públicas para el desarrollo social y humano, en concordancia con las políticas públicas nacionales en la materia, se sujetarán a los siguientes principios:
 
@@ -367,9 +367,9 @@ El Titular del Poder Ejecutivo del Estado y los ayuntamientos, en sus respectivo
 
 #### Capítulo II · De la Planeación, programación y presupuestación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE JUNIO DE 2013*
 
 La planeación del desarrollo social y humano del Estado incluirá los programas estatales derivados del Programa de Gobierno del estado y del Plan Estatal de Desarrollo, ajustándose a lo dispuesto en la Ley de Planeación para el Estado de Guanajuato.
 
@@ -379,9 +379,9 @@ La misma obligación tendrán los ayuntamientos en lo conducente, respecto de lo
 
 Las autoridades estatales y municipales deberán coordinar esfuerzos para llevar a cabo las acciones relacionadas con la planeación del desarrollo social, la ejecución de acciones e inversiones en la materia, con el fin de simplificar trámites y optimizar recursos en los programas.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La elaboración y actualización del diagnóstico de la problemática relativa al desarrollo social y humano, y de la evaluación de la política pública estatal y de las metas y objetivos de los programas, corresponde a la Secretaría, con el auxilio de la autoridad responsable de la planeación en el Estado.
 
@@ -419,9 +419,9 @@ XI. Los programas para la protección al ambiente y preservación de los recurso
 
 Las limitantes señaladas en el artículo 32 fracción I de la Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil en el Estado de Guanajuato, no aplicarán en los programas señalados en este artículo, cuando así se consigne en las convocatorias respectivas.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Las reglas de operación de los programas en materia de desarrollo social deberán regirse por la normatividad aplicable y establecerán como mínimo:
 
@@ -453,9 +453,9 @@ Las reglas de operación se publicarán en el Periódico Oficial del Gobierno de
 
 Los recursos presupuestales estatales asignados a los programas de desarrollo social podrán ser complementados con recursos provenientes de los gobiernos federal y municipales, así como con aportaciones de los sectores social y privado y de los organismos internacionales de conformidad con la normatividad aplicable.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La Secretaría determinará las zonas de atención prioritaria, que representen un interés para el Estado, para la asignación de los recursos que permitan elevar los índices de bienestar de la población y el desarrollo de infraestructura, atendiendo a los siguientes criterios:
 
@@ -469,9 +469,9 @@ IV. Evaluación por resultados.
 
 La Secretaría promoverá el otorgamiento de estímulos fiscales dentro de las zonas de atención prioritaria, a efecto de propiciar actividades generadoras de empleo, financiamiento y diversificación de actividades productivas.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 16 Ter.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 El Ejecutivo del Estado deberá establecer una asignación presupuestal emergente de desarrollo social para responder a los fenómenos económicos y presupuestales imprevistos. El Poder Legislativo del Estado en la Ley del Presupuesto General de Egresos del Estado de Guanajuato, por el ejercicio fiscal que corresponda, determinará el monto y las reglas mínimas a las que quedará sujeta su distribución y aplicación, incluyendo las previsiones correspondientes para garantizar que los recursos sean utilizados en el ejercicio fiscal.
 
@@ -511,15 +511,15 @@ P.O. 4 DE SEPTIEMBRE DE 2009)
 
 #### Capítulo IV · Del sector social de la economía
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 20 Bis.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La Secretaría en coordinación con las dependencias encargadas de las actividades económicas, turísticas y agropecuarias promoverá la atracción de inversiones, capacitación, coinversión y fomento en los programas y proyectos de economía social, así como el desarrollo de actividades generadoras de ingreso orientadas al fortalecimiento económico de la población participante en ellos, de conformidad con lo establecido en las disposiciones aplicables.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 20 Ter.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Para ser objeto de la presente Ley, las empresas sociales tendrán como fin:
 
@@ -533,9 +533,9 @@ IV. Participar en el diseño de programas y proyectos de desarrollo económico y
 
 V. Fomentar en sus miembros la participación y acceso a la capacitación, el trabajo, la información, gestión y distribución equitativa de beneficios sin discriminación alguna.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 20 Quater.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 El Ejecutivo del Estado en coordinación con los municipios estimulará la organización de personas, familias y grupos sociales, destinando recursos públicos para promover proyectos productivos; identificar oportunidades de inversión, y brindar capacitación, asistencia técnica y asesoría para la organización y el diseño de proyectos y apoyo legal para la realización de estas actividades.
 
@@ -557,15 +557,15 @@ III. Impulsar la creación, mantenimiento y mejora de espacios públicos seguros
 
 IV. Promover iniciativas comunitarias ciudadanas que contribuyan a la protección y restauración del tejido social, priorizando aquellas que fomenten la integración social el desarrollo comunitario, la prevención de la violencia y la promoción de la paz.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 10 DE NOVIEMBRE DE 2026*
-
 #### CAPÍTULO VI · De las acciones para el impulso a la
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 10 DE NOVIEMBRE DE 2026*
 
 movilidad social ascendente
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 20 Sexies.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 La Secretaría considerará en la formulación de políticas para el desarrollo social y humano la promoción de la movilidad social ascendente en los siguientes términos:
 
@@ -603,9 +603,9 @@ V. Coordinar las acciones orientadas a la consecución de los objetivos, estrate
 
 VI. Impulsar y fortalecer al sector social de la economía.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La coordinación del Sistema Estatal corresponde al Ejecutivo del Estado, a través de la Secretaría, con la concurrencia de las dependencias y entidades estatales relacionadas con la materia, los municipios, las organizaciones y el sector social de la economía, de conformidad con la Ley de Planeación para el Estado de Guanajuato y en concordancia con el Sistema Nacional de Desarrollo Social.
 
@@ -651,9 +651,9 @@ Las personas Consejeras a que se refiere la fracción III de este artículo, ser
 
 Las personas integrantes del Consejo tendrán derecho a voz y voto, con excepción de la Secretaría Ejecutiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Las personas Consejeras señaladas en la fracción III del artículo anterior, deberán reunir los siguientes requisitos:
 
@@ -667,9 +667,9 @@ II. Contar con reconocido prestigio científico, técnico, académico o social e
 
 III. No haber sido condenadas por delito intencional que merezca pena corporal.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Los cargos de las personas integrantes del Consejo serán honoríficos, por lo que no recibirán retribución, emolumento compensación alguna por su desempeño.
 
@@ -685,9 +685,9 @@ La Secretaría prestará al Consejo la colaboración y apoyo necesario para el e
 
 Desarrollo Social y Humano
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La Secretaría tiene a su cargo la integración, operación y actualización del Padrón Estatal de Beneficiarios de Programas de Desarrollo Social y Humano, con el propósito de asegurar la transparencia, la equidad y la eficacia de los programas sociales. Los ayuntamientos remitirán a través del área administrativa correspondiente, la información relativa a dichos programas, cuando se ejerzan recursos federales o estatales.
 
@@ -697,9 +697,9 @@ Para los fines señalados en el párrafo anterior, la Secretaría podrá auxilia
 
 El Gobierno del Estado podrá convenir con los ayuntamientos la integración de los beneficiarios de sus programas sociales financiados con recursos propios al Padrón Estatal de Beneficiarios de Programas de Desarrollo Social y Humano.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Las dependencias y entidades que ejecuten los programas de desarrollo social deberán incorporar al Padrón Estatal de Beneficiarios de Programas de Desarrollo Social y Humano, la información de aquellas personas o familias que se ven beneficiadas con los mismos, en los términos que establezca la Secretaría.
 
@@ -707,9 +707,9 @@ El Padrón Estatal de Beneficiarios de Programas de Desarrollo Social y Humano s
 
 ### TÍTULO CUARTO · De la participación social
 
-*REFORMADA SU NUMERACIÓN [N. DE E. ANTES CAPÍTULO ÚNICO], P.O. 4 DE SEPTIEMBRE DE 2009*
-
 #### Capítulo I · De la participación de las organizaciones
+
+*REFORMADA SU NUMERACIÓN [N. DE E. ANTES CAPÍTULO ÚNICO], P.O. 4 DE SEPTIEMBRE DE 2009*
 
 ###### Artículo 32.
 
@@ -727,9 +727,9 @@ El Gobierno del Estado y los ayuntamientos estimularán la organización de pers
 
 (DEROGADO, P.O. 25 DE SEPTIEMBRE DE 2015)
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 #### Capítulo II · Del Registro Estatal de Organizaciones de la Sociedad
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 ###### Artículo 36.
 
@@ -739,31 +739,31 @@ El Gobierno del Estado y los ayuntamientos estimularán la organización de pers
 
 (DEROGADO, P.O. 25 DE SEPTIEMBRE DE 2015)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ### TÍTULO QUINTO · De la evaluación
 
 *REFORMADA SU DENOMINACIÓN, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 #### CAPÍTULO ÚNICO · De la evaluación de la política pública estatal de desarrollo social y humano
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
+*REFORMADA SU DENOMINACIÓN, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 ###### Artículo 38.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La evaluación de la política pública estatal de desarrollo social y humano estará a cargo de la Secretaría o del órgano que designe, cuyo objeto será el de revisar periódicamente el cumplimiento de los programas sociales en materia de desarrollo social y humano.
 
 La Secretaría determinará la programación de acciones de evaluación en función de la naturaleza técnica de los programas.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 La evaluación se realizará sobre las acciones de la política pública estatal de desarrollo social y humano encaminada a conocer la operación y resultados cualitativos para abatir la pobreza y mejorar el desarrollo humano en el Estado.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 40.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Las evaluaciones permitirán conocer y valorar el diseño, operación, resultados e impacto de los programas estatales y municipales de desarrollo social.
 
@@ -783,9 +783,9 @@ P.O. 4 DE SEPTIEMBRE DE 2009)
 
 #### Capítulo Único · De las Sanciones
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 41.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Los servidores públicos que contravengan las disposiciones de esta Ley, serán sancionados de conformidad con la Ley de Responsabilidades Administrativas de los Servidores Públicos del Estado de Guanajuato y sus Municipios, sin perjuicio de las demás responsabilidades a que haya lugar en el ejercicio de sus funciones.
 
@@ -793,9 +793,9 @@ Los servidores públicos que contravengan las disposiciones de esta Ley, serán 
 
 Los ciudadanos y los servidores públicos deberán denunciar ante la Secretaría de la Transparencia y Rendición de Cuentas o las Contralorías Municipales, según corresponda, las acciones y omisiones que tengan conocimiento que presumiblemente constituyan irregularidades o impliquen incumplimiento a lo dispuesto por esta Ley.
 
-*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 42.
+
+*ADICIONADO, P.O. 4 DE SEPTIEMBRE DE 2009*
 
 Cuando las organizaciones proporcionen información falsa con el objeto de recibir indebidamente los apoyos contenidos en los programas de desarrollo social y humano, las dependencias y entidades de la administración pública estatal procederán a suspender, en lo sucesivo, la ministración de los mismos. En caso de que ya se hubieren otorgado, solicitarán su reintegro, sin perjuicio de que se apliquen las sanciones que resulten procedentes.
 

@@ -30,9 +30,9 @@ II. Fijar las disposiciones mediante las cuales el Gobernador del Estado, a trav
 
 III. Determinar la estructura administrativa y los mecanismos adecuados para que el Gobernador del Estado participe a través de la Secretaría, en la prestación de los servicios de salud a que se refiere el artículo 3° de la Ley General de Salud.
 
-*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2012*
 
 Para la correcta aplicación de esta Ley se entenderá por:
 
@@ -274,9 +274,9 @@ XXIII Ter. La atención médica a mujeres embarazadas, incluyendo orientación n
 
 XXIV. Las demás que establezca la Ley General de Salud y otras disposiciones aplicables. El ejercicio de la salubridad general se ejercerá a través de los Acuerdos de Coordinación, los que determinarán las bases y modalidades para el ejercicio de las mismas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2021*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2021*
 
 Corresponderá al Gobernador del Estado a través de la Secretaría en materia de salubridad local, la protección contra riesgos sanitarios, urgencias epidemiológicas, emergencias epidemiológicas, asociación epidemiológica, brote, endemia, enfermedad infecciosa emergente, enfermedad infecciosa reemergente, epidemia y pandemia de las actividades y servicios siguientes:
 
@@ -376,9 +376,9 @@ El Sistema está constituido por las dependencias y entidades de la Administraci
 
 El Sistema, con la intervención que corresponda a la Secretaría de Planeación y Desarrollo Estatal, definirá los mecanismos de coordinación y colaboración en materia de planeación de la Secretaría, de conformidad con las disposiciones de esta Ley y las que al efecto sean aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE ABRIL DE 2023*
 
 El sistema tiene los siguientes objetivos:
 
@@ -404,9 +404,9 @@ VII. Impulsar en el ámbito estatal un sistema racional de administración y des
 
 VIII. Coadyuvar a una nueva cultura sanitaria con hábitos, costumbres y actitudes favorables a la salud y al uso de los servicios que se ofrecen para su protección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2021*
 
 La Coordinación del Sistema, estará a cargo de la Secretaría, a la que corresponderá el ejercicio de las siguientes atribuciones:
 
@@ -456,9 +456,9 @@ La Secretaría, promoverá la participación de los prestadores de servicios en 
 
 Así mismo, propondrá a las demás autoridades sanitarias el otorgamiento de reconocimientos y estímulos para las instituciones y personas que se distingan por sus méritos a favor de la salud.
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 15 BIS.
+
+*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
 
 Los usuarios tendrán derecho a acceder oportuna y libremente a la prestación de servicios de salud de calidad y a recibir atención y tratamiento médico, profesional y éticamente responsable, conforme a los principios científicamente aceptados, así como trato respetuoso y digno a sus derechos, su vida privada, su cultura y sus valores.
 
@@ -466,9 +466,9 @@ De igual manera, tendrán derecho a recibir información y orientación suficien
 
 Tratándose de usuarios originarios de pueblos y comunidades indígenas y con discapacidad, estos tendrán derecho a contar con un intérprete o traductor que facilite la comunicación con el personal de salud, con el fin de dar una atención adecuada, pudiendo apoyarse para tal efecto en la Comisión Estatal para el Desarrollo de los Pueblos Indígenas y en la Secretaría de Educación, en el ámbito de sus respectivas competencias.
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 15 TER.
+
+*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
 
 Las autoridades sanitarias y sus auxiliares, así como las instituciones de salud públicas o privadas adoptarán procedimientos de orientación y asesoría sobre el uso de los servicios de salud.
 
@@ -490,17 +490,17 @@ La Secretaría fijará los lineamientos para el establecimiento de Centros de Co
 
 Es derecho de todo paciente recibir atención médica de emergencia por personal médico capacitado, en los establecimientos de salud, sean públicos o privados de acuerdo a sus necesidades médicas, con el propósito de estabilizar su salud, cuando esté en peligro su vida, un órgano o una función.
 
-*ADICIONADO, P.O. 14 DE FEBRERO DE 2018*
-
 ###### ARTÍCULO 17 A.
+
+*ADICIONADO, P.O. 14 DE FEBRERO DE 2018*
 
 La mujer embarazada con signos de parto o en cualquier etapa de la gestación que se encuentre y que requiera atención médica de urgencia, debe recibirla de manera prioritaria, inmediata e impostergable, por las instituciones que presten servicios de salud, privilegiando siempre la vida de la madre y de su hijo, sin que medie requerimiento económico como condicionante.
 
 Las omisiones a lo anterior, serán sancionadas en los términos que establezcan las leyes de la materia.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2023*
-
 ###### ARTÍCULO 17 B.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2023*
 
 La atención materno-infantil abarca el período que va del embarazo, parto, posparto y puerperio, en razón de la condición de vulnerabilidad en que se encuentra la mujer y el producto; tiene carácter prioritario y comprende, entre otras, las acciones siguientes:
 
@@ -628,9 +628,9 @@ El Gobernador del Estado a propuesta de la Secretaría podrá celebrar convenios
 
 El Gobernador del Estado, a propuesta de la Secretaría, podrá crear los comités y patronatos que estime necesarios para dar atención a grupos vulnerables y con factores de riesgo.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
 
 La Secretaría en coordinación con los ayuntamientos constituirán comités y patronatos de salud que podrán ser integrados por núcleos de población urbana y rural, los cuales tendrán como objetivo la participación en el mejoramiento y vigilancia de los servicios de salud de su localidad, además, les corresponde:
 
@@ -736,9 +736,9 @@ X. Dar especial atención a las áreas rurales, marginadas e indígenas y a la p
 
 XI. Observar obligatoriamente para todo el personal de salud, profesional y auxiliar de los sectores público, social y privado que brinden atención médica, los principios, políticas, estrategias, criterios de operación y procedimientos que establezca o deriven de esta Ley y de las normas oficiales mexicanas aplicables en la materia.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2013*
-
 ###### ARTÍCULO 31 BIS.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2013*
 
 A fin de prevenir y atender integralmente la obesidad, el sobrepeso, el síndrome metabólico, la desnutrición y los trastornos de la conducta alimentaria, así como promover la adopción de hábitos de alimentación y actividad física correctos, la Secretaría desarrollará, entre otras, las siguientes acciones:
 
@@ -794,37 +794,37 @@ Queda estrictamente prohibida la práctica en seres humanos de técnicas de inve
 
 Es obligación denunciar ante las autoridades sanitarias del Estado todo hecho, acto u omisión que represente un riesgo o provoque un daño a la salud de la población, debiendo proporcionar los datos que permitan identificar la causa del riesgo.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 39 BIS.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 Se concede acción pública para denunciar ante autoridades administrativas, ministeriales o judiciales, las practicas no autorizadas de cirugía plástica y reconstructiva.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE AGOSTO DE 2019*
-
 ##### SECCIÓN PRIMERA · DE LA PREVENCIÓN, DIAGNÓSTICO Y ATENCIÓN DEL CÁNCER INFANTIL Y DE ADOLESCENTES
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE AGOSTO DE 2019*
 
 ###### ARTÍCULO 39 TER.
 
-El cáncer infantil y de adolescentes, es el que afecta a niñas, niños y adolescentes, siendo una enfermedad provocada por un grupo de células que se multiplican sin control y de manera autónoma, invadiendo localmente y a distancia otros tejidos del cuerpo humano.
-
 *ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
+
+El cáncer infantil y de adolescentes, es el que afecta a niñas, niños y adolescentes, siendo una enfermedad provocada por un grupo de células que se multiplican sin control y de manera autónoma, invadiendo localmente y a distancia otros tejidos del cuerpo humano.
 
 ###### ARTÍCULO 39 QUATER.
 
-La Secretaría en coordinación con el Consejo Estatal para la Prevención y el Tratamiento del Cáncer en la Infancia y la Adolescencia, diseñará e implementará de forma permanente, en coordinación con las autoridades estatales y municipales, las acciones y programas necesarios para la prevención, diagnóstico y atención del cáncer infantil, de manera prioritaria para aquellos menores que no cuenten con algún sistema, seguro o servicio de atención a la salud, dichas acciones y programas deberán ser gratuitos.
-
 *ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
+
+La Secretaría en coordinación con el Consejo Estatal para la Prevención y el Tratamiento del Cáncer en la Infancia y la Adolescencia, diseñará e implementará de forma permanente, en coordinación con las autoridades estatales y municipales, las acciones y programas necesarios para la prevención, diagnóstico y atención del cáncer infantil, de manera prioritaria para aquellos menores que no cuenten con algún sistema, seguro o servicio de atención a la salud, dichas acciones y programas deberán ser gratuitos.
 
 ###### ARTÍCULO 39 QUINQUIES.
 
-El Consejo Estatal para la Prevención y el Tratamiento del Cáncer en la Infancia y la Adolescencia, a través de su Presidente Ejecutivo, enviará al Congreso del Estado, un informe anual de sus actividades durante el mes de febrero de cada año.
-
 *ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
 
+El Consejo Estatal para la Prevención y el Tratamiento del Cáncer en la Infancia y la Adolescencia, a través de su Presidente Ejecutivo, enviará al Congreso del Estado, un informe anual de sus actividades durante el mes de febrero de cada año.
+
 ###### ARTÍCULO 39 SEXIES.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
 
 Se establece el mes de febrero de cada año, como el «Mes Dorado», con el fin de fortalecer las campañas de detección oportuna, información, conciencia y solidaridad entre la población, en lo que respecta a la enfermedad del cáncer infantil y de adolescentes.
 
@@ -846,21 +846,21 @@ Ninguna persona que se dedique a la práctica de la medicina tradicional y herbo
 
 #### CAPÍTULO I · DISPOSICIONES COMUNES
 
-*REFORMADO, P.O. 25 DE ENERO DE 2021*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2021*
 
 Corresponde al Gobernador del Estado por conducto de la Secretaría y a los ayuntamientos en el ámbito de su respectiva competencia, la protección contra riesgos sanitarios, brote, emergencia epidemiológica, endemia, enfermedad infecciosa emergente, enfermedad infecciosa reemergente, epidemia y pandemia, en materia de salubridad local.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2021*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2021*
 
 La Secretaría ejercerá el control sanitario, el cual está compuesto por el conjunto de acciones de orientación, educación, muestreo, verificación y, en su caso, aplicación de medidas de seguridad y sanciones previstas en esta Ley, cuando exista urgencia y/o emergencia sanitaria, riesgo sanitario, brote, emergencia epidemiológica, endemia, enfermedad infecciosa emergente, enfermedad infecciosa reemergente, endemia, epidemia o pandemia.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2021*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2021*
 
 El control será aplicable en las vías de comunicación, a los establecimientos, productos, actividades y servicios a que se refiere esta Ley.
 
@@ -1110,13 +1110,13 @@ Para la distribución de carne y sus productos para consumo humano, se estará a
 
 Queda prohibida la venta de carne para consumo humano, cuando no cumpla con los requisitos sanitarios establecidos en las disposiciones normativas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO VII · PLAGUICIDAS y SUSTANCIAS TÓXICAS O PELIGROSAS
 
-*ADICIONADO, P.O. 28 DE ENERO DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 ###### ARTÍCULO 89 Bis.
+
+*ADICIONADO, P.O. 28 DE ENERO DE 2013*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -1126,9 +1126,9 @@ II. Sustancia peligrosa: Aquel elemento o compuesto, o la mezcla química de amb
 
 III. Sustancia tóxica: Aquel elemento o compuesto, o la mezcla química de ambos que, cuando por cualquier vía de ingreso, ya sea inhalación, ingestión o contacto con la piel o mucosas, causan efectos adversos al organismo, de manera inmediata o mediata, temporal o permanente, como lesiones funcionales, alteraciones genéticas, teratogénicas, mutagénicas, carcinogénicas o la muerte.
 
-*ADICIONADO, P.O. 28 DE ENERO DE 2013*
-
 ###### ARTÍCULO 89 Ter.
+
+*ADICIONADO, P.O. 28 DE ENERO DE 2013*
 
 Para el cumplimiento de su objetivo, la Secretaría a través de la COEPRIS, tendrá a su cargo las siguientes atribuciones:
 
@@ -1150,9 +1150,9 @@ V. Aplicar estrategias tendientes a la prevención, evaluación y seguimiento de
 
 VI. Emitir, prorrogar y revocar las autorizaciones sanitarias en la materia de su respectiva competencia, así como ejercer aquellos actos de autoridad que para la regulación, prevención, control y fomentos sanitarios, se esté establecido o derive de la presente Ley y sus respectivos reglamentos, las Normas Oficiales Mexicanas de la materia y demás disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO VIII · AGUA PARA USO Y CONSUMO HUMANO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1218,9 +1218,9 @@ Corresponde a la Secretaría, ayuntamientos y demás dependencias en sus respect
 
 Los ayuntamientos u organismos operadores de agua potable, alcantarillado y saneamiento deberán proporcionar el servicio de agua potable para uso y consumo humano, la calidad de ésta deberá sujetarse a los programas de control que el sistema de abastecimiento debe diseñar y aplicar conforme a lo que señalan las normas oficiales mexicanas aplicables en la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO IX · SISTEMA DE ALCANTARILLADO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1252,9 +1252,9 @@ Los proyectos para la implantación de sistemas de alcantarillado y de aguas plu
 
 Los drenajes deben estar a una distancia mínima de tres metros de depósitos y conductos de agua potable. Queda prohibido utilizar para el consumo humano, el agua de un pozo o aljibe que no se encuentre situado a una distancia mínima de quince metros, considerando la corriente o flujo subterráneo de éstos, de retretes, alcantarillados, estercoleros o depósitos de desperdicios que puedan contaminarlos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO X · EXPLOTACIONES PECUARIAS COMO ESTABLOS, GRANJAS AVÍCOLAS Y PORCÍCOLAS, APIARIOS Y ESTABLECIMIENTOS SIMILARES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1314,9 +1314,9 @@ La ubicación de los establecimientos contemplados en este capítulo será deter
 
 Para la instalación de cualquiera de las actividades, establecimientos y servicios, señalados en el presente capítulo, el interesado deberá apegarse a los requisitos sanitarios establecidos, sin perjuicio de la autorización que en su caso expidan las autoridades competentes para su funcionamiento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XI · CENTROS DE READAPTACIÓN SOCIAL O DE RECLUSIÓN
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1390,9 +1390,9 @@ El personal médico de los centros de readaptación social o de reclusión, cuid
 
 Las disposiciones sanitarias contenidas en este capítulo serán aplicables a los centros de internación de adolescentes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XII · ALBERCAS, BALNEARIOS, GIMNASIOS Y SANITARIOS PÚBLICOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1482,9 +1482,9 @@ En caso de sanitarios portátiles, su autorización y control sanitario quedará
 
 Las compañías dedicadas a la prestación de este servicio, deberán dar aviso de funcionamiento a la autoridad sanitaria competente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XIII · CENTROS DE REUNIÓN Y ESPECTÁCULOS PÚBLICOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1522,9 +1522,9 @@ II. Ofrecer servicios sanitarios gratuitos, así como botiquín de primeros auxi
 
 III. Cumplir con las medidas de seguridad y protección civil que establezca la normatividad estatal y municipal de la materia, así como las normas que expidan las autoridades sanitarias competentes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XIV · ESTABLECIMIENTOS DEDICADOS A LA PRESTACIÓN DE SERVICIOS COMO: PELUQUERÍAS, SALONES DE BELLEZA O ESTÉTICAS, SERVICIOS DE PEDICURO, PERFORACIÓN, TATUAJE, MICRO PIGMENTACIÓN Y OTROS PROCEDIMIENTOS SIMILARES DE EMBELLECIMIENTO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1544,21 +1544,21 @@ Los procedimientos de embellecimiento del cuerpo humano son aquellos que se util
 
 Para los efectos señalados en el artículo anterior, queda prohibido utilizar productos, insumos o procedimientos que no estén autorizados o notificados por la Secretaría de Salud.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 143 BIS.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 Queda prohibido realizar procedimientos de medicina o cirugía estética y reconstructiva en peluquerías, salones de belleza, estéticas u otras similares. La infracción a esta norma será vigilada por autoridades sanitarias quienes podrán denunciar ante autoridades administrativas, ministeriales o judiciales.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 143 TER.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 Para el ejercicio de los procedimientos médicos o de cirugía reconstructiva, estética plástica se estará a lo dispuesto por los artículos 81, 83, 271, 272, 272 bis 1, 272 bis 2 y 272 bis 3 de la Ley General de Salud.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XV · ESTABLECIMIENTOS PARA HOSPEDAJE
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1592,9 +1592,9 @@ En caso de enfermedad de un huésped, el propietario o encargado del establecimi
 
 Cuando en algún establecimiento de los señalados en este apartado, se presten otros servicios, aun cuando éstos constituyan una misma unidad comercial, los propietarios, encargados o responsables deberán presentar el aviso correspondiente en forma independiente al giro que se trate.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XVI · TRANSPORTE
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 *REUBICADO, P.O. 28 DE ENERO DE 2013*
 
@@ -1728,9 +1728,9 @@ II. Tenerlo viviendo fuera de la casa-habitación.
 
 La Secretaría llevará a cabo programas de fomento sanitario dirigidos a la población, sobre los riesgos a la salud que implica el tener perros y gatos en casa-habitación.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XIX · DE EXPEDICIÓN Y VENTA SEMIFIJA Y AMBULANTE DE ALIMENTOS Y BEBIDAS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 ###### ARTÍCULO 165.
 
@@ -1758,13 +1758,13 @@ Se prohíbe en la venta de las actividades señaladas en este capítulo, el expe
 
 Los ayuntamientos, en el ámbito de su competencia, autorizarán la ubicación, funcionamiento y horarios de los establecimientos a que se refiere este capítulo, tomando en cuenta la distancia de éstos con cualquier establecimiento que preste servicio de atención médica y escuelas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XX · INSTALACIONES Y COOPERATIVAS ESCOLARES
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2010*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 ###### ARTÍCULO 171.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2010*
 
 Para los efectos de esta Ley, se entiende como:
 
@@ -1774,9 +1774,9 @@ II. Educación para la salud: Al proceso de enseñanza aprendizaje que permite, 
 
 III. Salud escolar: Las acciones tendientes a fomentar en la comunidad escolar el desarrollo de conductas y actitudes orientadas a la práctica y conservación de la salud como un bien individual, social y cultural.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 172.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2010*
 
 Las cooperativas escolares estarán sujetas a vigilancia sanitaria de manera permanente y deberán contar con:
 
@@ -1790,15 +1790,15 @@ IV. Espacios creados especialmente para el almacenamiento temporal de residuos s
 
 V. Áreas adecuadas para la venta de alimentos de alto valor nutricional.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2010*
 
 La Secretaría, en coordinación con la Secretaria de Educación, los ayuntamientos a través de sus comisiones de Salud y Educación y los padres de familia, vigilarán que los alimentos a la venta en las cooperativas escolares cumplan con lo establecido en los catálogos que para tales fines emita la Secretaría de Salud.
 
-*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 173 bis.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2010*
 
 La Secretaría deberá brindar a la población escolar de nivel básico, la atención médica de urgencias de forma gratuita en los casos de accidentes ocurridos dentro de las escuelas, de igual forma, brindará atención hospitalaria cuando no cuenten con los servicios médicos de otras instituciones públicas o privadas.
 
@@ -1826,9 +1826,9 @@ VII. Superficie limpia, libre de desperdicios, escombros, promontorios, hoyos y 
 
 VIII. Las demás medidas y requisitos que establezcan las leyes, reglamentos y normas correspondientes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
-
 #### CAPÍTULO XXII · COMPRA Y VENTA DE ROPA USADA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ENERO DE 2013*
 
 ###### ARTÍCULO 175.
 
@@ -2230,15 +2230,15 @@ Los productos perecederos que no se reclamen por los interesados dentro de las v
 
 La desocupación o desalojo de casas, edificios, establecimientos y en general, de cualquier predio, se ordenará, previa la observancia de la garantía de audiencia y de dictamen de las autoridades competentes, cuando a juicio de las autoridades sanitarias, se considere que es indispensable para evitar un daño grave a la salud o a la vida de las personas.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2021*
-
 ###### ARTÍCULO 223 BIS.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2021*
 
 Se entiende por ingreso de la autoridad sanitaria competente al interior de cualquier casa habitación, local o terreno, cuando el personal de las instituciones sanitarias y el verificador, acceden a estos lugares por necesidades técnicas de los programas específicos de salud, prevención, atención y control de emergencias epidemiológicas, previa declaración pública y emisión de mandato escrito por la autoridad competente, debidamente fundado y motivado, para el cumplimiento de actividades de salud encomendadas a su responsabilidad, para este fin deberán estar debidamente acreditadas por las autoridades competentes en los términos de las respectivas disposiciones legales aplicables, donde se declare la región o regiones amenazadas que queden sujetas durante el tiempo necesario, para los efectos previstos en este artículo.
 
-*ADICIONADO, P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 223 TER.
+
+*ADICIONADO, P.O. 6 DE SEPTIEMBRE DE 2012*
 
 Cuando hubieran desaparecido las causas que hayan originado la declaración pública o emisión de mandato por escrito para ingresar a casa habitación, local o terreno, la Autoridad Sanitaria competente por el mismo medio, declarará terminada dicha acción.
 
@@ -2282,23 +2282,23 @@ V. La reincidencia del infractor; y
 
 VI. El beneficio obtenido por el infractor.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 228.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Se sancionará con multa de diez hasta mil veces el valor diario de la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 41, 47, 48, 50, 51, 52, 55, 56, 57, 58, 59, 64, 69, 76, 82 segundo párrafo, 83, 84, 85, 88, 89, 105, 106, 107, 110, 129, 141, 148, 152, 172, y 179, de esta Ley.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 229.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Se sancionará con multa de mil hasta cuatro mil veces el valor diario de la Unidad de Medida y Actualización, la violación a las disposiciones contenidas en los artículos 60, 66, 67, 92, 139, 141, 155 y 156 de esta Ley.
 
 La violación de las disposiciones contenidas en los artículos 206 y 221 de la presente normatividad, se sancionará con multa equivalente de cincuenta hasta quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 230.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa equivalente hasta por diez mil veces el valor diario de la Unidad de Medida y Actualización, atendiendo siempre a lo preceptuado en el artículo 227 de esta Ley.
 
@@ -2474,19 +2474,19 @@ DE AGOSTO DE 2019)
 
 ### TÍTULO SÉPTIMO · ENFERMEDADES DE ATENCIÓN PRIORITARIAS
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE AGOSTO DE 2019*
-
 #### CAPÍTULO I · LA INSUFICIENCIA RENAL
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE AGOSTO DE 2019*
 
 ###### ARTÍCULO 262.
 
-Se considera como paciente con insuficiencia renal o fallo renal, a todo aquel que presente dificultad en la eliminación adecuada de las toxinas y otras sustancias de desecho de la sangre fisiológicamente, la insuficiencia renal se presenta como una disminución en el flujo plasmático renal, lo que se manifiesta en una presencia elevada de creatinina en el suero.
-
 *ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
 
+Se considera como paciente con insuficiencia renal o fallo renal, a todo aquel que presente dificultad en la eliminación adecuada de las toxinas y otras sustancias de desecho de la sangre fisiológicamente, la insuficiencia renal se presenta como una disminución en el flujo plasmático renal, lo que se manifiesta en una presencia elevada de creatinina en el suero.
+
 ###### ARTÍCULO 263.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
 
 Las autoridades sanitarias, promoverán en el Estado, programas de atención médica para la prevención, detección oportuna y atención integral de la insuficiencia renal, así como de los recursos presupuestales necesarios para:
 
@@ -2500,9 +2500,9 @@ IV. Realizar estudios de investigación con la finalidad de identificar las regi
 
 V. Las demás que sean necesarias para la atención medica de la insuficiencia renal que se presenten en la población.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 264.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
 
 Con la finalidad de coadyuvar a la formulación de las políticas públicas en materia de enfermedades renales se integrará la Comisión de Atención a Enfermos Renales:
 
@@ -2514,9 +2514,9 @@ III. Los cargos de los integrantes de la Comisión serán honoríficos y por su 
 
 IV. La Comisión de Atención a Enfermos Renales deberá sesionar en forma ordinaria dos veces al año y de manera extraordinaria cuando haya asuntos urgentes que tratar.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 265.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Comisión de Atención a Enfermos Renales tendrá las siguientes atribuciones:
 

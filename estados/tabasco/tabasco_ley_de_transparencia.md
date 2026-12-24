@@ -450,9 +450,9 @@ Las Autoridades Garantes de orden local podrán prever que su estructura sea sim
 
 #### CAPÍTULO III · DEL INSTITUTO DE TRANSPARENCIA PARA EL PUEBLO DEL ESTADO DE TABASCO
 
-*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
-
 ###### Artículo 31.
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 El Instituto de Transparencia para el Pueblo del Estado de Tabasco es un órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno, que gozará de autonomía técnica, presupuestaria y de gestión. Asimismo, conocerá y resolverá los medios de impugnación en materia de transparencia en contra de los entes del Poder Ejecutivo y de los municipios del Estado, en términos de la presente Ley.
 
@@ -604,9 +604,9 @@ Los Sujetos Obligados deberán capacitar al personal que integra las Unidades de
 
 #### CAPÍTULO ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
 
-*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
-
 ###### Artículo 40.
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Las Autoridades Garantes Estatales coadyuvarán con la Secretaría Anticorrupción y Buen Gobierno Federal en la administración, implementación y funcionamiento de la Plataforma Nacional, que permita cumplir con los procedimientos, obligaciones y disposiciones señaladas en la presente Ley para los Sujetos Obligados, atendiendo a las necesidades de accesibilidad de las personas, así como en otras disposiciones jurídicas.
 
@@ -952,9 +952,9 @@ Una vez que cuenten con dicha validación, los Sujetos Obligados procederán a p
 
 #### CAPÍTULO III · DE LAS OBLIGACIONES ESPECÍFICAS
 
-*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
-
 ###### Artículo 59.
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Los Sujetos Obligados del Poder Ejecutivo, además de lo señalado en el artículo anterior, deberán poner a disposición del público y actualizar, la información siguiente:
 
@@ -982,9 +982,9 @@ VIII. Los planes de desarrollo urbano, ordenamiento territorial y ecológico; y
 
 IX. Los proyectos de disposiciones administrativas, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, conforme a lo previsto en la normativa aplicable en materia de simplificación administrativa y buenas prácticas regulatorias.
 
-*REFORMADA EN SU TOTALIDAD P.O. 8682 SPTO. K 19-NOV-2025*
-
 ###### Artículo 60.
+
+*REFORMADA EN SU TOTALIDAD P.O. 8682 SPTO. K 19-NOV-2025*
 
 Los Sujetos Obligados del Poder Ejecutivo del Estado, además de lo señalado en el artículo anterior, deberán poner a disposición del público y actualizar la siguiente información:
 

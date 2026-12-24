@@ -229,9 +229,9 @@ Las autoridades estatales y municipales, así como los organismos autónomos, en
 
 Las políticas públicas deberán contribuir a la formación física, psicológica, económica, social, cultural, ambiental y cívica de niñas, niños y adolescentes.
 
-*ADICIONADO, P.O. 07 DE JUNIODE 2024*
-
 ###### Artículo 5-1.
+
+*ADICIONADO, P.O. 07 DE JUNIODE 2024*
 
 Políticas para la atención y desarrollo integral durante la primera infancia
 
@@ -363,9 +363,9 @@ III. Los organismos autónomos.
 
 Atribuciones de la persona Titular del Poder Ejecutivo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 18.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Poder Ejecutivo tendrá las siguientes atribuciones:
 
@@ -431,9 +431,9 @@ VIII. Las demás que le otorgue esta Ley u otros ordenamientos aplicables.
 
 Atribuciones de la Secretaría del Nuevo Comienzo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 20.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría del Nuevo Comienzo tendrá las siguientes atribuciones:
 
@@ -485,9 +485,9 @@ El Sistema Estatal de Salud, en conjunto con el Sistema Nacional de Salud, en el
 
 Atribuciones de la Secretaría de Derechos Humanos
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 21-1.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Derechos Humanos tendrá las siguientes atribuciones:
 
@@ -607,9 +607,9 @@ VI. Las demás que les otorgue esta Ley u otros ordenamientos aplicables.
 
 #### Capítulo III · Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Naturaleza de la Procuraduría de Protección
 
@@ -619,9 +619,9 @@ La dirección y administración de la Procuraduría de Protección estará a car
 
 El control y vigilancia de la Procuraduría de Protección estará a cargo del órgano interno de control.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-1.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Atribuciones de la Procuraduría de Protección
 
@@ -727,9 +727,9 @@ XXVI. Revocar la asignación de niñas, niños y adolescentes bajo su tutela, en
 
 XXVII. Las demás que le otorgue esta Ley u otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-2.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Requisitos del titular de la Procuraduría de Protección
 
@@ -747,17 +747,17 @@ V. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
 VI. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 27-3.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Designación del titular de la Procuraduría de Protección
 
 El titular de la Procuraduría de Protección durará en su encargo seis años y será designado por el Gobernador del Estado.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-4.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Integración del Consejo Directivo de la Procuraduría de Protección
 
@@ -815,49 +815,49 @@ Las personas titulares de la Fiscalía General del Estado de Guanajuato, de la P
 
 Asimismo, a propuesta de su Presidente, podrá invitarse a las sesiones del Consejo Directivo a las personas cuyos conocimientos o experiencia profesional se considere valiosa, cuando se discuta un asunto o tema en particular.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-5.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Carácter honorífico del cargo
 
 El cargo de los integrantes del Consejo Directivo será honorífico, por lo que no recibirán retribución, emolumento ni compensación alguna por su desempeño.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-6.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Suplentes
 
 Los integrantes e invitados permanentes del Consejo Directivo serán suplidos en sus ausencias por los representantes que al efecto designen cada uno de ellos.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-7.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Secretaría técnica
 
 El Consejo Directivo contará con una secretaría técnica designada por éste, a propuesta del titular de la Procuraduría de Protección. Sus atribuciones estarán contenidas en el reglamento interior de la Procuraduría de Protección.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-8.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Derecho a voz y voto
 
 Los integrantes del Consejo Directivo tendrán derecho a voz y voto. Sus invitados solo tendrán derecho a voz.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-9.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Sesiones
 
 El Consejo Directivo deberá celebrar por lo menos cuatro sesiones ordinarias al año y las extraordinarias que se requieran a petición de su presidente, de la secretaría técnica o de la mayoría de sus integrantes.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-10.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Quorum
 
@@ -867,17 +867,17 @@ Si no se integra el quorum a que se refiere el párrafo anterior, de inmediato e
 
 El Consejo Directivo aprobará sus decisiones por mayoría de votos de los integrantes presentes. El presidente tendrá voto dirimente en caso de empate.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-11.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Reglamento interior
 
 El Consejo Directivo se regirá en su organización y funcionamiento, además de lo dispuesto por esta Ley, por el reglamento interior de la Procuraduría de Protección.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-12.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Atribuciones del Consejo Directivo
 
@@ -911,9 +911,9 @@ XIII. Aprobar la integración de comités y grupos de trabajo temporales; y
 
 XIV. Las demás que le otorgue esta Ley u otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-13.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Atribuciones del titular de la Procuraduría de Protección
 
@@ -939,17 +939,17 @@ IX. Autorizar constancias y certificar copias de los documentos originales que o
 
 X. Las demás que le otorgue esta Ley u otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-14.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Órgano interno de control
 
 El órgano interno de control es la unidad administrativa responsable de controlar, vigilar, fiscalizar y evaluar el uso correcto de los recursos materiales y financieros de la Procuraduría de Protección, con el fin de determinar su correcto desempeño.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-15.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Atribuciones del órgano interno de control
 
@@ -979,13 +979,13 @@ XI. Ejercer las facultades que la Constitución le otorga a los órganos interno
 
 XII. Conocer e investigar las conductas de los servidores públicos de la Procuraduría de Protección que puedan constituir responsabilidades administrativas, así como substanciar los procedimientos correspondientes conforme a lo establecido en la ley de responsabilidades aplicable, así como realizar la defensa jurídica de sus resoluciones; para lo cual podrán aplicar las sanciones que correspondan en los casos que no sean de la competencia del Tribunal de Justicia Administrativa y cuando se trate de faltas administrativas graves, ejercer la acción de responsabilidad ante ese Tribunal; así como presentar las denuncias correspondientes ante la Fiscalía Especializada en Combate a la Corrupción y ante otras autoridades competentes, en términos de las disposiciones aplicables.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE AGOSTO DE 2019*
-
 #### Capítulo IV · Del Cuerpo Especializado de Seguridad
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE AGOSTO DE 2019*
 
 ###### Artículo 27-16.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Del Cuerpo Especializado de Seguridad
 
@@ -993,9 +993,9 @@ La Procuraduría de Protección, para el ejercicio de sus atribuciones contará 
 
 Los elementos del Cuerpo Especializado de Seguridad actuarán bajo el mando directo del titular de la Procuraduría de Protección.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 27-17.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Requisitos de los elementos del Cuerpo Especializado
 
@@ -1015,9 +1015,9 @@ Cuando la Procuraduría de Protección tenga información sobre un posible riesg
 
 La Procuraduría de Protección en conjunto con el cuerpo especializado de seguridad creará los mecanismos de investigación, necesarios y eficaces, para identificar oportunamente y prevenir conductas tipificadas como delito.
 
-*REFORMADO EN SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2023*
-
 ### Título Segundo · Derechos y deberes de Niñas, Niños y Adolescentes
+
+*REFORMADO EN SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2023*
 
 #### Capítulo I · Derechos de Niñas, Niños y Adolescentes
 
@@ -1137,9 +1137,9 @@ Las autoridades estatales y municipales, deberán colaborar en la búsqueda, loc
 
 La falta de documentación para acreditar la identidad de niñas, niños y adolescentes no será obstáculo para garantizar sus derechos.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 33-1.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 Acciones para garantizar el derecho a la identidad
 
@@ -1155,9 +1155,9 @@ En los casos en que niñas, niños y adolescentes cumplan con los requisitos par
 
 #### Capítulo V · Derecho a vivir en familia
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Derecho a vivir en familia
 
@@ -1197,9 +1197,9 @@ Extrema pobreza o necesidad
 
 Los casos en que las personas que ejerzan la patria potestad, por extrema pobreza o por necesidad de ganarse el sustento lejos del lugar de residencia, tengan dificultades para atender a niñas, niños y adolescentes de manera permanente, no serán considerados como supuestos de exposición o estado de abandono, siempre que los mantengan al cuidado de otras personas, libres de violencia y provean su subsistencia.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Políticas de fortalecimiento familiar
 
@@ -1213,9 +1213,9 @@ Niñas, niños y adolescentes cuyas familias estén separadas, tendrán derecho 
 
 Asimismo, niñas, niños y adolescentes tienen derecho a convivir con sus familiares cuando éstos se encuentren privados de su libertad. Las autoridades competentes en materia jurisdiccional y penitenciaria deberán garantizar éste derecho y establecer las condiciones para que esta convivencia se realice en forma adecuada, conforme a las disposiciones aplicables. Este derecho sólo podrá ser restringido por resolución del órgano jurisdiccional competente, siempre y cuando no sea contrario a su interés superior.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Localización y reunificación de la familia
 
@@ -1247,25 +1247,25 @@ Otorgamiento de medidas especiales de protección
 
 El Sistema Estatal de Protección deberá otorgar medidas especiales de protección de niñas, niños y adolescentes que hayan sido separados de su familia de origen por resolución judicial.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 41-1.
+
+*ADICIONADO, P.O. 31 DE MAYO DE 2023*
 
 Adopción
 
 Las niñas, niños y adolescentes expósitos o abandonados acogidos en centros de asistencia social serán considerados susceptibles de adopción en términos de lo establecido en la Ley General.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 41-2.
+
+*ADICIONADO, P.O. 31 DE MAYO DE 2023*
 
 Comunicación e intercambio de información
 
 El Sistema, la Procuraduría de Protección y las Procuradurías Auxiliares deben mantener estrecha comunicación entre sí, intercambiando información, a efecto de garantizar adecuadamente el interés superior de la niñez y el desarrollo evolutivo de formación de su personalidad, así como materializar su derecho a vivir en familia.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 41-3.
+
+*ADICIONADO, P.O. 31 DE MAYO DE 2023*
 
 Registro de información en materia de adopciones y acogimiento familiar
 
@@ -1277,9 +1277,9 @@ I. Las familias de acogida y de las niñas, niños y adolescentes acogidos por e
 
 II. Las niñas, niños y adolescentes residentes en centros de asistencia social que permita identificar a las personas residentes en ellos, la causa de su ingreso y su situación jurídica, diferenciando, por lo menos, entre los niños, niñas y adolescentes con posibilidades de reintegración familiar; candidatos de acogimiento familiar o adopción; los que se encuentran bajo una medida de protección, y aquéllos que ingresen a centros de asistencia social.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41-4.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Responsabilidad de la Procuraduría de Protección
 
@@ -1287,9 +1287,9 @@ La Procuraduría de Protección será responsable del seguimiento de la situaci�
 
 Entre las medidas de seguimiento deberán estar los reportes realizados por los profesionales de trabajo social donde se aprecie la convivencia familiar y el desarrollo cotidiano de niñas, niños y adolescentes, en su entorno, con una periodicidad de seis meses durante tres años contados a partir de que la sentencia judicial de adopción quede firme, pudiendo ampliar el plazo excepcionalmente en caso de ser necesario, con base en el interés superior de la niñez. La intervención que represente el seguimiento será lo menos invasiva posible para no afectar el entorno familiar.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41-5.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Obligaciones en materia de adopción
 
@@ -1307,9 +1307,9 @@ V. Garantizar que en los procesos de adopción se respeten las normas que los ri
 
 VI. Establecer medidas de protección a fin de evitar presiones indebidas y coacción a las familias de origen para renunciar a la niña, el niño o el adolescente.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41-6.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Prohibiciones en materia de adopción
 
@@ -1335,9 +1335,9 @@ Las autoridades vigilarán el desarrollo del proceso de adaptación a través de
 
 Las autoridades podrán suspender el proceso de adopción cuando tengan razones para creer que la adopción se realiza en contravención de lo establecido por la presente Ley. En caso de que el proceso de adopción haya concluido judicialmente, la Procuraduría de Protección tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes en los términos que disponga la ley para los hijos consanguíneos.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41-7.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Adopción de niñas, niños y adolescentes
 
@@ -1361,29 +1361,29 @@ adolescente abandonado, extraviado o expuesto
 
 Toda persona que encuentre una niña, niño o adolescente abandonado, extraviado o expuesto, deberá presentarlo ante la Procuraduría de Protección, en términos del Código Civil para el Estado de Guanajuato.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41-9.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Restricción para el ingreso a los centros de asistencia social
 
 Los centros de asistencia social que reciban niñas, niños y adolescentes en situación de indefensión o desamparo familiar sólo podrán recibirlos por disposición de la Procuraduría de Protección o bien por disposición de autoridad competente.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41-10.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Centros de asistencia social y mayoría de edad
 
 Los centros de asistencia social públicos y privados que tengan bajo su custodia adolescentes que cumplan la mayoría de edad, deberán garantizarles los servicios de atención que les permitan una óptima inclusión al entorno social.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
-
 #### Capítulo VI · Derecho a la igualdad sustantiva
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 42.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Derecho a la igualdad sustantiva
 
@@ -1391,9 +1391,9 @@ Niñas, niños y adolescentes tienen derecho al acceso al mismo trato y oportuni
 
 Las autoridades estatales y municipales, así como los organismos autónomos, establecerán los mecanismos institucionales para el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Progresividad normativa en materia de igualdad
 
@@ -1419,9 +1419,9 @@ Las autoridades estatales y municipales así como los organismos autónomos debe
 
 Dichos reportes deberán desagregar la información, por lo menos, en razón de edad, sexo, escolaridad, municipio y tipo de discriminación.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Medidas de eliminación de usos, costumbres, prácticas culturales o discriminatorias
 
@@ -1451,9 +1451,9 @@ Niñas, niños y adolescentes tienen derecho a recibir orientación, educación,
 
 Quienes ejerzan la patria potestad, tutela, guarda o custodia de niñas, niños y adolescentes, deberán ejercer su derecho de educación, formación y enmienda atendiendo siempre al interés superior de éstos, quedando prohibidos los castigos corporales así como los tratos humillantes o degradantes como formas de corrección disciplinaria.
 
-*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
-
 ###### Artículo 48-1.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
 
 Derecho a una vida libre de violencia digital
 
@@ -1463,9 +1463,9 @@ Niñas, niños y adolescentes tienen derecho a no sufrir violencia en el ámbito
 
 Corresponderá a las autoridades, como a quienes ejerzan la patria potestad, tutela, guarda o custodia, dar cumplimiento a las disposiciones que regulen el uso de dispositivos de las tecnologías de la información y de la comunicación en el entorno escolar. Dichas disposiciones deberán orientarse a prevenir cualquier forma de violencia digital, garantizar un entorno seguro para el aprendizaje y salvaguardar el bienestar e integridad del educando.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 48-2.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Obligación de adoptar medidas en favor de las niñas, niños y adolescentes
 
@@ -1495,9 +1495,9 @@ Las autoridades competentes deberán considerar la perspectiva de género en las
 
 Las autoridades competentes están obligadas a implementar medidas especiales para prevenir, sancionar y reparar las conductas previstas en este artículo para niñas, niños y adolescentes con discapacidad.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Medidas de recuperación y de restitución de derechos
 
@@ -1533,9 +1533,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 #### Capítulo XI · Derecho a la inclusión de Niñas, Niños y Adolescentes con Discapacidad
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Derecho a la igualdad e inclusión por condiciones de discapacidad
 
@@ -1551,9 +1551,9 @@ Las niñas, niños y adolescentes, tienen derecho a una educación de calidad qu
 
 Quienes ejerzan la patria potestad o tutela tienen derecho a participar en el proceso de educación de niñas, niños y adolescentes en los términos que dispone la Ley de Educación para el Estado de Guanajuato, esta Ley y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 14 DE MAYO DEL 2026*
-
 ###### Artículo 55-1.
+
+*ADICIONADO, P.O. 14 DE MAYO DEL 2026*
 
 Fines de la educación
 
@@ -1693,9 +1693,9 @@ Quienes ejerzan la patria potestad, tutela, guarda o custodia, deberán orientar
 
 No se considerará injerencia ilegal aquella que emane de quienes ejercen la patria potestad, tutela, guarda o custodia, en el cumplimiento de la obligación de orientar, supervisar y en su caso restringir las conductas y hábitos de niñas, niños y adolescentes, siempre que atiendan al interés superior de la niñez.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2020*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2020*
 
 Violación a la intimidad
 
@@ -1805,9 +1805,9 @@ Medidas de protección integral
 
 Toda medida que se adopte será susceptible de revisión por órgano judicial en un proceso contradictorio en el que se garantice, por lo menos, el derecho a ser oído y la asistencia de un abogado especializado.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Deber de notificación
 
@@ -1857,9 +1857,9 @@ La decisión sobre la devolución de niñas, niños y adolescentes al país de o
 
 Comunicación entre autoridades y medidas de protección integral
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 En caso de que la Procuraduría de Protección o las Procuradurías Auxiliares identifiquen, en la evaluación inicial, a niñas, niños y adolescentes extranjeros que sean susceptibles de reconocimiento de condición de refugiado o de asilo, lo comunicarán al Instituto Nacional de Migración a fin de adoptar medidas de protección especial.
 
@@ -1873,17 +1873,17 @@ Situación migratoria irregular
 
 En ningún caso una situación migratoria irregular de niñas, niños y adolescentes, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 83-1.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Atribución de las Procuradurías
 
 La Procuraduría de Protección y las Procuradurías Auxiliares coadyuvarán con las personas defensoras de derechos humanos, la Comisión Nacional de los Derechos Humanos y la Procuraduría de los Derechos Humanos del Estado de Guanajuato, para garantizar la protección integral de los derechos de niñas, niños y adolescentes migrantes.
 
-*CAPÍTULO ADICIONADO CON SU ARTÍCULO, P.O. 07 DE JUNIO DE 2024*
-
 #### Capítulo XX-1 · Derecho a la alimentación nutritiva, suficiente y de calidad
+
+*CAPÍTULO ADICIONADO CON SU ARTÍCULO, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 83-2.
 
@@ -1893,9 +1893,9 @@ Niñas, niños y adolescentes tienen derecho a una alimentación nutritiva, sufi
 
 Las secretarías de salud y de educación del Estado, de manera coordinada, con la participación de niñas, niños y adolescentes, garantizarán la disponibilidad de información sobre la importancia de la alimentación nutritiva, suficiente y de calidad; y su relación con los beneficios a la salud.
 
-*CAPÍTULO ADICIONADO CON SU ARTÍCULO, P.O. 07 DE JUNIO DE 2024*
-
 #### Capítulo XX-2 · Derechos de niñas y niños en primera infancia
+
+*CAPÍTULO ADICIONADO CON SU ARTÍCULO, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 83-3.
 
@@ -1991,9 +1991,9 @@ Centros de Asistencia Social
 
 Los centros de asistencia social son los establecimientos, lugares o espacios de cuidado alternativo o acogimiento residencial para niñas, niños y adolescentes sin cuidado parental o familiar que brindan instituciones públicas, privadas y asociaciones, y estarán administradas por una institución pública o privada en los términos de lo que disponga para tal efecto la Ley de Organizaciones de Asistencia Social para el Estado de Guanajuato, y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Requisitos de las instalaciones de los centros de asistencia social
 
@@ -2015,9 +2015,9 @@ VII. Procurar un entorno que provea los apoyos necesarios para que niñas, niño
 
 Niñas, niños y adolescentes con discapacidad temporal o permanente, sin distinción entre motivo o grado de discapacidad, no deberán ser discriminados para ser recibidos o permanecer en los centros de asistencia social.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 90-1.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Servicios de los centros de asistencia social
 
@@ -2051,9 +2051,9 @@ Con la finalidad de brindar a niñas, niños y adolescentes mejores alternativas
 
 La niña, niño o adolescente deberá contar con expediente completo para efectos de que su situación sea revisada y valorada de manera particular, así como para determinar procedimientos de ingreso y egreso con el apoyo de las autoridades competentes que faciliten su reincorporación familiar o social. Asimismo, se le deberá garantizar la protección de sus datos personales conforme a la legislación de la materia.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 90-2.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Personal de los centros de asistencia social
 
@@ -2069,9 +2069,9 @@ Además del personal señalado en el presente artículo, el centro de asistencia
 
 Los centros de asistencia social deberán proporcionar, de manera permanente, capacitación y formación especializada a su personal, así como supervisarlos y evaluarlos de manera periódica.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 90-3.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Obligaciones del coordinador o director del centro de asistencia social
 
@@ -2105,9 +2105,9 @@ XI. Dar vista al Ministerio Público cuando se tenga conocimiento de la comisió
 
 XII. Las demás que le otorgue esta Ley u otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 90-4.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Autorización, registro, certificación y supervisión
 
@@ -2123,9 +2123,9 @@ de las Niñas, Niños y Adolescentes
 
 Derechos de Niñas, Niños y Adolescentes
 
-*REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 91.
+
+*REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
 
 Integrantes del Sistema Estatal de Protección
 
@@ -2243,9 +2243,9 @@ VI. Apoyar al Sistema Estatal de Protección en la ejecución y seguimiento de l
 
 VII. Las demás que le confiera esta Ley y demás ordenamientos legales.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 95-1.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2019*
 
 Secretaría Ejecutiva del Sistema Estatal de Protección
 
@@ -2339,9 +2339,9 @@ Los Sistemas Municipales de Protección serán presididos por los presidentes mu
 
 El Sistema Municipal de Protección contará además con una Secretaría Ejecutiva, cuyo titular será nombrado y removido libremente por el Presidente Municipal, y quien deberá contar con experiencia en materia de asistencia social.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Programa de atención
 
@@ -2349,11 +2349,11 @@ Los ayuntamientos deberán contar con un programa de atención que, acorde a los
 
 El programa de atención deberá estar acorde a los principios y fines de esta Ley, y garantizará la salvaguarda y protección efectiva de los derechos de niñas, niños y adolescentes.
 
+###### Artículo 98-1.
+
 *PARRAFO DEROGADO, P.O. 31 DE MAYO DE 2023.*
 
 *ADICIONADO, P.O. 31 DE MAYO DE 2023*
-
-###### Artículo 98-1.
 
 Procuradurías Auxiliares
 
@@ -2365,9 +2365,9 @@ Su adscripción orgánica y naturaleza jurídica será determinada por el Ayunta
 
 El titular de la Procuraduría Auxiliar será designado por el Ayuntamiento y deberá reunir los requisitos establecidos en el artículo 27-2 de esta Ley. Durará en su encargo tres años y podrá ser ratificado por una sola vez por un periodo adicional de tres años.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2023*
-
 ###### Artículo 98-2.
+
+*ADICIONADO, P.O. 31 DE MAYO DE 2023*
 
 Atribuciones de las Procuradurías Auxiliares
 

@@ -69,9 +69,9 @@ II. Los estudios de impacto vial que realice la autoridad municipal demuestren s
 
 III. Se cuente con la opinión favorable y en su caso el cumplimiento de las medidas que sean determinadas por las autoridades de protección civil municipal mediante el estudio de riesgo correspondiente, garantizando la no afectación de las rutas de entrada y salida de los vehículos de auxilio y residentes en casos de siniestro.
 
-*REFORMADO P.O. 12 DE ENERO DE 2022*
-
 ###### Artículo 9.
+
+*REFORMADO P.O. 12 DE ENERO DE 2022*
 
 La restricción temporal de acceso a las vías públicas durará en tanto persistan las condiciones que motivaron la autorización. Dicha restricción se revisará por la autoridad municipal cada cuatro años, para evaluar su renovación.
 

@@ -351,9 +351,9 @@ XVIII. Establecer las instancias de asesoría, de coordinación y de consulta qu
 
 XIX. Las que le señale el Consejo de Administración y demás legislación aplicable.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Para la vigilancia y el control interno del Instituto, se estará a lo dispuesto en la Ley de las Entidades Paraestatales del Estado de Tlaxcala y demás disposiciones aplicables.
 
@@ -713,9 +713,9 @@ El Instituto participará en la elaboración de programas de capacitación en ac
 
 En los citados programas, se deberá contemplar la capacitación respecto a la atención de las personas con capacidades diferentes.
 
-*REFORMADO, P.O. 21 DE MARZO DE 2024*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2024*
 
 El Instituto promoverá y gestionará conjuntamente con las asociaciones deportivas estatales y nacionales, la formación, capacitación, actualización y certificación de recursos humanos para la enseñanza y práctica de actividades de cultura física deportiva y deporte. Para tal efecto, emitirá los lineamientos necesarios en los que se determine el procedimiento de acreditación considerando lo dispuesto en la Ley de Educación para el Estado de Tlaxcala.
 

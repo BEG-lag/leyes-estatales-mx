@@ -324,15 +324,15 @@ IV. Suspensión de la licencia respectiva e inscripción en el Registro, en su c
 
 V. Cancelación de la licencia respectiva y de la inscripción en el Registro.
 
-*REFORMADO, P.O. EDICIÓN No. 70, DE FECHA MARTES 31 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. EDICIÓN No. 70, DE FECHA MARTES 31 DE AGOSTO DE 2021*
 
 A las personas físicas o morales que se ostenten como Profesionales Inmobiliarios sin contar con la Licencia a que se refiere la presente Ley, así como aquellas personas físicas o morales que realicen operaciones inmobiliarias sin tener vigente su licencia en los términos de lo dispuesto por esta Ley, se les impondrá sanción de hasta mil veces el valor diario de la unidad de medida y actualización, sin menoscabo de la responsabilidad civil o penal en que incurran.
 
-*REFORMADO, P.O. EDICIÓN No. 70, DE FECHA MARTES 31 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. EDICIÓN No. 70, DE FECHA MARTES 31 DE AGOSTO DE 2021*
 
 A los Profesionales Inmobiliarios con registro estatal que durante la vigencia de su registro hayan sido condenados por delito de carácter patrimonial, serán sancionados con la cancelación del registro y, en su caso, revocación de la Licencia respectiva. De acuerdo a lo estipulado en el artículo 28 de la presente Ley.
 

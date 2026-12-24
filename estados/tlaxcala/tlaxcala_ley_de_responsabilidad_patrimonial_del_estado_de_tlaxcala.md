@@ -161,9 +161,9 @@ El Ente Público responsable según corresponda deberá realizar el pago de las 
 
 Los procedimientos de responsabilidad patrimonial se iniciarán por reclamación de la parte interesada. La parte interesada deberá describir puntualmente los hechos causantes de la lesión patrimonial producida y señalar la cuantía de la indemnización pretendida. La autoridad que conozca del recurso de reclamación de daño patrimonial, deberá suplir la deficiencia de los escritos de reclamación, únicamente en cuestiones que no incidan en la resolución del asunto, tales como el ente público presunto responsable, cita de ordenamientos legales, ente público ante quien se promueve, entre otros errores de forma.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 18.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 El interesado deberá presentar por escrito, de manera impresa o por medios digitales, su reclamación ante las unidades de recepción u órgano interno de control de la dependencia a la que se atribuya la responsabilidad patrimonial.
 

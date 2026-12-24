@@ -20,15 +20,15 @@ audit_note: 'El archivo que publica el congreso no incluye la última reforma qu
 
 #### CAPÍTULO I · Del Objeto de la Ley
 
-*REFORMADO, P.O. 8 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO, P.O. 8 DE JUNIO DE 2015*
 
 Esta Ley es de orden público, de interés social y de aplicación en todo el Estado de Aguascalientes en materia de Derechos Humanos en términos de lo establecido por el Artículo 62 de la Constitución Política del Estado. Tiene por objeto establecer el funcionamiento y estructura jurídico administrativa de la Comisión, así como los procedimientos sustanciados por la misma a fin de promover y salvaguardar los Derechos Humanos.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. ADICIONADO], P.O. 23 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. ADICIONADO], P.O. 23 DE JUNIO DE 2026*
 
 Para la defensa y promoción de los derechos humanos, se observarán los principios de universalidad, interdependencia, indivisibilidad y progresividad, favoreciendo en todo tiempo a las personas la protección más amplia.
 
@@ -90,17 +90,17 @@ XI. Visitaduría: Órgano de la Comisión encargado de recibir e investigar quej
 
 #### CAPÍTULO II · De la Naturaleza Jurídica de la Comisión
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE JUNIO DE 2015*
 
 La Comisión es un órgano autónomo en su gestión y presupuesto, con personalidad jurídica y patrimonio propios, el cual tiene por objeto, proteger los Derechos Humanos en el Estado de Aguascalientes, conociendo de quejas en contra de actos u omisiones de naturaleza administrativa, en términos de lo dispuesto por el Artículo 102 Apartado B de la Constitución Política de los Estados Unidos Mexicanos y 62 de la Constitución Política Local. La Comisión, en el ejercicio de sus atribuciones constitucionales y legales, no recibirá instrucciones de autoridades o servidores públicos que le sean ajenos.
 
 Este órgano tendrá su domicilio legal y ámbito de competencia en el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 El Congreso del Estado, a través de la Comisión Legislativa, conocerá, discutirá y evaluará cada año el funcionamiento de la Comisión, así como el balance de su ejercicio, mediante el análisis del informe anual que rinda la Presidencia.
 
@@ -232,9 +232,9 @@ VII. El Órgano Interno de Control; y
 
 VIII. Las demás direcciones, coordinaciones, departamentos, personal técnico o administrativo que señalen las disposiciones reglamentarias internas, las cuales deberán integrarse conforme al principio de paridad y equidad entre mujeres y hombres.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La Presidencia, el Visitador General y demás visitadores, en las actuaciones que realicen en cumplimiento de sus funciones, tendrán fe pública para certificar la veracidad de los hechos que les consten en relación con las quejas o inconformidades.
 
@@ -242,23 +242,23 @@ La Presidencia, el Visitador General y demás visitadores, en las actuaciones qu
 
 En el desempeño de sus funciones, el personal de la Comisión estará obligado a identificarse como tal con la credencial o documentación respectiva.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Las personas titulares de la Presidencia, la Secretaria General y la Visitaduría General de la Comisión, no podrán ser detenidos ni sujetos a responsabilidad penal o administrativa, por las opiniones, recomendaciones, o actos que realicen en el ejercicio de las funciones propias de sus cargos que les asigna esta Ley.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Quien funja como la persona titular de la Presidencia, la persona titular de la Secretaría General o Visitaduría General, no podrá desempeñar otro cargo público o privado, salvo los de carácter académico. En caso de que sea Licenciado en Derecho, no podrá ejercer la abogacía fuera del cargo, salvo en casos estrictamente personales, de su cónyuge, hermanos, ascendientes o descendientes.
 
 #### CAPÍTULO II · De la Presidencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE ABRIL DE 2024*
 
 La persona titular de la Presidencia de la Comisión, deberá reunir los siguientes requisitos:
 
@@ -298,9 +298,9 @@ VIII. No desempeñar, ni haber desempeñado cargo de dirección nacional o estat
 
 IX. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 El nombramiento de la persona titular de la Presidencia se realizará en términos de lo establecido en el Artículo 62 de la Constitución Política Local y de los siguientes lineamientos:
 
@@ -356,15 +356,15 @@ VII. Una vez electa la persona titular de la Presidencia, éste rendirá la prot
 
 La designación o reelección de la persona titular de la Presidencia se debe realizar un mes antes de que termine el período del saliente. En caso de que la persona titular de la Presidencia cese en sus funciones por alguna causa de las señaladas en el Artículo 20, se iniciará el procedimiento previsto por este Artículo.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La persona titular de la Presidencia durará un período de cuatro años y podrá ser reelecto una vez.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La persona titular de la Presidencia tiene las siguientes obligaciones y atribuciones:
 
@@ -432,9 +432,9 @@ XXIII. Brindar asesoría jurídica por conducto del área especializada que disp
 
 XXIV. Las demás que señale la presente Ley, sus disposiciones reglamentarias y otros ordenamientos aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La persona titular de la Presidencia cesará en sus funciones, por cualquiera de las siguientes causas:
 
@@ -452,15 +452,15 @@ V. Negligencia, violaciones o conductas contrarias a los fines y naturaleza de l
 
 VI. Ser condenado en sentencia firme por delito doloso.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Cuando la persona titular de la Presidencia cese en sus funciones por alguna de las causales previstas en las Fracciones III, IV, V y VI del Artículo anterior, el Consejo deberá declarar vacante el cargo de la Presidencia.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 En caso de declararse vacante el cargo de la persona titular de la Presidencia, la persona titular de la Secretaría General fungirá como encargado de despacho y en las ausencias de este último, la persona titular (sic) Visitaduría General.
 
@@ -508,9 +508,9 @@ XI. Aprobar los lineamientos a los que deben sujetarse las evaluaciones anuales 
 
 XII. Las demás que esta Ley y otros ordenamientos le confiera.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 El Consejo estará integrado por cinco consejeros cuyo cargo será honorífico, la persona titular de la Presidencia y la persona titular de Secretaria General quien fungirá como persona titular de la Secretaría Técnica.
 
@@ -550,9 +550,9 @@ El Consejo sesionará de manera ordinaria o extraordinaria y tomará sus decisio
 
 Las sesiones ordinarias se verificarán una vez al mes. Las sesiones extraordinarias podrán ser convocadas por la persona titular de la Presidencia o a solicitud de cuando menos tres miembros del Consejo, para tratar asuntos urgentes o que requieran inmediata resolución.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 25 BIS.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2022*
 
 En casos fortuitos o de fuerza mayor que impidan o hagan inconveniente la presencia física de los Consejeros en un mismo lugar, las sesiones podrán celebrarse de manera virtual, empleando herramientas tecnológicas, que permitan por lo menos:
 
@@ -622,17 +622,17 @@ Podrán ser convocados otros servidores públicos de la Comisión para que parti
 
 #### CAPÍTULO V · De la Secretaría General
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La Comisión contará con una Secretaría General para la atención de los asuntos de carácter administrativo y operativo. Corresponde al Consejo nombrar a la persona titular a propuesta de la Presidencia.
 
 La persona titular de la Secretaría General deberá contar, al menos, con título profesional de licenciatura en derecho, contabilidad, administración o equivalente con tres años de ejercicio profesional al día de su designación, acreditar conocimientos en materia de Derechos Humanos, así como reunir los requisitos establecidos en el Artículo 16 de esta Ley a excepción del previsto en su Fracción II.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La persona titular de la Secretaría General tendrá las siguientes funciones:
 
@@ -708,17 +708,17 @@ V. Solicitar a cualquier persona Servidora Pública informes o documentos que ay
 
 VI. Las demás funciones que las disposiciones legales y reglamentarias le atribuyan, así como aquellas que le confiera a la persona titular de la Presidencia.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Al frente estará una persona titular de la Visitaduría General nombrado por la persona titular de la Presidencia, previa aprobación del Consejo.
 
 Para la realización de las actividades propias de la Visitaduría habrá una persona visitadora auxiliar en materia de discriminación y demás visitadores auxiliares así como el personal de apoyo que se establezca en las disposiciones reglamentarias internas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Para ser persona titular de la Visitaduría General se requiere:
 
@@ -764,13 +764,13 @@ La Presidencia proveerá los recursos humanos y materiales necesarios para el cu
 
 La Comisión podrá solicitar el acceso a los medios de comunicación para la divulgación de sus funciones y actividades.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE MAYO DE 2022*
-
 #### CAPÍTULO VIII · Del Órgano Interno de Control
 
-*REFORMADO, P.O. 16 DE MAYO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE MAYO DE 2022*
 
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 16 DE MAYO DE 2022*
 
 El Órgano Interno de Control es la instancia administrativa encargada de promover, evaluar y fortalecer el funcionamiento adecuado del control interno de la Comisión.
 
@@ -778,17 +778,17 @@ El Órgano Interno de Control es la instancia administrativa encargada de promov
 
 El Órgano Interno de Control, contará con la estructura orgánica que le permita cumplir con las funciones de investigación, substanciación y resolución que le corresponden, conforme a lo previsto en el artículo 115 de la Ley General de Responsabilidades Administrativas.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La persona titular del Órgano Interno de Control de la Comisión desempeñará su encargo por un periodo de cuatro años, y podrá ser ratificado por una sola ocasión. En ese caso desempeñará el cargo por cuatro años más.
 
 La persona titular del Órgano Interno de Control será designado conforme a lo dispuesto por el artículo 27 fracción XXXVIII de la Constitución Política del Estado, y con arreglo al procedimiento previsto por las secciones Primera y Segunda del Capítulo V, del Título V de la Ley Orgánica del Poder Legislativo del Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE ABRIL DE 2024*
 
 Para ser persona titular del Órgano Interno de Control se requiere:
 
@@ -804,9 +804,9 @@ III. Tener título profesional de Licenciado en Derecho, Contabilidad o Administ
 
 IV. No haber sido condenada por delito de los previstos como protectores de la administración pública, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MAYO DE 2022*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MAYO DE 2022*
 
 El Órgano Interno de Control se sujetará a los principios de certeza, legalidad, objetividad, honestidad, exhaustividad y transparencia; asimismo tendrá las siguientes atribuciones y obligaciones:
 
@@ -872,9 +872,9 @@ I. De manera verbal, sea compareciendo personalmente o vía telefónica; o
 
 II. Por escrito, a través de carta, nota, telegrama, facsímil, medios electrónicos u otros de los que pueda disponer el denunciante.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
 
 No se admitirán quejas anónimas. En caso de que el Quejoso no se identifique ni suscriba la queja, deberá ratificarla dentro de los cinco días hábiles siguientes y de no hacerlo se tendrá por no presentada.
 
@@ -896,9 +896,9 @@ La Comisión registrará las quejas que se le formulen y acusará recibo de ella
 
 La interposición de quejas ante la Comisión no interrumpe ni suspende los plazos en los procesos administrativos y judiciales. Esta circunstancia deberá señalarse a los interesados en el acuerdo de admisión de la queja o denuncia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2019*
 
 La Comisión deberá determinar si se admite o no a trámite una queja en el momento de su presentación, y si esto no es posible por la complejidad del asunto, contará con un término de sesenta horas para pronunciarse al respecto.
 
@@ -908,9 +908,9 @@ De ser necesario, se podrá requerir a la persona interesada para que aclare la 
 
 La Comisión suplirá, y en su caso, ampliará la queja, siempre que ello propicie una mayor protección de los Derechos Humanos.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 En caso de que sea evidente la inexistencia de los hechos motivo de la queja, la persona titular de la Presidencia, mediante resolución fundada y motivada, podrá desechar de plano, notificando de tal resolución a la persona interesada.
 
@@ -1002,9 +1002,9 @@ Se admitirá cualquier clase de prueba que no sea contraria al derecho o la mora
 
 Cualquier persona que participe en la explotación de concesiones de servicios públicos, está obligado a comparecer personalmente ante la Comisión en caso de ser citados para declarar sobre cuestiones relacionadas con una queja.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 En el ejercicio de sus funciones, la persona titular de la Presidencia, o bien, personal autorizado de la Secretaría General y de la Visitaduría, podrán ordenar la inspección de oficinas públicas y requerir toda información y documentación, misma que se proporcionará gratuitamente.
 
@@ -1012,9 +1012,9 @@ En el ejercicio de sus funciones, la persona titular de la Presidencia, o bien, 
 
 Se podrá mantener en secreto la identidad del Quejoso si existe temor fundado de que peligre la vida, integridad física o bienes de él, sus dependientes económicos o parientes hasta el tercer grado; no obstante, se tendrá que revelar su identidad a la Autoridad Responsable al requerírsele informe sobre los hechos u omisiones que se le imputan y ésta deberá reservarla.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La Presidencia o el personal autorizado de la Visitaduría, tendrá la facultad de recomendar en cualquier momento a las autoridades que se tomen las medidas precautorias o cautelares necesarias para evitar la consumación irreparable de las violaciones denunciadas o la producción de daños de difícil reparación.
 
@@ -1090,9 +1090,9 @@ La obligación de la Autoridad Responsable de reparar el daño al Quejoso será 
 
 La Comisión informará a las instancias correspondientes sobre las recomendaciones que emita por la violación de Derechos Humanos a efecto de que se realicen los registros respectivos y el Quejoso acceda a los beneficios que establece la Ley General de Víctimas.
 
-*REFORMADO PRIMER PÁRAFO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO PRIMER PÁRAFO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La Autoridad Responsable podrá repetir contra las personas servidoras públicas que propicio (sic) el daño en términos de la Ley de Responsabilidad Patrimonial del Estado de Aguascalientes.
 
@@ -1138,9 +1138,9 @@ En contra de las actuaciones u omisiones de la Comisión, los quejosos pueden in
 
 #### CAPÍTULO I · De la Colaboración
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Toda persona Servidora Pública tiene la obligación de colaborar con la Comisión en sus investigaciones y por tanto debe brindarle todas las facilidades para el cabal desempeño de sus funciones.
 
@@ -1152,9 +1152,9 @@ Ninguna autoridad podrá negar este acceso, incluso si se trata de documentos re
 
 #### CAPÍTULO II · De las Infracciones
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Cuando las personas servidoras Públicos estatales o municipales no envíen la documentación requerida por la Comisión; omitan responder una recomendación; no funden, motiven o hagan pública su determinación de no aceptar o cumplir las recomendaciones; funden o motiven deficientemente su determinación de no aceptar o cumplir una recomendación; no comparezcan ante el Congreso del Estado a explicar el motivo de tal negativa; o realicen cualquier otra actuación u omisión que entorpezca las funciones de la Comisión, se les sancionará en términos de lo dispuesto por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y, en su caso, la normatividad penal del Estado.
 
@@ -1176,9 +1176,9 @@ Se establece el servicio profesional, conforme al Artículo 62, último párrafo
 
 El servicio profesional tendrá como propósito la estabilidad y seguridad laboral, el desarrollo personal y profesional en el empleo, así como fomentar la vocación de servicio y promover la capacitación constante del personal.
 
-*REFORMADO, P.O. 8 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. 8 DE JUNIO DE 2015*
 
 Estarán adscritos al servicio profesional los Visitadores Auxiliares, Proyectistas, Profesionales Investigadores, Coordinadores, Jefes de Departamento, así como los titulares de cualquier unidad administrativa análoga a las mencionadas que tengan rango inferior a director.
 
@@ -1214,9 +1214,9 @@ El personal inconforme con los reportes trimestrales o con el resultado de las e
 
 La Junta integrará un expediente de cada uno de los trabajadores adscritos al servicio profesional, en el que constarán los resultados de las evaluaciones a que sean sometidos, los reportes trimestrales y cualquier otro elemento que se estime pertinente para valorar el desempeño.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 Los resultados de las evaluaciones aplicadas al personal adscrito al servicio profesional o a los aspirantes a integrarse a éste, deberán agregarse al informe anual que la Presidencia rinda ante la Comisión Legislativa.
 
@@ -1230,9 +1230,9 @@ Los servicios que presten los trabajadores a la Comisión, se regirán en lo con
 
 Todos los trabajadores de la Comisión serán de confianza, a excepción de quienes formen parte del servicio profesional.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 La persona titular de la Presidencia tendrá una percepción diaria no mayor a treinta días de salario mínimo general vigente en el Estado libre de impuestos, más otras prestaciones que por ley le correspondan.
 

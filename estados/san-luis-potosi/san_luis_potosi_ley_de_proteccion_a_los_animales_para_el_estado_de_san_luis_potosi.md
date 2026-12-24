@@ -58,9 +58,9 @@ VI. Asegurar la sanidad, salud pública y libertades del animal, siendo estas: l
 
 Las autoridades competentes, los particulares en lo personal, las sociedades protectoras de animales y demás asociaciones legalmente constituidas, apoyaran en lo que este a su alcance, para los fines de esta Ley
 
-*REFORMADO EN EL P.O. DEL 28 DE MAYO DE 2026*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADO EN EL P.O. DEL 28 DE MAYO DE 2026*
 
 Los principios básicos que sustentan el trato digno y respetuoso hacia los animales son:
 
@@ -264,15 +264,15 @@ Si los propietarios o poseedores de animales observan que se presenta alguna enf
 
 Se denomina así a los animales domésticos que auxilien o compartan actividades con el hombre para facilitarle su labor.
 
-*REFORMADO P.O. DEL 28 DE MAYO DE 2026*
-
 ###### ARTICULO 31.
+
+*REFORMADO P.O. DEL 28 DE MAYO DE 2026*
 
 Son de trabajo, los animales, que se utilizan por el hombre para realizar el servicio de carga, tiro, labranza o monta de jinetes.
 
-*REFORMADO P.O. DEL 28 DE MAYO DE 2026*
-
 ###### ARTICULO 32.
+
+*REFORMADO P.O. DEL 28 DE MAYO DE 2026*
 
 Toda persona que sea propietaria, encargada o posea un animal de carga, tiro, labranza o monta, debe procurarle alimentación, cuidados apropiados, atención médica, preventiva y correctiva.
 
@@ -466,9 +466,9 @@ Los lugares para la comercialización de animales domésticos o silvestres, qued
 
 Al comercializarse se evitará que los animales queden expuestos a la luz solar, sin la posibilidad de buscar sombra o no protegerlos de las condiciones climatológicas.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 16 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 56 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 16 DE OCTUBRE DE 2025*
 
 El espacio mínimo por animal para venta, debe contemplarse según la especie, peso, talla y altura para garantizar su protección y cuidado.
 
@@ -480,9 +480,9 @@ En la venta se debe privilegiar la que se pueda realizar a través de medios rem
 
 Asimismo, cuando la exhibición de animales tenga como finalidad la venta como mascota o animal de compañía, también se privilegiará la que se pueda realizar a través de medios remotos o mediante la utilización de herramientas tecnológicas que eviten el contacto físico directo entre el ejemplar y el público interesado en su adquisición.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 16 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 56 TER.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 16 DE OCTUBRE DE 2025*
 
 Los establecimientos dedicados a la reproducción, selección, crianza o venta de animales de compañía, deberán cumplir, sin perjuicio de las demás disposiciones que le sean aplicables, las siguientes:
 
@@ -530,9 +530,9 @@ X. En los establecimientos dedicados a la venta de animales prestar, sin costo a
 
 XI. Las demás que establezca la normatividad vigente.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 16 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 56 QUATER.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 16 DE OCTUBRE DE 2025*
 
 Para la estancia de los animales en instalaciones de resguardo durante los períodos en los que no se encuentren en exhibición para su comercialización, los establecimientos mercantiles dedicados a la venta de animales deberán atender las necesidades básicas de bienestar de los animales, de acuerdo a las características propias de cada especie y cumpliendo las disposiciones de las autoridades correspondientes, a las normas oficiales mexicanas o, en su caso, a las normas ambientales.
 
@@ -672,9 +672,9 @@ La prestación de los servicios a que se refiere este artículo, podrá ser conc
 
 Las represas, los estanques y jagüeyes, en los cuales se pretenda llevar a cabo la siembra de peces, deberán garantizar a través de convenios específicos con las autoridades correspondientes, un nivel mínimo del espejo del agua, que asegure su supervivencia.
 
-*REFORMADA SU DENOMINACIÓN EN EL P.O. DEL 28 DE MAYO DE MAYO 2026*
-
 ### TÍTULO QUINTO · DE LAS INVESTIGACIONES CIENTÍFICAS CON ANIMALES
+
+*REFORMADA SU DENOMINACIÓN EN EL P.O. DEL 28 DE MAYO DE MAYO 2026*
 
 #### Capítulo Único · Investigaciones Científicas con Animales
 
@@ -702,9 +702,9 @@ Las investigaciones científicas que se realicen con animales, deben efectuarse 
 
 Las disposiciones de este apartado aplican a todo tipo de animales, ya sea domésticos o silvestres.
 
-*REFORMADA SU DENOMINACIÓN EN EL P.O. DEL 28 DE MAYO DE MAYO 2026*
-
 ### TITULO SEXTO · DEL INVENTARIO DE ANIMALES SILVESTRES
+
+*REFORMADA SU DENOMINACIÓN EN EL P.O. DEL 28 DE MAYO DE MAYO 2026*
 
 #### Capítulo Único · Inventario de Animales Silvestres
 
@@ -712,9 +712,9 @@ Las disposiciones de este apartado aplican a todo tipo de animales, ya sea domé
 
 Los animales silvestres y su progenie, en cualquiera de sus formas, son propiedad de la Nación.
 
-*REFORMADO EN EL P.O. DEL 28 DE MAYO DE 2026*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO EN EL P.O. DEL 28 DE MAYO DE 2026*
 
 El Gobierno del Estado, por conducto de la Secretaría de Desarrollo Agropecuario y Recursos Hidráulicos, coadyuvará con la Federación y los Municipios, en levantar y mantener actualizados el inventario de la población animal silvestre existente en la Entidad.
 
@@ -744,9 +744,9 @@ El inventario de especies deberá comprender: todo tipo de animales que se encue
 
 Los parques naturales o santuarios de determinadas especies de animales silvestres, forman parte de inventario.
 
-*REFORMADA SU DENOMINACION EN EL P.O. DEL 28 DE MAYO DE 2026*
-
 ### TÍTULO SÉPTIMO · DE LAS AUTORIDADES EN MATERIA ANIMAL
+
+*REFORMADA SU DENOMINACION EN EL P.O. DEL 28 DE MAYO DE 2026*
 
 #### Capítulo Único · Autoridades en Materia Animal
 
@@ -992,21 +992,21 @@ IX. Cumplir con los requisitos establecidos en el presente ordenamiento para los
 
 #### Capitulo III Bis · De las guarderías, hoteles, spas y pensiones
 
-*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
-
 ###### ARTÍCULO 99 BIS.
+
+*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
 Se consideran como guarderías, hoteles, spas y pensiones, los espacios físicos en los que se ofrecen diversos servicios para el cuidado y atención de animales de compañía por un tiempo determinado.
 
-*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
-
 ###### ARTÍCULO 99 TER.
+
+*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
 Los lugares denominados guarderías, hoteles, spas y pensiones de animales deberán contar con la asesoría de un médico veterinario, para que los animales tengan los cuidados necesarios.
 
-*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
-
 ###### ARTÍCULO 99 QUATER.
+
+*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
 Las guarderías, hoteles, spas y pensiones de animales evitarán poner especies distintas, en la misma área de atención.
 
@@ -1016,9 +1016,9 @@ Las guarderías, hoteles, spas y pensiones de animales evitarán poner especies 
 
 En las guarderías, hoteles, spas y pensiones para animales, está prohibido alojar animales con enfermedades infecto contagiosas.
 
-*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
-
 ###### ARTÍCULO 99 SEXTIES.
+
+*ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
 Las guarderías, hoteles, spas y pensiones para animales, deberán contar con: zona de alimentación, centro de atención médica, espacio de aseo, área de descanso, y zona recreativa.
 
@@ -1034,9 +1034,9 @@ En caso de que el animal no sea reclamado por su dueño en doce días hábiles, 
 
 En el caso de que no concurra ninguna de las precisiones anteriores, los animales podrán ser sacrificados humanitariamente
 
-*DENOMINACION REFORMADA EN EL P.O. DEL 28 DE MAYO DE 2026*
-
 ### TITULO NOVENO · DE LA CAPTURA DE ANIMALES
+
+*DENOMINACION REFORMADA EN EL P.O. DEL 28 DE MAYO DE 2026*
 
 #### Capítulo Único · Captura de Animales
 
@@ -1114,9 +1114,9 @@ Los vendedores de animales domésticos o silvestres deberán acreditar contar co
 
 Queda prohibido el azuzar a un perro o cualquier otro animal para que ataque a las personas.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 22 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 22 DE OCTUBRE DE 2025*
 
 Queda prohibido organizar, inducir o provocar peleas de animales, así como entrenarlos o utilizarlos como “sparring” para tales fines. Estas conductas serán sancionadas conforme a lo establecido en el Código Penal del Estado de San Luis Potosí, con independencias de las sanciones administrativas a que haya lugar conforme a lo establecido en esta Ley.
 
@@ -1124,9 +1124,9 @@ Queda prohibido organizar, inducir o provocar peleas de animales, así como entr
 
 (ARTÍCULO DEROGADO EN EL P.O. DEL 16 DE OCTUBRE 2026) .
 
-*REFORMADO EN EL P.O. DEL EDO. EL 02 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 02 DE OCTUBRE 2025*
 
 Se prohíbe la venta de animales en la vía pública. Asimismo, por cualquier medio digital, cuando no se cuente con el permiso legalmente expedido por la autoridad competente
 
@@ -1194,9 +1194,9 @@ V. Utilizar vehículos tirados por animales para la recolección de fierro, basu
 
 VI.- Colocar sobre la piel productos o implementos nocivos, ya sea por razones estéticas o de cualquier índole, excluyéndose el tatuaje de identificación o reconocimiento de raza.
 
-*ADICIONADO EN EL P.O. DEL EDO. 16 OCTUBRE 2025*
-
 ###### Artículo 127 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. 16 OCTUBRE 2025*
 
 Toda persona que incurra en conductas de crueldad, maltrato, daño o tortura contra uno o más animales, estará obligada a reparar el daño ocasionado. Esta reparación incluirá, según corresponda, la atención médica veterinaria, el suministro o pago de medicamentos, tratamientos, intervenciones quirúrgicas, rehabilitación, albergue temporal o definitivo, así como cualquier otra necesidad que determine la autoridad competente en beneficio del animal afectado.
 

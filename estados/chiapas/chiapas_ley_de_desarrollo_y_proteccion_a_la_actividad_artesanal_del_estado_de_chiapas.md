@@ -331,25 +331,25 @@ a) Programas de difusión de las diferentes técnicas artesanales, así como de 
 
 b) Talleres o centros de capacitación de técnicas artesanales.
 
-(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
-
 #### Capítulo XII · Consejos Municipales para Garantizar la Protección y Promoción de las Artesanías
 
 (Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
 
 ###### Artículo 38.
 
-Los Consejos Municipales, tendrán como prioridad trabajar coordinadamente para preservar el arte tradicional y el crecimiento económico de los artesanos.
-
 (Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
+
+Los Consejos Municipales, tendrán como prioridad trabajar coordinadamente para preservar el arte tradicional y el crecimiento económico de los artesanos.
 
 ###### Artículo 39.
 
-El Instituto se encargara de tomar protesta a los Consejos Municipales y vigilar su correcto cumplimiento.
-
 (Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
 
+El Instituto se encargara de tomar protesta a los Consejos Municipales y vigilar su correcto cumplimiento.
+
 ###### Artículo 40.
+
+(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
 
 Los Consejos Municipales, tendrán como estructura un Consejero Presidente del Consejo que será presidido por el Presidente Municipal, un Consejero Vicepresidente quien será preferentemente el Regidor Presidente de la Comisión de Industria, Comercio, Turismo y Artesanías, un Consejero Secretario Ejecutivo quien podrá ser un Director de la administración municipal cuya actividad se relacione directamente con la atención a grupos de artesanos.
 
@@ -357,21 +357,21 @@ Los Consejos Municipales, tendrán seis Consejeros Vocales cuyos titulares será
 
 Los cargos del Consejo, serán honoríficos y no vincula de ninguna forma una relación laboral con el Ayuntamiento.
 
-(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
-
 ###### Artículo 41.
+
+(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
 
 Los Consejos Municipales, sesionarán cada dos meses a partir de su fecha de instalación y se renovarán cada tres años coincidiendo con cambio de Ayuntamiento en los municipios.
 
-(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
-
 ###### Artículo 42.
+
+(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
 
 Todos los miembros de los Consejos Municipales, tendrán voz y voto en la toma de decisiones durante cada sesión y deberán ser plasmados en una minuta de trabajo.
 
-(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
-
 ###### Artículo 43.
+
+(Adición publicada mediante P.O. número 075 de fecha 31 de diciembre de 2019.)
 
 Las minutas de trabajo podrán ser consideradas en el Presupuesto de Egresos Municipal previa aprobación del Cabildo del H. Ayuntamiento Municipal de que se trate.
 

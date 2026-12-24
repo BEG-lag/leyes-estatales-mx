@@ -29,9 +29,9 @@ La igualdad implica la eliminación de toda forma de discriminación en cualquie
 
 Esta Ley será de aplicación supletoria a lo contemplado en las disposiciones civiles, penales y electorales aplicables y vigentes en el Estado.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 2.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Son principios rectores de la presente Ley: la igualdad, la no discriminación, el respeto a la dignidad humana, la igualdad de oportunidades, la integración y todos aquellos contenidos en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Chiapas y demás instrumentos internacionales en la materia.
 
@@ -319,9 +319,9 @@ XIV. La inclusión de programas, acciones y estrategias en materia de salud para
 
 #### CAPÍTULO II · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 16.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Son instrumentos de la política estatal en materia de igualdad entre personas, los siguientes:
 
@@ -331,9 +331,9 @@ II. El Programa Estatal para la Igualdad entre Mujeres y Hombres.
 
 III. La observancia en materia de Igualdad entre personas.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 17.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 En el diseño, elaboración, aplicación, evaluación y seguimiento de los instrumentos de la política de igualdad de género, se deberán observar los objetivos y principios previstos en esta Ley y en los Planes Nacional y Estatal de Desarrollo, así como en los ordenamientos jurídicos internacionales en materia de igualdad y violencia de género, en los cuales el Estado Mexicano sea parte.
 
@@ -411,9 +411,9 @@ Los integrantes del Consejo Consultivo a que se refieren las fracciones I y III,
 
 Para el caso de los y las vocales, éstas podrán designar a un o una suplente con nivel mínimo de Subsecretario o Subsecretaria o Director o Directora, debiendo designar a una suplente del mismo género cuando su titular sea mujer. El cargo de integrante del Consejo Estatal es de carácter honorifico y tratándose de servidoras o servidores públicos, sus funciones son inherentes al cargo que desempeñen.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 23.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 La Secretaría dará seguimientos al cumplimiento de los acuerdos del Consejo Consultivo, sin perjuicio de las atribuciones y funciones contenidas en su ordenamiento y, conforme al artículo anterior, expedirá las reglas para la organización y el funcionamiento del mismo, así como las medidas para vincularlo con otros de carácter nacional y municipal.
 
@@ -819,27 +819,27 @@ Así como aquellos actos dolosos que causen daño a la intimidad, privacidad y/o
 
 VIII. Violencia mediática: Es todo acto a través de cualquier medio de comunicación, que de manera directa o indirecta promueva estereotipos sexistas, haga apología de la violencia contra las mujeres y las niñas, produzca o permita la producción y difusión de discurso de odio sexista, discriminación de género o desigualdad entre personas, que cause daño a las mujeres y niñas de tipo psicológico, sexual, físico, económico, patrimonial o feminicida.
 
-*Reforma publicada mediante P.O. número 111 de fecha 29 de junio de 2020.*
-
 ###### Artículo 51.
+
+*Reforma publicada mediante P.O. número 111 de fecha 29 de junio de 2020.*
 
 La protección y asistencia a las mujeres víctimas o en situación de riesgo de violencia, tiene por objeto promover su desarrollo integral, su reinserción a la vida pública, privada, social y su participación en todos los niveles de la vida, económica, política, laboral, profesional, académica, social, privada y cultural.
 
-(Adición publicada mediante P.O. número 111 de fecha 29 de junio de 2020.)
-
 #### CAPÍTULO I BIS · DE LA VIOLENCIA POLÍTICA
 
-*Reforma publicada mediante P.O. número 111 de fecha 29 de junio de 2020.*
+(Adición publicada mediante P.O. número 111 de fecha 29 de junio de 2020.)
 
 ###### Artículo 52.
+
+*Reforma publicada mediante P.O. número 111 de fecha 29 de junio de 2020.*
 
 Constituyen acciones y omisiones que configuran Violencia Política contra las mujeres en razón de género, en términos de la fracción IX del artículo 49; las que afecten desproporcionadamente o tengan un impacto diferenciado en ellas.
 
 Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.
 
-(Adición publicada mediante P.O. número 111 de fecha 29 de junio de 2020.)
-
 ###### Artículo 52 Bis.
+
+(Adición publicada mediante P.O. número 111 de fecha 29 de junio de 2020.)
 
 La violencia política contra las mujeres puede expresarse, entre otras, a través de las siguientes conductas:
 
@@ -923,9 +923,9 @@ XII. Los derechos políticos electorales.
 
 (Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024) Toda acción u omisión que genere una transgresión a los derechos humanos de las mujeres víctimas, deberá ser investigada, sancionada y reparada con perspectiva de género conforme a la normatividad aplicable.
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 54.
+
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 Las víctimas de violencia previstas en esta Ley, tendrán los siguientes derechos:
 
@@ -953,9 +953,9 @@ XI. Evitar que la atención que reciban las víctimas y la persona agresora sea 
 
 XII. Los demás que establezcan esta Ley, su reglamento y las disposiciones legales aplicables.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 55.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Para la defensa, asistencia y protección de las mujeres víctimas de violencia, el Estado y los Municipios, contarán con instancias especializadas y personal calificado en la tutela de sus derechos y en las medidas de protección y reparación aplicables.
 
@@ -1009,9 +1009,9 @@ VI. Solicitar a la autoridad judicial competente la recuperación y entrega inme
 
 Las medidas a que se refiere el presente artículo, podrán ser emitidas por el Ministerio Público, cuando se ponga en peligro la vida y/o libertad de la víctima. Para su emisión, bastará únicamente con la declaración de la víctima, la cual posteriormente deberá ser corroborada por peritos legalmente acreditados.
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 61.
+
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 Son órdenes de protección preventivas las siguientes:
 
@@ -1071,17 +1071,17 @@ Las órdenes de protección, atendiendo a la naturaleza de cada una de ellas, se
 
 #### CAPÍTULO I · DEL SISTEMA ESTATAL PARA GARANTIZAR EL DERECHO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA
 
+###### Artículo 66.
+
 *Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
-###### Artículo 66.
-
 El Estado y los municipios se coordinarán para establecer el Sistema Estatal, con el objeto de conjuntar esfuerzos para la implementación de las políticas y programas de evaluación y coordinación de los modelos de prevención, atención, sanción y erradicación de la violencia física, psicológica, económica, patrimonial, política, sexual, moral, violencia a través de interpósita persona, obstétrica y de derechos reproductivos contra las mujeres, de conformidad con el Programa Estatal.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 67.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 El Sistema estará integrado por un Consejo, el cual se constituye por un conjunto de órganos de planeación, administración y ejecución estructurados mediante normas, métodos y procedimientos, que coordinarán las acciones de las dependencias y organismos de la administración pública estatal, de los municipios y de las organizaciones de los sectores sociales, para instrumentar la política estatal para la prevención, atención, sanción y en su caso, erradicación de la violencia contra las mujeres.
 
@@ -1095,15 +1095,15 @@ Los recursos humanos, financieros y materiales que conforman al sistema serán r
 
 #### CAPÍTULO II · DEL CONSEJO ESTATAL PARA GARANTIZAR EL DERECHO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 70.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 El Consejo como órgano ejecutor del Sistema, con funciones de planeación y coordinación de los modelos de prevención, atención, sanción y erradicación de la violencia contra las mujeres, así como para fomentar y gestionar la protección y asistencia de las víctimas en el Estado, según los ordenamientos aplicables a la materia.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 71.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 El Consejo estará integrado por:
 
@@ -1155,9 +1155,9 @@ XXIII. Los representantes de las organizaciones de la sociedad civil en el Estad
 
 Asimismo, a las sesiones del Consejo, se podrá Invitar a las personas que, por su conocimiento del tema o méritos, puedan emitir opiniones, quienes contaran únicamente con derecho a voz.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 72.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 A las sesiones del Consejo deberán asistir las personas titulares de los organismos o instituciones integrantes del mismo, quienes en caso de ausencia, podrán designar por escrito a un o una representante, el cual en los casos que proceda deberá por lo menos ostentar un nivel jerárquico inferior inmediato a la persona titular y las opiniones que estos expresen, se entenderán que las realizan a nombre de su representado, quienes participarán con voz y voto. Cuando su titular sea una mujer deberá designar a una representante del mismo género.
 
@@ -1369,9 +1369,9 @@ XII. Con apoyo de la Secretaría, se realizarán campañas de información y pre
 
 XIII. Las demás que esta Ley y otros ordenamientos aplicables les confieran.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 83.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Corresponde a los Municipios de la Entidad:
 
@@ -1507,9 +1507,9 @@ IX. Implementar criterios, protocolos y/o lineamientos con los que cuente para c
 
 X. Las demás disposiciones para el cumplimiento de esta Ley.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 88.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Corresponde a la Secretaría de Bienestar:
 
@@ -1561,9 +1561,9 @@ VIII. Promover la cultura de denuncia de la violencia contra las mujeres;
 
 IX. Las demás previstas para el cumplimiento de esta Ley.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 91.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Corresponde a la Secretaría:
 
@@ -1655,9 +1655,9 @@ III. Atender en forma oportuna y expedita las quejas y recomendaciones relaciona
 
 IV. Las demás previstas para el cumplimiento de la presente Ley.
 
-(Adición publicada mediante P.O. número 111 de fecha 29 de junio de 2020.)
-
 ###### Artículo 94 Bis.
+
+(Adición publicada mediante P.O. número 111 de fecha 29 de junio de 2020.)
 
 Corresponde al Instituto de Elecciones y Participación Ciudadana, en el ámbito de sus competencias:
 
@@ -1735,9 +1735,9 @@ VI. Capacitación para el desempeño de alguna actividad económica, cultural o 
 
 VII. Bolsa de trabajo, con la finalidad de que puedan acceder a una actividad remunerada.
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 102.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 La permanencia de las víctimas en los refugios no podrá ser mayor a tres meses, a menos de que persista su inestabilidad física, psicológica o su situación de riesgo.
 

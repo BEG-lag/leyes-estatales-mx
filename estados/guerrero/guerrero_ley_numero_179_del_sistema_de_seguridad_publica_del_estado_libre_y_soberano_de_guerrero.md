@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · Objeto
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La presente Ley es de orden público, interés social y de observancia general en el Estado de Guerrero, y tiene por objeto:
 
@@ -30,15 +30,15 @@ II. Establecer las bases de coordinación y cooperación entre el Estado de Guer
 
 La aplicación de esta Ley, corresponde a las autoridades estatales y municipales, en la esfera de sus respectivas competencias, así como sus reglamentos, convenios y acuerdos que se suscriban sobre seguridad pública y los relativos a la prevención, investigación, persecución y atención del delito de extorsión, y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La seguridad pública es una función de servicio prioritario y permanente a cargo del Estado y los municipios, que tiene como fines salvaguardar la vida, la integridad, los derechos y el patrimonio de las personas, así como preservar las libertades, el orden y la paz públicos y comprende la prevención, investigación y persecución de los delitos, la reinserción social de las personas sentenciadas, así como la sanción de las infracciones administrativas, en términos de esta Ley; incluyendo las acciones específicas para la prevención y combate del delito de extorsión.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Para los efectos de esta Ley, se entenderá y conceptualizará por:
 
@@ -178,25 +178,25 @@ La Seguridad Pública se realizará en los diversos ámbitos de competencia por 
 
 Las acciones para proteger los derechos en materia de seguridad ciudadana deberán ejecutarse con enfoque diferenciado y perspectiva de género para los grupos vulnerables y de atención prioritaria frente a la violencia y el delito.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La actuación de las instituciones de Seguridad Pública y los órganos del Sistema, así como las políticas, los programas, mecanismos y las acciones en materia de seguridad pública, se regirán por los principios de legalidad, objetividad, eficiencia, profesionalismo y honradez, así como por la perspectiva de género, el amor a la patria, el federalismo cooperativo, la protección de la persona, su dignidad y el respeto a los derechos humanos con enfoque diferenciado e incluyente.
 
 Asimismo, deberán cumplir con los deberes reforzados de protección del estado en la materia, con énfasis en personas y grupos poblacionales discriminados con motivo de su origen étnico o nacional, género, edad, discapacidad, condición social, condición de salud, religión, opiniones, orientación sexual, identidad de género, estado civil o cualquier otra causa que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas; así como fomentar la participación ciudadana y rendir cuentas en términos de la legislación aplicable.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El estado desarrollará políticas en materia de prevención de las violencias y del delito con carácter integral, atención a las causas que los generan, así como programas y acciones para fomentar en la sociedad valores que induzcan el respeto al orden jurídico, la comunidad y la protección de las víctimas.
 
 Las instituciones de seguridad pública del estado, deberán promover acciones acordes con el párrafo anterior en coordinación con las autoridades municipales qué, debido a sus atribuciones, deban contribuir en esta materia.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 7 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones de seguridad pública del estado, en coadyuvancia y corresponsabilidad, deben promover la participación social a través del diseño, desarrollo, implementación y evaluación de mecanismos encaminados a fortalecer las políticas, los lineamientos, programas y demás acciones en materia de seguridad pública.
 
@@ -206,9 +206,9 @@ La participación social deberá incluir a personas, grupos, organizaciones e in
 
 La participación social puede llevarse a cabo a través de asambleas, foros, comisiones, consultas públicas, talleres u otro mecanismo pertinente. Las recomendaciones, opiniones y estudios que resulten de estos deben ser revisados por las instituciones de seguridad pública competentes para valorar la posibilidad de su incorporación a políticas y programas en materia de seguridad pública.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 7 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los fines de la presente Ley son:
 
@@ -264,9 +264,9 @@ V. Los principios generales del derecho.
 
 Las acciones que desarrollen las autoridades competentes de la Seguridad Pública en el Estado y los municipios se coordinarán a través de un Sistema Estatal, que se integrará por las instancias, instrumentos, políticas, servicios y acciones previstos en esta Ley, tendientes a cumplir los objetivos y fines de la seguridad pública, de conformidad con el artículo 21 de la Constitución Federal, la Constitución Estatal, la Ley General y la presente Ley.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Sistema Estatal es el conjunto orgánico y articulado de relaciones funcionales, principios, normas, instituciones, instalaciones, estructuras, técnicas, programas, políticas, procedimientos y servicios destinados a cumplir con los fines de la seguridad pública establecidos en la Constitución Federal.
 
@@ -348,9 +348,9 @@ El Reglamento que al efecto se expida desarrollará las facultades y atribucione
 
 #### Capítulo II · Consejo Estatal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Consejo Estatal será la instancia superior de definición de políticas públicas de aplicación general, así como de la coordinación eficiente, transparente y responsable del ejercicio de las atribuciones de las instituciones de seguridad pública del estado, en atención a los fines del Sistema de Seguridad Pública y los objetivos de la Estrategia Nacional de Seguridad Pública, el cual se integrará por las personas titulares de:
 
@@ -398,9 +398,9 @@ Los cargos en el Consejo Estatal serán de carácter honorífico y no percibirá
 
 Las ausencias de la Presidencia del Consejo Estatal serán suplidas por la persona titular de la Secretaría. Las demás personas que lo integran no podrán ser suplidas.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Consejo Estatal funcionará en Pleno de acuerdo con las disposiciones siguientes:
 
@@ -414,9 +414,9 @@ III. Las personas integrantes del Consejo Estatal podrán formular propuestas de
 
 El Consejo Estatal podrá invitar por la naturaleza de los asuntos a tratar, a personas, instituciones, organizaciones y representantes de la sociedad civil, así como a las personas titulares de la Comisión de los Derechos Humanos del Estado, del Comité de Consulta y Participación Ciudadana y del Tribunal Superior de Justicia del Estado con derecho a voz, pero no a voto, que puedan exponer conocimientos y experiencias para alcanzar los fines de la seguridad pública.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Consejo Estatal, tendrá las atribuciones siguientes:
 
@@ -466,9 +466,9 @@ En su contenido deberá contemplarse un diagnóstico que refleje la situación a
 
 XVI. Las demás que se establezca la presente Ley y otras disposiciones legales aplicables para el buen funcionamiento del Sistema Estatal.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Para el ejercicio de las funciones establecidas en el artículo anterior, el Pleno podrá auxiliarse de comisiones; para tal efecto, determinará su tipo, materia, temporalidad, objeto, integrantes, deberes y funcionamiento. Las comisiones serán coordinadas por el Secretariado Ejecutivo para dar seguimiento al cumplimiento de las atribuciones y para su mejor desempeño.
 
@@ -554,15 +554,15 @@ La organización y funcionamiento de la Secretaría se establecerá en su reglam
 
 #### Capítulo IV · Secretariado Ejecutivo
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Secretariado Ejecutivo es el órgano operativo del Sistema Estatal y gozará de autonomía técnica, de gestión y presupuestal; contará, para el cumplimiento de sus atribuciones, con las unidades administrativas necesarias para el despacho de los asuntos de su competencia, conforme a lo dispuesto en el Reglamento Interior del Consejo Estatal de Seguridad Pública y del Secretariado Ejecutivo.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La persona titular del Secretariado Ejecutivo será designada y removida libremente por la persona titular del Poder Ejecutivo del estado y deberá cumplir con los siguientes requisitos:
 
@@ -578,9 +578,9 @@ V. Acreditar cuando menos cinco años de experiencia en materias directamente re
 
 VI. No haber sido condenada mediante sentencia firme por delito doloso, ni estar inhabilitada para desempeñar un empleo, cargo o comisión en el servicio público.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La persona titular del Secretariado Ejecutivo tendrá las atribuciones siguientes:
 
@@ -754,9 +754,9 @@ El quórum para las reuniones de la Conferencia Estatal se integrará con la mit
 
 Se reunirá cada seis meses de manera ordinaria a convocatoria de la Presidencia, quien integrará la agenda de los asuntos a tratar y podrá convocar a sesión extraordinaria cuando lo estime necesario.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La Conferencia Estatal, los consejos municipales, e intermunicipales, mesas de paz y demás instancias del Sistema Estatal, observarán lo dispuesto en las resoluciones y acuerdos generales que emitan los Consejos Nacional y Estatal.
 
@@ -988,9 +988,9 @@ En caso de que estas instancias se formalicen a través de acuerdos o convenios 
 
 Las instancias de coordinación deberán designar una persona como enlace con el Secretariado Ejecutivo a quienes deberán informar su instalación y objetivos. Las instancias de coordinación podrán solicitar el apoyo de la Federación y del estado, con las que procurarán coordinarse y cooperar para realizar acciones de prevención de las violencias y del delito, la persecución de éste, operativos, tareas de proximidad, investigación y las demás necesarias para el cumplimiento de los fines de la seguridad pública, en el ámbito de sus competencias.
 
-*ADICIONADO CAPÍTULO VI BIS CON TRES ARTÍCULOS, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO VI BIS · POLÍTICA ESTATAL PARA LA PREVENCIÓN Y COMBATE A LA EXTORSIÓN
+
+*ADICIONADO CAPÍTULO VI BIS CON TRES ARTÍCULOS, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 ###### Artículo 34 Bis 8.
 
@@ -1018,9 +1018,9 @@ Las instituciones de seguridad pública del Estado y los municipios deberán bri
 
 #### Capítulo VII · Centros Estatales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Centro Estatal de Información e Inteligencia Policial, será responsable del desarrollo, integración, organización y operación del Sistema Estatal de Información y tendrá las atribuciones siguientes:
 
@@ -1078,9 +1078,9 @@ El Centro Estatal de Información e Inteligencia Policial, implementará los mec
 
 El Centro Estatal de Información e Inteligencia Policial, deberá integrar las estadísticas a partir de los diferentes registros de las instituciones de seguridad pública, con el propósito de que la Secretaría pueda planear las estrategias y políticas y proponerlas al Sistema Estatal para la preservación del orden, la tranquilidad y la paz pública.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Centro Estatal de Prevención Social del Delito y Participación Ciudadana, será el responsable de proponer los lineamientos de prevención social del delito, a través del diseño transversal de políticas de prevención, cuyas acciones tendrán el carácter de permanentes y estratégicas, el cuál será administrado, coordinado y supervisado por la Secretaría.
 
@@ -1154,15 +1154,15 @@ III. El impacto de las políticas públicas en prevención del delito.
 
 Los resultados de los estudios deberán ser entregados a las instituciones de seguridad pública, así como al Centro Estatal de Prevención del Delito y Participación Ciudadana, según corresponda. Estos estudios servirán para la formulación de políticas públicas en la materia.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Centro Estatal de Información e inteligencia Policial será responsable de integrar y actualizar el Sistema Único de Información Criminal, con la información que generen las instituciones policiales, Ministerio Público y Fiscalía General del Estado, que coadyuve a salvaguardar la integridad y derechos de las personas, así como preservar las libertades, el orden y la paz públicos, mediante la prevención, persecución y sanción de las infracciones y delitos, así como la reinserción social de la persona privada de la libertad y del adolescente.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Centro Estatal de Información e inteligencia Policial, deberá proporcionar la información necesaria y conducente para el desarrollo de las actividades en materia de participación ciudadana.
 
@@ -1248,23 +1248,23 @@ Las instituciones de seguridad pública implementarán medidas de registro y seg
 
 El Certificado que emita el Centro Estatal de Evaluación y Control de Confianza, sólo tendrá validez si cuenta con la acreditación vigente del Centro Nacional de Certificación y Acreditación; dicho Certificado será requisito indispensable para la permanencia en la institución policial.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 52 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los Centros de Comando y Control son instalaciones de seguridad pública y atención de emergencias que integran tecnologías de videovigilancia, identificación vehicular, análisis de datos y coordinación operativa destinadas a la coordinación y supervisión operativa en tiempo real de las actividades de prevención, vigilancia y atención de emergencias. Su función principal es centralizar el monitoreo de cámaras de videovigilancia, sistemas de comunicación y alertas ciudadanas, entre otras, permitiendo la toma de decisiones inmediata para responder a situaciones de riesgo o incidencia delictiva, así como mejorar la capacidad de reacción ante emergencias y apoyar la investigación criminal, a través de la centralización de información y la colaboración interinstitucional entre Instituciones de seguridad pública, de protección civil, servicios médicos y dependencias vinculadas en la materia.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 52 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los Centros de Comando y Control del estado y los municipios se regirán por normas técnicas y protocolos de operación, administración y creación que para tal efecto emita el Secretariado Ejecutivo.
 
 El estado y los municipios deberán garantizar la compatibilidad de los servicios de su red pública de telecomunicaciones local, la homologación de los sistemas de gestión de incidentes, de los sistemas de videovigilancia urbana, de integración con el Sistema Estatal de Información.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 52 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El estado y los municipios a través de sus respectivos Centros de Comando y Control, son responsables de recibir las llamadas de la población sobre emergencias y denuncia anónima, registrarlas, derivarlas a las instancias de atención competentes y darles seguimiento en la atención de los eventos.
 
@@ -1286,9 +1286,9 @@ El incumplimiento de estas disposiciones será sancionado conforme a lo establec
 
 El Secretariado Ejecutivo emitirá y publicará las normas técnicas y protocolos de operación relacionados a los Centros de Comando y Control sobre atención a llamadas de emergencia y de denuncia anónima, de despacho de emergencias y de procesos y de definiciones técnicas para los sistemas de videovigilancia.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 52 Bis 3.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los Centros de Comando y Control, y área de adscripción, están obligados a compartir y actualizar diariamente las bases de datos de su sistema de gestión de incidentes, sin importar el origen de apertura de cada folio, así como la información que generen en las líneas de atención de denuncia anónima, en el ámbito de su competencia, de manera desagregada, conforme a la normativa que emita el Secretariado Ejecutivo, y a permitir la interconexión de sus bases de datos con el Sistema Estatal de Información, en los términos de esta Ley y otras disposiciones jurídicas aplicables.
 
@@ -1296,9 +1296,9 @@ Cada Centro de Comando y Control es responsable de la información que comparte 
 
 El Secretariado Ejecutivo puede clasificar, realizar análisis cualitativos y cuantitativos, procesar y realizar publicaciones de los registros de los Centros de Comando y Control para los fines que considere pertinentes en los términos de la presente Ley, en estricto respeto a la protección de datos personales de conformidad con la normativa de la materia.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 52 Bis 4.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los Centros de Comando y Control del estado y los municipios deberán ser certificados y acreditados de conformidad a los estándares y las evaluaciones que emita el Secretariado Ejecutivo, según lo dispuesto en el Capítulo IV del Título Quinto de la Ley General del Sistema Nacional de Seguridad Publica
 
@@ -1580,9 +1580,9 @@ XIV. Sugerir las medidas que estimen pertinentes para el mejoramiento del Servic
 
 XV. Los demás que les confieran las leyes y reglamentos de la materia.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 66 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La remuneración del personal de las instituciones policiales será acorde con la calidad y riesgo de las funciones en sus rangos y puestos respectivos, así como en las misiones que cumplan, las cuales no podrán ser disminuidas durante el ejercicio de su encargo y deberán garantizar un Sistema Estatal de Retiro Digno.
 
@@ -1730,9 +1730,9 @@ XLVII. Resguardar la documentación e información que por razón de sus funcion
 
 XLVIII. Las demás que establezcan las disposiciones legales aplicables y los propios reglamentos de régimen disciplinario de las instituciones de seguridad pública.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones policiales tendrán las funciones siguientes:
 
@@ -1760,9 +1760,9 @@ XI. Proximidad, prevención de las violencias y del delito, vialidad y atención
 
 XII. Las demás que establezcan las disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones policiales contarán, de forma enunciativa más no limitativa, con las unidades administrativas siguientes:
 
@@ -1784,9 +1784,9 @@ VIII. Asuntos internos, y
 
 IX. Consejo de honor y justicia u homólogo.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones policiales de los municipios, cuando cuenten con unidades administrativas y de conformidad con la legislación local aplicable, tendrán las funciones siguientes:
 
@@ -1802,9 +1802,9 @@ V. Las demás que establezcan las disposiciones jurídicas aplicables.
 
 Las policías de los municipios deberán organizarse, estructurarse y distribuirse conforme a las necesidades específicas de su territorio, en los términos que dispongan las legislaciones locales. Asimismo, deberán contar con la certificación institucional correspondiente, de acuerdo con los lineamientos y requisitos que, para tal efecto, establezca el Secretariado Ejecutivo.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68 Bis 3.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones policiales de los municipios podrán ser evaluadas para la obtención de la certificación institucional cuando cumplan con los requisitos siguientes: I. La corporación tenga un estado de fuerza de al menos un policía por cada mil habitantes;
 
@@ -1816,17 +1816,17 @@ IV. Los demás que determine el Consejo Nacional.
 
 Las instituciones policiales de los municipios están obligadas a certificar a su personal, independientemente de si la institución cumple con los requisitos previamente señalados.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68 Bis 4.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las unidades de policía del estado y los municipios, encargadas de la investigación de los delitos se deberán coordinar en los términos de esta Ley y demás disposiciones aplicables para el desempeño de sus funciones.
 
 Las policías de investigación y personas analistas ubicadas dentro de la estructura orgánica de las instituciones de procuración de justicia, y las que presten sus servicios en instituciones penitenciarias se sujetarán a lo dispuesto en el Título Quinto de la Ley General, quedando a cargo de dichas instituciones, en coordinación del Secretariado Ejecutivo, la aplicación de las normas, así como la supervisión y operación de los procedimientos relativos al desarrollo policial.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68 Bis 5.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las policías que presten servicios en instituciones penitenciarias del estado tendrán las funciones siguientes:
 
@@ -1850,9 +1850,9 @@ La certificación institucional de los centros penitenciarios, así como la cert
 
 #### Capítulo I · Generalidades
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El desarrollo de las instituciones de seguridad pública es el conjunto de procesos dirigidos a su fortalecimiento y eficiencia de forma sostenible, con la finalidad de que prevengan, investiguen y persigan los delitos de forma efectiva y que, de esta manera, cumplan con su misión de proteger a la ciudadanía y garantizar el Estado de derecho.
 
@@ -1860,9 +1860,9 @@ Para garantizar su desarrollo, las instituciones de seguridad pública deberán 
 
 El Secretariado Ejecutivo establecerá las bases a las que se sujetarán estos procesos, así como los esquemas de evaluación, certificación y acreditación para garantizar el avance y desarrollo institucional.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 69 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones de seguridad pública deberán emitir la normativa específica para el establecimiento de los procesos de desarrollo, la que deberá incluir, de manera enunciativa, más no limitativa:
 
@@ -1872,9 +1872,9 @@ II. Reglamento del régimen disciplinario, que incluya el catálogo de faltas di
 
 Asimismo, las Instituciones de Seguridad Pública deberán desarrollar un expediente electrónico en donde se registren todos los datos e incidencias relacionadas con el servicio profesional de carrera de sus integrantes.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las personas servidoras públicas adscritas a la Secretaría, al Secretariado Ejecutivo y a las demás instituciones de seguridad pública, incluyendo sus titulares, en el estado serán consideradas personal de seguridad pública y de confianza, por lo que deberán sujetarse a evaluaciones de control de confianza en los términos de esta Ley, las disposiciones que de ella deriven y las demás que les sean aplicables.
 
@@ -1882,9 +1882,9 @@ El personal de seguridad pública disfrutará de las medidas de protección al s
 
 La designación del personal de seguridad pública se realizará en términos de esta Ley y demás normativa aplicable; su remoción será libre, por lo que los efectos de su nombramiento o encargo se podrán dar por terminados en cualquier momento de conformidad con las disposiciones aplicables o en caso de que no acrediten las evaluaciones de control de confianza.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 70 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los servicios que preste el personal de seguridad pública deberán realizarse en condiciones dignas y socialmente útiles, sin discriminación por motivo alguno y tutelando el acceso a las mismas oportunidades, procurando en todo momento la igualdad sustantiva.
 
@@ -1896,9 +1896,9 @@ Los sistemas de seguridad social del personal de seguridad pública deberán con
 
 De conformidad con lo dispuesto en el artículo 123, apartado B, fracción XIII, segundo párrafo, de la Constitución Federal, las autoridades del Estado y los municipios deberán establecer y fortalecer los sistemas de seguridad social, estímulos y reconocimientos, a través de sistemas complementarios que comprendan seguros para sus familias o personas beneficiarias en caso de fallecimiento o incapacidad total o permanente acaecida en el cumplimiento de sus funciones.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 70- Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La promoción es el acto mediante el que se otorga a las personas integrantes de las Instituciones de Seguridad Pública, el grado o el rango inmediato superior al que ostenten, dentro del orden jerárquico previsto en las disposiciones legales aplicables.
 
@@ -1912,9 +1912,9 @@ Al personal que sea promovido, le será ratificada su nueva categoría jerárqui
 
 Para ocupar un grado o rango dentro de las Instituciones de Seguridad Pública, se deberán reunir los requisitos establecidos por esta Ley y las disposiciones normativas aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 70 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El régimen de condecoraciones y reconocimientos es el mecanismo por el que las Instituciones de Seguridad Pública otorgan el reconocimiento público a sus integrantes por actos de servicio meritorios o por su trayectoria ejemplar, para fomentar la calidad y efectividad en el desempeño del servicio, incrementar las posibilidades de promoción y desarrollo de sus integrantes, así como fortalecer su identidad institucional.
 
@@ -1928,9 +1928,9 @@ MARTES 30 DE DICIEMBRE DE 2025)
 
 #### Capítulo II · Servicio Profesional de Carrera
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El servicio profesional de carrera de las Instituciones de Seguridad Pública es el sistema integral de carácter obligatorio y permanente, conforme al que se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, registro, profesionalización, certificación individual, permanencia, promoción, reconocimiento, reingreso y terminación del servicio de las personas integrantes de las instituciones de seguridad pública en los tres órdenes de gobierno.
 
@@ -1938,9 +1938,9 @@ Se basará en el respeto irrestricto de la dignidad de las personas, con un enfo
 
 Para la vigilancia de su desarrollo y cumplimiento, el Secretariado Ejecutivo concentrará la información de los distintos servicios de carrera de las instituciones de seguridad pública.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los fines del servicio profesional de carrera son::
 
@@ -1954,9 +1954,9 @@ IV. Instrumentar e impulsar la capacitación y profesionalización permanente de
 
 V. Los demás que establezcan la presente Ley y otras disposiciones legales aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 72 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La antigüedad de las personas integrantes de las instituciones policiales se clasificará y computará, de la forma siguiente:
 
@@ -1964,9 +1964,9 @@ I. Antigüedad en el servicio, a partir de la fecha de su ingreso a la instituci
 
 II. Antigüedad en el grado, a partir de la fecha señalada en la constancia o patente de grado correspondiente.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El servicio profesional de carrera de las instituciones policiales comprende el grado policial, la antigüedad, las insignias, condecoraciones, los estímulos y reconocimientos obtenidos, el resultado de los procesos de promoción, así como el registro de los correctivos disciplinarios y sanciones que, en su caso, haya acumulado la persona integrante.
 
@@ -2018,9 +2018,9 @@ III. Oficiales, y
 
 IV. Escala Básica.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las categorías previstas en el artículo anterior considerarán, al menos las jerarquías siguientes:
 
@@ -2066,15 +2066,15 @@ Con base en las categorías jerárquicas señaladas en la presente Ley, los titu
 
 Las instituciones estatales deberán satisfacer, como mínimo, el mando correspondiente al octavo grado de organización jerárquica.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 77 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Se considera escala de rangos policiales a la relación que contiene a todas las personas integrantes de las instituciones policiales y los ordena en forma descendente de acuerdo con su categoría, jerarquía, división, servicio, antigüedad y demás elementos.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 77 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los niveles escalafonarios y procedimientos de ascenso dentro del servicio profesional de carrera de las Instituciones de Procuración de Justicia, se deberán establecer en sus propias leyes.
 
@@ -2094,21 +2094,21 @@ La remuneración del personal de las instituciones policiales será acorde con l
 
 De igual forma, las personas titulares de las instituciones policiales tanto del Estado como de los municipios, deberán establecer sistemas de seguros para los familiares de los policías, que contemplen el fallecimiento y la incapacidad total o permanente acaecida en el cumplimiento de sus funciones.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El reclutamiento es el proceso a cargo de las Instituciones de Seguridad Pública, mediante el que, a través de convocatorias públicas, se busca y convoca a personas candidatas potencialmente calificadas para ocupar las plazas vacantes dentro de estas.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El reclutamiento es el proceso a cargo de las instituciones de seguridad pública, mediante el que, a través de convocatorias públicas, se busca y convoca a personas candidatas potencialmente calificadas que cubran el perfil y los demás requisitos establecidos en esta, para ocupar una plaza, vacante o de nueva creación.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El reclutamiento tiene por objeto:
 
@@ -2120,9 +2120,9 @@ III. Establecer los criterios que permitan la captación de personas aspirantes 
 
 IV. Difundir las convocatorias que contengan los requisitos de ingreso a las instituciones de seguridad pública.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis 3.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 En el proceso de reclutamiento, se vigilará que se lleven a cabo las etapas siguientes:
 
@@ -2136,15 +2136,15 @@ IV. Evaluaciones, y
 
 V. Publicación y difusión de resultados de las evaluaciones.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis 4.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La convocatoria es un instrumento administrativo mediante el cual se publican las bases para el ingreso y promoción en la Carrera Policial.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis 5.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La convocatoria a que hace referencia el artículo anterior deberá ser publicada y difundida en los lugares más visibles, en los medios de comunicación electrónicos oficiales y en el portal oficial de las instituciones de seguridad pública, así como en los demás que determinen los órganos colegiados vigilantes de la Carrera Policial, y contendrá como mínimo los aspectos siguientes:
 
@@ -2164,9 +2164,9 @@ VII. El calendario de actividades a realizar, que comprenderá la aplicación de
 
 VIII. El documento de manifestación expresa, de conformidad para someterse a las evaluaciones de control de confianza y de más procesos a que se refieren las disposiciones aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 79 Bis 6.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La convocatoria podrá ser pública y abierta o cerrada, dirigida a toda persona aspirante que cumpla con los requisitos, y que desee ingresar a las instituciones de seguridad pública o en su caso, participar en los procesos de promoción respectivos, cuidando que en la misma no exista discriminación por razón de sexo, género, religión, estado civil, origen étnico o condición social, o cualquier otra que viole el principio de equidad e igualdad de oportunidades.
 
@@ -2178,9 +2178,9 @@ La selección es el proceso que consiste en elegir, de entre las personas aspira
 
 Dicho proceso comprende el periodo de los cursos de formación o capacitación y concluye con la resolución de las instancias previstas en la Ley sobre las personas aspirantes aceptadas, las que, durante el proceso y hasta en tanto no sean admitidas, no tendrán ningún tipo o vínculo jurídico o administrativo con la institución respectiva.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El ingreso es el procedimiento de integración de los candidatos a la estructura institucional y tendrá verificativo al concluir la etapa de formación inicial o capacitación en las academias o institutos de capacitación policial, el periodo de prácticas correspondiente y acrediten el cumplimiento de los requisitos previstos en la presente Ley, por lo que las personas aspirantes deberán cumplir con los requisitos siguientes:
 
@@ -2214,9 +2214,9 @@ XIV. No estar declarada persona deudora alimentaria morosa, y
 
 XV. Los demás que establezcan otras disposiciones legales aplicables.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La permanencia es el resultado del cumplimiento constante de los requisitos establecidos en la presente Ley para continuar en el servicio activo, por lo que las personas integrantes del servicio policial deberán cumplir con los requisitos siguientes:
 
@@ -2276,9 +2276,9 @@ II. Antigüedad en el grado, a partir de la fecha señalada en la constancia o p
 
 La antigüedad contará hasta el momento en que esta calidad deba determinarse para los efectos de la Carrera Policial.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La terminación de la Carrera Policial se dará por las causas siguientes:
 
@@ -2290,9 +2290,9 @@ III. Procedimiento disciplinario, el cual comprenderá las causas ordinarias y e
 
 La terminación de la Carrera Policial se sujetará a lo dispuesto en las leyes y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 86 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los procedimientos de separación y remoción se sujetarán a las leyes y normas aplicables, que comprenderán cuando menos los siguientes aspectos:
 
@@ -2320,23 +2320,23 @@ Al concluir el servicio se deberá entregar a la persona servidora pública desi
 
 En el caso de terminación de la Carrera Policial por incapacidad permanente o por muerte, la Institución de Seguridad Pública deberá garantizar, al menos, pensión por invalidez o vida, seguros para sus familias y personas beneficiarias, apoyo para gastos funerarios, asistencia médica y de rehabilitación, según sea el caso.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 86 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las personas integrantes de las Instituciones de Seguridad Pública que hayan alcanzado las edades límite para la permanencia, previstas en las disposiciones que las rijan, podrán ser reubicadas, sin discriminación, a consideración de las instancias, en otras áreas de los servicios de las propias instituciones.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 86 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 En caso de que los órganos jurisdiccionales determinen que la resolución por la que se impone la separación o remoción es injustificada, la institución respectiva solo estará obligada a la indemnización y al otorgamiento de las prestaciones a que tenga derecho la persona destituida, sin que en ningún caso proceda su reinstalación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiese promovido, de conformidad con el artículo 123, Apartado B, fracción XIII, de la Constitución Federal. Tal circunstancia será inscrita en el registro nacional correspondiente.
 
 Las legislaciones correspondientes establecerán la forma para calcular la cuantía de la indemnización que, en su caso, deba cubrirse.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 86 Bis 3.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las solicitudes de reingreso al servicio profesional de carrera se analizarán y, en su caso, se concederán siempre y cuando el motivo de la baja haya sido por renuncia. En el caso de que el personal haya renunciado, la existencia de sanciones posteriores que resulten de procedimientos iniciados durante el tiempo que prestaba sus servicios no será impedimento para registrarlas en su expediente personal. Las Instituciones de Seguridad Pública deberán establecer su propia normativa para tal efecto la que deberá considerar al menos los requisitos de ingreso establecidos en el artículo 81.
 
@@ -2432,9 +2432,9 @@ El personal de confianza de las unidades administrativas del Sistema Estatal, de
 
 #### Capítulo III · Profesionalización
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El programa rector de profesionalización es el instrumento en el que se establecen los lineamientos, programas, las actividades y los contenidos mínimos para la profesionalización de las personas que integran las instituciones de seguridad pública. Deberá de desarrollarse de forma transversal con perspectiva de género, de derechos humanos, de interés superior de la niñez, de interculturalidad e interseccionalidad. Dicho programa deberá fomentar, en todo momento, la prevención de violaciones a derechos humanos, del ejercicio de violencia contra las mujeres, los niños, niñas y adolescentes, los adultos mayores y del maltrato animal. Además, incluirá programas específicos en formación cívica y ética, responsabilidades de las personas servidoras públicas y valores inherentes a la seguridad pública, la procuración de justicia y el cuidado de la población.
 
@@ -2558,9 +2558,9 @@ Los resultados de los procesos de evaluación y los expedientes que se formen co
 
 #### Capítulo IV · Régimen disciplinario
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El régimen disciplinario es el conjunto de normas, principios y procedimientos que regulan la conducta del personal de las Instituciones de Seguridad Pública, con el propósito de garantizar el cumplimiento de sus obligaciones, la observancia de valores éticos y el respeto a los derechos humanos. Dentro del mismo se establecen las faltas disciplinarias, las sanciones, los correctivos y los mecanismos para su aplicación, asegurando el debido proceso y promoviendo la integridad, la transparencia y la confianza ciudadana en dichas instituciones.
 
@@ -2586,15 +2586,15 @@ Las instituciones de Seguridad Pública establecerán unidades a las que el púb
 
 El incumplimiento de los requisitos de permanencia no será considerado una falta disciplinaria, por lo que no dará lugar a la imposición de correctivos o sanciones previstas en el régimen disciplinario. Dicho incumplimiento deberá ser tramitado mediante el procedimiento de separación del servicio, conforme a lo establecido en esta Ley y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 98 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El régimen disciplinario de todas las instituciones de seguridad pública será el aplicable ante el incumplimiento de sus obligaciones previstas en la presente Ley o las que estén contenidas en otras normas.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 98 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El incumplimiento de las obligaciones de las personas integrantes de las instituciones de seguridad pública, señaladas en el presente título dará lugar a la imposición de:
 
@@ -2604,17 +2604,17 @@ II. Sanciones.
 
 #### Capítulo V · Comisión de Honor y Justicia y Comisión del Servicio Profesional de Carrera Policial
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 99.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La Comisiones de Honor y Justicia y del Servicio Profesional de Carrera Policial de las instituciones de seguridad pública, son instancias colegiadas para conocer, resolver, en sus respectivos ámbitos de competencia, toda controversia que se suscite con relación a los procedimientos del régimen disciplinario y de la Carrera Policial, respectivamente, e imponer las sanciones que correspondan.
 
 Su estructura, y funcionamiento organización se establecerá en su reglamento específico.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 99 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las sanciones disciplinarias son medidas previstas por la ley para el personal integrante de las instituciones de seguridad pública que incurra en las conductas sancionadas por el régimen disciplinario o en el incumplimiento de sus obligaciones. Las sanciones aplicables serán proporcionales a la gravedad de la falta y consistirán en:
 
@@ -2626,17 +2626,17 @@ III. Remoción, para las faltas graves que impliquen una afectación sustancial 
 
 En la imposición de sanciones se deberá tomar en cuenta el impacto en el servicio, grado de dolo o negligencia, y reincidencia. Asimismo, se deberán respetar los principios de legalidad, proporcionalidad, debido proceso y presunción de inocencia, y será independiente de las responsabilidades civiles, penales o administrativas que pudieran derivarse.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 99 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las faltas deberán clasificarse en graves y no graves, conforme a los criterios establecidos por la normativa interna de cada institución de seguridad pública, la que deberá establecer de manera expresa y específica esta clasificación y las sanciones aplicables a cada falta, en estricto apego a los principios de legalidad y proporcionalidad.
 
 Con independencia de la clasificación que se haga en la normativa aplicable, constituye falta grave el incumplimiento de las conductas a que se refieren el párrafo segundo, las fracciones XIV, XLIII, XLIV, XLV del artículo 68.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 99 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las conductas vinculadas a la violencia de género, el acoso y el hostigamiento sexual, en cualquiera de sus modalidades, deberán ser investigadas y sancionadas con perspectiva de género, garantizando el principio de debida diligencia, confidencialidad, no revictimización y el derecho de las víctimas a una reparación adecuada, con independencia de la responsabilidad administrativa o penal que se configure.
 
@@ -2644,9 +2644,9 @@ Las instituciones deberán contar con lineamientos, procedimientos y protocolos 
 
 Con independencia de la investigación o procedimiento administrativo, cuando las conductas constituyan la probable comisión de un delito, las autoridades que investiguen o substancien el procedimiento darán vista al Ministerio Público sin dilación y aplicando en todo momento la perspectiva de género.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 99 Bis 3.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El procedimiento sancionador deberá constar de las siguientes etapas:
 
@@ -2662,9 +2662,9 @@ V. Cierre de instrucción y resolución.
 
 Las autoridades disciplinarias deberán resolver los procedimientos disciplinarios en un plazo no mayor a seis meses, contado a partir de la fecha de inicio formal del procedimiento. La inobservancia injustificada de este plazo será causa de responsabilidad administrativa.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 99 Bis 4.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La autoridad encargada de sustanciar el procedimiento administrativo será distinta de aquella que investigue y de la que resuelva. Será responsable de dictar el acuerdo de inicio, así como de realizar el emplazamiento correspondiente, de la recepción, admisión o desechamiento, preparación y desahogo de pruebas, y de la conducción de la audiencia única y el cierre de instrucción. La autoridad sustanciadora del procedimiento disciplinario sancionador será distinta de aquella que tramite la separación del cargo por incumplimiento de requisitos de permanencia, la que estará a cargo de las instancias responsables del servicio profesional de carrera.
 
@@ -2700,9 +2700,9 @@ y la Comisión del Servicio Profesional de Carrera Policial
 
 El superior jerárquico inmediato del personal policial presunto infractor enviará sin demora por escrito ante el área de asuntos internos correspondiente, las denuncias cuando en su concepto, y habida cuenta de la naturaleza de los hechos denunciados, deba generarse la instancia del Comisión de Honor y Justicia.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los correctivos disciplinarios son medidas impuestas de manera fundada y motivada por la persona superior jerárquica que ejerza el mando directo sobre personal que cometa faltas que, por su naturaleza, no ameriten sanción administrativa. Su finalidad es preservar la disciplina, el respeto, el orden y la adecuada prestación del servicio, asegurando el cumplimiento de los deberes y obligaciones concernientes a este personal. Su aplicación debe ser legal, proporcional y necesaria, dejando registro documental del mismo, por lo que el personal de las instituciones policiales podrá ser objeto de la imposición de correctivos disciplinarios que serán al menos:
 
@@ -2736,15 +2736,15 @@ Los correctivos disciplinarios previstos, podrán ser impuestos por el superior 
 
 La imposición de las sanciones que determinen las autoridades correspondientes se hará con independencia de las que correspondan por responsabilidad civil, penal o administrativa, en que incurra el personal de las instituciones policiales de conformidad con la legislación aplicable.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 106 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El área de asuntos internos de las instituciones de seguridad pública podrá especializarse por materia, grado o territorio. Tendrá facultades de supervisión y verificación de los servicios y del cumplimiento normativo, así como para iniciar y tramitar investigaciones sobre conductas sancionables, en cuyo caso, una vez concluida la investigación, y previa garantía de audiencia, remitirá al órgano colegiado competente para el inicio del procedimiento sancionador correspondiente.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 106 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El área de asuntos internos y el órgano colegiado de honor y justicia podrán aplicar medidas precautorias y medidas cautelares, con los siguientes propósitos:
 
@@ -2822,15 +2822,15 @@ La determinación que decrete la caducidad será dictada por la autoridad a quie
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Con el objeto de recopilar, suministrar, intercambiar, sistematizar, consultar, analizar, actualizar, preservar y utilizar la información que diariamente generen las instituciones de Seguridad Pública, se establece un Sistema Estatal de Información, que será operado por personal del Centro Estatal de Información e inteligencia Policial, quien a su vez se coordinará con las instituciones de seguridad pública para suministrar la información a la Base de Datos, conforme a los lineamientos establecidos en la Ley de Uso de Tecnologías.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Sistema Estatal de Información es un conjunto integrado, organizado y sistematizado de registros y bases de datos Estatales. Se compone por elementos metodológicos y procedimentales que permiten a las Instituciones de Seguridad Pública su consulta e interconexión para el desempeño de sus funciones y el ejercicio de sus atribuciones en el marco de sus facultades, a través de las acciones de suministro, integración, registro, sistematización, actualización e intercambio de información.
 
@@ -2838,17 +2838,17 @@ El Sistema Estatal de Información tendrá por objeto ser el sistema en el que l
 
 El Sistema Estatal de Información se vinculará con el Sistema Nacional de Inteligencia en materia de seguridad pública, previsto en el artículo 21 de la Constitución Federal. El Sistema Estatal de Información será regulado por el Secretariado Ejecutivo, quien emitirá los lineamientos generales y metodología de alimentación correspondientes a cada base de datos y registro Estatales que lo conforman.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112 Bis 1.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las Instituciones de Seguridad Pública, ya sean policiales, de procuración de justicia o penitenciarias, tendrán acceso a la información contenida en los registros y bases de datos del Sistema Estatal de Información, para el ejercicio de sus funciones de prevención, investigación y persecución de los delitos, reinserción social de personas sentenciadas, la sanción de las infracciones administrativas, o aquellas que lleven a cabo como auxiliares en el ejercicio de dichas funciones, de acuerdo con la normativa aplicable.
 
 El acceso al Sistema Estatal de Información estará condicionado al cumplimiento de esta Ley, los acuerdos generales, convenios y las demás disposiciones aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112 Bis 2.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La Secretaría contará con las siguientes atribuciones en relación con el Sistema Estatal de Información:
 
@@ -2868,9 +2868,9 @@ VII. Diseñar, implementar y evaluar los programas de capacitación para el uso 
 
 VIII. Las demás que determinen las normativas aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112 Bis 3.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Secretariado Ejecutivo contará con las siguientes atribuciones en relación con el Sistema Estatal de Información:
 
@@ -2890,9 +2890,9 @@ La regulación de los registros estatales, incluyendo los lineamientos específi
 
 La información proporcionada por las instituciones de procuración de justicia para la integración de los Registros Estatales no implica una afectación a su autonomía.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112 Bis 4.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones de procuración de justicia deberán compartir al Sistema Estatal de Información la información necesaria para integrar el Registro Estatal de Eficiencia Ministerial de conformidad con los lineamientos que al efecto emita el Secretariado Ejecutivo.
 
@@ -2914,15 +2914,15 @@ VII. Las demás que determinen las normativas aplicables y el Consejo Estatal. E
 
 El tratamiento de datos personales deberá apegarse al cumplimiento de las disposiciones jurídicas en la materia.
 
-*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 112 Bis 5.
+
+*ADICIONADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las bases de datos constituyen subconjuntos sistematizados de la información contenida en el Sistema Estatal de Información que comparten las Instituciones de Seguridad Pública relativa a la incidencia delictiva, las investigaciones, órdenes de detención y aprehensión, órdenes de protección para mujeres, adolescentes, niñas y niños, procesos penales, sentencias o ejecución de penas, y aquellas que determine el Consejo Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Sistema Estatal de Información, estará integrado por una Base de Datos con los registros estatales y municipales siguientes:
 
@@ -3022,9 +3022,9 @@ XXXI. De Vehículos Robados y Recuperados, y
 
 XXXII. Los demás necesarios para la operación del Sistema Estatal.
 
-*REFORMADO; P.O. EDICIÓN No. 71 ALCANCE VII, MARTES 03 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 114.
+
+*REFORMADO; P.O. EDICIÓN No. 71 ALCANCE VII, MARTES 03 DE SEPTIEMBRE DE 2024*
 
 La utilización de los registros del Sistema Estatal de Información de Seguridad Pública, se hará bajo los más estrictos principios de confidencialidad, consulta y utilización por parte de los servidores públicos en el ejercicio de funciones oficiales, previa asignación de cuenta de usuario que el Centro Estatal de Información e Inteligencia Policial gestione ante la instancia competente, conforme a los lineamientos establecidos en la Ley de Uso de Tecnologías.
 
@@ -3032,9 +3032,9 @@ La utilización de los registros del Sistema Estatal de Información de Segurida
 
 La persona titular de la Secretaría dictará las medidas necesarias, además de las ya previstas en la Ley, para la integración y preservación de la información administrada y sistematizada mediante los instrumentos de información sobre seguridad pública.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las Instituciones de Seguridad Pública, ya sean policiales, de procuración de justicia, penitenciarias o cualquier otra, estarán obligadas a compartir y actualizar diariamente la información que generen en el ámbito de su competencia, de manera desagregada, conforme a la normativa que emita el Secretariado Ejecutivo, y a permitir la alimentación de sus bases de datos con el Sistema Estatal de Información, en los términos de esta Ley y otras disposiciones jurídicas aplicables.
 
@@ -3054,23 +3054,23 @@ Las instituciones de Seguridad Pública, realizarán los trabajos para lograr la
 
 #### Capítulo II · Registro Administrativo de Detenciones
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Registro Estatal de Detenciones forma parte del Sistema Estatal de Información, por lo que podrá ser utilizado por el Centro Estatal de Información e inteligencia Policial en los términos previstos por la Ley Nacional del Registro de Detenciones y la presente Ley.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El personal policial que realice detenciones, deberá dar aviso administrativo de inmediato al Centro Estatal de Información e inteligencia Policial a través del Registro Administrativo de Detenciones, quien a su vez informará al Centro Nacional de Información, de conformidad con lo establecido en la Ley Nacional del Registro de Detenciones
 
 #### Capítulo III · Informe Policial Homologado
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 120.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El personal policial que realice una detención deberá elaborar el Informe Policial Homologado, en el que se registrarán las actividades e investigaciones realizadas, debiendo describir los hechos con objetividad, exhaustividad y veracidad, para su presentación obligatoria ante el Ministerio Público.
 
@@ -3096,9 +3096,9 @@ La Base de Datos deberá contar, al menos, con el reporte de la ficha de identif
 
 #### Capítulo V · Registro Estatal de Personal de Seguridad Pública
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Registro Estatal de Personal de Seguridad Pública y privada integrará información actualizada del personal de seguridad pública estatales, municipales, del Instituto de la Policía Estatal del Estado y de Seguridad Privada.
 
@@ -3276,15 +3276,15 @@ El Reglamento que al efecto se expida establecerá la instancia, mecanismos y pr
 
 #### Capítulo Único
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Para efectos de esta Ley, se consideran instalaciones estratégicas, a los espacios, inmuebles, construcciones, muebles, equipo y demás bienes, destinados al funcionamiento, mantenimiento y operación de las actividades consideradas como estratégicas por la Constitución Federal, así como de aquellas que tiendan a mantener la integridad, estabilidad y permanencia del Estado mexicano, en términos de la Ley de Seguridad Nacional.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El estado y los municipios coadyuvarán en la protección y desarrollo de las acciones necesarias para la vigilancia de las instalaciones estratégicas y para garantizar su integridad y operación.
 
@@ -3292,9 +3292,9 @@ El estado y los municipios coadyuvarán en la protección y desarrollo de las ac
 
 El resguardo de las instalaciones estratégicas estatales queda a cargo del Estado, por conducto de la Secretaría, que se coordinará con las Instituciones de Seguridad Pública correspondientes por razón del territorio en el ejercicio de esta función, las cuales garantizarán la seguridad perimetral y el apoyo operativo en caso necesario.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 141.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 El Consejo Estatal establecerá, para los fines de seguridad pública, los casos, condiciones y requisitos necesarios para el bloqueo de las señales de telefonía celular en las instalaciones de carácter estratégico y en los centros penitenciarios federales y de las entidades federativas, cualquiera que sea su denominación.
 
@@ -3314,9 +3314,9 @@ Las decisiones que en ese sentido emita el Consejo Estatal, deberán ser ejecuta
 
 La función de seguridad pública no podrá ser objeto de concesión a particulares. El Estado y los municipios en el ámbito de su competencia, podrán prestar el servicio de seguridad a personas o instituciones, previo el pago de los derechos correspondientes, y con base en las modalidades y características que se deriven de la Ley.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las instituciones policiales podrán contar con cuerpos de policía de carácter complementario o auxiliar de la función de seguridad pública y tendrán por objeto prestar servicios especializados de custodia, vigilancia, traslado, guardia y seguridad de personas, bienes, valores e inmuebles, a dependencias, entidades y órganos públicos de los tres órdenes de gobierno; a instituciones privadas y a todas aquellas personas físicas y morales que requieran de sus servicios.
 
@@ -3368,9 +3368,9 @@ Los recursos que se programen, presupuesten y aporten a las autoridades del Esta
 
 #### Capítulo Único · Servicios de Seguridad Privada
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 151.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Además de cumplir con las disposiciones de la Ley Federal de Armas de Fuego y Explosivos, las personas físicas o morales que presten servicios de seguridad privada bajo las modalidades y submodalidades previstas en la normativa que regula la materia, deberán obtener la autorización correspondiente, acorde a lo siguiente:
 
@@ -3380,21 +3380,21 @@ II. Para el caso de que los servicios de seguridad privada se presten en dos o m
 
 Para la obtención de las autorizaciones, ya sean de carácter local o federal, no se podrán exigir más requisitos que aquellos previstos en la normativa que regule la materia.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Los servicios de seguridad privada son auxiliares a la función de seguridad pública. Las prestadoras de servicios de seguridad privada coadyuvarán con las autoridades y las Instituciones de Seguridad Pública en situaciones de urgencia, desastre o cuando así lo solicite la autoridad competente de los tres órdenes de gobierno, de acuerdo con sus capacidades y dentro del marco de su autorización.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 Las personas físicas y morales que presten servicios de seguridad privada; se regirán, en lo conducente, por la presente Ley y la normativa que regule la materia, incluyendo los principios de actuación y desempeño y la obligación de compartir con el Centro Estatal de Información, los datos para el registro de su personal y equipo, así como la información estadística que corresponda.
 
-*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. EDICIÓN No.104 ALCANCE XII, MARTES 30 DE DICIEMBRE DE 2025*
 
 La normativa en la materia establecerá la forma en la que las prestadoras de servicios de seguridad privada acreditarán las evaluaciones y, de ser el caso, los controles de confianza aplicados a su personal operativo.
 

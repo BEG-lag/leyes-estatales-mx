@@ -1760,9 +1760,9 @@ Disciplina El régimen disciplinario de los Centros de Reinserción Social se di
 
 Corrección disciplinaria Los internos no serán corregidos disciplinariamente sino en los casos y con las sanciones administrativas establecidas en el Reglamento respectivo, en un marco de respeto irrestricto a los derechos humanos de las personas.
 
-*ADICIONADO P.O. EDICIÓN No. 104 ALCANCE XIII, DE FECHA MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 173 Bis.
+
+*ADICIONADO P.O. EDICIÓN No. 104 ALCANCE XIII, DE FECHA MARTES 30 DE DICIEMBRE DE 2025*
 
 Faltas disciplinarias en materia de extorsión. Sin perjuicio de las disposiciones que establezca el reglamento respectivo, se considerarán faltas graves las conductas realizadas por personas internas o por el personal de los Centros de Reinserción Social que faciliten, toleren o encubran la comisión del delito de extorsión desde el interior de los centros, así como:
 

@@ -96,9 +96,9 @@ La Comisión elaborará los manuales y protocolos de seguridad de las medidas de
 
 El Comité, es el órgano técnico y auxiliar de la Comisión, para la recepción de las solicitudes de medidas de prevención y de protección, el cual de manera inmediata podrá emitirlas y auxiliar a la persona beneficiaria si ésta lo desea, para que presente la correspondiente denuncia ante la autoridad competente por el delito de que se trate. El otorgamiento de medidas no estará condicionado a la presentación de denuncia ante autoridad competente.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 El Comité se integrará por cuatro personas expertas en materia de evaluación de riesgos y protección, una de ellas deberá serlo en la defensa de derechos humanos; asimismo, una o un representante de la Comisión Estatal de Seguridad, de la Fiscalía General del Estado y de la Secretaría de Gobierno; quienes contarán con atribuciones para la implementación de las medidas de prevención y de protección.
 

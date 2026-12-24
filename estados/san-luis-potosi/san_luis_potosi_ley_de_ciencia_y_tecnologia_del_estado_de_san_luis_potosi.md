@@ -103,15 +103,15 @@ VI. Apoyar la formación de recursos humanos de alto nivel académico, y
 
 VII. Realizar aquellas otras actividades que se prevengan en esta Ley o en otros ordenamientos, y que tengan como finalidad alcanzar el desarrollo municipal a través de las acciones relacionadas con el fortalecimiento y la promoción de la investigación científica y tecnológica.
 
-*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
-
 ### TITULO TERCERO · DE LOS PRINCIPIOS ORIENTADORES PARA EL FORTALECIMIENTO DE LA ACTIVIDAD CIENTIFICA, TECNOLOGICA Y DE INNOVACIÓN
+
+*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 19 DE JULIO DE 2017*
-
 ###### ARTICULO 7°.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2017*
 
 Los principios que regirán los apoyos que el COPOCYT y los municipios otorguen para fortalecer y fomentar la investigación científica, el desarrollo tecnológico y la innovación en general y, en particular, las acciones, proyectos y programas de investigación científica y tecnológica, serán los siguientes:
 
@@ -153,15 +153,15 @@ XVIII. La creación y el fortalecimiento de espacios para divulgar la actividad 
 
 XIX. Todas las opiniones, propuestas o sugerencias que emita la sociedad durante los procesos de consulta en materia de investigación, desarrollo tecnológico e innovación, serán sistematizadas, evaluadas y consideradas en lo conducente.
 
-*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
-
 ### TITULO CUARTO · INSTRUMENTOS DE APOYO A LA INVESTIGACION, EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN
+
+*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 19 DE JULIO DE 2017*
-
 ###### ARTICULO 8°.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2017*
 
 El Ejecutivo del Estado, a través del COPOCYT, apoyará la investigación científica, tecnológica y de innovación mediante los siguientes instrumentos:
 
@@ -197,39 +197,39 @@ X. La organización y desarrollo de la feria anual de innovación, ciencia y tec
 
 XI. El seguimiento a los proyectos viables a que se refiere la fracción anterior, en coordinación con sus titulares, impulsando su mejoramiento, registro y difusión.
 
-*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
-
 #### CAPITULO II · Del Financiamiento y de los Fondos para la Investigación, el Desarrollo Tecnológico y la Innovación)
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
+*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
 
 ###### ARTÍCULO 9°.
 
-El Estado deberá considerar en sus programas y presupuestos, las acciones y los recursos necesarios para el fortalecimiento de la investigación científica, el desarrollo tecnológico, y la innovación en general y, en particular, para el eficaz cumplimiento de los objetivos de esta Ley.
-
 *REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
+El Estado deberá considerar en sus programas y presupuestos, las acciones y los recursos necesarios para el fortalecimiento de la investigación científica, el desarrollo tecnológico, y la innovación en general y, en particular, para el eficaz cumplimiento de los objetivos de esta Ley.
+
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 El Ejecutivo del Estado proveerá los recursos materiales y financieros necesarios para la creación de los fondos institucionales, así como para el funcionamiento administrativo y operativo del COPOCYT.
 
 El gasto estatal en materia de fomento a la investigación científica y tecnológica tendrá como referente el 1% del PIB del Estado de San Luis Potosí, compuesto por fondos públicos y privados, invertidos en investigación científica y desarrollo tecnológico, tal como lo sugiere la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 El Ejecutivo del Estado, a través de sus dependencias y entidades, aportará recursos para la creación y operación de fondos destinados a financiar la realización de actividades de fomento a la cultura científica, la formación de recursos humanos, y el desarrollo de proyectos de investigación científica, desarrollo tecnológico, e innovación.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 Los fondos a que se refiere este Capítulo deberán precisar el instrumento jurídico que los constituya, tales como fideicomisos, convenios de coordinación o concertación, y cualquier figura prevista en otras disposiciones jurídicas aplicables; también se deberán precisar sus reglas de operación.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 Los fondos a que se refiere este Capítulo contarán con un Comité Técnico y de Administración, se regirán por el presente Ordenamiento y, además, podrán tener las siguientes modalidades:
 
@@ -253,23 +253,23 @@ V. Los derivados de las multas electorales.
 
 *DEROGADO, P.O. 14 DE ABRIL DE 2023*
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 Los fondos institucionales son los recursos que el Ejecutivo del Estado otorga al COPOCYT para fomentar, impulsar, desarrollar y fortalecer la investigación científica, tecnológica, y de innovación en la Entidad; éstos se regirán por los principios que establece el artículo 7° de esta Ley.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 Los fondos sectoriales son aquellos recursos que se obtengan a través de la firma de convenios entre el COPOCYT y las dependencias y entidades de la administración pública estatal; éstos se destinarán exclusivamente a la realización de investigaciones científicas, desarrollos tecnológicos o de innovación que requiera el sector de que se trate.
 
 Los recursos de estos fondos deberán provenir del presupuesto autorizado para ese efecto a la dependencia o entidad interesada; éstos serán aplicables durante la subsistencia del convenio y no tendrán carácter de regularizables. Asimismo, podrán integrarse con aportaciones complementarias del sector privado.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 Los fondos internacionales son los recursos que provienen de convenios de cooperación internacional, que se establezcan y operen en los términos de los convenios específicos celebrados.
 
@@ -279,25 +279,25 @@ Los fondos mixtos son aquellos recursos que se convengan entre el Ejecutivo del 
 
 Para el establecimiento y operación de estos fondos deberá aplicarse lo establecido en los artículos 19 y 20 de esta Ley.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 El COPOCYT podrá convenir con los municipios del Estado el establecimiento y operación de fondos mixtos de apoyo a la investigación científica, al desarrollo tecnológico, y a la innovación. Estos fondos podrán incluir actividades de fomento a la cultura científica, la formación de recursos humanos de alto nivel, y el desarrollo de proyectos de investigación científica, desarrollo tecnológico e innovación y, además, se integrarán y desarrollarán con aportaciones de las partes, en la proporción que en cada caso se convenga.
 
 Para el establecimiento y operación de estos fondos deberá aplicarse lo establecido en los artículos, 19, y 20, de esta Ley.
 
-*ADICIONADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 18 BIS.
+
+*ADICIONADO, P.O. 14 DE ABRIL DE 2023*
 
 Los recursos derivados de las multas electorales, son aquellos recursos obtenidos por la aplicación de sanciones económicas derivadas de infracciones cometidas por los sujetos del régimen sancionador electoral a que hace referencia los artículos, 458 fracción VIII de la Ley General de Instituciones y Procedimientos Electorales; 35, y 452, de la Ley Electoral del Estado de San Luis Potosí.
 
 Estos recursos se operarán mediante el instrumento jurídico que lo constituya.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 El establecimiento, aplicación y operación de los diversos fondos que se constituyan para la investigación científica, el desarrollo tecnológico y la innovación, se sujetarán a las prioridades y necesidades estatales y, además, a los criterios de viabilidad, pertinencia, permanencia de recursos, legalidad y transparencia.
 
@@ -315,9 +315,9 @@ V. En las reglas de operación del instrumento jurídico que constituya el fondo
 
 VI. La celebración de los instrumentos jurídicos del COPOCYT, relacionados con los fondos a que se refiere el presente capítulo, requerirán de la aprobación de su órgano de gobierno.
 
-*REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 Los fondos se sujetarán a las siguientes disposiciones:
 
@@ -333,9 +333,9 @@ V. Se sujetarán a las medidas de control y auditoría gubernamental que determi
 
 VI. El objeto de cada fondo, invariablemente, será el otorgamiento de apoyos y financiamiento para actividades directamente vinculadas a la investigación científica, el desarrollo tecnológico y la innovación; becas y formación de recursos humanos especializados; desarrollo de proyectos de investigación científica, desarrollo tecnológico, innovación y modernización tecnológica; el registro nacional o internacional de los derechos de propiedad intelectual que se generen; la vinculación de la ciencia y la tecnología con los sectores productivos y de servicios; la divulgación de la ciencia, la tecnología y la innovación; la creación, desarrollo o consolidación de grupos de investigadores o centros de investigación, así como para otorgar estímulos y reconocimientos a investigadores y tecnólogos, asociados a la evaluación de sus actividades y resultados.
 
-*ADICIONADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 20 BIS.
+
+*ADICIONADO, P.O. 14 DE ABRIL DE 2023*
 
 El Comité Técnico y de Administración del fondo derivado de las multas electorales, a que se refiere la fracción V del artículo 13 de esta Ley, se conformará por trece miembros propietarios y sus respectivos suplentes, quienes tendrán derecho de voz y voto, y estará integrado por:
 
@@ -365,9 +365,9 @@ Todas las personas titulares deberán nombrar a quien les supla, en los término
 
 Los recursos de origen fiscal, los autogenerados, los de terceros o cualesquiera otros que ingresen a los fondos que se establezcan conforme a lo dispuesto en esta Ley, no se revertirán en ningún caso al gobierno estatal o federal. A la terminación del contrato de fideicomiso, por cualquier causa legal o contractual, los recursos que se encuentren en el mismo pasarán al patrimonio del fideicomitente.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2017*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2017*
 
 Los recursos destinados al financiamiento de la investigación, el desarrollo tecnológico y la innovación que se realice en el Estado, serán inembargables e intransferibles, por lo cual deberán aplicarse exclusivamente al fomento de tales actividades.
 
@@ -451,15 +451,15 @@ Podrán formar parte del Sistema Estatal de Investigadores, todos aquellos inves
 
 El COPOCYT será el encargado de operar el Sistema Estatal de Investigadores, y de vigilar su funcionamiento; además, garantizará la plena vigencia de los principios de transparencia, legalidad y equidad.
 
-*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
-
 ### TITULO SEXTO · DEL SISTEMA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL ESTADO DE SAN LUIS POTOSI
+
+*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 19 DE JULIO DE 2017*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2017*
 
 Para los efectos de esta Ley, el Sistema de Ciencia, Tecnología e Innovación del Estado de San Luis Potosí, se integra de la manera siguiente:
 
@@ -473,15 +473,15 @@ IV. Las dependencias y entidades de la administración pública estatal y munici
 
 V. Las instituciones de educación superior, centros de investigación y empresas de alta tecnología en el Estado, conforme a las disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
-
 ### TITULO SEPTIMO · DEL PROGRAMA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL ESTADO DE SAN LUIS POTOSI
+
+*REFORMADA SU DENOMINACION, P.O.19 DE JULIO DE 2017*
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 19 DE JULIO DE 2017*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2017*
 
 Se instituye el Programa de Ciencia, Tecnología e Innovación del Estado de San Luis Potosí, como instrumento rector de la política del Ejecutivo del Estado en esa materia. Dicho programa será elaborado, aplicado, evaluado y actualizado cada seis años por el COPOCYT.
 
@@ -611,9 +611,9 @@ El Ejecutivo del Estado, a través del COPOCYT, promoverá ante los sectores soc
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Las instituciones públicas y los centros de investigación científica y tecnológica, en sus respectivos ámbitos de competencia, promoverán la innovación y el desarrollo tecnológico, y establecerán mecanismos eficientes para vincularse al sector productivo y de servicios.
 

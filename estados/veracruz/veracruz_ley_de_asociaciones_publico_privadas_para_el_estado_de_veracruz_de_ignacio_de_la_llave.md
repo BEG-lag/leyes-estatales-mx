@@ -297,9 +297,9 @@ La prioridad de los proyectos que se desarrollen mediante asociación publico- p
 
 Para el caso que el proyecto de asociación público-privada requiera de autorizaciones, permisos o concesiones previas, la Dependencia, Entidad o el Municipio junto con el inversionista, expondrán a la autoridad competente los beneficios de la realización del proyecto para obtener dichas autorizaciones, permisos o concesiones.
 
-*REFORMADO, G.O. 21 DE JULIO DE 2017*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 21 DE JULIO DE 2017*
 
 La Legislatura del Estado, por el voto de las dos terceras partes de sus miembros presentes, autorizará los montos máximos para la contratación de obligaciones derivadas de proyectos de asociaciones público-privadas. Para el otorgamiento de dicha autorización, la Legislatura deberá realizar previamente, un análisis de la capacidad de pago del ente público a cuyo cargo estarían las obligaciones correspondientes, del destino de los recursos y, en su caso, del otorgamiento de recursos como garantía o fuente de pago.
 
@@ -569,9 +569,9 @@ Para facilitar el concurso, previo al acto de presentación y apertura de las pr
 
 Los concursos tendrán una o más etapas de consultas y aclaraciones, en las que la convocante contestará por escrito las dudas y preguntas que los participantes hayan presentado. Entre la última junta de aclaraciones y el acto de presentación de las propuestas deberá existir plazo suficiente para la presentación de las propuestas. De ser necesario, la fecha señalada en la convocatoria para la presentación y apertura de las propuestas podrá diferirse.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
 
 Si la Dependencia, Entidad o el Municipio convocante lo estima necesario y se establece en las bases, llevará a cabo una revisión preliminar respecto de la especialidad, experiencia y capacidad de los interesados, así como de la documentación distinta a la propuesta técnica y económica, previo al acto de presentación y apertura de propuestas, en las fechas y horas que se indicarán en las bases del concurso.
 
@@ -603,9 +603,9 @@ Para intervenir en el acto de presentación y apertura de las propuestas bastar�
 
 #### CAPÍTULO CUARTO · DE LA EVALUACIÓN DE LAS PROPUESTAS Y FALLO DEL CONCURSO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 50.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
 
 Para la evaluación, la Dependencia, Entidad o Municipio podrá utilizar mecanismos de puntos y porcentajes, así como de costobeneficio, o aquellos que sean necesarios y que estén incorporados en las bases en tanto que sean claros, cuantificables y permitan una comparación objetiva e imparcial de las propuestas.
 
@@ -617,9 +617,9 @@ Cuando la Dependencia, Entidad o el Municipio tenga la necesidad de solicitar ac
 
 En ningún caso estas solicitudes deberán dar lugar a cambiar la propuesta originalmente presentada, ni vulnerar los principios señalados en el Artículo 35 de esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 52.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
 
 Realizada la evaluación de las propuestas, el proyecto se adjudicará al participante que haya presentado la mejor propuesta solvente, por cumplir los requisitos legales, técnicos y económicos, conforme a los criterios establecidos en las bases del concurso.
 
@@ -809,9 +809,9 @@ Cuando el contrato o concesión del proyecto de asociación público-privada se 
 
 #### CAPÍTULO SEGUNDO · DE LOS PROYECTOS DE ASOCIACIÓN PÚBLICO-PRIVADA
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 78.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
 
 Si la Dependencia, Entidad o Municipio lo estima pertinente, el contrato de proyecto de asociación público-privada o concesión solo podrá celebrarse con el Inversionista Promovente que constituya una persona moral cuyo objeto social o fines sean, de manera exclusiva, realizar aquellas actividades necesarias para desarrollar el proyecto respectivo.
 
@@ -1351,9 +1351,9 @@ Para iniciar cualquier procedimiento administrativo o jurisdiccional relativo a 
 
 La falta de garantía no impedirá la continuación del procedimiento. Solamente tendrá efectos en relación con la suspensión que se llegue a solicitar.
 
-*REFORMAFO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 138.
+
+*REFORMAFO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 La autoridad jurisdiccional o administrativa que conozca de una actuación notoriamente improcedente o como táctica meramente dilatoria, podrá imponer a quien la promueva una multa administrativa de cien y hasta dos mil veces la Unidad de Medida y Actualización, vigente en la fecha de promoción de la actuación.
 

@@ -50,9 +50,9 @@ I.- Toda conducta que altere y afecte: el orden y la seguridad públicas, la paz
 
 II.- Las demás que señalen las Leyes, Reglamentos y los Bandos de Policía y Buen Gobierno de los Municipios del Estado.
 
-*REFORMADO P. O. No. 97, DE FECHA VIERNES 03 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 7o.
+
+*REFORMADO P. O. No. 97, DE FECHA VIERNES 03 DE DICIEMBRE DE 2010*
 
 Los Ayuntamientos del Estado al expedir sus Bandos de Policía y Buen Gobierno, harán la enunciación completa de las faltas y deberán introducir como tales, las conductas que sean privativas, características o distintivas del Municipio de que se trate y señalarán aquéllas que afecten la dignidad e integridad de las personas o inciten a la discriminación.
 

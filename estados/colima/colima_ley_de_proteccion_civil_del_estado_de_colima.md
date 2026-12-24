@@ -269,9 +269,9 @@ En lo que se refiere al desarrollo urbano, los proyectos de construcción y expe
 
 La UEPC emitirá las normas técnicas complementarias en las que se establecerán los requisitos, especificaciones, condiciones y parámetros que deberán observarse en el desarrollo de actividades o acciones que incidan en la materia a que se contrae esta Ley.
 
-*REFORMADO 499, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 12.
+
+*REFORMADO 499, P.O. 47, 07 JULIO 2018*
 
 Para que los particulares o dependencias públicas puedan ejercer la actividad de asesoría, capacitación, evaluación y elaboración de programas internos de protección civil, deberán contar con el registro expedido por la Unidad Estatal de Protección Civil o alguna autoridad en la materia de carácter nacional.
 
@@ -855,11 +855,11 @@ Los presidentes municipales en los casos previstos en la fracción I que anteced
 
 #### Capítulo III · De la Unidad Estatal de Protección Civil
 
+###### Artículo 45.
+
 *REFORMADO DEC. 618, P.O. 46, SUPL. 3, 22 SEPTIEMBRE 2012*
 
 *REFORMADO DECRETO 62, P.O. 27, 01 MARZO 2025*
-
-###### Artículo 45.
 
 Se crea la Unidad Estatal de Protección Civil, como un organismo público descentralizado del Gobierno del Estado, con personalidad jurídica, patrimonio propio, autonomía técnica y de gestión para el cumplimiento de sus objetivos y fines, que contará con los siguientes órganos de gobierno:
 
@@ -979,9 +979,9 @@ Las relaciones de trabajo entre la UEPC y sus trabajadores, se regirán por la L
 
 Serán trabajadores de confianza, el Director General, los directores de área, sub-directores, coordinadores, sub-coordinadores, oficiales operativos y aquellos otros cargos que con tal carácter determine el Reglamento Interno.
 
-*REFORMADO, DECRETO 62, P.O. 27, 01 MARZO 2025*
-
 ###### Artículo 52.
+
+*REFORMADO, DECRETO 62, P.O. 27, 01 MARZO 2025*
 
 La Fiscalía General del Estado, dispondrá se adscriba a la UEPC, un agente del Ministerio Público especializado en la materia de protección civil o, en tal caso, se cuente con una mesa especializada de atención a los delitos de esta naturaleza.
 
@@ -1167,9 +1167,9 @@ El Director de Administración y Finanzas será el encargado registrar y mantene
 
 El Sub-director Jurídico, dependiente del Director de Operaciones, será el responsable legal de la UEPC; encargado de elaborar, supervisar y verificar los procedimientos jurídicos, para crear los instrumentos legales necesarios para establecer las bases de colaboración entre la UEPC, así como las instancias públicas y privadas, además de las atribuciones que le asigne el Director General y lo que específicamente le señale el Reglamento Interno.
 
-*ADICIONADO DECRETO 499, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 58 Bis.
+
+*ADICIONADO DECRETO 499, P.O. 47, 07 JULIO 2018*
 
 Aquellos servidores públicos que desempeñen una responsabilidad en la Unidad Estatal y Unidades Municipales de Protección Civil deberán contar con certificación de competencia expedida por alguna de las instituciones registradas en la Escuela Nacional.
 
@@ -1211,9 +1211,9 @@ Para el mejor cumplimiento de los fines encomendados a la UEPC, ésta contará c
 
 La UEPC trasmitirá a la UMPC, donde exista la posibilidad de ocurrir un siniestro o desastre dentro de su jurisdicción, para que se actúe en consecuencia e informe de las acciones a realizar al Centro Estatal de Comunicaciones.
 
-*REFORMADO PRIMER PÁRRAFO DECRETO 499, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO DECRETO 499, P.O. 47, 07 JULIO 2018*
 
 El Centro Estatal de Comunicaciones recibirá las llamadas de auxilio de la ciudadanía a través del sistema 911, despachando en el menor tiempo posible la solicitud de ayuda para que sea atendida rápidamente.
 
@@ -1435,9 +1435,9 @@ XXII. Mantener informada, permanentemente, a la UEPC de las actividades que real
 
 XXIII. Las demás funciones afines a las anteriores que le confieran el Ayuntamiento y otros ordenamientos legales, así como las que se determinen por acuerdos y resoluciones del Consejo Municipal.
 
-*ADICIONADA DECRETO 499, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 81 Bis.
+
+*ADICIONADA DECRETO 499, P.O. 47, 07 JULIO 2018*
 
 Los bienes muebles, inmuebles, donaciones, herencias, legados y aportaciones que se le otorguen a la UMPC por parte de particulares o cualquier institución pública o privada, por ningún motivo podrán ser donados, permutados u otorgados en comodato a asociaciones civiles, dependencias públicas o a particulares sin previa autorización del consejo y registro correspondiente.
 
@@ -1637,9 +1637,9 @@ El UEPC y las UMPC realizarán campañas permanentes de capacitación, prevenci�
 
 El UEPC promoverá ante las autoridades educativas, se proporcione información y capacitación en materia de protección civil, en las instituciones de educación preescolar, primaria y secundaria. Asimismo, fomentará este tipo de acciones en las instituciones de educación superior y en organismos sociales y asociaciones de vecinos.
 
-*REFORMADO DECRETO 499, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 101.
+
+*REFORMADO DECRETO 499, P.O. 47, 07 JULIO 2018*
 
 Las estancias infantiles e instituciones educativas, públicas y privadas de todos los niveles, organizarán Unidades internas, elaborarán e implementarán un Programa interno de Protección Civil, coordinado por las autoridades educativas y para el caso de las estancias infantiles y guarderías, aquellas que regulen su funcionamiento, ya sea del estado o la federación, según el caso, bajo la asesoría de Ias UMPC y UEPC.
 
@@ -1743,9 +1743,9 @@ i) Los demás criterios que determine la UEPC.
 
 Los espacios oficiales en los medios de difusión, podrán ser utilizados mediante convenio, para informar a los habitantes del Estado sobre los programas de protección civil, conforme lo establezca la presente Ley.
 
-*ADICIONADO DECRETO 247, P.O. 01 ABRIL 2018*
-
 ###### Artículo 104 Bis.
+
+*ADICIONADO DECRETO 247, P.O. 01 ABRIL 2018*
 
 En el ámbito de su competencia, los integrantes del Consejo Estatal que menciona el artículo 33 de la presente ley, deberán recibir la capacitación adecuada en materia de protección civil, previa a tomar el cargo y posteriormente una vez al año en el mes de enero.
 
@@ -1753,9 +1753,9 @@ Los comisarios municipales deberán recibir la capacitación previa a tomar prot
 
 #### Capítulo II · De las Unidades Internas de Protección Civil
 
-*REFORMADO DECRETO 499, P.O. 47, 07 JULIO 2018*
-
 ###### Artículo 105.
+
+*REFORMADO DECRETO 499, P.O. 47, 07 JULIO 2018*
 
 Las dependencias y organismos de la administración pública estatal y de los ayuntamientos, integrarán a su estructura orgánica unidades internas y adoptarán las medidas encaminadas a instrumentar, en el ámbito de sus respectivas funciones, la ejecución de los programas de protección civil y a realizar simulacros por lo menos cuatro veces al año, en coordinación con la UEPC o UMPC, según corresponda.
 
@@ -1775,9 +1775,9 @@ Las empresas industriales, de servicios y centros laborales, integrarán Unidade
 
 Estas empresas están obligadas a colaborar con la UEPC y UMPC, de conformidad a sus atribuciones, para integrar las normas propias de seguridad industrial que apliquen a sus operaciones, con las normas de protección civil que establezcan las disposiciones legales y reglamentarias aplicables.
 
-*ARTÍCULO ADICIONADO DECRETO 184, P.O. 112, SUPL. 1, 15 NOVIEMBRE 2025*
-
 ###### Artículo 106 Bis.
+
+*ARTÍCULO ADICIONADO DECRETO 184, P.O. 112, SUPL. 1, 15 NOVIEMBRE 2025*
 
 Los simulacros a que se refieren los artículos 105 y 106 de la presente ley deberán realizarse en las siguientes fechas e hipótesis:
 
@@ -1967,9 +1967,9 @@ La UEPC o UMPC, conforme a sus atribuciones, llevarán un control sobre las empr
 
 La UEPC o UMPC, conforme a sus atribuciones, podrán solicitar el auxilio de la fuerza pública para efectuar la visita de inspección, cuando alguna persona obstaculice o se oponga a la práctica de la inspección, independientemente de las sanciones a que haya lugar.
 
-*ADICIONADO DECRETO 395, P.O. 30 DICIEMBRE 2020*
-
 ###### Artículo 133 BIS.
+
+*ADICIONADO DECRETO 395, P.O. 30 DICIEMBRE 2020*
 
 Queda prohibido la venta, almacenamiento o distribución de cualquier producto explosivo de baja o mediana intensidad, inflamable, juegos pirotécnicos o similares en los locales o puestos localizados en mercados, tianguis, vías o espacios públicos.
 
@@ -2083,17 +2083,17 @@ II. Los servidores y empleados públicos que intervengan o faciliten la comisió
 
 En caso de la clausura temporal de una obra, instalación o establecimiento de bienes o servicios, la UEPC o UMPC, con base en las atribuciones que establece la presente Ley y cuando lo estime necesario, podrá solicitar a las autoridades la suspensión o cancelación de los permisos, licencias o concesiones que se hayan otorgado al infractor.
 
-*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
-
 ###### ARTÍCULO 146 BIS.
+
+*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
 
 Previo a la realización de eventos de concentración masiva, el organizador deberá elaborar un programa especial de protección civil de acuerdo a las características del evento y el lugar donde se llevará a cabo, el cual será entregado a la autoridad correspondiente de protección civil para su aprobación y coordinación con otras instancias de seguridad de su municipio, en un plazo no menor a quince días hábiles antes de la realización del evento.
 
 Las principales medidas de seguridad del programa especial de protección civil y las acciones que deban tomarse en caso de una emergencia deberán de ser difundidas al público participante por parte del organizador antes y durante el evento.
 
-*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
-
 ###### ARTÍCULO 146 TER.
+
+*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
 
 Para los efectos de esta Ley y los reglamentos que de ella deriven, se consideran de alto riesgo, los inmuebles y eventos:
 
@@ -2111,9 +2111,9 @@ En todos los casos anteriores será responsabilidad de la Coordinación Estatal 
 
 En aquellos eventos con aforo o capacidad de más de 10,000 personas, será responsabilidad exclusiva de la Coordinación Estatal de Protección Civil.
 
-*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
-
 ###### ARTÍCULO 146 QUATER.
+
+*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
 
 En los eventos de tipo deportivo, cultural, artístico, social o cualquier otro, los organizadores deberán sujetarse a lo siguiente:
 
@@ -2127,15 +2127,15 @@ IV. Los cuerpos de seguridad privada y los servicios médicos de urgencia que se
 
 V. Previo al evento y durante el mismo, las autoridades correspondientes supervisarán el cumplimiento del Programa Especial de Protección Civil.
 
-*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
-
 ###### ARTÍCULO 146 QUINQUIES.
+
+*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
 
 Los propietarios, poseedores o administradores de establecimientos en los que haya afluencia del público y los organizadores o responsables de eventos deberán, en coordinación con las autoridades de protección civil, practicar simulacros que permitan orientar y auxiliar a la población en caso de estado de emergencia.
 
-*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
-
 ###### ARTÍCULO 146 SEXIES.
+
+*ADICIONADO DECRETO 456, P.O. 23, 24 MARZO 2018*
 
 Todos los lugares a que se refieren los artículos anteriores deberán contar con las medidas de seguridad de acuerdo a la normatividad vigente; además, deberán colocarse en sitios visibles equipos de seguridad, señales preventivas, restrictivas e informativas, luces y equipo necesario, según el caso, los cuales consignarán las reglas y orientaciones que deberán observarse antes, durante y después de algún siniestro o desastre, así como señalar las zonas de seguridad.
 

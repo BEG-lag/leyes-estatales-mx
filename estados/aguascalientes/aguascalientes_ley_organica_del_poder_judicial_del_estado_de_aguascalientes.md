@@ -163,17 +163,17 @@ XIII. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2024)
 
 XIV. Ejercitar las demás facultades que le confieren la Constitución Política del Estado de Aguascalientes, las leyes y su reglamento.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para la elección de las personas Magistradas del Supremo Tribunal de Justicia, del Tribunal de Disciplina Judicial y las Personas Juzgadoras del Poder Judicial se seguirá el trámite que establece el artículo 54 del citado ordenamiento constitucional.
 
 Se deberá garantizar la paridad y equidad entre mujeres y hombres en la elección de los integrantes y titulares de los órganos jurisdiccionales contenidos en la presente ley.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas Magistradas del Supremo Tribunal de Justicia durarán en su encargo nueve años y podrán ser reelectos por un periodo igual; al termino del cual concluirá su mandato; durante su encargo sólo podrán ser sustituidos cuando sobrevenga defunción, incapacidad física o mental permanente, o removidos por mala conducta debidamente comprobada, calificada por el Tribunal de Disciplina Judicial o mediante resolución condenatoria emitida por el Congreso del Estado en el Juicio Político correspondiente, en cuyo caso serán destituidos.
 
@@ -185,51 +185,51 @@ La persona Magistrada, en el despacho de los asuntos de su competencia, deberán
 
 Luego de que, por denuncia o querella, se tenga conocimiento de la posible comisión de un delito del fuero común por parte de un Juez, la Fiscalía General del Estado, procederá de inmediato a la investigación de los hechos, de conformidad con el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Si de la investigación realizada por el Ministerio Público, resultara procedente el ejercicio de la acción penal, el Fiscal General del Estado, se dirigirá por escrito al Tribunal de Disciplina Judicial, acompañando los indicios que tuviere, solicitando a éste, la declaración de que ha lugar a formación de causa.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Recibida la solicitud del Fiscal General del Estado, la persona titular de la presidencia del Tribunal de Disciplina Judicial turnará a la Comisión resolutora que citará a la persona Juzgadora a una audiencia, que se celebrará dentro de las 48 horas siguientes a la recepción de la solicitud, en la que, esta última podrá ofrecer pruebas y formular alegatos; una vez oído, la Comisión resolutora del Tribunal de Disciplina Judicial declarará si ha lugar o no a formación de causa en contra de la persona Juzgadora. La falta de asistencia de la persona juzgadora a su audiencia no impedirá la celebración de ésta.
 
 Contra la determinación de la Comisión resolutora procederá el recurso de revisión que será resuelto por las otras tres Magistraturas que no integren la Comisión referida.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Si la resolución se pronuncia en el sentido de no haber lugar a formación de causa, se devolverá todo lo allegado al Tribunal de Disciplina Judicial y a la Fiscalía General del Estado, para que cuando la persona juzgadora deje de desempeñar su cargo, se proceda conforme a derecho.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Si se declarare que ha lugar a formación de causa, se suspenderá en sus funciones la persona juzgadora y con testimonio de dicha resolución, se devolverá todo lo allegado al Tribunal de Disciplina Judicial y a la Fiscalía General del Estado, para en su caso formule imputación ante la persona juzgadora legalmente competente, atendiendo a las reglas que al efecto establezca el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas Magistradas del Tribunal de Disciplina Judicial no serán recusables cuando se trate de resolver sobre si ha o no lugar a formación de causa.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 No será motivo de recusación o excusa para las personas Magistradas del Tribunal de Disciplina Judicial que conozcan en segunda instancia de algún caso en contra de las personas juzgadoras, el hecho de haber resuelto sobre la formación de causa.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO IV · De la Presidencia del Supremo Tribunal de Justicia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son atribuciones de la Presidencia del Supremo Tribunal de Justicia:
 
@@ -259,17 +259,17 @@ VIII. Remitir al Juez competente los exhortos y despachos de acuerdo con el turn
 
 IX. Ejercer las atribuciones que le confieran la Constitución Política del Estado de Aguascalientes, las demás leyes y el reglamento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO V · De los Servidores Públicos del Supremo Tribunal de Justicia
+
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 20.
 
 En el Supremo Tribunal de Justicia habrá, cuando menos, un Secretario General de Acuerdos, un Notificador y un Archivista, así como los demás servidores públicos necesarios para su funcionamiento y que establezca el reglamento, con base en la disponibilidad presupuestal.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son obligaciones de la persona titular de la Secretaría General de Acuerdos del Supremo Tribunal de Justicia:
 
@@ -277,9 +277,9 @@ I. Autorizar las resoluciones judiciales y demás actos que competen al Pleno; y
 
 II. Tendrá fe pública en todo lo relativo al ejercicio de sus funciones; en lo conducente serán las mismas que se asignan a las personas Secretarias de los Juzgados y las demás que determinen las leyes, el reglamento o la Presidencia del Supremo Tribunal de Justicia.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La persona Notificadora del Supremo Tribunal de Justicia tendrá fe pública en el ejercicio de sus funciones, las cuales son:
 
@@ -307,9 +307,9 @@ La Sala Constitucional se integrará por cinco Magistrados que serán elegidos d
 
 Quienes ocupen la Presidencia del Supremo Tribunal de Justicia o de alguna de sus salas colegiadas, no podrán ser elegibles para la integración inmediata como miembros de la Sala Constitucional.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las salas estarán siempre integradas por las personas Magistradas. En caso de falta temporal, excusa o recusación, se integrarán con las personas Magistradas de otra Sala; mientras que, tratándose de falta absoluta, la integración se hará con la persona Magistrada designado conforme al procedimiento previsto en la Constitución Política del Estado de Aguascalientes y en esta Ley, tiempo en el que, de manera provisional, la vacante se cubrirá por la persona titular de la Secretaría de Sala o de la Secretaría Proyectista que designe el propio Pleno del Supremo Tribunal de Justicia, en términos del reglamento.
 
@@ -347,9 +347,9 @@ La Salas Colegiadas sesionarán en Pleno, de manera presencial o virtual conform
 
 Las Salas calificarán las excusas e impedimentos de los Magistrados que las integran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las presidencias de las salas colegiadas y los titulares de las salas unitarias, en lo que les aplique, tendrán las obligaciones siguientes:
 
@@ -407,9 +407,9 @@ II. Desempeñar las demás funciones que determinen las leyes, el reglamento o d
 
 *[N. DE E. VÉASE LITERALIDAD DEL DECRETO NÚMERO 103 PUBLICADO EN EL P.O. 23 DE DICIEMBRE DE 2024, PÁGINA 34.]*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En el Estado habrá, de acuerdo a la suficiencia presupuestal, por lo menos, cinco partidos Judiciales, con mínimo tres juzgados en cada uno de ellos, excepto en la Capital, que contará, en todo caso, con siete juzgados mercantiles, cinco juzgados civiles, ocho juzgados familiares, doce juzgados de oralidad penal, tres juzgados laborales, dos juzgados de ejecución penal y los juzgados auxiliares que determine el Órgano de Administración Judicial.
 
@@ -423,27 +423,27 @@ Para establecer los Partidos Judiciales, se deberá tomar en cuenta las condicio
 
 En los municipios donde no existan juzgados, se establecerá una Unidad de Justicia que funcionará, por lo menos, como oficialía de partes para el Partido Judicial que corresponda, sede de audiencias, auxiliar de actuaría y recinto de auxilio en acceso a tecnologías de la información y comunicaciones. El Órgano de Administración Judicial determinará el número y ubicación de estas Unidades, así como la designación de los funcionarios que ocuparán los cargos con base en la disponibilidad presupuestal y sus facultades.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Juzgados funcionarán en su forma tradicional o bien, como Tribunales con varios Jueces bajo la dirección de una Administración Judicial y se distinguirán por la materia de su especialización, así como por los números ordinales que les correspondan. Para la creación de Juzgados se estará a lo que determine y acuerde el Órgano de Administración Judicial.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En cada uno de los Juzgados Civiles, Mercantiles, Familiares, Mixtos, Penales del Sistema Tradicional y Laborales, que funcionen en su forma tradicional habrá una persona juzgadora, la persona titular de la Secretaría de Acuerdos y la Secretaria de Estudio y Proyectos, o bien, las personas titulares de las Secretarías Instructoras, según sea el caso, numerados progresivamente, así como las personas Notificadoras, Ejecutoras, Actuarias y demás personal necesario para la administración de justicia, que establezca el Órgano de Administración Judicial con base en la disponibilidad presupuestal.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Juzgados Civiles, Mercantiles, Familiares, Mixtos, Penales de Control, de Juicio Oral, de Ejecución y del Sistema Integral de Justicia Penal para Adolescentes, que funcionen como Tribunales con varias personas juzgadoras, contarán con las personas titulares de las Secretarías de Acuerdos, las Secretarías de Estudio y Proyectos, o bien, las personas titulares de las Secretarías Instructoras, según sea el caso, así como con las personas Notificadoras, Ejecutoras, Actuarias y demás personal necesario para la impartición de justicia, que establezca el Órgano de Administración Judicial, con base en la disponibilidad presupuestal y que estarán bajo la dirección de una administración judicial.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Tanto los Juzgados Civiles, Mercantiles, Familiares, Laborales y Penales del Sistema Tradicional, recibirán demandas y, en su caso, consignaciones, por turno, cuando y en la forma que lo disponga el Órgano de Administración Judicial.
 
@@ -461,9 +461,9 @@ III. La diligenciación de exhortos que se reciban de tribunales del país; y
 
 IV. Los demás asuntos que les asignen las leyes.
 
-*REFORMADO [ N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 43.
+
+*REFORMADO [ N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Juzgados de lo Mercantil conocerán de:
 
@@ -699,9 +699,9 @@ El Órgano de Administración Judicial dictará los reglamentos o los acuerdos n
 
 #### CAPÍTULO III · Del Personal de los Juzgados
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas juzgadoras serán electas de manera libre, directa y secreta por la ciudadanía el día que se realicen las elecciones locales ordinarias del año que corresponda, atendiendo lo dispuesto en el artículo 54 de la Constitución local. Serán electas para un periodo de nueve años, durante los cuales serán inamovibles; sólo podrán ser removidos de sus cargos cuando observen mala conducta o previo juicio de responsabilidad respectivo o por falta de alguna de las cualidades que para tales cargos requiere la Ley, así como por ineptitud comprobada para el desempeño del mismo cargo que calificará el Tribunal de Disciplina Judicial.
 
@@ -709,9 +709,9 @@ Al término del ejercicio de su encargo, las personas Juzgadoras podrán ser ree
 
 Las personas Juzgadoras, en el despacho de los asuntos de su competencia, deberán portar toga, la cual contará con las características que determine el Órgano de Administración Judicial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial, a través de acuerdos generales que se adecuarán a lo dispuesto por el artículo 55 de la Constitución del Estado al respecto, podrá habilitar, atendiendo a las cargas de trabajo existentes, a las personas juzgadoras y demás personas Servidoras Públicas del Servicio Profesional de Carrera Judicial con el carácter de auxiliares, a efecto de evitar o disminuir rezago judicial, así como personas Juzgadoras, personas titulares de las Secretarias de Acuerdos, Secretarias de Estudio y Proyecto, Notificadoras, Ejecutoras y Actuarias que se desempeñarán en juzgados itinerantes, con el propósito de administrar justicia en las zonas más alejadas del Estado; dichos acuerdos generales, determinarán expresamente lo siguiente:
 
@@ -725,9 +725,9 @@ IV. Los asuntos que conocerá, los alcances de su actuación y sus mecanismos de
 
 V. Cualquier modificación a las condiciones de trabajo de la persona habilitada conforme a las reglas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En el orden administrativo, cada juzgado que funcione como Tribunal con varias personas juzgadoras estará a cargo de una Administración Judicial autorizada por el Órgano de Administración Judicial que podrá integrarse por una o más personas Administradoras Judiciales designadas por el propio Órgano, que tendrá como objetivo estructurar, organizar y planear los proyectos para implementar el adecuado funcionamiento de los órganos jurisdiccionales que operen como tribunales, para ello tendrá las facultades que establezca el reglamento.
 
@@ -783,9 +783,9 @@ I. Auxiliar al Juez en la elaboración de proyectos de sentencias interlocutoria
 
 II. Desempeñar las demás funciones que le encomienden las leyes, reglamentos y el Juez o el Administrador Judicial.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas Notificadoras, Ejecutoras y Actuarias tendrán fe pública en el desempeño de sus funciones.
 
@@ -809,13 +809,13 @@ Es atribución del personal adscrito al Poder Judicial con personal a su cargo, 
 
 ### TÍTULO TERCERO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO I · Del Órgano de Administración Judicial
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 70.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial contará con independencia técnica y de gestión, tendrá a su cargo la administración del Poder Judicial del Estado y velará por su buen funcionamiento, autonomía, independencia, imparcialidad y legitimidad.
 
@@ -829,9 +829,9 @@ Las sesiones del Órgano de Administración Judicial serán públicas y se trans
 
 Los integrantes del Órgano de Administración Judicial no podrán abstenerse de votar sino en los casos en que se tengan impedimentos legales. En caso de empate, la Persona Titular de la Presidencia tendrá voto de calidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En casos fortuitos o de fuerza mayor que impidan o hagan inconveniente la presencia física de los integrantes en un mismo lugar, o cuando así lo determinen, las sesiones podrán celebrarse de manera virtual, empleando herramientas tecnológicas, que permitan por lo menos:
 
@@ -845,9 +845,9 @@ III. Dejar registro audiovisual de la sesión y sus acuerdos.
 
 En estos supuestos, la convocatoria, celebración de las sesiones virtuales, redacción y formalización de las correspondientes actas y acuerdos, se sujetarán a las disposiciones previstas en el reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 72.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son facultades del Órgano de Administración Judicial en Pleno:
 
@@ -917,25 +917,25 @@ XXIII. Nombrar por la mayoría de votos de sus integrantes a la persona titular 
 
 XXIV. Las demás funciones que establezca la Constitución Política del Estado de Aguascalientes y las leyes.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2025*
 
 El Órgano de Administración Judicial incorporará la perspectiva de género, de forma transversal, progresiva y equitativa en el desempeño de sus atribuciones, programas y acciones, con el objeto de garantizar a las mujeres y hombres, el ejercicio y goce de sus derechos humanos, en igualdad de condiciones y velará porque los órganos auxiliares del Poder Judicial, así lo hagan.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las Comisiones del Órgano de Administración Judicial tendrán las funciones y atribuciones, así como la integración que determine el Pleno en el acuerdo general para su creación.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 21 DE NOVIEMBRE DE 2025*
-
 #### CAPÍTULO II · De la Presidencia del Órgano de Administración Judicial
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son atribuciones de la Presidencia del Órgano de Administración Judicial:
 
@@ -967,13 +967,13 @@ VII. Celebrar convenios con las instituciones de enseñanza superior u organismo
 
 VIII. Las demás funciones que establezca la Constitución Política del Estado de Aguascalientes, las Leyes y el reglamento, que no correspondan al Pleno del Órgano de Administración Judicial.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 21 DE NOVIEMBRE DE 2025*
-
 #### CAPÍTULO III · Del Personal del Órgano de Administración Judicial
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 76.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial contará con una Secretaría Ejecutiva del Pleno, de carácter unipersonal, cuya estructura será determinada por el Pleno del Órgano de Administración Judicial mediante acuerdos generales.
 
@@ -1015,9 +1015,9 @@ Las personas Servidoras Públicas del Órgano de Administración Judicial, a qui
 
 #### CAPÍTULO IV · De los Órganos Auxiliares
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Poder Judicial contará con los siguientes órganos auxiliares, dependientes de la Secretaría Ejecutiva del Órgano de Administración Judicial:
 
@@ -1055,15 +1055,15 @@ XVI. El Interno de Control; y
 
 XVII. Los demás que sean necesarios para el funcionamiento del Poder Judicial, cuya creación se hará de acuerdo con la capacidad presupuestal y cumplimiento de la legislación aplicable.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Oficialía Mayor es el área encargada de auxiliar a la Secretaría Ejecutiva, en el control y manejo del presupuesto, de realizar las contrataciones de adquisiciones, arrendamientos y servicios, de administrar el activo fijo, el almacén, y el personal de la Institución, de gestionar los asuntos de recursos humanos, así como de dirigir los servicios de intendencia, mantenimiento y vigilancia en los inmuebles del Poder Judicial.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Oficialía de Partes es el área que se encarga de recibir, sellar y turnar toda la documentación dirigida a los órganos jurisdiccionales y auxiliares del Poder Judicial, así como al Órgano de Administración Judicial y el Tribunal de Disciplina Judicial.
 
@@ -1119,15 +1119,15 @@ El área de Igualdad de Género y Derechos Humanos es la responsable de impulsar
 
 El área de Comunicación Social es la que tiene a su cargo la generación y difusión de contenidos institucionales a través de los medios de comunicación.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El órgano interno de control cuenta con la facultad de comprobar, vigilar y supervisar el cumplimiento de las obligaciones derivadas de las disposiciones en materia administrativa, de registro y contabilidad, contratación de adquisiciones, arrendamientos y servicios, conservación, uso, afectación, enajenación y baja de almacenes y demás activos, planeación, presupuestación, ingresos, egresos, financiamiento, inversión, recursos y valores de propiedad, así como intervenir en la entrega y recepción de las distintas áreas de la Institución.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial a través de reglamentos o acuerdos generales, dictará las medidas conducentes para la correcta operación de los órganos auxiliares previstos en el artículo 77 de esta Ley, determinando su denominación, número, ubicación, adscripción, atribuciones y estructura, así como los requisitos, facultades y obligaciones de su personal.
 
@@ -1139,9 +1139,9 @@ El personal de los órganos auxiliares podrá utilizar los archivos de documento
 
 El Órgano de Administración Judicial emitirá los reglamentos o los acuerdos generales necesarios para regular el envío, recepción, trámite y almacenamiento de los citados medios para garantizar su seguridad y conservación, así como para determinar el acceso del público a la información contenida en las bases de datos, conforme a la Ley.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 95 Bis.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial contará con una Junta de Coordinación que dependerá administrativamente de éste, pero fungirá como agencia permanente de coordinación y comunicación institucional entre el Órgano de Administración Judicial y el Tribunal de Disciplina Judicial.
 
@@ -1151,15 +1151,15 @@ La Junta de Coordinación tendrá las atribuciones contenidas en esta ley y las 
 
 #### CAPÍTULO V · De las Renuncias, Licencias y Maneras de Suplir las Faltas
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las renuncias de las personas Magistradas del Supremo Tribunal y del Tribunal de Disciplina Judicial, así como de las personas juzgadoras, serán sometidas ante el Congreso del Estado, en los términos del Artículo 51 de la Constitución Política del Estado; las de los demás servidores públicos del Poder Judicial las conocerá el Órgano de Administración Judicial.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las licencias de las personas Magistradas del Supremo Tribunal de Justicia, para dejar de concurrir al despacho son irrenunciables e irrevocables; aquéllas que sean por más de treinta días con o sin goce de sueldo, sólo pueden serles concedidas por la Legislatura del Estado o por la Diputación Permanente; mientras que las menores a treinta días serán autorizadas por el propio Pleno del Supremo Tribunal y se cubrirán por la persona titular de la Secretaría de Sala o la Secretaría Proyectista en términos del reglamento. Las ausencias mayores a tres meses se suplirán con una Magistratura interina designada conforme al procedimiento establecido en la Constitución Política del Estado de Aguascalientes.
 
@@ -1167,9 +1167,9 @@ Las licencias de las personas Magistradas del Supremo Tribunal de Justicia, para
 
 Al concederse una licencia o aceptarse alguna renuncia, se dictarán las medidas encaminadas a proveer la sustitución y al abono de sueldos a quien o quienes deban percibirlos.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las faltas absolutas de las personas juzgadoras se cubrirán de acuerdo con lo dispuesto en el artículo 51 de la Constitución Política del Estado.
 
@@ -1185,9 +1185,9 @@ Las faltas absolutas de los Secretarios de Estudio y Proyectos, así como de los
 
 Las faltas absolutas de los Secretarios de Acuerdo se suplirán por nuevos nombramientos, las temporales o accidentales con testigos de asistencia designados por el Juez o Administrador Judicial respectivo; las funciones de dichos testigos se limitarán a la autorización de las resoluciones, trámites y demás diligencias judiciales, quedando a cargo del Juez o del Administrador Judicial las demás funciones que la ley señale a los Secretarios.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las faltas absolutas de la persona titular de la Secretaría General de Acuerdos del Supremo Tribunal de Justicia, se suplirán con nuevo nombramiento; mientras que las temporales o accidentales por la persona titular de la Secretaría de alguna de la (sic) Salas, conforme lo determine la Presidencia del Supremo Tribunal de Justicia.
 
@@ -1213,9 +1213,9 @@ e) Las multas y sustituciones de pena impuesta por los órganos jurisdiccionales
 
 f) El monto de la reparación del daño cuando la víctima u ofendido renuncie a él o no reclame dentro del plazo de seis meses, a partir de la notificación de que queda a su disposición. La declaración de que tales cantidades pasan a formar parte del fondo se hará de oficio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial, tendrá a su cargo el manejo y administración del fondo auxiliar para la impartición de justicia, bajo las siguientes bases:
 
@@ -1235,33 +1235,33 @@ d) La capacitación, mejoramiento y especialización profesional del personal de
 
 #### CAPÍTULO VII · De las Excitativas de Justicia
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial conocerá de las excitativas de justicia promovidas en contra de las personas servidoras públicas que hayan sido designadas por su parte, quien la despachará o denegará previo informe justificado de aquéllos con audiencia del Ministerio Público conforme al procedimiento previsto en el reglamento.
 
 #### CAPÍTULO VIII · De las Visitas
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial comisionará a sus integrantes que practicarán visitas generales o especiales para revisar el buen funcionamiento de los juzgados, en el tiempo y conforme al procedimiento que se fijen en el reglamento, instaurándose, en su caso, los procedimientos para imponer sanciones conforme a la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, que deberá realizar el Tribunal de Disciplina Judicial.
 
 La visita general tendrá por objeto percatarse del despacho general de los negocios radicados en el juzgado, anotando todas las irregularidades que se tengan y las quejas que se presenten, para lo cual se anunciará en la puerta del juzgado dicha visita. Las visitas especiales tendrán por objeto percatarse de las irregularidades que se hayan denunciado como cometidas en determinados asuntos, y en todos los casos rendirán informe tanto al Órgano de Administración Judicial como al Tribunal de Disciplina Judicial.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las visitas de que trate el artículo anterior serán presididas por la persona integrante Visitadora, el acta respectiva la firmarán además la persona juzgadora y las personas Secretarias del Juzgado en que se practique la visita
 
 #### CAPÍTULO IX · De los Peritos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 109.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Órgano de Administración Judicial formulará anualmente una lista de connotados profesionales de la localidad que desempeñarán el cargo de peritos y corredores públicos, de entre los cuales se designarán los que sean terceros en discordia, los que se nombrarán en rebeldía de los litigantes y los que deban llevar a cabo el avalúo de bienes conforme al Código de Comercio, así como aquéllos que emitirán dictamen en materia laboral, en términos de la Ley Federal del Trabajo.
 
@@ -1275,15 +1275,15 @@ En caso de que en la localidad no existan profesionales en la materia de que se 
 
 #### CAPÍTULO I · De las Disposiciones Generales
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La remuneración que los integrantes del Pleno del Órgano de Administración Judicial, personas Magistradas y Juzgadoras perciban por los servicios que presten al Poder Judicial, no podrá ser disminuida durante su encargo.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 112.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los integrantes del Pleno del Órgano de Administración Judicial, personas Magistradas, Juzgadoras y Servidoras Públicas del Poder Judicial, deberán concurrir a sus oficinas todos los días hábiles en las horas que determine el reglamento.
 
@@ -1299,9 +1299,9 @@ Salvo lo previsto en el artículo 55 A de la Constitución Política del Estado 
 
 Tampoco podrán los servidores públicos del Poder Judicial tener ocupación que los constituya en dependientes de alguna corporación o persona; quedan exceptuados los cargos de instrucción pública.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Cuando el servicio de administración de justicia lo requiera y no existan servidores públicos habilitados por concurso de oposición para desempeñarse en algún cargo del Servicio Profesional de Carrera Judicial, el Órgano de Administración Judicial, por excepción, podrá habilitar personas para ocupar las vacantes, cuyas funciones tendrán la misma validez que aquéllas que la ley reconoce respecto del personal con el mismo encargo, pero no ingresarán al Servicio Profesional de Carrera Judicial.
 
@@ -1309,9 +1309,9 @@ Cuando el servicio de administración de justicia lo requiera y no existan servi
 
 #### CAPÍTULO I · De la Investigación, Substanciación y Resolución de los Procedimientos de Responsabilidad Administrativa instaurados a Servidores Públicos del Poder Judicial
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 117.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En términos del artículo 7°, fracción V, de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, las autoridades facultadas para aplicar dicha Ley a los servidores públicos del Poder Judicial, son las establecidas en el apartado A del artículo 55 A.
 
@@ -1325,15 +1325,15 @@ II. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2024)
 
 *DEROGADO CUARTO PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La persona titular del Órgano Interno de Control podrá recibir las denuncias que se formulen por actos u omisiones que pudieran constituir o vincularse con faltas administrativas; salvo aquellas promovidas en su contra, que deberán presentarse ante el Tribunal de Disciplina Judicial del Estado.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Tratándose de las denuncias que se formulen por actos u omisiones que pudieran constituir o vincularse con faltas administrativas del personal del Tribunal de Disciplina Judicial, las autoridades competentes, en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, son las siguientes:
 
@@ -1343,9 +1343,9 @@ II. Para la investigación y substanciación la Presidencia del Tribunal de Disc
 
 III. La resolución se dictará por el Pleno del Tribunal de Disciplina Judicial integrado por las personas Magistradas distintas al que fungió como Autoridad Investigadora.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 120.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El procedimiento de responsabilidad administrativa de las personas servidoras públicas del Poder Judicial, se seguirá conforme a lo dispuesto por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, en el Reglamento o en los acuerdos generales que para tal efecto emita el Pleno del Tribunal de Disciplina Judicial, con las siguientes excepciones:
 
@@ -1373,25 +1373,25 @@ La Secretaría de Seguridad Pública del Estado designará a los elementos que f
 
 Los elementos de policía procesal estarán coordinados por la Administración Judicial.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ### TÍTULO SÉPTIMO
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 #### CAPÍTULO I · Del Tribunal de Disciplina Judicial
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 122.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Tribunal de Disciplina Judicial es el órgano encargado de la supervisión, investigación y sanción de las conductas de los servidores públicos del Poder Judicial del Estado de Aguascalientes, que puedan constituir responsabilidades administrativas, con independencia técnica, de gestión y para emitir sus resoluciones.
 
 El Tribunal de Disciplina Judicial estará facultado para investigar y sancionar las faltas graves o cualquier conducta de las personas Servidoras Públicas que contravenga los principios de la administración de justicia, como son la imparcialidad, objetividad, independencia, profesionalismo, honorabilidad y excelencia.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 123.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Tribunal de Disciplina Judicial estará integrado por cinco personas, quienes serán electos por votación popular directa y secreta, quienes deberán reunir los requisitos establecidos en la Constitución Política del Estado de Aguascalientes de conformidad con su artículo 55 A.
 
@@ -1401,13 +1401,13 @@ La presidencia del Tribunal de Disciplina Judicial será rotatoria y se renovar�
 
 El Tribunal de Disciplina Judicial funcionará en Pleno y en comisiones.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO II · De las atribuciones del Tribunal de Disciplina Judicial
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 124.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Tribunal de Disciplina Judicial tendrá las siguientes atribuciones:
 
@@ -1429,25 +1429,25 @@ VIII. Solicitar la iniciación de un juicio político ante el Congreso del Estad
 
 IX. A solicitud del Órgano de Administración Judicial y conforme a los resultados de las evaluaciones aplicadas en el primer año de ejercicio, iniciar los procedimientos para aplicar las medidas correctivas o sancionadoras a que se refieren los incisos a) y b) del párrafo décimo, del apartado A, del artículo 55 A de la Constitución Política del Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 125.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las sesiones del Pleno del Tribunal de Disciplina Judicial se celebrarán en los días y horas que fije el reglamento correspondiente y de éstas se levantará acta que firmarán las personas Magistradas y la persona titular de la Secretaría serán públicas o privadas, según lo determine por acuerdo el Pleno del Tribunal de Disciplina Judicial.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 126.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas magistradas del Tribunal de Disciplina Judicial no podrán ser removidos, suspendidos ni sustituidos durante su mandato, salvo por las causas de remoción que establece la Constitución del Estado por incumplir con sus deberes o por faltas graves en el ejercicio de sus funciones.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO III · De la Presidencia del Tribunal de Disciplina Judicial
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 127.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Presidencia del Tribunal de Disciplina Judicial tendrá las siguientes facultades:
 
@@ -1469,23 +1469,23 @@ VII. Llevar la correspondencia oficial del Tribunal de Disciplina Judicial;
 
 VIII. Las demás atribuciones que le confieran la Constitución Política del Estado de Aguascalientes, las leyes y el reglamento.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO IV · Del personal del Tribunal de Disciplina Judicial
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 128.
 
-El Tribunal de Disciplina Judicial contará con una Secretaría General, así como las demás personas servidoras públicas necesarias para su funcionamiento y que establezca el reglamento, con base en la disponibilidad presupuestal, y quienes deberán cumplir con los requisitos y tendrán las obligaciones y atribuciones que determine el reglamento.
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+El Tribunal de Disciplina Judicial contará con una Secretaría General, así como las demás personas servidoras públicas necesarias para su funcionamiento y que establezca el reglamento, con base en la disponibilidad presupuestal, y quienes deberán cumplir con los requisitos y tendrán las obligaciones y atribuciones que determine el reglamento.
 
 #### CAPÍTULO V · Del procedimiento ante el Tribunal de Disciplina Judicial
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### Artículo 129.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El procedimiento ante el Tribunal de Disciplina Judicial se llevará a cabo en tres fases:
 
@@ -1503,9 +1503,9 @@ El procedimiento se desarrollará conforme a las especificaciones que se determi
 
 El Tribunal de Disciplina Judicial, a través de sus órganos podrá ordenar medidas cautelares, tales como suspensión temporal de funciones o medidas de apremio, para asegurar el cumplimiento de sus resoluciones o la efectividad de las investigaciones.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 130.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Tribunal de Disciplina Judicial podrá imponer como sanciones las siguientes:
 
@@ -1523,21 +1523,21 @@ Las sanciones impuestas por el Tribunal de Disciplina Judicial serán aplicadas 
 
 Las resoluciones del Tribunal de Disciplina Judicial serán definitivas e inatacables y, por lo tanto, no procede juicio ni recurso alguno en contra de estas.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 131.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Tribunal de Disciplina Judicial ejercerá sus funciones con total independencia de los otros órganos del Poder Judicial del Estado, garantizando que sus decisiones no sean influenciadas por ningún poder externo.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 132.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Tribunal de Disciplina Judicial deberá rendir cuentas de su actividad ante el Congreso del Estado en el ámbito de su competencia, informando sobre el número de investigaciones realizadas, las sanciones impuestas y las resoluciones adoptadas, de conformidad con la normativa aplicable en materia de transparencia y acceso a la información.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 133.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Tribunal garantizará la transparencia en los procedimientos, permitiendo el acceso a la información pública, respetando siempre los principios de protección de datos personales y la confidencialidad de las investigaciones.
 

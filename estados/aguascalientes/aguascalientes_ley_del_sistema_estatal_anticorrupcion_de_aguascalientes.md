@@ -619,9 +619,9 @@ II.- Informar al Comité Coordinador sobre los avances en la fiscalización de r
 
 Todos los Entes públicos fiscalizadores y fiscalizados deberán apoyar en todo momento al Sistema Estatal de Fiscalización para la implementación de mejoras para la fiscalización de los recursos locales y municipales.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 El Sistema Estatal de Fiscalización contará con un Comité Rector conformado por los titulares del Órgano Superior de Fiscalización del Estado, la Contraloría del Estado y siete miembros rotatorios de las contralorías Municipales; o sus órganos encargados del control interno, de conformidad con sus disposiciones de carácter general, bandos y reglamentos, que serán elegidos por periodos de dos años, por consenso de la propia Contraloría y el órgano Superior de Fiscalización del Estado.
 
@@ -689,15 +689,15 @@ Los integrantes del Sistema Estatal de Fiscalización celebrarán reuniones ordi
 
 #### CAPÍTULO II · La Participación Estatal en el Sistema Nacional de Fiscalización
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 El órgano Superior de Fiscalización del Estado de Aguascalientes y la Contraloría del Estado, participarán coordinadamente, en el ámbito de sus respectivas competencias, en el Sistema Nacional de Fiscalización.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 49.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
 
 Como miembros del Sistema Nacional de Fiscalización, el Órgano Superior de Fiscalización y la Contraloría del Estado tendrán como obligaciones las siguientes:
 
@@ -731,9 +731,9 @@ Todos los entes públicos fiscalizadores y fiscalizados deberán apoyar en todo 
 
 Todos los entes públicos fiscalizadores y fiscalizados del Estado y los Municipios, deberán apoyar en todo momento al Sistema Nacional de Fiscalización para la implementación de mejoras para la fiscalización de los recursos federales y locales.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 Cuando el Órgano Superior de Fiscalización del Estado y/o la Contraloría del Estado, sean elegidas como miembros rotatorios que forman parte del Comité Rector del Sistema Nacional de Fiscalización, en términos del Artículo 39 de la ley General, dicha representación le corresponderá a sus respectivos titulares o a quien en su suplencia establezcan sus reglamentos interiores.
 
@@ -773,23 +773,23 @@ Los integrantes del Sistema Estatal promoverán la publicación de la informaci�
 
 EI Sistema Nacional establecerá las medidas necesarias para garantizar la estabilidad y seguridad de la Plataforma Digital Estatal, promoviendo la homologación de procesos y la simplicidad del uso de los sistemas electrónicos por parte de los usuarios.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 54.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
 
 El Sistema de Información de Evolución Patrimonial, Declaración de Intereses y Constancia de Presentación de Declaración Fiscal, a que hace referencia la Fracción I del Artículo 52 de esta Ley, así como el Sistema de Información de los Servidores Públicos que intervengan en Procedimientos de Contrataciones Públicas, a que hace referencia la Fracción II del Artículo 52 de esta Ley, operarán en los términos de esta ley y de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
 El Sistema de Información Pública de Contrataciones a que hace referencia la Fracción VI del Artículo 52 de esta Ley, contará con la información pública que remitan las autoridades competentes al Comité Coordinador a solicitud de éste, para el ejercicio de sus funciones y los objetivos de esta Ley.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 14 DE MAYO DE 2018*
 
 El Sistema de Información Estatal de Servidores públicos y particulares sancionados, a que hace referencia la Fracción III del Artículo 52 de esta Ley, tiene como finalidad que las sanciones impuestas a Servidores públicos y particulares por la comisión de faltas administrativas en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y hechos de corrupción en términos de la legislación penal, queden inscritas dentro del mismo y su consulta deberá estar al alcance de las autoridades cuya competencia lo requiera.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
-
 ###### Artículo 56.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MAYO DE 2018*
 
 Las sanciones impuestas por faltas administrativas graves serán del conocimiento público cuando éstas contengan impedimentos o inhabilitaciones para ser contratados como Servidores públicos o como prestadores de servicios o contratistas del sector público, en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 

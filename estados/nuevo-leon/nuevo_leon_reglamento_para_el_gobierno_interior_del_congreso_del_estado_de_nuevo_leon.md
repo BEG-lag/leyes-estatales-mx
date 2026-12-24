@@ -1513,9 +1513,9 @@ El Presidente del Congreso abrirá y cerrará las sesiones respectivamente con e
 
 Para la Apertura o Clausura de los Períodos Ordinarios el Presidente instalará los trabajos de la Legislatura con la siguiente declaratoria: "La (Número) Legislatura al Congreso del Estado de Nuevo León "Abre" o "Clausura" hoy (fecha y año) su (1o. o 2o.) Período Ordinario de Sesiones, correspondiente al (primero, segundo o tercer) Año de Ejercicio Constitucional".
 
-*REFORMADA SU DENOMINACIÓN, P.O. 15 DE MARZO DE 2017*
-
 #### CAPÍTULO II · DE LA INICIATIVA Y LOS PUNTOS DE ACUERDO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE MARZO DE 2017*
 
 ###### ARTICULO 102.
 

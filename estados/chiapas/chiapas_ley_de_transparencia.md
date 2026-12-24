@@ -472,9 +472,9 @@ Para el ejercicio y desempeño de las atribuciones, facultades, competencias o f
 
 #### Capítulo IV · Transparencia para el Pueblo de Chiapas
 
-*FE DE ERRATAS PUBLICADA EN EL PERIÓDICO OFICIAL NÚMERO 046, DE FECHA 25 DE JUNIO DE 2025*
-
 ###### Artículo 37.
+
+*FE DE ERRATAS PUBLICADA EN EL PERIÓDICO OFICIAL NÚMERO 046, DE FECHA 25 DE JUNIO DE 2025*
 
 Transparencia para el Pueblo de Chiapas, es un Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría de Anticorrupción y Buen Gobierno, con plena autonomía administrativa, técnica, de gestión y de ejecución, con facultades de decisión y promoción para el cumplimiento de las obligaciones de transparencia y el ejercicio de los derechos de acceso a la información pública y de protección de datos personales, mismo que atenderá los asuntos que su Decreto de Creación, Reglamento Interior y la normatividad aplicable le confieren.
 
@@ -1212,15 +1212,15 @@ IV. En su caso, las sentencias, ejecutorias o suspensiones judiciales que exista
 
 V. El número de recursos de revisión y denuncias presentadas en contra de cada uno de los Sujetos Obligados.
 
-(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
-
 ###### Artículo 74.
+
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
 
 Se deroga.
 
-(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
-
 ###### Artículo 75.
+
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
 
 Se deroga.
 
@@ -1282,9 +1282,9 @@ Las autoridades administrativas y jurisdiccionales en materia laboral deberán e
 
 Por lo que se refiere a los documentos que obran en el expediente de registro de las asociaciones, únicamente estará clasificada como información confidencial la información relativa a los domicilios de las personas trabajadoras señaladas en los padrones de socias y socios.
 
-(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
-
 ###### Artículo 78.
+
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
 
 Se deroga.
 

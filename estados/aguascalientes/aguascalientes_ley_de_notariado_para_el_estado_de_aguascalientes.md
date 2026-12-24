@@ -59,9 +59,9 @@ II.- Si alguna circunstancia fortuita y transitoria le impide atender con la imp
 
 III.- Si los interesados no le anticipan los gastos y honorarios, excepción hecha de un testamento en caso urgente, el cual será autorizado por el notario, sin tal anticipo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2019*
-
 ###### ARTICULO 6o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2019*
 
 Las funciones de notario son incompatibles con todo empleo, cargo o comisión públicos; con los empleos o comisiones de particulares, con la ocupación de comerciantes, agentes de cambio o ministros de cualquier culto; con el desempeño del mandato judicial y con el ejercicio de la profesión de abogado, excepto en los siguientes casos en que sí es permitido:
 
@@ -97,29 +97,29 @@ Queda prohibido a los notarios recibir y conservar en depósito sumas de dinero 
 
 Las prohibiciones previstas con anterioridad, también se aplicarán al asociado o suplente cuando tenga interés o intervenga el cónyuge o los familiares del notario asociado o suplido que actúe en el protocolo del primero.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 Los notarios ejercerán sus funciones dentro de los límites del Estado y no podrán comprometerse con alguna otra persona en asociaciones o sociedades en que se vinculen sus actividades notariales salvo el caso previsto por el Artículo 84 de esta Ley.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 Los honorarios y gastos devengados en la prestación de los servicios de la fe notarial serán cubiertos por los solicitantes del servicio, de conformidad con el arancel que para tal efecto expida el Ejecutivo Estatal, y no percibirán sueldo o remuneración alguna con cargo al erario del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2019*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2019*
 
 El Poder Ejecutivo podrá requerir, a los Notarios de la propia Entidad, para que colaboren en la prestación de los servicios públicos notariales, cuando se trate de satisfacer demandas inaplazables de interés social; a este efecto, el Ejecutivo fijará las condiciones a las que deberá sujetarse la prestación de dichos servicios.
 
 Asimismo, estarán obligados a prestar sus servicios en los casos y términos que establece la Ley Federal de Organizaciones Políticas y Procesos Electorales y la Ley Electoral del Estado.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2019*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2019*
 
 Antes de que se otorgue una escritura relativa a bienes inmuebles, el notario examinará el título o los títulos respectivos que fundamenten la facultad de otorgar el contrato que se pretende formalizar. Además, deberá de solicitar del Registro Público de la Propiedad el certificado sobre las anotaciones preventivas y los gravámenes que reporte el inmueble o derecho, o la libertad de estos, mismo que agregará al respectivo Apéndice.
 
@@ -137,67 +137,67 @@ Los notarios deben cumplir con las obligaciones que les imponen ésta y las dem�
 
 #### CAPITULO SEGUNDO · DEL PROTOCOLO
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Protocolo es el conjunto de folios formados o que se formarán en libros o volúmenes, numerados, sellados y autorizados en los que el notario, observando las formalidades que establece la presente ley, debe asentar las escrituras públicas y las actas notariales que, respectivamente, contengan los actos o hechos jurídicos sometidos a su autorización, con sus apéndices, índices y libros o registros de control correspondientes.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 El Notario asentará los instrumentos, es decir las escrituras públicas o actas notariales, en folios. Cuando hubiere completado ciento cincuenta folios formará un libro, el cual se integrará al principio con la hoja a que se refiere el Artículo 21 y con otra hoja al final destinada al cierre en los términos del Artículo 27 de esta ley. Los libros deberán numerarse progresivamente.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los folios son las hojas numeradas, selladas y autorizadas que serán utilizadas conforme a su orden progresivo y en forma cronológica. Cada folio se utilizará por ambas caras, constituyéndose por dos páginas.
 
 Los folios son bienes públicos del Estado pero su manejo queda bajo el depósito y estricta responsabilidad del notario, durante el tiempo que deba conservarlos en términos de esta ley.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los folios serán adquiridos previo pago de los derechos correspondientes en la Secretaría de Finanzas del Estado, serán autorizados por la Secretaría General de Gobierno mediante actas, perforaciones, código de barras o cualquier otro medio indubitable que impida su falsificación, serán numerados progresivamente respecto de cada notaría, anteponiendo el número de la notaría en la cual serán utilizados y tendrán impreso, grabado o estampado el sello de la propia Secretaría General de Gobierno. La entrega de folios no podrá exceder de mil quinientos y deberá realizarse mediante recibo especial por parte del notario.
 
 Cuando se trate de folios destinados a la elaboración de escrituras de interés social a solicitud de organismos públicos de vivienda del Estado, serán entregados a los notarios sin costo y sin pago de derechos. Para este fin, les serán anticipados ciento cincuenta folios a cada notario quienes justificarán, a satisfacción de la Secretaría General de Gobierno, su utilización a fin de que se les entreguen los siguientes ciento cincuenta folios para el mismo destino.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 La formación del libro debe hacerse por el orden riguroso de la numeración de los instrumentos. La numeración de los instrumentos será progresiva desde el primer libro, aun cuando algunos de ellos sean anotados con la razón de “No pasó” en términos de esta ley.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los folios tendrán las características que por acuerdo fije el Titular del Poder Ejecutivo del Estado. Las razones o anotaciones que legalmente deban insertarse, se asentarán al calce de los instrumentos. Si en el último folio donde conste el instrumento no hay espacio para dichas razones o anotaciones, se pondrán la razón de que las mismas se continuarán en hoja por separado, la cual deberá ser firmada y sellada por el notario y se agregará como documento al apéndice en los términos de esta ley.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 El Notario cuando vaya a hacer uso de los folios que conformarán un libro, asentará una razón en la que hará constar su nombre, apellidos, número de la notaría y lugar donde esté situada, la fecha en que se inicia y el número del libro que le corresponda dentro de la serie de los que, sucesivamente, se han abierto en la notaría a su cargo. La hoja en la que se asiente la razón a que se refiere este artículo no irá foliada y se encuadernará antes del primer folio del libro, y deberá ser firmada por el Notario o por quien lo sustituya en sus funciones e imprimirá el sello de autorizar.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Cuando por cualquier circunstancia no actúe el titular de la notaría, el que va a actuar asentará, a continuación del último instrumento otorgado ante el Notario titular, razón en la que se hará constar, su nombre, apellidos, firma, sello de autorizar y fecha de su actuación.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los instrumentos deberán asentarse en los folios que integran el protocolo, manuscritos, a máquina o por cualquier procedimiento mecánico, electrónico o de reproducción legible e indeleble, y no deberá por ningún concepto, una vez asentada una escritura pública o acta notarial en el folio correspondiente, borrarse o sustituirse por otra.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 El Notario podrá llevar un libro o registro de control por duplicado en el que, una vez asentado un instrumento en el protocolo, el Notario deberá hacerlo constar de inmediato en el registro o libro de control correspondiente, indicando el número de instrumento y el del libro que conformará, fecha de protocolización, folios utilizados, naturaleza del acto, nombre de los otorgantes por apellidos y la fecha en que se asentaron las autorizaciones y razones a que se refieren los Artículos 42, 43, 45 y 46 de esta ley.
 
@@ -205,9 +205,9 @@ El Notario podrá llevar un libro o registro de control por duplicado en el que,
 
 Llegada la ocasión de entregar los libros o volúmenes del protocolo y sus apéndices al Registro Público de la Propiedad y del Comercio para su certificación o, en su caso, a la Dirección General de Archivos para su guarda definitiva, según corresponda, se acompañarán de un ejemplar de dicho registro o libro de control y el otro lo conservará el Notario.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Todo instrumento deberá iniciar en el anverso del folio. No se escribirán más de cuarenta líneas por página o llana, las cuales deberán quedar a igual distancia unas de otras, salvo el caso de los entrerrenglonados que deban hacerse en términos de ley.
 
@@ -215,15 +215,15 @@ Entre un instrumento y otro no habrá más espacio que el indispensable para las
 
 Cuando de los ciento cincuenta folios que conformarán un libro se aprecie o calcule que los que están por utilizarse serán insuficientes para asentar completo el siguiente instrumento, el Notario inutilizará dichos folios en los términos señalados en el párrafo que antecede y procederá a asentarlo en los folios que correspondan al próximo libro o volumen.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 En caso de pérdida, extravío o destrucción total de los libros o folios, el Notario o quien lo sustituya en sus funciones, bajo pena de incurrir en responsabilidad por omisión, deberá dar aviso en el segundo día hábil siguiente al descubrimiento del hecho al titular del Poder Ejecutivo y, con el acuse de dicho aviso, levantará el acta circunstanciada o la denuncia correspondiente ante, el Ministerio Público. En caso de alteración o destrucción parcial dentro del mismo término, deberá dar aviso a la Secretaría General de Gobierno, al Registro Público de la Propiedad y del Comercio. En caso de inutilización total o parcial de los folios, en el mismo plazo, deberá presentar el aviso correspondiente a la Secretaría General de Gobierno y al Registro Público de la Propiedad y del Comercio. Encontrándose en los anteriores supuestos el Notario o quien lo sustituya en funciones deberá hacer la aclaración en el cierre del libro correspondiente formado con los folios inutilizados inclusive o, en su caso, con los que le corresponden, dando cuenta de la fecha en que se dieron los avisos señalados.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Cuando el Notario advierta que ha asentado el último instrumento que conformará el libro, lo cerrará expresando el lugar, día y hora en que se cierra, el número de libro, el número de folios utilizados, las aclaraciones a que se refiere el artículo anterior, el número de instrumentos asentados, el de los autorizados y de los que no pasaron por falta de firma, así como el de los que quedan pendientes de autorización relacionando aquellos y expresando el motivo de estar pendientes estos, haciendo referencia de la fecha y número ordinal del último instrumento del libro objeto del cierre y autorizará con su firma y sello. Inmediatamente que ponga esta razón autorizada con su sello y firma, conservará en su poder el libro hasta cuarenta y cinco días hábiles después de su cierre y si, durante ese lapso, fueren autorizados algún o algunos instrumentos o se anotaren como no pasados, se pondrá razón adicional al cierre, haciendo constar tales hechos.
 
@@ -231,29 +231,29 @@ A partir de la fecha del cierre del volumen, el Notario dispondrá de un plazo d
 
 Dentro de los quince días hábiles siguientes a la fecha en que deba estar encuadernado y empastado el libro, el Notario lo enviará al Registro Público de la Propiedad y del Comercio, para el efecto de que, previa verificación de la exactitud de las razones del cierre, se extienda la certificación que corresponda. Hecho lo anterior, el Registro Público de la Propiedad y del Comercio devolverá el libro al notario.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Cuando estén por utilizarse los últimos folios que tenga el notario, éste solicitará por escrito a la Secretaría General de Gobierno la autorización de nuevos folios en los que habrá de continuar actuando. Dicha oficina los legalizará y entregará al notario interesado en el momento en que éste los solicite por escrito, manifestando la fecha en que ha cerrado sus libros anteriores, excepto la del cierre del libro que conformarán los folios que se encuentran en uso.
 
 Los requisitos establecidos en este artículo y en el que antecede, deberán cumplirse por el notario o en su defecto por la persona que lo sustituya en sus funciones en el momento en que se haga necesario tanto el cierre de libro, como la autorización para la utilización de nuevos folios.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Sólo el Notario o por orden judicial podrá sacar de la notaría los folios, libros o sus apéndices exclusivamente en los casos determinados por la presente ley.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 El Notario llevará una carpeta por cada libro en donde irá depositando los documentos que se refieren a las escrituras públicas y actas notariales asentadas dentro del protocolo a su cargo. El contenido de estas carpetas se llama “apéndice”, el cual se considera como parte integrante del protocolo.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los documentos del apéndice se arreglarán por legajos, poniéndose en cada uno de aquellos el número de notaría, el número del libro o volumen al que pertenecerá y el número de instrumento al que se refiere. En cada uno de dichos documentos se pondrá, además, una letra que los señale y distinga de los otros que forman el legajo.
 
@@ -267,9 +267,9 @@ Estos apéndices, seguirán a su libro cuando éste sea entregado al Registro P�
 
 No pueden desglosarse los documentos del apéndice, de los cuales el notario sólo podrá expedir las copias certificadas que procedan.
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 16 DE ABRIL DE 2007*
-
 #### CAPITULO SEGUNDO BIS
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 16 DE ABRIL DE 2007*
 
 ###### ARTICULO 31- 1.
 
@@ -317,17 +317,17 @@ No pueden desglosarse los documentos del apéndice, de los cuales el notario só
 
 #### CAPITULO TERCERO · DE LAS ESCRITURAS
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los notarios tendrán obligación de llevar un índice de todos los instrumentos que autoricen. Los índices se formarán por duplicado de cada libro o volumen y se llevarán por orden alfabético por apellidos o denominación de cada otorgante y de su representado, en su caso, con expresión del número del instrumento, naturaleza del acto o hecho, folio, libro y fecha.
 
 Un ejemplar de dicho índice deberá integrarse a los folios correspondientes, llegado el momento, el mismo deberá encuadernarse y empastarse sólidamente con el libro o volumen al que corresponda en los términos señalados por el segundo párrafo del Artículo 27 de esta ley. El otro ejemplar, lo conservará el notario.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007*
 
 Los notarios guardarán en su archivo los libros en los que conste la razón de cierre en los términos del Artículo 27 de esta Ley y sus apéndices e índices, durante el período de dos años contados a partir de la fecha de la certificación relativa a la mencionada razón de cierre.
 
@@ -335,15 +335,15 @@ Los notarios guardarán en su archivo los libros en los que conste la razón de 
 
 A la expiración de dicho término, el notario entregará junto con los apéndices e índices, los libros de protocolo a la Dirección General de Archivos, donde quedarán definitivamente guardados, y en el cual los interesados podrán obtener ulteriores testimonios, copias de los mismos y certificaciones que puedan entregarse de acuerdo a la Ley.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2007*
-
 ###### ARTICULO 33 BIS.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2007*
 
 Escritura es el instrumento original que el notario asienta en el protocolo para hacer constar un acto jurídico y que tiene la firma y el sello del notario.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2007*
-
 ###### ARTICULO 33 TER.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2007*
 
 Las escrituras se asentarán empleándose tinta indeleble, letra clara, sin abreviaturas, salvo el caso de inserción de documentos que serán transcritos con las abreviaturas y guarismos que contengan. Tampoco se usarán guarismos a no ser que la misma cantidad se asiente en letras, excepción de aquéllos casos en que sea preciso para mayor claridad usar solamente guarismos. Los blancos o huecos, si los hubiere, se cubrirán con líneas de tinta fuertemente grabadas, precisamente antes de que se firme la escritura. Las palabras equivocadas o inútiles, se testarán cruzándolas con una línea que las deje legibles; las faltantes, se entrerrenglonarán indicando con una línea el lugar a que corresponden; unas y otras se salvarán al final del acta reproduciéndolas íntegramente, anotando las testadas como no válidas y las entrerrenglonadas, como valederas. Se prohíben las enmendaduras y raspaduras.
 
@@ -471,9 +471,9 @@ El notario no podrá autorizar acto alguno, sino haciéndolo constar en el proto
 
 La obligación que tiene el notario de redactar las cláusulas de los testamentos públicos abiertos, no implica el deber de escribirlas el notario, por sí mismo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 54.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 Siempre que se otorgue un testamento público abierto o cerrado, los notarios darán dentro de los dos días hábiles siguientes aviso al Registro Público de la Propiedad y del Comercio del Estado, mediante documento o medio electrónico que deberá reunir los requisitos siguientes:
 
@@ -765,9 +765,9 @@ Los notarios asociados abrirán el protocolo común poniendo en él, inmediatame
 
 #### CAPITULO SEGUNDO · DE LOS NOTARIOS DE NUMERO Y SUPERNUMERARIOS
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2007) (F. DE E., P.O. 28 DE MAYO DE 2007*
-
 ###### ARTICULO 86.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2007) (F. DE E., P.O. 28 DE MAYO DE 2007*
 
 En el Estado de Aguascalientes, habrá una notaría de número por cada veinte mil habitantes, tomándose como base el último Censo General de Población, actualizado por la Dependencia encargada de asuntos de población del Gobierno del Estado.
 
@@ -785,9 +785,9 @@ La designación del notario supernumerario que substituya a algún numerario, de
 
 #### CAPITULO TERCERO · DE LOS REQUISITOS PARA LA EXPEDICION DEL FIAT NOTARIAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2023*
-
 ###### ARTICULO 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2023*
 
 Para obtener el fíat de notario, ya sea de número o supernumerario, se elevará solicitud por escrito dirigido a la persona titular del Poder Ejecutivo del Estado, llenándose los requisitos siguientes:
 
@@ -831,9 +831,9 @@ Si el Gobernador del Estado encuentra completo y correcto el expediente y existe
 
 En el fíat se expresará la autoridad que lo expide, lugar y fecha de la expedición, el nombre y apellidos del profesionista a quien se confiere y el número que le corresponda, si se trata de numerario. Aparecerá en él la firma y el retrato del interesado en el que se fijará el sello del Gobierno del Estado, abarcando tanto la hoja como la fotografía, será autorizado por el C. Gobernador y el Secretario General de Gobierno.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2021*
-
 ###### ARTICULO 93.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2021*
 
 El interesado hará saber al público la expedición de su fíat, por medio del Periódico Oficial del Estado, en uno de los diarios de mayor circulación y le comunicará además por oficio, al Supremo Tribunal de Justicia, al Ministerio Público, al Encargado del Registro Público de la Propiedad, a la Visitaduría de Notarias y al Consejo Auxiliar del Notariado, expresando la calle y el número de la casa en que establezca su notaria, cuando comience a ejercer sus funciones.
 
@@ -845,9 +845,9 @@ Antes de iniciar el ejercicio de sus funciones, los notarios rendirán ante el G
 
 Cuando algún notario en ejercicio, debidamente autorizado, pase transitoria o permanentemente a ejercer a otra municipalidad, lo mismo que para reasumir sus funciones después de alguna licencia, no es necesaria nueva protesta.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 96.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 El ejercicio notarial sin la protesta de ley a que se contrae el Artículo 94 de esta Ley, será castigado administrativamente con multa igual al importe de ochenta a doscientas veces el valor diario de la unidad de medida y actualización, sin perjuicio de las demás responsabilidades del orden civil o penal en que el Notario pudiera haber incurrido.
 
@@ -991,23 +991,23 @@ Cuando un notario dejare de prestar sus servicios, por cualquier causa, el Gobie
 
 La clausura de un protocolo se efectuará siempre por el representante que el Gobernador del Estado designe para tal objeto. El designado al cerrar un protocolo procederá a poner en él, razón de la causa que motiva el acto y segregará todas las circunstancias que se presenten en la diligencia, suscribiendo dicha razón con su firma. En seguida, formará inventario de todos los libros que conforme a la ley deben llevarse, anotando los que falten; los valores depositados, si hubiere éstos; los testamento cerrados que estuvieren en guarda, con expresión del estado de sus cubiertas y sellos; los títulos, expedientes y cualesquiera otros documentos de su archivo y clientela. Además formará otro inventario de los muebles, valores y documentos personales de los notarios, para que, con la intervención del Consejo de Notarios, sean entregados a quien corresponda.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2021*
-
 ###### ARTICULO 120.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2021*
 
 El notario que reciba una notaría, ya sea por vacancia de esta o suspensión de quien la servía, deberá, siempre, hacerlo por riguroso inventario, con asistencia de un representante del Gobierno del Estado. El acta de recibo, con inclusión del inventario, se levantará y firmará por cuádruple, remitiéndose un ejemplar al Gobernador del Estado; al Secretario General de Gobierno; al Registro Público de la Propiedad y del Comercio; y el último, quedará en poder del notario que reciba.
 
-*REFORMADO, P.O. 27 DE JULIO DE 2015*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 27 DE JULIO DE 2015*
 
 El notario que se encuentre en cualesquiera de las condiciones a que se refieren los artículos anteriores, tiene derecho a asistir a las clausuras de protocolo y a la entrega de su respectiva notaría, y recibirá desde luego, los muebles, valores y documentos personales, sin que en tal caso, haya lugar al inventario respectivo de que habla la parte final del Artículo 119 de esta Ley. Si la vacante temporal, o definitiva, es por causa de delito, asistirá a la clausura, inventario y entrega, el Fiscal General del Estado.
 
 #### CAPITULO SEPTIMO · DEL CONSEJO AUXILIAR DEL NOTARIADO
 
-*REFORMADO, P.O. 27 DE JULIO DE 2015*
-
 ###### ARTICULO 122.
+
+*REFORMADO, P.O. 27 DE JULIO DE 2015*
 
 Se establecerá en el Estado, con residencia en la Capital, un Consejo Auxiliar del Notariado, que integrarán el Fiscal General del Estado, el C. Encargado del Registro Público de la Propiedad y tres notarios, designados éstos cada dos años por el C. Gobernador. Para el funcionamiento del Consejo, sus miembros elegirán un presidente y un secretario, debiendo quedar los restantes como vocales.
 
@@ -1079,9 +1079,9 @@ Este tendrá derecho a un duplicado del acta firmada por el visitador y por él 
 
 #### CAPITULO NOVENO · DEL ARCHIVO DE NOTARIAS
 
-*REFORMADO, P.O. 1 DE MARZO DE 2021*
-
 ###### ARTICULO 136.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2021*
 
 El Archivo de Notarías dependerá de la Secretaría General de Gobierno, a través de la Dirección General de Archivos, quien ejercerá sus funciones de acuerdo con esta Ley y demás disposiciones legales aplicables.
 
@@ -1101,37 +1101,37 @@ IV.- Con los expedientes, manuscritos, libros y demás documentos entregados a s
 
 El Archivo General de Notarías es público respecto de los documentos que lo integran, y de ellos expedirá copias certificadas a las personas que así lo soliciten, de conformidad por el Artículo 68, exceptuando aquellos documentos sobre los que la Ley imponga limitación o prohibición. En relación con los documentos, sólo podrán mostrarse y expedir copias certificadas a las personas que acrediten tener interés jurídico en el acto o hecho de que se trate, a los notarios o a la autoridad judicial.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 #### CAPITULO DECIMO · De los Medios Electrónicos
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 ###### ARTICULO 139.
 
-El notario, para el mejor desarrollo de sus funciones, podrá auxiliarse de los medios electrónicos mediante un mensaje de datos que contenga la firma electrónica certificada, en los términos y condiciones que se establezcan en las leyes y reglamentos respectivos.
-
 *ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
+
+El notario, para el mejor desarrollo de sus funciones, podrá auxiliarse de los medios electrónicos mediante un mensaje de datos que contenga la firma electrónica certificada, en los términos y condiciones que se establezcan en las leyes y reglamentos respectivos.
 
 ###### ARTICULO 140.
 
-Los datos de creación de firma electrónica de aquellos notarios que opten por la utilización de los medios electrónicos, deberán ser tramitados por los mismos ante la Secretaría General de Gobierno de conformidad con la ley aplicable.
-
 *ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
+
+Los datos de creación de firma electrónica de aquellos notarios que opten por la utilización de los medios electrónicos, deberán ser tramitados por los mismos ante la Secretaría General de Gobierno de conformidad con la ley aplicable.
 
 ###### ARTICULO 141.
 
-Los notarios que cuenten con el certificado de firma electrónica vigente y lleven sus registros en sistema electrónico, podrán emitir los comprobantes de las actuaciones que realicen mediante dichos sistemas.
-
 *ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
+
+Los notarios que cuenten con el certificado de firma electrónica vigente y lleven sus registros en sistema electrónico, podrán emitir los comprobantes de las actuaciones que realicen mediante dichos sistemas.
 
 ###### ARTICULO 142.
 
-Cuando el notario remita un mensaje de datos, recibirá por parte del destinatario, el acuse de recibo electrónico, el cual identificará a la dependencia que recibió aquél y se presumirá, salvo prueba en contrario, que el mensaje de datos fue recibido en la hora y fecha que se consignen en el acuse de recibo mencionado en términos de la ley aplicable.
-
 *ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
+Cuando el notario remita un mensaje de datos, recibirá por parte del destinatario, el acuse de recibo electrónico, el cual identificará a la dependencia que recibió aquél y se presumirá, salvo prueba en contrario, que el mensaje de datos fue recibido en la hora y fecha que se consignen en el acuse de recibo mencionado en términos de la ley aplicable.
+
 ###### ARTICULO 143.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 La Secretaría General de Gobierno como autoridad certificadora tendrá además de las obligaciones consignadas en la ley aplicable, el proporcionar los siguientes servicios con relación a la certificación de firmas electrónicas para el ejercicio de la función notarial:
 
@@ -1141,9 +1141,9 @@ II. Llevar los registros de los elementos de identificación y de vinculación c
 
 III. Informar, antes de la emisión de un certificado al notario que solicite sus servicios, de las condiciones precisas para la utilización del certificado y de sus limitaciones de uso.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 144.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 La Secretaría General de Gobierno, proporcionará la información sobre los certificados emitidos a notarios, que permitan a terceros conocer:
 
@@ -1159,9 +1159,9 @@ V. Cualquier limitación en cuanto al ámbito o el alcance de la responsabilidad
 
 VI. Proporcionar los servicios de acceso al registro de certificados, en términos de los ordenamientos jurídicos aplicables.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 145.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 Los certificados que emita la Secretaría General de Gobierno, como autoridad certificadora del Poder Ejecutivo en términos de la ley aplicable para el ejercicio de la función notarial, para ser considerados válidos deberán contener además de los datos que consigna la ley de la materia, los datos siguientes:
 
@@ -1169,15 +1169,15 @@ I. El nombre del notario titular del certificado y su clave del registro federal
 
 II. La clave pública del notario titular del certificado.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 146.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 La integridad y autoría de un mensaje de datos con firma electrónica será verificable mediante el método de remisión al documento original con la clave pública del autor.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
-
 ###### ARTICULO 147.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2010*
 
 El notario titular de un certificado tendrá las siguientes obligaciones, además de las consignadas en la ley aplicable:
 

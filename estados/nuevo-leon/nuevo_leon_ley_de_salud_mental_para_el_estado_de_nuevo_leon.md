@@ -295,17 +295,17 @@ En todo caso, los profesionales de salud mental que proporcionen servicios de at
 
 El derecho de Niñas, Niños y Adolescentes a la salud mental y a vivir en condiciones de bienestar serán garantizados por las autoridades en sus distintos ámbitos de competencia, aún, ante la negativa de quienes ejerzan su patria potestad o custodia, en caso de urgencia, previa autorización otorgada mediante responsiva médica y, en el resto de los casos, mediante resolución del Ministerio Público.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2021*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2021*
 
 Toda Niña, Niño o Adolescente que requiera de un servicio de atención a la salud mental, deberá ser acompañado por su padre, madre o quien ejerza la tutela, guarda o custodia desde el inicio del tratamiento hasta la rehabilitación.
 
 En caso de que la Niña, Niño o Adolescente no puedan ser identificados o se trate de migrantes sin compañía, el profesional de la salud mental que conozca del caso, desde luego, dará vista a la Procuraduría de Protección de Niñas, Niños y Adolescentes quien realizará el acompañamiento correspondiente y fungirá como su representante en protección de sus intereses. Para el caso de Niñas, Niños o Adolescentes migrantes acompañados, la Procuraduría de Protección de Niñas, Niños y Adolescentes protegerá sus intereses hasta en tanto su acompañante se acredité como su tutor.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2021*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2021*
 
 Todo profesional de la salud mental que, al proporcionar sus servicios a las Niñas, Niños o Adolescentes, advierta que el usuario está siendo o ha sido víctima de negligencia, abandono, violencia o maltrato de carácter físico, psicológico, sexual, emocional o económico por parte de sus padres, tutores, cuidadores o de cualquier persona, deberá notificarlo a la Procuraduría de Protección de Niñas, Niños y Adolescentes o al Ministerio Público.
 
@@ -347,9 +347,9 @@ En el ámbito de las actividades de procuración e impartición de justicia en l
 
 #### Capítulo IV · Del Centro Integral de Atención a la Salud Mental de Niñas, Niños y Adolescentes
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2019*
 
 El Titular del Poder Ejecutivo, deberá crear mediante el instrumento jurídico idóneo, una unidad administrativa responsable de brindar apoyo, tratamiento y seguimiento, a través de programas terapéuticos e intervenciones en el ámbito socio familiar, a los casos de niñas, niños o adolescentes que lo requieran.
 
@@ -463,15 +463,15 @@ Asimismo, la Secretaría de Educación, deberá coordinarse con las institucione
 
 La formación profesional en materia de prevención de riesgos en salud mental, requiere de la capacitación de los profesionistas de las ramas médica, paramédica y afín, en los métodos para la elaboración de programas preventivos y actualizados en las diferentes campañas y programas gubernamentales internacionales, nacionales y regionales vinculados con la salud mental.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2025*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2025*
 
 La Secretaría de Igualdad e Inclusión y el Sistema para el Desarrollo Integral para la Familia del Gobierno del Estado y sus homólogas de los gobiernos municipales, en el ámbito de sus atribuciones y a través de sus unidades administrativas correspondientes, desarrollarán acciones que permitan otorgar apoyos de asistencia social a personas que presentan trastornos mentales y del comportamiento y que debido a su situación económica o por falta de apoyo familiar requieren de este tipo de asistencia, incluyendo su ingreso a establecimientos públicos o del sector social o privado en donde se les brinden los cuidados necesarios, tomando en cuenta lo dispuesto en el artículo 42 de la presente Ley.
 
-*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 las Instituciones de Seguridad Pública, del Estado y los Municipios, en términos de lo dispuesto en el artículo 39 de esta Ley, deberán implementar acciones para garantizar que sus integrantes, reciban de manera inmediata por parte de personal especializado, atención, apoyo y seguimiento psicológico o de cualquier disciplina o especialidad que se requiera, para garantizar el pleno respeto a su dignidad como seres humanos, cuando a consecuencia del desempeño de sus funciones, esté en riesgo su vida o su integridad física y psicológica.
 
@@ -747,9 +747,9 @@ Toda persona que preste sus servicios como psicoterapeuta deberá acreditar con 
 
 La atención de la salud mental que por conducto de cualesquier psiquiatra, psicólogo o psicoterapeuta sea proporcionada deberá incluir información clara, precisa y exhaustiva al usuario y sus familiares, respecto al diagnóstico y el tratamiento que se pretenda, el cual no podrá iniciarse sino mediante previo consentimiento informado por escrito.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2021*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2021*
 
 La formación profesional en materia de prevención de riesgos que afectan la salud mental comprende cuando menos el acceso al conocimiento sobre los avances científicos referentes a padecimientos crónicos, deterioro de la calidad de vida, riesgos ante situaciones críticas, desastres naturales, emergencias sanitarias o distanciamiento social, decretados por la autoridad competente, y tipos de seguimiento y sus consecuencias. La Secretaría promoverá la capacitación de los profesionales de la salud mental en los métodos para la elaboración de programas preventivos y actualizados en base a estos temas.
 
@@ -901,9 +901,9 @@ La autoridad o institución intervinientes terminan su participación hasta que 
 
 Todo ingreso debe ser comunicado por el director, responsable o encargado del establecimiento sea público, social o privado, a los familiares de la persona o representante legal si los tuviere y al juez de la causa si correspondiere, así como a otra persona que el paciente indique.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2021*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2021*
 
 El ingreso de niñas, niños y adolescentes, sólo será con la autorización de los padres o de quien tenga la tutela y, en caso de urgencia, por el Ministerio Público o por la Procuraduría de protección de Niñas, Niños y Adolescentes.
 
@@ -941,25 +941,25 @@ IV. Contar con personal necesario, capacitado y especializado para proporcionar 
 
 V. Especificar el tipo de tratamiento que se les proporcionará y los métodos para aplicarlo.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE OCTUBRE DE 2025*
-
 #### Capítulo X Bis · De los servicios de tanatología
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE OCTUBRE DE 2025*
 
 ###### Artículo 89 Bis.
 
-Las personas que habitan en el Estado de Nuevo León tienen derecho a ser tratados en sus aspectos psicológicos, sociales y emocionales; a buscar y encontrar un sentido de la muerte y al respeto de sus creencias y ritos.
-
 *ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
+
+Las personas que habitan en el Estado de Nuevo León tienen derecho a ser tratados en sus aspectos psicológicos, sociales y emocionales; a buscar y encontrar un sentido de la muerte y al respeto de sus creencias y ritos.
 
 ###### Artículo 89 Bis 1.
 
-La tanatología es una disciplina utilizada por los profesionales de la salud mental mediante la cual se puede abordar una situación de duelo que padecen las personas; dicho servicio se proporciona a petición de la persona o de sus familiares, que deberán ser tratados con respeto, compasión y en estricto respeto a sus derechos humanos y conforme a las disposiciones establecidas en la presente ley y en la demás normativa que rige a la salud mental en nuestra entidad.
-
 *ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
 
+La tanatología es una disciplina utilizada por los profesionales de la salud mental mediante la cual se puede abordar una situación de duelo que padecen las personas; dicho servicio se proporciona a petición de la persona o de sus familiares, que deberán ser tratados con respeto, compasión y en estricto respeto a sus derechos humanos y conforme a las disposiciones establecidas en la presente ley y en la demás normativa que rige a la salud mental en nuestra entidad.
+
 ###### Artículo 89 Bis 2.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2025*
 
 Los servicios de Tanatología comprenden:
 
@@ -1021,21 +1021,21 @@ Podrán celebrarse convenios o acuerdos de coordinación entre el Tribunal Super
 
 En términos de lo dispuesto en los artículos 192, 193 y 194 de la Ley Nacional de Ejecución Penal, el establecimiento para la atención integral de personas declaradas judicialmente como inimputables y a quienes se les señalo una medida de seguridad de tipo internamiento y curación, será coordinado por la Secretaría de Salud del Estado y, en el ámbito de sus atribuciones tendrá la participación de las dependencias del Gobierno cuyas funciones cubran las áreas educativas, de asistencia social y familiar, laborales, de desarrollo social, deportivas y culturales, en un esquema de coordinación y corresponsabilidad.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE AGOSTO DE 2021*
-
 #### Capítulo Xl Bis · De Ia detección, prevención y atención al suicidio
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE AGOSTO DE 2021*
 
 ###### Artículo 101 Bis.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
 
 Toda persona en el Estado que haya realizado un intento de suicidio, así como sus familiares, tienen derecho a ser atendidas en el marco de las políticas de salud que la Secretaría implemente para tal efecto, asegurando en todo momento la confidencialidad de la información, resguardando sus datos personales en toda asistencia y/o tratamiento de un paciente con conductas suicidas con estricto apego a la normatividad correspondiente y vigilando en todo momento la no revictimización de Ia persona con intento suicida, consumado o no, así como sus familiares y círculo cercano.
 
 En todo momento se priorizará la atención de los niños, niñas y adolescentes sin ningún tipo de menoscabo o discriminación.
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
-
 ###### Artículo 101 Bis 1.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
 
 En cuanto a la detección, prevención y atención del suicidio y sus conductas relacionadas, se entenderá por:
 
@@ -1047,9 +1047,9 @@ III.- Posvención: Acciones e intervenciones posteriores a un intento suicida o 
 
 IV. Suicidio: Acto deliberado e intencional realizado por una persona para quitarse la vida.
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
-
 ###### Artículo 101 Bis 2.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
 
 En materia de detección, prevención y atención al suicidio e independientemente de las atribuciones que le son conferidas en el artículo 24 de la presente Ley, le corresponde a la Secretaría:
 
@@ -1075,23 +1075,23 @@ i) lmplementar un sistema de información estadística que contenga datos de los
 
 j) Promover los principios de equidad y no discriminación en el acceso y prestación a los servicios de salud de quienes presenten alguna conducta suicida.
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
-
 ###### Artículo 101 Bis 3.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
 
 Le corresponde al lnstituto elaborar conforme a las políticas dictadas por la Secretaría de Salud, y dentro del marco de los sistemas nacional y estatal de salud, un programa anual de trabajo, en el que se refleje como mínimo, las bases para la atención del paciente con riesgo suicida o intento de suicidio, y sus familiares, el apoyo de un equipo interdisciplinario que asegure el acompañamiento durante su tratamiento y recuperación.
 
 Como parte del acompañamiento médico podrán participar miembros de la comunidad, círculo y familiares del paciente, siempre y cuando estos coadyuven efectivamente en su rehabilitación.
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
-
 ###### Artículo 101 Bis 4.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2021*
 
 Cuando se trate del intento o la conducta suicida de una niña, niño o adolescente, la institución que primero conozca del caso deberá dar aviso del incidente a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado, a fin de que realice las acciones necesarias para salvaguardar los derechos de la niña, niño o adolescente.
 
-*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
-
 ###### Artículo 101 bis 5.
+
+*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 Con la finalidad de mejorar la respuesta del estado en lo relativo a la atención de intentos de suicidio, la Secretaría tendrá la obligación de capacitar en materia de primeros auxilios psicológicos, orientados especialmente a la prevención del suicidio, a todo el personal de campo de los cuerpos de seguridad y de protección civil estatales y municipales.
 

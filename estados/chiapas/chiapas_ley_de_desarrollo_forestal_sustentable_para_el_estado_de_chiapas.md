@@ -18,15 +18,15 @@ audit_date: '2026-12-19'
 
 #### Capítulo Único · Disposiciones Generales
 
-(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
-
 ###### Artículo 1.
+
+(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
 
 La presente Ley es de orden público, interés social y de observancia general en el Estado de Chiapas, tiene por objeto regular, fomentar el manejo integral y sustentable de los territorios forestales; garantizando la conservación, protección, restauración, producción, ordenación, el cultivo, manejo y aprovechamiento de los ecosistemas forestales del Estado de Chiapas; contribuyendo al desarrollo social, económico, ecológico y ambiental de la Entidad.
 
-(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
-
 ###### Artículo 2.
+
+(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
 
 Para los efectos de la presente Ley se entenderá por:
 
@@ -1282,9 +1282,9 @@ Se crea el Consejo Estatal Forestal, el cual fungirá como órgano consultivo, d
 
 Las opiniones y recomendaciones que formule el Consejo Estatal Forestal, deberán ser consideradas por la Secretaría en el ejercicio de las facultades que en materia de desarrollo forestal le corresponden conforme a éste y otros ordenamientos jurídicos aplicables.
 
-(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
-
 ###### Artículo 89.
+
+(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
 
 El Consejo Estatal Forestal estará integrado de la siguiente manera:
 
@@ -1466,9 +1466,9 @@ f) Diseñar, elaborar y publicar materiales de comunicación educativa y guías 
 
 XIII. Celebrar convenios con los sectores educativos, de investigación, público, social y privado, con el objeto de impulsar el Desarrollo Forestal Sustentable y coordinar acciones de comunicación educativa, formación, capacitación, asistencia técnica e investigación en materia forestal.
 
-(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
-
 ###### Artículo 97.
+
+(SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
 
 La Secretaría desarrollará programas y estrategias especiales dirigidos a brindar asistencia técnica, capacitación y acceso a apoyos económicos y financieros para el Manejo Forestal a pueblos y comunidades indígenas y afromexicanas, grupos de mujeres, jóvenes, propietarios y/o usuarios de tierras.
 

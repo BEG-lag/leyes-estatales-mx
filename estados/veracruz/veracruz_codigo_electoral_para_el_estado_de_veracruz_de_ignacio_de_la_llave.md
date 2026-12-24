@@ -89,9 +89,9 @@ V. Las demás que establezcan la Constitución Política de los Estados Unidos M
 
 Las autoridades electorales que, en el ámbito de su competencia, expidan a un ciudadano el nombramiento para desempeñar una función electoral podrán excusarlo de su cumplimiento únicamente por causa justificada, con base en las pruebas que el ciudadano aporte ante la autoridad que lo hubiese designado.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 El ejercicio de los derechos y el cumplimiento de las obligaciones de la ciudadanía en el ámbito político electoral, se regirán por el principio de la no violencia. El Organismo Público Local Electoral de Veracruz, el Tribunal Electoral de Veracruz, los Partidos Políticos y las Asociaciones Políticas, establecerán mecanismos, para prevenir, atender, sancionar y, en su caso, erradicar la violencia política en razón de género.
 
@@ -145,9 +145,9 @@ Las organizaciones a las que pertenezcan los observadores electorales deberán e
 
 #### CAPÍTULO II · De los Requisitos de Elegibilidad
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 8.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE ENERO DE 2025*
 
 Son requisitos para la titularidad del Poder Ejecutivo, diputaciones, personas juzgadoras y ediles, los que se señalan en la Constitución Política del Estado.
 
@@ -185,9 +185,9 @@ De la Integración de los Poderes Legislativo, Ejecutivo y Judicial y de los Ayu
 
 #### CAPÍTULO I · De la División Territorial para Fines Político–Electorales
 
-*REFORMADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 20 DE ENERO DE 2025*
 
 Las elecciones para la titularidad del Poder Ejecutivo, diputaciones, personas juzgadoras y ediles se realizarán el primer domingo de junio del año de la elección ordinaria, en las demarcaciones territoriales, conforme a lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos; la Constitución del Estado; la Ley General de Instituciones y Procedimientos Electorales; este Código y demás leyes aplicables.
 
@@ -203,9 +203,9 @@ Todo el territorio del Estado constituirá una sola circunscripción para efecto
 
 #### CAPÍTULO II · Del Poder Legislativo
 
-*REFORMADO, G.O. 31 DE JULIO DE 2017*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 31 DE JULIO DE 2017*
 
 El Congreso del Estado deberá renovarse cada tres años y se integrará de conformidad con lo establecido en el artículo 21 de la Constitución Política del Estado.
 
@@ -239,13 +239,13 @@ El ejercicio del Poder Ejecutivo se deposita en un solo individuo que se denomin
 
 La elección de Gobernador se realizará cada seis años, de conformidad con la Constitución del Estado y el presente Código.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 #### Capítulo III Bis · Del Poder Judicial
 
 *ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 ###### Artículo 15 Bis.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Las Magistradas y Magistrados, de los Tribunales Superior de Justicia, de Disciplina Judicial y de Conciliación y Arbitraje, así como las Juezas y Jueces de Primera Instancia del Poder Judicial, se elegirán por el principio de mayoría relativa, a través de sufragio universal, libre, secreto, directo, personal e intransferible.
 
@@ -281,25 +281,25 @@ El Instituto Electoral Veracruzano proporcionará apoyo a los ayuntamientos que 
 
 Los ayuntamientos se sujetarán, en la elección de agentes y subagentes municipales, a los principios rectores de los procesos electorales y, en lo conducente, a la aplicación de los procedimientos señalados en este Código.
 
-*ADICIONADO, G.O. 19 DE JUNIO DE 2023*
-
 #### CAPÍTULO IV BIS · De los Pueblos y Comunidades Indígenas u Originarios y Afromexicanos
 
 *ADICIONADO, G.O. 19 DE JUNIO DE 2023*
 
 ###### Artículo 17 Bis.
 
-Los pueblos y comunidades indígenas u originarios y afromexicanos tienen derecho a elegir, en los municipios en los que se encuentren asentados, de acuerdo con sus principios, normas, procedimientos, prácticas tradicionales y usos y costumbres, a sus representantes ante los Ayuntamientos, así como a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando la participación de hombres y mujeres en condiciones de igualdad, de acuerdo con el principio de paridad de género, en cumplimiento de lo establecido en el artículo 2º de la Constitución Política de los Estados Unidos Mexicanos, de manera gradual.
-
 *ADICIONADO, G.O. 19 DE JUNIO DE 2023*
+
+Los pueblos y comunidades indígenas u originarios y afromexicanos tienen derecho a elegir, en los municipios en los que se encuentren asentados, de acuerdo con sus principios, normas, procedimientos, prácticas tradicionales y usos y costumbres, a sus representantes ante los Ayuntamientos, así como a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando la participación de hombres y mujeres en condiciones de igualdad, de acuerdo con el principio de paridad de género, en cumplimiento de lo establecido en el artículo 2º de la Constitución Política de los Estados Unidos Mexicanos, de manera gradual.
 
 ###### Artículo 17 Ter.
 
-En asuntos relacionados con los pueblos y comunidades afromexicanas, cualquiera que sea su autodenominación, como parte de la composición pluricultural de Veracruz, se garantizará su libre determinación, autonomía, desarrollo e inclusión, en cumplimiento de lo establecido en los artículos 2° de la Constitución Política de los Estados Unidos Mexicanos y 5 de la Constitución Local, asegurando la paridad entre mujeres y hombres.
-
 *ADICIONADO, G.O. 19 DE JUNIO DE 2023*
 
+En asuntos relacionados con los pueblos y comunidades afromexicanas, cualquiera que sea su autodenominación, como parte de la composición pluricultural de Veracruz, se garantizará su libre determinación, autonomía, desarrollo e inclusión, en cumplimiento de lo establecido en los artículos 2° de la Constitución Política de los Estados Unidos Mexicanos y 5 de la Constitución Local, asegurando la paridad entre mujeres y hombres.
+
 ###### Artículo 17 Quater.
+
+*ADICIONADO, G.O. 19 DE JUNIO DE 2023*
 
 El Organismo Público Local Electoral de Veracruz tomará las medidas necesarias para la organización, acompañamiento y apoyo a las comunidades y pueblos indígenas u originarios y afromexicanos, en coordinación con las autoridades tradicionales, nacionales y locales competentes, para el reconocimiento y celebración de dichos ejercicios democráticos, para lo cual emitirá lineamientos que garanticen la participación política de las y los habitantes de dichos pueblos y comunidades, en un marco de progresividad, igualdad e interculturalidad.
 
@@ -477,15 +477,15 @@ Los derechos y obligaciones de los partidos políticos, organización interna, a
 
 #### CAPÍTULO II · De la Constitución y Registro
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 38.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 39.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -649,9 +649,9 @@ Los partidos políticos nacionales y estatales accederán a los tiempos en radio
 
 En cuanto a la transmisión de debates entre candidatos, se estará a lo dispuesto en la Ley General de Instituciones y Procedimientos Electorales.
 
-*REFORMADO, PRIMER PÁRRAFO; 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 47.
+
+*REFORMADO, PRIMER PÁRRAFO; 27 DE NOVIEMBRE DE 2015*
 
 El Consejo General del Instituto Electoral Veracruzano creará, con carácter temporal para cada proceso electoral, la Comisión de Medios de Comunicación, integrada por dos consejeros electorales y los representantes de los partidos políticos, y el Director Ejecutivo de Prerrogativas y Partidos Políticos, que tendrá a su cargo verificar el cumplimiento de lo dispuesto en los párrafos siguientes:
 
@@ -663,9 +663,9 @@ II. La garantía de que las tarifas publicitarias que se cobren a los partidos p
 
 III. El compromiso de no obsequiar espacios a algún partido, coalición o candidatos, salvo que opere para todos en la misma proporción.
 
-*REFORMADO, PRIMER PÁRRAFO; 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO, PRIMER PÁRRAFO; 27 DE NOVIEMBRE DE 2015*
 
 El Instituto Electoral Veracruzano informará oportunamente y en condiciones de equidad, a todos los partidos políticos, las diferentes modalidades y tarifas publicitarias de los servicios ofrecidos por las empresas de los medios de comunicación distintos a la radio y la televisión. Durante el proceso electoral, la contratación de los espacios orientados a la promoción del voto a favor de los candidatos a cargos de elección popular, exclusivamente se realizará por los partidos políticos o coaliciones con los medios de comunicación que hubieran efectuado el registro previsto en este artículo y los contratos se celebrarán con la participación de la dirección ejecutiva de Prerrogativas y Partidos Políticos, con el objeto de vigilar el cumplimiento de lo dispuesto en el mismo.
 
@@ -913,9 +913,9 @@ V. Los demás que establezca este Código.
 
 Los precandidatos tendrán la obligación de rendir los informes de gastos de precampañas ante el partido político que los postula, el que, a su vez, los presentará ante la Unidad de Fiscalización que corresponda.
 
-*REFORMADO, G.O. 31 DE JULIO DE 2017*
-
 ###### Artículo 63.
+
+*REFORMADO, G.O. 31 DE JULIO DE 2017*
 
 Los servidores públicos que pretendan participar en una precampaña electoral o proceso interno, con el objeto de alcanzar la postulación o designación de su partido político para algún cargo popular en el Estado, en su caso, deberán solicitar licencia conforme al proceso interno de selección de candidatos de su instituto político.
 
@@ -935,9 +935,9 @@ El financiamiento de las precampañas será preferentemente privado, pero los pa
 
 #### CAPÍTULO IV · De la Fiscalización de los Recursos de las Precampañas Electorales
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 67.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -1013,9 +1013,9 @@ La metodología, costos, personas responsables y resultados de las encuestas o s
 
 #### CAPÍTULO VII · De los Gastos de Campaña
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE ENERO DE 2025*
 
 Para las campañas electorales en el Estado, de los candidatos a la titularidad del Poder Ejecutivo, diputaciones, personas juzgadoras y ediles, el Consejo General del Organismo Público Local Electoral de Veracruz fijará un tope de gastos para cada tipo de campaña, con base en los estudios que realice, para lo que tomará en cuenta lo siguiente:
 
@@ -1077,57 +1077,57 @@ Los partidos políticos y asociaciones políticas que integren un frente, conser
 
 #### CAPÍTULO III · De las Coaliciones
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 82.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 83.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 84.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 85.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 86.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 87.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 88.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 89.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
+Derogado.
+
 ###### Artículo 90.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -1725,9 +1725,9 @@ XX. Las demás que expresamente le confiera este Código.
 
 #### CAPÍTULO IX · De los Órganos Ejecutivos
 
-*DEROGADO, PRIMER PÁRRAFO; G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 116.
+
+*DEROGADO, PRIMER PÁRRAFO; G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -1915,17 +1915,17 @@ En el ejercicio de sus atribuciones, la Unidad deberá garantizar el derecho de 
 
 ##### Sección Séptima · De la Dirección Ejecutiva del Servicio Profesional Electoral.
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 123.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
 #### CAPÍTULO X · De la Contraloría General
 
-*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 124.
+
+*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
 
 La Contraloría General es el órgano del Instituto Electoral Veracruzano, con autonomía técnica y de gestión, que tendrá los recursos suficientes y necesarios, que deberán estar etiquetados dentro del presupuesto del Instituto, para el cumplimiento de sus funciones de prevención, detección, combate y sanción de la corrupción, responsable del análisis y evaluación de las actividades institucionales, que tendrá a su cargo la fiscalización de todos los ingresos y egresos del Instituto. Para el estudio, planeación y despacho de los asuntos de su competencia, la Contraloría General contará con las siguientes áreas:
 
@@ -1937,9 +1937,9 @@ III. Subcontraloría de Auditoría y Control Interno.
 
 Contará, asimismo, con las demás áreas que sean necesarias para el correcto ejercicio de sus funciones, de conformidad con la disponibilidad presupuestal.
 
-*REFORMADO, G.O. 9 DE OCTUBRE DE 2018*
-
 ###### Artículo 125.
+
+*REFORMADO, G.O. 9 DE OCTUBRE DE 2018*
 
 El titular de la Contraloría General será designado por el Congreso del Estado con el voto de las dos terceras partes de sus miembros presentes, previa convocatoria pública que éste emita.
 
@@ -2533,21 +2533,21 @@ La actualización permanente del Padrón Electoral tiene como propósito mantene
 
 Todas las autoridades y empleados estatales y municipales deberán proporcionar, sin demora, las informaciones que obren en su poder y las certificaciones de los hechos que les consten, o de los documentos que existan en el archivo a su cargo, así como practicar las diligencias correspondientes, cuando se los demanden el Registro Federal de Electores o, respecto de éste, los organismos electorales que establece el presente Código y demás disposiciones aplicables.
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 165.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
+
+Derogado.
 
 ###### Artículo 166.
 
-Derogado.
-
 *DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
+Derogado.
+
 ###### Artículo 167.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -2791,9 +2791,9 @@ VIII. Cuando para un mismo cargo de elección popular se hubiere solicitado el r
 
 IX. El Consejo General del Instituto podrá exigir a los candidatos la comprobación de sus requisitos de elegibilidad.
 
-*ADICIONADO, G.O. 31 DE JULIO DE 2024*
-
 ###### Artículo 175 Bis.
+
+*ADICIONADO, G.O. 31 DE JULIO DE 2024*
 
 Los partidos políticos o coaliciones favorecerán el registro de candidaturas para personas con discapacidad; por tanto, además de lo establecido en el presente Capítulo y sin perjuicio de que puedan postular a más personas con esta condición, realizarán las siguientes acciones:
 
@@ -3869,9 +3869,9 @@ Ningún partido político podrá contar con más de treinta diputados por ambos 
 
 #### CAPÍTULO III · De la Publicación
 
-*REFORMADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 253.
+
+*REFORMADO, G.O. 20 DE ENERO DE 2025*
 
 El Consejo General del Organismo Público Local Electoral de Veracruz, a través de su presidencia, mandará publicar en la Gaceta Oficial del Estado, a más tardar tres días después de la conclusión del proceso electoral correspondiente, según sea el caso, los nombres de quienes hayan resultado electos para la titularidad del Poder Ejecutivo, diputaciones, personas juzgadoras y ediles de los ayuntamientos.
 
@@ -4355,9 +4355,9 @@ Los candidatos independientes no podrán solicitar créditos provenientes de la 
 
 Para el manejo de los recursos de campaña electoral, se deberá utilizar la cuenta bancaria a que se refiere este Código; todas las aportaciones deberán realizarse exclusivamente en dicha cuenta, mediante cheque o transferencia bancaria.
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 296.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -4411,9 +4411,9 @@ La propaganda electoral de los candidatos independientes deberá tener el emblem
 
 #### CAPÍTULO XI · De la Fiscalización
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 305.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -4603,9 +4603,9 @@ XIV. La acción u omisión que constituya violencia política en razón de géne
 
 XV. El incumplimiento de cualquiera de las disposiciones contenidas en este ordenamiento y demás disposiciones aplicables.
 
-*ADICIONADA, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 319 Bis.
+
+*ADICIONADA, G.O. 20 DE ENERO DE 2025*
 
 Constituyen infracciones de aspirantes y candidaturas de personas juzgadoras:
 
@@ -4755,9 +4755,9 @@ b) Con multa de hasta el valor diario de cinco mil Unidades de Medida y Actualiz
 
 c) Con la pérdida del derecho del aspirante infractor a ser registrado como Candidato o, en su caso, si ya hubiera sido registrado, con la cancelación del mismo.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 326.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE NOVIEMBRE DE 2017*
 
 Cuando las autoridades federales, estatales o municipales incumplan los mandatos de la autoridad electoral, no proporcionen en tiempo y forma la información que les sea solicitada, no presten el auxilio y colaboración que les sea requerida por los órganos del Instituto o actualicen la infracción prevista en el artículo 321 fracción III del presente Código, se estará a lo siguiente:
 
@@ -5751,9 +5751,9 @@ X. Se compruebe que se impidió, sin causa justificada, ejercer el derecho de su
 
 XI. Cuando existan irregularidades graves y plenamente acreditadas y no reparables durante la jornada electoral o en las actas de escrutinio y cómputo que, en forma evidente, pongan en duda la certeza de la votación y sean determinantes para el resultado de la votación.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 396.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE ENERO DE 2025*
 
 Podrá declararse la nulidad de la elección para la titularidad del Poder Ejecutivo, Diputaciones de mayoría relativa en un distrito electoral, personas juzgadoras y ediles, en los casos siguientes:
 
@@ -5909,9 +5909,9 @@ El Tribunal tendrá su sede y domicilio oficial en la ciudad capital del Estado.
 
 El Tribunal se integrará con tres Magistrados que serán los responsables de resolver los medios de impugnación interpuestos en contra de todos los actos y resoluciones electorales locales, en términos de las leyes locales; durarán en su cargo siete años y serán nombrados por el Senado de la República de acuerdo a lo previsto en la Constitución Política de los Estados Unidos Mexicanos y en la Ley General de Instituciones y Procedimientos Electorales.
 
-*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 408.
+
+*DEROGADO, G.O. 27 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -6167,17 +6167,17 @@ Las partes expresarán su voluntad a la autoridad que conozca del asunto para qu
 
 El Pleno del Tribunal implementará los mecanismos tecnológicos que garanticen la certeza jurídica y la confiabilidad de las notificaciones vía correo electrónico certificado, y podrá celebrar los convenios de colaboración respectivos con la autoridad competente a fin de hacer uso de la firma electrónica avanzada.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 20 DE ENERO DE 2025*
-
 ## LIBRO NOVENO · De la Integración del Poder Judicial del Estado
+
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 20 DE ENERO DE 2025*
 
 ### TÍTULO PRIMERO · De la Participación de la Ciudadanía en la Renovación del Poder Judicial
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 426.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Las personas juzgadoras del Poder Judicial del Estado de Veracruz de Ignacio de la Llave serán electas por mayoría relativa y voto directo de la ciudadanía conforme a las bases, procedimientos, requisitos y periodos que establece la Constitución Política del Estado, la Ley General de Instituciones y Procedimientos Electorales y este Código.
 
@@ -6185,15 +6185,15 @@ La elección ordinaria de las personas señaladas en el párrafo anterior que in
 
 El Organismo Público Local Electoral de Veracruz, en el ámbito de su competencia, será la autoridad responsable de la organización del proceso electivo, su jornada electoral y los cómputos de los resultados electorales.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 427.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 La elección de personas juzgadoras del Poder Judicial del Estado se llevará a cabo a nivel estatal en una sola circunscripción, conforme a las bases y procedimientos que establece la Constitución Política del Estado.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 428.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 En caso de ausencia de disposición expresa dentro de este Libro, se aplicará supletoriamente lo dispuesto para los procesos electorales en este Código o en la Ley General de Instituciones y Procedimientos Electorales.
 
@@ -6203,15 +6203,15 @@ En ningún caso los medios de impugnación, constitucionales o legales, producir
 
 #### CAPÍTULO PRIMERO · Reglas Generales
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 429.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El proceso electoral de las personas juzgadoras del Poder Judicial del Estado es el conjunto de actos, ordenados por la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado, la Ley General de Instituciones y Procedimientos Electorales y este Código, realizado por las autoridades electorales, los Poderes del Estado, así como por la ciudadanía, que tiene por objeto la renovación periódica de las personas juzgadoras que integran el Poder Judicial de la entidad.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 430.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Para los efectos de este Código, el proceso de elección de las personas juzgadoras del Poder Judicial del Estado comprende las siguientes etapas:
 
@@ -6245,9 +6245,9 @@ El Consejo General del Organismo Público Local Electoral de Veracruz notificar�
 
 #### CAPÍTULO SEGUNDO · De la Convocatoria y Postulación de Candidaturas
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 431.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE AGOSTO DE 2026*
 
 El Congreso del Estado publicará, a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, la convocatoria general dirigida a los Poderes del Estado para integrar los listados de candidaturas. La convocatoria contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables, los cargos a elegir y demás información necesaria para su desarrollo, conforme a la Constitución Política del Estado y este Código.
 
@@ -6287,9 +6287,9 @@ Para la emisión de la convocatoria general, el órgano de administración judic
 
 En caso de que el órgano de administración judicial no remita oportunamente la información que requiera el Congreso del Estado para la elaboración de la convocatoria general, el órgano legislativo la integrará con la información pública que disponga.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 432.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Es derecho de la ciudadanía participar en igualdad de condiciones en los procesos de evaluación y selección de candidaturas para todos los cargos de elección del Poder Judicial del Estado. Dichos procesos serán públicos, abiertos, transparentes, inclusivos, accesibles y deberán garantizar la participación de todas las personas interesadas que cumplan con los requisitos, condiciones y términos que determinen la Constitución Política del Estado, este Código y demás leyes aplicables.
 
@@ -6355,17 +6355,17 @@ c) El Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de
 
 Los listados aprobados en términos del párrafo anterior por los Poderes serán remitidos al Congreso del Estado a más tardar el primero de febrero del año de la elección que corresponda, en los términos establecidos en la convocatoria general, acompañados de los expedientes que acrediten la elegibilidad e idoneidad de las personas postuladas. Las autoridades que no remitan postulaciones al término del plazo previsto en la convocatoria respectiva estarán impedidas para hacerlo posteriormente.
 
-*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 432 Bis.
+
+*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
 
 Las personas coordinadoras de los Comités de Evaluación de los Poderes Ejecutivo, Legislativo y Judicial integrarán la Comisión Coordinadora prevista en el artículo 59 de la Constitución Política del Estado, responsable de verificar el cumplimiento de los requisitos constitucionales y legales de las personas participantes, establecer los criterios y metodologías homologados de evaluación, selección y exámenes de conocimientos, y emitir los acuerdos que regulen los trabajos de los tres Comités.
 
 La Comisión Coordinadora se instalará en el plazo previsto en la convocatoria general, adoptará sus decisiones por mayoría de votos y publicará sus criterios, metodologías y acuerdos. En el ejercicio de sus atribuciones, la Comisión Coordinadora observará los requisitos de elegibilidad previstos en la Constitución y la ley y respetará las competencias de los Comités de Evaluación y de los Poderes del Estado en materia de valoración de idoneidad y aprobación de postulaciones.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 433.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El Congreso del Estado integrará los listados y expedientes de las personas postuladas por cada Poder conforme al tipo de elección e incorporará a dichos listados a las personas juzgadoras que estén en funciones en los cargos a elegir, exceptuando a aquellas que hayan manifestado ante el órgano legislativo la declinación de su candidatura dentro de los treinta días posteriores a la publicación de la convocatoria general, y a quienes hayan sido postuladas para un cargo diverso al que ocupen.
 
@@ -6375,25 +6375,25 @@ Las personas juzgadoras en funciones que pretendan contender por un cargo distin
 
 El Congreso del Estado estará impedido de pronunciarse sobre la elegibilidad o idoneidad de las postulaciones que les sean remitidas y se limitará a integrar y remitir los listados y sus expedientes al Organismo Público Local Electoral de Veracruz a más tardar el doce de febrero el año de la elección que corresponda, a efecto de que organice el proceso electivo.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 434.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 En caso de fallecimiento, incapacidad, inhabilitación o declinación de alguna de las personas postuladas, el Poder del Estado postulante podrá solicitar al Congreso del Estado su sustitución, para que este informe al Organismo Público Local Electoral de Veracruz, antes del inicio de la impresión de las boletas electorales, observando el procedimiento de insaculación pública sobre el listado de las personas finalistas que no fueron seleccionadas para la candidatura del cargo que se trate.
 
 #### CAPÍTULO TERCERO · De la Organización de la Elección
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 435.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El Organismo Público Local Electoral de Veracruz es la autoridad responsable de la organización, desarrollo y cómputo de la elección de personas juzgadoras del Poder Judicial del Estado. En el cumplimiento de sus atribuciones, garantizará la observancia de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad, así como la paridad de género.
 
 La etapa de preparación de la elección local correspondiente iniciará con la primera sesión que el Consejo General del Organismo celebre en los primeros siete días del mes de septiembre del año anterior a la elección.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 436.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Corresponde al Consejo General del Organismo Público Local Electoral de Veracruz:
 
@@ -6423,39 +6423,39 @@ El Consejo General del Organismo Público Local Electoral de Veracruz no podrá 
 
 ##### Sección Primera · De la Propaganda
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 437.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Durante el tiempo que comprendan las campañas electorales, las personas candidatas a cargos de elección del Poder Judicial del Estado podrán difundir su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada bajo el derecho al ejercicio de la libertad de expresión, siempre que no excedan o contravengan los parámetros constitucionales y legales aplicables.
 
 Se entiende por propaganda al conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que difundan las personas candidatas durante el periodo de campaña con el objeto de dar a conocer a la ciudadanía su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada por la libertad de expresión.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 438.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Los partidos políticos y las personas servidoras públicas no podrán realizar ningún acto de proselitismo o manifestarse públicamente a favor o en contra de candidatura alguna. Queda prohibido el uso de recursos públicos para fines de promoción y propaganda relacionados con los procesos de elección de personas integrantes del Poder Judicial, de conformidad con lo dispuesto por el artículo 134 de la Constitución Política de los Estados Unidos Mexicanos.
 
 Las personas juzgadoras en funciones que sean candidatas a un cargo de elección deberán actuar con imparcialidad, objetividad y profesionalismo en los asuntos que conozcan, por lo que deberán abstenerse de utilizar los recursos materiales, humanos y financieros a su cargo con fines electorales.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 439.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Queda estrictamente prohibida la entrega de cualquier tipo de material en el que se oferte o entregue algún beneficio directo, indirecto, mediato o inmediato, en especie o efectivo, a través de cualquier sistema que implique la entrega de un bien o servicio, ya sea por sí o interpósita persona. Dichas conductas serán sancionadas de conformidad con este Código y se presumirá como indicio de presión al electorado para obtener su voto.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 440.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 La difusión de propaganda electoral solo será impresa en papel, la cual deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente, atendiendo el periodo legal de las campañas y deberá suspenderse o retirarse tres días antes de la jornada electoral.
 
 Los elementos propagandísticos que se difundan por cualquier medio no deberán contener símbolos, signos o motivos religiosos; ni generar expresiones, ideas, grabaciones, imágenes o cualquier otro elemento que, de manera directa o indirecta genere violencia política contra las mujeres en razón de género en perjuicio de otras candidaturas.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 441.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Queda prohibida la contratación por sí o por interpósita persona de tiempos de radio y televisión para fines de promoción de las personas candidatas, así como de espacios publicitarios y de promoción personal en medios de comunicación impresos o digitales.
 
@@ -6463,17 +6463,17 @@ Las personas candidatas podrán hacer uso de redes sociales o medios digitales p
 
 ##### Sección Segunda · Encuestas y Sondeos de Opinión
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 442.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El Organismo Público Local Electoral observará las reglas, lineamientos y criterios que las personas físicas o morales deberán adoptar para realizar encuestas o sondeos de opinión, conforme a lo que determine el Consejo General del Instituto Nacional Electoral.
 
 ##### Sección Tercera · De la Elección
 
-*REFORMADO, PRIMER PÁRAFO; G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 443.
+
+*REFORMADO, PRIMER PÁRAFO; G.O. 28 DE AGOSTO DE 2026*
 
 Dentro de los primeros diez días del mes de abril del año anterior al de la elección judicial, el órgano de administración judicial remitirá al Congreso del Estado la información contenida en el informe de cargos previsto en el artículo 174 Bis de la Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave, para su inmediata remisión al Organismo Público Local Electoral. En caso de que el órgano de administración judicial no remita dicha información, el Congreso del Estado determinará lo conducente con la información pública que disponga.
 
@@ -6481,25 +6481,25 @@ La Secretaría Ejecutiva, con base en la información remitida por el órgano de
 
 El Consejo General del Organismo Público Local Electoral de Veracruz aprobará el plan integral y el calendario para la elección de personas juzgadoras, llevando a cabo la instalación de los órganos desconcentrados estrictamente indispensables para la realización de la elección que corresponda.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 444.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El Organismo Público Local Electoral de Veracruz instalará los órganos desconcentrados a que hacen referencia este Código, de acuerdo a su suficiencia presupuestal, que coadyuvarán con el Organismo en la elección de las personas juzgadoras, teniendo las mismas atribuciones a que se refiere esta Ley.
 
 ##### Sección Cuarta · De las Mesas Directivas de Casilla
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 445.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 La integración, ubicación y designación de las personas integrantes de las mesas directivas de casillas para la recepción de la votación, así como la capacitación de las personas funcionarias de casilla, se realizará en los términos que disponga la autoridad electoral correspondiente.
 
 ##### Sección Quinta · De las Boletas y Materiales Electorales
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 446.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Para la emisión del voto el Consejo General, tomando en cuenta las medidas de certeza que estime pertinentes, determinará el modelo de las boletas electorales, la documentación del proceso de elección de las personas integrantes del Poder Judicial del Estado y los materiales que serán utilizados en ésta.
 
@@ -6507,9 +6507,9 @@ El Organismo Público Local Electoral de Veracruz será responsable de la produc
 
 No habrá modificación a las boletas en caso de sustitución de una o más candidaturas si éstas ya estuvieran impresas.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 447.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Por cada tipo de elección se empleará una sola boleta que contendrá la siguiente información general:
 
@@ -6525,37 +6525,37 @@ Las boletas estarán adheridas a un talón con folio, del cual serán desprendib
 
 ##### Sección Sexta · De la Observación Electoral
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 448.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 La ciudadanía podrá ejercer sus derechos como persona observadora electoral, en términos de lo dispuesto por la Ley General de Instituciones y Procedimientos Electorales, y conforme a los acuerdos que al efecto emita el Instituto Nacional Electoral.
 
 ##### Sección Séptima · De las Campañas Electorales
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 449.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 La campaña electoral, para los efectos de este Libro, es el conjunto de actividades llevadas a cabo por las personas candidatas a juzgadoras para la obtención del voto por parte de la ciudadanía.
 
 Se entiende por actos de campaña las actividades que realicen las personas candidatas dirigidas al electorado para promover sus candidaturas, sujetas a las reglas de propaganda y a los límites dispuestos por la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado y este Código.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 450.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Las personas candidatas podrán participar durante el periodo de campañas en entrevistas de carácter noticioso y foros de debate organizados y brindados gratuitamente por el sector público, privado o social en condiciones de equidad, observando al efecto las directrices y acuerdos que emita el Consejo General del Organismo Público Local Electoral de Veracruz de conformidad con lo dispuesto en este Código.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 451.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Las campañas electorales para la promoción de las candidaturas establecidas en este Libro tendrán una duración de treinta días improrrogables.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 452.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Las personas candidatas podrán erogar recursos con la finalidad de cubrir gastos personales, viáticos y traslados dentro del ámbito territorial estatal durante los periodos de campaña respectivos.
 
@@ -6565,17 +6565,17 @@ Queda prohibido que las personas candidatas, por sí o interpósita persona, hag
 
 ##### Sección Octava · De las Actividades en Materia Registral y del Listado Nominal
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 453.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Para los efectos del Proceso Electoral Judicial, el Consejo General del Organismo Público Local Electoral establecerá un mecanismo de coordinación y colaboración con el Instituto Nacional Electoral para la utilización del Listado Nominal de Electores y demás actividades que se establezcan en el mismo.
 
 ##### Sección Novena · De las Actividades del Organismo Público Local Electoral de Veracruz para la Promoción de la Participación Ciudadana
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 454.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El Consejo General del Organismo aprobará la metodología para la difusión y promoción de la participación ciudadana en el proceso de elección, privilegiando el uso de las tecnologías de la información y observando al efecto los principios de austeridad, eficacia y eficiencia del gasto público.
 
@@ -6597,9 +6597,9 @@ Para efectos de las actividades que realice el Organismo para la promoción de l
 
 #### CAPÍTULO CUARTO · De la Jornada Electoral
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 455.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 La jornada electoral se desarrollará en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales, este Código, y los acuerdos que emita la autoridad electoral correspondiente.
 
@@ -6611,9 +6611,9 @@ La ubicación de las casillas en las que se reciba la votación de la elección 
 
 Las autoridades electorales adoptarán las medidas necesarias para garantizar que la jornada electoral judicial se desarrolle sin la intervención de las representaciones de los partidos políticos. Esta previsión no afectará las atribuciones que correspondan a dichas representaciones respecto de las elecciones ordinarias concurrentes ni los derechos de observación electoral ciudadana.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 456.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 Para determinar la validez o nulidad de los votos, se observarán las reglas siguientes:
 
@@ -6627,9 +6627,9 @@ b) El Organismo determinará, en la documentación electoral de cada elección, 
 
 c) Se contará como nulo cualquier voto depositado en la urna sin haber marcado o asentado alguna opción, o se realice de tal forma que no permita identificar el sentido de un voto.
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 457.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El escrutinio y cómputo de las votaciones en casilla para los cargos de elección del Poder Judicial se realizará el mismo día que los cómputos a que se refiere el artículo 216 de este Código, en el orden siguiente:
 
@@ -6643,23 +6643,23 @@ d) Las juezas y jueces integrantes de los Juzgados de Primera Instancia.
 
 #### CAPÍTULO QUINTO · De los Cómputos y Sumatoria
 
-*ADICIONADO, G.O. 20 DE ENERO DE 2025*
-
 ###### Artículo 458.
+
+*ADICIONADO, G.O. 20 DE ENERO DE 2025*
 
 El Consejo General del Organismo Público Local Electoral de Veracruz, por sí o a través de los órganos desconcentrados que determine, realizará el cómputo, el cual será la suma de las boletas correspondientes a los votos emitidos a favor de las candidaturas, votos nulos y boletas sobrantes en las elecciones de personas juzgadoras.
 
 El mismo Consejo emitirá los lineamientos que regulen esta etapa.
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 459.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 El cómputo se realizará de manera pública, para lo cual el Organismo implementará las acciones necesarias para su difusión. Los cómputos se llevarán a cabo en los órganos desconcentrados que determine el Consejo General, de conformidad con lo previsto en este Código y los lineamientos que emita el propio Consejo.
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 460.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 Concluidos los cómputos de cada elección, los órganos desconcentrados emitirán la constancia de resultados correspondiente, que contendrá los votos obtenidos en su ámbito y será remitida de inmediato al Consejo General.
 
@@ -6667,9 +6667,9 @@ Una vez realizados los cómputos correspondientes, el Consejo General efectuará
 
 #### CAPÍTULO SEXTO · De la Declaración de Validez, asignación de cargos y entrega de constancias
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 461.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 El Consejo General del Organismo Público Local Electoral de Veracruz realizará la sumatoria final, emitirá la declaración de validez de la elección que corresponda y procederá a asignar los cargos entre las candidaturas conforme al párrafo sexto del artículo 430 de este Código y a la distribución de cargos por género y, en su caso, por materia o especialidad establecida desde la convocatoria general, observando el principio de paridad de género y las demás reglas previstas en la Constitución Política del Estado y en este Código.
 

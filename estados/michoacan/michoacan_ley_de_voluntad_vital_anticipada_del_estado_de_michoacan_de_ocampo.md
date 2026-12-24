@@ -153,9 +153,9 @@ VI. Garantizar y supervisar, la oportuna prestación de los servicios y la perma
 
 VII. Las demás obligaciones legales relativas a la materia, contenidas en otras disposiciones jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE AGOSTO DE 2018*
-
 #### CAPÍTULO CUARTO · De los Requisitos y Procedimientos de la Solicitud de Voluntad Vital Anticipada y del Consentimiento Informado
+
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE AGOSTO DE 2018*
 
 ###### Artículo 9.
 
@@ -177,9 +177,9 @@ No serán aplicadas las peticiones contenidas en el acta, documento o formato qu
 
 El médico tratante y demás personal sanitario que sin causa justificada deje de proporcionar los cuidados paliativos a los enfermos en estado terminal, incurrirán en responsabilidad profesional y administrativa, y serán sancionados de acuerdo a lo establecido por las leyes aplicables.
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### Artículo 12 Bis.
+
+*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
 
 Para que el consentimiento informado se considere existente y valido, el paciente, o en su caso, su representante legal deberá recibir una explicación clara y completa, de tal forma que pueda comprenderla, considerando los siguientes aspectos:
 

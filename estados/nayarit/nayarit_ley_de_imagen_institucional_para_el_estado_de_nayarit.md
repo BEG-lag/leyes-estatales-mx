@@ -82,9 +82,9 @@ En la construcción, constitución, ampliación, adecuación, remodelación, con
 
 En la adquisición, adecuación, mantenimiento y uso de bienes muebles de carácter público deberán utilizarse únicamente los colores institucionales.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2021*
 
 En el diseño de los sitios web, deberá utilizarse los colores institucionales, y prescindir de acciones de promoción de partidos políticos nacionales o estatales, o de funcionarios públicos, identificando la información a la institución únicamente.
 
@@ -96,9 +96,9 @@ Queda prohibida la utilización de cualquier eslogan que identifique o que pueda
 
 Se podrá hacer uso de eslóganes que tengan por objeto enaltecer la identidad pluricultural y/o impulsar el desarrollo del Estado.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2021*
 
 Queda prohibido el uso de colores, escudos, símbolos, signos, expresiones o eslogan que directa o indirectamente y que de manera inequívoca vincule alguna persona en la difusión de programas de carácter gubernamental, a excepción de aquellos que tengan por objeto enaltecer la identidad pluricultural y/o impulsar el desarrollo del Estado.
 
@@ -106,9 +106,9 @@ Queda prohibido el uso de colores, escudos, símbolos, signos, expresiones o esl
 
 Se prohíbe la sustitución de elementos que identifican bienes propiedad de los entes públicos justificados en el cambio de administración.
 
-*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 2021*
 
 Queda prohibido colocar en las dependencias y entidades de la administración pública estatal y municipal la imagen impresa que funja como fotografía oficial de servidores públicos y servidoras públicas.
 
@@ -126,9 +126,9 @@ Los servidores públicos que infrinjan las disposiciones del presente ordenamien
 
 #### CAPÍTULO TERCERO · DE LAS EXCEPCIONES
 
-*REFORMADO, P.O. 18 DE MARZO DE 2021*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2021*
 
 Se exceptúa de lo dispuesto en la presente ley los bienes que, por cuestiones de promoción y fomento al turismo de conformidad con la ley de la materia, vialidad, ubicación, seguridad o por su propia naturaleza y uso requieran de imagen o colores específicos, así como en aquellos identificados como patrimonio histórico, turístico, natural y cultural del Estado, de conformidad a lo establecido en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nayarit.
 

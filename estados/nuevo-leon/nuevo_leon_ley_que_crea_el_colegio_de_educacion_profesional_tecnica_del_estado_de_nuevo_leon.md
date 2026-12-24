@@ -41,9 +41,9 @@ SERVICIOS DE EDUCACIÓN PROFESIONAL TÉCNICA. Educación Profesional Técnica a 
 
 SISTEMA. Sistema Nacional de Colegios de Educación Profesional Técnica.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2012*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2012*
 
 El domicilio del CONALEPNL estará en la Ciudad de Monterrey o en su zona conurbada, pudiendo establecer planteles en cualquier municipio o localidad.
 
@@ -257,9 +257,9 @@ En el CONALEPNL funcionará un Comité de Vinculación Estatal. integrado por re
 
 En cada plantel se constituirá un Comité de Vinculación, acreditado por la Junta Directiva, que funcionará como mecanismo propositivo, que permita la participación de la comunidad y de los sectores productivos, público, social y privado en sus actividades.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Con la participación de la Contraloría y Transparencia Gubernamental, el CONALEPNL contará con las instancias y mecanismos de vigilancia, fiscalización y control previstos en la legislación estatal.
 

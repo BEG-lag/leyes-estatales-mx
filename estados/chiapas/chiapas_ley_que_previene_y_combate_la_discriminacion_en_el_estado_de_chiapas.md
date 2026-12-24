@@ -23,9 +23,9 @@ congress_last_reform: '2018-01-24'
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general y obligatoria en el territorio del Estado de Chiapas.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 343-2ª. SECC. TOMO III. DE FECHA 24 DE ENERO DE 2018*
-
 ###### Artículo 2.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 343-2ª. SECC. TOMO III. DE FECHA 24 DE ENERO DE 2018*
 
 El objeto de la presente Ley es prevenir y combatir toda forma de discriminación que se ejerza o pretenda ejercer contra cualquier persona o grupo de personas en el territorio del Estado, así como promover la igualdad de oportunidades y de trato, de conformidad a lo establecido en la Constitución Política de los Estados Unidos Mexicanos, la Ley Federal para Prevenir y Eliminar la Discriminación, y demás disposiciones legales aplicables.
 
@@ -33,9 +33,9 @@ El objeto de la presente Ley es prevenir y combatir toda forma de discriminació
 
 (ULTIMA REFORMA PUBLICADA EN EL P.O. NUM 299 DE FECHA 11 DE MAYO DE 2011)
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 343-2ª. SECC. TOMO III. DE FECHA 24 DE ENERO DE 2018*
-
 ###### Artículo 3.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 343-2ª. SECC. TOMO III. DE FECHA 24 DE ENERO DE 2018*
 
 Para los efectos de esta ley se entenderá por discriminación toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella, no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los siguientes motivos: el origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad o filiación política, el estado civil, la situación familiar, las responsabilidades familiares, el idioma, los antecedentes penales o cualquier otro motivo.
 
@@ -43,9 +43,9 @@ Asimismo se entenderá como discriminación la homofobia, misoginia, cualquier m
 
 #### CAPÍTULO III · PROHIBICIÓN DE LAS PRÁCTICAS DISCRIMINATORIAS
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 343-2ª. SECC. TOMO III. DE FECHA 24 DE ENERO DE 2018*
-
 ###### Artículo 4.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 343-2ª. SECC. TOMO III. DE FECHA 24 DE ENERO DE 2018*
 
 Queda prohibida toda forma de discriminación que tenga por objeto o efecto impedir o anular el reconocimiento o ejercicio de los derechos y la igualdad real de oportunidades, en términos del artículo 1 de la Constitución Política de los Estados Unidos Mexicanos y el artículo 3 de la presente Ley.
 

@@ -691,9 +691,9 @@ Las organizaciones civiles y sociales, las instituciones académicas, las organi
 
 Las autoridades competentes, para cumplir con los objetivos y metas del Programa, podrán firmar convenios de colaboración con universidades e instituciones de educación superior, organizaciones civiles y grupos de ciudadanos organizados para la ejecución de proyectos y acciones de prevención o protección en materia de trata de personas.
 
-(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
-
 ###### Artículo 41.
+
+(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
 
 Las autoridades estatales y municipales responsables de prevenir, perseguir y sancionar el delito de trata de personas, así como las responsables de prestar asistencia y protección a 1 las víctimas, se reunirán periódicamente para analizar e intercambiar opiniones sobre el desarrollo del Programa, con el fin de formular recomendaciones y convenir acciones para apoyar la lucha por la erradicación de este fenómeno social en todas sus manifestaciones y modalidades.
 
@@ -703,9 +703,9 @@ Estas reuniones serán convocadas por la Comisión.
 
 #### CAPÍTULO V · DEL FINANCIAMIENTO
 
-(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
-
 ###### Artículo 42.
+
+(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
 
 El Gobierno del Estado, con sujeción a las disposiciones de su Ley de Ingresos y Presupuesto de Egresos, concurrirá con la Federación en el financiamiento del Programa Estatal, y de los servicios para la asistencia y protección a víctimas, ofendidas y que atestigüen el delito de Trata de personas.
 
@@ -713,9 +713,9 @@ Los recursos federales recibidos para estos fines por el Gobierno del Estado, se
 
 El Gobierno del Estado proveerá lo conducente para que cada municipio reciba recursos para cumplir las responsabilidades a su cargo.
 
-(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
-
 ###### Artículo 43.
+
+(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
 
 El Ejecutivo Estatal establecerá un Fondo para la Protección y Asistencia a las Víctimas del Delito de Trata de Personas.
 
@@ -733,9 +733,9 @@ IV. Recursos provenientes de las fianzas y garantías que se hagan efectivas cua
 
 V. Las donaciones o aportaciones hechas a su favor por terceros.
 
-(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
-
 ###### Artículo 44.
+
+(ADIC. DEC. 169, P.O. 53 SUPL. 1 12 DE OCTUBRE DE 2013)
 
 Los recursos que integren el Fondo, serán fiscalizados en términos de la ley aplicable.
 

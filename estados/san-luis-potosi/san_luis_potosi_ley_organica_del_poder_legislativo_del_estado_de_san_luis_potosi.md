@@ -501,15 +501,15 @@ Los grupos parlamentarios tienen por objeto facilitar la participación de las y
 
 Cada Grupo Parlamentario se integrará con las y los diputados que hayan sido electos por un mismo partido político, y se tendrán por constituidos de conformidad con lo que establece el Reglamento.
 
-*REFORMA P.O DEL EDO. EL 10 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 43.
+
+*REFORMA P.O DEL EDO. EL 10 DE FEBRERO DE 2026*
 
 Los Grupos y Representaciones Parlamentarias, entregarán su agenda legislativa a la Directiva, a más tardar el quince de octubre del año en que se instale la Legislatura correspondiente, pudiendo actualizar la misma las veces que se considere pertinente. La agenda legislativa será publicada en la página de internet del Congreso del Estado.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 17 DE MARZO DE 2026*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 17 DE MARZO DE 2026*
 
 Las y los diputados postulados por un Partido Político, pertenecerán al Partido Político que los postuló, formándose así los Grupos y Representaciones Parlamentarias constituidos al inicio de cada Legislatura.
 
@@ -1041,9 +1041,9 @@ Son comisiones especiales, las que por disposición del Congreso del Estado se i
 
 Las Comisiones Permanentes y Temporales, son integradas por las y los diputados, constituidas por el Pleno, que tienen por objeto el estudio, análisis y elaboración de dictámenes, comunicaciones, informes, opiniones, resoluciones y acuerdos.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 16 DICIEMBRE 2025 D.C 0326*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 16 DICIEMBRE 2025 D.C 0326*
 
 Las comisiones de cortesía podrán ser designadas durante una sesión solemne por quien ejerza la Presidencia del Congreso del Estado, a fin de recibir o conducir, a representantes de los otros Poderes del Estado, personas invitadas especiales, o funcionarias y funcionarios que deban rendir protesta ante el Congreso, cuando fuere necesario que asistan a la sesión, observando lo aplicable establecido en el artículo 22 del reglamento
 
@@ -1073,9 +1073,9 @@ Para el caso de que las iniciativas y los puntos de acuerdo no hayan sido resuel
 
 Los asuntos de trámite que se turnen a comisiones deberán desahogarse en un plazo máximo de tres meses. La comisión podrá acordar que estos asuntos puedan ser desahogados por la Presidencia y Secretaría de cada comisión.
 
-*REFORMADO P.O. 13 DE MAYO DE 2025*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO P.O. 13 DE MAYO DE 2025*
 
 Si en razón de su competencia es necesario turnar un mismo asunto a dos o más comisiones, estas dictaminaran de manera conjunta en reunión de comisiones unidas; correspondiendo la elaboración del proyecto de dictamen a aquella a la que haya sido turnado el asunto en primer término.
 
@@ -1093,9 +1093,9 @@ Cuando el Ejecutivo del Estado haga valer su facultad de veto, y una vez recibid
 
 Es competencia de las comisiones permanentes conocer, atender, dictaminar u opinar, respecto de las iniciativas y las propuestas de punto de acuerdo turnadas a las mismas, y realizar las actividades que se deriven de esta Ley y del Reglamento; así como de los acuerdos tomados por el Congreso del Estado, y los que adopten por sí mismas con relación a la materia o materias de su competencia.
 
-*REFORMADO EN EL P.O DEL EDO. EL 07 DE FEBRERO DE 2025*
-
 ###### ARTÍCULO 92.
+
+*REFORMADO EN EL P.O DEL EDO. EL 07 DE FEBRERO DE 2025*
 
 En caso de que las iniciativas no hayan sido dictaminadas en el término de seis meses, con excepción de aquellas que requiera para su dictamen consulta pública, la Directiva por sí o a solicitud de una o un legislador o del promovente de la iniciativa, emitirá excitativa a quien presida las comisiones de dictamen, solicitando que se proceda a su inmediata resolución. Las excitativas serán publicadas en la página del Congreso del Estado.
 
@@ -1103,9 +1103,9 @@ En caso de que las iniciativas no hayan sido dictaminadas en el término de seis
 
 (DEROGADO EN EL P.O. DEL EDO. EL 07 DE FEBRERO DE 2025).
 
-*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 Para el mejor desempeño de sus funciones las comisiones por conducto de su presidenta o presidente podrán:
 
@@ -1913,11 +1913,11 @@ El Congreso del Estado instituye el servicio parlamentario de carrera para sus t
 
 #### CAPÍTULO IV · De la Gaceta Parlamentaria
 
+###### ARTÍCULO 144.
+
 *REFORMADO P.O. 14 NOVIEMBRE DE 2024*
 
 *REFORMADO P.O. 05 DE OCTUBRE DE 2026*
-
-###### ARTÍCULO 144.
 
 El Congreso del Estado contará con un órgano de notificación denominado Gaceta Parlamentaria, dependiente de la Directiva; que se publicará en el portal del Congreso del Estado y enviará, vía electrónica, a las y los legisladores, con por lo menos cuarenta y ocho horas de anticipación a la fijada para la sesión de que se trate, tanto en los periodos ordinarios, extraordinarios del Congreso del Estado, con excepción de las sesiones extraordinarias y las de la diputación permanente conforme a lo establecido en la presente Ley y en el Reglamento.
 
@@ -1943,9 +1943,9 @@ La antelación de la publicación de la gaceta podrá ser dispensada, en los cas
 
 No podrán publicarse en la Gaceta los asuntos tratados en las sesiones privadas.
 
-*CAPITULO DEROGADO EN EL P.O. DEL 16 DICIEMBRE 2025, DC.0327*
-
 #### CAPÍTULO V · Del Software Incrustado Denominado Sistema de Mensajería del Congreso
+
+*CAPITULO DEROGADO EN EL P.O. DEL 16 DICIEMBRE 2025, DC.0327*
 
 ###### ARTÍCULO 145.
 

@@ -468,9 +468,9 @@ II.- Los Servidores Públicos que tengan a su cargo el otorgamiento de permisos 
 
 III.- Los demás que señale el Código Fiscal del Estado.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION CUARTA · De la Base
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 20.
 
@@ -886,9 +886,9 @@ Este impuesto se causará por ejercicios fiscales los cuales se fijarán por añ
 
 No estarán obligados al pago de este impuesto los tenedores o usuarios de vehículos automotores que circulen con placas definitivas asignadas por otras entidades federativas, que acrediten ante la Secretaría de Finanzas del Estado que se pagó un gravamen similar por el mismo ejercicio fiscal. Para aquellos vehículos que circulen con placas de circulación de transporte público federal, el impuesto se pagará por transferencia electrónica o en las oficinas correspondientes al domicilio fiscal que el contribuyente tenga registrado ante la Secretaría de Hacienda y Crédito Público.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ##### SECCION SEGUNDA · Del Objeto
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
@@ -912,9 +912,9 @@ d) Camiones: vehículos destinados para el transporte de bienes o personas y bie
 
 e) Tractocamiones: vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ##### SECCION TERCERA · De la Base
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
@@ -926,9 +926,9 @@ e) Tractocamiones: vehículos fabricados para arrastrar remolques enganchados me
 
 El presente impuesto se causará por la tenencia o uso de automóviles, motocicletas, ómnibus, camiones y tractocamiones, que sean de año modelo posterior a diez ejercicios fiscales a partir del año de su fabricación, accionados por motores de combustión interna sin importar el número de cilindros.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ##### SECCION CUARTA · Del Pago
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
@@ -980,9 +980,9 @@ Las compañías aseguradoras no podrán acreditar el impuesto correspondiente, t
 
 El importe a acreditar no será sujeto de devolución.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ##### SECCION QUINTA · De la Responsabilidad Solidaria
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
@@ -1012,9 +1012,9 @@ IV.- Quien aparezca como propietario en el Registro del Padrón Vehicular del Es
 
 V.- El que enajene un vehículo, cuando a la fecha de la enajenación no se haya realizado el cambio de propietario.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ##### SECCION SEXTA · De las Excepciones
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
 
@@ -1194,11 +1194,11 @@ APARTADO B
 
 Del Impuesto Sobre Tenencia o Uso de Vehículos Nuevos y de hasta 9 Años Modelo Anterior
 
+##### SECCION PRIMERA · De los Sujetos
+
 *[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.]*
 
 *ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2008*
-
-##### SECCION PRIMERA · De los Sujetos
 
 *N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
 
@@ -1226,9 +1226,9 @@ En la enajenación o importación de vehículos nuevos de año modelo posterior 
 
 La Federación, el Distrito Federal, los Estados, los Municipios, los organismos descentralizados o cualquier otra persona, deberán pagar este impuesto aún cuando de conformidad con otras leyes o decretos no estén obligados a pagar impuestos o estén exentos de ellos.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ###### Artículo 36 B.
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1288,9 +1288,9 @@ h) Motocicletas.
 
 VIII.- Comerciantes en el ramo de vehículos: a las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ###### Artículo 36 C.
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1304,9 +1304,9 @@ Tratándose de vehículos de procedencia extranjera, se tomará como base la de 
 
 Cuando el contribuyente de este impuesto sufra el robo, o pérdida total del vehículo y que éste se encuentre registrado en el padrón vehicular del Estado de Aguascalientes, pagará el impuesto correspondiente en proporción al número de meses en que fue sujeto del mismo siempre y cuando se acredite dicho supuesto a entera satisfacción de la Secretaría de Finanzas del Estado.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ###### Artículo 36 D.
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2013*
 
@@ -1500,9 +1500,9 @@ Las compañías aseguradoras no podrán acreditar el impuesto correspondiente, t
 
 El importe a acreditar no será sujeto de devolución.
 
-*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
-
 ###### Artículo 36 E.
+
+*N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1522,9 +1522,9 @@ IV.- Quien aparezca como propietario en el Registro del Padrón Vehicular del Es
 
 V.- El que enajene un vehículo, cuando a la fecha de la enajenación no se haya realizado el cambio de propietario.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.]*
-
 ##### SECCION SEGUNDA · Del Objeto
+
+*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.]*
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 31 DE DICIEMBRE DE 2008*
 
@@ -1568,9 +1568,9 @@ VII.- Tratándose de tractores destinados a actividades agrícolas.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el usuario o el tenedor del mismo deberán pagar el impuesto correspondiente dentro de los quince días siguientes a aquél en que tenga lugar el hecho de que se trate.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.]*
-
 ##### SECCION TERCERA · De la Base
+
+*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.]*
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 31 DE DICIEMBRE DE 2008*
 
@@ -1662,9 +1662,9 @@ No se considerarán servicios de hospedaje, el albergue o alojamiento prestados 
 
 Los ingresos derivados de este impuesto se destinarán íntegramente al cumplimiento de las tareas de promoción a cargo del Organismo Descentralizado de la Administración Pública del Estado de Aguascalientes responsable de la promoción turística denominado Buró de Congresos y Visitantes de Aguascalientes.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION SEGUNDA · Del Sujeto
+
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 38.
 
@@ -1770,9 +1770,9 @@ I.- Cuando sean exigibles las contraprestaciones; y
 
 II.- En caso de anticipos por reservaciones, cuando se reciba total o parcialmente su importe.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION SEXTA · De las Obligaciones de los Contribuyentes
+
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 45.
 
@@ -1960,9 +1960,9 @@ Tratándose de premios en especie, será el valor con el que se promocione cada 
 
 El impuesto establecido en este capítulo, se calculará aplicando sobre la base gravable la tasa del 6%.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION SEXTA · Del Pago
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 52.
 
@@ -2342,9 +2342,9 @@ III.- Los intermediarios respecto de las adquisiciones gravadas por este impuest
 
 IV.- Los demás que señale el Código Fiscal del Estado.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION CUARTA · De la Base
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 59.
 
@@ -2576,9 +2576,9 @@ Están obligados al pago de este impuesto, las personas físicas y morales, incl
 
 La Federación, el Estado, los Municipios, sus entidades paraestatales y los organismos autónomos, están obligadas al pago de este impuesto.
 
-*ADICIONADA CON EL ARTICULO QUE LO INTEGRA, P.O. 31 DE DICIEMBRE DE 2005*
-
 ##### SECCION TERCERA · De la Responsabilidad Solidaria
+
+*ADICIONADA CON EL ARTICULO QUE LO INTEGRA, P.O. 31 DE DICIEMBRE DE 2005*
 
 ###### Artículo 65.
 
@@ -2614,9 +2614,9 @@ La base de este impuesto es el monto de las erogaciones realizadas por concepto 
 
 Se podrán aplicar a la base del presente impuesto las deducciones, subsidios y estímulos fiscales que para tal efecto disponga la Ley de Ingresos del Estado de Aguascalientes para cada ejercicio fiscal. Para tal efecto, se aplicarán las reglas de operación que emita la Secretaría de Finanzas del Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2013*
-
 ##### SECCION QUINTA · De la Tasa y el Pago
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2013*
 
 ###### Artículo 67.
 
@@ -2882,9 +2882,9 @@ Están obligadas al pago de este impuesto las personas físicas y las morales qu
 
 La Federación, el Distrito Federal, los Estados, los Municipios, los organismos descentralizados o cualquier otra persona, aunque conforme a otras leyes o decretos no causen contribuciones estatales o estén exentos de ellos, deberán aceptar la traslación de este impuesto y, en su caso, pagarlo y trasladarlo, de acuerdo con los preceptos de esta Ley.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2013*
-
 ##### SECCION TERCERA · De la Base
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2013*
 
 ###### Artículo 70 C.
 
@@ -3112,9 +3112,9 @@ Para la percepción de estos ingresos se estará a lo dispuesto, según el caso,
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2020*
 

@@ -266,9 +266,9 @@ Los Ayuntamientos deberán formular anualmente un presupuesto de los ingresos qu
 
 El presupuesto de ingresos a que se refiere el artículo anterior, deberá considerar los ingresos obtenidos en el ejercicio fiscal anterior al ejercicio para el que se formula el presupuesto, las nuevas fuentes de ingreso, las reformas e incrementos que se proponga establecer.
 
-*REFORMADO, P.O. 22 DE AGOSTO DE 2017*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 22 DE AGOSTO DE 2017*
 
 Las iniciativas de Leyes de ingresos de los Municipios se formularán de conformidad con éste Código, la Ley General de Contabilidad Gubernamental, los Acuerdos del Consejo Nacional de Armonización Contable, del Consejo de Armonización Contable del Estado de Coahuila de Zaragoza y demás disposiciones aplicables, y serán presentadas al Congreso del Estado a más tardar el 15 de octubre del año anterior al ejercicio fiscal que corresponda, para su discusión, aprobación en su caso y publicación en el Periódico Oficial del Estado.
 
@@ -1276,21 +1276,21 @@ DE LA BASE Y PAGO DE LA CONTRIBUCIÓN
 
 La base de esta contribución es el importe de los pagos que se realicen por concepto de impuestos, derechos y demás contribuciones incluyendo sus accesorios.
 
-*REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
 
 La tasa o cuota correspondiente a esta contribución será la que al efecto se establezca en las Leyes de Ingresos Municipal correspondiente.
 
-*REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
 
 El pago de esta contribución deberá efectuarse en la Tesorería Municipal, en el mismo recibo con que se realicen los pagos objeto de esta contribución.
 
-*ADICIONADA, P.O. 6 DE DICIEMBRE DE 2013*
-
 ##### SECCIÓN V · POR MANTENIMIENTO Y CONSERVACIÓN DEL CENTRO HISTÓRICO
+
+*ADICIONADA, P.O. 6 DE DICIEMBRE DE 2013*
 
 OBJETO
 
@@ -1324,9 +1324,9 @@ PAGO
 
 El pago de esta contribución deberá efectuarse en la Tesorería Municipal, en el mismo recibo con que se realicen los pagos objeto de esta contribución.
 
-*ADICIONADA, P.O. 6 DE DICIEMBRE DE 2013*
-
 ##### SECCIÓN VI · POR OTROS SERVICIOS MUNICIPALES
+
+*ADICIONADA, P.O. 6 DE DICIEMBRE DE 2013*
 
 OBJETO
 
@@ -2410,9 +2410,9 @@ Compete esta función al Congreso del Estado por conducto de la Auditoría Super
 
 Los ayuntamientos y sus entidades deberán integrar en sus presupuestos, los resultados que deriven de los procesos de implantación y operación del presupuesto basado en resultados y del sistema de evaluación del desempeño, de conformidad con los lineamientos emitidos por el Consejo Nacional de Armonización Contable, así como por lo establecido en la Ley General de Contabilidad Gubernamental.
 
-*REFORMADO, P.O. 06 DE JULIO DE 2018*
-
 ###### ARTÍCULO 297.
+
+*REFORMADO, P.O. 06 DE JULIO DE 2018*
 
 Aprobado el presupuesto de egresos para el ejercicio fiscal respectivo, el ayuntamiento, deberá remitir copia del mismo y del acta de sesión en que se aprobó al Congreso del Estado para su conocimiento y efectos de seguimiento y revisión de la cuenta pública, a más tardar el 31 de enero del año inmediato posterior.
 
@@ -3058,9 +3058,9 @@ Las notificaciones se podrán hacer en las oficinas de las autoridades fiscales,
 
 Cuando una notificación se haga en forma distinta a la señalada en los artículos anteriores, serán nulificadas de oficio o a petición de parte por la autoridad fiscal que la emitió, previa investigación y comprobación necesarias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MARZO DE 2017*
-
 ###### ARTÍCULO 377.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MARZO DE 2017*
 
 Si las notificaciones se refieren a requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se causará a cargo de quien incurrió en el incumplimiento la cantidad equivalente a dos unidades de medida y actualización, por concepto de honorarios de notificación.
 
@@ -3118,9 +3118,9 @@ III. El contribuyente no pague tres parcialidades sucesivas.
 
 IV. Cuando el contribuyente cambie su domicilio sin dar aviso a las autoridades fiscales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE ENERO DE 2020*
-
 ###### ARTÍCULO 383.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE ENERO DE 2020*
 
 No se otorgará condonación total ni parcial de contribuciones o sus accesorios en favor de una o más personas determinadas, salvo los supuestos señalados en los artículos 413 y 413 BIS de este código.
 
@@ -3418,9 +3418,9 @@ Las multas fiscales que se impongan por las autoridades municipales por infracci
 
 Sólo procederá la condonación de multas que hayan quedado firmes y siempre que un acto administrativo conexo no sea materia de impugnación.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 ###### ARTICULO 413 BIS.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 El Presidente Municipal o el tesorero municipal, apreciando las circunstancias del caso y de manera fundada y motivada, podrán condonar total o parcialmente los accesorios a que se refiere el artículo 10 de este código, incluyendo multas fiscales, respecto de los créditos fiscales impugnados ante el Tribunal de Justicia Administrativa del Estado de Coahuila de Zaragoza, mediante el juicio contencioso administrativo sumario.
 
@@ -4156,9 +4156,9 @@ II. Consigne en las declaraciones que presente para fines fiscales, ingresos o u
 
 III. Proporcione con falsedad a las autoridades fiscales que los requieran, datos que obren en su poder y que sean necesarios para determinar las contribuciones.
 
-*REFORMADO, P.O. 17 DE MARZO DE 2017*
-
 ###### ARTÍCULO 487.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2017*
 
 El delito de defraudación fiscal se sancionará con prisión de tres meses a dos años si el monto de lo defraudado o que se intentó defraudar es inferior a dos unidades de medida y actualización elevadas al año; con prisión de dos a cuatro años, si dicho monto equivale a más de dos unidades de medida y actualización elevadas al año.
 
@@ -4170,9 +4170,9 @@ Cuando los procesados a que se refiere esta Sección paguen las contribuciones o
 
 Comete el delito de rompimiento de sellos en materia fiscal quien, sin autorización legal, altere o destruya los aparatos de control, sellos o marcas oficiales colocados con finalidad fiscal, o impida por medio de cualquier maniobra, que se logre el propósito para el que fueron colocados.
 
-*REFORMADO, P.O. 17 DE MARZO DE 2017*
-
 ###### ARTÍCULO 490.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2017*
 
 Al que cometa el delito de rompimiento de sellos se le impondrá la pena de dos meses a seis años de prisión y multa de cien a doscientas unidades de medida y actualización.
 

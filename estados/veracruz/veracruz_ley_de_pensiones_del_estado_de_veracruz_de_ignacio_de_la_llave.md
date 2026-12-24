@@ -191,9 +191,9 @@ Las controversias judiciales que surjan sobre la aplicación de esta ley, así c
 
 #### CAPÍTULO SEGUNDO · De los Sueldos, Cuotas y Aportaciones
 
-*REFORMADO, PRIMER PÁRRAFO; 12 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PÁRRAFO; 12 DE NOVIEMBRE DE 2015*
 
 Los recursos para cubrir el costo de las prestaciones establecidas en esta ley y los gastos de administración correspondientes se obtendrán de las cuotas y aportaciones que están obligados a pagar los trabajadores y el patrón.
 
@@ -211,9 +211,9 @@ El importe de las cuotas a cargo de los trabajadores a que se refiere el artícu
 
 El patrón cubrirá al Instituto como aportaciones, el equivalente al 20% del sueldo de cotización de sus trabajadores.
 
-*DEROGADO, G.O. 12 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 19.
+
+*DEROGADO, G.O. 12 DE NOVIEMBRE DE 2015*
 
 Derogado.
 
@@ -315,9 +315,9 @@ El director general del Instituto deberá ejercer las facultades de verificació
 
 Independientemente de lo anterior, el Órgano de Fiscalización Superior, al revisar anualmente las cuentas públicas de los patrones, verificará el cumplimiento de las obligaciones a cargo de los mismos, señaladas por esta ley, aplicará las sanciones correspondientes para el caso de incumplimiento y remitirá el resultado de dicha revisión al Instituto.
 
-*DEROGADO, G.O. 12 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 32.
+
+*DEROGADO, G.O. 12 DE NOVIEMBRE DE 2015*
 
 Derogado.
 

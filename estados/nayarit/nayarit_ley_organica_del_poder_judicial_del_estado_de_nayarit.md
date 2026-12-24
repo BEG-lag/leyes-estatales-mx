@@ -320,9 +320,9 @@ XX. Informar de los convenios cuando comprometan al Poder Judicial por un plazo 
 
 XXI. Las demás que le confieran esta y otras disposiciones legales
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Para el despacho de los asuntos de su competencia, la oficina de la Presidencia del Tribunal Superior contará, con las Secretarías Técnica, particular y privada, la Unidad de Comunicación Social; así como el personal necesario para el correcto desarrollo de sus funciones, conforme a la disponibilidad presupuestal.
 
@@ -384,9 +384,9 @@ Las Magistradas o Magistrados no podrán dentro del periodo de un año, plazo en
 
 #### CAPÍTULO V · DE LA SECRETARÍA GENERAL DE ACUERDOS
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 El Tribunal Superior contará con una Secretaría General de Acuerdos, la persona titular será nombrada por el Pleno a propuesta de su Presidencia y deberá reunir los siguientes requisitos:
 
@@ -440,9 +440,9 @@ XVI. Las demás que determinen las Leyes, el Reglamento Interno del Tribunal Sup
 
 #### CAPÍTULO I · DE SU INTEGRACIÓN Y FUNCIONAMIENTO
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 El Tribunal Superior contará con Salas, en el número que se requiera para el buen funcionamiento de la administración de justicia. Las Salas estarán integradas por mínimo tres magistraturas y las materias serán Sala Civil, Sala Penal, Sala Familiar y Sala Mixta.
 
@@ -548,9 +548,9 @@ III. De los conflictos de competencia que se susciten en materia familiar entre 
 
 IV. Las demás que establezcan la Constitución Política del Estado, las Leyes del Estado y los acuerdos generales.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La Sala Mixta será competente para resolver los recursos de apelación y revisión, en los términos previstos en las Leyes en materia de justicia para adolescentes.
 
@@ -2120,9 +2120,9 @@ No se concederán licencias indefinidas, ni por más de ciento veinte días natu
 
 Las ausencias mayores a cuatro días dentro de un periodo de treinta días, sin causa justificada calificada por el Órgano de Administración, se considerarán definitivas y se procederá conforme a esta Ley.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2026*
-
 ###### Artículo 185.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2026*
 
 Cuando la falta de una Magistrada o Magistrado del Tribunal Superior, del Tribunal de Disciplina, o Jueza o Juez, exceda de un mes sin licencia, o derive de defunción, renuncia o cualquier causa de separación definitiva, ocupará la vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos para ese cargo. En caso de declinación o imposibilidad, el Congreso del Estado o la Diputación Permanente designará a quien haya obtenido la siguiente mayor votación.
 
@@ -2170,9 +2170,9 @@ II. Si la ausencia excede de diez y hasta treinta días, por la persona servidor
 
 Las suplencias previstas en este artículo no generarán derechos escalafonarios ni antigüedad en el cargo.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 189 Bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 En las ausencias o licencias temporales de las Magistradas y Magistrados del Tribunal de Disciplina se regularán conforme a lo siguiente:
 
@@ -2182,9 +2182,9 @@ II. Si la ausencia excede de diez y hasta treinta días por la persona servidora
 
 Las suplencias previstas en este artículo no generarán derechos escalafonarios ni antigüedad en el cargo.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 189 Ter.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Las ausencias temporales que no excedan de quince días serán suplidas de la siguiente manera:
 
@@ -2194,9 +2194,9 @@ II. La persona titular de la Secretaría General de Acuerdos del Tribunal Superi
 
 III. La persona titular de la Secretaría de Acuerdos.- Por la notificadora o notificador o actuaria o actuario de mayor antigüedad dentro del Poder Judicial del Estado que se encuentre adscrito al juzgado correspondiente y a falta de este por testigos de asistencia.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 189 Quáter.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Las ausencias o licencias temporales de las personas integrantes del Órgano de Administración se regularán conforme a lo siguiente:
 
@@ -2210,17 +2210,17 @@ Las suplencias previstas en este artículo deberán garantizar la integración c
 
 Ninguna suplencia generará derechos escalafonarios, antigüedad ni expectativa de permanencia en el cargo.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 189 Quinquies.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Si la falta de alguna persona integrante del Pleno del Órgano de Administración se torna definitiva por renuncia, defunción, remoción o cualquier otra causa legal, la Presidencia del Órgano de Administración lo comunicará al Poder que realizó el nombramiento, a efecto de que se realice una nueva designación conforme al procedimiento previsto en la Constitución Política del Estado y en esta Ley, para que la vacante sea cubierta por el tiempo que reste del encargo.
 
 Hasta en tanto se emita el nuevo nombramiento, el Poder de origen podrá designar una persona encargada provisional, a fin de mantener la integración total del Pleno.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 189 Sexies.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 No se considerará separación del cargo, la designación de una Jueza o Juez para desempeñar el cargo de titular de la Secretaría General de Acuerdos del Tribunal Superior, del Tribunal de Disciplina, integrante del Órgano de Administración, titular de la Secretaría Ejecutiva del mismo, o ejercer funciones administrativas o de coordinación dentro del Poder Judicial.
 
@@ -2254,9 +2254,9 @@ Las licencias superiores a seis meses se otorgarán únicamente de forma extraor
 
 Toda licencia deberá concederse mediante Acuerdo por escrito, en el que se justifique y califique la causa expresada por la persona solicitante.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 195.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Las licencias de las y los secretarios, las y los proyectistas, actuarias, actuarios, oficiales judiciales y demás personal jurisdiccional del Tribunal Superior o del Tribunal de Disciplina según sea el caso, serán otorgadas conforme a lo siguiente:
 
@@ -2282,9 +2282,9 @@ Las licencias de las demás personas empleadas de los Juzgados de primera instan
 
 Las licencias de las personas servidoras públicas y empleadas no contemplados en los artículos anteriores, serán concedidas por el órgano facultado para ello en los términos de los Reglamentos y acuerdos generales correspondientes y a falta de disposición expresa por quien haya conocido de su nombramiento.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 198.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Cuando las ausencias temporales de una persona servidora pública excedan de quince días, el Órgano de Administración designará a quien deba suplirla interinamente, de entre la lista de personas servidoras públicas habilitadas para desempeñar funciones jurisdiccionales a través de Acuerdos Generales.
 
@@ -2304,9 +2304,9 @@ IV. La persona que asuma el cargo de manera provisional conforme a este artícul
 
 V. Si transcurridos dieciocho meses la situación jurídica o política que motivó la suspensión no se ha resuelto, el Congreso del Estado podrá declarar la vacante definitiva y convocar a un nuevo proceso de elección conforme a lo previsto en esta Ley y la Constitución Política del Estado.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 199 Bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 En las ausencias temporales de las personas titulares de la Presidencia del Tribunal Superior, del Tribunal de Disciplina o del Órgano de Administración, asumirá las funciones la Magistrada o Magistrado que determine la mayoría del Pleno respectivo.
 

@@ -85,9 +85,9 @@ III.- Los Directores de Area; y
 
 IV.- Los Directores de Plantel.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2007*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2007*
 
 La Junta Directiva será la máxima autoridad del Colegio y estará integrada de la siguiente manera:
 
@@ -145,9 +145,9 @@ La Junta Directiva sesionará válidamente con la asistencia de, cuando menos, t
 
 La Junta Directiva sesionará en forma ordinaria trimestralmente y en forma extraordinaria cuando sea necesario para su debido funcionamiento. Las convocatorias las hará el Secretario.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2007*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2007*
 
 El Director General del Colegio será nombrado y removido por el Gobernador del Estado.
 
@@ -193,9 +193,9 @@ XIII.- Aceptar las donaciones, legados y demás liberalidades que se otorguen en
 
 XIV.- Las demás que le otorgue la Junta Directiva y las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2007*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2007*
 
 El Colegio para su funcionamiento contará con las siguientes Direcciones de Área, auxiliares directas de la Dirección General:
 

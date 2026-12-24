@@ -260,9 +260,9 @@ V. Tienen prohibido utilizar las atribuciones, facultades o influencia que tenga
 
 La Contraloría emitirá un Código de Conducta afín a los principios y valores establecidos en la presente ley, y la cual deberá ser observada de manera obligatoria por todos los servidores públicos de las Entidades Públicas. Los órganos internos de control de los demás Entes Públicos, procurarán la emisión del código respectivo, para su implementación en el ámbito de su competencia.
 
-*FE DE ERRATAS, P. O. 24 DE FEBRERO DE 2022*
-
 ###### Artículo 22.
+
+*FE DE ERRATAS, P. O. 24 DE FEBRERO DE 2022*
 
 Queda prohibido contratar con recursos públicos cualquier tipo de jubilaciones, pensiones y regímenes especiales de retiro, de separación individualizada o colectiva, así como seguros de vida o de pensiones que se otorguen en contravención a lo dispuesto en un decreto o alguna disposición general, condiciones generales de trabajo o contratos colectivos de trabajo. En el caso de los seguros de vida, se exceptúan a los servidores públicos del Poder Judicial.
 

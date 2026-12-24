@@ -196,9 +196,9 @@ VIII. Presentar para su aprobación al Comité Coordinador las recomendaciones e
 
 IX. Aquellas que prevean las reglas de funcionamiento y organización interna del Comité Coordinador.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ABRIL DE 2019*
 
 El Comité Coordinador se reunirá en sesión ordinaria cada mes. El Secretario Técnico podrá convocar a sesión extraordinaria a petición del Presidente del Comité Coordinador o previa solicitud formulada por la mayoría de los integrantes de dicho Comité.
 
@@ -286,9 +286,9 @@ Los integrantes del Consejo de Participación Ciudadana se rotarán anualmente l
 
 De presentarse la ausencia temporal del representante, el Consejo de Participación Ciudadana nombrará de entre sus miembros a quien deba sustituirlo durante el tiempo de su ausencia. Esta suplencia no podrá ser mayor a dos meses. En caso de que la ausencia sea mayor, ocupará su lugar por un periodo máximo de dos meses el miembro al cual le correspondería el periodo anual siguiente y así sucesivamente.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2019*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2019*
 
 El Consejo de Participación Ciudadana se reunirá, en sesión ordinaria cada mes, previa convocatoria de su Presidente. Las decisiones se tomarán por mayoría de votos de los miembros presentes y en caso de empate, se volverá a someter a votación, y en caso de persistir el empate se enviará el asunto a la siguiente sesión.
 

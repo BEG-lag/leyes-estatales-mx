@@ -53,9 +53,9 @@ La presente Ley no es aplicable a las personas físicas que lleven a cabo Operac
 
 En lo no previsto por el presente ordenamiento serán de aplicación supletoria las disposiciones contenidas en el Código Civil del Estado de Aguascalientes y en la Ley del Procedimiento Administrativo del Estado de Aguascalientes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2021*
-
 #### CAPÍTULO II · Ética y Principios de los Agentes Inmobiliarios
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2021*
 
 ###### ARTÍCULO 5°.
 
@@ -63,9 +63,9 @@ Los agentes inmobiliarios deberán conducirse con ética, apego a la verdad y ho
 
 Los agentes inmobiliarios podrán llevar a cabo Operaciones Inmobiliarias, a cambio de una remuneración.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2021*
-
 ###### ARTÍCULO 5 A.
+
+*ADICIONADO, P.O. 31 DE MAYO DE 2021*
 
 Todo agente Inmobiliario al momento de prestar sus servicios deberá basar su actuación en los siguientes principios:
 
@@ -129,9 +129,9 @@ X. Llevar un libro de registro de los contratos celebrados el cual contemple el 
 
 XI. Las demás contenidas en la presente Ley y otras disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE MAYO DE 2023*
-
 #### CAPÍTULO III · Competencia de la Secretaría de Desarrollo Económico, Ciencia y Tecnología
+
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE MAYO DE 2023*
 
 ###### ARTÍCULO 7°.
 
@@ -371,9 +371,9 @@ IV. Obligaciones fiscales relacionadas con las Operaciones Inmobiliarias, transm
 
 Las especificaciones del Programa, periodicidad, convocatorias y demás características se establecerán en el Reglamento.
 
-*ADICIONADO. P.O. 9 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 26 BIS.
+
+*ADICIONADO. P.O. 9 DE NOVIEMBRE DE 2026*
 
 El Programa podrá consistir en cursos, diplomados o talleres, mismos que serán avalados por la Secretaría, a través del Consejo, y deberán ser impartidos por una institución educativa pública o privada.
 
@@ -441,9 +441,9 @@ IV. Cancelación del código de respuesta rápida, que contiene la credencial de
 
 V. Cancelación hasta por un año, del registro como agente inmobiliario, en el sistema de la Secretaria.
 
-*REFORMADA, P.O. 9 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 29.
+
+*REFORMADA, P.O. 9 DE NOVIEMBRE DE 2026*
 
 Las infracciones que cometan los agentes inmobiliarios serán registradas por la Secretaría en el expediente del Agente Inmobiliario correspondiente, mismas que serán consideradas por la imposición de sanciones.
 

@@ -34,9 +34,9 @@ Esta Ley reconoce y protege a los pueblos indígenas del Estado de Nayarit: Cora
 
 Las comunidades indígenas asentadas por cualquier circunstancia, dentro del territorio del Estado de Nayarit, perteneciente a cualquier otro pueblo indígena del Estado mexicano, podrán acogerse a esta Ley, sin detrimento de sus usos y costumbres.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2013*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2013*
 
 Para efectos de esta Ley se entiende por:
 
@@ -86,9 +86,9 @@ Para asegurar el absoluto respeto de los derechos humanos de los indígenas, se 
 
 El Estado y los Municipios, en los términos de la presente Ley, deberán promover el desarrollo equitativo y sustentable de los pueblos y comunidades indígenas, impulsando el respeto a su cultura, usos, costumbres y tradiciones, a efecto de que sus integrantes no sean víctimas de explotación o abuso alguno.
 
-*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2013*
 
 El Estado promoverá que las actuales instituciones indigenistas y de desarrollo social, con intervención de las autoridades de las comunidades indígenas, operen de manera conjunta y concertada.
 
@@ -272,15 +272,15 @@ El Estado y los municipios, a través de las instancias correspondientes, realiz
 
 El Estado y los Municipios, a través de las instancias correspondientes prestarán en los pueblos y comunidades indígenas servicios de orientación social y asesoría jurídica encaminados al establecimiento de una cultura tendiente a reorientar aquellas prácticas o costumbres que atenten contra los derechos de los niños y de la dignidad e igualdad de las mujeres con los varones.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 En los asuntos en que se afecte a la familia indígena y especialmente cuando se atente en contra de la integridad física, salud o sano desarrollo de las mujeres, niñas y niños indígenas, personas con discapacidad y personas adultas mayores, así como para evitar la violencia doméstica, el maltrato físico y emocional, la irresponsabilidad de los padres ante los hijos y del hombre ante la mujer, el abandono y el hostigamiento sexual, el Ministerio Público, podrá intervenir de oficio, decretando las medidas de protección respectivas y proponiendo alternativas de avenimiento, siempre y cuando el acto no constituya un hecho delictivo.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 El Estado y los Municipios impulsarán programas prioritarios para atender a personas con discapacidad y personas adultas mayores, y que la población infantil de los pueblos y comunidades indígenas mejoren sus niveles de salud, alimentación y educación, así como de información a la niñez indígena acerca de lo nocivo del consumo de bebidas y substancias que afectan a la salud humana.
 
@@ -334,9 +334,9 @@ El Estado con el auxilio de los Municipios, a través de sus instituciones compe
 
 El Estado y los Municipios establecerán programas en las comunidades indígenas que tiendan a fomentar el deporte, la creación y el esparcimiento familiar.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015) NOTA DE EDITOR: DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO, LA IMPLEMENTACIÓN PLENA DE LA EDUCACIÓN BÁSICA DE FORMA BILINGÜE E INTERCULTURAL, SERÁ DE FORMA GRADUAL EN UN PLAZO DE TRES AÑOS, CONTADOS A PARTIR DEL 22 DE OCTUBRE DE 2015.*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2015) NOTA DE EDITOR: DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO, LA IMPLEMENTACIÓN PLENA DE LA EDUCACIÓN BÁSICA DE FORMA BILINGÜE E INTERCULTURAL, SERÁ DE FORMA GRADUAL EN UN PLAZO DE TRES AÑOS, CONTADOS A PARTIR DEL 22 DE OCTUBRE DE 2015.*
 
 La educación en los niveles preescolar, primaria y secundaria que se impartan en las comunidades indígenas será obligatoriamente bilingüe e intercultural en lengua cora, huichol, tepehuano o mexicanero según corresponda. La presente disposición se atenderá preferentemente en el caso de educación media superior y superior.
 

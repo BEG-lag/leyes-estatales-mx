@@ -169,17 +169,17 @@ V. La mejora de las condiciones generales de vida del personal del Instituto, a 
 
 VI. Aportaciones al patrimonio del erario estatal.
 
-*REFORMADO; G.O. 19 DE FEBRERO DE 2007*
-
 ###### Artículo 8.
+
+*REFORMADO; G.O. 19 DE FEBRERO DE 2007*
 
 Los servicios de seguridad que preste el Instituto y los bienes que comercialice, deberán ser retribuidos de acuerdo con las tarifas o costos aprobados por la Junta de Gobierno y que buscarán obtener la rentabilidad de los servicios ofertados alcanzando así la autosuficiencia del Instituto.
 
 #### CAPÍTULO CUARTO · De su Organización
 
-*REFORMADO, PRIMER PÁRAFO; G.O. 19 DE FEBRERO DE 2007*
-
 ###### Artículo 9.
+
+*REFORMADO, PRIMER PÁRAFO; G.O. 19 DE FEBRERO DE 2007*
 
 El Instituto de la Policía Auxiliar y Protección Patrimonial, será administrado por:
 
@@ -227,9 +227,9 @@ X. El Comisionado del Instituto, quien tendrá el carácter de secretario ejecut
 
 La Junta de Gobierno contará con un Secretario Técnico propuesto por el Comisionado y aprobado por el Presidente. El cargo de miembro de la Junta de Gobierno es honorífico y, sólo por excepción, podrá desempeñarse por medio de un suplente que deberá tener un cargo inferior inmediato al del miembro propietario.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE FEBRERO DE 2007*
-
 ###### Artículo 11.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE FEBRERO DE 2007*
 
 La Junta de Gobierno se reunirá en sesiones ordinarias cuatrimestrales. Se realizarán sesiones extraordinarias cuando sean convocadas por el Comisionado. Las sesiones se considerarán válidas cuando se cuente con la asistencia de quien las presida y por lo menos la mitad más uno de sus integrantes.
 
@@ -245,15 +245,15 @@ El Presidente, el Secretario Ejecutivo y los vocales tendrán derecho a voz y vo
 
 La dirección y la administración del Instituto de la Policía Auxiliar y Protección Patrimonial, estarán a cargo de un Comisionado, que será designado y removido por el Gobernador del Estado y quien tomará protesta ante la Junta de Gobierno.
 
-*REFORMADO; G.O. 19 DE FEBRERO DE 2007*
-
 ###### Artículo 14.
+
+*REFORMADO; G.O. 19 DE FEBRERO DE 2007*
 
 Para ser titular del Instituto de la Policía Auxiliar y Protección Patrimonial, deberá reunir los requisitos que establece el artículo 7 de la Ley Orgánica del Poder Ejecutivo del Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO; G.O. 3 DE JULIO DE 2013*
-
 ###### Artículo 15.
+
+*REFORMADO; G.O. 3 DE JULIO DE 2013*
 
 El Instituto de la Policía Auxiliar y Protección Patrimonial, para el despacho de los asuntos que le competan, se auxiliará con gerentes o sus equivalentes, subgerentes, jefes de departamento, oficina, sección y mesa, y demás prestadores de servicios de apoyo técnico o asesoría, cuando así lo señale su reglamento interior y lo permita su presupuesto.
 
@@ -353,9 +353,9 @@ VIII. Derogada.
 
 IX. Las demás que le confieran otras disposiciones legales.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE FEBRERO DE 2007*
-
 ###### Artículo 21.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE FEBRERO DE 2007*
 
 El Comisionado tendrá las siguientes facultades y obligaciones:
 
@@ -461,9 +461,9 @@ VII. Las demás que le confieran otras disposiciones legales.
 
 Con el propósito de que las actividades del Instituto de Policía Auxiliar y Protección Patrimonial, se realicen en forma concertada y eficaz, éste deberá coordinarse con todas las dependencias y entidades afines de la federación, del estado y los municipios, así como con las instituciones y organizaciones sociales y privadas.
 
-*REFORMADO; G.O. 19 DE FEBRERO DE 2007*
-
 ###### Artículo 24.
+
+*REFORMADO; G.O. 19 DE FEBRERO DE 2007*
 
 El Instituto en el diseño e instrumentación de sus programas se apegará a las políticas que sobre la materia se establezcan en el ámbito Federal, Estatal y Municipal.
 

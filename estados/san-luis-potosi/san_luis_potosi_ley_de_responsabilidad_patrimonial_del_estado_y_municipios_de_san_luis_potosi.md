@@ -63,9 +63,9 @@ V. Unidad: el salario mínimo diario vigente en el Estado de San Luis Potosí.
 
 La interpretación de las disposiciones de este ordenamiento, para efectos administrativos, corresponderá a cada entidad y, para efectos jurisdiccionales, al Tribunal Estatal de lo Contencioso Administrativo.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
 
 El Presupuesto de Egresos del Gobierno del Estado incluirá el monto de las partidas que, en términos de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí, deberá destinarse para cubrir las responsabilidades patrimoniales.
 
@@ -175,9 +175,9 @@ Concluido el periodo probatorio, el titular de la entidad pondrá el expediente 
 
 La resolución que emita la entidad deberá contener por lo menos los elementos a que se refiere el artículo 28 de la presente Ley.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2019*
 
 El procedimiento de responsabilidad patrimonial del Estado por la vía contenciosa, se substanciará de conformidad con lo dispuesto por el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -201,9 +201,9 @@ La responsabilidad patrimonial deberá probarla el reclamante que considere lesi
 
 Las resoluciones administrativas que se dicten con motivo de los reclamos que prevé la presente Ley, deberán contener, entre otros elementos, el relativo a la existencia o no de la relación de causalidad entre el funcionamiento del servicio público o actividad administrativa de la entidad y la lesión producida. De igual manera deberá contener, en su caso, la valoración del daño ocasionado así como el monto en dinero o en especie de la indemnización, explicando los criterios o medios de prueba utilizados para su cuantificación.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2019*
 
 Las resoluciones de la autoridad administrativa que nieguen la indemnización, o que no satisfagan al interesado, podrán impugnarse ante el Tribunal de lo Contencioso Administrativo del Estado, en los términos del Código Procesal Administrativo para el Estado de San Luis Potosí.
 

@@ -343,25 +343,25 @@ El trabajador podrá optar en ejercicio de las correspondientes acciones, ya sea
 
 Cuando el Tribunal resuelva que proceden las causas de rescisión sin responsabilidad para la Entidad pública, el trabajador no tendrá derecho al pago de los salarios caídos, ni a la indemnización correspondiente.
 
-*REFORMADO DECRETO 29, P.O. 08 DICIEMBRE 2021*
-
 ###### Artículo 35.
+
+*REFORMADO DECRETO 29, P.O. 08 DICIEMBRE 2021*
 
 Si en el procedimiento correspondiente no comprueba el Titular la causa de rescisión, el trabajador tendrá derecho además a que se le paguen los salarios vencidos o caídos computados desde la fecha del despido o de la rescisión hasta por un periodo máximo de doce meses, a razón del salario que corresponda a la fecha en que se realice el pago.
 
 Si al término del plazo señalado en el párrafo anterior no ha concluido el procedimiento o no se ha dado cumplimiento a la sentencia, se pagarán también a la persona trabajadora los intereses que se generen sobre el importe de quince meses de salario, a razón del dos por ciento mensual, capitalizable al momento del pago. Lo dispuesto en este párrafo no será aplicable para el pago de otro tipo de indemnizaciones o prestaciones.
 
-*ADICIONADA DECRETO 269, P.O. 02 MAYO 2020*
-
 ###### ARTÍCULO 35 bis.
+
+*ADICIONADA DECRETO 269, P.O. 02 MAYO 2020*
 
 En los casos en que las autoridades competentes emitan una declaratoria de emergencia o contingencia sanitaria, conforme a las disposiciones aplicables a cada caso, que implique la suspensión de labores, no procederá la rescisión de la relación de trabajo por parte de los titulares de la entidad o dependencia respectiva, hasta en tanto no se determine que ha sido superada la emergencia o contingencia sanitaria que dio origen a la suspensión, por lo que deberán cubrírseles a los trabajadores las remuneraciones respectivas, conforme a la presente ley y demás disposiciones aplicables.
 
 #### CAPÍTULO V · De las relaciones entre las entidades públicas y sus trabajadores.
 
-*REFORMADO DECRETO 563, P.O. 20 DE OCTUBRE 2018*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO DECRETO 563, P.O. 20 DE OCTUBRE 2018*
 
 Las Entidades públicas y los sindicatos establecerán conjuntamente los criterios y los períodos para revisar las prestaciones que disfruten los trabajadores.
 
@@ -437,9 +437,9 @@ En los trabajos que requieran una labor continua, se fijarán los días en que l
 
 Serán considerados como días de descanso obligatorio, los que señala el Calendario Oficial, así como los días en que se verifiquen elecciones federales y locales. También podrán ser días de descanso los que convengan los Titulares de las Entidades con los trabajadores.
 
-*REFORMADO DECRETO 125, P.O. 24 AGOSTO 2019*
-
 ###### ARTÍCULO 49 BIS.
+
+*REFORMADO DECRETO 125, P.O. 24 AGOSTO 2019*
 
 A las trabajadoras que laboren en el Gobierno, Ayuntamientos y Organismos Descentralizados del Estado se les asignará un día por año con goce de sueldo para realizarse exámenes de detección de cáncer de mama y cervicouterino. Los trabajadores podrán solicitar este beneficio para la realización de exámenes prostáticos.
 
@@ -469,9 +469,9 @@ Cuando los trabajadores tengan que desempeñar comisión de representación del 
 
 La Entidad pública, previo estudio del caso, podrá conceder permiso o licencia sin goce de sueldo a sus trabajadores, hasta por seis meses por cada año calendario, cuando estos tengan por lo menos un año de antigüedad en el servicio. Para que los permisos o licencia se concedan, es requisito previo la solicitud por escrito con cinco días anteriores a la fecha en que debe empezar a surtir efectos el mismo.
 
-*REFORMADO DECRETO 107, P.O.48, 25 JUNIO 2022*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO DECRETO 107, P.O.48, 25 JUNIO 2022*
 
 Durante su embarazo, las mujeres no realizarán trabajos que exijan un esfuerzo considerable o signifiquen un peligro para su salud, en relación con la gestación. Gozarán de cuarenta y cinco días de descanso antes de la fecha que aproximadamente se fije para el parto, y cuarenta y cinco días más después del mismo. Durante estos períodos percibirán el sueldo íntegro que les corresponde.
 
@@ -485,9 +485,9 @@ Esta prerrogativa será vigente hasta que la o el recién nacido cumpla los seis
 
 De igual forma tratándose de mujeres o personas menstruantes trabajadoras que se rijan bajo la presente ley, y hayan sido diagnosticadas con dismenorrea, acreditando dicho padecimiento mediante certificado médico expedido por Médico especialista en Ginecología adscrito a Institución Pública de Salud, podrán acceder a un permiso con goce de sueldo, durante los días que determine el certificado que les sea imposible acudir, por los síntomas propios de esa patología.
 
-*REFORMADO DECRETO 155, P.O. 82, 30 AGOSTO 2025*
-
 ###### ARTÍCULO 54 BIS.
+
+*REFORMADO DECRETO 155, P.O. 82, 30 AGOSTO 2025*
 
 Los trabajadores varones, por el nacimiento de sus hijos o en su caso de adopción de un infante, tendrán derecho a que les sea otorgado un permiso de paternidad de veinte días laborales continuos con goce de sueldo, posteriores al alumbramiento o al día en que lo reciban.
 
@@ -495,9 +495,9 @@ Los trabajadores varones, por el nacimiento de sus hijos o en su caso de adopci�
 
 Ante el otorgamiento del permiso señalado en el párrafo anterior, las entidades o dependencias públicas no tendrán la obligación de contratar personal temporal para cubrir la vacante respectiva, a excepción de que el trabajador se encuentre en algún supuesto del artículo 54 TER y la naturaleza de sus funciones lo requiera.
 
-*ADICIONADO DECRETO 103, P.O. 49, 27 JUNIO 2019*
-
 ###### ARTÍCULO 54 TER.
+
+*ADICIONADO DECRETO 103, P.O. 49, 27 JUNIO 2019*
 
 Los trabajadores podrán solicitar una ampliación del permiso de paternidad, con goce de sueldo, conforme a los periodos y circunstancias siguientes:
 
@@ -583,9 +583,9 @@ Se prohíbe la imposición de multas a los trabajadores en su centro de trabajo,
 
 El pago de sueldos será preferente a cualquiera otra erogación de las Entidades públicas.
 
-*REFORMADO DECRETO 50, P.O. 114, 17 DICIEMBRE 2024*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO DECRETO 50, P.O. 114, 17 DICIEMBRE 2024*
 
 Los trabajadores tendrán derecho a un aguinaldo anual, que estará comprendido en el presupuesto de egresos, equivalente por lo menos a cuarenta y cinco días de sueldo, mismo que deberá pagarse en una sola exhibición antes del diecinueve de diciembre de cada año. La prestación del aguinaldo se sujetará en materia impositiva a lo que determinen las leyes fiscales aplicables.
 
@@ -661,9 +661,9 @@ XVIII. No distraer a trabajadores de la Entidad para realizar actividades propia
 
 Para las obligaciones previstas en las fracciones XVI y XVII de este artículo, su aplicabilidad será gradual y sujeta a la disponibilidad presupuestaria de la Entidad o dependencia pública.
 
-(ADIC. DEC. 355, 31 DE MARZO DE 2006)
-
 ###### ARTÍCULO 69 BIS.
+
+(ADIC. DEC. 355, 31 DE MARZO DE 2006)
 
 El Titular de la entidad pública o funcionario de la misma, en ningún caso podrá:
 
@@ -683,9 +683,9 @@ VI. Hacer propaganda política o religiosa dentro de sus dependencias, y
 
 VII. Obligar a los trabajadores de la entidad para afiliarse a un partido político y a participar en actos partidistas incluso fuera del horario de trabajo.
 
-*adicionado decreto 62, p.o. 17, 19 marzo 2016*
-
 ###### Artículo 69 TER.
+
+*adicionado decreto 62, p.o. 17, 19 marzo 2016*
 
 El Ejecutivo del Estado dispondrá de un plazo no mayor a noventa días naturales contados a partir del siguiente al que se presente la solicitud, para tramitar y solicitar al Congreso las pensiones y jubilaciones que sean solicitadas por los beneficiarios correspondientes.
 
@@ -857,9 +857,9 @@ y de las condiciones generales del trabajo.
 
 Sindicato es la asociación de trabajadores constituida para el estudio, mejoramiento y defensa de sus intereses, orientado invariablemente a mejores metas de justicia social.
 
-*ARTÍCULO ADICIONADO DECRETO 244, P.O. 13, 14 FEBRERO 2026*
-
 ###### Artículo 92 BIS.
+
+*ARTÍCULO ADICIONADO DECRETO 244, P.O. 13, 14 FEBRERO 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley General de Responsabilidades Administrativas.
 
@@ -1149,15 +1149,15 @@ Al resolver que una declaración de huelga es legal, el Tribunal, a petición de
 
 #### CAPÍTULO I · De la estructura y competencia del Tribunal
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 El Tribunal de Arbitraje y Escalafón del Estado de Colima es un órgano jurisdiccional uniinstancial con personalidad jurídica y patrimonio propio, dotado de plena autonomía e independiente en sus decisiones de conformidad con la Constitución Política del Estado Libre y Soberano de Colima.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 133.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 El Tribunal será unitario, estará integrado por la Magistrada o el Magistrado que durará en su encargo seis años, podrá ser reelecto por una sola vez y sólo podrá ser privado del mismo por las causas graves que señale la ley.
 
@@ -1173,9 +1173,9 @@ Se deroga.
 
 Se deroga.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 134.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 Para la designación de una nueva Magistrada o Magistrado, en caso de vacante, se seguirá la forma indicada en el artículo inmediato anterior.
 
@@ -1185,9 +1185,9 @@ La Magistrada o Magistrado continuará ejerciendo el cargo hasta en tanto se rea
 
 Ante la falta definitiva de la Magistrada o Magistrado, el funcionario público que determine el Reglamento ejercerá dichas funciones en tanto el Congreso del Estado designe a quien deba suplir la vacante.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 135.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 Para ser Magistrada o Magistrado del Tribunal, se requiere:
 
@@ -1203,21 +1203,21 @@ V. Haber residido en el país durante los dos años anteriores al día de la des
 
 Adicionalmente, el nombramiento deberá recaer en persona que acredite, en atención de sus antecedentes profesionales y curriculares, contar con experiencia en materia laboral.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 136.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 La Magistrada o el Magistrado del Tribunal tendrá el sueldo que determine el presupuesto de egresos, en los términos de los artículos 127 de la Constitución Política de los Estados Unidos Mexicanos y 142 de la Constitución Política del Estado Libre y Soberano de Colima.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 El Tribunal estará a cargo de una Magistrada o Magistrado y contará con Secretarías de Acuerdos, Secretarías Actuarias, Secretarías Proyectistas y el personal administrativo que sea necesario para atender los asuntos de su competencia.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 El Tribunal será competente para:
 
@@ -1261,17 +1261,17 @@ VI. Las demás funciones que se derivan de esta Ley o que se establezcan en el R
 
 #### CAPÍTULO II · Del procedimiento
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 El proceso laboral será público, gratuito, inmediato, predominantemente oral y se iniciará a instancia de parte. El Tribunal tendrá la obligación de tomar las medidas necesarias para lograr la mayor economía, concentración y sencillez en el proceso.
 
 El Tribunal ordenará que se corrija cualquier irregularidad u omisión que notaren en la substanciación del proceso, para el efecto de regularizar el procedimiento, sin que ello implique revocar sus propias resoluciones.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 En las audiencias que se celebren se requerirá de la presencia física de las partes o de sus representantes o apoderados, salvo disposición en contrario de la ley.
 
@@ -1283,9 +1283,9 @@ Son horas hábiles las comprendidas entre las siete y las diecinueve horas, salv
 
 Por causa justificada el Tribunal podrá autorizar la práctica de diligencias en días y horas inhábiles.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 142.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 En los conflictos de naturaleza individual la Magistrada o el Magistrado en compañía de la Secretaría de Acuerdos que corresponda, con el carácter de auxiliar de instrucción, se encargará del desahogo de las pruebas que se admitan en audiencia de conciliación, demanda y excepciones, y ofrecimiento y admisión de pruebas.
 
@@ -1293,15 +1293,15 @@ En los conflictos de naturaleza individual la Magistrada o el Magistrado en comp
 
 Todas las demandas e instancias que se formulen o sometan al conocimiento del Tribunal, deberán ser por escrito, sin sujetarse a forma determinada, pero las partes deberán precisar concretamente los puntos petitorios. Al escrito inicial deberán acompañarse las copias simples necesarias para la distribución entre las autoridades o partes demandadas, así como una más para el promovente, que firmará el Secretario General de Acuerdos, haciendo constar día y hora en que se reciba.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 Son partes en el proceso las o los titulares de las entidades públicas en donde hubiera desempeñado las labores la o el trabajador demandante; el sindicato o las personas físicas que ejerciten acciones por sí, o como beneficiarios de las y los trabajadores, así como las personas que puedan ser afectadas por la resolución que se pronuncie en un conflicto, comprobando su interés jurídico o que sean llamadas por el Tribunal.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 145.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 Las y los trabajadores podrán comparecer por sí o por representantes acreditados mediante simple carta poder otorgada ante dos testigos sin necesidad de ser ratificada ante el Tribunal.
 
@@ -1309,15 +1309,15 @@ Las y los titulares de las entidades públicas podrán ser representados por apo
 
 Los sindicatos podrán comparecer por conducto de quien los represente legalmente de acuerdo a sus estatutos, mediante la presentación de la constancia de registro de la mesa directiva.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 Cuando se ponga en duda la personalidad de alguna de las partes, será la Magistrada o el Magistrado del Tribunal quien resolverá sobre el particular. Lo anterior sólo procederá a petición de parte.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 La Magistrada o el Magistrado no es recusable, pero deberá excusarse de conocer de los juicios en que intervenga, cuando se encuentre comprendido en alguno de los siguientes supuestos:
 
@@ -1339,9 +1339,9 @@ VIII. Sea deudora o deudor, acreedora o acreedor, heredera o heredero o legatari
 
 El reglamento interior determinará la forma en la que se tramitará la calificación de la excusa o impedimento, así como la o el servidor público que lo supla en estos casos.
 
-*REFORMADO DECRETO 224, P.O. 17 DICIEMBRE 2022*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO DECRETO 224, P.O. 17 DICIEMBRE 2022*
 
 El procedimiento ante el Tribunal se iniciará con la presentación del escrito de demanda, la cual se notificará a la parte demandada, dentro de las setenta y dos horas siguientes a su recepción, mediante la entrega de una copia simple, a efecto de que produzca su contestación en el improrrogable término de quince días hábiles siguientes al del traslado, con el apercibimiento de tener a la demandada aceptando los hechos expresados en la reclamación, en el caso de no hacerlo.
 
@@ -1349,21 +1349,21 @@ El procedimiento ante el Tribunal se iniciará con la presentación del escrito 
 
 Concluido el término mencionado en el artículo anterior, el Tribunal a petición de parte, señalará fecha para que tenga verificativo la audiencia de conciliación, demanda y excepciones y ofrecimiento y admisión de pruebas, mandando notificar personalmente el acuerdo a las partes.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 150.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 La audiencia se iniciará con la intervención de la Magistrada o el Magistrado que hará una exhortación a las partes para que solucionen la controversia en forma conciliatoria. De lograrse un convenio entre ambas, será aprobado por el Tribunal, surtirá todos los efectos legales de un laudo y se dará por concluido el procedimiento, sin perjuicio de la ejecución de los acuerdos consignados por las partes.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 151.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 En caso de no lograrse el arreglo conciliatorio, la Magistrada o el Magistrado tendrá a las partes como inconformes y concederá el uso de la palabra al actor o a su representante legal, para la ratificación o ampliación de la demanda. En el caso de que se ejerciten nuevas acciones o se adicionen hechos substanciales a los narrados en la demanda, se suspenderá la audiencia para dar conocimiento a los demandados de los nuevos conceptos, fijándose el término previsto en el artículo 148 de esta Ley, para que manifiesten lo que a su derecho convenga y se fije la fecha para la reanudación de la audiencia, a partir del momento en que ocurrió la suspensión decretada.
 
-*REFORMADO DEC. 332 APROB. 30 DE JUNIO 2008*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO DEC. 332 APROB. 30 DE JUNIO 2008*
 
 Concluida la intervención de la parte actora o transcurrido el plazo mencionado en el artículo anterior, se concederá el uso de la palabra a la parte demandada para que por sí o por conducto del representante legal, ratifique o amplíe lo aseverado en la contestación producida, procediendo de inmediato a abrir la etapa del ofrecimiento de pruebas, en donde las partes podrán aportar todos los elementos de convicción que deseen, sin más limitaciones que las derivadas de la existencia, factibilidad o posibilidad de su desahogo en forma física por los servidores del Tribunal.
 
@@ -1383,9 +1383,9 @@ En la audiencia de desahogo sólo se recibirán las pruebas admitidas previament
 
 El Tribunal tendrá las más amplias facultades para la práctica de las diligencias de desahogo de las pruebas. Las autoridades pondrán a disposición del Tribunal los documentos, archivos y constancias que se refieren o se relacionen con los hechos investigados en el procedimiento, sin perjuicio de que envíen las copias que les solicite el Tribunal. Concluida la recepción de pruebas y practicadas las diligencias ordenadas por el Tribunal, se declarará concluido el procedimiento y se citará a las partes a oír el laudo.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 156.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 Antes de pronunciarse el laudo, la Magistrada o el Magistrado podrá solicitar mayor información para mejor proveer, en cuyo caso, el Tribunal acordará la práctica de las diligencias necesarias, siempre que no se trate de suplir la omisión o deficiencia en que pudiera haber incurrido alguna de las partes.
 
@@ -1407,9 +1407,9 @@ El Tribunal tiene la obligación de proveer la eficaz e inmediata ejecución de 
 
 Cuando se pida la ejecución de un laudo, el Tribunal despachará auto con efectos de mandamiento en forma y autorizará al Secretario Actuario para que, asociado de la parte que obtuvo resolución favorable, se constituya en el domicilio u oficina de la parte contraria y la requiera para que cumpla la resolución, apercibiéndola de que de no hacerlo, se procederá al uso de los medios de apremio que establezca el reglamento.
 
-*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
-
 ###### ARTÍCULO 161.
+
+*REFORMADO DECRETO 75, P.O. 26 MARZO 2022*
 
 En caso de incumplimiento a sus resoluciones, el Tribunal podrá imponer las sanciones que establezca el reglamento, las que en caso de multa no podrán ser superiores a cien veces el valor diario de la Unidad de Medida y Actualización. En caso de que impuesta la sanción o la multa se continúe en la negativa de incumplimiento, este procederá en los términos de la Ley General de Responsabilidades Administrativas.
 
@@ -1471,9 +1471,9 @@ V. Las acciones para impugnar los dictámenes escalafonarios; y
 
 VI. Las acciones para impugnar las sanciones impuestas por los Titulares de las Entidades o dependencias públicas que no ameriten cese, en los términos del Artículo 38 de esta Ley.
 
-*ADICIONADO DECRETO 250, P.O. 17, SUPL. 2, 28 FEBRERO 2026*
-
 ###### ARTÍCULO 170 Bis.
+
+*ADICIONADO DECRETO 250, P.O. 17, SUPL. 2, 28 FEBRERO 2026*
 
 Prescribirán en treinta días hábiles, las acciones de la autoridad para pedir la nulidad de un nombramiento, cuando la persona trabajadora no reúna los requisitos necesarios para el empleo o cargo de que se trate o no demuestre, en forma fehaciente, tener la capacidad o aptitud que para el cargo se requiera.
 

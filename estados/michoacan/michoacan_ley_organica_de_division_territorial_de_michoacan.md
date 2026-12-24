@@ -2668,9 +2668,9 @@ Ranchos independientes: San Pedro y San Juan.
 
 Ninguna agrupación se erigirá en pueblo si no tiene adquirido previamente el terreno para fundo legal y dentro de él los sitios necesarios para oficinas y servicios públicos ya sea por donación o expropiación por causa de utilidad pública.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2022*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2022*
 
 Los gobiernos municipales, podrán erigir nuevas tenencias en aquellas circunscripciones políticas donde a su juicio fuere necesario para la mejor administración de los intereses públicos de cada localidad, éstas deberán cumplir con los siguientes requisitos:
 

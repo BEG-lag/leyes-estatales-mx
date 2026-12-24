@@ -207,9 +207,9 @@ Las instituciones de seguridad ciudadana deberán fomentar la participación ciu
 
 Las acciones en materia de seguridad ciudadana tendrán como eje central a la persona, asegurando en todo momento, el ejercicio de su ciudadanía, libertades y derechos fundamentales, así como propiciar condiciones durables que permitan a los habitantes del Estado, desarrollar sus capacidades y el fomento de una cultura de paz.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las Instituciones de Seguridad Ciudadana, en coadyuvancia y corresponsabilidad, deberán promover la participación social a través del diseño, desarrollo, implementación y evaluación de mecanismos encaminados a fortalecer las políticas, los lineamientos, programas y demás acciones en materia de seguridad pública y ciudadana.
 
@@ -759,9 +759,9 @@ a todos los habitantes del Estado, sin incurrir en distinciones o en el otorgami
 
 En ningún caso, y bajo ninguna circunstancia, los presidentes municipales podrán dictar órdenes o acuerdos que contravengan u obstruyan las disposiciones dictadas directamente por la persona titular del Poder Ejecutivo del Estado, o el Secretario de Seguridad Ciudadana Estatal, en aquellos casos en que éste asuma el mando de la policía preventiva y de tránsito municipal, en caso de fuerza mayor o alteración grave del orden público o en caso de intervenciones de carácter temporal, derivadas de la implementación del Mando Coordinado.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 En los municipios deberá existir una Institución de Seguridad Ciudadana que se denominará Policía Municipal, que funcionará conforme a lo dispuesto en esta Ley y en los reglamentos inherentes.
 
@@ -951,9 +951,9 @@ Una vez que ha quedado sin efectos la declaratoria de Mando Coordinado, los ayun
 
 Las instituciones de seguridad ciudadana, son conformadas por elementos a quienes les corresponden las acciones dirigidas a la prevención, investigación y persecución de los delitos, la sanción de las infracciones administrativas, mantener el orden, la paz y la tranquilidad pública dentro del territorio del Estado o de los respectivos municipios, según corresponda; así como auxiliar a las autoridades judiciales y administrativas para el cumplimiento de las leyes y reglamentos respectivos, en el ámbito de sus competencias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 Son Instituciones de Seguridad Ciudadana del Estado de forma enunciativa mas no limitativa, las siguientes:
 
@@ -1123,13 +1123,13 @@ Las Instituciones de Seguridad Ciudadana deberán expedir a su personal las cred
 
 Esta Ley y el Reglamento Interior de la Secretaría, definirán la competencia, funciones y atribuciones de las unidades administrativas que componen a la Secretaría, asimismo el Reglamento del Servicio Profesional de Carrera Policial de la Secretaría de Seguridad Ciudadana desarrollará cada uno de los conceptos, procesos instituciones de la Carrera Policial acorde a lo dispuesto en la Constitución, la Constitución Estatal, la Ley General, el Código Nacional de Procedimientos Penales, y demás disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO II · DE LA POLICÍA DE SEGURIDAD Y PROXIMIDAD
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 A la Policía de Seguridad y Proximidad le corresponde:
 
@@ -1337,15 +1337,15 @@ XI. Las demás que le señalen otros ordenamientos legales aplicables, le otorgu
 
 #### CAPÍTULO VI · DE LA POLICÍA PROCESAL Y LAS POLICÍAS DE CUSTODIA PENITENCIARIA Y DE CENTROS DE EJECUCIÓN DE MEDIDAS PARA ADOLESCENTES
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La policía procesal dependiente de la Dirección de Prevención y Reinserción Social de la Secretaría, será la encargada de establecer las medidas de seguridad y mantener el orden al interior de las salas de audiencia en materia penal, realizar los traslados de personas imputadas, acusadas y sentenciadas que se encuentren privadas de la libertad, en Centros Penitenciarios, hacia los lugares en que se ubiquen las sedes judiciales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Policía Procesal, para el cumplimiento de su objeto, tendrá las atribuciones siguientes:
 
@@ -1373,9 +1373,9 @@ VI. Retirar a las personas de las instalaciones donde se lleve a cabo la diligen
 
 VII. Las demás que le señalen la presente Ley, otros ordenamientos legales aplicables, el Secretario o le correspondan por delegación o suplencia.
 
-*REFORMADA, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 66.
+
+*REFORMADA, P.O. 07 DE OCTUBRE DE 2025*
 
 La Policía Penitenciaria y Guía Técnico en el Sistema Integral de Justicia Penal para Adolescentes, tendrá las atribuciones siguientes:
 
@@ -1525,15 +1525,15 @@ Las escoltas y los recursos materiales que les sean asignados, únicamente podr�
 
 El servicio de escolta cesará conforme lo dispuesto en el Reglamento del Servicio Público de Escolta en el Estado de Tlaxcala.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO VIII · INSTITUCIONES COMPLEMENTARIAS,
+
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 AUXILIARES U HOMÓLOGAS
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 76 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Secretaría podrá contar con cuerpos de policía de carácter complementario o auxiliar de la función de seguridad pública y tendrán por objeto prestar servicios especializados de custodia, vigilancia, traslado, guardia y seguridad de personas, bienes, valores e inmuebles, a dependencias, entidades y órganos públicos de los tres órdenes de gobierno; a instituciones privadas y a todas aquellas personas físicas y morales que requieran de sus servicios.
 
@@ -1541,9 +1541,9 @@ Sus integrantes podrán realizar acciones de policía de proximidad, tales como 
 
 La realización de estas tareas estará sujeta a la certificación individual de las personas integrantes de estos cuerpos policiales conforme a lo dispuesto en el Título Quinto de la Ley General.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Policía Industrial y Bancaria tiene a su cargo la prestación de los servicios de seguridad, protección y vigilancia intramuros, protección, custodia y traslados de valores, seguridad a personas físicas o morales, públicas o privadas, que lo soliciten, en las modalidades siguientes:
 
@@ -1561,9 +1561,9 @@ VI. Personal, y
 
 VII. Las que determinen otros ordenamientos legales.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 A la Policía Industrial y Bancaria le compete:
 
@@ -1587,25 +1587,25 @@ IX. Supervisar periódicamente los servicios que presten con la finalidad de que
 
 X. Las demás que le confieran otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 78 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Se consideran como instituciones auxiliares de la función de la Seguridad Pública y Ciudadana además de las señaladas en el artículo 48 de esta Ley, a las empresas que presten servicios de seguridad privada en el Estado.
 
 #### CAPÍTULO IX · DE LOS SERVICIOS DE SEGURIDAD PRIVADA
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Los servicios de seguridad privada, para los efectos de esta Ley, es el conjunto de actividades y medios, materiales y humanos ejercidos por personas físicas o morales legalmente autorizadas, con el objeto de desempeñar acciones relacionadas con la seguridad en materia de protección, vigilancia, custodia de personas, información, bienes inmuebles, muebles o valores, incluidos su traslado; instalación, operación de sistemas y equipos de seguridad.
 
 Las personas físicas o morales que presten servicios de seguridad privada bajo las modalidades previstas en la normativa que regula la materia, deberán obtener la autorización correspondiente expedida por la Secretaría, además de cumplir con las disposiciones del orden federal.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las personas físicas y morales que presten servicios de seguridad privada, se regirán, en lo conducente, por la presente Ley y las disposiciones legales que regule la materia, incluyendo los principios de actuación y desempeño y la obligación de compartir con el Secretariado Ejecutivo los datos para el registro de su personal y equipo, así como la información estadística que corresponda.
 
@@ -1639,9 +1639,9 @@ IX. Cancelar la autorización para el funcionamiento de las empresas que volunta
 
 X. Las demás que se señalen en el presente ordenamiento y en otros que resulten aplicables.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 82 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Academia tendrá como objeto fundamental coordinar su funcionamiento, elaborar, aprobar e impartir los planes y programas estudio de tipo medio superior y superior en todos sus niveles, modalidades y opciones educativas para la población en general, así como la formación, capacitación, actualización, investigación, certificación y profesionalización de los elementos de seguridad, así como la generación de conocimiento en sus diferentes áreas y se regirá conforme a lo dispuesto en el Título Cuarto Capítulo IX de la presente Ley.
 
@@ -1681,9 +1681,9 @@ La remuneración que perciba, deberá ser acorde con la calidad y riesgo de sus 
 
 Los sistemas de seguridad social a que tengan derecho deberán contemplar, como mínimo, servicios médicos, hospitalarios, incapacidades, pensiones por invalidez y vida, fondos para retiro, vivienda, prestaciones sociales como guarderías, becas, apoyos para sus familiares, protecciones de riesgos de trabajo, y licencias de maternidad y paternidad.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Todos los servidores públicos adscritos a las Instituciones de Seguridad Ciudadana, estarán sujetos a las evaluaciones de certificación y control de confianza para su permanencia.
 
@@ -2071,9 +2071,9 @@ Con base en las categorías jerárquicas señaladas en el artículo precedente, 
 
 La Secretaría deberá satisfacer, como mínimo, el mando correspondiente al octavo grado de organización jerárquica.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 110 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Se considera escala de rangos policiales a la relación que contiene a todas las personas integrantes de las Instituciones de Seguridad Ciudadana y los ordena en forma descendente de acuerdo con su categoría, jerarquía, división, servicio, antigüedad y demás elementos.
 
@@ -2101,9 +2101,9 @@ Asimismo, las Instituciones de Seguridad Ciudadana deberán desarrollar un exped
 
 #### CAPÍTULO III · DE LA CARRERA POLICIAL
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La carrera policial es un conjunto integral de reglas y procesos debidamente estructurados y enlazados entre sí, de carácter obligatorio y permanente, que comprende el grado policial, la antigüedad, las insignias, condecoraciones, los estímulos, así como el registro de los correctivos disciplinarios y sanciones, además de los esquemas de profesionalización, los procedimientos de reclutamiento, selección, ingreso, registro, formación, certificación individual, permanencia, evaluación, promoción, reconocimiento, reingreso y terminación del servicio; así como la separación por remoción del servicio de las personas integrantes de las Instituciones de Seguridad Ciudadana. Y se regirá por las normas mínimas contenidas en la Ley del Servicio Profesional de Carrera Policial del Estado de Tlaxcala y sus Municipios.
 
@@ -2253,17 +2253,17 @@ q. Las demás que establezcan las disposiciones legales aplicables.
 
 Las determinaciones que se tomen por no cumplir con alguno de los requisitos de permanencia establecidos en este artículo deberán realizarse conforme a los procedimientos de separación que se prevean en las disposiciones aplicables.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El ingreso es el procedimiento de integración de las personas candidatas a pertenecer a la estructura institucional y tendrá verificativo al terminar la etapa de formación inicial, capacitación, periodo de prácticas correspondiente y el cumplimiento de los requisitos previstos en la presente Ley que corresponda, en la Academia o instituciones validadas para tal efecto por el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
 
 Los aspirantes que sean admitidos para su formación inicial o capacitación que corresponda en la Academia, además de permanecer el tiempo que dure la misma, es obligatorio cumplir con una estadía como integrante en servicio dentro de la institución de seguridad ciudadana a la que pertenezca, por un periodo mínimo de dos años.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 119 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La permanencia es el resultado del cumplimiento constante de los requisitos establecidos en la presente Ley para continuar en el servicio activo de las Instituciones de Seguridad Ciudadana.
 
@@ -2351,9 +2351,9 @@ La Profesionalización es el proceso permanente y progresivo de formación, que 
 
 El contenido teórico y práctico de los programas de formación, capacitación, actualización, especialización y certificación para los perfiles policiales y penitenciarios fomentará que las personas integrantes de las Instituciones de Seguridad Ciudadana logren la profesionalización y ejerzan sus atribuciones con base en los principios y objetivos referidos y promoverán el efectivo aprendizaje y el pleno desarrollo de los conocimientos, las habilidades, destrezas y actitudes necesarias para el desempeño del servicio público.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 121 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El programa rector de profesionalización es el instrumento en el que se establecen los lineamientos, programas, actividades y contenidos mínimos para la profesionalización de las personas que integran las Instituciones de Seguridad Ciudadana. Deberá desarrollarse de forma transversal con perspectiva de género, de derechos humanos, de interés superior de la niñez, de interculturalidad e interseccionalidad. Su aprobación se apegará a lo señalado en la Ley General y la duración de los programas de formación inicial deberá ser acorde a los lineamientos que para tal efecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
 
@@ -2363,37 +2363,37 @@ Dicho programa deberá fomentar, en todo momento, la prevención de violaciones 
 
 Además, incluirá programas específicos en formación cívica y ética, responsabilidades de las personas servidoras públicas y valores inherentes a la seguridad pública y el cuidado de la población.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 121 Ter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Secretaría contará con la Academia para llevar a cabo la profesionalización de las personas integrantes de las Instituciones de Seguridad Ciudadana, la cual se sujetará los lineamientos que al efecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública en términos de lo dispuesto por el artículo 85 de la Ley General.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO IX · DIRECCIÓN DE FORMACIÓN, CAPACITACIÓN Y PROFESIONALIZACIÓN DE SEGURIDAD CIUDADANA
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 122.
 
-La Dirección de Formación y Profesionalización en Seguridad Ciudadana es una unidad administrativa de la Secretaría, adscrita directamente a ésta, que atenderá los asuntos que la normatividad le señale y, cuando lo estime conveniente, propondrá a la persona titular de la Secretaría el establecimiento de unidades de apoyo académico y organizacional que requiera su desarrollo, para atender las necesidades de capacitación y profesionalización en regiones determinadas.
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+La Dirección de Formación y Profesionalización en Seguridad Ciudadana es una unidad administrativa de la Secretaría, adscrita directamente a ésta, que atenderá los asuntos que la normatividad le señale y, cuando lo estime conveniente, propondrá a la persona titular de la Secretaría el establecimiento de unidades de apoyo académico y organizacional que requiera su desarrollo, para atender las necesidades de capacitación y profesionalización en regiones determinadas.
 
 ###### Artículo 122 Bis.
 
-La Dirección de Formación y Profesionalización en Seguridad Ciudadana tendrá como objeto fundamental coordinar su funcionamiento, elaborar, aprobar e impartir planes y programas de estudio de tipo medio superior y superior en todos sus niveles, modalidades y opciones educativas en materia de seguridad ciudadana y áreas afines, así como la formación, capacitación, actualización, investigación, certificación y profesionalización de los elementos de seguridad, además de la generación de conocimiento en sus diferentes ámbitos.
-
 *ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+
+La Dirección de Formación y Profesionalización en Seguridad Ciudadana tendrá como objeto fundamental coordinar su funcionamiento, elaborar, aprobar e impartir planes y programas de estudio de tipo medio superior y superior en todos sus niveles, modalidades y opciones educativas en materia de seguridad ciudadana y áreas afines, así como la formación, capacitación, actualización, investigación, certificación y profesionalización de los elementos de seguridad, además de la generación de conocimiento en sus diferentes ámbitos.
 
 ###### Artículo 122 Ter.
 
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+
 La Dirección de Formación y Profesionalización en Seguridad Ciudadana contará con una persona titular, designada y removida por la persona titular de la Secretaría, quien será responsable de aplicar el Programa Rector de Profesionalización y de cumplir con las facultades establecidas en la presente Ley y las que el Reglamento Interior de la Secretaría le confiera.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Para el cumplimiento de su objeto, la Dirección de Formación y Profesionalización en Seguridad Ciudadana tendrá, de manera general, entre otras, las atribuciones siguientes:
 
@@ -2431,9 +2431,9 @@ XVI. Diseñar planes de estudio que se impartirán en la Dirección de Formació
 
 XVII. Diseñar e impartir planes y programas de estudio, priorizando temas de capacitación en materia de género, atención a grupos vulnerables, entre otros.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 124.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 Para ser titular de la Dirección de Formación y Profesionalización en Seguridad Ciudadana se requiere:
 
@@ -2471,9 +2471,9 @@ XI. No tener sentencia firme por la comisión intencional de delitos contra la v
 
 XII. No estar declarada persona deudora alimentaria morosa.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 124 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Dirección de Formación y Profesionalización en Seguridad Ciudadana forma parte del organigrama interno de la Secretaría, por lo que se encuentra sujeta a la estructura jerárquica, técnica y administrativa de la misma.
 
@@ -2511,19 +2511,19 @@ II. Antigüedad en el grado, a partir de la fecha señalada en la constancia de 
 
 La antigüedad contará hasta el momento en que esta calidad, deba determinarse para los efectos de la Carrera Policial.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO XII · DE LA TERMINACIÓN DEL SERVICIO PROFESIONAL DE CARRERA
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 127.
 
-La terminación comprenderá las causas ordinarias y extraordinarias de separación del servicio profesional de carrera, así como los procedimientos y recursos a los que haya lugar, ajustándose a lo establecido por las leyes y disposiciones aplicables.
-
 *REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
+La terminación comprenderá las causas ordinarias y extraordinarias de separación del servicio profesional de carrera, así como los procedimientos y recursos a los que haya lugar, ajustándose a lo establecido por las leyes y disposiciones aplicables.
+
 ###### Artículo 128.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La terminación del servicio profesional de carrera será:
 
@@ -2551,15 +2551,15 @@ Con la terminación del servicio se deberá hacer entrega a la unidad administra
 
 En caso de que los órganos jurisdiccionales determinen que la resolución por la que se impone la separación o remoción es injustificada, las Instituciones de Seguridad Ciudadana solo estarán obligadas a la indemnización y al otorgamiento de las prestaciones a que tenga derecho la persona destituida, sin que en ningún caso proceda su reinstalación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiese promovido, de conformidad con el artículo 123, Apartado B, fracción XIII, de la Constitución. Tal circunstancia será inscrita en el Sistema Nacional de Seguridad Pública, así como en el expediente electrónico que se hubiere generado como antecedente.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 128 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El incumplimiento de los requisitos de permanencia no será considerado una falta disciplinaria, por lo que no dará lugar a la imposición de correctivos o sanciones previstas en el régimen disciplinario. Dicho incumplimiento deberá ser tramitado mediante el procedimiento de separación del servicio, que prevean las disposiciones jurídicas respectivas.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 128 Ter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las solicitudes de reingreso al servicio profesional de carrera se analizarán y, en su caso, se concederán siempre y cuando el motivo de la baja haya sido por renuncia. En el caso de que el personal haya renunciado, la existencia de sanciones posteriores que resulten de procedimientos iniciados durante el tiempo que prestaba sus servicios no será impedimento para registrarlas en su expediente personal. Las Instituciones de Seguridad Ciudadana deberán considerar al menos los requisitos de ingreso, señalados en la presente Ley.
 
@@ -2625,21 +2625,21 @@ XV. Implementar en coordinación con los municipios, medidas de registro y segui
 
 XVI. Las demás que establezcan las disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO II · DE LA EVALUACIÓN DE CONTROL DE CONFIANZA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 134.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 La evaluación de control de confianza es el proceso mediante el cual, los integrantes de las Instituciones de Seguridad Ciudadana Estatal y Municipal se someten a las evaluaciones periódicas establecidas por el Centro Estatal de Evaluación y Control de Confianza correspondiente, para comprobar el cumplimiento de los perfiles de personalidad, éticos, socioeconómicos y médicos, en los procedimientos de ingreso, promoción y permanencia.
 
 Las Instituciones de Seguridad Ciudadana contratarán únicamente al personal que cuente con el requisito de certificación, expedido por el Centro Estatal de Evaluación y Control de Confianza respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 135.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 La evaluación de control de confianza tiene por objeto:
 
@@ -2657,17 +2657,17 @@ d. Ausencia de vínculos con organizaciones delictivas, y
 
 e. No haber sido acusado y sentenciado por violencia familiar o incumplimiento de las obligaciones de asistencia familiar.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 136.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La causal de separación del cargo por no acreditar la certificación, inhabilita a la persona a contratarse en cualquier otra corporación de seguridad ciudadana, así como para la prestación de los servicios de seguridad privada por un término de tres años a partir de la fecha de emisión de los resultados.
 
 #### CAPÍTULO III · DEL RÉGIMEN DISCIPLINARIO
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 137.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Régimen Disciplinario es el conjunto de normas, principios y procedimientos que regulan la conducta del personal de las Instituciones de Seguridad Ciudadana, con el propósito de garantizar el cumplimiento de sus obligaciones, la observancia de valores éticos y el respeto a los derechos humanos. Dentro del mismo se establecen las faltas disciplinarias, las sanciones, los correctivos y los mecanismos para su aplicación, asegurando el debido proceso y promoviendo la integridad, la transparencia y la confianza ciudadana en dichas instituciones.
 
@@ -2675,9 +2675,9 @@ La responsabilidad disciplinaria prevista en el presente Capítulo será indepen
 
 Para el caso de la probable comisión de faltas graves y no graves, serán aplicables los procedimientos y criterios establecidos en la Ley de Disciplina de Seguridad Ciudadana del Estado de Tlaxcala y sus Municipios y en su Reglamento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO IV · DE LOS ÓRGANOS COLEGIADOS Y LA UNIDAD INVESTIGADORA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 138.
 
@@ -2687,15 +2687,15 @@ I. La Comisión del Servicio Profesional, y
 
 II. El Consejo de Honor y Justicia Policial.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 138 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las Instituciones de Seguridad Ciudadana contarán con una Unidad de Asuntos Internos, que conocerá de quejas y denuncias en contra de sus integrantes, incluso anónimas, así como para iniciar y tramitar investigaciones sobre conductas de quebrantamiento al régimen disciplinario, así como por incumplimiento de requisitos de permanencia.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 138 Ter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Unidad Antiextorsión es un órgano de carácter interinstitucional, dependiente del Secretariado Ejecutivo, quien será responsable de su operación y evaluación permanente.
 
@@ -2703,9 +2703,9 @@ La Unidad Antiextorsión tiene como objeto prevenir, investigar, combatir y erra
 
 Su actuación se sustentará en lo dispuesto por la Ley del Sistema Nacional de Investigación e Inteligencia, la Estrategia Nacional contra la Extorsión y las facultades conferidas al Secretariado Ejecutivo.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 138 Quáter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Unidad Antiextorsión operará bajo la coordinación del Secretariado Ejecutivo y estará integrada por:
 
@@ -2725,9 +2725,9 @@ VII. Un representante de la Unidad de Inteligencia Patrimonial y Económica, y
 
 VIII. Representantes de instituciones federales competentes, cuando la naturaleza del delito tenga alcance federal.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 138 Quinquies.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Unidad Antiextorsión tendrá como ámbitos de actuación los siguientes:
 
@@ -2747,9 +2747,9 @@ VII. Fortalecer la coordinación con dependencias de los tres órdenes de gobier
 
 VIII. Elaborar reportes periódicos de resultados y proponer políticas públicas y reformas normativas en materia de combate a la extorsión.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 138 Sexies.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Unidad Antiextorsión operará principalmente a través de la Dirección de Operaciones de Tecnologías de Información del Secretariado Ejecutivo, la cual garantizará el soporte de ciberinteligencia y el enlace con el Sistema Nacional de Investigación e Inteligencia en Materia de Seguridad Pública.
 
@@ -2761,9 +2761,9 @@ Asimismo, podrá emitir lineamientos internos para el cumplimiento de sus atribu
 
 El Consejo de Honor y Justicia Policial actuará como órgano colegiado, permanente y con autonomía para resolver los asuntos de las instituciones de seguridad ciudadana que la presente Ley y demás reglamentos prevean. En caso que así se determine por el Consejo Estatal, podrán crearse Consejos de Honor y Justicia Policial a nivel regional o municipal.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Consejo de Honor y Justicia Policial será competente para conocer y resolver de los asuntos relacionados con:
 
@@ -2783,15 +2783,15 @@ Salvo los casos de excepción previstos en la presente Ley, el régimen discipli
 
 En los procedimientos ante el Consejo de Honor y Justicia Policial se aplicará supletoriamente la Ley del Procedimiento Administrativo del Estado de Tlaxcala y sus Municipios, en lo que no se contraponga a lo establecido en la presente Ley.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Para efectos del presente Título, las Instituciones de Seguridad Ciudadana se sujetarán a lo establecido en la Ley de Disciplina de Seguridad Ciudadana del Estado de Tlaxcala y sus Municipios y sus reglamentos.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 143 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La autoridad sustanciadora del procedimiento disciplinario sancionador será la misma que substancie el procedimiento administrativo de separación del cargo por incumplimiento de requisitos de permanencia, siendo distinta de aquella que investigue.
 
@@ -2821,25 +2821,25 @@ V. Conocer y resolver cualquier tipo de controversias que se susciten con relaci
 
 VI. Los demás que prevea la presente Ley y demás disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO VII · DE LA CERTIFICACIÓN DE LAS INSTITUCIONES DE SEGURIDAD CIUDADANA Y SUS INTEGRANTES
 
 *ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 144 Bis.
 
-Las Instituciones de Seguridad Ciudadana, para efecto de su certificación o acreditación, así como la de sus integrantes, se sujetarán a las políticas que a efecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
-
 *ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+
+Las Instituciones de Seguridad Ciudadana, para efecto de su certificación o acreditación, así como la de sus integrantes, se sujetarán a las políticas que a efecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
 
 ###### Artículo 144 Ter.
 
-La certificación individual es el proceso por el que las personas integrantes de las Instituciones de Seguridad Ciudadana, se someten a las evaluaciones para comprobar conocimientos, habilidades, aptitudes y competencias, para el correcto desempeño de sus labores conforme a los perfiles establecidos por el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
-
 *ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
+La certificación individual es el proceso por el que las personas integrantes de las Instituciones de Seguridad Ciudadana, se someten a las evaluaciones para comprobar conocimientos, habilidades, aptitudes y competencias, para el correcto desempeño de sus labores conforme a los perfiles establecidos por el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
+
 ###### Artículo 144 Quáter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El certificado individual de las personas integrantes de las Instituciones de Seguridad Ciudadana, será indispensable para los procesos de permanencia, desarrollo, promoción, profesionalización y especialización.
 
@@ -2873,9 +2873,9 @@ III. Los Consejos Regionales de Seguridad Ciudadana, y
 
 IV. El Secretariado Ejecutivo.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Secretariado Ejecutivo es el órgano operativo del sistema y gozará con autonomía técnica, de gestión y presupuestal. Estará a cargo de un Secretario Ejecutivo, mismo que será designado y removido libremente por la persona titular del Poder Ejecutivo del Estado y para el despacho de los asuntos de su competencia que se establezcan en su reglamento, contará con las áreas siguientes:
 
@@ -2895,17 +2895,17 @@ VII. La Dirección Jurídica, y
 
 VIII. La Dirección de Operaciones de Tecnologías de Información.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La evaluación y fiscalización de los recursos de los fondos federales quedará a cargo del Secretariado Ejecutivo y las entidades fiscalizadoras que tengan facultad para ello.
 
 La Secretaría, los municipios o aquella institución beneficiadas de los fondos federales, proporcionarán al Ejecutivo del Estado la información financiera, operativa y estadística que les sea requerida por conducto del Secretariado Ejecutivo, a efecto de atender los requerimientos que realicen las autoridades fiscales y administrativas competentes.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 149 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Compete al Secretariado Ejecutivo para efectos de control, vigilancia, transparencia y supervisión del manejo de los recursos previstos de fondos federales, requerir indistintamente, a las autoridades hacendarias y de Seguridad Ciudadana, entre otras, de la entidad y de los municipios, informes relativos a:
 
@@ -3057,15 +3057,15 @@ XXXIX. Establecer, coordinar y ejecutar las acciones necesarias para garantizar 
 
 XL. Certificar los documentos emanados del Secretariado Ejecutivo, y XLI. Las demás que le otorga esta Ley y demás disposiciones aplicables, así como las que le encomiende el Consejo Estatal o su Presidencia.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 152 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Serán materia de anexos específicos del Secretariado Ejecutivo los programas de la Red Estatal de Telecomunicaciones para la Seguridad Pública, Procuración de Justicia y el Servicio Telefónico de Emergencia 911, el sistema de denuncia anónima 089 y los que por normativa o convenios de coordinación con la federación sean de competencia del C5i.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 152 Ter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El C5i comprende las instalaciones de seguridad pública y atención de emergencias que integran tecnologías de videovigilancia, identificación vehicular, análisis de datos y coordinación operativa destinadas a la coordinación y supervisión operativa en tiempo real de las actividades de prevención, vigilancia y atención de emergencias.
 
@@ -3387,15 +3387,15 @@ VIII. Las que les sean expresamente encomendadas por el Consejo Estatal.
 
 #### CAPÍTULO VII · DEL CONSEJO REGIONAL DE SEGURIDAD CIUDADANA Y DE LOS CONSEJOS MUNICIPALES
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 183.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Cuando para el cumplimiento de la función de seguridad ciudadana sea necesaria la participación del Estado, éste podrá formar parte de un Consejo Regional de Seguridad Ciudadana, con carácter temporal o permanente, en las que participarán las instituciones de seguridad ciudadana correspondientes.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 183 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 A las mesas de paz deberán asistir, de manera enunciativa más no limitativa, las personas titulares de:
 
@@ -3417,9 +3417,9 @@ VIII. La delegación de los programas de bienestar del gobierno federal en la en
 
 IX. La representación de la Secretaría de Gobernación del Gobierno Federal.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 183 Ter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las mesas de paz tendrán los objetivos siguientes:
 
@@ -3485,9 +3485,9 @@ Para la realización de actividades coordinadas de seguridad ciudadana que requi
 
 #### CAPÍTULO VIII · DE LOS COMITÉS DE CONSULTA Y PARTICIPACIÓN DE LA COMUNIDAD
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 188.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Consejo Estatal, consejos municipales, consejos regionales y mesas de paz, establecerán mecanismos y procedimientos para la participación social respecto de las funciones que realicen, y, en general, de las actividades para garantizar la seguridad ciudadana en el Estado.
 
@@ -3589,13 +3589,13 @@ VI. La previsión de recursos que resulte necesaria.
 
 Los datos e informes que se utilicen para la elaboración de los Programas Municipales de Seguridad serán manejados bajo la observancia de los principios de confidencialidad y reserva.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO III · DEL CENTRO ESTATAL DE INFORMACIÓN
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 200.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Centro Estatal de Información adscrito al Secretariado Ejecutivo es el encargado de integrar, administrar y regular el Sistema Estatal de Información.
 
@@ -3605,9 +3605,9 @@ El Sistema Estatal de Información tendrá por objeto que las Instituciones de S
 
 El Centro Estatal de información designado como enlace estatal con las instituciones de los tres órdenes de gobierno vinculados al Sistema Nacional de Información para el suministro, intercambio, interconexión y sistematización de la información, deberá difundir y transmitir los lineamientos generales y metodología de alimentación correspondientes a los registros y bases de datos locales.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 201.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Centro Estatal de Información tendrá a su cargo los registros que integran el Sistema Estatal de Información, el Registro Público Vehicular y el Sistema Único de Información Criminal, con las obligaciones y atribuciones siguientes:
 
@@ -3635,9 +3635,9 @@ XI. Proponer las acciones necesarias al Secretario Ejecutivo para dar cumplimien
 
 XII. Lo demás que establezca la normatividad aplicable.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 202.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Sistema Estatal de Información estará a cargo del Centro Estatal de Información y se integrará por lo menos con los registros siguientes:
 
@@ -3665,13 +3665,13 @@ XI. Registro de Medidas Cautelares, Soluciones Alternas y Formas de Terminación
 
 XII. Los que se establezcan en otras disposiciones y los que determinen los Consejos Estatal y Nacional.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 #### CAPÍTULO III BIS · DE LA CLASIFICACIÓN DE LA INFORMACIÓN
 
 *ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 ###### Artículo 202 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La información que se genere con motivo del cumplimiento de esta Ley, será información reservada y confidencial por motivos de seguridad pública, de conformidad con la normatividad en materia de transparencia y protección de datos personales, y será la siguiente:
 
@@ -3715,9 +3715,9 @@ El acceso al Sistema Estatal de Información estará condicionado al cumplimient
 
 #### CAPÍTULO IV · DEL REGISTRO ESTATAL DEL PERSONAL DE SEGURIDAD CIUDADANA
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 203.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Con independencia de lo dispuesto en otras disposiciones legales aplicables, el suministro y actualización del Registro del Personal de Seguridad Pública corresponde al Secretariado Ejecutivo, la Fiscalía General de Justicia del Estado y la Secretaría, esta última, además del registro del personal adscrito a su plantilla, será la responsable del Registro de Personal de Seguridad Pública municipal y de seguridad privada.
 
@@ -3725,15 +3725,15 @@ El Registro del Personal de Seguridad Pública contendrá la información person
 
 Asimismo, se llevará un control por parte de los institutos de formación, academias o equivalentes de los aspirantes a ingresar a las Instituciones de Seguridad Ciudadana, contemplando los que hayan sido rechazados y los admitidos que hayan desertado del curso de formación policial sin causa justificada.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 204.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las autoridades competentes del Estado y los municipios inscribirán y mantendrán actualizados en el Registro correspondiente las altas, bajas y reactivación, así como los datos de todos los integrantes de las Instituciones de Seguridad Ciudadana, de los aspirantes a ingresar en los mismos, y de los prestadores de Servicios Privados de Seguridad, en los términos de la normatividad aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 205.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro del Personal de Seguridad Pública Estatal contendrá, por lo menos:
 
@@ -3745,29 +3745,29 @@ III. Las Declaraciones Patrimoniales del Servidor Público del año anterior, y
 
 IV. Cualquier cambio de adscripción, actividad o rango del servidor público, así como las razones que lo motivaron.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 206.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Reglamento especificará los demás datos que deban aportar a este Registro cada una de las Instituciones de Seguridad Ciudadana de los prestadores de servicios de seguridad privada.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 207.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Cuando a los integrantes de las Instituciones de Seguridad Ciudadana se les dicte cualquier auto de procesamiento, sentencia condenatoria o absolutoria, sanción administrativa o resolución que modifique, confirme o revoque dichos actos, se actualizará inmediatamente esta información en el Registro de Personal de Seguridad Pública. Las órdenes de detención o aprehensión se notificarán cuando no pongan en riesgo la investigación o la causa procesal.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 208.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La consulta a los Registros Estatal y Nacional será obligatoria y previa al ingreso de toda persona a cualquier Institución de Seguridad Pública del Estado y los municipios, ya sean policiales, de procuración de justicia, penitenciarias, prestadores de servicios de seguridad privada o cualquier otra perteneciente a organismos públicos cuyo personal realice directamente actividades de seguridad pública, incluyendo las de formación. Con los resultados de la consulta, la autoridad procederá de conformidad con las normas aplicables.
 
 #### CAPÍTULO V · DEL REGISTRO ESTATAL DE ARMAMENTO Y EQUIPO
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 209.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El suministro y actualización del Registro de Armamentos y Equipo corresponde a la Fiscalía General de Justicia del Estado y la Secretaría, esta última, además del registro propio, será la responsable del Registro de Armamentos y Equipo autorizado y asignado a personal de las Instituciones de Seguridad Ciudadana municipal y de seguridad privada, quienes deberán inscribir:
 
@@ -3785,15 +3785,15 @@ Cualquier persona que ejerza funciones de seguridad ciudadana, solamente portar�
 
 Cualquier actualización, modificación, baja por caducidad, incidente, robo o destrucción, de armamentos, vehículos oficiales y equipamiento, deberá ser notificada a la autoridad responsable para la inscripción correspondiente en el Registro de Armamento y Equipo.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 211.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las armas se considerarán de cargo y únicamente podrán ser portadas durante el tiempo en que las personas servidoras públicas ejerzan sus funciones, o en el horario, misión o comisión que les hayan sido asignados, de conformidad con los ordenamientos de cada institución o corporación, realizando la inscripción correspondiente en el Registro de Armamento y Equipo respecto de las denominaciones de armas de cargo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 212.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 En el caso de que los elementos de seguridad pública y ciudadana aseguren armas o municiones lo comunicarán de inmediato por conducto del superior que corresponda, al Registro de Armamento y Equipo y las pondrán a disposición de las autoridades competentes, en los términos del Código Nacional de Procedimientos Penales, del Código Penal para el Estado Libre y Soberano de Tlaxcala, de la Ley Federal de Armas de Fuego y Explosivos y del Código Penal Federal en lo conducente.
 
@@ -3805,9 +3805,9 @@ El incumplimiento de las disposiciones contenidas en los artículos anteriores, 
 
 #### CAPÍTULO VI · DEL REGISTRO PARA EL SISTEMA PENITENCIARIO
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 214.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro de Información Penitenciaria es la base de datos que contiene, administra y controla los registros de la población penitenciaria de los Centros de Reinserción Social en el Estado.
 
@@ -3819,17 +3819,17 @@ La base de datos deberá contar, al menos, con los catálogos que determine la a
 
 #### CAPÍTULO VII · DEL REGISTRO ADMINISTRATIVO DE DETENCIONES
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 216.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro Nacional de Detenciones es la base de datos que concentra la información sobre las personas detenidas conforme a las facultades de las autoridades, durante las etapas del proceso penal o del procedimiento administrativo sancionador.
 
 El registro de la detención corresponde a los policías municipales, estatales, penitenciarios o de investigación que hayan realizado la detención; la actualización de la información del Registro corresponde a las instituciones de procuración de justicia, sistema penitenciario e impartición de justicia, y deberá realizarse conforme a lo establecido en la Ley Nacional del Registro de Detenciones y sus lineamientos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro Administrativo de Detenciones deberá contener los datos establecidos por la Ley Nacional del Registro de Detenciones y sus lineamientos, y deberá contener por lo menos lo siguiente:
 
@@ -3845,23 +3845,23 @@ V. En su caso, rango y área de adscripción, y
 
 VI. Lugar a donde será trasladado el detenido.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro del Informe Policial Homologado es la base de datos que contiene la información recabada por los integrantes de las instituciones municipales, estatales o de investigación relacionada con la detención de personas u objetos derivados de su intervención y puesta a disposición de las autoridades competentes.
 
 El suministro y actualización de la información en el Registro del Informe Policial Homologado corresponde a los capturistas y supervisores adscritos a las instituciones policiales municipales, estatales, penitenciarias o de investigación, y deberá realizarse conforme a lo establecido en los Lineamientos para el llenado, entrega, recepción, registro, resguardo y consulta del Informe Policial Homologado.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Ter.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro de Incidencia Delictiva corresponde a las instituciones competentes con funciones de seguridad pública que procesan la información delictiva.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Quater.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro de Mandamientos Judiciales corresponde a la Fiscalía General de Justicia del Estado, y deberá realizarse con oportunidad y completitud en un plazo no mayor a treinta días naturales una vez emitido el mandato judicial, y dada su naturaleza, se recomienda realizar las capturas diaria o máximo semanalmente, mismo que deberá contener la información siguiente:
 
@@ -3871,15 +3871,15 @@ Se compone de datos como emisor, entidad, institución, fecha del libramiento, f
 
 II. Datos del Delito: Se compone de datos como emisor, entidad, fecha de captura y fecha de registro, estado del proceso, delito, fuero y modalidad.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Quinquies.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro de Medidas u Órdenes de Protección de las Mujeres, Adolescentes, Niñas y Niños deberá ser suministrado y actualizado por las autoridades garantes de su protección e inmediatamente después de emitirla.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Sexies.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro de Vehículos Robados y Recuperados contendrá la información para la identificación del vehículo.
 
@@ -3897,9 +3897,9 @@ V. Datos del denunciante.
 
 En el caso de vehículos recuperados, deberá realizar la actualización dentro de las doce horas siguientes a la devolución formal del vehículo a la persona que acredite su propiedad.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Septies.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Las instituciones de procuración de justicia deberán suministrar al Sistema Nacional de Información, la información necesaria para integrar el Registro Nacional de Eficiencia Ministerial de conformidad con los lineamientos que al efecto emita el Secretariado Ejecutivo.
 
@@ -3921,9 +3921,9 @@ VII. Las demás que determinen las normativas aplicables y el Consejo Nacional.
 
 El suministro de esta información se realizará bajo los principios de objetividad, protección de datos personales y uso legítimo de la información, y no afectará el ejercicio de la facultad de conducción y persecución penal de las instituciones referidas. El tratamiento de datos personales deberá apegarse al cumplimiento de las disposiciones jurídicas en la materia.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 217 Octies.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El suministro y actualización de la información del Registro de Medidas Cautelares, Soluciones Alternas y Formas de Terminación Anticipada corresponde a la autoridad jurisdiccional estatal, quien deberá mantener permanentemente actualizado el Registro, el cual incluirá por lo menos lo siguiente:
 
@@ -3937,9 +3937,9 @@ IV. La sustanciación de un procedimiento abreviado, especificando los nombres d
 
 #### CAPÍTULO VIII · DEL REGISTRO PÚBLICO VEHICULAR
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro Público Vehicular de Tlaxcala tiene por objeto otorgar seguridad pública y jurídica a los vehículos que forman parte del padrón vehicular del Estado, mediante su revisión físico-documental, así como la consulta de su información en las bases de datos de control vehicular local y nacional que permitan su identificación y la detección de su situación legal para los actos que corresponden al alta, actualización o sustitución de las constancias de inscripción, conforme a los establecido en la Ley y Reglamento del Registro Público Vehicular.
 
@@ -3947,15 +3947,15 @@ En caso de que se detecten irregularidades o alteraciones en los medios de ident
 
 Si derivado de la consulta de la información del vehículo en las bases de datos locales y nacionales, se advierte un reporte de robo, se dará parte a las autoridades de seguridad pública para la puesta a disposición correspondiente de la unidad, en virtud de sus facultades y competencias.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 219.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Registro Público Vehicular de Tlaxcala, implementará y administrará la infraestructura tecnológica que permita el acceso a la información, la integración de la base de datos local, el monitoreo y la identificación del padrón vehicular estatal para el suministro e intercambio de información con la federación y las entidades federativas, así como en las bases de datos que integran los registros nacionales.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 220.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Es objetivo del Registro Público Vehicular de Tlaxcala brindar un servicio oportuno, gratuito y certero a la ciudadanía; coadyuvar con el fortalecimiento de la seguridad pública y ciudadana mediante la implementación de tecnología de monitoreo e identificación vehicular, así como proporcionar un instrumento de información que les permita a los diferentes sujetos obligados tomar decisiones sobre una base más certera al momento de realizar operaciones con respecto a los vehículos.
 
@@ -3973,9 +3973,9 @@ Esta información servirá para analizar la incidencia del delito y planear estr
 
 Dicha información se dará de baja de la base de datos, por resoluciones de no ejercicio de la acción penal, libertad por desvanecimiento de datos o falta de elementos para procesar, suspensión del proceso a prueba, sobreseimiento, sentencias absolutorias o indulto, en su caso.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 222 Bis.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Secretaría, la Fiscalía General de Justicia y el Secretariado Ejecutivo, mediante los usuarios responsables, serán los encargados de autorizar, gestionar y supervisar los accesos del personal adscrito a su respectiva dependencia.
 
@@ -4019,9 +4019,9 @@ Las reglas generales para la recepción de la información, serán establecidas 
 
 #### CAPÍTULO XI · DE LAS REGLAS GENERALES SOBRE LA INFORMACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 228.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Reglamento, en congruencia con lo que se establece en la Ley General, así como la legislación estatal aplicable, determinará las bases para incorporar otros servicios o instrumentos, para mejorar o integrar la información sobre seguridad ciudadana y los mecanismos modernos que den agilidad y rapidez a su acceso.
 
@@ -4065,9 +4065,9 @@ Para efectos de esta Ley, se consideran instalaciones estratégicas, a los inmue
 
 El Estado y los municipios coadyuvarán en la protección y desarrollo de las acciones necesarias para la vigilancia de las instalaciones estratégicas y para garantizar su integridad y operación, siempre y cuando se solicite de manera fundada y motivada el apoyo por las instancias federales.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 234.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Consejo Estatal, por instrucciones del Consejo Nacional, establecerá los casos, condiciones y requisitos necesarios para el bloqueo de las señales de telefonía celular e internet en las instalaciones de carácter estratégico y penitenciario, para los fines de Seguridad Ciudadana.
 
@@ -4079,9 +4079,9 @@ Las decisiones que en ese sentido emita el Consejo Estatal, deberán ser ejecuta
 
 #### CAPÍTULO XIII · DE LOS FONDOS ESTATALES
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 235.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Para el adecuado funcionamiento del Sistema Estatal, se establecerán fondos de apoyo estatal aportados exclusivamente en el Marco del Sistema y para los objetivos de la Estrategia Nacional de Seguridad Pública, con la aportación que corresponda a la hacienda pública estatal; asimismo, se establecerán reglas para la distribución y la colaboración administrativa entre las diversas instancias, así como para constituir los organismos en materia de coordinación fiscal y dar las bases de su organización y funcionamiento.
 

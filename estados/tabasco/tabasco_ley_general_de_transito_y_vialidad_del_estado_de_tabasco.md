@@ -27,11 +27,11 @@ pending_reforms:
 
 La presente Ley es de orden público e interés social en el Estado de Tabasco; tiene por objeto regular y ordenar la circulación de vehículos, peatones y animales en el uso de la vía pública, carreteras, puentes estatales y caminos rurales, así como la estructura vial y el medio ambiente en cuanto fueren las causas de tránsito.
 
+###### ARTÍCULO 2.
+
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 *Reformado P.O. 7586 Spto. B 20-Mayo-2015*
-
-###### ARTÍCULO 2.
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -111,11 +111,11 @@ b) El Presidente Municipal o Primer Concejal; y
 
 c) La Policía de Tránsito y Vialidad Municipal.
 
+###### ARTÍCULO 4.
+
 *Reformado P.O. 8026 Spto. H 7-Agosto-2019*
 
 *Reformado P.O. 6916 Spto. R 17-Dic-2008*
-
-###### ARTÍCULO 4.
 
 La autoridad facultada para expedir, suspender, revocar o cancelar definitivamente la licencia o permiso de manejo a persona determinada, será la Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos, acorde a las demás facultades y obligaciones que le confiere esta Ley, su Reglamento, la Ley Orgánica del Poder Ejecutivo del Estado y demás normatividad en vigor que le resulte aplicable.
 
@@ -165,11 +165,11 @@ V. Dirigir y administrar a la Policía de Tránsito y Vialidad Municipal, así c
 
 VI. Las demás que les confiera expresamente esta Ley y demás ordenamientos legales.
 
+###### ARTÍCULO 7.
+
 *Reformado P.O. 8026 Spto. H 7-Agosto-2019*
 
 *Reformado P.O. 6916 Spto. R 17-Dic-2008*
-
-###### ARTÍCULO 7.
 
 Corresponde a la Secretaría de Seguridad y Protección Ciudadana establecer las medidas que requiera en caso de urgencia o necesidad que se susciten en la jurisdicción local; siempre que estas sean accesorias a las ya previstas en esta Ley y se refieran al tránsito, vialidad y control vehicular.
 
@@ -181,9 +181,9 @@ Las autoridades estatales y municipales podrán celebrar acuerdos con municipios
 
 #### Capítulo I · Disposiciones Generales
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 9.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Toda obra que se construya, instale o que afecte la circulación de Vehículos o Personas peatonas en la Vía pública, debe ajustarse a las normas básicas de seguridad vial que especifique el reglamento, considerando la diversidad de vías para cada tipo de Tránsito, debiendo otorgar facilidades a personas con discapacidad.
 
@@ -243,9 +243,9 @@ Con excepción de las señales de tránsito y obras de la estructura vial, todos
 
 Por las infracciones a este artículo y al que le antecede, responderán solidariamente, propietarios, publicistas y anunciantes que no tengan o violenten el permiso que otorgue previamente la autoridad local, teniendo especialmente en cuenta la seguridad del usuario de la vía pública.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 15.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Toda construcción a realizarse dentro de la zona de circulación en la Vía pública deberá contar con la autorización previa de la autoridad competente y tratándose de ésta por sí o mediante contratista, en ejecución de construcción de obra pública, mantenimiento o mejoras de servicios públicos, deberá realizarse en horarios y fechas que no causen obstáculos a la circulación de Vehículos y Personas peatonas, a excepción de las obras en las que por motivo de la urgencia o naturaleza de éstas, no sea posible sujetarse a esta disposición, deberá darse la mayor celeridad en la ejecución de los trabajos.
 
@@ -259,9 +259,9 @@ Para aquellos caminos con construcciones existentes, la autoridad competente deb
 
 #### Capítulo II · Del usuario de la vía pública.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 16.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Se considerará usuario de la Vía pública además de las Personas peatonas y pasajeros, a todo conductor de Vehículo de tracción mecánica, humana o animal que independientemente de sus dimensiones, usos o características, se desplace sobre la red carretera estatal, avenidas, calles, bulevares, o caminos pavimentados o de terracería en zonas urbanas, y caminos pavimentados o de terracería en zonas rurales.
 
@@ -291,9 +291,9 @@ Para los fines de esta Ley, las autoridades competentes estarán obligadas a imp
 
 #### Capítulo I · De la expedición de licencias y permisos para conducir
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 19.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Toda persona que conduzca un Vehículo por las Vías públicas del Estado, deberá obtener, portar y exhibir una Licencia de conducir: de automovilista, motociclista o chofer, según corresponda al tipo y características de Vehículo que conduzca, observando los siguientes criterios:
 
@@ -311,9 +311,9 @@ III. Todo titular de una licencia de manejo deberá acatar las disposiciones nor
 
 La Licencia de conducir es intransferible y de uso exclusivo del titular de la misma, su versión digital no podrá ser compartida, ni descargada por terceras personas, por lo que el uso indebido de la misma, implica responsabilidad penal y administrativa, conforme a las disposiciones aplicables.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 20.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Para expedir una Licencia de conducir por primera vez, la autoridad competente deberá exigir al solicitante los siguientes requisitos:
 
@@ -349,9 +349,9 @@ V. Manifestar, de manera expresa y por escrito, su voluntad respecto a ser o no 
 
 VI. La constancia de educación vial expedida por la Dirección de Ingeniería de Tránsito, Educación y Seguridad Vial de la Policía Estatal de Caminos o el área competente de la Dirección de Tránsito Municipal de su residencia.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 21.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 La Licencia de conducir de automovilista, motociclista o chofer, deberá contener indistintamente los siguientes datos:
 
@@ -399,11 +399,11 @@ III. Chofer: se expedirá a personas que pretendan conducir vehículos del servi
 
 La expedición de licencias y permisos para conducir en el Estado, es una facultad que corresponde a la Dirección General de la Policía Estatal de Caminos; habilitarán a su titular para conducir cualquier tipo de vehículo que corresponda a su modalidad de licencia, en toda la red carretera estatal.
 
+###### ARTÍCULO 23.
+
 *Reformado P.O. 8733 Spto. E 16-Mayo-2026*
 
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
-###### ARTÍCULO 23.
 
 Vencido el plazo de vigencia de una Licencia de conducir, el titular de esta, deberá hacer el trámite de renovación, de manera presencial o en línea, previo el pago de los derechos correspondientes ante la Secretaría de Administración y Finanzas. Cuando existan antecedentes de adeudo de Infracciones, suspensiones o cancelaciones, el titular de la Licencia de conducir deberá sujetarse al cumplimiento de las disposiciones que para cada caso se hayan determinado.
 
@@ -441,11 +441,11 @@ IV. En caso de personas con discapacidad, se aplicarán los mismos criterios que
 
 V. Datos de identificación general y de notificación en casos de urgencia o accidentes. En ningún caso podrá la autoridad expedir permiso a persona menor de edad para efectos de conducir vehículos del servicio público, aún cuando sea a solicitud del padre o tutor.
 
+###### ARTÍCULO 27.
+
 *Reformado P.O. Extraordinário 167 26-Junio-2020*
 
 *REFORMADA P.O. 7023 Supto. S, 26-Diciembre-2009*
-
-###### ARTÍCULO 27.
 
 La autoridad competente, previo el pago de los derechos correspondientes, podrá expedir permisos para conducir con una vigencia de seis o doce meses, a personas extranjeras que acrediten su regular estancia en el país y permanencia en el estado de Tabasco de por lo menos seis meses.
 
@@ -455,13 +455,13 @@ Las licencias expedidas en otras entidades federativas o en el extranjero, que s
 
 En el caso de las licencias expedidas en el extranjero, su validez será de seis meses contados a partir de la fecha de entrada al país, una vez cumplido este término las personas extranjeras deberán solicitar el permiso para conducir a que se refiere este artículo.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 #### Capítulo IV · De la suspensión y cancelación de la Licencia de conducir
 
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 ###### ARTÍCULO 28.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 La Dirección General de la Policía Estatal de Caminos, como autoridad competente para expedir las Licencias de conducir, podrá suspender la vigencia de las mismas, quedando el titular imposibilitado legalmente a conducir cualquier Vehículo durante el tiempo de la suspensión, que procederá como consecuencia de los siguientes casos:
 
@@ -473,15 +473,15 @@ II. Cuando el titular de la licencia omita cubrir sus adeudos de multas por infr
 
 Para los efectos de esta Ley y su Reglamento no se considerará habilitado al conductor suspendido que circule en el Estado de Tabasco, que hubiere adquirido una Licencia de conducir expedida por otra Entidad Federativa durante el tiempo de la vigencia de la suspensión.
 
-*Reformado P.O. 6916 Spto. R 17-Dic-2008*
-
 ###### ARTÍCULO 29.
+
+*Reformado P.O. 6916 Spto. R 17-Dic-2008*
 
 En los casos de suspensión, el titular de la licencia deberá aprobar los exámenes que determine la Dirección General de la Policía Estatal de Caminos, para la reactivación de la misma.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 30.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 La autoridad competente de la expedición de la Licencia de conducir podrá cancelar la vigencia de la misma, bajo los siguientes supuestos:
 
@@ -543,9 +543,9 @@ La instrucción privada sin fines lucrativos no tendrá mayor requisito en térm
 
 #### Capítulo I · Disposiciones generales
 
-*Reformado P.O. 8026 Spto. H 7-Agosto-2019*
-
 ###### ARTÍCULO 35.
+
+*Reformado P.O. 8026 Spto. H 7-Agosto-2019*
 
 Todo vehículo para poder circular por las vías públicas de comunicación terrestre en el Estado, deberá portar placas metálicas, calcomanías de identificación y tarjeta de circulación, todos ellos vigentes.
 
@@ -657,17 +657,17 @@ Todo vehículo automotor, acoplado o semiacoplado para poder circular, debe esta
 
 Igualmente resultará obligatorio el seguro para las motocicletas en las mismas condiciones que rige para los automotores.
 
-*Adicionado P.O. 7586 Spto. B 20-Mayo-2015*
-
 ###### Artículo 40 bis.
+
+*Adicionado P.O. 7586 Spto. B 20-Mayo-2015*
 
 Los vehículos al llegar a un cruce o intersección de unas o varias calles, de un solo sentido de circulación y exista señalamientos del UNO por UNO, deberán hacer alto total e iniciar la marcha de su vehículo UNO por UNO, empezando la marcha el vehículo que llegue primero al crucero o intersección.
 
 Es obligación para todo conductor que circule sobre la vía pública, respetar el señalamiento oficial del UNO por UNO, en sus diferentes diseños y que sean colocados por las autoridades de tránsito competente.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 41.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Cuando por causa legalmente sustentada, la autoridad competente Estatal o Municipal, a través de las corporaciones policiales respectivas, solicite la exhibición de la Licencia de conducir u otra documentación exigible, éstas deberán ser devueltas inmediatamente después de verificadas, salvo en caso que la retención sea contemplada por esta ley.
 
@@ -677,13 +677,11 @@ Son responsabilidad del conductor, y solidariamente del concesionario o permisio
 
 Cuando una carga excepcional no pueda ser transportada en otra forma o por otro medio, la autoridad competente, con intervención de la autoridad responsable en materia de transportes, así como de obra pública, determinarán la procedencia del tránsito en el modo solicitado, otorgando un permiso provisional para exceder los pesos y dimensiones máximos permitidos, lo cual no exime de responsabilidad por los daños que se causen a terceros y a la vía pública. La autoridad Estatal o Municipal, dentro del ámbito de su competencia, será la facultada para expedir los permisos a los que se refiere el párrafo anterior.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 43.
 
-Los Policías viales, en sus respectivas jurisdicciones ante la comisión de Infracciones de Tránsito, podrán detener un Vehículo de pasajeros y de carga, particulares o de servicio público y verificar la debida acreditación de la unidad y su conductor, en términos de la presente Ley, su Reglamento y demás normatividad relativa aplicable.
-
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
+
+Los Policías viales, en sus respectivas jurisdicciones ante la comisión de Infracciones de Tránsito, podrán detener un Vehículo de pasajeros y de carga, particulares o de servicio público y verificar la debida acreditación de la unidad y su conductor, en términos de la presente Ley, su Reglamento y demás normatividad relativa aplicable.
 
 #### Capítulo II · De las Personas peatonas, escolares y personas con discapacidad
 
@@ -691,23 +689,25 @@ Los Policías viales, en sus respectivas jurisdicciones ante la comisión de Inf
 
 ###### ARTÍCULO 44.
 
-Todas las Personas peatonas que transiten por la Vía pública, están obligadas a cumplir en lo que a ellos concierne, con las disposiciones de esta Ley y su Reglamento, así como las indicaciones que hagan los Policías viales, cuando dirijan el Tránsito.
-
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
+
+Todas las Personas peatonas que transiten por la Vía pública, están obligadas a cumplir en lo que a ellos concierne, con las disposiciones de esta Ley y su Reglamento, así como las indicaciones que hagan los Policías viales, cuando dirijan el Tránsito.
 
 ###### ARTÍCULO 45.
 
-Las Personas peatonas y personas con discapacidad tendrán siempre paso preferencial en las zonas donde se determine mediante el respectivo señalamiento, así como en aquellos lugares en que el Tránsito sea controlado por los Policías viales, quienes en todo momento deberán cuidar por su seguridad.
-
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
+
+Las Personas peatonas y personas con discapacidad tendrán siempre paso preferencial en las zonas donde se determine mediante el respectivo señalamiento, así como en aquellos lugares en que el Tránsito sea controlado por los Policías viales, quienes en todo momento deberán cuidar por su seguridad.
 
 ###### ARTÍCULO 46.
 
-Las Personas peatonas no deberán transitar por las superficies de rodamiento de las Vías públicas destinadas a la circulación vehicular, ni cruzar las vías rápidas por lugares no autorizados para tal efecto.
-
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
+Las Personas peatonas no deberán transitar por las superficies de rodamiento de las Vías públicas destinadas a la circulación vehicular, ni cruzar las vías rápidas por lugares no autorizados para tal efecto.
+
 ###### ARTÍCULO 47.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Las personas con discapacidad o enfermos que utilicen sillas de ruedas o aparatos similares, por sí o con el auxilio de otra persona, tendrán preferencia para transitar por las aceras; las demás Personas peatonas, así como las autoridades de Tránsito correspondientes, deberán brindar auxilio, cuando lo soliciten, para su libre desplazamiento por la Vía pública.
 
@@ -769,9 +769,9 @@ XII. Los usuarios de bicicletas, motonetas y motocicletas que se dediquen al rep
 
 Además de los casos establecidos en el artículo 68 de la presente Ley, el incumplimiento de alguna de las disposiciones establecidas en las fracciones I, II, IV, V, VI y X del presente artículo dará lugar a la retención del vehículo.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 51.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Todo conductor deberá, al circular por la Vía pública, cumplir con todas y cada una de las disposiciones que esta Ley y su Reglamento establecen, procurando la fluidez vial, el respeto a las señales de Tránsito y a la autoridad competente, la conservación de su vida e integridad corporal, así como la de sus pasajeros, demás conductores y Personas peatonas que igualmente se encuentren haciendo uso de la Vía pública.
 
@@ -957,9 +957,9 @@ II. Suministrar los datos de su Licencia de conducir y del seguro obligatorio f�
 
 III. Denunciar el hecho ante cualquiera de las autoridades competentes.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 ###### ARTÍCULO 63.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Las autoridades competentes, al tener conocimiento de que se ha presentado un percance o incidente de Tránsito, deberán con toda oportunidad y eficacia, apersonar a los Policías viales, patrullas o unidades de emergencia que se requiera en el lugar.
 
@@ -983,13 +983,13 @@ Centralizarán igualmente el intercambio de datos para la atención de heridos e
 
 Igualmente tendrán previstos operativos institucionales para ubicar, perseguir y detener a los presuntos responsables de incidentes de tránsito y su remisión a la autoridad competente.
 
-*Adicionado P.O. 8519 Spto. J 27-Abril-2024*
-
 #### Capítulo I Bis · Del servicio público de grúas y remolques
 
 *Adicionado P.O. 8519 Spto. J 27-Abril-2024*
 
 ###### ARTÍCULO 65 BIS.
+
+*Adicionado P.O. 8519 Spto. J 27-Abril-2024*
 
 El servicio de transporte público de carga, en su modalidad de grúas y remolques, se prestará en los siguientes casos:
 
@@ -1003,17 +1003,17 @@ IV. En los demás casos previstos en otras disposiciones legales y normativas ap
 
 La prestación del servicio público a que se refiere este artículo, generará el pago establecido en la Ley o reglamento respectivo.
 
-*Adicionado P.O. 8519 Spto. J 27-Abril-2024*
-
 ###### ARTÍCULO 65 TER.
 
+*Adicionado P.O. 8519 Spto. J 27-Abril-2024*
+
 Tratándose de los casos previstos en la fracción I del artículo anterior, la Secretaría de Seguridad y Protección Ciudadana, a través de la Policía Estatal de Caminos, y en su caso la autoridad de tránsito municipal, serán los únicos facultados para trasladar los vehículos en las vías públicas de su jurisdicción.
+
+###### ARTÍCULO 65 QUÁTER.
 
 *Reformado en su totalidad P.O. 8733 Spto. B 16-Mayo-2026*
 
 *Adicionado P.O. 8519 Spto. J 27-Abril-2024*
-
-###### ARTÍCULO 65 QUÁTER.
 
 La Secretaría de Seguridad y Protección Ciudadana, a través de la Policía Estatal de Caminos o, en su caso, las autoridades de tránsito municipal coordinarán y, en su caso, prestarán el servicio público de grúas, remolques y depósito vehicular cuando, con motivo de hechos o accidentes de tránsito, sea necesario retirar vehículos de la vía pública. Cuando la autoridad competente cuente con disponibilidad operativa y presupuestal para prestar directamente el servicio, lo realizará en términos del artículo 105 Bis de la Ley de Movilidad para el Estado de Tabasco y de las disposiciones reglamentarias aplicables; en caso contrario, el servicio será prestado por concesionarios o permisionarios autorizados, conforme a las reglas siguientes:
 
@@ -1025,17 +1025,17 @@ III. En caso de que el propietario, posesionario o conductor del vehículo se en
 
 El retiro del vehículo tendrá por objeto su liberación de la vía pública; la remisión al depósito vehicular únicamente procederá cuando exista causa legal que la justifique, debiendo asentarse tal circunstancia en el acta correspondiente.
 
+###### ARTÍCULO 65 QUINQUIES.
+
 *Reformado P.O. 8733 Spto. B 16-Mayo-2026*
 
 *Adicionado P.O. 8519 Spto. J 27-Abril-2024*
 
-###### ARTÍCULO 65 QUINQUIES.
-
 Tratándose de accidentes de tránsito o vehículos siniestrados, los concesionarios y permisionarios particulares no podrán mover o trasladar un vehículo sin la autorización del conductor o propietario del vehículo de que se trate y excepcionalmente de las autoridades de tránsito municipal o estatal, debiendo sujetarse al rol que mediante acuerdo elabore la Secretaría.
 
-*Adicionado P.O. 8519 Spto. J 27-Abril-2024*
-
 ###### ARTÍCULO 65 SEXIES.
+
+*Adicionado P.O. 8519 Spto. J 27-Abril-2024*
 
 En la prestación del servicio de transporte público de grúas, remolques y depósitos autorizados, la autoridad de tránsito competente, los concesionarios y permisionarios, estarán obligados a lo siguiente:
 
@@ -1065,13 +1065,13 @@ VI. Las demás que se establezcan en las disposiciones legales y reglamentarias 
 
 El incumplimiento de las disposiciones contenidas en este capítulo dará lugar a la aplicación de las sanciones que establece esta Ley y las demás disposiciones que resulten aplicables.
 
-*Reformado P.O. 8412 Spto. B 19-Abril-2023*
-
 #### Capítulo II · De los incidentes de Tránsito de Vehículos y Personas peatonas
 
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 ###### ARTÍCULO 66.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Los incidentes que ocurran entre Vehículos de tracción mecánica, humana o animal, o de estos con Personas peatonas, serán competencia de la autoridad estatal o municipal, sin importar el origen del registro o procedencia de los Vehículos implicados, cuando se presenten en la red de carretera estatal, caminos pavimentados o de terracería, fuera de asentamientos humanos, colonias, poblados, zonas urbanas o urbanizadas de los municipios; sobre las cuales la autoridad competente será la facultada para conocer y resolver de los hechos e incidentes de Tránsito; independientemente de la responsabilidad civil o penal que pueda acumulársele al presunto responsable.
 
@@ -1085,9 +1085,9 @@ El procedimiento administrativo que de origen a la aplicación de sanciones por 
 
 #### Capítulo II · Medidas cautelares
 
-*Reformado P.O. 8046 Spto. F 16-Oct-2019*
-
 ###### ARTICULO 68.
+
+*Reformado P.O. 8046 Spto. F 16-Oct-2019*
 
 La autoridad en la materia deberá detener o retener según corresponda, en términos de esta Ley, haciendo de conocimiento inmediato a la autoridad competente federal, estatal o municipal, en los siguientes casos;
 
@@ -1165,15 +1165,15 @@ c) Se infrinjan normas referidas especialmente a la circulación de los mismos o
 
 d) Cuando esté prestando un servicio de transporte público de pasajeros careciendo de permiso, autorización, concesión, habilitación o inscripción exigidos en la normatividad vigente sin prejuicio de la sanción pertinente.
 
-*Adicionado P.O. 8026 Spto. H 7-Agosto-2019*
-
 ###### Artículo 68-A.
+
+*Adicionado P.O. 8026 Spto. H 7-Agosto-2019*
 
 Las autoridades en materia de tránsito, vialidad y control vehicular, transcurrido el plazo de tres meses al que se refiere el artículo 32 de la Ley para la Administración y Destino de Bienes Asegurados, Abandonados o Decomisados, del Estado de Tabasco, pondrán a disposición del Servicio Estatal de Administración de Bienes Asegurados, Abandonados o Decomisados, del Estado de Tabasco, los vehículos cuyos legítimos propietarios o posesionarios no hayan comparecido a recogerlos o regularizarlos, con la finalidad de iniciar el procedimiento al que se refiere el Capítulo Quinto de la citada legislación.
 
-*Adicionado P.O. 8733 Spto. B 16-Mayo-2026*
-
 ###### Artículo 68-B.
+
+*Adicionado P.O. 8733 Spto. B 16-Mayo-2026*
 
 Cuando un vehículo motorizado, se encuentre estacionado en cualquiera de los lugares prohibidos, señalados en la presente Ley o en los Reglamentos respectivos, podrá ser inmovilizado por el agente, mediante la colocación de un dispositivo, aun cuando esté presente el conductor o alguna otra persona, sin perjuicio de la multa que corresponda por la infracción cometida.
 
@@ -1307,13 +1307,13 @@ La normatividad reglamentaria en la materia establecerá el procedimiento para l
 
 Contra los actos y resoluciones que se dicten en materia de tránsito, se estará a lo previsto en la Ley de Justicia Administrativa del Estado de Tabasco.
 
-*Adicionado P.O. 8412 Spto. B 19-Abril-2023*
-
 #### Capítulo II Bis · De la Boleta de Infracción Electrónica
 
 *Adicionado P.O. 8412 Spto. B 19-Abril-2023*
 
 ###### ARTÍCULO 80 Bis.
+
+*Adicionado P.O. 8412 Spto. B 19-Abril-2023*
 
 Cuando se trate de Infracciones contempladas en la presente Ley o su Reglamento, la Policía Vial, mediante dispositivos electrónicos, expedirán una Boleta de Infracción Electrónica, la cual contendrá:
 

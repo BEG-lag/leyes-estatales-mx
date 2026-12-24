@@ -125,9 +125,9 @@ Cuando deban hacerse en el territorio del Estado las llevarán a cabo el persona
 
 Las notificaciones se realizarán personalmente, por cédula o por edictos, de conformidad con lo que se establece en los siguientes artículos.
 
-*REFORMADO P.O. 6 DE NOVIEMBRE DE 1999*
-
 ###### ARTICULO 12.
+
+*REFORMADO P.O. 6 DE NOVIEMBRE DE 1999*
 
 La primera notificación se hará personalmente al titular de los derechos o a su representante o procurador, en su domicilio. Requiriéndosele para que en un plazo de cinco días hábiles, señale domicilio en el territorio del Estado de Colima en donde deberán hacerse las subsecuentes notificaciones, apercibiéndosele que de no hacerlo las notificaciones se realizarán mediante publicación en el periódico oficial "El Estado de Colima".
 
@@ -141,9 +141,9 @@ En todo caso, si existiera negativa del interesado o de la persona con quien se 
 
 Si el domicilio en que hubiere de practicarse la notificación se encontrare cerrado, la persona que debe practicar la diligencia regresará en el mismo término establecido en el segundo párrafo de este artículo; y si nuevamente se encontrare cerrado, lo hará constar en acta circunstanciada y la notificación se llevará a cabo mediante edicto que se publique por una sola vez en el Periódico Oficial "El Estado de Colima" y en uno de los de mayor circulación del lugar en que se actúe.
 
-*REFORMADO P.O. 6 DE NOVIEMBRE DE 1999*
-
 ###### ARTICULO 13.
+
+*REFORMADO P.O. 6 DE NOVIEMBRE DE 1999*
 
 Cuando se lleve a efecto una notificación en el territorio del Estado, la persona que la practique levantará acta circunstanciada, que firmará con asistencia de dos testigos.
 
@@ -223,9 +223,9 @@ Los titulares de derechos reales sobre un bien objeto de expropiación deberán 
 
 Los gravámenes y derechos que personas distintas al propietario tengan sobre los bienes afectados, se extinguirán de pleno derecho con la declaratoria respectiva, quedando a salvo los derechos de los acreedores. Los encargados del Registro Público de la Propiedad y del Comercio, harán oportunamente las anotaciones correspondientes, cancelando los gravámenes.
 
-*ADICIONADO, P.O. 31 MARZO DEL 2001*
-
 ###### ARTICULO 27 BIS.
+
+*ADICIONADO, P.O. 31 MARZO DEL 2001*
 
 El Gobernador del Estado podrá determinar la revocación de un Decreto expropiatorio, siempre que a su juicio existan elementos de índole jurídica, técnica o de diversa naturaleza, que imposibiliten o dificulten los fines de la expropiación. Lo dispuesto en el presente artículo no otorga legitimación a los interesados en un procedimiento expropiatorio, para pedir la revocación del Decreto respectivo.
 
@@ -245,9 +245,9 @@ III.- Los poseedores originarios que acrediten que su posesión data de cuando m
 
 La indemnización se pagará en la forma y términos que se establezcan en el Decreto expropiatorio y estará a cargo del beneficiario de la expropiación de conformidad con el artículo 15 de ésta Ley.
 
-*REFORMADO, P.O. 31 MARZO DEL 2001*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 31 MARZO DEL 2001*
 
 El precio de la indemnización será la cantidad que como valor catastral del bien esté fijado en la Dirección de Catastro del Estado, ya sea que éste haya sido declarado por el propietario o aceptado por él de un modo tácito por haber pagado sus impuestos con esta base.
 

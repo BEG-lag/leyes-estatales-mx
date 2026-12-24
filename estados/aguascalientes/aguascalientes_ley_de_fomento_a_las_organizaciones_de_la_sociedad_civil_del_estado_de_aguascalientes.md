@@ -59,9 +59,9 @@ XI. Secretaría Técnica: La Secretaría Técnica de la Comisión para el Fortal
 
 XII. Unidad de Enlace: La oficina dentro de la Secretaría de Bienestar y Desarrollo Social, encargada de llevar el registro único y la actualización del Padrón Estatal de las Organizaciones de la Sociedad Civil, así como de brindar asesoría y orientación en este respecto a las organizaciones civiles y poner a disposición de la Secretaría Técnica la información que se genere en sus registros.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE NOVIEMBRE DE 2024*
-
 ###### ARTÍCULO 3º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE NOVIEMBRE DE 2024*
 
 Para efectos de esta ley se consideran actividades que efectúan las Organizaciones de la Sociedad Civil y serán objeto de fomento, de manera enunciativa más no limitativa, las siguientes:
 
@@ -209,9 +209,9 @@ XII. Asesoría en el otorgamiento de incentivos fiscales previstos en las leyes 
 
 Las dependencias, entidades y Municipios actuarán en forma coordinada cuando así lo requiera el fomento de las actividades de asistencia social y las demás contempladas en el Artículo 3° de la presente Ley.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 6° A.
+
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
 
 Para los efectos de esta ley, las organizaciones tienen los siguientes derechos:
 
@@ -261,9 +261,9 @@ III. (DEROGADA, P.O. 20 DE AGOSTO DE 2012)
 
 IV. La Unidad de Enlace de la Secretaría de Bienestar y Desarrollo Social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MARZO DE 2017*
 
 Se crea la Comisión para el Fortalecimiento de las Organizaciones de la Sociedad Civil que será presidida por el Secretario de Gobierno; la cual será el órgano encargado de fomentar, impulsar, regular, vigilar, evaluar, y fijar los criterios sobre los cuales deben desarrollar sus actividades las Organizaciones de la Sociedad Civil, elaborando conjuntamente con ellas los planes, proyectos y programas para brindarles apoyo integral en una correcta aplicación de los recursos públicos que se destinen para este fin. La Comisión tendrá las siguientes atribuciones:
 
@@ -293,9 +293,9 @@ X. Realizar evaluaciones a los programas o proyectos que sean establecidos dentr
 
 XI. Extender reconocimientos a las Organizaciones de la Sociedad Civil que se hayan distinguido por el cumplimiento permanentemente de los objetivos a que se refiere el Artículo 3º de esta Ley.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2018*
 
 La Comisión se integrará por un representante propietario, que será quien ostente la titularidad de cada una de las siguientes dependencias y entidades:
 
@@ -333,15 +333,15 @@ Además de los miembros ya enunciados, la Comisión se integrará con ocho repre
 
 La Comisión podrá invitar a representantes de cámaras empresariales y de servicios, así como a representantes de los sectores académico, profesional, científico y cultural; a los titulares de las demás dependencias o entidades de la Administración Pública Estatal o Municipal, o a cualquier especialista en el tema a debatir, así como a las autoridades federales en el Estado para que asistan a las reuniones de la misma y en su caso propongan o emitan las opiniones respecto de los asuntos que sean de su competencia, teniendo solo voz pero no voto.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 La Comisión deberá sesionar de manera ordinaria cuando menos una vez cada tres meses, con la asistencia de la mitad más uno de sus integrantes; y las decisiones sólo tendrán validez cuando sean tomadas por la mayoría de los asistentes a la sesión con derecho a voto, en caso de empate el Presidente o su suplente tendrá voto de calidad. La Comisión podrá sesionar en forma extraordinaria, cuando así se requiera.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 Por cada propietario se designará un suplente; tratándose de miembros que provengan de las dependencias y entidades el suplente no podrá ser inferior al rango de subsecretario o director general. Salvo el Presidente y el Secretario Técnico los demás integrantes de la Comisión fungirán como vocales; todos los cargos tendrán el carácter de honoríficos.
 
@@ -377,9 +377,9 @@ XI. Las demás que señale esta Ley y su Reglamento.
 
 El Secretario Técnico deberá rendir informe de sus actividades trimestralmente ante la Comisión.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 Las Organizaciones de la Sociedad Civil que se constituyan legalmente, podrán registrarse ante la Unidad de Enlace, con el fin de acceder a los recursos o fondos públicos a que se refiere al Artículo 36 A de la presente Ley, dentro de un término de 30 días hábiles anterior a la fecha de solicitud de los recursos.
 
@@ -387,9 +387,9 @@ Las Organizaciones de la Sociedad Civil que se constituyan legalmente, podrán r
 
 Los Notarios Públicos deberán enviar a la Secretaría Técnica en un término de quince días de la autorización de los instrumentos que se otorguen en su protocolo, testimonio de la escritura respectiva donde conste cualquier operación en la que intervenga alguna Organización de la Sociedad Civil.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 La Secretaría de Gobierno en colaboración con la Secretaría de Bienestar y Desarrollo Social será la encargada de coordinar a las dependencias y entidades para la realización de las actividades a que se refiere la presente Ley, sin perjuicio de las atribuciones que las demás leyes otorguen a otras autoridades.
 
@@ -423,15 +423,15 @@ En cada reunión de la Comisión en que se discutan y adopten decisiones públic
 
 #### CAPÍTULO IV · Del Padrón Estatal de las Organizaciones de la Sociedad Civil del Estado de Aguascalientes
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 Se crea el Padrón Estatal de las Organizaciones de la Sociedad Civil, el cual estará a cargo de la Secretaria Técnica de la Comisión, y del titular de la Unidad de Enlace, quien llevará a cabo los registros y actualizaciones de las Organizaciones de la Sociedad Civil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
 
 El Secretario Técnico de la Comisión y la Unidad de Enlace, tendrán las siguientes funciones:
 
@@ -457,15 +457,15 @@ X. Llevar en el Padrón, el registro de las sanciones que imponga la Comisión a
 
 XI. Los demás que establezca la presente Ley y su Reglamento.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 Los formatos para el trámite de inscripción deberán ser administrados por la Unidad de Enlace.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 Para ser inscritas en el Padrón, las organizaciones deberán cumplir con los siguientes requisitos:
 
@@ -485,9 +485,9 @@ VI. Informar al Padrón la denominación de las Redes de las que formen parte, a
 
 VII. Presentar copia del testimonio notarial que acredite la personalidad y ciudadanía de su representante legal, mismo que deberá presentar copia simple de su identificación oficial vigente.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 La Unidad de Enlace analizará que la solicitud de empadronamiento no se encuentre en alguna de las causales de improcedencia de registro, las cuales serán las siguientes:
 
@@ -501,9 +501,9 @@ IV. Que la documentación que exhiba presente alguna irregularidad; y
 
 V. Exista constancia de que haya cometido infracciones graves o reiteradas a esta Ley u otras disposiciones jurídicas en el desarrollo de sus actividades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
 
 La Unidad de Enlace resolverá sobre la procedencia de la inscripción en un plazo no mayor a treinta días hábiles contados a partir de que reciba la solicitud.
 
@@ -517,21 +517,21 @@ De declararse procedente la inscripción de una Organización, la Unidad de Enla
 
 La administración, conformación y el funcionamiento del Padrón se organizarán conforme al Reglamento interno.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 El Sistema de Información del Padrón funcionará mediante una base de datos a la que tendrán acceso las dependencias y entidades, Instituciones Educativas, Cámaras Empresariales y cualquier interesado, relacionadas con las acciones señaladas en el Artículo 3° de la presente Ley; la cual podrá ser consultada libremente mediante solicitud previa al titular de la Unidad de Enlace, en los términos del Reglamento Interno.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 En el Padrón se concentrará toda la información que forme parte o se derive del trámite y gestión respecto de la inscripción de las Organizaciones de la Sociedad Civil en el mismo. Dicha información incluirá todas las acciones que las dependencias o entidades emprendan con relación a las Organizaciones de la Sociedad Civil registradas, y podrá ser consultada libremente en la página de internet del Gobierno del Estado, y manejada en los términos de la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
 
 La Unidad de Enlace deberá sistematizar toda la información relativa a las asociaciones registradas ante ella para facilitar el acceso de la Comisión. Las Dependencias y Entidades tienen la obligación de proveer la información contenida en sus archivos que se encuentren en su posesión o bajo su control respecto al Padrón.
 
@@ -539,9 +539,9 @@ La Unidad de Enlace deberá sistematizar toda la información relativa a las aso
 
 Aquellas personas que deseen allegarse de información establecida en el Padrón, deberán seguir el procedimiento a que se refiere la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MARZO DE 2017*
 
 Las dependencias y entidades que otorguen apoyos y estímulos a las Organizaciones de la Sociedad Civil con inscripción vigente en el Padrón, deberán publicar los programas y convocatorias respectivas en la página de internet del Gobierno del Estado, o en su caso en la página de internet del Municipio respectivo; así como incluir en el Sistema de Información del Padrón lo relativo al tipo, concepto, monto y asignación de recursos públicos.
 
@@ -557,17 +557,17 @@ Las personas que representen, dirijan o administren Organizaciones de la Socieda
 
 Los titulares, representantes, administradores, directores y empleados de las Organizaciones de la Sociedad Civil y las demás autoridades, órganos y particulares vinculados con las mismas, serán responsables por los actos que realicen en contravención a lo dispuesto por esta Ley.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 En caso de existir, fusión, modificación o extinción de las Organizaciones de la Sociedad Civil, éstas deberán por conducto de su representante legal, notificar a la Unidad de Enlace, misma que deberá hacerlo del conocimiento de la Comisión.
 
 #### CAPÍTULO V · De los Recursos Públicos que se Otorguen a las Organizaciones de la Sociedad Civil
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 Las Organizaciones de la Sociedad Civil podrán acceder a recursos o fondos públicos para operar programas que persigan los objetivos a que se refiere el Artículo 3° de esta Ley, quedando sujetos a la supervisión, control, vigilancia y en su caso, revisión de resultados de los proyectos o programas previamente entregados, por parte de la Comisión, así como a las disposiciones establecidas en la presente Ley y su Reglamento, sin perjuicio de lo que establezcan las leyes respectivas para el uso de fondos públicos.
 
@@ -575,9 +575,9 @@ Las Organizaciones de la Sociedad Civil podrán acceder a recursos o fondos púb
 
 En caso de que los recursos o fondos a los que se pretenda acceder no rebasen el valor anualizado de cinco unidades de medida y actualización, el Titular de la Dependencia o Entidad encargada de su operación, podrá autorizar de manera directa el otorgamiento de apoyos o estímulos que se destinen a los objetivos a que se refiere el Artículo 3° de esta Ley, lo anterior, sin llevar a cabo el procedimiento de evaluación que establece el Artículo 36 A párrafo segundo de la presente Ley, siempre que se cumpla con los requisitos a que se refieren las Fracciones I, II, III, IV, V, VI, VII y VIII de ese mismo Artículo.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 36 A.
+
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
 
 Para el otorgamiento de recursos o fondos públicos las Organizaciones deberán de entregar a la Comisión los proyectos o programas de trabajo compatibles con el Plan Sexenal del Estado de Aguascalientes o bien con los planes de desarrollo municipales respondiendo a las convocatorias a que se refiere al Artículo 51 de la presente Ley, y contendrán como mínimo los siguientes requisitos:
 
@@ -601,9 +601,9 @@ La Comisión evaluará la calidad, viabilidad, sustentabilidad e impacto social 
 
 La asignación de recursos a las organizaciones sociales será únicamente para el logro y cumplimiento de los proyectos aceptados, con base en la recomendación que al respecto emita la Comisión.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 36 B.
+
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
 
 Para acceder a los recursos y fondos públicos que otorgue la Administración Pública del Estado y de los municipios, dirigidos al fomento de las actividades que esta ley establece, las organizaciones tienen, además de las previstas en otras disposiciones jurídicas aplicables, las siguientes obligaciones:
 
@@ -635,9 +635,9 @@ XII. No realizar proselitismo o propaganda con fines religiosos; y
 
 XIII. Actuar con criterios de imparcialidad y no discriminación con la determinación de beneficiarios.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 36 C.
+
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
 
 Son causas de improcedencia del otorgamiento de recursos y fondos públicos previstos en esta ley:
 
@@ -645,41 +645,41 @@ I. Que exista entre sus directivos y los servidores públicos encargados de otor
 
 II. Que se contraten, con recursos públicos, a personas con nexos de parentesco con los directivos de la organización, por consanguinidad o afinidad hasta en cuarto grado.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 36 D.
+
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2012*
 
 Las organizaciones que reciban recursos y fondos públicos, deberán sujetarse a las disposiciones jurídicas y administrativas aplicables en la materia.
 
 Las organizaciones que obtengan recursos económicos de terceros o del extranjero, deberán llevar a cabo las operaciones correspondientes conforme a las disposiciones fiscales vigentes en el territorio nacional o cuando así proceda, con base en los tratados y acuerdos internacionales de los que el país sea parte.
 
-*ADICIONADO, P.O. 9 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 36 E.
+
+*ADICIONADO, P.O. 9 DE NOVIEMBRE DE 2026*
 
 Las organizaciones de la sociedad civil cuyo objeto principal sea el fomento del deporte podrán acceder a los recursos públicos previstos en esta Ley para programas que promuevan la salud preventiva, la prevención de adicciones, el desarrollo integral de niñas, niños y adolescentes, la cohesión comunitaria y la recuperación de espacios públicos.
 
 Para efectos de la presente Ley, dichos programas y proyectos serán considerados de interés social prioritario para la evaluación, financiamiento y coordinación interinstitucional en los términos de los artículos 36 y 36 A, sin perjuicio de las obligaciones de transparencia, rendición de cuentas y uso responsable de los recursos que la propia Ley establece.
 
-*REFORMADO PRIMERO PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMERO PÁRRAFO, P.O. 20 DE AGOSTO DE 2012*
 
 A más tardar el primero de octubre de cada año, las Dependencias y Entidades, deberán remitir a la Comisión, la estimación de los ingresos probables, a las Organizaciones de la Sociedad Civil, así como el Presupuesto de Egresos para el ejercicio anual siguiente en este tema, calculados en la forma que establece el Reglamento de esta Ley. El ejercicio comprenderá de los meses de enero a diciembre de cada año.
 
 Al enviarse los presupuestos a que se refiere el párrafo anterior, se remitirá el programa de trabajo correspondiente al mismo período.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 En ningún caso, los gastos de administración de las Organizaciones de la Sociedad Civil que estén operando normalmente, podrán ser superiores al 25% del importe de los servicios asistenciales, y demás previstos en el Artículo 3° de la presente Ley.
 
 La Comisión establecerá criterios generales y organizará acciones de capacitación que favorezcan la reducción de los gastos administrativos de las instituciones y que permitan ampliar el alcance de sus fines asistenciales, y demás previstos en el Artículo 3° de la presente Ley.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 En caso de que en un ejercicio resultara remanente de los recursos o fondos públicos asignados a las Organizaciones de la Sociedad Civil, éste se aplicará a cubrir faltantes de ejercicios anteriores y si no lo hubiere, el remanente se aplicará a incrementar el patrimonio de las Organizaciones de la Sociedad Civil.
 
@@ -737,9 +737,9 @@ Las dependencias y entidades propiciarán en las Organizaciones de la Sociedad C
 
 Las Organizaciones de la Sociedad Civil podrán participar corresponsablemente con el gobierno, en la ejecución de políticas públicas que se relacionen con los objetivos a que se refiere el Artículo 3º de la presente Ley, así como, generar iniciativas de proyectos y programas que serán presentadas a la Secretaría Técnica.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 El Gobierno del Estado, las dependencias y entidades a través de la Comisión emitirán a más tardar el 1 de diciembre de cada año, las convocatorias pertinentes como el mecanismo de fomento de las actividades de las Organizaciones de la Sociedad Civil, para la promoción de recursos o fondos públicos relacionados con el Presupuesto de Egresos para el Ejercicio Fiscal siguiente en este tema.
 
@@ -751,21 +751,21 @@ Tanto las convocatorias, como las resoluciones en las que se determina la asigna
 
 #### CAPÍTULO VII · De los Reconocimientos a las Organizaciones de la Sociedad Civil
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 Anualmente la Comisión hará una evaluación de las organizaciones de la sociedad civil, que irá de acuerdo a los criterios que se establezcan en el Reglamento Interno, y estará centrada principalmente en las respectivas revisiones de resultados de los proyectos o programas previamente entregados. Con base en ella, la Comisión podrá brindar un reconocimiento público a las que estén cumpliendo cabalmente con su función y buscando la gestión de espacios en los medios de comunicación, para que se aprecie el esfuerzo de las Organizaciones de la Sociedad Civil y sus directores. Esta evaluación se basará en el informe anual que deberán rendir las Organizaciones de la Sociedad Civil sobre los logros alcanzados y las perspectivas que se tengan.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2017*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2017*
 
 Se establece el "Premio Estatal a la Participación Civil", que consistirá en una medalla que será otorgada y cuyas características serán aprobadas por la Comisión, su objetivo será estimular las tareas que realizan las Organizaciones de la Sociedad Civil y reconocer de manera pública a aquellas que hubieren superado sus objetivos trazados en dicha anualidad y que además hayan realizado de manera destacada sus tareas en cumplimiento a sus estatutos y a lo previsto en esta Ley.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2012*
 
 El Estado estimulará y coadyuvará con las funciones de las Organizaciones de la Sociedad Civil que se destaquen en el cumplimiento de su objeto y en la medida de sus posibilidades promoverá y otorgará becas a las personas tuteladas por éstas o en su caso, les brindará oportunidades preferentes de empleo; así mismo fomentará la realización de eventos deportivos, recreativos, culturales y demás que sean necesarias para su mejor formación.
 
@@ -821,9 +821,9 @@ Las sanciones a que se refiere este Artículo, se aplicarán sin perjuicio de la
 
 En caso de que una Organización sea sancionada con suspensión o cancelación definitiva del Padrón, la Comisión, por conducto de la Secretaría Técnica, deberá dar aviso, dentro de los quince días hábiles posteriores a la notificación de la sanción, a la autoridad fiscal correspondiente, a efecto de que ésta conozca y resuelva de acuerdo con la normatividad vigente, respecto de los beneficios fiscales que se hubiesen otorgado en el marco de esta Ley, y publicará en el Periódico Oficial del Estado el nombre (sic) la Organización de la Sociedad Civil sancionada y el tipo de sanción impuesta.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 Los Notarios Públicos enviarán a la Comisión dentro del término de treinta días naturales contados a partir de su celebración, el aviso de testimonio de las escrituras a que se refiere el Artículo 15 de esta Ley; de no hacerlo podrán ser sancionados por el Secretario de Gobierno, con una amonestación y en caso de reincidencia con una multa (sic) irá de diez hasta treinta veces el valor diario de la unidad de medida y actualización.
 

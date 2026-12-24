@@ -19,9 +19,9 @@ congress_last_reform: '2024-08-13'
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 La presente Ley es de orden público e interés general, y tiene por objeto regular las acciones relativas a la planeación, aprobación, autorización, presupuestación, adjudicación, ejecución, supervisión, vigilancia transparencia y rendición de cuentas de aquellas Asociaciones Público-Privadas o Proyectos de Prestación de Servicios a que se refiere la Fracción XXXIV del Artículo 27 de la Constitución Política del Estado de Aguascalientes que realicen las autoridades contratantes del ámbito estatal o municipal con cargo a su presupuesto.
 
@@ -151,9 +151,9 @@ En los procedimientos de contratación de los Proyectos, las autoridades contrat
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
 
 Los Proyectos tienen por objeto establecer una relación contractual de largo plazo entre una o varias autoridades contratantes y un inversionista prestador, a fin de que este último se obligue a prestar un servicio consistente en el financiamiento y la realización de una o más de las siguientes actividades:
 
@@ -199,9 +199,9 @@ II. Que los Contratos de los Proyectos sean mayores a cinco años y no excedan d
 
 III. Que el Inversionista Prestador para realizar los servicios, así como de las actividades, será responsable de obtener a su cargo la inversión, tanto de capital como financiamiento requeridos, así como de proveer los activos necesarios. La inversión podrá realizarse sobre inmuebles del Inversionista Prestador o proporcionados por la autoridad contratante.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
 
 Los Proyectos solo podrán contratarse o en su caso contar con adhesiones, cuando se destinen a inversiones públicas productivas como se definen en la Ley de Deuda Pública y Disciplina Financiera del Estado de Aguascalientes y sus Municipios; y/o cuando sea para una o más de las actividades señaladas en el artículo 5° de la presente ley, y/o tenga por objeto aumentar el bienestar social y los niveles de inversión en el Estado.
 
@@ -225,9 +225,9 @@ II. Los programas de transparencia y racionalidad presupuestaria.
 
 Las autoridades contratantes para cada Proyecto, designarán a un servidor público como Administrador del Proyecto que tendrá la responsabilidad de elaborar la documentación que permita la aprobación, autorización y contratación del Proyecto.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 El Administrador del Proyecto coordinará un grupo de trabajo como órgano de consulta y apoyo para la elaboración de la documentación en los términos de la Ley.
 
@@ -239,15 +239,15 @@ El grupo de trabajo se integrará por servidores públicos con experiencia y esp
 
 Tratándose de Proyectos del Poder Ejecutivo o sus entidades paraestatales, el grupo de trabajo contará cuando menos con un representante de la Secretaría y otro del área jurídica de la autoridad contratante. En los Proyectos de los Municipios o sus entidades paramunicipales, el grupo de trabajo contará cuando menos con un representante de la Tesorería y otro del área jurídica de la autoridad contratante.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 El Administrador del Proyecto, previa opinión favorable de la Secretaría o la Secretaría de Finanzas Municipal o la Tesorería, gestionará ante la autoridad contratante la contratación de los servicios de asesoría que se requieran para la elaboración de la documentación de conformidad con las disposiciones contenidas en la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Aguascalientes y sus Municipios, tratándose de los Municipios serán aplicables las disposiciones correspondientes conforme a lo previsto en el artículo 1°, fracción III, de la Ley en cita.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
 
 Los Administradores del Proyecto tendrán a su cargo las siguientes atribuciones:
 
@@ -365,9 +365,9 @@ III. La aprobación del Proyecto para su presentación ante el Congreso o ante e
 
 IV. Rechazar cualquier Proyecto que no cumpla con los requisitos establecidos en esta Ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 El dictamen de la Comisión deberá señalar los beneficios que la autoridad contratante obtendrá con la ejecución del Proyecto con base en lo siguiente:
 
@@ -403,9 +403,9 @@ VII. Solicitar la autorización del Congreso de las Fracciones anteriores.
 
 #### CAPÍTULO III · Del Congreso
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
 
 En caso de haberse obtenido las aprobaciones indicadas en los Capítulos I y II del Título Cuarto de la Ley, el Administrador del Proyecto integrará la documentación necesaria a fin de que el Titular del Poder Ejecutivo o el Presidente Municipal, remita la solicitud al Congreso y obtener, en su caso, de conformidad con la Fracción XXXIV del Artículo 27, de la Constitución Política del Estado de Aguascalientes, el Decreto de autorización correspondiente para:
 
@@ -449,9 +449,9 @@ VI. El Análisis costo-beneficio.
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 9 DE ABRIL DE 2018*
 
 En los presupuestos de Egresos del Estado y de los Municipios, se incluirá un apartado especial con los rubros de las partidas plurianuales, con cargo a las cuales se deberán de aplicar los pagos por los servicios contratados al amparo de la presente Ley. En dichas partidas plurianuales se deberá establecer, en su caso, adicionalmente el presupuesto para el pago de los servicios básicos incluidos dentro de la clasificación del gasto corriente, que se hubieren contratado atendiendo a lo previsto en el Artículo 5° de la presente Ley.
 
@@ -493,9 +493,9 @@ Cuando se trate de adhesión a un Proyecto existente, la nueva Autoridad Contrat
 
 #### CAPÍTULO II · De la Licitación Pública
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 La convocatoria a la licitación pública será publicada en el Periódico Oficial del Estado y en uno de los Diarios de mayor circulación estatal.
 
@@ -785,17 +785,17 @@ IV. A las demás disposiciones de la Ley que resulten aplicables a la licitació
 
 En el supuesto de que un procedimiento de invitación a cuando menos tres personas haya sido declarado desierto, el titular de la convocante podrá adjudicar directamente el contrato siempre que no se modifiquen los requisitos establecidos en dichas invitaciones.
 
-*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
-
 ### TÍTULO SEXTO BIS · PROPUESTAS NO SOLICITADAS
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 ###### ARTÍCULO 45 A.
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 Cualquier persona interesada en realizar un proyecto de Asociación Público Privada podrá presentar su propuesta no solicitada a las Autoridades Estatales o Municipales Contratantes competentes.
 
@@ -821,15 +821,15 @@ El Reglamento señalará los alcances de los requisitos mencionados en las fracc
 
 Si la propuesta no solicitada incumple alguno de los requisitos a que se refiere este artículo, o los estudios se encuentran incompletos, no será analizada.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 45 B.
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 Para efectos del artículo anterior, las Autoridades Estatales o Municipales Contratantes podrán publicar en su página oficial de internet, el acuerdo mediante el cual determinen las propuestas no solicitadas de proyectos de Asociación Público Privada que estarán dispuestos a recibir, señalando los sectores, subsectores, ámbitos geográficos, tipo de proyectos y demás elementos que correspondan, así como su vinculación con los objetivos estatales y municipales, estrategias y prioridades contenidas en el Plan Estatal de Desarrollo y los Planes Municipales de Desarrollo. En estos casos, solo se analizarán las propuestas que atiendan los elementos citados.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 45 C.
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 Las propuestas no solicitadas que cumplan con los requisitos señalados en el presente Capítulo, serán analizadas y evaluadas por las Autoridades Estatales o Municipales Contratantes conforme a lo siguiente:
 
@@ -849,9 +849,9 @@ VII. Transcurrido el plazo para el análisis y evaluación de la propuesta no so
 
 La presentación de propuestas no solicitadas no será vinculante para el Ente Público competente y solo da derecho al Promotor a que el aludido Ente las analice y evalúe.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 45 D.
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 Según el sentido de la opinión emitida, se estará a lo siguiente:
 
@@ -865,9 +865,9 @@ IV. En caso de que el Promotor no resulte ser el Desarrollador del proyecto, la 
 
 La opinión por la cual un proyecto de la propuesta no solicitada se considere o no procedente y, en su caso, se decida o no impulsar su desarrollo, no representa un acto de autoridad y contra ella no procederá instancia ni medio de defensa alguno.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 45 E.
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023) (REPUBLICADO, P.O. 22 DE ENERO DE 2024*
 
 Cuando un proyecto de una propuesta no solicitada propuesto por un Promotor, sea considerado procedente por la Autoridad Estatal o Municipal Contratante y este decida impulsar su desarrollo, la preparación del mismo se realizará conforme a lo previsto en el Título Cuarto de la presente Ley y las disposiciones siguientes:
 
@@ -975,9 +975,9 @@ En el caso de la rescisión, los pagos de recuperación de la inversión se real
 
 La autoridad contratante podrá solicitar por escrito a la Comisión correspondiente, las adecuaciones debidamente justificadas al Contrato para evitar que se perjudique el desarrollo del Proyecto, siempre y cuando no se alteren las condiciones a que se refieran la naturaleza y características esenciales del objeto del Contrato, y en ningún momento podrán variar el plazo y monto de los Pagos Plurianuales y la Garantía de Pago autorizadas por el Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
 
 Cuando en la ejecución del Contrato se presenten causas que ameriten su modificación, como circunstancias imprevistas ajenas a la voluntad de las partes que se presenten, nueva tecnología, ampliaciones de requerimientos en calidad o cantidad del servicio, e infraestructura adicional a la requerida y no prevista en las propuestas hechas por el Inversionista Prestador, para su procedencia, la autoridad contratante deberá evaluar si dicha modificación tiene como finalidad atender las necesidades propias de la utilidad pública o del interés social. Asimismo, deberá emitir dictámenes técnico, jurídico y financiero que demuestren que no se afecte la naturaleza del objeto del Contrato, y que no exista impedimento contractual para su modificación.
 
@@ -1003,15 +1003,15 @@ La autoridad contratante podrá dar por terminado el Contrato en forma anticipad
 
 Para decretar la terminación anticipada, la autoridad contratante deberá contar con la aprobación de la Comisión correspondiente. Tratándose de aquellas decretadas por Municipios se requerirá además contar con la autorización de las dos terceras partes de los miembros del Ayuntamiento.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 En el caso de la terminación anticipada, el Inversionista Prestador tendrá derecho a los pagos establecidos en el Contrato para la recuperación de la inversión que esté plenamente acreditada.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 Las autoridades contratantes podrán rescindir administrativamente los Contratos en caso de incumplimiento de las obligaciones a cargo del Inversionista Prestador, una vez agotado el monto límite de aplicación de las penas convencionales pactadas.
 
@@ -1035,9 +1035,9 @@ En caso de que existan adhesiones al Contrato, toda terminación anticipada o re
 
 A la Secretaría y a las Tesorerías Municipales les corresponderá llevar un control de los Contratos para programar los Pagos Plurianuales. El control tendrá por cada Contrato la información correspondiente a los pagos realizados y su impacto proporcional en el Presupuesto de Egresos. La Secretaría o las Tesorerías Municipales emitirán los certificados de afectación, indicando los ingresos afectos como garantía y/o fuente de pago de las obligaciones contraídas en los Contratos correspondientes a los Pagos Plurianuales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE AGOSTO DE 2024*
 
 Una vez celebrados los Contratos, deberá inscribirse el Proyecto en la sección especial incluida en el Registro Estatal de Deuda Pública de conformidad con lo previsto en la Ley de Deuda Pública y Disciplina Financiera del Estado de Aguascalientes y sus Municipios, así como en el Registro Público Único de Financiamiento y Obligaciones de Entidades Federativas y Municipios de la Secretaría de Hacienda y Crédito Público, en caso de que la legislación local o federal así lo determinen.
 
@@ -1049,23 +1049,23 @@ Dentro de los diez días posteriores a partir de su inscripción en el Registro 
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 La forma y términos en que las autoridades contratantes deberán remitir a la Contraloría, a las Contralorías Municipales o a los órganos Internos de Control, la información relativa a los actos y los Contratos materia de la Ley, serán establecidos por dichas autoridades, en el ámbito de sus respectivas atribuciones.
 
 Salvo por la información que de conformidad con la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes se considere como información restringida toda la información y documentación relacionada con la convocatoria, las bases, sus anexos y apéndices, y el Contrato, será de carácter pública.
 
-*REFORMADO, P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. 9 DE ABRIL DE 2018*
 
 La Contraloría o las Contralorías Municipales, en el ejercicio de sus facultades, podrán verificar en cualquier tiempo, que los servicios se realicen conforme a lo establecido en esta Ley. Para tal efecto podrán realizar las visitas e inspecciones que estimen pertinentes a las autoridades contratantes que celebren contratos, e igualmente podrán solicitar a los servidores públicos y a los Inversionistas Prestadores que participen en ellos, todos los datos e informes relacionados con los actos de que se trate.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 Las inspecciones se practicarán en días y horas hábiles por personal autorizado por la Contraloría o las Contralorías Municipales mediante el oficio de comisión fundado y motivado que señalará el periodo, el objeto de la comisión y las personas que la practicarán, mismas que se identificarán al momento de la diligencia.
 
@@ -1075,15 +1075,15 @@ El resultado de la inspección se hará constar en acta que será firmada por la
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 9 DE ABRIL DE 2018*
 
 Quienes infrinjan las disposiciones contenidas en esta Ley, serán sancionados por la Contraloría o las Contralorías Municipales, con multa equivalente a la cantidad de cincuenta a trescientas veces el valor diario de la unidad de medida y actualización, independientemente a las indemnizaciones a las que pudiera hacerse acreedor con motivo de la aplicación del contrato y lo establecido en los Códigos Civil y Penal del Estado.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 La Contraloría o las Contralorías Municipales impondrán las sanciones o multas conforme a los siguientes criterios:
 
@@ -1095,9 +1095,9 @@ III. Cuando sean varios los responsables, cada uno será sancionado con el total
 
 IV. Tratándose de reincidencia, se impondrá otra sanción o multa mayor dentro de los límites señalados en el Artículo 62 de la Ley.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 El procedimiento para la aplicación de las sanciones o multas a que se refiere este Capítulo, será el previsto en el Título Noveno, Capítulo Único de la Ley de Adquisiones, Arrendamientos y Servicios del Estado de Aguascalientes y sus Municipios, tratándose de los Municipios serán aplicables las disposiciones correspondientes al artículo 1° fracción III de la ley en cita.
 
@@ -1111,9 +1111,9 @@ La omisión a lo dispuesto en el párrafo anterior será sancionado administrati
 
 Las responsabilidades a que se refiere la presente Ley son independientes de las de orden civil o penal, que puedan derivar de la comisión de los mismos hechos.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 En las adquisiciones de bienes y servicios, la Contraloría o las Contralorías Municipales, además de las sanciones referidas en éste Artículo, inhabilitará a los Inversionistas Prestadores a participar en todos los tipos de procedimiento, con cualquier autoridad contratante y cuando se encuentren en alguno de los supuestos siguientes:
 
@@ -1139,9 +1139,9 @@ La inhabilitación que se imponga a determinado Inversionista Prestador no podr�
 
 #### CAPÍTULO I · De la Instancia de Inconformidad
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 La Contraloría o la Contraloría Municipal según corresponda, conocerán de las inconformidades que se promuevan contra los actos de los procedimientos de licitación pública o invitación a cuando menos tres personas que se indican a continuación:
 
@@ -1167,17 +1167,17 @@ En esta hipótesis, la inconformidad sólo podrá presentarse por quien haya res
 
 En todos los casos en que se trate de licitantes que hayan presentado proposición conjunta, la inconformidad sólo será procedente si se promueve conjuntamente por todos los integrantes de la misma.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 2024*
 
 Las denuncias por inconformidades deberán presentarse en los términos previstos en el Título Décimo, Capítulo Primero de la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Aguascalientes y sus Municipios, tratándose de los Municipios serán aplicables las disposiciones correspondientes conforme al artículo 1° fracción III de la ley en cita. El procedimiento para emitir la resolución atinente (sic) por parte de la Contraloría u órgano interno de control municipal competente según corresponda, deberá apegarse al procedimiento establecido en dicho Título o en las disposiciones correspondientes cuando se trate de Municipios. En contra de estas resoluciones, los agraviados podrán presentar el recurso previsto en el Capítulo Tercero de ese Título o el que establezca la norma aplicable.
 
 #### CAPÍTULO II · Del Procedimiento de Conciliación
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2018*
 
 En cualquier momento los Inversionistas Prestadores o las autoridades contratantes podrán presentar ante la Contraloría o Contraloría Municipal según corresponda, solicitud de conciliación por desavenencias u oposiciones derivadas del cumplimiento de los Contratos.
 

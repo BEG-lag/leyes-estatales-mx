@@ -155,15 +155,15 @@ No se considerarán Servidores Públicos los consejeros independientes de los ó
 
 #### CAPÍTULO II · Los Principios y Directrices que Rigen la Actuación de los Servidores Públicos
 
-*REFORMADO, P.O. 13 DE JULIO DE 2026*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2026*
 
 Todos los entes públicos del Estado y sus Municipios están obligados a crear y mantener condiciones estructurales y normativas que permitan el adecuado funcionamiento del Estado en su conjunto, y la actuación ética y responsable de cada persona servidora pública, en el marco del respeto a los derechos humanos, la buena administración pública entendida como el deber de actuar con legalidad, eficacia, transparencia, racionalidad y orientación al interés público, así como con perspectiva de género.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2026*
-
 ###### Artículo 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2026*
 
 Las Personas Servidoras Públicas observarán en el desempeño de su empleo, cargo, comisión o función, los principios de austeridad, disciplina, legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, integridad, rendición de cuentas, eficacia, eficiencia y racionalidad en el uso de los recursos públicos conforme a lo previsto en la Constitución Política de los Estados Unidos Mexicanos, en los apartados que rigen el servicio público.
 
@@ -235,9 +235,9 @@ El Sistema Estatal Anticorrupción establecerá las bases y principios de coordi
 
 Para la conformación de las autoridades antes descritas, se deberá observar, además de los requisitos establecidos para su nombramiento, un sistema que garantice la igualdad de oportunidades en el acceso a la función pública con base en el mérito.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 La Contraloría y los órganos internos de control de los entes públicos tendrán a su cargo, en el ámbito de su competencia, la investigación, calificación y substanciación de las faltas administrativas graves no graves y de particulares.
 
@@ -261,15 +261,15 @@ Tratándose de actos u omisiones que hayan sido calificados como faltas administ
 
 (DEROGADO, P.O. 7 DE JUNIO DE 2021)
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 El Tribunal de Justicia Administrativa, además de las facultades y atribuciones conferidas en la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Aguascalientes y demás normatividad aplicable, estará facultado para resolver la imposición de sanciones por la comisión de faltas administrativas graves y de faltas de particulares, conforme a los procedimientos previstos en esta Ley.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Cuando la autoridad investigadora determine que de los actos u omisiones investigados se desprenden tanto la comisión de faltas administrativas graves como no graves por el mismo servidor público, por lo que hace a las faltas administrativas graves, una vez substanciado el procedimiento por la autoridad substanciadora, remitirá el expediente respectivo al Tribunal de Justicia Administrativa, a fin de que éste sea quien imponga la sanción que corresponda. Si el Tribunal de Justicia Administrativa determina que se cometieron faltas administrativas graves y no graves, al graduar la sanción que proceda tomará en cuenta la comisión de éstas últimas.
 
@@ -285,9 +285,9 @@ La atribución del Tribunal de Justicia Administrativa para imponer sanciones a 
 
 #### CAPÍTULO I · Los Mecanismos Generales de Prevención
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 Para prevenir la comisión de faltas administrativas y hechos de corrupción, la Contraloría y los órganos internos de control, considerando las funciones que a cada una de ellas les corresponden y previo diagnóstico que al efecto realicen, deberán implementar acciones para orientar el criterio que en situaciones específicas deberán observar los servidores públicos en el desempeño de sus empleos, cargos o comisiones, en coordinación con el Sistema Estatal Anticorrupción.
 
@@ -337,9 +337,9 @@ Los entes públicos, previo al nombramiento, designación o contratación de qui
 
 La Contraloría expedirá las constancias respectivas que acrediten la no existencia de Inhabilitación, previa solicitud del interesado.
 
-*ADICIONADO, P.O. 19 DE ABRIL DE 2021*
-
 ###### Artículo 17 A.
+
+*ADICIONADO, P.O. 19 DE ABRIL DE 2021*
 
 La información relacionada con las declaraciones de situación patrimonial y de intereses, podrá ser solicitada y utilizada por el Ministerio Público, los Tribunales o las autoridades judiciales en el ejercicio de sus respectivas atribuciones, el servidor público interesado o bien, cuando las Autoridades investigadoras, substanciadoras o resolutoras lo requieran con motivo de la investigación o la resolución de procedimientos de responsabilidades administrativas.
 
@@ -347,23 +347,23 @@ La información relacionada con las declaraciones de situación patrimonial y de
 
 Las declaraciones patrimoniales y de intereses serán públicas salvo los rubros cuya publicidad pueda afectar la vida privada o los datos personales protegidos por la Constitución Federal, la Ley General de Protección de Datos Personales en posesión de Sujetos Obligados y la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios. Para tal efecto, el Comité Coordinador, a propuesta del Comité de Participación Ciudadana, emitirá los formatos respectivos, garantizando que los rubros que pudieran afectar los derechos aludidos queden en resguardo de las autoridades competentes.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 La Contraloría y los órganos internos de control de los entes públicos, según sea el caso, deberán realizar una verificación aleatoria de las declaraciones patrimoniales que obren en el sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal, así como de la evolución del patrimonio de los servidores públicos estatales y municipales. De no existir ninguna anomalía expedirán la certificación correspondiente, la cual se anotará en dicho sistema. En caso contrario, iniciarán la investigación que corresponda.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 La Contraloría y los órganos internos de control de los entes públicos, según corresponda, serán responsables de inscribir y mantener actualizada en el sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal, la información correspondiente a los declarantes a su cargo. Asimismo, verificarán la situación o posible actualización de algún conflicto de interés, según la información proporcionada, llevarán el seguimiento de la evolución y la verificación de la situación patrimonial de dichos declarantes, en los términos de la presente Ley. Para tales efectos, la Contraloría podrá firmar convenios con las distintas autoridades que tengan a su disposición datos, información o documentos que puedan servir para verificar la información declarada por los servidores públicos.
 
 ##### SECCIÓN SEGUNDA · Los Sujetos Obligados a Presentar Declaración Patrimonial y de Intereses
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 Estarán obligados a presentar las declaraciones de situación patrimonial y de intereses, bajo protesta de decir verdad y ante la Contraloría o su respectivo órgano interno de control, todos los servidores públicos, en los términos previstos en la presente ley, debiendo además presentar su declaración fiscal anual, en los términos que disponga la legislación de la materia.
 
@@ -401,9 +401,9 @@ Para el caso de omisión sin causa justificada en la presentación de la declara
 
 Para la imposición de las sanciones deberá sustanciarse el procedimiento de responsabilidad administrativa por faltas administrativas previstas en esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 Las declaraciones de situación patrimonial deberán ser presentadas a través de medios electrónicos, empleándose medios de identificación electrónica. La Contraloría tendrá a su cargo el sistema de certificación de los medios de identificación electrónica que utilicen los servidores públicos, y llevarán el control de dichos medios.
 
@@ -417,15 +417,15 @@ En la declaración inicial y de conclusión del encargo se manifestarán los bie
 
 En las declaraciones de modificación patrimonial se manifestarán sólo las modificaciones al patrimonio, con fecha y valor de adquisición. En todo caso se indicará el medio por el que se hizo la adquisición.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 En los casos en que la declaración de situación patrimonial del declarante refleje un incremento en su patrimonio que no sea explicable o justificable en virtud de su remuneración como servidor público, la Contraloría y los órganos internos de control de los entes públicos, inmediatamente solicitarán sea aclarado el origen de dicho enriquecimiento; de no justificarse la procedencia de dicho enriquecimiento, procederán a integrar el expediente correspondiente para darle trámite conforme a lo establecido en esta Ley, y formularán, en su caso, la denuncia correspondiente ante el Ministerio Público.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 Los declarantes estarán obligados a proporcionar a la Contraloría y los órganos internos de control de los entes públicos, la información que se requiera para verificar la evolución de su situación patrimonial, incluyendo la de sus cónyuges, concubinas o concubinarios y dependientes económicos directos.
 
@@ -437,9 +437,9 @@ Sólo el titular de la Contraloría o los servidores públicos en quien éste de
 
 Para los efectos de la presente Ley y de la legislación penal, se computarán entre los bienes que adquieran los declarantes o con respecto de los cuales se conduzcan como dueños, los que reciban o de los que dispongan su cónyuge, concubina o concubinario y sus dependientes económicos directos, salvo que se acredite que éstos los obtuvieron por sí mismos.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 En caso de que un servidor público, sin haberlo solicitado, reciba de un particular de manera gratuita la transmisión de la propiedad o el ofrecimiento para el uso de cualquier bien, con motivo del ejercicio de sus funciones, deberán informarlo inmediatamente a la Contraloría o al órgano interno de control de los entes públicos. En el caso de recepción de bienes, los servidores públicos procederán a poner los mismos a disposición de las autoridades competentes en materia de administración y enajenación de bienes públicos.
 
@@ -457,9 +457,9 @@ La información a que se refiere el presente artículo deberá ser puesta a disp
 
 ##### SECCIÓN QUINTA · El Protocolo de Actuación en Contrataciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 El Comité Coordinador expedirá el protocolo de actuación que la Contraloría y los órganos internos de control de los entes públicos implementarán.
 
@@ -467,9 +467,9 @@ Dicho protocolo de actuación deberá ser cumplido por los servidores públicos 
 
 El apartado específico del Sistema Estatal de Información a que se refiere el presente Capítulo incluirá la relación de particulares, personas físicas y morales, que se encuentren inhabilitados para celebrar contratos con los entes públicos derivado de procedimientos administrativos diversos a los previstos por esta Ley.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 La Contraloría o los órganos internos de control de los entes públicos deberán supervisar la ejecución de los procedimientos de contratación pública por parte de los contratantes para garantizar que se lleve a cabo en los términos de las disposiciones en la materia, llevando a cabo las verificaciones procedentes si descubren anomalías.
 
@@ -579,9 +579,9 @@ La autoridad resolutora podrá abstenerse de imponer la sanción que corresponda
 
 Las conductas previstas en el presente Capítulo constituyen faltas administrativas graves de los servidores públicos, por lo que deberán abstenerse de realizarlas, mediante cualquier acto u omisión.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2021*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2021*
 
 Incurrirá en cohecho el servidor público que exija, acepte, obtenga o pretenda obtener, por sí o a través de terceros, con motivo de sus funciones, cualquier beneficio no comprendido en su remuneración como servidor público, que podría consistir en dinero; valores; bienes muebles o inmuebles, incluso mediante enajenación en precio notoriamente inferior al que se tenga en el mercado; donaciones; servicios; empleos y demás beneficios indebidos para sí o para su cónyuge, parientes consanguíneos o civiles, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios o sociedades de las que el servidor público o las personas antes referidas formen parte.
 
@@ -611,9 +611,9 @@ Incurrirá en utilización indebida de información el servidor público que adq
 
 Se considera información privilegiada la que obtenga el servidor público con motivo de sus funciones y que no sea del dominio público. La restricción prevista en este artículo será aplicable inclusive cuando el servidor público se haya retirado del empleo, cargo, comisión o función hasta por un plazo de un año posterior a la fecha de conclusión del cargo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ABRIL DE 2021*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ABRIL DE 2021*
 
 Incurrirá en abuso de funciones el servidor público que ejerza atribuciones que no tenga conferidas o se valga de las que tenga, para realizar o inducir actos u omisiones arbitrarios, para generar un beneficio para sí o para las personas a las que se refiere el Artículo 39 de esta Ley o para causar perjuicio a alguna persona o al servicio público; así como cuando realiza por sí o a través de un tercero, alguna de las conductas descritas en el artículo 20 Ter, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
 
@@ -641,9 +641,9 @@ Incurrirá en la responsabilidad dispuesta en el párrafo anterior, el servidor 
 
 Incurrirá en enriquecimiento oculto u ocultamiento de conflicto de interés el servidor público que falte a la veracidad en la presentación de las declaraciones de situación patrimonial o de intereses, que tenga como fin ocultar, respectivamente, el incremento en su patrimonio o el uso y disfrute de bienes o servicios que no sea explicable o justificable, o un conflicto de interés.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 46 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Comete simulación de acto jurídico el servidor público que utilice personalidad jurídica distinta a la suya para obtener, en beneficio propio o de algún familiar hasta el cuarto grado por consanguinidad o afinidad, recursos públicos en forma contraria a la ley.
 
@@ -661,9 +661,9 @@ Será responsable de encubrimiento el servidor público que cuando, en el ejerci
 
 Cometerá desacato el servidor público que, tratándose de requerimientos o resoluciones de autoridades fiscalizadoras, de control interno, judiciales, electorales o en materia de defensa de los derechos humanos o cualquier otra competente, proporcione información falsa, así como no dé respuesta alguna, retrase deliberadamente y sin justificación la entrega de la información, a pesar de que le hayan sido impuestas medidas de apremio conforme a las disposiciones aplicables.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2026*
-
 ###### Artículo 49 A.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2026*
 
 Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados.
 
@@ -733,9 +733,9 @@ A los particulares que se encuentren en situación especial conforme al presente
 
 #### CAPÍTULO V · La Prescripción de la Responsabilidad Administrativa
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 Para el caso de faltas administrativas no graves, las facultades de la Contraloría o de los órganos internos de control de los entes públicos para imponer las sanciones, prescribirán en tres años contados a partir del día siguiente al que se hubieren cometido las infracciones, o a partir del momento en que hubieren cesado en el caso de ser continuas.
 
@@ -753,9 +753,9 @@ Los plazos a los que se refiere el presente Artículo se computarán en días na
 
 #### CAPÍTULO I · Las Sanciones por Faltas Administrativas no Graves
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 En los casos de responsabilidades administrativas distintas a las que son competencia del Tribunal de Justicia Administrativa, la Contraloría o los órganos internos de control de los entes públicos competentes impondrán cualquiera de las sanciones administrativas siguientes:
 
@@ -785,15 +785,15 @@ En caso de reincidencia de faltas administrativas no graves, la sanción que imp
 
 Se considerará reincidente al que habiendo incurrido en una infracción que haya sido sancionada y hubiere causado ejecutoria, cometa otra del mismo tipo.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 62 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Si el beneficio indebidamente obtenido u otorgado a que hacen referencia los artículos 39, segundo párrafo, y 41, segundo párrafo, de esta Ley, no excede el equivalente a cinco mil veces el valor diario de la Unidad de Medida y Actualización, y además se ha devuelto la cantidad entregada o depositada en demasía conforme al tabulador aplicable, la falta administrativa será considerada no grave.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 Corresponde a la Contraloría o a los órganos internos de control de los entes públicos imponer las sanciones por faltas administrativas no graves y ejecutarlas. Los órganos internos de control de los entes públicos podrán abstenerse de imponer la sanción que corresponda siempre que el servidor público:
 
@@ -807,9 +807,9 @@ La Contraloría o los órganos internos de control de los entes públicos dejar�
 
 #### CAPÍTULO II · Las Sanciones para los Servidores Públicos por Faltas Graves
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 Las sanciones administrativas que imponga el Tribunal de Justicia Administrativa a los servidores públicos, derivado de los procedimientos por la comisión de faltas administrativas graves, consistirán en:
 
@@ -955,9 +955,9 @@ II. La inhabilitación temporal para desempeñar un empleo, cargo, comisión o f
 
 III. Las sanciones económicas serán impuestas por el Tribunal de Justicia Administrativa y ejecutadas por la autoridad competente del Ente público correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 En los casos de sanción económica, el Tribunal de Justicia Administrativa ordenará a los responsables el pago que corresponda y, en el caso de daños y perjuicios que afecten a la Hacienda Pública o al patrimonio de los entes públicos, adicionalmente determinará el pago de las indemnizaciones correspondientes. Dichas sanciones económicas tendrán el carácter de créditos fiscales.
 
@@ -967,9 +967,9 @@ Las cantidades que se cobren con motivo de las indemnizaciones por concepto de d
 
 El monto de la sanción económica impuesta se actualizará, para efectos de su pago, en la forma y términos que establecen las disposiciones fiscales.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Cuando el servidor público o los particulares presuntamente responsables de estar vinculados con una falta administrativa grave, desaparezcan o exista riesgo inminente de que oculten, enajenen o dilapiden sus bienes a juicio del Tribunal de Justicia Administrativa, se solicitará a la autoridad competente en el ámbito local o municipal, que en cualquier fase del procedimiento proceda al embargo precautorio de sus bienes, a fin de garantizar el cobro de las sanciones económicas que llegaren a imponerse con motivo de la infracción cometida. Impuesta la sanción económica, el embargo precautorio se convertirá en definitivo y se procederá en los términos de la legislación aplicable.
 
@@ -1115,21 +1115,21 @@ El escrito de impugnación deberá presentarse ante la autoridad investigadora q
 
 Interpuesto el recurso, la autoridad investigadora deberá correr traslado, adjuntando el expediente integrado y un informe en el que justifique la calificación impugnada, al Tribunal de Justicia Administrativa.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 En caso de que el escrito por el que se interponga el recurso de inconformidad fuera obscuro o irregular, el Tribunal de Justicia Administrativa requerirá al promovente para que subsane las deficiencias o realice las aclaraciones que corresponda, para lo cual le concederán un término de cinco días hábiles. De no subsanar las deficiencias o aclaraciones en el plazo antes señalado el recurso se tendrá por no presentado.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 En caso de que el Tribunal de Justicia Administrativa tenga por subsanadas las deficiencias o por aclarado el escrito por el que se interponga el recurso de inconformidad; o bien, cuando el escrito cumpla con los requisitos señalados en el Artículo 95 de esta Ley, admitirán dicho recurso y darán vista al presunto infractor para que en el término de cinco días hábiles manifieste lo que a su derecho convenga.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Una vez subsanadas las deficiencias o aclaraciones o si no existieren, el Tribunal de Justicia Administrativa resolverá el recurso de inconformidad en un plazo no mayor a treinta días hábiles.
 
@@ -1181,9 +1181,9 @@ La admisión del informe de presunta responsabilidad administrativa interrumpir�
 
 En caso de que con posterioridad a la admisión del informe la autoridad investigadora advierta la probable comisión de cualquier otra falta administrativa imputable a la misma persona señalada como presunto responsable, deberá elaborar un diverso informe de presunta responsabilidad administrativa y promover el respectivo procedimiento de responsabilidad administrativa por separado, sin perjuicio de que, en el momento procesal oportuno, pueda solicitar su acumulación.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2023*
 
 La autoridad substanciadora y, en su caso, resolutora del procedimiento de responsabilidad administrativa, deberá ser distinta de aquélla encargada de la investigación. Para tal efecto, la Contraloría, los órganos internos de control de los entes públicos y el Órgano Superior, contarán con la estructura orgánica necesaria para realizar las funciones correspondientes a las autoridades investigadoras y substanciadoras, y garantizarán la independencia entre ambas en el ejercicio de sus funciones.
 
@@ -1217,9 +1217,9 @@ Tratándose de personas morales estas deberán comparecer en todo momento a trav
 
 En lo que no se oponga a lo dispuesto en el procedimiento de responsabilidad administrativa, será de aplicación supletoria lo dispuesto en la Ley del Procedimiento Contencioso Administrativo para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2021*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2021*
 
 En los procedimientos de responsabilidad administrativa se estimarán como días hábiles todos los del año, con excepción de sábados y domingos, y aquellos días que, por virtud de ley, algún decreto o disposición administrativa, se determine como inhábil, durante los que no se practicará actuación alguna. Serán horas hábiles las que medien entre las 9:00 y las 18:00 horas. Las autoridades substanciadora o resolutora podrán habilitar días y horas inhábiles para la práctica de aquellas diligencias que, a su juicio, lo requieran.
 
@@ -1369,9 +1369,9 @@ La presentación de los testigos será responsabilidad de la parte que los ofrez
 
 Quienes por motivos de edad o salud no pudieran presentarse a rendir su testimonio ante la autoridad resolutora, se les tomará su testificación en su domicilio o en el lugar donde se encuentren, pudiendo asistir las partes a dicha diligencia.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 Las personas representantes de elección popular, las personas magistradas tanto del Supremo Tribunal de Justicia, del Tribunal de Justicia Administrativa, del Tribunal de Disciplina Judicial, del Tribunal Electoral, las personas juzgadoras, las personas consejeras del Órgano de Administración Judicial, las personas servidoras públicas que sean ratificadas o nombradas con la intervención del Congreso del Estado, la persona Titular del Poder Ejecutivo del Estado y las personas titulares de las secretarías del Poder Ejecutivo Estatal y municipal, las personas Titulares de los órganos constitucionales autónomos, rendirán su declaración por oficio, para lo cual les serán enviadas por escrito las preguntas y repreguntas correspondientes.
 
@@ -1741,9 +1741,9 @@ IX. La existencia o inexistencia que en términos de esta Ley constituyen faltas
 
 X. Los puntos resolutivos, donde deberá precisarse la forma en que deberá cumplirse la resolución.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE JULIO DE 2023*
-
 #### CAPÍTULO II · El Procedimiento de Responsabilidad Administrativa ante la Contraloría y los Demás Órganos Internos de Control
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE JULIO DE 2023*
 
 ###### Artículo 192.
 
@@ -1771,9 +1771,9 @@ X. Una vez trascurrido el periodo de alegatos, la autoridad resolutora del asunt
 
 XI. La resolución, deberá notificarse personalmente al presunto responsable. En su caso, se notificará a los denunciantes únicamente para su conocimiento, y al jefe inmediato o al titular de la dependencia o entidad, para los efectos de su ejecución, en un plazo no mayor de diez días hábiles.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPÍTULO III · El Procedimiento de Responsabilidad Administrativa cuya Resolución Corresponda al Tribunal de Justicia Administrativa
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 193.
 
@@ -1813,9 +1813,9 @@ V. La resolución, deberá notificarse personalmente al presunto responsable. En
 
 ##### SECCIÓN PRIMERA · La Revocación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
-
 ###### Artículo 194.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2023*
 
 Los servidores públicos que resulten responsables por la comisión de faltas administrativas no graves en los términos de las resoluciones administrativas que se dicten conforme a lo dispuesto en el presente Título por la Contraloría o los órganos internos de control de los entes públicos, podrán interponer el recurso de revocación ante la autoridad que emitió la resolución dentro de los quince días hábiles siguientes a la fecha en que surta efectos la notificación respectiva.
 
@@ -1871,15 +1871,15 @@ La resolución de la reclamación no admitirá recurso legal alguno.
 
 ##### SECCIÓN TERCERA · La Impugnación de Faltas Administrativas Graves
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 199.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Procederá el juicio constitucional de garantías en contra de las resoluciones dictadas por el Tribunal de Justicia Administrativa por la comisión de Faltas administrativas graves o Faltas de particulares.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 200.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 En el caso de que derivado del juicio constitucional de garantías se decrete la revocación de la resolución del Tribunal de Justicia Administrativa, se ordenará a la dependencia o Ente público en el que preste o haya prestado sus servicios, lo restituya de inmediato en el goce de los derechos de que hubiese sido privado por la ejecución de las sanciones impugnadas.
 
@@ -1889,9 +1889,9 @@ Se exceptúan del párrafo anterior, los agentes del Ministerio Público, agente
 
 ##### SECCIÓN PRIMERA · El Cumplimiento y Ejecución de Sanciones por Faltas Administrativas No Graves
 
-*REFORMADO, P.O 24 DE JULIO DE 2023*
-
 ###### Artículo 201.
+
+*REFORMADO, P.O 24 DE JULIO DE 2023*
 
 La ejecución de las sanciones por faltas administrativas no graves se llevará a cabo de inmediato, una vez que sean impuestas por la Contraloría o los órganos internos de control de los entes públicos, y conforme lo disponga la resolución respectiva.
 
@@ -1901,9 +1901,9 @@ Tratándose de los servidores públicos de base, la suspensión y la destitució
 
 ##### SECCIÓN SEGUNDA · El Cumplimiento y Ejecución de Sanciones por Faltas Administrativas Graves y Faltas de Particulares
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 203.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Las sanciones económicas impuestas por el Tribunal de Justicia Administrativa constituirán créditos fiscales a favor de la Hacienda Pública o del patrimonio de los entes públicos, según corresponda. Dichos créditos fiscales se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Finanzas del Gobierno del Estado o la autoridad municipal competente, a la que será notificada la resolución emitida por el Tribunal de Justicia Administrativa.
 
@@ -1921,9 +1921,9 @@ II. Cuando se haya impuesto una indemnización y/o sanción económica al respon
 
 En el oficio respectivo, el Tribunal de Justicia Administrativa prevendrá a las autoridades señaladas para que informen, dentro del término de diez días, sobre el cumplimiento que den a la sentencia en los casos a que se refiere la Fracción I de este Artículo. En el caso de la Fracción II, la Secretaría de Finanzas del Gobierno del Estado o a la autoridad municipal competente, informará al Tribunal de Justicia Administrativa una vez que se haya cubierto la indemnización y la sanción económica que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 205.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine la comisión de faltas de particulares, el Tribunal de Justicia Administrativa, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -1933,9 +1933,9 @@ I. Cuando el particular haya sido inhabilitado para participar con cualquier car
 
 II. Cuando se haya impuesto una indemnización y/o sanción económica al responsable, se dará vista a la Secretaría de Finanzas del Gobierno del Estado o a la autoridad municipal competente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 206.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 Cuando el particular tenga carácter de persona moral, sin perjuicio de lo establecido en el artículo que antecede, el Tribunal de Justicia Administrativa girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -1943,9 +1943,9 @@ I. Cuando se decrete la suspensión de actividades de la sociedad respectiva, se
 
 II. Cuando se decrete la disolución de la sociedad respectiva, los responsables procederán de conformidad con la Ley General de Sociedades Mercantiles en materia de disolución y liquidación de las sociedades, o en su caso, conforme a los Códigos sustantivos en materia civil, federal o local, según corresponda, y las demás disposiciones aplicables.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 207.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine que no existe una falta administrativa grave o faltas de particulares, el Tribunal de Justicia Administrativa, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento. En los casos en que haya decretado la suspensión del servidor público en su empleo, cargo, comisión o función ordenará la restitución inmediata del mismo.
 
@@ -1991,9 +1991,9 @@ Para determinar la gravedad de la violación, el daño o el trastorno, se deber�
 
 En todos los casos, para establecer los criterios que determinen la gravedad de la responsabilidad del servidor público se considerarán los dictámenes o resoluciones precedentes emitidos en casos similares por la Comisión respectiva o el Pleno del Congreso del Estado, en su caso.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 212.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 La persona Titular del Poder Ejecutivo del Estado, las personas Diputadas Locales, las personas Magistradas del Poder Judicial y, en su caso, las personas integrantes del Órgano de Administración Judicial del Poder Judicial del Estado, sólo podrán ser sujetas de Juicio Político en los términos del Título Cuarto de la Constitución Federal por violaciones graves a la misma y a las leyes federales que de ella emanen, así como por el manejo indebido de fondos y recursos federales, pero en este caso la resolución del Congreso de la Unión será únicamente declarativa y se comunicará al Congreso del Estado para que, en ejercicio de sus atribuciones proceda en términos de lo previsto en la presente Ley.
 
@@ -2199,15 +2199,15 @@ Si se emite declaratoria de improcedencia, el servidor público continuará en e
 
 El Titular del Poder Ejecutivo del Estado sólo será sujeto al procedimiento de declaratoria de procedencia, tratándose de delitos de prisión preventiva oficiosa del orden común así considerados por el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 248.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 Para proceder contra las personas juzgadoras por la comisión de hechos punibles que puedan ser tipificados en términos de las figuras establecidas en el Código Penal para el Estado de Aguascalientes, el Tribunal de Disciplina Judicial emitirá declaración en el sentido de que ha lugar a formación de causa, en los términos establecidos en la Ley Orgánica del Poder Judicial del Estado de Aguascalientes. Por virtud de esta declaración, aquellas quedarán suspendidas de sus cargos y sometidos al procedimiento penal correspondiente, conforme a las reglas establecidas en el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 249.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 Tratándose de delitos del orden federal cuya comisión se impute a la persona Titular del Poder Ejecutivo del Estado, a las personas Diputadas locales, a las personas Magistradas adscritas al Supremo Tribunal de Justicia, al Tribunal de Disciplina Judicial, al Tribunal de Justicia Administrativa, al Tribunal Electoral o las personas integrantes del Órgano de Administración Judicial del Poder Judicial del Estado, una vez recibida por el Congreso del Estado la Declaratoria de Procedencia por la Comisión de Delitos dictada por la Cámara de Diputados del Congreso de la Unión, la Legislatura Local procederá en lo pertinente conforme a lo previsto en la presente Ley.
 
@@ -2281,15 +2281,15 @@ Si la acumulación fuese procedente, la Comisión de Justicia del Congreso del E
 
 El Presidente de la Comisión de Justicia del Congreso del Estado podrá disponer las medidas de apremio que fueren procedentes mediante acuerdo de la mayoría de sus miembros presentes en la sesión respectiva.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 264.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 Las declaraciones o resoluciones aprobadas por el Congreso del Estado con arreglo a esta Ley, se comunicarán a la persona Magistrada que presida el Tribunal de Disciplina Judicial si se tratase de alguno (sic) de las personas integrantes del Poder Judicial Estatal; y en todo caso a la persona Titular del Ejecutivo Local para su conocimiento y posterior publicación en el Periódico Oficial del Gobierno del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 265.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 Recibida por el Congreso del Estado la notificación de la declaratoria de la Cámara de Diputados del Congreso de la Unión relativa a la persona titular del Poder Ejecutivo del Estado, a las personas Diputadas Locales, a las personas Magistradas del Supremo Tribunal de Justicia, del Tribunal de Disciplina Judicial, del Tribunal de Justicia Administrativa, del Tribunal Electoral, y a las personas integrantes del Órgano de Administración Judicial del Poder Judicial del Estado, a que se refiere el Artículo 111 de la Constitución Federal, se procederá como lo dispone la presente Ley.
 

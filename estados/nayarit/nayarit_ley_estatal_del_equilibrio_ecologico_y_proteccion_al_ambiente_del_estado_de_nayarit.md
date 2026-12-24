@@ -21,9 +21,9 @@ numbering_gaps:
 
 #### CAPÍTULO I · Normas Preliminares
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 1.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La presente Ley es de orden público e interés social y tiene por objeto mejorar el patrimonio natural, la calidad de vida de los habitantes del estado y propiciar el desarrollo sustentable de los recursos naturales del Estado de Nayarit, de acuerdo a las siguientes bases:
 
@@ -89,15 +89,15 @@ VIII.- La ejecución de programas destinados a fomentar la educación ambiental 
 
 IX.- Las acciones encaminadas a la prohibición y eliminación del uso de bolsas, popotes y recipientes de plástico, unicel o aquellos elaborados con materias primas tóxicas o nocivas para el medio ambiente para fines de envoltura, transportación, carga o traslado de alimentos y bebidas.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 2 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Son de aplicación supletoria de esta Ley, la Ley de protección Civil, el Código Civil, la Ley de Justicia y Procedimientos Administrativos, todos del Estado de Nayarit; y la Ley General del Equilibrio Ecológico y la Protección al Ambiente, Ley General de Desarrollo Forestal Sustentable, Ley General para la Prevención y Gestión Integral de los Residuos y Ley General de Vida Silvestre.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 Para los efectos de esta Ley se entenderá:
 
@@ -427,17 +427,17 @@ XIX.- Elaborar programas y acciones en su caso, para la implementación e instal
 
 XX.- Emitir el Reglamento respectivo en el ámbito de su competencia.
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 5 A.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2019*
 
 El Estado y municipios, en coordinación con las cámaras empresariales, organizaciones de la sociedad civil y la sociedad en general, deberán instrumentar estrategias y campañas de promoción y concientización ciudadana sobre el uso y destino final de bolsas, popotes y recipientes de plástico, unicel o aquellos elaborados con materias primas tóxicas o nocivas para el medio ambiente bolsas y popotes para fines de envoltura transportación, carga o traslado de alimentos y bebidas, fomentando la utilización de materiales que faciliten su reúso o reciclado y que sean biodegradables o de productos compostables.
 
 #### CAPÍTULO III · De la Gestión Ambiental.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 El Ejecutivo del Estado, a través de la Secretaría, podrá celebrar acuerdos de coordinación con la Federación en las materias de esta Ley, para realizar actividades o ejercer facultades en bienes y zonas de jurisdicción federal.
 
@@ -449,21 +449,21 @@ El Ejecutivo del Estado, por conducto de las dependencias competentes, podrá ce
 
 Los Municipios podrán celebrar convenios entre sí, cuando estas acciones impliquen medidas comunes de beneficio ambiental.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 El Ejecutivo del Estado, a través de la Secretaría, procurará que en los acuerdos y convenios de coordinación celebrados con la Federación o los Municipios, se establezcan condiciones que faciliten la descentralización de facultades y recursos financieros para el mejor cumplimiento de esta Ley.
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 8 A.
+
+*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
 
 La SEMARNAT tiene la facultad exclusiva para emitir autorizaciones de obras, actividades y desarrollos inmobiliarios en los ecosistemas costeros;
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 8 B.
+
+*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
 
 La Secretaría tendrá a su cargo la implementación de un programa adecuado de sustitución y alternativas viables para reemplazar las bolsas y popotes de plástico, así como contenedores de poliestireno expandido, por productos degradables o biodegradables, bajo el siguiente esquema de seguimiento:
 
@@ -475,9 +475,9 @@ III. Promover campañas de concientización entre los propietarios de establecim
 
 IV. Promover el otorgamiento de estímulos e incentivos a quienes realicen acciones tendientes a la sustitución y aportación de alternativas viables para reemplazar las de bolsas, popotes y recipientes de plástico, unicel o aquellos elaborados con materias primas tóxicas o nocivas para el medio ambiente, por productos compostables con el fin de procurar la protección, aprovechamiento sustentable, preservación y restauración del equilibrio ecológico.
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 8 C.
+
+*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
 
 La utilización de bolsas, popotes y recipientes desechables, sólo se permitirán en caso de que sean creados bajo procedimientos tecnológicos que les den la calidad de compostables. Los establecimientos mercantiles y comerciales podrán utilizar estos productos cuando, por cuestiones de salubridad, se destinen para almacenar, empacar o conservar alimentos, mercancía o insumos, y no resulte factible el uso de un material sustituto, conforme a las Normas Oficiales Mexicanas, así como los Criterios y Normas de Producción Sustentable que emita la Secretaría.
 
@@ -571,9 +571,9 @@ En la planeación estatal del desarrollo, serán considerados la política ambie
 
 El Ejecutivo Estatal formulará un programa estatal ambiental, de conformidad con los lineamientos establecidos en el Plan Estatal de Desarrollo y vigilará su aplicación y evaluación periódica.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 14 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El Ejecutivo Estatal y los gobiernos municipales, por conducto de las dependencias y organismos correspondientes, promoverá el desarrollo sustentable con la participación de los distintos grupos sociales, mediante la elaboración del Programa Estatal Ambiental de conformidad con los lineamientos establecidos en el Plan Estatal de Desarrollo y vigilará su aplicación y evaluación periódica.
 
@@ -691,9 +691,9 @@ VI. El Programa Estatal y Nacional para la Prevención y Gestión Integral de lo
 
 VII. Los instrumentos Normativos que permita controlar las emisiones a la atmósfera generados por las fuentes móviles de competencia estatal.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 El ordenamiento ecológico se llevará a cabo a través de:
 
@@ -705,27 +705,27 @@ III.- Los Programas de Ordenamiento Ecológico Municipales; y
 
 IV.- Los Programas de Ordenamiento Ecológico Local.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Una vez elaborados por la Secretaría, los programas de ordenamiento ecológico que le competan, el titular del Ejecutivo del Estado emitirá la Declaratoria correspondiente, en un término no mayor a seis meses.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 En la formulación, ejecución, evaluación, vigilancia y modificación de programas de ordenamiento ecológico, la Secretaría y los ayuntamientos convocarán públicamente a toda persona interesada, grupos y organizaciones sociales y empresariales, instituciones académicas y de investigación para su participación.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 El Estado participará con la Federación, entidades federativas o municipios vecinos, en la formulación de los programas interestatales correspondientes cuando la región ecológica respectiva comprenda territorios que no sean de su exclusiva competencia del Estado.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 22 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La elaboración de los Programas de Ordenamiento Ecológico Estatal, Regional, Municipal y Local se sustentarán en los siguientes criterios:
 
@@ -751,9 +751,9 @@ X. Las prácticas de aprovechamiento de los recursos naturales y sus repercusion
 
 XI. El carácter especial o prioritario de una región.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 El Programa de Ordenamiento Ecológico Estatal abarcará el total del territorio del Estado, por su parte, los programas de ordenamiento ecológico regionales abarcarán una fracción del territorio del Estado.
 
@@ -767,9 +767,9 @@ b) La determinación de los criterios de regulación ecológica para la conserva
 
 c) Los lineamientos para su ejecución, evaluación, seguimiento y modificación.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Los programas de ordenamiento ecológico municipal y local serán expedidos por las autoridades municipales, de conformidad por lo dispuesto por la presente Ley y su Reglamento que tendrán por objeto:
 
@@ -805,17 +805,17 @@ VI.- Los programas de ordenamiento ecológico regularán los usos del suelo, inc
 
 VII. Para la elaboración de los programas de ordenamiento ecológico, se deberá garantizar la participación de los particulares, los grupos y organizaciones sociales, instituciones académicas y de investigación, empresariales y demás interesados. Dichos mecanismos incluirán por lo menos procedimientos de difusión y consulta pública de los programas respectivos;
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La formulación y adecuaciones de los programas de ordenamiento ecológico, estatal y regional, estarán a cargo de la Secretaría en coordinación con los municipios.
 
 El ordenamiento ecológico estatal se formulará en congruencia con el ordenamiento ecológico que establezca la Federación y particularizará en aquellos aspectos que contribuyen a establecer y preservar el equilibrio ecológico en el territorio de la Entidad.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Una vez elaborados los programas de ordenamiento ecológico, se someterán a consulta popular. Una vez efectuada la consulta popular, con las modificaciones que en su caso hubiese, los programas de ordenamiento ecológico estatal y regional, se someterán a la aprobación del Gobernador del Estado.
 
@@ -825,9 +825,9 @@ En el caso de los programas de ordenamiento ecológico municipales y locales, la
 
 Otorgada la aprobación por el Ejecutivo y en su caso por los ayuntamientos, se publicará en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Una vez publicados los programas y las declaratorias a que se refiere el Artículo anterior, estos ordenamientos serán obligatorios.
 
@@ -965,49 +965,49 @@ VII. El uso de materiales y tecnologías de construcción apropiados al medio am
 
 ##### SECCIÓN V · Evaluación del Impacto Ambiental
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La evaluación del impacto ambiental es el procedimiento a través del cual la autoridad evalúa de manera previa los efectos que sobre el ambiente pueda generar la realización de programas, obras públicas y privadas y actividades de desarrollo dentro del territorio del Estado de Nayarit que puedan provocar desequilibrios ecológicos, impactos al medio ambiente al rebasar los limites y condiciones señalados en esta Ley, las normas oficiales emitidas por La Federación y las disposiciones reglamentarias que para el efecto expida el Ejecutivo del Estado. Con el fin de evitar o reducir al mínimo impactos negativos, prevenir futuros daños al ambiente, prevenir futuros y propiciar el aprovechamiento sustentable de los recursos.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 El procedimiento de evaluación del impacto ambiental referido anteriormente se inicia mediante la presentación ante la Secretaría del documento denominado manifestación de impacto ambiental y concluye con la resolución que se emita. La elaboración de la manifestación de impacto ambiental y de riesgo, se sujetará a lo que establezca la norma ambiental que al efecto se expida.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 38 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los estudios podrán ser realizados por personas que posean capacidad técnica, con conocimientos y experiencia en la gestión ambiental, o bien por peritos ambientales debidamente certificados por la Secretaria, ambos casos se requiere se encuentren inscritos en el padrón de Servicios Ambientales de Nayarit, quienes además, deberán de cumplir con los requisitos que se establezcan en el reglamento correspondiente.
 
 Las modalidades de los estudios, los mecanismos y plazos de evaluación se establecerán en el reglamento.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 38 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La manifestación de Impacto Ambiental, deberá contener por lo menos, una descripción de los posibles efectos en el o los ecosistemas que pudieran ser afectados por la obra o actividad de que se trate, considerando el conjunto de los elementos que conforman dichos ecosistemas, así como las medidas preventivas, de mitigación y las demás necesarias para evitar y reducir al mínimo los efectos negativos sobre el ambiente.
 
 Cuando se trate de actividades consideradas riesgosas en los términos de la presente Ley, la manifestación deberá de incluir el estudio de riesgo correspondiente.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 38 C.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Si después de la presentación de una manifestación de Impacto ambiental se realizan modificaciones al proyecto de la obra o actividad respectiva, los interesados deberán hacerlas del conocimiento de la Secretaría, a fin de que esta, en un plazo no mayor a 10 días les notifique si es necesaria la presentación de información adicional para evaluar los efectos al ambiente, que pudiesen ocasionar tales modificaciones, en términos de lo dispuesto en esta Ley.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 38 D.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los contenidos del Informe preventivo, así como las características y las modalidades de las manifestaciones de Impacto Ambiental y los estudios de riesgo serán establecidos por el reglamento de la presente Ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Las personas físicas o morales interesadas en la realización de obras o actividades públicas o privadas que impliquen o puedan implicar afectación del medio ambiente o generación de riesgos, requieren autorización de impacto ambiental y, en su caso de riesgo, previo a la realización de las mismas.
 
@@ -1061,15 +1061,15 @@ XVI.- Aquellas obras y actividades que no estando expresamente reservadas a la F
 
 En el reglamento que al efecto se expida se determinarán aquellas obras o actividades que requerirán la presentación del informe preventivo, así como el procedimiento y los criterios a seguir por parte de la autoridad competente.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Una vez recibida la solicitud, la Secretaría emitirá la resolución dentro de los treinta días hábiles siguientes, en cuyo defecto operará la negativa ficta.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría evaluará y en su caso expedirá la autorización de impacto ambiental en asuntos no reservados a la Federación, sujetándose a esta Ley, al ordenamiento ecológico, a las normas oficiales y, en su caso, al programa de manejo del área natural protegida respectiva.
 
@@ -1079,9 +1079,9 @@ En materia de asentamientos humanos, ordenamiento territorial, desarrollo urbano
 
 ##### SECCIÓN VI · Del procedimiento de evaluación de Impacto ambiental
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 En la realización de las obras y actividades a que se refiere el artículo 39, se requerirá la siguiente información:
 
@@ -1111,29 +1111,29 @@ VI. Sus efectos directos o indirectos en el corto, mediano o largo plazo, así c
 
 VII. Las medidas de prevención y mitigación para los impactos ambientales identificados en cada una de las etapas. Cuando se trate de actividades consideradas riesgosas en los términos de esta Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Los predios ubicados en áreas naturales protegidas se requerirá de una manifestación de impacto ambiental en su modalidad específica junto con la zonificación y programa de manejo respectivos para toda actividad, obra y operación pública o privada que se pretenda desarrollar.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Una vez que la Secretaría reciba una manifestación de impacto ambiental integrará, dentro de los diez días hábiles siguientes, el expediente respectivo que pondrá a disposición del público, con el fin de que pueda ser consultado por cualquier persona.
 
 Los promoventes de la obra o actividad podrán requerir que se mantenga en reserva la información que haya sido integrada al expediente, y que, de hacerse pública, pudiera afectar derechos de propiedad industrial, y la confidencialidad de la información comercial que aporte el interesado.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría podrá llevar a cabo una consulta pública, conforme a las bases establecidas en el Reglamento de la presente Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 El promovente deberá publicar, a su costa, en un diario de circulación nacional o en uno de los periódicos de mayor circulación estatal, según defina la Secretaría el impacto del proyecto, un resumen del proyecto dentro de los dos días siguientes a la integración del expediente. Las personas que participen en la consulta pública, podrán presentar al Instituto por escrito sus observaciones o comentarios, dentro de los quince días hábiles siguientes a la publicación del resumen.
 
@@ -1141,15 +1141,15 @@ Una vez presentados las observaciones y comentarios, la Secretaría los ponderar
 
 En su caso, la Secretaría deberá responder por escrito a los interesados las razones fundadas por las cuales los comentarios a que se refiere el párrafo primero de este artículo no fueron tomados en consideración dentro de la resolución correspondiente, pudiendo los afectados interponer los recursos a su alcance en contra de la resolución que afecte sus derechos.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Al realizar la evaluación del impacto ambiental, la Secretaría se ajustará, entre otros aspectos, a los programas de ordenamiento ecológico del territorio, a los programas de desarrollo urbano, a las declaratorias de áreas naturales protegidas, sus programas de manejo, a las normas aplicables y las demás disposiciones jurídicas que resulten aplicables.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Una vez evaluada la manifestación de impacto ambiental, la Secretaría emitirá en los términos previstos por esta Ley, debidamente fundada y motivada, la resolución correspondiente, en la que podrá:
 
@@ -1179,17 +1179,17 @@ Dicha autoridad deberá emitir la resolución correspondiente en un plazo de cua
 
 En todos los casos donde se autorice una manifestación de impacto ambiental, la Secretaría deberá establecer e implementar un seguimiento al cumplimiento de dicha autorización y las condicionantes que en su caso se hubieran propuesto u ordenado, debiendo sancionar el incumplimiento conforme lo establece esta Ley y sus reglamentos aplicables.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Las personas físicas o morales que suscriban los informes preventivos, de evaluación del impacto ambiental y estudios de riesgo serán responsables ante la Secretaría, de los informes preventivos, manifestaciones de impacto ambiental y estudios de riesgo que elaboren. Los prestadores de servicios y/o los peritos ambientales declararán bajo protesta de decir verdad la autenticidad de la información, el haber utilizado las mejores técnicas y metodologías existentes, y la propuesta de las medidas de prevención y mitigación más efectivas.
 
 En caso de que en el procedimiento de inspección o vigilancia se detecte que existe falsedad en la información proporcionada, el prestador de servicios, y en su caso el perito ambiental serán acreedores a alguna de las sanciones que se establecen en la presente Ley, sin perjuicio de las sanciones penales que correspondan.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 49 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 En el caso de que un plan o programa parcial de desarrollo urbano o de ordenamiento ecológico incluyan obras o actividades de las señaladas en el artículo 39 de esta Ley, las autoridades competentes del estado o municipios, podrán presentar dichos planes o programas a la Secretaría, con el propósito de que ésta emita la autorización que en materia de impacto ambiental corresponda, respecto del conjunto de obras o actividades que se prevean realizar en un área determinada, en los términos de la presente Ley.
 
@@ -1205,17 +1205,17 @@ III.- Descripción de la obra o actividad proyectada; y
 
 IV. Descripción de los materiales o productos que vayan a emplearse en la ejecución de la obra o actividad proyectada, y los que en su caso vayan a obtenerse como resultado de dicha obra o actividad, incluyendo emisiones a la atmósfera, descargas de aguas residuales, tipo de residuos y procedimientos para su disposición final.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Una vez recibido el informe preventivo, la Secretaría contará con diez días hábiles para integrar el expediente. Integrado el expediente, dicha autoridad en un plazo no mayor a treinta días hábiles, les comunicará a los interesados si es procedente o en su caso si es necesaria la presentación de una manifestación de impacto ambiental, así como la modalidad o plazo para hacerlo. Transcurrido el plazo señalado, sin que la Secretaría emita la comunicación correspondiente, se entenderá que no es necesaria la presentación de una manifestación de impacto ambiental.
 
 En aquellos casos en que se ingrese el informe preventivo, pretendiendo se aplique la afirmativa ficta, se trate de actividades u obras que expresamente esta Ley o su Reglamento, señalen que requieren de una manifestación ambiental se resolverá en términos del artículo 48 fracción III-C de esta Ley, independientemente de las sanciones aplicables.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Las autorizaciones, licencias o permisos otorgados en contravención a lo dispuesto en esta Ley, serán nulos de pleno derecho y los servidores públicos que los hayan otorgado serán sancionados de conformidad con la Ley de Responsabilidades de los Servidores Públicos para el Estado de Nayarit, para cuyo efecto se informará el hecho de inmediato a la Secretaría, lo anterior sin perjuicio de otras sanciones que pudieran aplicarse.
 
@@ -1263,9 +1263,9 @@ V.- Promoverá la creación de centros regionales de apoyo a la mediana y peque�
 
 VI. Eximirá, en su caso, a los productores y empresas de la obligación de verificación obligatoria a que se refiere la presente Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría garantizará el derecho a la información de los interesados, poniendo a su disposición los programas preventivos y correctivos derivados de las auditorías ambientales practicadas, en términos de lo dispuesto por la presente Ley. En todo caso, deberán observarse las disposiciones legales relativas a la confidencialidad de la información industrial y comercial.
 
@@ -1281,9 +1281,9 @@ Para la expedición de los criterios y normas técnicas ambientales estatales, s
 
 ##### Sección IX · De la Educación, la Formación y la Investigación Ambiental
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría en coordinación con la Federación, con la Secretaría de Educación Pública, las demás dependencias competentes de la Administración Pública Estatal, de instituciones educativas y de investigación, así como con los gobiernos locales promoverán la incorporación de la educación ambiental para el desarrollo sustentable, como parte fundamental de los procesos educativos, en todos los diferentes ámbitos y niveles, sean estos escolarizados o no formales, a través de un proceso continuo y permanente. Promoverá asimismo la investigación y la generación de métodos y técnicas que permitan un uso sustentable de los recursos naturales, así como la prevención y la restauración ambiental de los ecosistemas deteriorados.
 
@@ -1313,9 +1313,9 @@ XI.- Diseñar, editar y producir materiales de difusión, divulgación, informac
 
 XII. Promover la coordinación entre las diferentes instancias oficiales y no gubernamentales, involucradas con el quehacer ambiental y educativo en la entidad, con la finalidad de optimizar recursos humanos, materiales y económicos, para así estar en posibilidad de lograr en un menor tiempo la concientización de la sociedad sobre los problemas ambientales y su participación en las posibles alternativas de solución.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría en coordinación con la Secretaría de Educación Pública promoverán que las Instituciones de Educación Superior y los organismos dedicados a la investigación científica y tecnológica, desarrollen planes y programas en la formación de profesionales e investigadores que estudien las causas y los efectos de deterioro ambiental y sus alternativas de solución, además:
 
@@ -1325,9 +1325,9 @@ II.- Incluirá programas de educación ambiental que fomenten la participación 
 
 III. Propiciará la creación de un programa de becas para apoyar la formación y capacitación de recursos humanos, en áreas relacionadas con el manejo sustentable de los recursos naturales y la protección ambiental, considerando a todos los niveles de enseñanza técnica, la capacitación para el trabajo y la formación profesional.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría desarrollará programas para la capacitación en materia de educación y capacitación ambiental para el desarrollo sustentable, dichos programas serán tendientes a:
 
@@ -1353,25 +1353,25 @@ VII.- Diseñar, editar y producir materiales educativos en materia de educación
 
 VIII.- Establecer mecanismos de coordinación con los medios de comunicación para el uso de tiempos y espacios concedidos por la Ley al gobierno estatal, para la promoción y difusión de las actividades de la Secretaría, así como de otras instituciones civiles o de gobierno en materia de educación y formación ambiental.
 
-*ADICIONADA, [Sección con los artículos 61 Bis al 61 Quater] P.O. 15 DE JULIO DE 2025*
-
 ##### Sección X · De los Huertos Urbanos
 
-*ADICIONADO, P.O. 15 DE JULIO DE 2025*
+*ADICIONADA, [Sección con los artículos 61 Bis al 61 Quater] P.O. 15 DE JULIO DE 2025*
 
 ###### Artículo 61 Bis.
 
-La Secretaría, promoverá el establecimiento y mantenimiento de huertos urbanos como estrategia para fomentar la educación ambiental, la seguridad alimentaria, la biodiversidad local, contribuyendo al equilibrio ecológico y al mejoramiento del entorno en zonas urbanas y periurbanas.
-
 *ADICIONADO, P.O. 15 DE JULIO DE 2025*
+
+La Secretaría, promoverá el establecimiento y mantenimiento de huertos urbanos como estrategia para fomentar la educación ambiental, la seguridad alimentaria, la biodiversidad local, contribuyendo al equilibrio ecológico y al mejoramiento del entorno en zonas urbanas y periurbanas.
 
 ###### Artículo 61 Ter.
 
-La Secretaría, en coordinación con los municipios, impulsará programas de sensibilización, capacitación y difusión sobre los beneficios ambientales, sociales y económicos de los huertos urbanos, procurando su implementación en instituciones educativas y comunidades organizadas.
-
 *ADICIONADO, P.O. 15 DE JULIO DE 2025*
 
+La Secretaría, en coordinación con los municipios, impulsará programas de sensibilización, capacitación y difusión sobre los beneficios ambientales, sociales y económicos de los huertos urbanos, procurando su implementación en instituciones educativas y comunidades organizadas.
+
 ###### Artículo 61 Quater.
+
+*ADICIONADO, P.O. 15 DE JULIO DE 2025*
 
 Los huertos urbanos podrán ser promovidos de manera voluntaria por los particulares, asociaciones civiles o comunidades, observando criterios de sustentabilidad, uso racional de los recursos naturales y protección de la biodiversidad.
 
@@ -1557,9 +1557,9 @@ III.- Los Jardines de preservación o regeneración de germoplasma de especies n
 
 IV. Las tierras sujetas a contratos de preservación.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Para el establecimiento de un área privada y social de preservación se deberá contar con el reconocimiento respectivo por parte de la Secretaría, el cual deberá contener el nombre del promovente, la denominación del promoverte, la denominación del respectiva, su ubicación, superficie y colindancias, la categoría de preservación conforme al artículo anterior y, el plazo de vigencia, el cual no podrá ser menor a cinco años.
 
@@ -1599,15 +1599,15 @@ III. Establecerán los incentivos económicos y los estímulos fiscales para qui
 
 Las áreas naturales protegidas se establecerán de conformidad con esta Ley y demás disposiciones aplicables, mediante declaratorias que expidan: el Ejecutivo del Estado, con la participación de los municipios respectivos, en los casos previstos en esta Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría propondrá al Ejecutivo, previa consulta ciudadana, la expedición de declaratorias para el establecimiento de áreas naturales protegidas de interés del Estado. Así mismo podrá proponer a los Ayuntamientos las declaratorias para el establecimiento de parques ecológicos y urbanos.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 86.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Las declaratorias para el establecimiento, conservación, administración, desarrollo y vigilancia de las áreas naturales protegidas, sin perjuicio de lo dispuesto por otras leyes, contendrán:
 
@@ -1649,9 +1649,9 @@ La Secretaría y demás instancias competentes, prestarán la asesoría técnica
 
 La Secretaria, tomando como base los estudios técnicos y socioeconómicos practicados, podrá solicitar la cancelación o revocación del permiso, licencia, concesión o autorización correspondiente, cuando la exploración o explotación o aprovechamiento de recursos ocasione o pueda causar deterioro en el equilibrio ecológico, hará lo propio cuando sea ella quien lo haya otorgado.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Los programas de manejo para áreas naturales protegidas estatales, serán elaborados por la Secretaria a través de un proceso amplio de consulta y con la participación efectiva e integral de las demás dependencias competentes, autoridades municipales, instituciones de educación superior, centros de investigación, habitantes de la zona, mujeres y grupos indígenas, en un plazo no mayor a un año a partir de la fecha de expedición de la declaratoria correspondiente. Cuando sean parques urbanos esta obligación corresponderá a el Ayuntamiento de que se trate.
 
@@ -1671,9 +1671,9 @@ Cuando el establecimiento de un área natural implique la imposición de modalid
 
 Los ingresos que el Estado perciba por concepto del otorgamiento de permisos, autorizaciones, concesiones, licencias, multas, derechos de admisión u otros ingresos en materia de áreas naturales protegidas, conforme lo determinen los ordenamientos aplicables, se destinarán a la realización de acciones de preservación y restauración de la biodiversidad en dichas áreas.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria buscará los mecanismos para que se establezca la transferencia administrativa y la asignación de recursos al Estado de Nayarit para el mantenimiento eficaz de las áreas naturales protegidas de jurisdicción federal que se transfieran al Estado.
 
@@ -1701,15 +1701,15 @@ El Estado de Nayarit podrá promover ante la Autoridad Federal competente el est
 
 Las áreas naturales protegidas a las que se refiere el artículo 65 constituyen en su conjunto el Sistema Estatal de Áreas Naturales Protegidas.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria llevará el registro de las áreas integrantes del Sistema Estatal de Áreas Naturales Protegidas, en el que se consignen los datos de su inscripción en el Registro Público de la Propiedad.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Con el propósito de preservar el patrimonio natural del Estado, y de acuerdo a las bases de coordinación que al efecto se establezcan, las dependencias competentes de la Administración Pública Estatal, incorporarán en el manejo de las áreas naturales protegidas cuya administración les competa, las reglas que determine la Secretaría, para proveer eficazmente la adopción de las bases de manejo que regulan la preservación, administración, desarrollo y vigilancia de áreas naturales en el Sistema Estatal.
 
@@ -1723,25 +1723,25 @@ Para coadyuvar en la preservación, administración, desarrollo y vigilancia de 
 
 Las áreas privadas y sociales de preservación a que se refiere el artículo 77 de esta Ley, constituyen en su conjunto el Sistema Estatal de Areas Privadas y Sociales de Preservación.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria llevará el registro de las áreas integrantes del Sistema Estatal de Áreas Privadas y Sociales de Preservación, en el que se consignen los datos de su inscripción en el Registro Público de la Propiedad, así como la vigencia y demás datos relativos al Certificado de Reconocimiento que al efecto expida la Secretaria.
 
 #### Capítulo II · Áreas de Restauración
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 En aquellas áreas que presenten procesos de degradación o desertificación, o graves desequilibrios ecológicos, la Secretaria deberá formular y ejecutar programas de restauración ecológica, con el propósito de que se lleven a cabo las acciones necesarias para la recuperación y restablecimiento de las condiciones que propicien la evolución y continuidad de los procesos naturales que en ella se desarrollaban.
 
 En la formulación, ejecución y seguimiento de dichos programas, la Secretaría deberá promover la participación de los propietarios, poseedores, organizaciones sociales, instituciones académicas y centros de investigación, públicas o privadas, pueblos indígenas, gobiernos municipales, y demás personas interesadas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 105.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 En aquéllos casos en que se estén produciendo procesos acelerados de desertificación o degradación que impliquen la pérdida de recursos de muy difícil regeneración, recuperación o restablecimiento, o afectaciones irreversibles a los ecosistemas o sus elementos, la Secretaría, promoverá ante el Ejecutivo Estatal la expedición de declaratorias para el establecimiento de áreas de restauración ecológica.
 
@@ -1777,9 +1777,9 @@ Será nulo todo acto, convenio o contrato que contravenga lo establecido en la m
 
 Flora y Fauna
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 107.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría, en el ámbito de su competencia estatal, en coordinación con las autoridades federales competentes, y en su caso de otros Estados, promoverá y realizará las acciones que le correspondan para la conservación, repoblamiento y aprovechamiento sustentable de la flora y fauna silvestres. A tales efectos a la Secretaria le corresponderá:
 
@@ -1799,9 +1799,9 @@ f) (DEROGADO, P.O. 4 DE JULIO DE 2007)
 
 g) La emisión de recomendaciones a las autoridades competentes en materia de vida silvestre con el propósito de promover el cumplimiento de la legislación en materia de conservación y aprovechamiento sustentable.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 107 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Para la preservación y aprovechamiento sustentable de la flora y fauna silvestre, se considerarán los siguientes criterios:
 
@@ -1823,9 +1823,9 @@ VIII.- El desarrollo de actividades productivas alternativas para las comunidade
 
 IX.- El conocimiento biológico tradicional y la participación de las comunidades, así como los pueblos indígenas en la elaboración de programas de biodiversidad de las áreas en que habiten.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 107 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los criterios para la preservación y aprovechamiento sustentable de la flora y fauna silvestre, a que se refiere el artículo anterior de esta Ley, serán considerados en:
 
@@ -1837,9 +1837,9 @@ II.- El establecimiento o modificación de vedas de la flora y fauna silvestres.
 
 Queda prohibido en el Estado el tráfico de especies y subespecies silvestres de flora o fauna, terrestres o acuáticas, de conformidad con las Convenciones Internacionales en la materia ratificadas por el Senado de la República, las Normas Oficiales Mexicanas aplicables con criterios y normas técnicas ambientales estatales.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2023*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2023*
 
 Corresponde al Gobierno del Estado y de los Municipios, en el ámbito de sus respectivas competencias, regular el trato digno y respetuoso que debe darse a los animales, así como la protección, el cuidado y el bienestar de perros y gatos que habiten en el territorio del Estado de Nayarit
 
@@ -1855,9 +1855,9 @@ d) La implementación de campañas de concientización, de protección y bienest
 
 e) Regular las condiciones de desarrollo, protección y bienestar integral y sostenible de los animales.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2023*
-
 ###### Artículo 109 Bis.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2023*
 
 El Gobierno del Estado y los Municipios deberán formular, proponer y participar de las políticas de protección del bienestar animal de perros y gatos, así como la prevención y erradicación de la violencia, abuso, actos de crueldad y explotación hacia los mismos.
 
@@ -1865,9 +1865,9 @@ El Gobierno del Estado y los Municipios deberán formular, proponer y participar
 
 El Gobierno del Estado podrá implementar, fomentar y gestionar campañas de donación alimentaria, a fin de preservar el bienestar animal de perros y gatos, así como de aquellas mascotas que se encuentren en refugios, albergues o centros para animales en estado de abandono.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2024*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2024*
 
 El Estado y los Municipios elaborarán y aprobarán los programas que tendrán por objeto establecer políticas y medidas concretas para regular el trato digno y respetuoso que debe darse a los animales, la defensa, protección, salud y bienestar de los animales domésticos, impulsando y llevando a cabo acciones para tal fin.
 
@@ -1933,9 +1933,9 @@ XI.- La promoción y difusión que genere una cultura cívica de protección, re
 
 XII.- Las demás que establezcan los programas, lineamientos y disposiciones legales en la materia.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 112.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría coordinará con la Federación las acciones sobre vedas, aprovechamiento, posesión, comercialización, colecta, importación, repoblamiento y propagación de flora y fauna silvestres, efectuadas por personas físicas o morales en el territorio del Estado, con base en los estudios que para tal efecto previamente lleve a cabo.
 
@@ -1953,21 +1953,21 @@ El aprovechamiento de los recursos naturales en áreas que sean el hábitat de e
 
 La Secretaría deberá promover y apoyar el manejo de la flora y fauna silvestres, con base en el conocimiento biológico tradicional, información técnica, científica y económica, con el propósito de lograr un aprovechamiento sustentable de las especies.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 113 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría expedirá las Normas Técnicas Ambientales para la preservación y aprovechamiento sustentable de la flora y fauna silvestre y otros recursos biológicos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 113 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Corresponde a la Secretaría en coordinación con la federación, aplicar las disposiciones que sobre preservación y aprovechamiento sustentable de especies de fauna silvestre establezcan esta y otras leyes, y autorizar su aprovechamiento en actividades económicas, sin perjuicio de las facultades que correspondan a otras dependencias conforme a otras leyes.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 113 C.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El aprovechamiento de especies de flora y fauna silvestre en actividades económicas podrá autorizarse cuando los particulares garanticen su reproducción controlada o desarrollo en cautiverio o semicautiverio o cuando la tasa de explotación sea menor a la de renovación natural de las poblaciones, de acuerdo con las normas técnicas ambientales que para efecto expida la Secretaría, en congruencia con las normas oficiales mexicanas.
 
@@ -1975,9 +1975,9 @@ No podrá autorizarse el aprovechamiento sobre poblaciones naturales de especies
 
 El aprovechamiento de especies de flora y fauna silvestre requiere del consentimiento expreso del propietario o legitimo poseedor del predio en que estas se encuentren. Asimismo, la Secretaría podrá otorgar a dichos propietarios o poseedores, cuando garanticen la reproducción controlada y el desarrollo de poblaciones de fauna silvestre, los permisos cinegéticos que correspondan.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 113 D.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los ingresos que la Secretaria perciba por concepto del otorgamiento de permisos, autorizaciones y licencias en materia de flora y fauna silvestre, serán destinados a fortalecer las capacidades de las áreas que conforman la Secretaria, además de realizar acciones de preservación y restauración de la biodiversidad en las áreas que constituyan el hábitat de las especies de flora y fauna silvestre respecto de las cuales se otorgaron los permisos, licencias o autorizaciones correspondientes.
 
@@ -1985,9 +1985,9 @@ Los ingresos que la Secretaria perciba por concepto del otorgamiento de permisos
 
 #### Capítulo I · Aprovechamiento Sustentable del Agua y los Ecosistemas Acuáticos
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 114.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria en coordinación con los municipios realizará las acciones siguientes en materia de aguas estatales:
 
@@ -1995,9 +1995,9 @@ I.- El inventario de los cuerpos, disponibilidad y aprovechamiento de las aguas 
 
 II.- Ejecutar acciones de carácter técnico y administrativo en la explotación, uso o aprovechamiento de aguas estatales.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 115.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Con el propósito de asegurar la disponibilidad del agua y abatir los niveles de dispendio, el gobierno del estado y, en su caso, los gobiernos municipales, promoverán el ahorro y uso eficiente del agua, el tratamiento de aguas residuales y su reuso, así como el aprovechamiento de las aguas pluviales por medio de pozos de absorción, con el propósito de recargar los mantos acuíferos y establecer el aislamiento de los sistemas de drenaje y alcantarillado de las aguas pluviales, y asegurar su correcto aprovechamiento. Para tal efecto la Secretaría deberá:
 
@@ -2013,9 +2013,9 @@ V.- Promoverá ante la federación la creación de los consejos de cuenca, con l
 
 VI. Promoverá ante los Ayuntamientos, que se realicen los trámites correspondientes ante la federación para la asignación de zonas federales de cuerpos de aguas localizados dentro de zonas urbanas.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 115 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Para la conservación y el aprovechamiento sustentable del agua y los ecosistemas acuáticos, en el ámbito de competencia estatal y municipal, según corresponda, se considerarán los siguientes criterios:
 
@@ -2025,23 +2025,23 @@ II. El aprovechamiento de los recursos naturales que comprenden los ecosistemas 
 
 III. Para la conservación de los elementos naturales que intervienen en el ciclo hidrológico, se deberá considerar la protección de suelos y áreas boscosas y selváticas, y el mantenimiento de caudales básicos ambientales de las corrientes de aguas, así como la capacidad de recarga de los acuíferos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 115 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El Gobierno del Estado y los Gobiernos Municipales, en el ámbito de sus respectivas competencias, aplicarán las normas oficiales mexicanas que correspondan, para el establecimiento y aprovechamiento de zonas de protección de ríos, arroyos, manantiales, lagos, embalses, depósitos, así como fuentes de abastecimiento de agua para el servicio de las poblaciones y actividades productivas, agrícolas, pecuarias, pesqueras, de acuacultura e industriales, y participarán en el establecimiento de reservas de agua para la conservación de ecosistemas acuáticos y para el uso y consumo humano.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 115 C.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El Ejecutivo del Estado y la Secretaría, conjuntamente con los gobiernos municipales, podrá celebrar con la federación, convenios o acuerdos de coordinación para participar en las acciones de protección, preservación y restauración del equilibrio ecológico y la protección de los ecosistemas acuáticos en el territorio Estatal.
 
 #### Capítulo II · Aprovechamiento de Minerales o Sustancias no Reservadas a la Federación
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 116.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Para el aprovechamiento de los minerales o sustancias no reservadas a la Federación, que constituyan depósitos de naturaleza semejante a los componentes de los terrenos, tales como rocas o productos de su descomposición que solo pueden utilizarse para la fabricación de materiales para la construcción u ornamento, corresponde a la Secretaria:
 
@@ -2087,9 +2087,9 @@ III. Realizar las actividades de restauración conforme al proyecto de abandono 
 
 En las licencias o permisos que se expidan para la utilización del suelo, se aplicarán los criterios para prevenir y controlar la contaminación, respetando según sea el caso lo ordenado en esta Ley, así como de las disposiciones que de ella emanen.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 119 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Para la protección y aprovechamiento del suelo en el estado, se considerarán los siguientes criterios:
 
@@ -2099,19 +2099,17 @@ II. La realización de las obras públicas o privadas que por sí mismas puedan 
 
 III. En el uso de los suelos la Secretaría, en coordinación con la Federación, con otros Estados, organismos internacionales y con instituciones de investigación, promoverá el uso de nuevas tecnologías ambientales que minimicen al máximo el impacto ambiental a los ecosistemas del Estado de Nayarit.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 119 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 En las zonas que presentan graves alteraciones ambientales, la Secretaría y los gobiernos municipales, promoverán y formularán los programas especiales para la restauración del equilibrio ecológico, en sus respectivos ámbitos de competencia.
 
 ### TÍTULO CUARTO · PROTECCIÓN AL AMBIENTE
 
-*REFORMADA SU DENOMINACIÓN, P.O. 9 DE DICIEMBRE DE 2015*
-
 #### Capítulo I · De la Adaptación al Cambio Climático y Mitigación de Gases de Efecto Invernadero
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 9 DE DICIEMBRE DE 2015*
 
 ##### Sección I · De la Comisión Intersecretarial de Cambio Climático
 
@@ -2119,11 +2117,13 @@ En las zonas que presentan graves alteraciones ambientales, la Secretaría y los
 
 ###### Artículo 119 C.
 
-La Comisión Intersecretarial de Cambio Climático es el órgano deliberativo encargado de planear la política ambiental y promover la coordinación de acciones entre las dependencias estatales y municipales para la mitigación de gases de efecto invernadero y adaptación al cambio climático.
-
 *ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
+La Comisión Intersecretarial de Cambio Climático es el órgano deliberativo encargado de planear la política ambiental y promover la coordinación de acciones entre las dependencias estatales y municipales para la mitigación de gases de efecto invernadero y adaptación al cambio climático.
+
 ###### Artículo 119 D.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 La Comisión Intersecretarial se conformará por los titulares de las siguientes Secretarías del Gobierno del Estado:
 
@@ -2153,17 +2153,17 @@ Los integrantes de la Comisión tendrán derecho a voz y voto, desempeñarán su
 
 Los miembros de la Comisión podrán designar por escrito a un suplente para que los represente en las sesiones en caso de ausencia, en términos de su reglamento interno.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 119 E.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 La Comisión celebrará sesiones ordinarias cuando menos dos veces por año, pudiendo sesionar en forma extraordinaria a petición de la mayoría de sus miembros o cuando se estime necesario en casos de inminente urgencia. Invariablemente las convocatorias a sesiones serán emitidas por su presidente en los términos previstos por el reglamento interno.
 
 Para que las sesiones de la Comisión tengan validez, se requerirá la presencia de la mitad más uno de sus integrantes. Los acuerdos y resoluciones se tomarán por mayoría de votos de los miembros presentes, en caso de empate el presidente tendrá voto de calidad.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 119 F.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 La Comisión Intersecretarial tendrá las siguientes atribuciones:
 
@@ -2189,21 +2189,21 @@ X. Emitir su reglamento interno, y
 
 XI. Las demás que se deriven de la presente ley y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección II · Del Programa Estatal de Cambio Climático
 
 *ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 119 G.
 
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
+
 El Programa Estatal de Cambio Climático es el instrumento rector en la materia, contiene mecanismos y acciones que se deberán desarrollar en el ámbito estatal, a fin de mitigar los gases de efecto invernadero y crear condiciones para la adaptación al cambio climático.
 
 El programa diseñará estrategias para la promoción de planes y proyectos cuyo objetivo sea la reducción y captura de gases de efecto invernadero y contendrá un plan de acción en el que se determinarán metas a corto, mediano y largo plazo a fin de mitigar la emisión de gases de efecto invernadero y crear condiciones para la adaptación al cambio climático.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 119 H.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 El Programa será elaborado por la Secretaría con la opinión del Consejo Estatal de Protección al Ambiente y Cambio Climático, y se someterá a aprobación de la Comisión Intersecretarial de Cambio Climático.
 
@@ -2219,25 +2219,25 @@ IV. La medición, el reporte y la verificación de las medidas de adaptación al
 
 V. Los demás que determine la presente Ley y las disposiciones que de ella deriven.
 
-*ADICIONADO [ANTES CAPÍTULO I] P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección III · Prevención y Control de la Contaminación de la Atmósfera
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
+*ADICIONADO [ANTES CAPÍTULO I] P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 120.
 
-La Secretaría promoverá la participación efectiva de la sociedad en los programas y medidas destinadas a la prevención y control de la contaminación atmosférica, y garantizará asimismo el derecho a la información ambiental en materia de emisiones contaminantes de fuentes fijas y móviles, niveles y resultados de monitoreos de la calidad del aire, a fin de mitigar la emisión de gases de efecto invernadero y crear condiciones para la adaptación al cambio climático y sus efectos.
-
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
+
+La Secretaría promoverá la participación efectiva de la sociedad en los programas y medidas destinadas a la prevención y control de la contaminación atmosférica, y garantizará asimismo el derecho a la información ambiental en materia de emisiones contaminantes de fuentes fijas y móviles, niveles y resultados de monitoreos de la calidad del aire, a fin de mitigar la emisión de gases de efecto invernadero y crear condiciones para la adaptación al cambio climático y sus efectos.
 
 ###### Artículo 121.
 
-Deberá regularse la emisión de contaminantes a la atmósfera que ocasione o pueda ocasionar desequilibrios a los ecosistemas o daños al ambiente. No deberán emitirse gases de efecto invernadero o contaminantes a la atmósfera tales como olores o partículas sólidas y líquidas que puedan ocasionar desequilibrios ecológicos o daños al ambiente. En todas las emisiones a la atmósfera deberán ser observadas las previsiones de esta Ley, de las disposiciones reglamentarias que de ella emanen y las Normas Oficiales en la materia.
-
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
+Deberá regularse la emisión de contaminantes a la atmósfera que ocasione o pueda ocasionar desequilibrios a los ecosistemas o daños al ambiente. No deberán emitirse gases de efecto invernadero o contaminantes a la atmósfera tales como olores o partículas sólidas y líquidas que puedan ocasionar desequilibrios ecológicos o daños al ambiente. En todas las emisiones a la atmósfera deberán ser observadas las previsiones de esta Ley, de las disposiciones reglamentarias que de ella emanen y las Normas Oficiales en la materia.
+
 ###### Artículo 122.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 Las políticas ambientales en materia de mitigación de gases de efecto invernadero así como de prevención y control de contaminación atmosférica considerarán los siguientes criterios:
 
@@ -2245,15 +2245,15 @@ I. La calidad del aire debe ser satisfactoria en los asentamientos humanos y en 
 
 II. La emisión de gases de efecto invernadero y de contaminantes a la atmósfera de cualquier tipo de fuente deberá ser mitigada para asegurar el bienestar de la población y el equilibrio ecológico, mediante una calidad del aire satisfactoria y la disminución de los efectos del cambio climático.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 La Secretaría establecerá y aplicará las medidas de prevención, control, inspección y vigilancia de la contaminación atmosférica originada por humos, polvos, vapores, gases de efecto invernadero y olores que puedan causar alteraciones significativas al ambiente o daños en la salud en los términos señalados por las normas técnicas ambientales o criterios ecológicos y de cambio climático aplicables, en términos de su reglamento y observando los principios de política ambiental de la presente Ley.
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 124.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 9 DE DICIEMBRE DE 2015*
 
 En materia de prevención y control de la contaminación atmosférica y de emisión de gases de efecto invernadero, producida por fuentes fijas y móviles la Secretaría en el ámbito de su competencia:
 
@@ -2285,9 +2285,9 @@ XI. Promoverá ante los responsables de la operación de fuentes contaminantes, 
 
 XII. Ejercerá las demás facultades que les confieran las disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 125.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria establecerá requisitos y procedimientos para regular las emisiones del transporte público local, conforme a las Normas Oficiales Mexicanas y normas técnicas y criterios ecológicos.
 
@@ -2295,9 +2295,9 @@ La Secretaria establecerá requisitos y procedimientos para regular las emisione
 
 En las zonas que se hubieran determinado como aptas para uso industrial, próximas a áreas habitacionales, las autoridades estatales y municipales, promoverán la utilización de tecnologías y combustibles que generen menor contaminación.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 127.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria promoverá que en la determinación de usos de suelo que definan los programas de desarrollo regional, se consideren las condiciones topográficas, climatológicas y meteorológicas para asegurar la adecuada dispersión de contaminantes.
 
@@ -2305,9 +2305,9 @@ La Secretaria promoverá que en la determinación de usos de suelo que definan l
 
 La certificación o comprobación de los niveles de emisión de contaminantes de fuentes emisoras, se efectuará de acuerdo a lo establecido en las Normas Oficiales Mexicanas y los criterios y normas técnicas estatales que se formulen al respecto.
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 129.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 9 DE DICIEMBRE DE 2015*
 
 Quienes realicen actividades que contaminen la atmósfera o emitan gases de efecto invernadero deberán:
 
@@ -2315,17 +2315,17 @@ I.- Instalar y operar equipos o sistemas para el control de sus emisiones, que g
 
 II.- Proporcionar toda la información que las autoridades les requieran a efecto de integrar y mantener actualizado el inventario de fuentes fijas de contaminación a la atmósfera.
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 130.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 9 DE DICIEMBRE DE 2015*
 
 Sin perjuicio de las autorizaciones expedidas por otras autoridades competentes, para la operación y funcionamiento de las fuentes fijas de jurisdicción local que emitan o puedan emitir olores, gases de efecto invernadero o partículas sólidas y líquidas a la atmósfera, se requerirá una licencia ambiental de funcionamiento expedida por la Secretaría, en los términos que fije el reglamento de la presente ley.
 
 Para los efectos a que se refiere esta ley, se considerarán fuentes fijas de jurisdicción local, los establecimientos industriales, comerciales, agropecuarios o de servicios, cuya regulación no se encuentra reservada a la federación.
 
-*REFORMADA SU DENOMINACIÓN Y NUMERACIÓN [ANTES SECCIÓN I], P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección IV · Emisión de Contaminantes y Gases de Efecto Invernadero Generados por Fuentes Fijas
+
+*REFORMADA SU DENOMINACIÓN Y NUMERACIÓN [ANTES SECCIÓN I], P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 131.
 
@@ -2341,27 +2341,27 @@ II.- Sujetarse a la verificación periódica de la Secretaría o realizar su aut
 
 III.- Informar a la Secretaría los resultados de la medición mediante el registro de los mismos y serán publicados en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 Las emisiones de contaminantes atmosféricos tales como: gases de efecto invernadero, partículas sólidas y liquidas que se generen por fuentes fijas, no deberán exceder los niveles máximos permisibles de emisiones o inmisiones por contaminantes y por fuentes de contaminación que se establezca en las Normas Oficiales Mexicanas.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 Sin perjuicio de las autorizaciones expedidas por otras autoridades competentes, las fuentes fijas de competencia estatal que emitan o puedan emitir contaminantes atmosféricos o gases de efecto invernadero, requerirán licencia ambiental de funcionamiento expedida por la Secretaría.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Para obtener la Licencia Ambiental de Funcionamiento a que se refiere el artículo anterior, los responsables de las fuentes fijas deberán presentar ante la Secretaría solicitud por escrito acompañada por la información y documentación que señalen las disposiciones de observancia general que deriven de la presente Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 135.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Una vez recibida la información a que se refiere el artículo que antecede, la Secretaría otorgará o negará la Licencia Ambiental de Funcionamiento correspondiente, dentro de un plazo de 60 días naturales contados a partir de la fecha en que se presente toda la información requerida.
 
@@ -2409,27 +2409,27 @@ XII.- Establecer una franja perimetral de amortiguamiento de la contaminación g
 
 XIII.- Las demás que establezca esta Ley, las disposiciones que de ella se deriven o determine la Secretaría.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 137.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría podrá convenir con los responsables de las fuentes fijas de competencia estatal los términos o plazos en los cuáles deberá darse cumplimiento a las obligaciones señaladas en el artículo anterior, o bien requerir a los mismos para que las lleven a cabo, en forma obligatoria.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 137 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 No deberán emitirse contaminantes a la atmósfera que ocasionen o puedan ocasionar desequilibrios ecológicos o daños al ambiente. En todas las emisiones a la atmósfera se observarán las prevenciones de esta Ley y las disposiciones reglamentarias que de ella emanen; así como las normas oficiales expedidas por el ejecutivo federal y la normatividad reglamentaria que al efecto expida el Gobierno del Estado.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 137 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Las autoridades estatales y municipales, en su caso, promoverán en las zonas que se hubiesen determinado como aptas para uso industrial, cercanas a las áreas habitacionales, la instalación de industrias que utilicen tecnologías y energéticos no contaminantes, o de bajo nivel de contaminación.
 
-*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN II], P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección V · Emisión de Contaminantes Generados por Fuentes Móviles
+
+*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN II], P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 138.
 
@@ -2441,9 +2441,9 @@ II.- Verificar periódicamente las emisiones de contaminantes a la atmósfera, d
 
 III.- Observar las medidas y restricciones que las autoridades competentes dicten para prevenir y controlar emergencias y contingencias ambientales, así como para mejorar la vialidad.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 138 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría es la encargada de controlar las emisiones a la atmósfera generadas por las fuentes móviles de competencia estatal; para tal motivo debe:
 
@@ -2467,9 +2467,9 @@ Las emisiones de contaminantes generadas por fuentes móviles, que circulen en e
 
 La omisión de la verificación de las emisiones contaminantes generadas por fuentes móviles, o la falta de cumplimiento de las medidas que para el control de emisiones se establezcan, será objeto de sanciones en los términos que prevengan esta Ley y otras disposiciones jurídicas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 142.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 En materia de prevención y control de la contaminación atmosférica producida por fuentes móviles de competencia estatal, la Secretaría:
 
@@ -2505,9 +2505,9 @@ XIV.- La Secretaría y la sociedad civil, promoverán acciones orientadas hacia 
 
 XV.- Realizará en coordinación con las autoridades correspondientes actos de inspección y vigilancia en materia de contaminación atmosférica para verificar la debida observancia de las Normas Oficiales Mexicanas y las demás disposiciones aplicables, e imponer las sanciones administrativas que correspondan.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 142 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 En esta materia la Secretaría, tendrá las siguientes atribuciones:
 
@@ -2557,9 +2557,9 @@ X.- Los espectáculos públicos culturales, artísticos o deportivos de cualquie
 
 XI.- Las instalaciones y establecimientos de cualquier clase en ferias populares;
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 144.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría y las autoridades municipales correspondientes, en materia de contaminación atmosférica, en el ámbito de su competencia, tendrán las siguientes atribuciones:
 
@@ -2585,27 +2585,27 @@ IX.- Formularán y aplicarán, con base en las Normas Oficiales Mexicanas y esta
 
 X.- Ejercerán las demás facultades que les confieren las disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 En el ámbito de competencia de la Secretaría, tanto para las fuentes fijas o móviles de contaminación atmosférica, será obligatoria la verificación, de acuerdo con los criterios que así se establezcan en el reglamento correspondiente, determinando el número de verificaciones anuales dependiendo el grado de riesgo de las actividades industriales o de servicios de que se trate, las cuales nunca podrán ser inferiores de una al año.
 
 Asimismo, la Secretaría llevará un padrón de empresas cuyas actividades se consideren como contaminantes, a efecto de dar cumplimiento a lo previsto en el párrafo anterior.
 
-*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN III], P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección VI · De los Centros de Verificación
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
+*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN III], P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 145 A.
 
-La Secretaría pondrá en marcha un sistema de información y comunicación del programa de verificación vehicular el que deberá señalar los tiempos y calendarios para su implementación, así como la ubicación de todos los centros autorizados.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
+La Secretaría pondrá en marcha un sistema de información y comunicación del programa de verificación vehicular el que deberá señalar los tiempos y calendarios para su implementación, así como la ubicación de todos los centros autorizados.
+
 ###### Artículo 145 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría autorizará, regulará y supervisará la operación de los centros de verificación de fuentes móviles de competencia estatal;
 
@@ -2623,141 +2623,141 @@ El programa de instalación de los Centros de Verificación Vehicular y su funci
 
 En todo caso, el programa referido dará inicio cuando las normas específicas de medición de contingencia ambiental lo justifiquen.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 C.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El reglamento establecerá los requisitos que deberá cumplir el solicitante para la autorización de centros de verificación vehicular.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 D.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Es obligación de la Secretaría realizar inspecciones periódicas con el propósito de regular el funcionamiento de la red de centros de verificación vehicular.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 145 E.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Una vez otorgada la concesión, el permisionario entregará a la Secretaría de Finanzas antes de 5 días hábiles una fianza que garantice ante la Secretaría el buen desempeño del servicio y el resguardo de la papelería oficial. Esta fianza deberá ser expedida por una institución autorizada por la cantidad equivalente a dos mil veces la UMA.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 F.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El permisionario deberá cubrir ante la Secretaría de Finanzas los derechos de concesión, determinados de acuerdo a la Ley de Ingresos del Estado.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 G.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El permiso para instalar y operar centros de verificación es personal y solo será transferible en caso de muerte. Tendrá una vigencia de tres años y se podrá renovar previo dictamen técnico favorable de la Secretaría.
 
 Para que surta efectos la transmisión de la propiedad a que se refiere el párrafo anterior deberá ser autorizada por la Secretaría.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 H.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El poseedor de la concesión podrá renunciar a ella ante la Secretaría y solicitar la cancelación de la fianza depositada.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 I.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 En los casos de que exista una renuncia o una clausura para la operación de algún centro, la Secretaría procederá a realizar nueva convocatoria y los dictámenes correspondientes con la finalidad de cubrir la concesión vacante.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 J.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría extenderá nuevas autorizaciones sólo para la instalación de nuevos centros que atiendan el incremento del parque vehicular registrado en el Estado o para garantizar la cobertura del servicio.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 K.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El Centro de verificación tendrá prohibido utilizar equipos de medición viejos, usados o reconstruidos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 L.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El Centro debe contar con los equipos completos de verificación para cada una de las líneas de atención disponibles, estos deben ser nuevos y estar homologados por la Secretaría conforme a lo estipulado en las normas de verificación; así mismo, cada uno debe estar dotado con la suficiente cantidad de gases de calibración para pruebas de concentraciones baja y media CAM 97 sin concentración de Nox, gases que se abastecerán de proveedores autorizados conforme a lo establecido en la Ley Federal sobre Metrología y Normalización; y, cerciorarse de que la certificación de la calibración de los analizadores de los equipos de verificación se realice conforme a los procedimientos establecidos en las Normas Oficiales Mexicanas.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 M.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los equipos deberán generar bases de datos con información de la verificación en formato de solo lectura, incluyendo las lecturas realizadas segundo a segundo, de todos los parámetros que intervienen en la prueba, los datos del vehículo y el resumen de los resultados de la prueba con las lecturas corregidas, así como la información de los eventos, fallas del equipo y los algoritmos de seguridad. Así mismo deben contar con un sistema electrónico permanente que transmita en tiempo real, los datos generados por las verificaciones realizadas, así como las imágenes del proceso de verificación mediante una cámara de video o a través de una conexión virtual del servidor de comunicación del Centro a los servidores de la Secretaría.
 
 El concesionario del centro de verificación estará obligado a remitir mensualmente a la Secretaría un reporte detallado de las incidencias y mantenimiento efectuado al equipo de verificación.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 N.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Las actualizaciones del sistema operativo de los equipos, deberán ser autorizadas por la Secretaría, quien podrá establecer nuevos requerimientos y aplicaciones a los permisionarios y a los proveedores de equipos autorizados, para lo cual los interesados deberán entregar una solicitud por escrito que incluya la justificación, adjuntando copia del expediente. El personal autorizado de la Secretaría llevará a cabo la supervisión en sitio de dicha actualización y una vez que se compruebe que la comunicación con el sistema central de control de verificaciones no fue afectada, la aprobará.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 Ñ.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El personal que labore en la verificación de emisiones deberá estar destinado exclusivamente a esa tarea y será distinto al que labore en otras áreas de los centros; así mismo, deberá contar con una capacitación que lo acredite como técnico verificador.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 145 O.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 En caso de dar de baja a técnicos verificadores, el concesionario informará por escrito a la Secretaría en un plazo máximo de tres días hábiles, asimismo deberá registrar al personal de nuevo ingreso y acreditar su capacitación como técnico verificador. De igual forma, se deberán actualizar los datos en caso de darse de baja algún otro personal.
 
-*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN IV], P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección VII · Del Proceso de Verificación Vehicular
 
-*REFORMADO Y REUBICADO, P.O. 4 DE JULIO DE 2007*
+*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN IV], P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 146.
 
-La Secretaría tiene la responsabilidad de difundir ampliamente los calendarios oficiales así como los costos, multas y recargos. Los centros de verificación realizarán su propia promoción dando a conocer al público las circunstancias y los términos delineados por la Secretaría.
+*REFORMADO Y REUBICADO, P.O. 4 DE JULIO DE 2007*
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
+La Secretaría tiene la responsabilidad de difundir ampliamente los calendarios oficiales así como los costos, multas y recargos. Los centros de verificación realizarán su propia promoción dando a conocer al público las circunstancias y los términos delineados por la Secretaría.
 
 ###### Artículo 146 A.
 
-El propietario o conductor del vehículo deberán cubrir al centro de verificación la tarifa autorizada por la Secretaría dentro del plazo señalado y acudir al centro de verificación, para que le realicen las pruebas necesarias para obtener el certificado de verificación y el holograma respectivo.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
+El propietario o conductor del vehículo deberán cubrir al centro de verificación la tarifa autorizada por la Secretaría dentro del plazo señalado y acudir al centro de verificación, para que le realicen las pruebas necesarias para obtener el certificado de verificación y el holograma respectivo.
+
 ###### Artículo 146 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Cuando los vehículos no aprueben la verificación, el personal del Centro entregará al propietario o conductor la constancia de rechazo con las anomalías detectadas, contando éste con un plazo de quince días hábiles para corregir los desperfectos señalados y someter al vehículo a una segunda verificación en el mismo centro, sin costo adicional.
 
 Si nuevamente resulta necesaria una verificación por tercera vez, ésta tendrá un costo adicional a la tarifa establecida, de tal manera que los intentos de verificación pares, dentro del término de quince días que señala el párrafo anterior, serán gratuitos, mientras que los intentos nones se realizarán previo pago del importe de la tarifa por el servicio de verificación.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 C.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los permisionarios de los centros de verificación pagarán previamente a la Secretaría de Finanzas el importe por el número de certificados de verificación y calcomanías autorizadas por la Secretaría, y es su obligación y responsabilidad, el resguardo y uso correcto de los mismos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 D.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El permisionario podrá adquirir nuevos certificados con holograma y constancias de rechazo, exclusivamente en la Secretaría comprobando haber expedido cuando menos el ochenta por ciento de la papelería oficial en su poder. La solicitud deberá tener el membrete del centro.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 E.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La solicitud para la adquisición de papelería oficial se presentará por escrito, adjuntando el informe sobre el estado de expedición de certificados y constancias de rechazo en poder del centro, así como la certificación vigente de calibración de los equipos.
 
 Los permisionarios deberán adquirir como mínimo cien certificados, y como máximo mil certificados con holograma, al costo que establezca la Secretaría.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 F.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los permisionarios presentarán a la Secretaría un informe sobre el proceso en la expedición de certificados con holograma y constancias de rechazo, dentro de los primeros cinco días hábiles de cada mes, en el formato oficial que la misma establezca, debiendo anexar lo siguiente:
 
@@ -2771,15 +2771,15 @@ IV. Datos electrónicos como disquetes que contengan la información procesada.
 
 V. Entregar la documentación e información que le sea requerida por el personal de la Secretaría, en el desahogo de visitas de inspección y revisión de los equipos de verificación; (sic)
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 G.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El permisionario debe dar aviso inmediato a la Secretaría, cuando los propietarios o conductores presenten documentos alterados o aparentemente falsificados, absteniéndose de verificar el vehículo de que se trate; (sic)
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 H.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los certificados de verificación vehicular se elaborarán por triplicado para cada vehículo y deberán contener:
 
@@ -2801,29 +2801,29 @@ VIII. Número de placas del vehículo verificado; y
 
 IX. Los demás que determine la Secretaría.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 I.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La información impresa en los certificados deberá ser llenada exclusivamente en el equipo de cómputo del analizador de gases con el que se opera. Los certificados no serán válidos si presentan tachaduras, enmendaduras o alguna otra anomalía.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 J.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 A cada propietario deberá entregarse un certificado que deberá conservar hasta el siguiente periodo de verificación, para entregarlo al Centro con el fin de obtener el nuevo certificado.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 K.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 El certificado que corresponde a la Secretaría será remitido mediante informe mensual o antes si el Centro requiere reabastecerse de certificados para seguir operando; a éste deberá adjuntarse el certificado de la verificación anterior o el comprobante del pago de la multa y copia de la tarjeta de circulación del vehículo.
 
 El certificado que corresponde al permisionario, se conservará en el Centro para resguardo y aclaraciones relacionadas con el servicio de verificación; así como para la emisión de copias del mismo en caso de extravío del certificado por parte del usuario, haciendo constar que es copia fiel de los certificados que obran en sus archivos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 L.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Es obligación del concesionario brindar siempre un buen trato al público en el servicio incluyendo:
 
@@ -2845,9 +2845,9 @@ VIII. Instalar un buzón de quejas y sugerencias del servicio, así como un piza
 
 IX. Mantener las instalaciones del centro siempre limpias, tener pintadas las paredes con los colores e imágenes que indique la Secretaría y dar mantenimiento a las mismas.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 146 M.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Será obligación de los concesionarios el cumplir oportunamente con los programas dictados por la Secretaría y se hará acreedor a las sanciones que se marquen, cualquier desinterés o morosidad para el cumplimiento de las mismas, para tal efecto debe:
 
@@ -2865,69 +2865,69 @@ VI. Los permisionarios deberán guardar un archivo con los expedientes de los ve
 
 VII. Los permisionarios y su personal, no deberán expedir certificados, hologramas y constancias de rechazo que pertenezcan a otros Centros.
 
-*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN V], P.O. 9 DE DICIEMBRE DE 2015*
-
 ##### Sección VIII · De la Inspección y Vigilancia a los Centros de Verificación
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
+*REFORMADA SU NUMERACIÓN [ANTES SECCIÓN V], P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 146 N.
 
-La Secretaría realizará la supervisión de todos los centros de Verificación Vehicular a través de su personal acreditado mediante visitas de inspección, con el fin de comprobar que su operación y funcionamiento se realice en estricto cumplimiento a lo dispuesto en la Ley, las Normas Oficiales Mexicanas, Normas Técnicas Ecológicas Estatales, circulares, Manuales de Procedimientos y demás ordenamientos aplicables.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+La Secretaría realizará la supervisión de todos los centros de Verificación Vehicular a través de su personal acreditado mediante visitas de inspección, con el fin de comprobar que su operación y funcionamiento se realice en estricto cumplimiento a lo dispuesto en la Ley, las Normas Oficiales Mexicanas, Normas Técnicas Ecológicas Estatales, circulares, Manuales de Procedimientos y demás ordenamientos aplicables.
 
 ###### Artículo 146 Ñ.
 
-El personal acreditado por la Secretaría deberá identificarse de manera respetuosa al inicio de la visita de inspección exhibiendo una credencial vigente con fotografía, y la orden de inspección que debe dejar en original a la persona del Centro que atienda la diligencia.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+El personal acreditado por la Secretaría deberá identificarse de manera respetuosa al inicio de la visita de inspección exhibiendo una credencial vigente con fotografía, y la orden de inspección que debe dejar en original a la persona del Centro que atienda la diligencia.
 
 ###### Artículo 146 O.
 
-Los propietarios, responsables o personal operante que se encuentren en el Centro durante la visita de inspección, tendrán la obligación de permitir el acceso en todo momento de los inspectores a la información y dar facilidades para que realicen adecuadamente su labor.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+Los propietarios, responsables o personal operante que se encuentren en el Centro durante la visita de inspección, tendrán la obligación de permitir el acceso en todo momento de los inspectores a la información y dar facilidades para que realicen adecuadamente su labor.
 
 ###### Artículo 146 P.
 
-La Secretaría al realizar las visitas de inspección previa orden fundada y motivada, levantará un acta circunstanciada por duplicado de lo observado y practicado en la diligencia. Esta se levantará en presencia de dos testigos propuestos por la persona que atienda la diligencia, en caso de negarse a hacerlo, lo hará el inspector quien deberá firmarla.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+La Secretaría al realizar las visitas de inspección previa orden fundada y motivada, levantará un acta circunstanciada por duplicado de lo observado y practicado en la diligencia. Esta se levantará en presencia de dos testigos propuestos por la persona que atienda la diligencia, en caso de negarse a hacerlo, lo hará el inspector quien deberá firmarla.
 
 ###### Artículo 146 Q.
 
-De toda Acta elaborada se dejará copia al personal que haya atendido la diligencia aunque este se haya negado a firmarla, lo que no afectará la validez de la misma, siempre y cuando se haga constar en la misma. Las Actas elaboradas deberán incluir el nombre, denominación o razón social del Centro inspeccionado, hora, día, mes y año en que se inicie y concluya la diligencia; municipio en que se practique la inspección, calle, numero, colonia, teléfono u otra forma de poder comunicarse con la Secretaría; nombre y domicilio de los testigos; nombre y cargo del inspector; datos relativos a la inspección; declaración de con quien se entendió la diligencia en caso de así desearlo; nombre y firma de todas las personas que participaron.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+De toda Acta elaborada se dejará copia al personal que haya atendido la diligencia aunque este se haya negado a firmarla, lo que no afectará la validez de la misma, siempre y cuando se haga constar en la misma. Las Actas elaboradas deberán incluir el nombre, denominación o razón social del Centro inspeccionado, hora, día, mes y año en que se inicie y concluya la diligencia; municipio en que se practique la inspección, calle, numero, colonia, teléfono u otra forma de poder comunicarse con la Secretaría; nombre y domicilio de los testigos; nombre y cargo del inspector; datos relativos a la inspección; declaración de con quien se entendió la diligencia en caso de así desearlo; nombre y firma de todas las personas que participaron.
 
 ###### Artículo 146 R.
 
-Los visitados tendrán derecho a formular observaciones en el acto de la diligencia y presentar pruebas por escrito en relación con los hechos contenidos en el Acta durante los cinco días hábiles posteriores a la entrega del acta de inspección.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+Los visitados tendrán derecho a formular observaciones en el acto de la diligencia y presentar pruebas por escrito en relación con los hechos contenidos en el Acta durante los cinco días hábiles posteriores a la entrega del acta de inspección.
 
 ###### Artículo 146 S.
 
-Una vez realizada la inspección, la Secretaría deberá emitir un Acuerdo al concesionario, señalando las medidas urgentes y/o inmediatas que se deben aplicar en el Centro dentro de un plazo de 45 días para subsanar las deficiencias detectadas.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
+
+Una vez realizada la inspección, la Secretaría deberá emitir un Acuerdo al concesionario, señalando las medidas urgentes y/o inmediatas que se deben aplicar en el Centro dentro de un plazo de 45 días para subsanar las deficiencias detectadas.
 
 ###### Artículo 146 T.
 
-Transcurrido el plazo otorgado para implementar las medidas requeridas, la Secretaría emitirá una Resolución Administrativa en donde se impongan las sanciones correspondientes y/o en su caso levantar o adicionar medidas urgentes.
-
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
+Transcurrido el plazo otorgado para implementar las medidas requeridas, la Secretaría emitirá una Resolución Administrativa en donde se impongan las sanciones correspondientes y/o en su caso levantar o adicionar medidas urgentes.
+
 ###### Artículo 146 U.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Siguiendo lo establecido en la Ley y con base en los resultados de la inspección, se aplicarán las medidas y/o sanciones que procedan de acuerdo a lo previsto en la presente Ley y su respectivo reglamento.
 
 #### Capítulo II · Prevención y Control de la Contaminación del Agua y de los Ecosistemas Acuáticos
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 147.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Para la prevención y control de la contaminación del agua se considerarán los siguientes criterios:
 
@@ -2945,9 +2945,9 @@ VI.- El aprovechamiento sustentables de los ecosistemas acuáticos; y
 
 VII.- La protección de suelos, áreas boscosas, selváticas, el mantenimiento de caudales básicos de las corrientes de agua y la capacidad de los acuíferos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 147 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los criterios para el aprovechamiento sustentable y la prevención y control de la contaminación del agua serán considerados en:
 
@@ -2965,9 +2965,9 @@ V.- Los convenios que se celebren con la Federación para entrega de agua en blo
 
 Para garantizar el uso sustentable de las aguas de jurisdicción estatal o que se tengan asignadas por la Federación en los términos de la Ley y de los convenios o acuerdos de coordinación que se celebren; quedan sujetas a regulación estatal las actividades de nueva creación descritas en la presente Ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 149.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Corresponde a la Secretaría:
 
@@ -2993,9 +2993,9 @@ V.- Llevar y actualizar el registro de las descargas a las redes de drenaje y al
 
 VI.- Llevar y actualizar el registro de descargas a las redes de drenaje y alcantarillado que administren, el que será integrado al Registro Nacional de Descargas a cargo de la Secretaría del Medio Ambiente, Recursos Naturales y Pesca.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 151.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Con el propósito de asegurar la disponibilidad del agua y abatir los niveles de dispendio, las autoridades competentes promoverán el ahorro y uso eficiente del agua, el tratamiento de aguas residuales y su aprovechamiento. Para tal efecto la Secretaría deberá:
 
@@ -3027,9 +3027,9 @@ El otorgamiento de asignaciones, concesiones o permisos para la explotación, us
 
 Cuando se determine el monto de los derechos correspondientes a la prestación de los servicios públicos de agua potable y alcantarillado, se considerará el costo del tratamiento que resulte necesario.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 155.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Todas las descargas de aguas residuales a los sistemas de drenaje y alcantarillado de los centros de población, deberán satisfacer los requisitos y condiciones señalados en el reglamento, Normas Oficiales Mexicanas, Normas Técnicas Ambientales y criterios ecológicos correspondientes, así como los que se señalen en las condiciones particulares de descarga que fijen las autoridades federales, o la Secretaría, según sea el caso.
 
@@ -3075,17 +3075,17 @@ La información que se recabe deberá ser incorporada al Sistema Nacional de Inf
 
 #### Capítulo III · Prevención y Control de la Contaminación Visual y de la Generada por Ruido, Vibraciones, Energía Térmica, Energía Lumínica y Olores
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 163.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Se prohíbe la emisión de ruidos, vibraciones, energía térmica o lumínica y olores, en cantidades que excedan los límites máximos permisibles contenidos en las Normas Oficiales Mexicanas, así como en contravención a lo establecido en el reglamento de esta Ley, criterios y normas técnicas ambientales que para tales efectos expida la Secretaría.
 
 En la construcción de obras o instalaciones que generen energía térmica, lumínica, ruido o vibraciones, así como la operación o funcionamiento de las existentes deberán llevarse a cabo acciones preventivas y correctivas para evitar los efectos nocivos de dichos contaminantes en el equilibrio ecológico y el ambiente.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria, con la participación de la sociedad civil según lo establecido en la presente Ley, determinará las zonas en la Entidad que tengan un valor escénico o de paisaje y regulará y autorizará los tipos de obras o actividades que se pueden realizar con el propósito de evitar su deterioro.
 
@@ -3095,9 +3095,9 @@ Los municipios deberán expedir disposiciones que regulen obras, actividades y a
 
 Corresponde al Estado y los Ayuntamientos, en su ámbito de competencia establecer las disposiciones y medidas necesarias para evitar la generación de contaminación por ruido, vibraciones, energía térmica, energía lumínica, olores y contaminación visual, generadas en industrias de competencia Estatal, así como establecimientos mercantiles y de servicios de competencia del ayuntamiento. Para este efecto llevarán a cabo los actos necesarios de inspección, vigilancia y aplicación de medidas a fin de exigir el cumplimiento de las disposiciones en la materia.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 166.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria asesorará y apoyará a los Municipios en el cumplimiento de las disposiciones contenidas en este Capítulo.
 
@@ -3157,9 +3157,9 @@ Toda descarga, depósito o infiltración de materiales contaminantes en los suel
 
 La generación, manejo y disposición final de los residuos de lenta degradación deberá sujetarse a lo que dispongan las normas aplicables.
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 172 A.
+
+*ADICIONADO, P.O. 3 DE JUNIO DE 2019*
 
 Dentro del ámbito territorial del Estado queda prohibido que se entregue al consumidor, ya sea a título gratuito, de manera onerosa o con motivo de cualquier acto comercial, bolsas de plástico que no cumplan con las normas oficiales mexicanas que determinen los criterios en materia de eficiencia ambiental y tecnológica, y en materia de generación, manejo y disposición final de residuos sólidos; así como con los Criterios y Normas de Producción Sustentable que al efecto emita la Secretaría.
 
@@ -3183,17 +3183,17 @@ En el caso de que en la producción de bolsas se utilice un aditivo que sea inco
 
 El Ejecutivo del Estado y los Ayuntamientos regularán la realización de actividades riesgosas, cuando éstas afecten el equilibrio ecológico de los ecosistemas o al ambiente de la entidad en general o del municipio correspondiente.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 174.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría establecerá mediante Acuerdo que será publicado en el Periódico Oficial del Estado, la clasificación de las actividades que deban considerarse riesgosas.
 
 Dicha clasificación estará determinada por las características de peligrosidad de los materiales que involucren, considerando además los volúmenes de manejo de acuerdo a la cantidad de reporte.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 175.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría promoverá que en la determinación de los usos de suelo se especifiquen las zonas en las que se permita el establecimiento de industrias, comercios o servicios considerados riesgosos por la gravedad de los efectos que puedan generar en los ecosistemas o en el ambiente tomándose en consideración:
 
@@ -3207,9 +3207,9 @@ IV.- La infraestructura existente y necesaria para la atención de contingencias
 
 V.- Los impactos que tendría un posible evento extraordinario en la población y recursos naturales.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 176.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Quienes pretendan realizar actividades riesgosas, requerirán previamente de una autorización por parte de la Secretaria. Para obtener la autorización a la que se refiere el presente artículo, los interesados deberán presentar ante la Secretaria un estudio de riesgo, el cual deberá contener como mínimo:
 
@@ -3231,9 +3231,9 @@ II. Incorporar equipos de seguridad.
 
 #### Capítulo VI · Del Manejo y Disposición Final de los Residuos Domésticos e Industriales
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 178.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Corresponden a la Secretaria las siguientes facultades en materia de manejo y disposición de residuos domésticos e industriales:
 
@@ -3281,15 +3281,15 @@ V.- Ejercer las demás atribuciones que esta Ley les confiera en la materia.
 
 Para el manejo y disposición final de residuos domésticos e industriales, los municipios podrán coordinarse o asociarse en la creación de organismos operadores, sentando ellos mismos los lineamientos para su funcionamiento y administración que conlleven a la mejor prestación de sus servicios públicos en la materia.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Articulo 180 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Los habitantes del Estado de Nayarit, las empresas, establecimientos mercantiles, instituciones públicas y privadas, dependencias gubernamentales y en general todo generador de residuos urbanos y de manejo especial, que sean entregados a los servicios de limpia, tienen la obligación de separarlos desde la fuente, con el fin de facilitar su disposición ambientalmente adecuada y ponerlos a disposición de los prestadores del servicio de recolección, o llevarlos a los centros de acopio de residuos susceptibles de reciclado, según corresponda y de conformidad con lo que establezcan las autoridades municipales correspondientes.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 181.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria promoverá el establecimiento de planes de manejo para facilitar la devolución y acopio de productos de consumo que, al desecharse, se convierten en residuos, a fin de que sean enviados a instalaciones en las cuales se sometan a procesos que permitan su aprovechamiento o, de ser el caso, a empresas autorizadas a tratarlos o disponerlos en sitios de confinamiento.
 
@@ -3297,15 +3297,15 @@ Los planes de manejo a los que hace referencia el párrafo anterior, también po
 
 Estos planes de manejo deberán ser acordes a lo previsto en la Ley General y en los ordenamientos que de ella deriven.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Articulo 181 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Las autoridades municipales, en el marco de sus respectivas competencias, instrumentarán sistemas de separación de los residuos sólidos urbanos y de manejo especial, distinguiendo entre orgánicos e inorgánicos, conforme a las disposiciones de esta Ley, su reglamento y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 182.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Toda persona que realice actividades por las que se generen, almacenen, recolecten, transporten, traten, usen, reusen, reciclen o dispongan de residuos, deberá obtener autorización del municipio que corresponda y sujetarse a lo dispuesto por esta ley y elaborar un programa de minimización de los residuos que genere, el cual deberá de ser presentado ante la Secretaria para su aprobación.
 
@@ -3313,21 +3313,21 @@ Toda persona que realice actividades por las que se generen, almacenen, recolect
 
 Los residuos que se generen en los procesos industriales de producción que puedan tener un valor en el mercado, no podrán ser almacenados por un periodo mayor a 60 días naturales, sin que se les dé un reuso, reciclaje, tratamiento o puedan ser comercializados como subproductos.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 184.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria y los Ayuntamientos llevarán el inventario de rellenos sanitarios o depósitos de residuos domésticos e industriales, así como de las fuentes generadoras.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 185.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Los Ayuntamientos informarán a la Secretaria respecto de los sitios de depósito de residuos domésticos e industriales o en los que se ubiquen los rellenos sanitarios, fuentes generación y volúmenes generados, con la finalidad de que éste integre dicha información al Sistema de Información Ambiental del Estado.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 185 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Las autoridades municipales instrumentarán campañas permanentes para fomentar la separación de residuos sólidos urbanos y de manejo especial desde su fuente, para facilitar la implantación de sistemas para la gestión integral de dichos residuos, conforme a los lineamientos que establezca la Secretaría.
 
@@ -3343,15 +3343,15 @@ La competencia de los municipios en esta materia se circunscribirá a los casos 
 
 #### Capítulo I · Mecanismos de Participación Social
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 187.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Toda persona tiene derecho a de un ambiente sano y ecológicamente equilibrado; y podrá intervenir activamente en su comunidad para la defensa y conservación del medio ambiente en los términos de esta ley, haciendo uso de los derechos que la misma le confiere. La Secretaría y los Gobiernos Municipales, promoverán la participación y corresponsabilidad de la sociedad en los procesos de formulación y aplicación de la política ambiental y sus instrumentos, en acciones de información y vigilancia, y en general, en las acciones ecológicas que emprenda.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 188.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Para los efectos del artículo anterior, la Secretaría, en coordinación con los Gobiernos Municipales:
 
@@ -3389,27 +3389,27 @@ VI.- Propondrá a las Comisiones Municipales de Ecología, mecanismos adecuados 
 
 VII. Concertará acciones e inversiones económicas con los sectores, social y privados y con las instituciones académicas y organizaciones sociales, pueblos indígenas y comunidades rurales, y demás personas físicas o morales interesadas, para la preservación y restauración del equilibrio ecológico y la protección al ambiente.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 188 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría y los Gobiernos Municipales, en su esfera de competencias, integrarán órganos de consulta, en los que participarán entidades y dependencias de la administración pública, instituciones académicas y organizaciones sociales y empresariales. Dichos órganos tendrán funciones de asesoría, evaluación y seguimiento y podrán emitir las opiniones y observaciones que estimen pertinentes. Su organización y funcionamiento se sujetará a los acuerdos que para el efecto expidan el Ejecutivo del Estado, la Secretaría y los gobiernos municipales, según corresponda.
 
 Cuando la Secretaría y los Gobiernos Municipales deban de resolver un asunto sobre el cual, los órganos de consulta hubiesen emitido una opinión, deberán expresar los casos de aceptación o rechazo de dicha opinión.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 9 DE DICIEMBRE DE 2015*
-
 #### Capítulo II · Consejo Estatal de Protección al Ambiente y Cambio Climático
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 9 DE DICIEMBRE DE 2015*
 
 ###### Artículo 189.
 
-El Consejo Estatal de Protección al Ambiente y Cambio Climático, es un órgano de consulta y opinión de carácter permanente, cuyo principal objetivo es la concertación entre los sectores privado, social, académico y el gobierno; así como asesorar y guiar a la Comisión Intersecretarial de Cambio Climático en todo lo relacionado con el tema, y participar en la política ambiental estatal en los términos de esta ley y demás disposiciones aplicables.
-
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
+El Consejo Estatal de Protección al Ambiente y Cambio Climático, es un órgano de consulta y opinión de carácter permanente, cuyo principal objetivo es la concertación entre los sectores privado, social, académico y el gobierno; así como asesorar y guiar a la Comisión Intersecretarial de Cambio Climático en todo lo relacionado con el tema, y participar en la política ambiental estatal en los términos de esta ley y demás disposiciones aplicables.
+
 ###### Artículo 190.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 El Consejo Estatal se conformará por cinco miembros de reconocidos méritos y experiencia en el tema ecológico y de protección al ambiente, debiendo pertenecer al sector privado, social, y académico quedando integrado de la siguiente forma:
 
@@ -3421,9 +3421,9 @@ III. 3 Consejeros
 
 Sus miembros serán propuestos por el titular del Poder Ejecutivo del Estado y designados por el H. Congreso Estatal; el encargo que desempeñarán será honorífico. Durarán en su función tres años, con posibilidad de renovar su nombramiento.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
-
 ###### Artículo 190 A.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 El Consejo Estatal de Protección al Ambiente y Cambio Climático sesionará al menos dos veces por año, de acuerdo a las sesiones que celebre la Comisión Intersecretarial de Cambio Climático y en base a los temas que esta discuta.
 
@@ -3447,17 +3447,17 @@ Corresponderá a las Comisiones Municipales de Ecología, identificar las accion
 
 El funcionamiento de las Comisiones Municipales de Ecología, se sujetará al Reglamento Interior que para las mismas, expidan los Ayuntamientos, considerando los lineamientos del Consejo Estatal de Protección al Ambiente.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
-
 ###### Artículo 191 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
 
 Las Comisiones Municipales de Ecología podrán generar programas para informar sobre la importancia y beneficios de la construcción de azoteas verdes, y asimismo, podrán promover proyectos para otorgar estímulos fiscales a las personas que las realicen.
 
 #### Capítulo IV · Derecho a la Información Ambiental
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 192.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria desarrollará un Sistema Estatal de Información Ambiental y de Recursos Naturales, que tendrá por objeto registrar, organizar, actualizar y difundir la información ambiental estatal, que estará disponible para su consulta y que se coordinará y complementará, en lo posible, con información del Sistema de Cuentas Nacionales a cargo del Instituto Nacional de Estadística, Geografía e Informática.
 
@@ -3465,21 +3465,21 @@ En dicho sistema, la Secretaria deberá integrar, entre otros aspectos, informac
 
 La Secretaría reunirá informes y documentos relevantes que resulten de las actividades científicas, académicas, trabajos técnicos o de cualquier otra índole en materia ambiental y de preservación de recursos naturales, realizados en el Estado de Nayarit, y en general en todo el país, por personas físicas o morales, nacionales o extranjeras, los que serán remitidos al Sistema de Información Ambiental del Estado.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 193.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria en coordinación con los gobiernos municipales, deberá elaborar y publicar en un período que no podrá exceder los dos años, un informe detallado de la situación general existente en el Estado en materia de equilibrio ecológico y protección al ambiente.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 194.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria editará trimestralmente, una gaceta en la que se publicarán las disposiciones jurídicas, Normas Oficiales Mexicanas, normas técnicas, criterios ambientales, decretos, reglamentos, acuerdos y demás actos administrativos, así como información de interés general en materia ambiental, que se publiquen por el gobierno federal o estatal, así como los documentos internacionales en materia ambiental de interés para México, independientemente de su publicación en el Diario Oficial de la Federación, Periódico Oficial del Estado o en otros órganos de difusión. Igualmente en dicha gaceta se publicará información oficial relacionada con espacios naturales protegidos y la preservación y el aprovechamiento sustentable de los recursos naturales.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 195.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Toda persona tendrá derecho a que la Secretaría y los Gobiernos Municipales, según corresponda pongan a su disposición la información ambiental que les soliciten, en los términos previstos por las leyes.
 
@@ -3503,9 +3503,9 @@ IV.- Se trate de información sobre inventarios e insumos y tecnologías de proc
 
 V. Las demás disposiciones contenidas en la Ley de Transparencia y Acceso a la Información Pública del Estado de Nayarit.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 197.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria deberá responder por escrito a los solicitantes de información ambiental en los plazos y formas contenidos en la Ley de Transparencia y Acceso a la Información pública del Estado de Nayarit.
 
@@ -3599,9 +3599,9 @@ La representación de las personas físicas o morales para formular solicitudes,
 
 Sin perjuicio de lo anterior, el interesado o su representante legal mediante escrito firmado podrá autorizar a la persona o personas que estime pertinente para oír y recibir notificaciones, realizar trámites, gestiones y comparecencias que fuesen necesarios para la tramitación de tal procedimiento, incluyendo la interposición de recursos administrativos.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 208 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Las promociones deberán hacerse por escrito, en el que se precisará el nombre, denominación o razón social de quien o quienes promuevan, en su caso, de su representante legal, domicilio para oír y recibir notificaciones dentro de la jurisdicción territorial de la autoridad competente, así como nombre de la persona o personas autorizadas para recibirlas, la petición que se formula, los hechos o razones que dan motivo a la petición, el órgano administrativo a que se dirigen y lugar y fecha de su emisión. El escrito deberá estar firmado por el interesado o su representante legal, a menos que no sepa o no pueda firmar, caso en el cual, se imprimirá su huella digital.
 
@@ -3631,17 +3631,17 @@ En los plazos establecidos por periodos se computarán todos los días; cuando s
 
 Si el último día del plazo es inhábil, se prorrogará hasta el día siguiente hábil.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 212.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Las diligencias o actuaciones se efectuarán conforme a los horarios, que cada dependencia o entidad previamente establezca y publique en el Periódico Oficial del Estado, y en su defecto, las comprendidas entre las 8:00 y las 18:00 hora. Una diligencia iniciada en horas hábiles podrá concluirse en hora inhábil sin afectar su validez.
 
 En caso de urgencia o de existir causa justificada, podrán habilitar horas inhábiles cuando la persona con quien se vaya a practicar la diligencia realice actividades objeto de investigación en tales horas.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 213.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Sin perjuicio de lo establecido en otras leyes, de oficio o a petición de parte interesada, se podrá ampliar los términos y plazos establecidos, sin que dicha ampliación exceda en ningún caso de la mitad del plazo previsto originalmente, cuando así lo exija el asunto y no se perjudiquen los derechos de los interesados o de terceros.
 
@@ -3663,9 +3663,9 @@ Tratándose de actos distintos a requerimientos de informes, citaciones o notifi
 
 La resolución administrativa definitiva podrá notificarse al interesado por medio de correo certificado o mensajería, en ambos casos con acuse de recibo, siempre y cuando los solicitantes hubieran manifestado su consentimiento y hayan adjuntado al promover el trámite el comprobante de pago del servicio respectivo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 215.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Las notificaciones personales, se harán en el domicilio del interesado o en el último domicilio que la persona a quien se deba notificar haya señalado ante los órganos administrativos en el procedimiento administrativo de que se trate. En todo caso, el notificador deberá cerciorarse del domicilio del interesado y deberá entregar copia del acto que se notifique y señalar la fecha y hora en que la notificación se efectúa, recabando el nombre y firma de la persona con quien se entienda la diligencia. Si ésta se niega a firmar, se hará constar en el acta de notificación, sin que ello afecte su validez.
 
@@ -3677,9 +3677,9 @@ De las diligencias en que conste la notificación, el notificador tomará razón
 
 Cuando las leyes respectivas así lo determinen, y se desconozca el domicilio de los titulares de los derechos afectados, tendrá efectos de notificación personal la segunda publicación del acto respectivo en el Periódico Oficial del Estado.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 215 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Las notificaciones por estrado se fijarán por un término no menor a diez días hábiles y mediante acuerdo previo se hará constar en los autos del procedimiento de que se trate.
 
@@ -3715,9 +3715,9 @@ En ningún caso se podrán rechazar los escritos en las unidades de recepción d
 
 Cuando en cualquier estado del procedimiento se considere que alguno de los actos no reúne los requisitos necesarios, el órgano administrativo lo pondrá en conocimiento de la parte interesada, concediéndole un plazo de cinco días para su cumplimiento, Los (sic) interesados que no cumplan con lo dispuesto en este artículo, se les podrá declarar la caducidad del ejercicio de su derecho, en los términos previstos en la presente Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 221.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Iniciado el procedimiento, el órgano administrativo podrá adoptar las medidas de seguridad establecidas en la presente ley para asegurar la eficacia de la resolución que pudiera recaer, si existieren suficientes elementos de juicio para ello.
 
@@ -3727,9 +3727,9 @@ Las autoridades correspondientes ante quienes se inicie o se tramite cualquier p
 
 #### Capítulo VI · De la Tramitación
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 223.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 En el despacho de los expedientes se guardará y respetará el orden riguroso de tramitación en los asuntos de la misma naturaleza, se le designara un número progresivo al asunto o expediente que en su caso se forme, que incluirá la referencia al año al que se inicia. El numero se anotara en todas las promociones y actuaciones que se produzcan respecto del mismo asunto o expediente; la alteración del orden sólo podrá realizarse cuando exista causa debidamente motivada de la que quede constancia.
 
@@ -3837,21 +3837,21 @@ En aquellos casos en que medie una situación de emergencia o urgencia, debidame
 
 Disposiciones Generales
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 239.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Las disposiciones de este título se aplicarán en la realización de actos de inspección y vigilancia, ejecución de medidas de seguridad, determinación de infracciones administrativas, procedimientos y recursos administrativos, cuando se trate de asuntos de competencia estatal o municipal regulados por esta Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 240.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La autoridad ambiental realizará los actos de inspección y vigilancia del cumplimiento de las disposiciones contenidas en el presente ordenamiento, así como de las que del mismo se deriven.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 241.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaria, en el ámbito de su competencia podrá realizar, por conducto de personal debidamente autorizado, visitas de inspección, sin perjuicio de otras medidas previstas en las leyes que puedan llevar a cabo para verificar el cumplimiento de este ordenamiento.
 
@@ -3859,9 +3859,9 @@ Dicho personal, al realizar las visitas de inspección, deberá contar con el do
 
 La visita de inspección se podrá llevar a cabo sin necesidad de que preceda notificación personal ni citatorio con cualquier persona que se encuentre en el lugar de la visita.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 242.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 En las prácticas de inspección que se realicen: será suficiente que en la orden de inspección se establezca:
 
@@ -3873,9 +3873,9 @@ C) El lugar, zona o región en donde se practique la inspección; y
 
 D) El objeto y alcance de la diligencia.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 242 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 En los casos en que el personal autorizado por la Secretaria durante los recorridos de vigilancia tenga conocimiento de cualquier violación a los preceptos de la legislación ambiental, este personal podrá actuar sin guardar las formalidades que requiere un acto de inspección, generando acta circunstanciada en la que se asienten los hechos u omisiones que dieron origen a la violación y/o comisión del delito, e incluso podrá imponer alguna o algunas de las medidas de seguridad que contempla el presente ordenamiento y posteriormente turnar las constancia a la autoridad respectiva.
 
@@ -3889,9 +3889,9 @@ En caso de negativa o de que los designados no acepten fungir como testigos, el 
 
 En los casos en que no fuera posible encontrar en el lugar de la visita persona que pudiera ser designada como testigo, el personal actuante deberá asentar esta circunstancia en el acta administrativa que al efecto se levante, sin que ello afecte la validez de la misma.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 244.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 En toda visita de inspección se levantará acta, en la que se harán constar en forma circunstanciada los hechos u omisiones que se hubiesen presentado durante la diligencia, circunstanciando además el cumplimiento de las formalidades legales y constitucionales correspondientes, haciendo constar:
 
@@ -3913,9 +3913,9 @@ VIII. Declaración del visitado, si quisiera hacerla; y
 
 IX. Nombre y firma de quienes intervinieron en la diligencia, incluyendo los de quien la hubiesen llevado a cabo.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 244 A.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Concluida la inspección, se dará oportunidad a la persona con la que se entendió la diligencia para que en el mismo acto formule observaciones en relación con los hechos u omisiones asentados en el acta respectiva, y para que ofrezca las pruebas que considere convenientes o haga uso de ese derecho en el término de cinco días siguientes a la fecha en que la diligencia se hubiere practicado.
 
@@ -3923,9 +3923,9 @@ A continuación se procederá a firmar el acta por la persona con quien se enten
 
 Si la persona con quien se entendió la diligencia o los testigos, se negasen a firmar el acta, o el interesado se negase a aceptar copia de la misma, dichas circunstancias se asentarán en ella, sin que esto afecte su validez y valor probatorio.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 244 B.
+
+*ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
 Cuando exista riesgo de desequilibrio ecológico, o de daño o deterioro a los recursos naturales, casos de contaminación con repercusiones para los ecosistemas, sus componentes o para la salud pública, el personal autorizado por la Secretaria durante la visita de Inspección, podrá ordenar alguna o algunas de las medidas de seguridad establecidas en el articulo 251 de la presente Ley.
 
@@ -3937,9 +3937,9 @@ La persona con quien se entienda la diligencia estará obligada a permitir al pe
 
 La autoridad competente podrá solicitar el auxilio de la fuerza pública para efectuar la visita de inspección, cuando alguna o algunas personas obstaculicen o se opongan a la práctica de la diligencia, independientemente de las sanciones a que haya lugar.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 247.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Recibida el acta de inspección por la autoridad ordenadora, cuando así proceda por haber violaciones a la Ley, requerirá al interesado, mediante notificación personal, o por correo certificado con acuse de recibo, para que adopte de inmediato las medidas correctivas o de urgente aplicación necesarias para cumplir con las disposiciones de esta ley, sus reglamentos y demás aplicables, fundando y motivando el requerimiento para que dentro del término de quince días hábiles, contados a partir del día siguiente en que surta sus efectos dicha notificación, manifieste por escrito lo que a su derecho convenga y, en su caso, aporte las pruebas que considere procedentes, en relación con los hechos u omisiones que en la misma se hubieren asentado.
 
@@ -3949,9 +3949,9 @@ Admitidas y desahogadas las pruebas ofrecidas por el interesado, o habiendo tran
 
 Una vez recibidos los alegatos o transcurrido el término para presentarlos, la autoridad correspondiente procederá, dentro de los veinte días siguientes, a dictar por escrito la resolución respectiva, misma que se notificará al interesado, personalmente o por correo certificado con acuse de recibo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 249.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Recibida el acta de inspección, dictará resolución administrativa dentro de los quince días siguientes a la fecha de su recepción cuando:
 
@@ -3977,9 +3977,9 @@ En los casos en que proceda, la autoridad hará del conocimiento del Ministerio 
 
 #### Capítulo I · Medidas de Seguridad
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 251.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Cuando exista riesgo de desequilibrio ecológico, o de daño o deterioro a los recursos naturales, casos de contaminación con repercusiones para los ecosistemas, sus componentes o para la salud pública, la autoridad competente, fundada y motivadamente, podrá ordenar alguna o algunas de las siguientes medidas de seguridad:
 
@@ -4033,9 +4033,9 @@ En el caso de reincidencia, el monto de la multa podrá ser hasta por dos veces 
 
 Se considera reincidente al infractor que incurra más de una vez en conductas que impliquen infracciones a un mismo precepto, en un periodo de dos años, contados a partir de la fecha en que se levante el acta en que se hizo constar la primera infracción, siempre que ésta no hubiese sido desvirtuada.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 253 A.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 En caso de que durante el procedimiento de evaluación de la manifestación de impacto ambiental, informe preventivo o estudio de riesgo, o durante el acto de inspección y vigilancia o procedimiento administrativo, se detecte que existe falsedad u omisión en la información proporcionada, el promovente y prestador de servicios ambientales se considerarán corresponsales y a ambos se les impondrá una multa de veinte a mil veces la UMA.
 
@@ -4095,15 +4095,15 @@ En la determinación del valor de los bienes sujetos a remate o venta, la autori
 
 En ningún caso, los responsables de la infracción que hubiera dado lugar al decomiso podrán participar ni beneficiarse de los actos señalados en el artículo anterior de esta Ley, mediante los cuales se lleve a cabo la enajenación de los bienes decomisados.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 259.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría podrá promover ante las autoridades federales o locales competentes, con base en los estudios que haga para ese efecto, la limitación o suspensión de la instalación o funcionamiento de industrias, comercios, servicios, desarrollos urbanos, turísticos o cualquier actividad que afecte o pueda afectar el ambiente, los recursos naturales, o causar desequilibrio ecológico o pérdida de la biodiversidad.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2021*
-
 ###### Artículo 260.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2021*
 
 Los ingresos que se obtengan de las multas por infracciones a lo dispuesto en esta Ley, su reglamento y demás disposiciones que de ella se deriven, los que se obtengan del remate en subasta pública o la venta directa del decomiso de los instrumentos o bienes señalados en la presente Ley, así como los ingresos por los conceptos reconocidos en los artículos 92 y 113 D de esta Ley, se destinarán a la integración del Fondo Estatal, para desarrollar programas vinculados con la inspección, vigilancia, preservación, restauración y mejoramiento de la biodiversidad y el medio ambiente.
 
@@ -4133,9 +4133,9 @@ II.- Se exhiba garantía por el monto del valor de lo decomisado, el cual será 
 
 … (sic)
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
-
 ###### Artículo 263.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
 
 Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá interponerse el recurso administrativo de inconformidad o el juicio ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 
@@ -4145,9 +4145,9 @@ En caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 #### CAPÍTULO IV · De la Denuncia Popular
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 265.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
 
 Toda persona física o moral, grupos sociales, organizaciones no gubernamentales, asociaciones y sociedades podrán denunciar ante la Secretaría o ante los ayuntamientos, en el ámbito de sus respectivas competencias, las conductas o hechos u omisiones que produzcan o puedan producir desequilibrios ecológicos o daños al ambiente, que hayan contravenido las disposiciones de la presente Ley y de los demás ordenamientos que regulen materias relacionadas con la protección al ambiente y la preservación y restauración del equilibrio ecológico.
 
@@ -4193,15 +4193,15 @@ Cuando una denuncia popular no implique violaciones a la normatividad ambiental,
 
 En caso de que no se compruebe que los actos, hechos u omisiones denunciadas producen o pueden producir daños al ambiente o a los recursos naturales o contravengan las disposiciones de la presente Ley, la autoridad lo hará del conocimiento del denunciante, a efecto de que éste emita las observaciones que juzgue convenientes.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 268.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Si en la localidad no existiere representante de la Secretaría, la denuncia podrá presentarse ante la autoridad municipal que corresponda, debiéndose remitir con la mayor brevedad para su atención y tramite a la autoridad competente.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 269.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 La Secretaría en el ámbito de sus atribuciones, estará legitimado para iniciar las acciones que procedan ante las autoridades judiciales competentes, cuando conozcan de actos, hechos u omisiones que constituyan violaciones a la legislación administrativa o penal que corresponda. Independientemente de que se trate de tutelar un interés jurídico directo o difuso.
 
@@ -4211,9 +4211,9 @@ Sin perjuicio de las sanciones penales o administrativas que procedan, toda pers
 
 El término para demandar la responsabilidad ambiental, será de dos años contados a partir del momento en que el afectado tenga conocimiento de la existencia del daño o existan razones suficientes para que pueda conocer de él.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2007*
-
 ###### Artículo 271.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2007*
 
 Cuando por infracción a las disposiciones de esta Ley se hubieren ocasionado daños o perjuicios, él o los interesados, podrán solicitar a la Secretaría, la formulación de un dictamen técnico el cual tendrá valor de prueba plena en caso de ser presentado en juicio.
 

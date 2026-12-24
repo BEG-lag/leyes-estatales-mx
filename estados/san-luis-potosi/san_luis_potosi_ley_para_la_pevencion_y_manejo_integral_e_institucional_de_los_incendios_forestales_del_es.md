@@ -139,9 +139,9 @@ De conformidad con lo dispuesto en el artículo 122 de la Ley General de Desarro
 
 #### Capítulo I · De las Autoridades
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Son autoridades en materia de prevención y manejo de incendios forestales en el Estado las personas titulares de las siguientes áreas:
 
@@ -155,9 +155,9 @@ IV. Secretaría de Ecología y Gestión Ambiental, y
 
 V. Dirección General de la Coordinación Estatal de Protección Civil.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Son autoridades municipales de prevención y manejo de incendios quienes ostenten la titularidad de las siguientes áreas:
 
@@ -175,9 +175,9 @@ Se consideran organismos auxiliares, el Comité y las asociaciones civiles de bo
 
 #### Capítulo II · De las Atribuciones
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Le compete al Poder Ejecutivo:
 
@@ -197,17 +197,17 @@ Compete a la Secretaría General de Gobierno, en coordinación con la Dirección
 
 Coordinará las acciones en el Estado en materia de prevención, capacitación y combate de incendios forestales, en congruencia con los programas respectivos en los términos de la Ley del Sistema de Protección Civil del Estado.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 La Secretaría General de Gobierno, por conducto de la Dirección General Protección Civil Estatal, y en coordinación con la SEDARH, y la CONAFOR, promoverá la celebración de convenios y acuerdos de colaboración con los ayuntamientos, organizaciones y asociaciones, en las regiones que así se requiera, con la finalidad de constituir agrupaciones de defensa forestal, que tendrán como objeto planear, dirigir y difundir programas y acciones de prevención y combate a incendios forestales.
 
 Las organizaciones de defensa forestal se organizarán conforme a lo establecido en esta Ley.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Le compete a la Secretaría de Desarrollo Agropecuario y Recursos Hidráulicos:
 
@@ -229,9 +229,9 @@ VIII. Procurar la coordinación con protección civil estatal, los ayuntamientos
 
 IX. Las demás facultades que le confieren esta Ley y los ordenamientos legales aplicables.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Le compete a la Secretaría de Ecología y Gestión Ambiental:
 
@@ -259,9 +259,9 @@ III. Promover, en coordinación con la CONAFOR y la SEDARH, la celebración de c
 
 IV. Las demás facultades que le confieren esta Ley y los ordenamientos legales aplicables.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Las presidencias municipales, además de las atribuciones que les confiere la Ley Orgánica del Municipio Libre del Estado de San Luis Potosí, tendrán las siguientes:
 
@@ -285,15 +285,15 @@ VII. Contar con al menos una brigada capacitada y equipada en manejo de fuego, c
 
 VIII. Las demás facultades que le confieren esta Ley, y los ordenamientos legales aplicables.
 
-*REFORMADO P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 08 DE ABRIL DE 2024*
 
 Las personas titulares de las áreas de desarrollo rural, ecología y protección civil municipales, tendrán las atribuciones que señalen los ordenamientos legales aplicables; y serán los encargados de ejecutar las disposiciones que en uso de sus facultades dicten los ayuntamientos, en los términos de sus reglamentos de la materia.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 02 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 02 DE OCTUBRE DE 2025*
 
 Para realizar cualquier tipo de quema en terrenos forestales, temporalmente forestales, preferentemente forestales, agropecuarios y colindantes los interesados deberán dar aviso a la autoridad municipal para obtener el permiso correspondiente y contar para ello previamente con el visto bueno de la Secretaría de Agricultura y Desarrollo Rural cuando se trate de terreno agropecuario, cuando se trate de terreno agrícola; de CONAFOR, cuando se trate de terrenos forestales, temporalmente forestales y/ preferentemente forestales; de CONANP, cuando se trate de áreas naturales protegidas federales; y, de SEGAM cuando se trate de áreas naturales protegidas estatales. En todo caso, las quemas agrícolas deberán atenerse a lo previsto en la Norma Oficial Mexicana que establece las especificaciones técnicas de métodos de uso del fuego en los terrenos forestales y en los terrenos de uso agropecuario. La autoridad municipal deberá a su vez informar de la quema autorizada, a la SEDARH y la CONAFOR para que lleven el registro correspondiente, monitoreo y en su caso el control, anexando croquis de localización, en el que se incluyan las rutas de escape presentadas por el solicitante.
 
@@ -407,9 +407,9 @@ De igual forma, se entenderá sin perjuicio de las sanciones administrativas que
 
 En el caso de que se ocasionen daños a los recursos forestales, al medio ambiente, a sus ecosistemas o componentes, el responsable deberá cubrir la indemnización económica a la autoridad correspondiente, previa cuantificación de los daños, sin perjuicio de la aplicación de las sanciones administrativas o legales que procedan conforme a esta Ley y demás disposiciones legales aplicables.
 
-*REFORMADO P.O. 09 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO P.O. 09 DE SEPTIEMBRE DE 2022*
 
 La Sedarh y la Conafor, en coordinación con los ayuntamientos, emitirán anualmente un calendario de quemas, el cual contendrá específicamente las fechas y horarios permitidos para hacer quemas, atendiendo a las normas oficiales aplicables, así como las zonas prohibidas para tal actividad, señalando prioritariamente las zonas críticas de incendios forestales a que se refiere el artículo 4° de este Ordenamiento.
 
@@ -421,9 +421,9 @@ El calendario deberá publicarse en el Periódico Oficial del Estado, y en uno d
 
 Las autoridades prestarán toda ayuda técnica necesaria y las facilidades a su alcance, para que las personas interesadas lleven a cabo sus quemas oportuna y eficazmente.
 
-*REFORMADO P.O. 09 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO P.O. 09 DE SEPTIEMBRE DE 2022*
 
 Las autoridades del Estado y de los municipios están obligadas a prestar todo el auxilio oportuno y necesario, para evitar que con motivo de la quema se produzcan o se propaguen incendios forestales, interviniendo con todos los medios a su alcance, haciendo énfasis en el uso de brechas corta fuego o líneas negras, de acuerdo o en coordinación con las autoridades federales, para combatirlos eficazmente.
 
@@ -453,9 +453,9 @@ IV. Vocales, que serán los titulares o representantes de las dependencias y ent
 
 #### Capítulo II · De las Funciones del Comité
 
-*REFORMADO EN EL P.O. DEL EDO. EL 02 OCTUBRE DE 2025*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 02 OCTUBRE DE 2025*
 
 El Comité deberá reunirse cuando menos tres veces al año, y en caso extraordinario cuando se suscite algún desastre, para determinar de manera conjunta y urgente las acciones a realizar, y deberá dictar las medidas preventivas y restaurativas a que haya lugar de manera colegiada.
 

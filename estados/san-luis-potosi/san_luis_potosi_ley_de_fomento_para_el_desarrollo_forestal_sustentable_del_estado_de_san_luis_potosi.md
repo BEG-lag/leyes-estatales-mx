@@ -649,9 +649,9 @@ Sí como resultado de la investigación se detecta una plaga o enfermedad forest
 
 Las dependencias y entidades federales, del gobierno del Estado y, en su caso, las de los gobiernos municipales, en los términos de los acuerdos y convenios que celebren, ejercerán las inspecciones y evaluaciones citadas en la Ley General en forma coordinada, para detectar, diagnosticar, prevenir, controlar y combatir plagas y enfermedades forestales.
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 10 DE MARZO DE 2015*
-
 #### CAPITULO IV · Del Uso del Fuego con Fines Agrícolas
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 10 DE MARZO DE 2015*
 
 ###### ARTICULO 54.
 
@@ -665,9 +665,9 @@ Las dependencias y entidades federales, del gobierno del Estado y, en su caso, l
 
 (DEROGADO, P.O. 10 DE MARZO DE 2015)
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 10 DE MARZO DE 2015*
-
 #### CAPITULO V · De la Prevención, Combate y Control de Incendios Forestales
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 10 DE MARZO DE 2015*
 
 ###### ARTICULO 57.
 
@@ -699,9 +699,9 @@ Para tal efecto, el titular del Ejecutivo Estatal, así como los cabildos, podr�
 
 Será obligatorio para las autoridades Estatal y municipales, incluir en sus planes de desarrollo, programas tendientes a la reforestación y forestación en el territorio de sus circunscripciones. Asimismo, para el Ejecutivo del Estado, a través de la Secretaría de Desarrollo Social y Regional, la SEDARH y la SEGAM, en coordinación con las autoridades municipales, siempre que dichos programas impliquen el establecimiento de proyectos productivos de carácter social en la materia, de conformidad con lo previsto en las fracciones IV, V, VI y VII del artículo 34 de la Ley Orgánica de la Administración Pública del Estado.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2017*
-
 ###### ARTICULO 61 BIS.
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2017*
 
 A los terrenos de uso de suelo forestal que hayan sido afectados por incendios forestales, no se les podrá autorizar el cambio de uso de suelo durante un periodo de veinte años, a partir del momento del incendio; y hasta que se acredite fehacientemente ante las autoridades correspondientes, que se ha subsanado el daño ecológico; lo anterior sin perjuicio de las normas aplicables.
 
@@ -999,9 +999,9 @@ Para los efectos de esta Ley se considera reincidente, al infractor que incurra 
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. 21 DE FEBRERO DE 2022*
 
 En contra de los actos y resoluciones dictadas en los procedimientos administrativos, con motivo de la aplicación de esta Ley o su Reglamento, se estará a lo dispuesto por el Código Procesal Administrativo para el Estado de San Luis Potosí, en la forma y términos que al efecto establezca dicho ordenamiento legal.
 

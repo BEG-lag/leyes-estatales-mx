@@ -62,9 +62,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 Las políticas públicas deberán contribuir a la formación física, psicológica, económica, social, cultural, ambiental y cívica de niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2025*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -228,17 +228,17 @@ XVI. Mínima intervención en juicios cuando intervienen en procedimientos judic
 
 XVII. No revictimización en juicios cuando intervienen en procedimientos judiciales como víctimas o testigos.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 La legislación estatal en materia de derechos de niñas, niños y adolescentes garantizará el ejercicio, respeto, protección y promoción de los derechos de niñas, niños y adolescentes, incluyendo a los que se encuentran en primera infancia; así como prever, primordialmente, las acciones y mecanismos que les permitan un crecimiento y desarrollo integral pleno.
 
 En el Estado se tomarán las medidas legislativas y administrativas que esta Ley indica, además de aquellas que sean necesarias a fin de que se atienda a lo establecido en ella, en la Constitución Estatal y en la Convención sobre los Derechos del Niño y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, impulsarán la cultura de respeto, promoción y protección de derechos de la primera infancia, niñas, niños y adolescentes, basada en los principios rectores de esta Ley.
 
@@ -332,13 +332,13 @@ XXV.- Derecho a disfrutar una vivienda digna y decorosa.
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias para garantizar estos derechos a todas las niñas, niños y adolescentes sin discriminación de ningún tipo o condición.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO II · DEL DERECHO A LA VIDA, A LA PAZ A LA SUPERVIVENCIA Y AL DESARROLLO
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE OCTUBRE DE 2020*
 
 ###### Artículo 14.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 Niñas, niños y adolescentes tienen derecho a la paz, a que se les preserve la vida, a la supervivencia y al desarrollo.
 
@@ -480,9 +480,9 @@ Para efectos del párrafo anterior, el Sistema Estatal DIF deberá otorgar acogi
 
 En los casos de traslados o retenciones ilícitas de niñas, niños y adolescentes, se estará a lo dispuesto en lo establecido en el artículo 25 de la Ley General.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 El Sistema Estatal DIF, a través de la Procuraduría de Protección, deberán otorgar medidas especiales de protección de niñas, niños y adolescentes que hayan sido separados de su familia de origen por resolución judicial, o se encuentren expósitos o en estado de abandono.
 
@@ -582,9 +582,9 @@ IV. Contar con un sistema de información permanentemente actualizado, que permi
 
 Las instituciones Asistenciales certificadas por la Procuraduría de Protección, podrán realizar lo anterior, con la limitante de emitir el certificado de idoneidad para acogimiento familiar.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 30 Bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2020*
 
 En materia de adopción, todas las autoridades deberán observar lo siguiente:
 
@@ -1072,9 +1072,9 @@ Las autoridades estatales y municipales cuidarán que en el territorio de la ent
 
 #### CAPÍTULO XI · DEL DERECHO A LA PROTECCIÓN DE LA SALUD Y A LA SEGURIDAD SOCIAL
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2025*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2025*
 
 Niñas, niños y adolescentes tienen derecho a disfrutar del más alto nivel posible de salud, así como a recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud física y mental.
 
@@ -1156,9 +1156,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, deberán desarrollar políticas para fortalecer la salud materno infantil y aumentar la esperanza de vida.
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes están obligados a solicitar oportunamente la atención médica que se requiera para resolverles cualquier problema de salud, así como a llevarlos a que se les apliquen las vacunas que forman parte del esquema básico de vacunación y exámenes de la vista.
 
@@ -1250,9 +1250,9 @@ Niñas, niños y adolescentes con discapacidad tienen derecho en todo momento a 
 
 #### CAPÍTULO XIII · DEL DERECHO A LA EDUCACIÓN
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2025*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2025*
 
 Niñas, niños y adolescentes tienen derecho a una educación de calidad que contribuya al conocimiento de sus propios derechos , basada en un enfoque de derechos humanos y de igualdad, que garantice el respeto a su dignidad humana; el desarrollo armónico de sus potencialidades y personalidad, y fortalezca el respeto a los derechos humanos, a las libertades fundamentales y la cultura de la paz, en los términos del artículo 3o. de la Constitución Federal, Constitución Local, la Ley General de Educación, Ley Estatal de Educación y demás disposiciones aplicables.
 
@@ -1612,9 +1612,9 @@ Niñas, niños y adolescentes no podrán ser objeto de injerencias arbitrarias o
 
 No se considerará injerencia ilegal o arbitraria, aquella que emane de quienes ejerzan la patria potestad, tutela, guarda o custodia, en el cumplimiento de la obligación de orientar, supervisar y en su caso restringir, las conductas y hábitos de niñas, niños y adolescentes, siempre que atiendan al Interés Superior de la Niñez.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2025*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2025*
 
 Se considerará violación a la intimidad de niñas, niños o adolescentes cualquier manejo directo de su imagen, nombre, datos personales o referencias que permitan su identificación en los medios de comunicación locales, que menoscabe su honra o reputación, sea contrario a sus derechos o que los ponga en riesgo, conforme al principio de interés superior de la niñez, en términos de la Ley General.
 
@@ -1818,53 +1818,53 @@ Del mismo modo, se garantizará el derecho a la revisión de la medida descrito 
 
 Niñas, niños y adolescentes tienen derecho de acceso a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, para ello las autoridades del Estado darán todas las facilidades a efecto de coordinarse con la Secretaría de Comunicaciones y Transportes, en términos de lo previsto en la Ley Federal de Telecomunicaciones y Radiodifusión.
 
-*ADICIONADO, P.O. 29 DE MARZO DE 2021*
-
 ###### Artículo 119 BlS.
+
+*ADICIONADO, P.O. 29 DE MARZO DE 2021*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias están obligadas a garantizar que niñas, niños y adolescentes, tengan el derecho al acceso y uso seguro del internet como medio efectivo paro ejercer su derecho o la no discriminación, información, comunicación, educación, salud, esparcimiento, entre otros, acorde a los fines dispuestos en la Constitución Política de los Estados Unidos Mexicanos, Constitución Política del Estado Libre y Soberano de Nuevo León y los Tratados lnternacionales, así como su integración a la sociedad de la información y el conocimiento conforme con los principios de interdependencia y demás términos en las disposiciones aplicables.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2025*
-
 ###### Artículo 119 Bis 1.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2025*
 
 El Estado promoverá políticas públicas de prevención, protección, atención y sanción del acoso sexual y de todas las formas de violencia que causen daño a su intimidad, privacidad, seguridad o dignidad, realizada mediante el uso de tecnologías de la información y la comunicación.
 
 Las autoridades competentes deberán establecer estrategias educativas de supervisión y sensibilización dirigidas a niñas, niños y adolescentes, así como a sus padres, madres o tutores, para fomentar el uso responsable y seguro de las tecnologías digitales.
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 119 BIS 2.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El Estado y los Municipios fomentarán los mecanismos de denuncia y de reparación del daño dirigidos a niñas, niños y adolescentes, padres, madres de familia o tutores, relacionados con el uso de las tecnologías de la información y comunicación, así como de los servicios de radiodifusión, telecomunicaciones e internet.
 
-*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE OCTUBRE D 2022*
-
 #### CAPÍTULO XXV · DERECHOS PARA LA PROTECCIÓN DE NIÑAS Y NIÑOS EN PRIMERA INFANCIA
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE OCTUBRE D 2022*
 
 ###### Artículo 119 Ter.
 
-Las Niñas y niños en primera infancia gozarán de los derechos que establece la presente Ley y demás leyes que resulten aplicables.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+Las Niñas y niños en primera infancia gozarán de los derechos que establece la presente Ley y demás leyes que resulten aplicables.
 
 ###### Artículo 119 Ter 1.
 
-Para efectos de este Capítulo, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, deberán diseñar e implementar políticas públicas que contengan, al menos los elementos correspondientes al desarrollo prenatal, una alimentación adecuada, saludable, equilibrada para su nutrición, lactancia materna, y una salud preventiva materno infantil, para el debido desarrollo físico y psicológico de las niñas y niños en primera infancia.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
+Para efectos de este Capítulo, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, deberán diseñar e implementar políticas públicas que contengan, al menos los elementos correspondientes al desarrollo prenatal, una alimentación adecuada, saludable, equilibrada para su nutrición, lactancia materna, y una salud preventiva materno infantil, para el debido desarrollo físico y psicológico de las niñas y niños en primera infancia.
+
 ###### Artículo 119 Ter 2.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, están obligadas a realizar lo necesario para el desarrollo psicológico, a través de capacitación, asesoría continua y especializada al padre, madre o quienes ejerzan la tutela, guarda o custodia.
 
 Lo anterior, a fin de hacer posible una adecuada y oportuna estimulación temprana de niñas y niños durante la primera infancia, para un desarrollo integral, encaminada a optimizar sus capacidades cognitivas, físicas, emocionales, sociales, afectivas y lingüísticas.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 119 Ter 3.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Es deber de las autoridades competentes, los padres, madres o quienes ejerzan la tutela, guarda o custodia; respetar y garantizar el ejercicio pleno de los derechos de niñas y niños en primera infancia, en un entorno saludable, seguro, afectivo y libre de violencia o conductas nocivas de conformidad con las leyes vigentes en el Estado.
 
@@ -2292,9 +2292,9 @@ VII. Las demás que establezcan otras disposiciones en relación con la protecci
 
 #### CAPÍTULO II · DE LA PROCURADURÍA DE PROTECCIÓN
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 La Procuraduría de Protección es un órgano desconcentrado del Sistema para el Desarrollo Integral de la Familia del Estado de Nuevo León, mismo que cuenta con autonomía técnica y operativa, y que tiene por objeto proteger y restituir los derechos de las niñas, niños y adolescentes. Entendiéndose por autonomía técnica y operativa a la capacidad para regirse por su propia normativa, establecer sus propios procedimientos y plazos, dictar libremente sus resoluciones; bajo criterios de independencia, especialización técnica, transparencia y estricta rendición de cuentas.
 
@@ -2558,9 +2558,9 @@ VI. Las demás que resulten de ésta y otras leyes o le señale el Procurador de
 
 Quienes ejerzan la patria potestad o tutela de una niña, niño o adolescente que se encuentren inconformes con las medidas de protección determinadas por la procuraduría, podrá resolver sus diferencias con la misma, mediante la negociación y conciliación, en la forma y términos establecidos por las leyes aplicables.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 La Procuraduría de Protección para hacer cumplir sus atribuciones y las disposiciones de estar (sic) Ley, podrá emplear cualquiera de los siguientes medios de apremio:
 
@@ -2630,13 +2630,13 @@ h) El generar sentimientos negativos, de odio, desprecio, rencor o rechazo hacia
 
 i) Las prohibiciones, coacciones y condicionamientos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
-
 #### CAPITULO III · DEL REGISTRO ESTATAL DE OBLIGACIONES ALIMENTARIAS
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 150 Bis.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Se crea el Registro Estatal de Obligaciones Alimentarias cuyo objeto es concentrar la información de deudores y acreedores de obligaciones alimentarias, a fin de dar efectiva protección y restitución de los derechos de niñas, niños y adolescentes.
 
@@ -2652,17 +2652,17 @@ Los datos recabados en este registro podrán ser utilizados para los fines estad
 
 La actualización del registro deberá realizarse de forma mensual.
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 150 Bis 1.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Toda persona a quien, por su cargo, corresponda proporcionar informes sobre la capacidad económica de los deudores alimentarios, está obligada a suministrar los datos exactos que le solicite el Juez; de no hacerlo, será sancionada en los términos establecidos en el Titulo VII de la presente Ley, y responderá solidariamente para el pago de daños y perjuicios que cause al acreedor alimentario por las omisiones o informes falsos, sin perjuicio de lo dispuesto por otros ordenamientos legales.
 
 El deudor alimentario deberá informar, en un máximo de quince días hábiles al Juez cualquier cambio en su empleo, la ubicación de ésta y el puesto o cargo que desempeñará, a efecto de que se actualice la pensión alimenticia decretada.
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 150 Bis 2.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 La inscripción al Registro Estatal de Obligaciones Alimentarias deberá especificar cuando menos:
 
@@ -2676,9 +2676,9 @@ IV. Órgano jurisdiccional que ordenó la inscripción, cuantía del cumplimient
 
 V. Datos del expediente o causa jurisdiccional de la cual deriva la inscripción.
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 150 Bis 3.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El Registro Estatal de Obligaciones Alimentarias emitirá certificados de no inscripción, a petición de la parte interesada. Para efecto de lo anterior, se dispondrá de un sitio web en el cual se genere automáticamente el certificado de forma gratuita, mismo que contendrá como mínimo la siguiente información:
 
@@ -2686,9 +2686,9 @@ l. Nombre o nombres, apellidos; y
 
 II. Clave Única de Registro de Población del deudor alimentario;
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 150 Bis 4.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Las autoridades en el Estado y Municipios, en el ámbito de sus competencias, dispondrán lo necesario a fin de establecer como requisito la presentación del certificado de no inscripción en el Registro Estatal de Obligaciones Alimentarias.
 
@@ -2710,29 +2710,29 @@ VII. En las solicitudes de matrimonio, el juez del Registro Civil hará del cono
 
 VIII. Aquellos que las leyes en la materia establezcan.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
-
 #### CAPÍTULO IV · DE LA CONCENTRACIÓN, SUMINISTRO, INTERCAMBIO, SISTEMATIZACIÓN Y ACTUALIZACIÓN DEL REGISTRO NACIONAL DE OBLIGACIONES ALIMENTARIAS
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 150 Bis 5.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El Poder Judicial del Estado en términos del artículo 135 Bis de la Ley General de los Derechos de niñas, niños y adolescentes, así como en los Lineamientos para regular el Registro Nacional de Obligaciones Alimentarias, y demás disposiciones aplicables, tendrá la obligación de concentrar suministrar, intercambiar, sistematizar, consultar, analizar y actualizar durante los primeros cinco días hábiles de cada mes, la información de deudores y acreedores de obligaciones alimentarias en el Registro Nacional de Obligaciones Alimentarias.
 
 Una vez que se proporcione por parte del Sistema Nacional DIF, de manera oficial y personal por conducto de la Dirección General, los mecanismos de acceso seguro, será al Presidente del Tribunal del Poder Judicial en quien recaiga la responsabilidad del manejo y suministro de datos.
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 150 Bis 6.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 La cancelación en el Registro será mediante resolución o sentencia definitiva emitida por el Poder Judicial.
 
 La cancelación en el registro deberá efectuarse de manera inmediata con independencia de lo establecido en el párrafo primero del artículo 150 Bis 5.
 
-*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 150 Bis 7.
+
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 La persona inconforme con la inscripción podrá promover el recurso correspondiente ante la autoridad que haya ordenado la inscripción.
 
@@ -3148,9 +3148,9 @@ XX. Formular su Reglamento Interno; y
 
 XXI. Las demás que le otorguen otras disposiciones aplicables.
 
-*REFORMADO, P.O. 27 DE ENERO DE 2020*
-
 ###### Artículo 168.
+
+*REFORMADO, P.O. 27 DE ENERO DE 2020*
 
 El Municipio deberá contar con una Defensoría Municipal, la cual contará con un área de servidores públicos que fungirán como autoridad de primer contacto con niñas, niños o adolescentes y que serán el enlace con las instancias estatales y federales competentes.
 
@@ -3168,9 +3168,9 @@ En lo referente a los equipos multidisciplinarios, citados en el párrafo anteri
 
 El fondo referido en este artículo, será incluido en la Ley de Egresos que cada ejercicio fiscal envíe el Ejecutivo para su aprobación al Congreso Local, siendo distribuido conforme a las Reglas de Operación que emita el sistema DIF a través de la Procuraduría de Protección para tal efecto. La ejecución pormenorizada del gasto deberá ser informada en la cuenta pública del ejercicio fiscal correspondiente.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
-
 ###### Artículo 168 Bis.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
 
 El Titular de la Defensoría Municipal será designado por el Presidente del Sistema Municipal de Protección, y deberá cumplir con los siguientes requisitos:
 
@@ -3182,9 +3182,9 @@ III. Contar con al menos tres años de experiencia en materia de protección y d
 
 IV. No haber sido sentenciado por delito doloso o inhabilitado como servidor público;
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
-
 ###### Artículo 168 Bis 1.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
 
 El equipo técnico de la Defensoría Municipal será designado por su titular y se integrará al menos por:
 
@@ -3206,9 +3206,9 @@ En la inteligencia de que deberán contar con título y cédula profesional para
 
 Las Defensorías Municipales facilitarán el acceso a la atención psicológica y pláticas de competencia parental para la implementación del Plan de Restitución de Derechos. Para lo anterior, los municipios podrán realizar los convenios necesarios para su cumplimiento.
 
-*REFORMADO, P.O. 27 DE ENERO DE 2020*
-
 ###### Artículo 168 Bis 2.
+
+*REFORMADO, P.O. 27 DE ENERO DE 2020*
 
 Además de las mencionadas en los artículos 136 fracciones VIII y XI, así como en el 168, la Defensoría Municipal ejercerá las siguientes atribuciones:
 
@@ -3242,15 +3242,15 @@ IX. Las demás que le otorguen las leyes federales, estatales o reglamentos muni
 
 Las defensorías municipales deberán, de acuerdo, a la población de niñas, niños y adolescentes de su demarcación, contar con atención permanente para las quejas y denuncias sobre vulneraciones a los derechos contenidos en esta ley.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
-
 ###### Artículo 168 bis 3.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
 
 El Titular de la Defensoría Municipal podrá delegar sus atribuciones mediante acuerdo al abogado integrante del equipo técnico, sólo en caso de ausencia temporal, lo cual deberá ser informado mediante oficio al Secretario Ejecutivo del Sistema Municipal de Protección y a la Procuraduría de Protección.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
-
 ###### Artículo 168 bis 4.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
 
 Cuando la Defensoría Municipal reciba una queja o denuncia por violación de derechos establecidos en la presente Ley, se seguirá el siguiente procedimiento:
 
@@ -3272,9 +3272,9 @@ VIII. Canalizar a la Procuraduría de Protección los casos que durante un proce
 
 IX. Emitir un informe mensual sobre la restitución de derechos a la Procuraduría de Protección.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
-
 ###### Artículo 168 Bis 5.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
 
 Se exceptúa de la obligación de agotar el procedimiento a que se refiere el artículo anterior, en los casos en que las autoridades municipales, en el ejercicio de sus funciones adviertan que existe un riesgo inminente contra la vida, la integridad o la libertad de niñas, niños y adolescentes, en cuyo caso deberán canalizarse de forma inmediata a la Procuraduría de Protección para que ésta dicte la medida urgente de protección especial que corresponda y notificarla a la Defensoría Municipal para su conocimiento y futuro seguimiento.
 

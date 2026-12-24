@@ -19,9 +19,9 @@ congress_last_reform: '2022-05-20'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Esta Ley es de orden público y tiene por objeto regular la organización y funcionamiento del Poder Judicial del Estado, a quien corresponde ejercer las atribuciones que le competen en materia de control constitucional local, en los asuntos de orden civil, familiar, penal, de adolescentes infractores, laboral y en los del orden federal en los casos en que la ley de la materia le confiera jurisdicción.
 
@@ -159,9 +159,9 @@ Las partidas presupuestales asignadas al Poder Judicial serán ejercidas en form
 
 En los órganos del Poder Judicial del Estado, se considerarán como días inhábiles: los sábados y domingos, el 1o. de enero, 5 de febrero, 21 de marzo, 1o. de mayo, 5 de mayo, 16 de septiembre, 20 de noviembre, 25 de diciembre, así como aquellos que se determinen en el calendario oficial o cuando se suspendan las labores por orden del Tribunal Superior de Justicia, durante los cuales no se practicarán actuaciones judiciales, salvo en los casos expresamente considerados en la Ley.
 
-*ADICIONADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 5 BIS.
+
+*ADICIONADO, P.O. 20 DE MAYO DE 2022*
 
 El Tribunal Superior de Justicia y el Consejo de la Judicatura, en el ámbito de sus respectivas competencias, podrán establecer criterios de operación relacionados con el Tribunal Virtual y determinar los servicios que se prestarán por ese medio.
 
@@ -177,9 +177,9 @@ Para efectos de la presente Ley, el Estado se divide en los Distritos Judiciales
 
 #### CAPÍTULO PRIMERO · DEL TRIBUNAL SUPERIOR DE JUSTICIA
 
-*REFORMADO, P.O. 16 DE MAYO DE 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 16 DE MAYO DE 2016*
 
 El Tribunal Superior de Justicia se integrará con catorce Magistrados. Las faltas temporales de los Magistrados se suplirán en los términos del Artículo 115 de esta Ley.
 
@@ -189,9 +189,9 @@ El Tribunal Superior de Justicia se integrará con catorce Magistrados. Las falt
 
 El Tribunal Superior de Justicia radicará en la capital del Estado y no podrá cambiar de residencia sin la previa aprobación del H. Congreso del Estado.
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 2012*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 2012*
 
 El Tribunal Superior de Justicia funcionará en Pleno, así como en Salas Colegiadas y Salas Unitarias, según lo determine el mismo Pleno, quien les asignará la materia e integración, pudiendo ser éstas mixtas. Las Salas Unitarias cuyos integrantes no formen parte de una Sala Colegiada tendrán la materia y competencia que determine el Pleno, en los términos de esta Ley.
 
@@ -269,9 +269,9 @@ XI. Las demás que le confieran las leyes.
 
 #### CAPÍTULO TERCERO · DEL PRESIDENTE DEL TRIBUNAL SUPERIOR DE JUSTICIA
 
-*REFORMADO, P.O. 22 DE ENERO DE 2018*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 El Presidente del Tribunal Superior de Justicia será electo por el Pleno mediante votación secreta y durará en su encargo dos años con posibilidad de una reelección inmediata.
 
@@ -629,15 +629,15 @@ IX. De la elaboración de los registros en que consten los discernimientos de lo
 
 X. De los demás asuntos que determinen las Leyes y otros ordenamientos jurídicos.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2012*
-
 ###### Artículo 35 Bis.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2012*
 
 Los Jueces de Juicio Civil Oral y los Jueces de Juicio Familiar Oral conocerán de los asuntos relativos a su materia que de acuerdo con el Código de Procedimientos Civiles deban tramitarse conforme al procedimiento oral. Los Jueces de lo Familiar Oral conocerán además, de las providencias precautorias en todo lo relativo a las órdenes de protección relacionadas con la materia familiar.
 
-*ADICIONADO, P.O. 17 DE FEBRERO DE 2012*
-
 ###### Artículo 35 Bis 1.
+
+*ADICIONADO, P.O. 17 DE FEBRERO DE 2012*
 
 Los Jueces de Ejecución Familiar Oral tendrán atribuciones para:
 
@@ -691,9 +691,9 @@ VI. Dictar sentencia en el procedimiento abreviado; y
 
 VII. Ejercer las demás atribuciones que esta Ley o las demás leyes le otorguen.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 36 Bis 1.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2011*
 
 Corresponde a los Jueces de Control:
 
@@ -731,17 +731,17 @@ XVI. Ejercer las demás atribuciones que esta Ley o las demás le otorguen.
 
 Deberá existir un registro fehaciente de todas las comunicaciones entre jueces y Ministerio Público y demás autoridades competentes, en relación con las solicitudes de medidas cautelares, providencias precautorias y técnicas de investigación de la autoridad, que requieran control judicial.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2012*
-
 ###### ARTÍCULO 36 bis 2.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2012*
 
 Corresponde a los Jueces del Juicio Oral Penal conocer del juicio oral penal en los casos que establezca el Código de Procedimientos Penales del Estado de Nuevo León. Tienen competencia además, para dictar las órdenes de protección de emergencia y preventivas a que se refiere el Código Penal para el Estado de Nuevo León.
 
 El Consejo de la Judicatura del Estado, mediante acuerdos generales determinará los Jueces de Juicio Oral, que funcionarán en el sistema acusatorio y que conocerán del Juicio Oral Penal en los casos que establezca el Código Procesal Penal para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 36 BIS 3.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2011*
 
 Corresponde a los Jueces de Ejecución de Sanciones Penales:
 
@@ -757,9 +757,9 @@ V. Visitar los centros de reinserción social, con el fin de cumplir eficazmente
 
 VI. Las demás atribuciones que ésta y otras leyes le asignen.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 36 Bis 4.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2011*
 
 Corresponde a los Jueces de Garantías de Adolescentes Infractores, en los términos de la Ley de la materia:
 
@@ -777,15 +777,15 @@ VI. Resolver sobre la admisión de las pruebas que se desahogarán en la audienc
 
 VII. Ejercer las demás atribuciones que esta Ley o las demás leyes le otorguen.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 36 Bis 5.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2011*
 
 Corresponde a los Jueces de Juicio de Adolescentes Infractores conocer del juicio acusatorio conforme a los lineamientos que establezca la ley de la materia.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 36 Bis 6.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Corresponde a los Jueces de Ejecución de Medidas Sancionadoras de Adolescentes Infractores:
 
@@ -801,9 +801,9 @@ V. Visitar los centros de cumplimiento de las medidas sancionadoras del adolesce
 
 VI. Las demás atribuciones que ésta y otras leyes le asignen.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 36 BIS 7.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Los Jueces de Jurisdicción Concurrente conocerán:
 
@@ -815,21 +815,21 @@ II. De la atención y trámite de los exhortos que les dirijan los Jueces de Pri
 
 III. De las demás funciones que les impongan las leyes y otros ordenamientos jurídicos.
 
-*ADICIONADO, P.O. 17 DE FEBRERO DE 2012*
-
 ###### Artículo 36 Bis 8.
+
+*ADICIONADO, P.O. 17 DE FEBRERO DE 2012*
 
 Los Jueces de Juicio Oral Mercantil conocerán de los asuntos de jurisdicción concurrente que, de acuerdo con el Código de Comercio, deban tramitarse conforme al procedimiento oral.
 
-*ADICIONADO, P.O. 17 DE FEBRERO DE 2012*
-
 ###### Artículo 36 bis 9.
+
+*ADICIONADO, P.O. 17 DE FEBRERO DE 2012*
 
 Los Jueces en Materia de Narcomenudeo conocerán de los delitos contra la salud, en su modalidad de narcomenudeo, en los términos que señale la Ley General de Salud.
 
-*ADICIONADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 36 Bis 10.
+
+*ADICIONADO, P.O. 20 DE MAYO DE 2022*
 
 Corresponde a los Jueces de lo Laboral:
 
@@ -845,9 +845,9 @@ Para el efecto de agilizar y mejorar la impartición de justicia, el Consejo de 
 
 Los Juzgados Supernumerarios conocerán los negocios y casos correspondientes según su materia que constituyan rezago. Agotado éste o en vías de extinguirse, el Consejo de la Judicatura, queda facultado, a propuesta del Tribunal Superior de Justicia, para asignarlo como Juzgado Permanente con el número que corresponda o bien acordar su desaparición.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Los Jueces Mixtos tendrán las atribuciones y funciones que las leyes señalan para los Jueces de lo Civil, de Juicio Civil Oral, de lo Familiar, de Juicio Familiar Oral, de lo Penal, de Preparación de lo Penal, de Control, de Jurisdicción Concurrente, de Juicio Oral Mercantil y de lo Laboral, así como los demás que les encomiende esta Ley u otros ordenamientos jurídicos vigentes.
 
@@ -887,9 +887,9 @@ El Primer Secretario será el jefe inmediato de la oficina en el orden administr
 
 Lo anterior será aplicable para los Secretarios Instructores en el caso de los Juzgados Laborales, quienes, además, tendrán las atribuciones que les confiere la Ley Federal del Trabajo, así como las establecidas en el artículo siguiente.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Son atribuciones de los Secretarios de los Juzgados de lo Civil, de lo Familiar, de Jurisdicción Concurrente y Laborales:
 
@@ -937,9 +937,9 @@ XXI. Realizar las tareas que el Juez les asigne; y
 
 XXII. Las demás que les confieran las leyes y los reglamentos del Poder Judicial.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2011*
 
 Los Secretarios de los Juzgados de lo Penal, de Preparación de lo Penal, de Juicio Oral, de Garantías de Adolescentes Infractores, de Juicio de Adolescentes Infractores y de Ejecución de Medidas Sancionadoras de Adolescentes Infractores tendrán, además de las aplicables a las que se refiere el artículo anterior, siempre que sean aplicables a la materia penal, las siguientes:
 
@@ -955,9 +955,9 @@ IV. Las demás que la ley o los otros ordenamientos jurídicos les otorguen.
 
 Los asistentes jurídicos de los Juzgados de Control, Juicio Oral del sistema acusatorio y Ejecución de Sanciones Penales tendrán las facultades que determine el Consejo de la Judicatura mediante acuerdos generales.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Los Actuarios que funcionen en los diversos juzgados de primera instancia o en forma centralizada en la Unidad de Medios de Comunicación Judicial, deberán cumplir con los requisitos establecidos en el artículo 29 de esta Ley y tendrán las siguientes obligaciones:
 
@@ -1005,9 +1005,9 @@ V. La fecha de la devolución del expediente.
 
 Los Magistrados y los Jueces inspeccionarán personalmente, una vez al mes por lo menos, el libro a que se refiere el artículo anterior y si notaren alguna deficiencia deberán hacerlo del conocimiento del Consejo de la Judicatura para los efectos a que hubiere lugar, independientemente de la revisión que el Consejo pudiera hacer en términos de esta Ley.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 48 Bis.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Los Juzgados de Juicio Oral Penal Colegiados estarán a cargo de los asuntos que en materia penal establezcan las leyes, así como los que determine el Consejo de la Judicatura. Serán integrados por tres jueces de Juicio Oral Penal de Primera lnstancia.
 
@@ -1017,23 +1017,23 @@ II. DEROGADA. P.O. 20 DE MAYO DE 2022.
 
 La función de los jueces que integren los Juzgados de Juicio Oral Penal Colegiados se realizará sin menoscabo de las funciones que les correspondan al frente del juzgado de primera instancia al que estén adscritos.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 48 Bis 1.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Cuando los Juzgados de Juicio Oral Penal se constituyan para actuar en forma colegiada funcionarán en Pleno y contarán con un presidente quien presidirá las sesiones, dirigirá el debate y conservará el orden; la sentencia será siempre redactada por uno de los miembros del Tribunal colegiado, designado por éste, en tanto la disidencia será redactada por su autor. La sentencia señalará el nombre de su redactor y el del disidente. Las resoluciones de los Tribunales Colegiados se tomarán por unanimidad o por mayoría de votos. En el caso de que un Juez no esté de acuerdo con la decisión adoptada por la mayoría, extenderá y firmará su voto particular, expresando sucintamente su opinión.
 
 El Presidente de estos Juzgados durará en dicho cargo un año y no podrá ser reelecto para el período inmediato posterior. Los asuntos que se encuentre sin concluir, al fenecer dicho término se turnarán al siguiente, quien continuará con su tramitación.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 48 Bis 2.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Las sesiones de los Juzgados de Juicio Oral Penal Colegiados se realizarán en los días y horas que estos establezcan mediante acuerdos generales publicados en sus estrados con al menos veinticuatro horas de anticipación.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 48 Bis 3.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Serán atribuciones del Pleno de los Juzgados de Juicio Oral Penal Colegiados:
 
@@ -1045,9 +1045,9 @@ III. Dictar las sentencias que correspondan dentro de los asuntos que sean de su
 
 IV. Las demás que se desprendan de las disposiciones de carácter general.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 48 Bis 4.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Serán atribuciones del Presidente de los Juzgados de Juicio Oral Penal Colegiados:
 
@@ -1069,9 +1069,9 @@ VIII. Proponer al Pleno del Juzgado la designación del personal que les sea com
 
 IX. Las demás que se desprendan de las disposiciones de carácter general.
 
-*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
-
 ###### ARTÍCULO 48 Bis 5.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2011*
 
 Los Jueces de los Juzgados de Juicio Oral Penal Colegiados tendrán atribuciones para:
 
@@ -1093,17 +1093,17 @@ VIII. Dar a conocer la sentencia en sesión pública y previa convocatoria a las
 
 IX. Las demás que se desprendan de las disposiciones de carácter general.
 
-*ADICIONADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 48 Bis 6.
+
+*ADICIONADO, P.O. 20 DE MAYO DE 2022*
 
 Cuando los Juzgados se constituyan para actuar en forma colaborativa se integrará con el número de jueces que determine el Consejo de la Judicatura, quienes podrán intervenir individual e indistintamente en todos los actos de Ios procesos judiciales a cargo del órgano jurisdiccional y sus decisiones serán unitarias.
 
 El Consejo de la Judicatura establecerá sus reglas de operación y funcionamiento.
 
-*ADICIONADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 48 Bis 7.
+
+*ADICIONADO, P.O. 20 DE MAYO DE 2022*
 
 Para el mejor desarrollo de las funciones que tienen encomendadas y atendiendo a las necesidades del servicio, los Juzgados podrán contar con un sistema de organización basado en el modelo de Gestión Judicial, adecuado a su materia.
 
@@ -1145,9 +1145,9 @@ Son aplicables para los juzgados menores lo dispuesto en los artículos del 39 a
 
 #### CAPÍTULO TERCERO · DE LAS OFICIALÍAS DE PARTES
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Habrá una Oficialía de Partes encargada de distribuir los negocios que se inicien en los Juzgados de Primera lnstancia y Menores, en aquellos distritos en los que haya más de dos juzgados en cada materia.
 
@@ -1291,9 +1291,9 @@ En el caso de que no existiera lista de peritos en el arte o ciencia de que se t
 
 Sin perjuicio de lo que disponen las leyes procesales respectivas acerca de las obligaciones que correspondan a los auxiliares de que se ocupa el presente título; éstos cuando tengan manejo de bienes, deberán rendir una cuenta mensual al Juzgado respectivo, del movimiento y estado de dichos bienes.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 79 BlS.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 El Centro Estatal de Convivencia Familiar será un órgano del Consejo de la Judicatura del Estado, con autonomía técnica y operativa, que tiene por objetivo facilitar la convivencia paterno-filial en los casos que a juicio de los titulares de los Juzgados y Salas de lo Familiar, así como del Sistema para el Desarrollo lntegral de la Familia, ésta no pueda cumplirse de manera libre y se considere necesario velar por el interés superior del menor.
 
@@ -1313,9 +1313,9 @@ Para ser Director del Centro Estatal de Convivencia Familiar se deberán reunir 
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 22 DE ENERO DE 2018*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 El Consejo de la Judicatura se compondrá por cinco Consejeros que serán designados conforme a lo dispuesto en la Constitución Política del Estado y solo podrán ser removidos por las causas determinadas en ésta. Los jueces del Poder Judicial que hubieren sido designados como Consejeros de la Judicatura actuarán con licencia, por lo que, para el desempeño de esta función, deberán separarse de sus respectivos cargos.
 
@@ -1323,9 +1323,9 @@ El Consejo de la Judicatura se compondrá por cinco Consejeros que serán design
 
 Los Consejeros de la Judicatura percibirán la remuneración que corresponda a los Magistrados del Tribunal Superior de Justicia.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2018*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 Los Consejeros designados por el Poder Judicial y los designados por los Poderes Legislativo y Ejecutivo durarán en su cargo tres años pudiendo ser designados por hasta un periodo consecutivo adicional. En caso de falta definitiva de los Consejeros, se estará a lo dispuesto en la Constitución Política del Estado. Con el propósito de no afectar el escalonamiento previsto en el artículo 94 de dicha Constitución, el Consejero así designado durará en su encargo sólo el tiempo faltante para concluir el plazo del sustituido y desempeñará los cargos que éste tuviere en el Consejo.
 
@@ -1651,9 +1651,9 @@ X. Cualquier otra causa análoga a las anteriores.
 
 Los integrantes del Consejo de la Judicatura en todo caso están impedidos para ejercer la abogacía, salvo en caso propio, no podrán ocupar otro cargo oficial; ni ejercer como Corredor, Notario Público, Apoderado Judicial, Curador, Albacea, excepto que tengan intereses en la herencia. Tampoco podrán intervenir en una quiebra o concurso o ser árbitro, ni desempeñar cargo particular salvo los de carácter docente. El impedimento relativo a no ocupar otro cargo oficial no le será aplicable al Presidente del Consejo.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2018*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 Los Consejeros no podrán abstenerse de votar sino cuando tuvieren impedimento legal. El Pleno del Consejo de la Judicatura calificará los impedimentos que hubieren sido planteados, respecto de sus miembros, en asuntos de su competencia. Si el Presidente fuera el impedido, éste será suplido por el Magistrado que deba sustituirlo como Presidente del Tribunal Superior de Justicia, en términos del artículo 115 de esta Ley.
 
@@ -1793,9 +1793,9 @@ Vlll. Escribiente.
 
 #### CAPÍTULO SEGUNDO · DE LAS DESIGNACIONES
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Los Magistrados serán designados por el H. Congreso del Estado, conforme al procedimiento previsto para tal efecto en Ia Constitución Política del Estado.
 
@@ -1803,9 +1803,9 @@ Los Magistrados serán designados por el H. Congreso del Estado, conforme al pro
 
 El ingreso y promoción para las categorías de Juez de Primera Instancia ya sea especializado por materia o mixto y Juez Menor se realizará conforme al procedimiento de designación establecido en la Constitución para lo cual el Consejo realizará concursos de oposición.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 El ingreso y permanencia en las categorías señaladas en las fracciones lll a Vlll del artículo 126, se sujetará a lo siguiente.
 
@@ -1921,9 +1921,9 @@ XIII. Las demás que le confiera el Pleno del Consejo de la Judicatura.
 
 ### TÍTULO NOVENO · DEL ARCHIVO JUDICIAL
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 El Archivo Judicial del Estado dependerá del Consejo de la Judicatura y éste designará al titular del mismo. Tendrá a su cargo las áreas de correspondencia, los archivos de trámite, concentración e histórico, así como las demás que se estimen conducentes, en los términos de su reglamentación interna.
 
@@ -1941,9 +1941,9 @@ III. Cualquier otro expediente concluido que conforme a la ley deba conservarse 
 
 IV. Los demás documentos que las leyes establezcan o el Consejo de la Judicatura acuerde.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 139.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Habrá en el archivo departamentos individuales para los ramos civil, familiar, penal, de adolescentes infractores, constitucional local, de jurisdicción concurrente y laboral. Los tribunales y áreas administrativas podrán ordenar Ia destrucción o depuración de Ios expedientes y otros documentos, conforme a los lineamientos que para tal efecto emitan el Tribunal Superior de Justicia y el Consejo de la Judicatura, en el ámbito de sus respectivas competencias.
 
@@ -1979,17 +1979,17 @@ Se publicará diariamente en los días hábiles un instrumento de comunicación 
 
 Habrá un órgano que se encargará de la administración de la publicación del Boletín Judicial. Los servidores públicos adscritos a dicho órgano serán nombrados y removidos por el Consejo de la Judicatura.
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 2012*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 2012*
 
 El titular recibirá de los órganos jurisdiccionales el material que deba publicarse.
 
 #### CAPÍTULO SEGUNDO · DE LA REVISTA JURÍDICA
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Se editará una publicación que se denominará "Revista Jurídica", que tendrá por objeto dar a conocer las tesis más importantes que en materia civil, familiar, penal, de adolescentes infractores, constitucional local, de jurisdicción concurrente y laboral, sustenten los diversos órganos jurisdiccionales de la Entidad, así como los criterios dictados en uso de las facultades establecidas por el artículo 96, fracción V, de la Constitución Política del Estado. También contendrá ejecutorias importantes que sustenten autoridades que conocen del juicio de amparo, en relación a la legislación de Nuevo León, y trabajos de investigación jurídica. Esta publicación deberá hacerse por lo menos cada seis meses.
 
@@ -2005,23 +2005,23 @@ La revista estará a disposición de los interesados previo el pago correspondie
 
 El Consejo de la Judicatura mediante reglamento o acuerdos generales proveerá lo no establecido en la presente ley en todo lo concerniente a la Revista Jurídica y establecerá todas aquellas disposiciones para la adecuada distribución y difusión de la misma.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE MAYO DE 2022*
-
 ### TÍTULO DÉCIMO PRIMERO · DEL INSTITUTO DE MECANISMOS ALTERNATIVOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE MAYO DE 2022*
 
 PARA LA SOLUCIÓN DE CONTROVERSIAS
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 El Consejo de la Judicatura contará con un lnstituto de Mecanismos Alternativos para la Solución de Controversias, responsable de la prestación de este servicio en el Poder Judicial del Estado, conforme a lo dispuesto en esta Ley, en la ley de la materia, su reglamento y demás ordenamientos jurídicos aplicables.
 
 La organización y funcionamiento del lnstituto de Mecanismos Alternativos para la Solución de Controversias se regirá por esta Ley, la ley de la materia, su reglamento y demás disposiciones legales aplicables.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 153.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 El lnstituto de Mecanismos Alternativos para la Solución de Controversias tendrá las siguientes atribuciones:
 
@@ -2051,17 +2051,17 @@ Vl. lntegrar información estadística relativa a la aplicación de los mecanism
 
 VII. Las demás previstas en los ordenamientos legales aplicables.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 El lnstituto de Mecanismos Alternativos para la Solución de Controversias tendrá como titular a un Director o Directora y contará con el personal que determine el Consejo de la Judicatura, de conformidad con las disposiciones presupuestarias.
 
 La persona titular de la Dirección será designada por el Pleno del Consejo de la Judicatura, y deberá tener título profesional de licenciado en derecho, experiencia en mecanismos alternativos para la solución de controversias, gozar de buena reputación y no haber sido condenado por delito intencional.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
 
 Son facultades y obligaciones de la Dirección del lnstituto de Mecanismos Alternativos para la Solución de Controversias:
 

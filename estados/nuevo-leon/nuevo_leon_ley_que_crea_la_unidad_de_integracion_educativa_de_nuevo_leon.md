@@ -103,9 +103,9 @@ VIII.- Establecer los objetivos de acuerdo a las políticas de desarrollo del Go
 
 IX.- Revisar y en su caso aprobar, el resultado de los balances que presente el Director.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### ARTICULO DÉCIMO.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 La Junta de Gobierno sesionará por lo menos dos veces al año y en forma extraordinaria, cuantas veces sea convocada por su Presidente o por la mayoría de sus miembros.
 
@@ -133,9 +133,9 @@ VI.- Coordinarse con la Secretaría de Desarrollo Social, o en su caso, con el T
 
 VII.- En general, dirigir el servicio educativo administrando adecuadamente los recursos humanos, financieros y materiales correspondientes.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO DECIMO TERCERO.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Unidad contará con un Órgano de Vigilancia, integrado por un Comisario Propietario y un Suplente, los que serán designados por el Contralor General del Estado y tendrá las atribuciones propias de su cargo.
 

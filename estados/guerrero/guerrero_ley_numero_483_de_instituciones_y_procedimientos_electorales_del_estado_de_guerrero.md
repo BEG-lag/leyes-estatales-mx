@@ -168,9 +168,9 @@ Puede manifestarse en cualquiera de los tipos de violencia reconocidos en la Ley
 
 Para el desempeño de sus funciones, las autoridades y órganos electorales establecidos por la Constitución Política del Estado y esta Ley, contarán con el apoyo y colaboración de las autoridades federales, estatales y municipales.
 
-*REFORMADO P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 La aplicación de las disposiciones de esta Ley corresponderán, según el caso, al Instituto Electoral, al Instituto Nacional, al Tribunal Electoral del Estado, a la Fiscalía Especializada para la Atención de Delitos Electorales del Estado, al Congreso del Estado, para las elecciones de Diputaciones, Gubernatura, Ayuntamientos Magistradas, Magistrados, Juezas y Jueces del Poder Judicial, quienes tendrán la obligación de preservar su estricta observancia y cumplimiento, al igual que en los procesos de participación ciudadana conforme a la leyes de la materia.
 
@@ -232,9 +232,9 @@ DECRETO 461
 
 X. Las demás que establezca la Constitución Local, la presente Ley y demás disposiciones.
 
-*REFORMADO PRIMER PARRAFO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO PRIMER PARRAFO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 Es derecho exclusivo de los ciudadanos mexicanos participar como observadores de los actos de preparación y desarrollo del proceso electoral, así como de los que se lleven a cabo el día de la jornada electoral, en la forma y términos que establece la Ley General Electoral, las reglas, lineamientos, criterios y formatos que determine el Instituto Nacional. El Instituto participará en los términos y condiciones que establezcan dichas disposiciones.
 
@@ -266,9 +266,9 @@ Para los efectos de los Distritos Electorales a que se refiere el párrafo anter
 
 #### CAPÍTULO II · DE LOS REQUISITOS DE LEGIBILIDAD
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 Son requisitos para ser Diputada o Diputado local, Gobernadora o Gobernador del Estado o integrantes del Ayuntamiento, además de los que señalan los artículos 116 de la Constitución Federal, 46, 75, 76 y 173 de la Constitución Local, los siguientes:
 
@@ -346,9 +346,9 @@ A ninguna persona podrá registrársele como candidato a distintos cargos de ele
 
 El ejercicio del Poder Ejecutivo, se deposita en un solo individuo que se denomina “GOBERNADOR CONSTITUCIONAL DEL ESTADO DE GUERRERO”, electo cada seis años por mayoría relativa y voto directo en todo el Estado.
 
-*REFORMADO P.O. EDICIÓN No. 42 ALCANCE I, FECHA MARTES 02 DE JUNIO DE 2020) D 462*
-
 ###### Artículo 13.
+
+*REFORMADO P.O. EDICIÓN No. 42 ALCANCE I, FECHA MARTES 02 DE JUNIO DE 2020) D 462*
 
 El Congreso del Estado se integra por 28 diputados electos por el principio de mayoría relativa, conforme al número de distritos electorales y 18 diputados electos por el principio de representación proporcional. Por cada diputado propietario se elegirá un suplente del mismo género. El Congreso del Estado se renovará, en su totalidad cada tres años.
 
@@ -382,9 +382,9 @@ Tratándose de los candidatos independientes sólo podrán postularse con ese ca
 
 INVALIDADO por resolución de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 136/2020.
 
-*ADICIONADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 470*
-
 ###### Artículo 13 Ter.
+
+*ADICIONADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 470*
 
 Los partidos políticos deberán postular fórmulas de candidaturas a diputaciones de mayoría relativa de origen indígena o afromexicana en, por lo menos, la mitad de los distritos en los que la población indígena o afromexicana sea igual o mayor al 40% del total de la población del distrito, conforme al último censo de población del Instituto Nacional de Estadística y Geografía (INEGI).
 
@@ -420,9 +420,9 @@ En caso de pertenecer a más de un grupo en situación de vulnerabilidad, la can
 
 La protección de datos personales quedará sujeta a los lineamientos que el Instituto Electoral al efecto emita, considerando las leyes de la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 13 QUINQUIES.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 En la postulación de candidaturas para la elección de diputaciones locales por el principio de representación proporcional, los partidos políticos deberán registrar cuando menos una fórmula de candidatura integrada por personas con discapacidad dentro de las primeras ocho posiciones de la lista correspondiente.
 
@@ -430,9 +430,9 @@ Para garantizar que quienes accedan a candidaturas para la elección de diputaci
 
 Las personas con discapacidad que sean candidatas podrán ser asistidas y contarán con los apoyos necesarios para llevar a cabo sus actividades durante el proceso electora
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 Los Municipios serán gobernados y administrados por sus respectivos Ayuntamientos electos popularmente, integrados por un Presidente o Presidenta Municipal, un Síndico o Síndica Procuradora, así como hasta 15 Regidoras y Regidores de Representación Proporcional, a partir de las siguientes bases:
 
@@ -468,9 +468,9 @@ SE DEROGA.
 
 SE DEROGA
 
-*ADICIONADO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
-
 ###### ARTICULO 14 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 En la integración de los ayuntamientos señalada en el artículo anterior, en aquellos Municipios del Estado, que históricamente no hayan sido gobernados por una mujer, en una tercera parte de ellos, los partidos políticos, coaliciones y candidaturas comunes deberán postular exclusivamente mujeres para el cargo de titularidad de la Presidencia Municipal.
 
@@ -1126,9 +1126,9 @@ Los candidatos independientes que incumplan con la normatividad electoral que le
 
 ##### SECCIÓN SEGUNDA · DE LOS REPRESENTANTES ANTE LOS ÓRGANOS DEL INSTITUTO ELECTORAL
 
-*REFORMADO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 Los candidatos independientes podrán designar representantes ante los órganos del Instituto Electoral, en los términos siguientes:
 
@@ -1394,9 +1394,9 @@ IV. Constancia del órgano competente donde se señalen los nombres de los titul
 
 V. Señalar domicilio en el lugar sede del Instituto Electoral.
 
-*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General resolverá sobre la solicitud de acreditación de un partido político con registro nacional dentro de los quince días naturales siguientes a la fecha de su presentación.
 
@@ -1616,9 +1616,9 @@ XI. Suscribir acuerdos de participación con agrupaciones políticas nacionales,
 
 XII. Los demás que les otorguen la Constitución Federal, la Constitución Local, la Ley General de Partidos, esta Ley y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 462*
-
 ###### Artículo 112 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 462*
 
 El Instituto Electoral y de Participación Ciudadana, emitirá los lineamientos para procedimiento de postulación de candidatos de los partidos políticos en los distritos o municipios, las postulaciones se sujetarán al siguiente procedimiento:
 
@@ -2378,15 +2378,15 @@ Para fines electorales, el convenio de fusión deberá comunicarse al Presidente
 
 #### CAPÍTULO IV · DE LAS CANDIDATURAS COMUNES
 
-*REFORMADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 La candidatura común es la unión de dos o más partidos políticos, sin mediar coalición, para postular al mismo candidato, fórmulas o planillas, cumpliendo los requisitos de esta Ley.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 BIS.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 Los partidos políticos tendrán derecho a postular candidaturas comunes para la elección de Gobernador, Diputados y miembros de los Ayuntamientos, de acuerdo con lo siguiente:
 
@@ -2394,9 +2394,9 @@ I.- Deberán suscribir solicitud firmada por sus representantes y dirigentes, el
 
 II.- No se podrá participar en más del 33% de los municipios o distritos, tratándose de la elección de integrantes de Ayuntamientos y Diputados.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 TER.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 La solicitud de Candidatura Común, deberá contener:
 
@@ -2410,33 +2410,33 @@ d) Indicar las aportaciones en porcentajes de cada uno de los partidos político
 
 e) Para las elecciones de Diputados y miembros de los Ayuntamientos, determinar el partido político al que pertenecen los candidatos en caso de resultar electos.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 QUATER.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 La solicitud de candidatura común se acompañará el compromiso por escrito de que los partidos políticos postulantes del candidato común entregarán en tiempo y forma al Instituto Electoral y de Participación Ciudadana su plataforma electoral por cada uno de ellos.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 QUINQUIES.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 El Consejo General, dentro de los cinco días siguientes a la presentación de la solicitud de registro de candidatura común, deberá resolver lo conducente y publicará su acuerdo en el Periódico Oficial del Gobierno del Estado de Guerrero.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 SEXIES.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 Los partidos políticos que postulen candidatos comunes no podrán postular candidatos propios, independientes, ni de otros partidos políticos para la elección que convinieron la candidatura común.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 SEPTIES.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 Para los efectos de la integración de los órganos electorales, del financiamiento, asignación de tiempos de radio y televisión y de la responsabilidad en materia electoral, civil y penal, los partidos políticos que postulen candidatos comunes mantendrán su autonomía y serán responsables de sus actos.
 
-*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 165 OCTO.
+
+*ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
 El cómputo en casilla de la votación obtenida por el candidato, planilla o fórmula común, se sujetará al siguiente procedimiento;
 
@@ -2560,9 +2560,9 @@ VII. En todo tiempo deberá garantizarse al partido político de que se trate el
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES PRELIMINARES
 
-*REFORMADO PRIMER PÁRRAFO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO PRIMER PÁRRAFO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 El Instituto Electoral y de Participación Ciudadana del Estado de Guerrero es un organismo público autónomo, de carácter permanente, independiente en sus decisiones y funcionamiento, con personalidad jurídica y patrimonio propio, responsable de la función estatal de organizar las elecciones locales y los procesos de participación ciudadana, conforme a esta Ley y a la Ley de Participación Ciudadana del Estado de Guerrero.
 
@@ -2630,9 +2630,9 @@ DECRETO 461
 
 XII. Los demás que se deriven de la Constitución Local, esta Ley y demás normatividad electoral.
 
-*REFORMADO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 El patrimonio del Instituto Electoral se integra con los bienes muebles e inmuebles que se destinen al cumplimiento de su objeto y las partidas que anualmente se le señalen en el presupuesto de egresos del Estado, los remanentes del presupuesto, así como con los ingresos que reciba por cualquier concepto, derivados de la aplicación de las disposiciones de las leyes aplicables.
 
@@ -2660,9 +2660,9 @@ V. Aprobar por las dos terceras partes de los integrantes del Consejo General de
 
 VI. No comprometer bajo ninguna circunstancia el patrimonio del Instituto Electoral por periodos mayores al de su encargo.
 
-*REFORMADO PRIMER PÁRRAFO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO PRIMER PÁRRAFO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 El Instituto Electoral tendrá a su cargo las atribuciones siguientes:
 
@@ -2772,23 +2772,23 @@ a) Solicitar al Instituto Nacional que asuma la organización integral o parcial
 
 b) Solicitar al Instituto Nacional la atracción de cualquier asunto de la competencia del Instituto Electoral, cuando su trascendencia así lo determine o para sentar un criterio de interpretación.
 
-*REFORMADO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 El Instituto Electoral, tiene su domicilio en la Ciudad de Chilpancingo de los Bravo, Guerrero, y ejercerá sus funciones en todo el territorio estatal.
 
 *N. DE E. EL DECRETO DE REFORMAS NÚMERO 238 PUBLICADO EN EL P.O. DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE TÍTULO*
 
-(SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO PRIMERO Y DEL TITULO SEGUNDO DEL LIBRO TERCERO, P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016)
-
 ### TÍTULO SEGUNDO · DE LA ESTRUCTURA DEL INSTITUTO ELECTORAL
+
+(SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO PRIMERO Y DEL TITULO SEGUNDO DEL LIBRO TERCERO, P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016)
 
 #### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
-*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 179.
+
+*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, 13 DE SEPTIEMBRE DE 2016*
 
 El Instituto Electoral se integra conforme a la siguiente estructura:
 
@@ -2822,19 +2822,19 @@ VII. Mesas Directivas de Casilla.
 
 Atendiendo a su misión y visión, el Instituto Electoral podrá contar con Unidades Desconcentradas Regionales, de acuerdo a las necesidades del servicio y a la disponibilidad presupuestal.
 
-(SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO II DEL TITULO SEGUNDO DEL LIBRO TERCERO, P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016)
-
 #### CAPÍTULO II · DE LA INTEGRACIÓN DEL CONSEJO GENERAL
 
-*REFORMADO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
+(SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO II DEL TITULO SEGUNDO DEL LIBRO TERCERO, P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016)
 
 ###### Artículo 180.
 
-El Consejo General, es el órgano de dirección superior, responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral; así como de velar por los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad, máxima inclusión democrática y paridad de género para guiar las actividades del Instituto Electoral, y en su desempeño aplicar la perspectiva de género.
-
 *REFORMADO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
+El Consejo General, es el órgano de dirección superior, responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral; así como de velar por los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad, máxima inclusión democrática y paridad de género para guiar las actividades del Instituto Electoral, y en su desempeño aplicar la perspectiva de género.
+
 ###### ARTÍCULO 181.
+
+*REFORMADO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 El Consejo General se integra con una Consejera Presidenta o Consejero Presidente, seis Consejeras y Consejeros Electorales, con derecho a voz y voto; una Secretaria o Secretario Ejecutivo y las representaciones de los partidos políticos con registro nacional o local, la representación de los Pueblos y Comunidades Indígenas y la representación del Pueblo Afromexicano, quienes concurrirán a las sesiones solo con derecho a voz.
 
@@ -2848,9 +2848,9 @@ De producirse una ausencia definitiva de la Consejera Presidenta o Consejero Pre
 
 La Secretaria o Secretario Ejecutivo será designada y removida por el voto de al menos cinco Consejeras y Consejeros Electorales, a propuesta de la Consejera Presidenta o Consejero Presidente y, deberá reunir los requisitos previsto en el artículo 200 de la presente Ley. Durará en su encargo seis años y podrá ser reelecta por una sola ocasión.
 
-*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, 13 DE SEPTIEMBRE DE 2016*
 
 Los Consejeros Electorales y el Secretario Ejecutivo están sujetos al régimen de responsabilidades de los servidores públicos previsto en el Título Cuarto de la Constitución Federal.
 
@@ -2862,9 +2862,9 @@ Los Consejeros Electorales y el Secretario Ejecutivo están sujetos al régimen 
 
 ….Se deroga
 
-*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016*
 
 Cada partido político, a través de sus órganos de dirección en el Estado facultados para ello, designará un representante propietario y un suplente ante el Consejo General. Los representantes de los partidos políticos iniciarán sus funciones una vez que hayan sido acreditados formalmente ante el Instituto Electoral.
 
@@ -2890,9 +2890,9 @@ Los representantes, propietario y suplente, podrán ser sustituidos en todo tiem
 
 #### CAPÍTULO III · DEL FUNCIONAMIENTO DEL CONSEJO GENERAL
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 184.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Durante los procesos electorales y fuera de estos, el Consejo General sesionará en forma ordinaria una vez al mes. Su Presidente podrá convocar a sesión extraordinaria cuando lo estime necesario o a petición que le sea formulada por la mayoría de los Consejeros Electorales o de los representantes de los partidos políticos, conjunta o indistintamente.
 
@@ -2904,9 +2904,9 @@ Las sesiones se desarrollarán conforme a lo dispuesto en el Reglamento de Sesio
 
 ….Se deroga
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Para que el Consejo General pueda sesionar es necesario que estén presentes la mayoría de sus integrantes, entre los que deberán estar por lo menos cuatro de los Consejeros, incluyendo al Presidente, quien será suplido en sus ausencias momentáneas por el Consejero que él mismo designe. En el supuesto de que el Consejero Presidente no asista o se ausente en forma definitiva de la sesión, el Consejo General designará a unos de los Consejeros Electorales presentes para que presida.
 
@@ -2934,9 +2934,9 @@ Las resoluciones se tomarán por mayoría de votos, salvo las que conforme a est
 
 El Consejero Presidente, los consejeros Electorales, el Secretario Ejecutivo y los directores Ejecutivos, deberán abstenerse en el ejercicio de sus funciones de emitir juicios de valor o propiciarlos, respecto de partidos políticos, dirigentes o candidatos.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 187.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General ordenará la publicación en el Periódico Oficial del Gobierno del Estado, de los reglamentos, acuerdos y resoluciones de carácter general que pronuncie, y de aquellos que así lo determine, así como los nombres de los miembros de los consejos distritales designados en los términos de esta Ley. El servicio que proporcione el Periódico Oficial del Gobierno del Estado al Instituto Electoral será gratuito.
 
@@ -2946,9 +2946,9 @@ El Consejo General ordenará la publicación en el Periódico Oficial del Gobier
 
 #### CAPÍTULO IV · DE LAS ATRIBUCIONES DEL CONSEJO GENERAL
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 188.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General tiene las siguientes atribuciones:
 
@@ -3262,9 +3262,9 @@ El Consejo General del Instituto, en ocasión de la celebración de los procesos
 
 #### CAPÍTULO V · DE LAS ATRIBUCIONES DEL CONSEJERO PRESIDENTE, CONSEJEROS ELECTORALES Y DEL SECRETARIO DEL CONSEJO GENERAL
 
-*REFORMADO PRIMER PÁRRAFO P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO PRIMER PÁRRAFO P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones del Consejero Presidente:
 
@@ -3380,9 +3380,9 @@ XXXII. …Se deroga.
 
 …Se deroga
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 190.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones de los Consejeros Electorales:
 
@@ -3422,9 +3422,9 @@ XIII. Solicitar a los titulares de las Direcciones Ejecutivas o Unidades Técnic
 
 XIV. Las demás que señale esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 191.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones del Secretario del Consejo General:
 
@@ -3460,9 +3460,9 @@ REFORMADA LA DENOMINACIÓN DEL CAPÍTULO VI DEL TÍTULO SEGUNDO DEL
 
 #### CAPÍTULO VI · DE LAS COMISIONES DEL CONSEJO GENERAL
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 192.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Para el desempeño de sus atribuciones, cumplimiento de obligaciones y supervisión del adecuado desarrollo de las actividades de los órganos del Instituto Electoral, el Consejo General cuenta con el auxilio de comisiones de carácter permanente.
 
@@ -3470,9 +3470,9 @@ Para el desempeño de sus atribuciones, cumplimiento de obligaciones y supervisi
 
 ….Se deroga
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 193.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Las comisiones serán integradas con un máximo de tres consejeros electorales con voz y voto, quienes podrán participar hasta en 3 de las comisiones por un periodo de 3 años, la presidencia será rotativa de forma anual entre sus integrantes.
 
@@ -3500,17 +3500,17 @@ En todos los asuntos que les encomienden, las comisiones deberán presentar al C
 
 Si por razón de su competencia, un asunto tuviera que ser conocido por dos o más comisiones, estas actuarán unidas y dictaminarán conjuntamente.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 194.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General, de acuerdo con la disponibilidad presupuestal del Instituto Electoral, podrá crear comités técnicos especiales para actividades o programas específicos, en que requiera del auxilio o asesoría técnico–científica de especialistas en las materias en que así lo estime conveniente.
 
 ([N. DE E. EL DECRETO DE REFORMAS NÚMERO 238 PUBLICADO EN EL P.O. DE FECHA 13 DE SEPTIEMBRE DE 2016, MODIFICÓ LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO PASANDO DE SEIS A CINCO FRACCIONES.)
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 195.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General integrará de manera permanente las siguientes comisiones:
 
@@ -3548,9 +3548,9 @@ VIII. Igualdad de Género, Inclusión y No Discriminación.
 
 *N. DE E. EL DECRETO DE REFORMAS NÚMERO 238 PUBLICADO EN EL P.O. DE 13 DE SEPTIEMBRE DE 2016, MODIFICÓ LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO PASANDO DE DIECIOCHO A SIETE FRACCIONES.*
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 196.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones de las comisiones:
 
@@ -3588,9 +3588,9 @@ VII. Las demás que deriven de la presente Ley, reglamentos y acuerdos del Conse
 
 #### CAPÍTULO VII · DE LA JUNTA ESTATAL
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 197.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 La Junta Estatal es el órgano encargado de velar por el buen desempeño y funcionamiento administrativo de los órganos del Instituto Electoral. Así como de supervisar la administración de los recursos financieros, humanos y materiales del Instituto Electoral.
 
@@ -3652,9 +3652,9 @@ XIV. …Se deroga
 
 (REFORMADO PÁRRAFO SEGUNDO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 Se integra por el Consejero Presidente, quien funge como Presidente de la Junta Estatal, el Secretario Ejecutivo, el Consejero Presidente de la Comisión de Administración, el Órgano Interno de Control y con los Directores Ejecutivos de Prerrogativas y Partidos Políticos, de Organización Electoral, de Educación Cívica y Participación Ciudadana, de Administración, y de Sistemas Normativos Pluriculturales, así como con los titulares de las Unidades Técnicas que determine el Consejo General.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 198.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 La Junta Estatal se reunirá por lo menos una vez al mes. Las sesiones serán convocadas y conducidas por el Consejero Presidente.
 
@@ -3674,9 +3674,9 @@ El Secretario de la Junta tiene a su cargo vigilar que se cumplan los acuerdos a
 
 Cuando el tratamiento de los asuntos de la Junta Estatal así lo requiera, podrá solicitarse la intervención de servidores públicos del Instituto Electoral o invitados especiales, únicamente con derecho a voz.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 199.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones de la Junta Estatal:
 
@@ -3704,15 +3704,15 @@ XI. Vigilar el proceso de adquisiciones que se realicen en el Instituto Electora
 
 XII. Vigilar que los recursos se ejerzan bajo los principios de honestidad, disciplina, racionalidad, transparencia y austeridad;
 
-*ADICIONADO EL CAPÍTULO VIII Y SU DENOMINACIÓN del Título Segundo del Libro tercero, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 #### CAPÍTULO VIII · DE LA SECRETARÍA EJECUTIVA
+
+*ADICIONADO EL CAPÍTULO VIII Y SU DENOMINACIÓN del Título Segundo del Libro tercero, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 *N. DE E. EL DECRETO DE REFORMAS NÚMERO 238 PUBLICADO EN EL P.O. DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016, MODIFICÓ LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO.*
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 200.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Secretario Ejecutivo tiene a su cargo coordinar, conducir la administración y supervisar el desarrollo adecuado de las actividades de los órganos del Instituto Electoral. Los requisitos para ser designado titular de la Secretaría Ejecutiva son los siguientes:
 
@@ -3760,9 +3760,9 @@ X. No desempeñar ni haber desempeñado el cargo de representante de partido pol
 
 XI. No pertenecer al estado eclesiástico, ni ser ministro de culto religioso, durante los últimos cuatro años anteriores a su designación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 201.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 44 ALCANCE V, FECHA MARTES 02 DE JUNIO DE 2026*
 
 Son atribuciones de la Secretaria o Secretario Ejecutivo;
 
@@ -3930,9 +3930,9 @@ c) Solicitar la colaboración de las Notarías Públicas para el auxilio de la f
 
 d) Las demás que determinen la presente Ley y otras disposiciones aplicables.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 202.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Las Direcciones Ejecutivas tienen a su cargo la ejecución en forma directa y en los términos aprobados por el Consejo General de las actividades y proyectos contenidos en los programas institucionales, en su ámbito de competencia y especialización.
 
@@ -3946,9 +3946,9 @@ MARTES 13 DE SEPTIEMBRE DE 2016)
 
 #### CAPÍTULO IX · DE LAS DIRECCIONES EJECUTIVAS
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 203.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Al frente de cada Dirección Ejecutiva habrá un titular, nombrado por el Consejo General.
 
@@ -3956,9 +3956,9 @@ Al frente de cada Dirección Ejecutiva habrá un titular, nombrado por el Consej
 
 Los Directores Ejecutivos deberán satisfacer los mismos requisitos que los establecidos en el artículo 200 de esta Ley para el Secretario Ejecutivo.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 204.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Instituto Electoral contará con las Direcciones Ejecutivas de:
 
@@ -3982,9 +3982,9 @@ IV. Organización Electoral; y
 
 V. Sistemas Normativos Pluriculturales
 
-*REFORMADO PÁRRAFO PRIMERO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 205.
+
+*REFORMADO PÁRRAFO PRIMERO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Son atribuciones de la Dirección Ejecutiva de Prerrogativas y Partidos Políticos
 
@@ -4094,9 +4094,9 @@ XXVI. Las demás que le confiera esta Ley, el Reglamento
 
 Interior y demás normativa aplicable.
 
-*ADICIONADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 205 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Son atribuciones de la Dirección Ejecutiva de Organización Electoral:
 
@@ -4132,9 +4132,9 @@ XV. Coordinar y vigilar la destrucción de la documentación y materiales electo
 
 XVI. Las demás que le confiera esta Ley, el Reglamento Interior y demás normativa aplicable.
 
-*ADICIONADO, P.O. EDICIÓN No. 46 ALCANCE III, 09 DE JUNIO DE 2023)D-471*
-
 ###### ARTÍCULO 205 TER.
+
+*ADICIONADO, P.O. EDICIÓN No. 46 ALCANCE III, 09 DE JUNIO DE 2023)D-471*
 
 Son atribuciones de la Dirección Ejecutiva de Sistemas Normativos Pluriculturales:
 
@@ -4160,9 +4160,9 @@ X. Impulsar los estudios y trabajos de investigación que permitan documentar lo
 
 XI. Las demás que le confiera esta Ley, el Reglamento Interior y demás normativa aplicable.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 206.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones de la Dirección Ejecutiva de Educación Cívica y Participación Ciudadana:
 
@@ -4280,9 +4280,9 @@ DECRETO 461
 
 XXIV. Las demás que le confiera esta Ley, el Reglamento Interior y demás normativa aplicable.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 207.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Son atribuciones de la Dirección Ejecutiva de Administración:
 
@@ -4342,15 +4342,15 @@ MARTES 13 DE SEPTIEMBRE DE 2016)
 
 #### CAPÍTULO X · DE LAS UNIDADES TÉCNICAS
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 208.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General podrá crear unidades técnicas para el mejor funcionamiento y logros de los fines del Instituto Electoral.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General podrá crear unidades técnicas para el mejor funcionamiento y logros de los fines del Instituto Electoral.
 
@@ -4358,9 +4358,9 @@ El Consejo General podrá crear unidades técnicas para el mejor funcionamiento 
 
 Los titulares de las unidades técnicas deberán satisfacer los mismos requisitos que los establecidos para el Secretario Ejecutivo.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 210.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Para efectos administrativos y orgánicos, las Unidades Técnicas dependerán del Consejero Presidente y la Secretaría Ejecutiva, de acuerdo con su naturaleza y en lo dispuesto por el Reglamento Interior del Instituto Electoral.
 
@@ -4368,13 +4368,13 @@ Para efectos administrativos y orgánicos, las Unidades Técnicas dependerán de
 
 Las atribuciones y estructura de las Unidades Técnicas serán determinadas en la normativa interna del Instituto Electoral.
 
-*REFORMADA DENOMINACIÓN DEL CAPÍTULO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 #### CAPÍTULO XI · DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO PÁRAFO PRIMERO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
+*REFORMADA DENOMINACIÓN DEL CAPÍTULO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 ###### ARTÍCULO 211.
+
+*REFORMADO PÁRAFO PRIMERO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 El Instituto Electoral contará con un Órgano Interno de Control que estará adscrito administrativamente a la Presidencia del Consejo General del Instituto3 , en el ejercicio de sus atribuciones estará dotado de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones. Su titular será designado por el Congreso del Estado, con el voto de las dos terceras partes de las Diputadas y Diputados presentes en la sesión respectiva, bajo el siguiente procedimiento:
 
@@ -4412,9 +4412,9 @@ VI. De la terna el Congreso del Estado designará a la persona Titular del Órga
 
 *REFORMADO TERCER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 En su desempeño, el Órgano Interno de Control se sujetará a los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad.*
 
-*REFORMADO PRIMER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 212.
+
+*REFORMADO PRIMER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 La persona Titular del Órgano Interno de Control podrá ser sancionada por responsabilidad administrativa, mediante procedimiento que se iniciará de oficio o a petición de parte, por queja o denuncia, presentada por cualquier persona, por el servidor público que tenga conocimiento de los hechos. Las responsabilidades administrativas, prescribirán en tres años.
 
@@ -4434,9 +4434,9 @@ e) Incurrir en alguna de las infracciones mencionadas en la Ley de Responsabilid
 
 (REFORMADO, TERCER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 A solicitud del Consejo General, el Congreso del Estado resolverá sobre la aplicación de las sanciones a la persona titular del Órgano interno de Control, incluida entre éstas la remoción por causas graves de responsabilidad administrativa, debiendo garantizar el derecho de audiencia. La remoción requerirá del voto de las dos terceras partes de los miembros presentes en la sesión.
 
-*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 213.
+
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 El Órgano Interno de Control tendrá las facultades siguientes:
 
@@ -4486,21 +4486,21 @@ XXII. Intervenir en los procesos de entrega-recepción por inicio o conclusión 
 
 XXIII. Las demás que le otorgue esta Ley o las leyes aplicables en la materia
 
-*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 214.
+
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Los servidores públicos adscritos al Órgano Interno de Control del Instituto Electoral y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así como de sus actuaciones y observaciones, conforme a las disposiciones en materia de transparencia, acceso a la información pública y protección de datos personales.
 
-*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 215.
+
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Los órganos, áreas ejecutivas y servidores públicos del Instituto Electoral estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos del Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones que esta Ley o las leyes aplicables les confieren.
 
-*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 216.
+
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Si el órgano o área fiscalizada no entrega la información solicitada dentro el plazo establecido por el Órgano Interno de Control, éste procederá a fincar las responsabilidades que correspondan.
 
@@ -4510,9 +4510,9 @@ El Órgano Interno de Control, además de imponer la sanción respectiva, requer
 
 #### CAPÍTULO I · DE SU INTEGRACIÓN
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 217.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Los consejos distritales son los órganos desconcentrados del Instituto Electoral, encargados de la preparación, desarrollo y vigilancia del proceso electoral, dentro de sus respectivas jurisdicciones, conforme a esta Ley y a las disposiciones que dicte el Consejo General. Los consejos distritales participarán en las elecciones de Gobernador, Diputados y Ayuntamientos.
 
@@ -4528,9 +4528,9 @@ Un Presidente, cuatro Consejeros Electorales, con voz y voto; un representante d
 
 La designación de los consejeros electoral (sic) de los consejos distritales deberán ser aprobadas por al menos el voto de cinco consejeros electorales del Consejo General.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 219.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Los consejeros electorales de los consejos distritales serán electos conforme al siguiente procedimiento:
 
@@ -4572,9 +4572,9 @@ e) Conocimiento de la materia electoral; y
 
 *ADICIONADO TERCER PÁRRAFO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 462 El acuerdo de designación correspondiente, deberá acompañarse de un dictamen mediante el cual se pondere el valor otorgado en la revisión curricular, examen de conocimientos y la valoración de los requisitos de los aspirantes.*
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 220.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Consejo General elegirá de entre los consejeros electorales propietarios al Presidente del consejo distrital.
 
@@ -4582,9 +4582,9 @@ El Consejo General elegirá de entre los consejeros electorales propietarios al 
 
 Los consejeros electorales y el Presidente durarán en su encargo dos procesos electorales ordinarios, pudiendo ser ratificados para un proceso electoral más, bajo los lineamientos que, en su oportunidad, apruebe el Consejo General.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 222.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Se considerarán ausencias definitivas de los consejeros electorales de los consejos distritales, las que se susciten por:
 
@@ -4602,15 +4602,15 @@ IV. La condena por delito intencional sancionado con pena corporal; y
 
 V. El fallecimiento.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 223.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Para cubrir las vacantes que se generen en el cargo de consejero electoral del consejo distrital, será llamado el suplente según el orden de prelación en que fueron designados por el Consejo General.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 224.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Los consejeros electorales de los consejos distritales, deberán reunir los siguientes requisitos:
 
@@ -4644,15 +4644,15 @@ XII. Acreditar conocimientos en materia político-electoral mediante las evaluac
 
 XIII. No desempeñar al momento de la designación el cargo de consejero electoral en los órganos del Instituto Nacional y no ser ministro de culto religioso alguno.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 225.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Secretario Técnico, será nombrado por al menos el voto de tres consejeros electorales del consejo distrital, a propuesta del Presidente de cada Consejo Distrital, debiendo reunir los requisitos señalados en el artículo anterior de la presente Ley.
 
-*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 226.
+
+*REFORMADO, P.O. No. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Los consejos distritales, se instalarán a más tardar en el mes de noviembre del año anterior a la elección.
 
@@ -5200,9 +5200,9 @@ Cualquier infracción a las disposiciones contenidas en el presente Libro será 
 
 #### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020) DECRETO 462*
-
 ###### Artículo 267.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020) DECRETO 462*
 
 El proceso electoral es el conjunto de actos ordenados por la Constitución y esta Ley, realizados por las Autoridades Electorales, los partidos políticos, las coaliciones o los candidatos y los ciudadanos, que tienen por objeto la renovación periódica de los integrantes de los Poderes Legislativo y Ejecutivo del Estado, así como de los Ayuntamientos. En la elección e integración de los Ayuntamientos y del Congreso del Estado existirá la paridad de género tanto vertical como horizontal, conforme a esta Ley.
 
@@ -5390,9 +5390,9 @@ De igual manera el partido político postulante o la coalición, deberá manifes
 
 En el caso de que un candidato a diputado de mayoría relativa tenga su domicilio en un municipio cabecera de más de un distrito, será suficiente para tenerlo por acreditando (sic) la residencia en cualesquiera de los distritos. Tratándose de candidatos a integrantes de Ayuntamientos deben residir en el municipio por el que estén compitiendo durante el periodo requerido para ese efecto.
 
-*REFORMADO PRIMER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 274.
+
+*REFORMADO PRIMER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Recibida una solicitud de registro de candidaturas por el Presidente o el Secretario del Consejo que corresponda, se verificará dentro de los tres días siguientes, que se cumplió con todos los requisitos señalados en los cinco artículos anteriores.
 
@@ -6854,9 +6854,9 @@ V. Señalar la elección sobre la que se solicita el recuento de votos.
 
 El recuento parcial de votos procederá única y exclusivamente por las causas previstas en las fracciones III y IV del artículo 363 de esta Ley.
 
-*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
-
 ###### ARTÍCULO 396.
+
+*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
 Cuando exista indicio de que la diferencia entre el candidato presunto ganador de la elección de que se trate y el que haya obtenido el segundo lugar en votación es igual o menor a medio punto porcentual y, siempre que al inicio de la sesión, exista petición expresa del representante del partido, coalición, candidatura común o candidato independiente que postuló al candidato que obtuvo el segundo lugar de los votos, el Consejo Distrital deberá realizar el recuento de votos en la totalidad de las casillas. Para estos efectos se considerará indicio suficiente la presentación ante el Consejo de la sumatoria de resultados por partido consignados en la copia de las actas de escrutinio y cómputo de casilla de todo el municipio o distrito, en su caso.
 
@@ -6994,15 +6994,15 @@ DECRETO 461
 
 Se tendrá a las autoridades Estatales y Municipales referidas en los artículos 346 y 347 de esta Ley, cometiendo infracción a esta Ley, cuando incurran en omisiones para la atención de solicitudes de información, certificación o el auxilio necesario para el cumplimiento de las funciones de los organismos electorales, o bien que no mantengan abiertas sus oficinas para la atención que requieran las autoridades electorales, los representantes de los partidos políticos o coaliciones, el día de la jornada electoral o difundan por cualquier medio propaganda gubernamental dentro del periodo que comprende desde el inicio de las campañas electorales hasta el día de la jornada electoral inclusive, con excepción de la información relativas a servicios educativos y de salud, o la necesaria para la protección civil en caso de emergencia; así como que utilicen programas sociales con la finalidad de inducir o coaccionar a los ciudadanos para votar a favor o en contra de cualquier partido político o candidato o cuando menoscaben, limiten o impidan el ejercicio de derechos políticos electorales de las mujeres o incurran en actos u omisiones constitutivos de violencia política contra las mujeres en razón de género, en los términos de esta Ley, de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Guerrero y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
 
-*ADICIONADO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 461*
-
 ###### ARTÍCULO 407 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 461*
 
 Cuando las autoridades estatales o municipales cometan alguna infracción prevista en esta Ley, incumplan los mandatos de la autoridad electoral, no proporcionen en tiempo y forma la información que les sea solicitada, o no presten el auxilio y colaboración que les sea requerida por los órganos del Instituto, se dará vista al superior jerárquico y, en su caso, presentará la queja ante la autoridad competente por hechos que pudieran constituir responsabilidades administrativas o las denuncias o querellas ante el agente del Ministerio Público que deba conocer de ellas, a fin de que se proceda en los términos de las leyes aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 461*
-
 ###### ARTÍCULO 407 Ter.
+
+*ADICIONADO, P.O. EDICIÓN No. 42 ALCANCE I, DE FECHA MARTES 02 DE JUNIO DE 2020.DECRETO 461*
 
 En lo casos previstos en el artículo anterior, conocida por el Consejo General del Instituto Electoral la presunta infracción a la Ley, éste procederá a realizar la investigación que corresponda y una vez que se integre el expediente lo turnará al superior jerárquico de la autoridad infractora, para que se inicie el procedimiento correspondiente y se proceda conforme a la Ley de Responsabilidades de los Servidores Públicos del Estado.
 
@@ -7022,17 +7022,17 @@ Conocida la queja o la denuncia en la que se especifique la infracción, el Cons
 
 El Colegio de Notarios, la Secretaría General de Gobierno o la autoridad competente que haya conocido del asunto, deberá comunicar al Consejo General del Instituto, el seguimiento y la resolución que se haya emitido en el caso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 104 ALCANCE VI, DE FECHA 27 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 410.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 104 ALCANCE VI, DE FECHA 27 DE DICIEMBRE DE 2016*
 
 Las personas físicas o morales que ordenen, realicen o difundan por si mismas o por tercera persona, encuestas o sondeos de opinión o de salida o conteos rápidos, en contravención a lo dispuesto por el artículo 289 de esta Ley y de la normatividad emitida por el Consejo General del Instituto Electoral, independientemente de lo previsto por ese mismo artículo y lo regulado por la Ley General de Delitos Electorales se harán acreedores a una sanción de hasta un mil de la Unidad de Medida y Actualización.
 
 Para determinar en su caso, la resolución que corresponda se deberá aplicar el procedimiento administrativo sancionador previsto en esta Ley.
 
-*REFORMADO, P.O. No. 104 ALCANCE VI, DE FECHA 27 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 411.
+
+*REFORMADO, P.O. No. 104 ALCANCE VI, DE FECHA 27 DE DICIEMBRE DE 2016*
 
 En los casos en que los medios de comunicación, impresos y electrónicos infrinjan las disposiciones previstas en esta Ley y en la normatividad secundaria emitida por los órganos del Instituto Electoral, el Consejo General del Instituto integrará un expediente que turnará a la autoridad competente para que determine lo que en derecho corresponda. Independientemente de la sanción que le imponga la autoridad competente, el Consejo General del Instituto podrá imponer una multa de hasta 250 de la Unidad de Medida y Actualización.
 

@@ -130,9 +130,9 @@ XX.- Unidad.- Unidad de Conciliación Administrativa, órgano facultado para int
 
 La presente Ley se funda en lo dispuesto por el apartado D del artículo 38, de la Constitución Política del Estado Libre y Soberano de Nayarit, mediante la cual se regula el otorgamiento y cumplimiento de los Contratos, que celebren los Órganos Ejecutores y los inversionistas proveedores, en los cuales se involucran recursos que abarquen varios ejercicios fiscales.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016. PARA EFECTOS DE SU APLICACIÓN VER ARTÍCULO SEGUNDO TRANSITORIO*
-
 ###### Artículo 6o.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016. PARA EFECTOS DE SU APLICACIÓN VER ARTÍCULO SEGUNDO TRANSITORIO*
 
 El Presupuesto de Egresos que para cada anualidad se expida, deberá contener las previsiones de gasto necesarias para hacer frente a los compromisos de pago que se deriven de los contratos bajo el esquema de esta Ley, celebrados o por celebrarse durante el siguiente ejercicio fiscal.
 
@@ -208,9 +208,9 @@ VIII.- Las demás que esta Ley le otorgue.
 
 ##### SECCIÓN SEGUNDA · DE LA SECRETARÍA DE FINANZAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2016*
 
 A la Secretaría de Finanzas le corresponde en el marco de esta Ley, las atribuciones siguientes:
 
@@ -368,15 +368,15 @@ Por cada Proyecto que se pretenda realizar, el titular de la dependencia o entid
 
 #### CAPÍTULO SEXTO · DEL RÉGIMEN DE LICITACIÓN
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Para los efectos del procedimiento de licitación para adjudicar la prestación de servicios públicos y creación o desarrollo de infraestructura, se aplicarán las disposiciones y reglas que señala este ordenamiento y, en lo que no se opongan a éstas, las previstas en las leyes de Obra Pública del Estado de Nayarit y de Adquisiciones, según las características de cada proyecto.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### Artículo 25 A.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Los contratos administrativos de largo plazo se adjudicarán a través de licitaciones públicas, mediante convocatoria, para que libremente se presenten proposiciones en sobre cerrado, a fin de asegurar al Estado y al Ayuntamiento, en su caso, las mejores condiciones disponibles en cuanto precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes, de acuerdo a lo previsto en la presente Ley, con los criterios establecidos en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
@@ -408,9 +408,9 @@ El Órgano ejecutor contestará en definitiva las solicitudes de prórroga a que
 
 El Contrato deberá especificar si el Proyecto se llevará a cabo con activos del Inversionista Proveedor, o con activos del sector público, de ambos, de un tercero, o de un grupo de proveedores con base en lo requerido por el Órgano Ejecutor.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### Artículo 28 A.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 El gobierno Estatal o Municipal podrá realizar los actos necesarios para aportar recursos públicos para la adquisición de bienes necesarios para la realización de la obra o inversión que se pretenda contratar y que faciliten su realización o financiamiento.
 
@@ -592,9 +592,9 @@ El poder ejecutivo por conducto de la Secretaría de Finanzas y el Ayuntamiento 
 
 El Órgano Ejecutor deberá disponer en todo momento de medidas de inspección, control y vigilancia; necesarias para asegurar el cumplimiento del objeto del Contrato y en particular para verificar el adecuado desempeño del inversionista o grupo proveedor, comprobando la congruencia entre el Proyecto, el Contrato y su ejecución. Debiendo informar en los términos de la Ley de la materia, todas las erogaciones realizadas en el Proyecto, al Órgano de Fiscalización Superior.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Los pagos que se deban realizar una vez satisfechos los criterios previstos en esta Ley, el Reglamento y las demás disposiciones legales aplicables, serán de carácter obligatorio. El Órgano Ejecutor contratante programará y dará prioridad en su previsión presupuestal, al cumplimiento de las obligaciones de pago derivadas del Contrato y deberán registrarse como gasto de inversión público productiva, en los ejercicios fiscales que el Contrato señale.
 

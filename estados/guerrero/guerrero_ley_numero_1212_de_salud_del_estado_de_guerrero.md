@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO ÚNICO
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Esta ley es de orden público, interés social y de observancia general para el Estado de Guerrero, y tiene por objeto fortalecer el Sistema Estatal de atención a la Salud, estableciendo las bases para que la población alcance y mantenga el mayor nivel de salud, a través de políticas, programas y servicios, que se establezcan en el marco de la estrategia de “Atención Primaria de Salud”, permitiendo la acción coordinada del Estado, las instituciones y la sociedad, para la creación de un ambiente sano y saludable que brinde servicios de mayor calidad, incluyentes y equitativos, donde el centro y objetivo de todos los esfuerzos sean los guerrerenses.
 
@@ -114,27 +114,27 @@ II. El Secretario de Salud, quien podrá delegar facultades en servidores públi
 
 III. Los ayuntamientos en los términos de los convenios que celebren con el Gobierno del Estado, la Secretaría de Salud en el Estado, de conformidad con esta ley y demás disposiciones legales aplicables.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 La Secretaría de Salud es la autoridad rectora del Sistema Estatal de Salud, teniendo como objetivo impulsar integralmente los programas de salud en la entidad, tanto en materia de salud pública como de atención médica, promoviendo la interrelación sistemática de acciones entre la Federación y el Estado; ejerciendo facultades de autoridad sanitaria en su ámbito de competencia, con las atribuciones que le confiere la Ley Orgánica de la Administración Pública del Estado de Guerrero.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 El Sistema Estatal de Salud se integrará por la Secretaría, las dependencias, entidades, los organismos públicos descentralizados y administrativos desconcentrados, y las personas físicas y morales de los sectores social y privado que presten servicios de salud en el Estado.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 10.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 La Secretaría de Salud y los Servicios Estatales de Salud, respectivamente aplicarán y respetarán las condiciones generales de trabajo de la Secretaría de Salud del Gobierno Federal y sus reformas, así como los reglamentos de escalafón y capacitación, que permitan la promoción del personal a cargos directivos en función de criterios de profesionalismo y capacidad demostrada; para controlar y estimular al personal de base por su asistencia, puntualidad y permanencia en el trabajo; para evaluar y estimular al personal de base por su productividad en el trabajo, y el de becas, así como el Reglamento y Manual de Seguridad e Higiene, elaborados conforme a la normatividad federal aplicable en sus relaciones laborales con los trabajadores provenientes de la Secretaría de Salud Federal, para que procedan a su registro ante los organismos jurisdiccionales correspondientes. Lo anterior, con el propósito de que se apliquen en las controversias que se diriman por la autoridad.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 11.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 La Secretaría de Salud contará con la estructura administrativa siguiente:
 
@@ -156,9 +156,9 @@ VIII.- Directores Generales, y,
 
 IX.- Unidad de Innovación Clínica y Epidemiológica del Estado de Guerrero.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 11 BIS.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 El Secretario de Salud, tendrá las atribuciones siguientes:
 
@@ -222,11 +222,11 @@ XXI. Expedir acuerdos de delegación de facultades a las unidades administrativa
 
 XXII. Las demás que le señale la presente Ley, la Ley de Entidades Paraestatales del Estado de Guerrero, los ordenamientos jurídicos aplicables y las que con carácter de no delegables le confiera el Gobernador del Estado.
 
+###### ARTICULO 12.
+
 (FE DE ERRÁTAS, P.O. No. 19, DE FECHA MARTES 07 DE MARZO DE 2017) Decía “y deberán reunir”
 
 *REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
-###### ARTICULO 12.
 
 Al titular o a la titular de la Secretaría, Subsecretarías y de la Comisión para la Protección contra Riesgos Sanitarios del Estado de Guerrero, los nombrará y removerá el Gobernador del Estado; en el caso del Secretario deberá reunir los siguientes requisitos:
 
@@ -248,21 +248,21 @@ Las multas a que se refiere esta Ley, así como su cobro, tienen carácter de fi
 
 La Secretaría de Salud en su carácter fiscal autónomo, está facultada, en los términos de la legislación fiscal aplicable, para determinar el importe de las multas a que se refiere el artículo anterior, señalar las bases para su liquidación y fijarlas en cantidad líquida.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 16.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Los pagos que deben efectuarse por los conceptos señalados en el artículo anterior, se harán en las oficinas de la Secretaría de Finanzas y Administración del Estado o en las que ésta autorice.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 17.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 El cobro y ejecución de los créditos no cubiertos, estarán a cargo de la Secretaría de Finanzas y Administración del Estado, en los términos de la legislación fiscal aplicable.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 17 BIS.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Se crea los Servicios Estatales de Salud como organismo público descentralizado, con personalidad jurídica y patrimonio propios, sectorizado a la Secretaría de Salud, con domicilio legal en la ciudad de Chilpancingo, Guerrero, tiene por objeto operar los servicios de salud pública en el Estado, para los efectos de la administración y operación se sujetará a lo establecido en los artículos 19 y 20 de la Ley General de Salud, a la presente Ley y demás disposiciones aplicables.
 
@@ -280,9 +280,9 @@ V. Otras aportaciones que reciba derivadas de convenios de colaboración con org
 
 Los bienes patrimonio de los Servicios Estatales de Salud no estarán sujetos a contribuciones estatales; tampoco estarán gravados los actos y contratos en lo que intervenga y serán inalienables e inembargables por ser de interés público.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 17 TER.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Los Servicios Estales de Salud para el logro de su objeto, tendrá las atribuciones siguientes:
 
@@ -316,29 +316,29 @@ XIV. Promover e impulsar la participación de la comunidad del Estado en el cuid
 
 XV. Las demás que se requieran para el cumplimiento de los objetivos del Sistema Estatal de Salud y las que determinen otras disposiciones legales aplicables.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 17 QUATER.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 La Secretaría de Salud y los Servicios Estatales de Salud, tendrán a su cargo la aplicación en el ámbito estatal de la legislación sanitaria federal y estatal, en los términos convenidos en el Acuerdo de Coordinación correspondiente y de conformidad con las disposiciones legales aplicables.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 17 QUINQUIES.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Los Servicios Estatales de Salud contarán con un Director General y un Consejo de Administración presidido por el Gobernador Constitucional del Estado o por la persona que éste designe quien no podrá ser el Secretario de Salud.
 
 El cargo del Director General de los Servicios Estatales de Salud será honorífico y será ostentado por el Secretario de Salud del Estado de Guerrero, quien absorberá todas las atribuciones y obligaciones inherentes al cargo.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 17 SEXIES.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 El Director General de los Servicios Estatales de Salud representará legalmente a los Servicios Estatales de Salud, ante todo tipo de autoridades, con carácter de apoderado legal, con todas las facultades generales establecidas al Secretario de Salud, en la presente Ley.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 17 SEPTIES.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 La integración del Consejo de Administración, operación y atribuciones del Organismo Público Descentralizado Servicios Estatales de Salud, así como la forma de toma de decisiones, convocatoria de sesiones, se establecerán en su reglamento interior.
 
@@ -568,9 +568,9 @@ XVII. Promover la capacitación permanente a todo el Sistema en materia de derec
 
 XVIII Las demás atribuciones, afines a las anteriores, que se requieran para el cumplimiento de los objetivos del Sistema Estatal de Salud, y las que determinen las disposiciones generales aplicables.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 20 BIS.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 La Secretaría de Salud ejercerá las atribuciones de regulación, control y fomento sanitarios que conforme a la presente Ley y los demás ordenamientos jurídicos aplicables le corresponden a dicha dependencia, a través de un órgano desconcentrado que se denominará Comisión para la Protección Contra Riesgos Sanitarios del Estado de Guerrero.
 
@@ -604,9 +604,9 @@ XII. Participar, en coordinación con las unidades administrativas competentes d
 
 XIII. Las demás facultades que otras disposiciones legales aplicables le confieren a la Secretaría de Salud en las materias que conforme a lo dispuesto en este artículo sean competencia de la Comisión.
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 20 TER.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 El órgano desconcentrado a que se refiere el artículo anterior, tendrá únicamente autonomía administrativa, técnica y operativa y su presupuesto estará constituido por:
 
@@ -616,9 +616,9 @@ II. Los recursos financieros que le sean asignados, así como aquellos que, en l
 
 Los ingresos que la Comisión para la Protección Contra Riesgos Sanitarios del Estado de Guerrero, obtenga por concepto de donativos nacionales, rescate de seguros y otros ingresos de carácter excepcional podrán ser recuperados por dicha Comisión y destinados a su gasto de operación conforme a lo que establezca el Presupuesto de Egresos de la Federación y del Estado para el ejercicio fiscal correspondiente
 
-*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 20 QUATER.
+
+*ADICIONADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Al frente de la Comisión para la Protección Contra Riesgos Sanitarios del Estado de Guerrero estará un Comisionado Estatal, el cual será nombrado por el Gobernador del Estado, a propuesta del Secretario de Salud; siendo la Secretaría de Salud a quien corresponderá la supervisión de este órgano desconcentrado.
 
@@ -962,9 +962,9 @@ III. Curativas, que tienen como fin efectuar un diagnóstico temprano y proporci
 
 IV. De rehabilitación, que incluyen acciones tendientes a corregir las invalideces físicas y mentales.
 
-*REFORMADO, P.O. EDICIÓN No. 54 ALCANCE II, MARTES 07 DE JULIO DE 2026) D-540*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. EDICIÓN No. 54 ALCANCE II, MARTES 07 DE JULIO DE 2026) D-540*
 
 El Gobierno del Estado, a través de la Secretaría de Salud, establecerá políticas públicas dirigidas a fortalecer los servicios de primer nivel de atención, como son los centros de salud, hospitales básicos comunitarios, y servicios de telemedicina, fortaleciéndolos en su capacidad resolutiva, con la finalidad de atender de manera integral las demandas más frecuentes de la salud de la población.
 
@@ -1056,9 +1056,9 @@ Toda persona que conozca de hechos, datos o circunstancias que pudieran constitu
 
 Es derecho de las personas a decidir libre y debidamente informado, sobre la aplicación de los procedimientos diagnósticos y terapéuticos que le proporcione cualquier institución de salud. En caso de urgencia o que el usuario se encuentre en estado de incapacidad transitoria o permanente, la autorización para proceder deberá ser otorgada por algún familiar en primer grado o su representante legal; y en caso de no ser posible lo anterior, el prestador del servicio de salud procederá de inmediato a preservar la vida y salud del usuario, debiendo dejar constancia en el expediente clínico.
 
-*REFORMADO P.O. EDICIÓN No. 13 ALCANCE I, VIERNES 13 DE FEBRERO DE 2026*
-
 ###### ARTICULO 71.
+
+*REFORMADO P.O. EDICIÓN No. 13 ALCANCE I, VIERNES 13 DE FEBRERO DE 2026*
 
 Es deber de la autoridad sanitaria informar a las personas en lo individual, y en lo colectivo, sobre medidas y prácticas de higiene, dieta adecuada, salud mental, salud reproductiva, salud menstrual, enfermedades transmisibles, enfermedades crónico-degenerativas, diagnóstico precoz de enfermedades y demás acciones para la promoción de estilos de vida saludable. Así como los riesgos que ocasiona el tabaquismo, el alcoholismo, la drogadicción, la violencia y los accidentes.
 
@@ -1130,9 +1130,9 @@ IV. La protección, apoyo y promoción a la lactancia materna es corresponsabili
 
 En caso de muerte fetal o perinatal, las madres tendrán derecho a ser acompañadas por persona de su confianza y elección, en un lugar donde se garantice la privacidad y no obstruyan la atención médica, salvo por razones de seguridad sanitaria.
 
-*REFORMADO, P.O. EDICIÓN No. 17 ALCANCE II, VIERNES 17 DE FEBRERO DE 2026*
-
 ###### ARTICULO 80.
+
+*REFORMADO, P.O. EDICIÓN No. 17 ALCANCE II, VIERNES 17 DE FEBRERO DE 2026*
 
 La Secretaría de Salud en coordinación con los Ayuntamientos, instaurarán Comités para la Prevención de la Mortalidad materna, fetal, perinatal e infantil, teniendo como objetivo identificar y atender a mujeres embarazadas de alto riesgo, conocer, sistematizar y evaluar las causales del problema, y adoptar las medidas conducentes, previendo la participación de las parteras tradicionales.
 
@@ -1182,9 +1182,9 @@ MARTES 13 DE AGOSTO DE 2024)
 
 #### CAPITULO VII · SERVICIOS DE SALUD SEXUAL, REPRODUCTIVA Y DE PLANIFICACIÓN FAMILIAR
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
-
 ###### ARTICULO 85.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
 
 La salud sexual, reproductiva y de planificación familiar tiene carácter prioritario. La Secretaría promoverá y aplicará permanentemente políticas y programas integrales tendientes a la formación, capacitación y actualización sobre estas materias dirigidos al personal adscrito a las Unidades Médicas, así como de orientación a la población en general.
 
@@ -1208,9 +1208,9 @@ Quienes practiquen esterilización sin la voluntad del paciente o ejerzan presi�
 
 En materia de planificación familiar, las acciones de información y orientación educativa en las comunidades indígenas, deberán llevarse a cabo de manera adecuada y completa, tomando en cuenta sus especificidades culturales, con personal capacitado en la aplicación del enfoque intercultural, en el idioma español y en la lengua o lenguas indígenas en uso en la región o comunidad de que se trate.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
-
 ###### ARTICULO 86.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
 
 Los servicios de salud sexual, reproductiva y de planificación familiar comprenden:
 
@@ -1252,9 +1252,9 @@ X. La realización de campañas intensivas de información y orientación en mat
 
 X. La prevención y atención médica integral de las infecciones de transmisión sexual, particularmente el VIH-SIDA y el Virus del Papiloma Humano.
 
-*REFORMADO, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
-
 ###### ARTICULO 87.
+
+*REFORMADO, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
 
 La comunidad y los organismos a los que se refieren los artículos 75, 76 y 77 de esta Ley, promoverán que en las poblaciones y comunidades urbanas, semiurbanas y rurales en el estado se impartan pláticas de orientación en materia de salud sexual, reproductiva y de planificación familiar, tomando en cuenta la participación activa de las parteras tradicionales.
 
@@ -1262,9 +1262,9 @@ La comunidad y los organismos a los que se refieren los artículos 75, 76 y 77 d
 
 El Gobierno del Estado, coadyuvará con la Secretaría de Salud, en las acciones del programa nacional de planificación familiar que formule el Consejo Nacional de Población y del programa de planificación familiar del sector salud, procurando que se incorporen a los programas estatales de salud.
 
-*ADICIONADO CAPÍTULO VII BIS, CON SUS RESPECTIVOS ARTÍCULOS DEL ART. 88 Bis AL 88 septies, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
-
 #### CAPÍTULO VII BIS · INTERRUPCIÓN LEGAL DEL EMBARAZO
+
+*ADICIONADO CAPÍTULO VII BIS, CON SUS RESPECTIVOS ARTÍCULOS DEL ART. 88 Bis AL 88 septies, P.O. EDICIÓN No. 65 ALCANCE III, MARTES 13 DE AGOSTO DE 2024*
 
 ###### Artículo 88 Bis.
 
@@ -1384,9 +1384,9 @@ federación, y
 
 IV. Las disposiciones de esta Ley y demás normas jurídicas aplicables.
 
-*REFORMADO, P.O. No. 81, DE FECHA VIERNES 09 DE OCTUBRE DE 2015*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO, P.O. No. 81, DE FECHA VIERNES 09 DE OCTUBRE DE 2015*
 
 Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, optometría, enfermería, trabajo social, química, psicología, ingeniería sanitaria, nutrición, dietología, patología, y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
@@ -1690,9 +1690,9 @@ La Secretaría de Salud, reconocerá y certificara, a través de programas de ca
 
 ### TITULO OCTAVO · PREVENCIÓN Y CONTROL DE ENFERMEDADES, ACCIDENTES, DONACIÓN DE ÓRGANOS, TEJIDOS Y CÉLULAS CON FINES DE TRASPLANTES
 
-*REFORMADO, P.O. No. 104, DE FECHA VIERNES 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 134.
+
+*REFORMADO, P.O. No. 104, DE FECHA VIERNES 29 DE DICIEMBRE DE 2017*
 
 Corresponde a la Secretaría de Salud en coordinación con las autoridades Federales, realizar actividades de vigilancia epidemiológica, de prevención y control de las enfermedades transmisibles, la prevención y control de las no transmisibles, la investigación, prevención y control de accidentes, así como lo relacionado con la donación de órganos, tejidos y células con fines de trasplantes.
 
@@ -2608,9 +2608,9 @@ Las asociaciones, colegios y o federaciones de optometristas, informarán a la S
 
 El ejercicio de la optometría y la prescripción de anteojos por personal no autorizado, será sancionado en términos del Título Décimo, capítulo único de la Ley Reglamentaria del Ejercicio Profesional para el Estado Libre y Soberano el del Estado de Guerrero número 286 en vigor.
 
-*REFORMADO P.O. No. 69 ALCANCE I, DE FECHA VIERNES 28 DE AGOSTO DE 2015*
-
 #### CAPITULO XVI · TRANSPORTE ESTATAL Y MUNICIPAL
+
+*REFORMADO P.O. No. 69 ALCANCE I, DE FECHA VIERNES 28 DE AGOSTO DE 2015*
 
 ###### ARTICULO 263.
 
@@ -3030,27 +3030,27 @@ III. Las condiciones socio-económicas y las características culturales del inf
 
 IV. La calidad de reincidente del infractor.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 320.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Se sancionará con multa de cien hasta quinientas veces del valor de la Unidad de Medida y Actualización vigente; la violación de las disposiciones contenidas en los artículos 57; 58; 83; 100; 120; 121; 122; 134; 175; 176; 180; 182; 183; 184; 185; 189; 192; 199; 205; 206; 207; 209; 221; 253; 275; y demás disposiciones legales aplicables de esta Ley
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 321.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Se sancionará con multa de quinientos hasta mil veces del valor de la Unidad de Medida y Actualización vigente, la violación de las disposiciones contenidas en los artículos: 124; 130; 188; 191; 195; 206; 215; 219; 235; 238; 250; y demás relativos aplicables de esta Ley.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 322.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Se sancionará con multa equivalente de mil hasta cuatro mil veces del valor de la Unidad de Medida y Actualización vigente, la violación de las disposiciones contenidas en los artículos 72; 97; 100; 113; 194; 207; 246; y demás disposiciones aplicables de esta Ley.
 
-*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 323.
+
+*REFORMADO P.O. No. 103 ALCANCE VIII, VIERNES 23 DE DICIEMBRE DE 2016*
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa equivalente hasta por cinco mil veces del valor de la Unidad de Medida y Actualización vigente, atendiendo las reglas de calificación que se establecen en el artículo 319 de esta Ley.
 

@@ -482,9 +482,9 @@ XV. Presentar denuncia de las violaciones a las disposiciones de esta ley ante l
 
 XVI. A petición de la Secretaría, emitir opinión técnica en materia de impacto urbano.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 La Secretaría, previa opinión técnica del IPLANAY y/o de la Secretaría de Movilidad, emitirá el dictamen de impacto urbano, ambiental y de movilidad, en términos de lo previsto por las Leyes Generales y locales en la materia y de conformidad con su ámbito competencial.
 
@@ -1502,9 +1502,9 @@ IV. Las demás que se consideren necesarias para el mejor efecto de las polític
 
 V. La prevención, vigilancia y control de los procesos de ocupación irregular de las tierras.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
 La fundación de centros de población deberá realizarse en tierras susceptibles para el aprovechamiento urbano, evaluando su impacto urbano, ambiental y de movilidad, y respetando primordialmente las áreas naturales protegidas, el patrón de asentamiento humano rural y las comunidades indígenas.
 
@@ -1734,9 +1734,9 @@ VI. Impedir que se realicen en el Estado, obras, acciones o inversiones que pong
 
 VII. Controlar que toda acción, obra, servicio o inversión en materia de desarrollo urbano, sean compatibles con la legislación, programas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 106.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
 
 Los Ayuntamientos a través de la autoridad municipal en materia de desarrollo urbano, expedirán las constancias de compatibilidad urbanística en los casos siguientes:
 
@@ -1822,9 +1822,9 @@ XV. Proyectos de instalaciones o edificios en los que se prevea manejar, almacen
 
 La Secretaría emitirá el dictamen correspondiente en un periodo no mayor a diez días hábiles a partir de la solicitud.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 Los Ayuntamientos o la Secretaría podrán hacer observaciones y oponerse con causa fundada y debidamente justificada a las constancias de compatibilidad urbanística que ambos, en ejercicio de sus facultades legales expida, elevándose el asunto, a consideración del Consejo Estatal para que emita resolución definitiva dentro del término de 30 días hábiles.
 
@@ -1874,9 +1874,9 @@ Las constancias de compatibilidad urbanística no constituyen diligencias de ape
 
 Las obras, construcciones, ampliaciones o modificaciones que se realicen sin autorización, permiso o licencia, o en contravención a lo dispuesto en los ordenamientos legales aplicables, en los planes de desarrollo urbano o las constancias de compatibilidad urbanística, podrán ser demolidas total o parcialmente por las autoridades municipales competentes, a costa del o los infractores, previa garantía de audiencia que al efecto se conceda.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 Queda estrictamente prohibido a los encargados de las oficinas del Registro Público del Estado, bajo apercibimiento de responsabilidad oficial, inscribir cualquier acto, contrato o convenio sobre transmisión de propiedad de inmuebles urbanos, si no van acompañados con las correspondientes constancias de compatibilidad urbanística.
 
@@ -2406,9 +2406,9 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 #### CAPÍTULO SEGUNDO
 
-*DEROGADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 178.
+
+*DEROGADO, P.O. 4 DE ABRIL DE 2023*
 
 DEROGADO, P.O. 4 DE ABRIL DE 2023
 
@@ -2566,9 +2566,9 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 #### CAPÍTULO CUARTO
 
-*DEROGADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 216.
+
+*DEROGADO, P.O. 4 DE ABRIL DE 2023*
 
 DEROGADO, P.O. 4 DE ABRIL DE 2023
 
@@ -2598,9 +2598,9 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 #### CAPÍTULO QUINTO
 
-*DEROGADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 223.
+
+*DEROGADO, P.O. 4 DE ABRIL DE 2023*
 
 DEROGADO, P.O. 4 DE ABRIL DE 2023
 
@@ -2634,9 +2634,9 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 #### CAPÍTULO SEXTO
 
-*DEROGADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 231.
+
+*DEROGADO, P.O. 4 DE ABRIL DE 2023*
 
 DEROGADO, P.O. 4 DE ABRIL DE 2023
 
@@ -2654,9 +2654,9 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 #### CAPÍTULO SÉPTIMO
 
-*DEROGADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 235.
+
+*DEROGADO, P.O. 4 DE ABRIL DE 2023*
 
 DEROGADO, P.O. 4 DE ABRIL DE 2023
 
@@ -2738,15 +2738,15 @@ La licencia o permiso de construcción, reparación, ampliación, modificación,
 
 Si se tratase de inmuebles catalogadas por leyes federales se requerirá previamente de la autorización de las instituciones federales correspondientes en términos de la legislación federal respectiva. Por otra parte, si se tratase de alguna intervención sobre algún bien y área de protección al patrimonio natural y cultural edificado del Estado se requerirá previamente de la autorización de las instituciones estatales correspondientes.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 251.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 La tramitación de las licencias a que se refiere el artículo anterior, se hará en una ventanilla única y se extenderá en los términos de la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 252.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 Los proyectos para las edificaciones deberán cumplir con los requisitos establecidos por esta Ley, la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit, los Programas de ordenamiento territorial y desarrollo urbano, el reglamento de construcciones respectivo y las especificaciones técnicas que sobre la materia apruebe el Ayuntamiento. Dichos proyectos serán analizados por la dependencia municipal competente para su aprobación, la cual tomará en cuenta el uso para el cual se destinarán las construcciones, la densidad de estas, las restricciones y afectaciones legales, los requisitos de seguridad estructural y el lugar de su ubicación.
 
@@ -2788,15 +2788,15 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 DEROGADO, P.O. 4 DE ABRIL DE 2023
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 259.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 El Reglamento de construcción del Municipio, deberá contener normas de accesibilidad universal y diseño incluyente, en particular en edificios y espacios abiertos para actividades públicas, de conformidad con la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit y su Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 260.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
 
 Queda estrictamente prohibido a los Ayuntamientos, otorgar permisos, licencias o autorizaciones de construcción en contravención a la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit, a las leyes, los planes de ordenamiento territorial y desarrollo urbano, así como las declaratorias y otras disposiciones reglamentarias aplicables, particularmente en las zonas que a continuación se describen:
 
@@ -2992,21 +2992,21 @@ Las instalaciones aéreas o subterráneas para los servicios públicos de teléf
 
 Toda persona que sin autorización ocupe la vía pública con construcciones e instalaciones superficiales, aéreas o subterráneas, está obligada a retirarlas o demolerlas en el plazo que el Ayuntamiento señale. De no hacerlo dentro del referido plazo, el Ayuntamiento realizará dichos trabajos a costa del dueño.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 #### CAPÍTULO QUINTO · DEL IMPACTO URBANO, AMBIENTAL Y DE MOVILIDAD
 
 *ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 ###### Artículo 284 Bis.
 
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
+
 El Dictamen de Impacto Urbano, Ambiental y de Movilidad establecerá las condiciones o requisitos que tendrán que cumplirse para autorizar el proyecto u obra de que se trate, en particular aquellos que aseguren que los impactos negativos se impidan, mitiguen o compensen, así como los costos que la obra pueda generar sobre las redes de infraestructura, equipamiento o servicios públicos, al medio ambiente, en la movilidad y seguridad vial, que sean sufragados por el promovente.
 
 Las condicionantes o requisitos que se establezcan, podrán ser, económicos, ambientales o funcionales. El promovente deberá garantizar las obligaciones que resulten a su cargo, como resultado del Dictamen de Impacto Urbano, Ambiental y de Movilidad.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 284 Ter.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 Se requerirá de Dictamen de Impacto Urbano, Ambiental y de Movilidad emitido por la Secretaría, previa opinión técnica del IPLANAY y/o de la Secretaría de Movilidad, en los siguientes supuestos:
 
@@ -3042,15 +3042,15 @@ XV. Proyectos de instalaciones o edificios en los que se prevea manejar, almacen
 
 XVI. Los demás que determine la Ley General de Asentamientos Humanos Ordenamiento Territorial y Desarrollo Urbano, esta Ley, la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit y sus respectivos reglamentos.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 284 Quater.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 Los propietarios o promoventes de las acciones urbanísticas referidas en la presente Ley, previo pago de derechos establecidos en la Ley de Ingresos respectiva, deberán solicitar la emisión del Dictamen de Impacto Urbano, Ambiental y de Movilidad, a fin de gestionar adecuadamente las autorizaciones emitidas por las autoridades competentes.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
-
 ###### Artículo 284 Quinquies.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
 
 Una vez concluida la evaluación de impacto urbano, ambiental y de movilidad, la Secretaría, en el ámbito de sus competencias, de manera fundada y motivada podrá:
 

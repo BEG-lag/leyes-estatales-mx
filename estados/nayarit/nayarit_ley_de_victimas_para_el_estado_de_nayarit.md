@@ -131,9 +131,9 @@ XXVIII. Víctima potencial: Las personas físicas cuya integridad física o dere
 
 XXIX. Violación de Derechos Humanos: Todo acto u omisión que afecte los derechos humanos reconocidos en la Constitución federal, local o en los Tratados Internacionales, cuando el agente sea servidor público en el ejercicio de sus funciones o atribuciones o un particular que ejerza funciones públicas. También se considera violación de derechos humanos cuando la acción u omisión referida sea realizada por un particular instigado o autorizado, explícita o implícitamente por un servidor público, o cuando actúe con aquiescencia o colaboración de un servidor público.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Los mecanismos, medidas y procedimientos establecidos en esta Ley, serán diseñados, implementados y evaluados aplicando los principios siguientes:
 
@@ -317,9 +317,9 @@ XLIV. Los demás señalados por la Constitución federal y local, así como los 
 
 #### CAPÍTULO II · DE LOS DERECHOS DE AYUDA, ASISTENCIA Y ATENCIÓN
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Las víctimas recibirán ayuda provisional, oportuna y rápida de los Recursos de Ayuda, de acuerdo a las necesidades inmediatas que tengan relación directa con el hecho victimizante para atender y garantizar la satisfacción de sus necesidades de alimentación, aseo personal, manejo de abastecimientos, atención médica y psicológica de emergencia, transporte de emergencia y alojamiento transitorio en condiciones dignas y seguras, a partir del momento de la comisión del delito o de la violación de los derechos o en el momento en el que las autoridades tengan conocimiento del delito o de la violación de derechos. Las medidas de ayuda provisional se brindarán garantizando siempre un enfoque transversal de género y diferencial, y durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de necesidad inmediata.
 
@@ -363,9 +363,9 @@ El Estado, en el ámbito de sus respectivas competencias, debe cubrir las erogac
 
 #### CAPÍTULO III · DEL DERECHO DE ACCESO A LA JUSTICIA
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 En materia de acceso a la justicia, corresponde al Estado y los municipios, en el ámbito de sus respectivas competencias:
 
@@ -387,9 +387,9 @@ VIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 IX. Las demás previstas para el cumplimiento de la presente Ley, y las normas reglamentarias aplicables.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Las víctimas tienen derecho a un recurso judicial adecuado y efectivo, ante las autoridades independientes, imparciales y competentes, que les garantice el ejercicio de su derecho a conocer la verdad, a que se realice con la debida diligencia una investigación inmediata y exhaustiva del delito o de las violaciones de derechos humanos sufridas por ellas; a que los autores de los delitos y de las violaciones de derechos, con el respeto al debido proceso, sean enjuiciados y sancionados; y a obtener una reparación integral por los daños sufridos.
 
@@ -659,9 +659,9 @@ X. La atención para los derechos sexuales y reproductivos de las mujeres vícti
 
 En caso de que la institución médica a la que acude o es enviada la víctima no cuente con lo señalado en las fracciones II y III y sus gastos hayan sido cubiertos por la víctima o en el caso de la fracción IV, la Federación, las entidades federativas o los municipios, según corresponda, los reembolsarán de manera completa e inmediata, de conformidad con lo que establezcan las normas reglamentarias aplicables.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Estado o municipio donde se haya cometido el hecho victimizante apoyarán a las víctimas indirectas con los gastos funerarios que deban cubrirse por el fallecimiento de la víctima directa en todos los casos en los cuales la muerte sobrevenga como resultado del hecho victimizante. Estos gastos incluirán los de transporte, cuando el fallecimiento se haya producido en un lugar distinto al de su lugar de origen o cuando sus familiares decidan inhumar su cuerpo en otro lugar. Por ningún motivo se prohibirá a las víctimas ver los restos de sus familiares, si es su deseo hacerlo. Si los familiares de las víctimas deben desplazarse del lugar en el que se encuentran hacia otro lugar para los trámites de reconocimiento, se deberán cubrir también sus gastos. El pago de los apoyos económicos aquí mencionados, se gestionará conforme lo establezcan las normas reglamentarias correspondientes a los Recursos de Ayuda.
 
@@ -713,15 +713,15 @@ El Estado, a través de sus organismos, dependencias y entidades de salud públi
 
 En caso de que la institución médica a la que acude o es enviada la víctima no cumpla con lo señalado en los artículos anteriores y sus gastos hayan sido cubiertos por la víctima, la autoridad competente del orden de gobierno que corresponda, se los reembolsará, teniendo dichas autoridades, el derecho de proceder en contra los responsables. Las normas reglamentarias aplicables establecerán el procedimiento necesario para solicitar el reembolso a que se refiere este artículo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO II · MEDIDAS EN MATERIA DE ALOJAMIENTO,
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2017*
 
 TRASLADO Y PROTECCIÓN
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado de Nayarit y las instituciones de las que dependen las casas de refugio y acogida que existan y brinden estos servicios en el ámbito estatal o municipal, contratarán servicios o brindarán directamente alojamiento y alimentación en condiciones de seguridad y dignidad a las víctimas que se encuentren en especial condición de vulnerabilidad o que se encuentren amenazadas o desplazadas de su lugar de residencia por causa del delito cometido contra ellas o de la violación de sus derechos humanos. El alojamiento y la alimentación se brindarán durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de emergencia, exista una solución duradera y pueda retornar libremente en condiciones seguras y dignas a su hogar.
 
@@ -729,9 +729,9 @@ El Sistema para el Desarrollo Integral de la Familia del Estado de Nayarit y las
 
 Cuando la víctima se encuentre en un lugar distinto al de su lugar de residencia y desee regresar al mismo, las autoridades competentes de los diversos órdenes de gobierno, costearán en lo conducente los gastos, garantizando, en todos los casos, que el medio de transporte usado por la víctima para su regreso es el más seguro y el que le cause menos trauma de acuerdo con sus condiciones.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 37 Bis.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Las autoridades competentes del orden de gobierno que corresponda cubrirán los gastos relacionados con los apoyos de traslados de las víctimas, que comprenden los conceptos de transportación, hospedaje y alimentación, cuando la víctima tenga que trasladarse por las siguientes causas:
 
@@ -765,9 +765,9 @@ Las medidas adoptadas deberán ser acordes con la amenaza que tratan de conjurar
 
 #### CAPÍTULO III · MEDIDAS EN MATERIA DE ASESORÍA JURÍDICA
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Las autoridades estatales y municipales brindarán de inmediato a las víctimas información y asesoría completa y clara sobre los recursos y procedimientos judiciales, administrativos o de otro tipo a los cuales ellas tienen derecho para la mejor defensa de sus intereses y satisfacción de sus necesidades, así como sobre el conjunto de derechos de los que son titulares en su condición de víctima. La Comisión garantizará lo dispuesto en el presente artículo a través de la Asesoría Jurídica, en los términos del título correspondiente.
 
@@ -841,9 +841,9 @@ X. Las demás que se requieran para la defensa integral de los derechos de las v
 
 La Comisión como responsable de realizar las acciones necesarias para la operación del Registro Estatal de Víctimas, garantizará que el acceso de las víctimas al Registro se haga de manera efectiva, rápida y diferencial con el fin de permitirles disfrutar de las medidas de asistencia y atención establecidas en la presente Ley.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Conforme a los lineamientos desarrollados por la Comisión, las secretarías, dependencias, organismos y entidades del orden estatal del sector salud, educación, desarrollo social y las demás obligadas, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la presente Ley y en particular el enfoque diferencial para los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
 
@@ -851,9 +851,9 @@ Conforme a los lineamientos desarrollados por la Comisión, las secretarías, de
 
 Todas las medidas de asistencia, atención, protección o servicios otorgados por las instituciones públicas del Estado y de los municipios a las víctimas por cualquier hecho, serán gratuitos y éstas recibirán un trato digno con independencia de su capacidad socio- económica y sin exigir condición previa para su admisión a éstos que las establecidas en la presente Ley.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Las políticas y acciones establecidas en este Capítulo tienen por objeto asegurar el acceso de las víctimas a la educación y promover su permanencia en el sistema educativo si como consecuencia del delito o de la violación a derechos humanos se interrumpen los estudios, para lo cual se tomarán medidas para superar esta condición provocada por el hecho victimizante, particularmente niñas, niños y adolescentes, mujeres, personas con discapacidad, migrantes, indígenas y personas en situación de desplazamiento interno. La educación deberá contar con enfoque transversal de género y diferencial, de inclusión social y con perspectiva de derechos. Se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria y media superior.
 
@@ -869,9 +869,9 @@ Todas las autoridades educativas en el ámbito de sus competencias otorgarán ap
 
 El Estado, a través de sus organismos descentralizados y de los particulares con autorización o con reconocimiento de validez oficial de estudios, está obligado a prestar servicios educativos para que gratuitamente, cualquier víctima o sus hijos menores de edad, en igualdad efectiva de condiciones de acceso y permanencia en los servicios educativos que el resto de la población, pueda cursar la educación preescolar, la primaria, la secundaria, así como la educación media superior.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La víctima o sus familiares podrán acceder a becas de estudio en instituciones públicas, como mínimo hasta la educación media superior, conforme a lo dispuesto por la legislación competente.
 
@@ -1125,9 +1125,9 @@ Cuando se trate de resoluciones judiciales que determinen la compensación a la 
 
 Sólo en caso de que no se actualicen los supuestos anteriores, se estará a lo dispuesto en el artículo 72 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 72.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La Comisión determinará el monto del pago de una compensación en forma subsidiaria a cargo del fondo respectivo en términos de la presente Ley, así como de las normas reglamentarias correspondientes, tomando en cuenta:
 
@@ -1141,9 +1141,9 @@ La determinación de la Comisión deberá dictarse dentro del plazo de noventa d
 
 El monto de la compensación subsidiaria a la que se podrá obligar al Estado, será de hasta quinientas veces el valor mensual de la UMA, ha de ser proporcional a la gravedad del daño sufrido y no podrá implicar el enriquecimiento para la víctima.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Estado compensará a través de las Comisión en el ámbito de su competencia, de forma subsidiaria el daño causado a la víctima de los delitos que ameriten prisión preventiva oficiosa o en aquellos casos en que la víctima haya sufrido daño o menoscabo a su libertad, daño o menoscabo al libre desarrollo de su personalidad o si la víctima directa hubiera fallecido o sufrido un deterioro incapacitante en su integridad física o mental como consecuencia del delito, cuando así lo determine la autoridad judicial.
 
@@ -1159,15 +1159,15 @@ II. La sentencia firme de la autoridad judicial competente, en la que se señale
 
 III. La resolución emitida por autoridad competente u organismo público de protección de los derechos humanos de donde se desprenda que no ha obtenido la reparación del daño, de la persona directamente responsable de satisfacer dicha reparación.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La compensación subsidiaria a favor de las víctimas se cubrirá con cargo al Fondo en términos de esta Ley y su Reglamento.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Estado a través de la Comisión tendrá derecho a exigir que el sentenciado restituya al Fondo los recursos erogados por concepto de la compensación subsidiaria otorgada a la víctima por el delito que aquél cometió.
 
@@ -1309,9 +1309,9 @@ El Pleno se reunirá una vez cada seis meses a convocatoria de su Presidente, qu
 
 El quórum para la sesiones del Pleno se conformará con la mitad más uno de sus integrantes. Los acuerdos se tomarán por la mayoría de los integrantes presentes con derecho a voto. En caso de empate, el Presidente o su suplente tendrán voto de calidad.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Presidente del Sistema Estatal podrá invitar como miembros honorarios, a miembros de las instituciones u organizaciones privadas o sociales, los colectivos o grupos de víctimas, personalidades que por su destacada trayectoria y experiencia puedan contribuir al logro de los propósitos de los Sistemas; estos invitados sólo tendrán derecho a voz. El Reglamento establecerá el mecanismo de invitación correspondiente.
 
@@ -1371,9 +1371,9 @@ XIX. Las demás que le otorga esta Ley y otras disposiciones aplicables
 
 INTEGRAL A VÍCTIMAS
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Sistema Estatal contará con una Comisión, la cual será la instancia de colaboración y coordinación con el Sistema Nacional de Atención a Víctimas y la Comisión Ejecutiva Federal.
 
@@ -1395,9 +1395,9 @@ De la Comisión depende el Fondo, la Asesoría Jurídica y el Registro.
 
 A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, el Gobierno del Estado contará con un Fondo, una asesoría jurídica y un registro de víctimas, los cuales operarán a través de las instancias correspondientes, para la atención a víctimas en los términos dispuestos por esta Ley.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90 Bis.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El patrimonio de la Comisión se integra:
 
@@ -1407,15 +1407,15 @@ II. Los bienes muebles e inmuebles que le sean asignados, y
 
 III. Los demás ingresos, rendimientos, bienes, derechos y obligaciones que adquiera o se le adjudiquen por cualquier título jurídico.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90 Ter.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La Comisión cuenta con una Junta de Gobierno y un Comisionado Ejecutivo para su administración, así como con una Asamblea Consultiva, como órgano de consulta y vinculación con las víctimas y la sociedad.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90 Quáter.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La organización y funcionamiento de la Junta de Gobierno se regirá por lo dispuesto en esta Ley y las demás disposiciones aplicables, estará integrada de la siguiente manera:
 
@@ -1443,9 +1443,9 @@ La Junta de Gobierno celebrará sesiones ordinarias por lo menos cuatro veces al
 
 La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente el Presidente de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de los miembros presentes.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90 Quinquies.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La Junta de Gobierno tendrá las siguientes atribuciones:
 
@@ -1465,9 +1465,9 @@ VII. Aquellas que por su naturaleza jurídica le correspondan.
 
 En ningún caso la Junta de Gobierno tendrá competencia para conocer de los recursos de ayuda y la reparación integral que la Comisión otorgue a las víctimas.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2016*
-
 ###### Artículo 90 Sexies.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2016*
 
 La Asamblea Consultiva es un órgano de opinión y asesoría de las acciones, políticas públicas, programas y proyectos que desarrolle la Comisión.
 
@@ -1483,9 +1483,9 @@ La elección de los miembros de la Asamblea Consultiva deberá garantizar el res
 
 Las funciones de la Asamblea Consultiva estarán previstas en el Reglamento de esta Ley, las personas integrantes durarán en su cargo cuatro años, y podrán ser ratificadas sólo por un período igual, en los términos de lo dispuesto en dicho ordenamiento.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La Comisión estará a cargo de un Comisionado Ejecutivo elegido por el voto de las dos terceras partes de los miembros presentes del Congreso del Estado, de la terna que enviará el titular del Poder Ejecutivo del Estado, previa consulta pública a los colectivos de víctimas, expertos y organizaciones de la sociedad civil especializadas en la materia.
 
@@ -1583,9 +1583,9 @@ XXXI. Hacer públicos los informes anuales sobre el funcionamiento del Fondo, as
 
 XXXII. Las demás que se deriven de la normatividad jurídica aplicable.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 92 Bis.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Comisionado Ejecutivo, tendrá las siguientes facultades:
 
@@ -1617,9 +1617,9 @@ XIII. Determinar a propuesta del Comité Interdisciplinario Evaluador, los Recur
 
 XIV. Las demás que se requiera para el eficaz cumplimiento de las funciones de la Comisión en términos de la legislación aplicable.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 92 Ter.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La Comisión contará con un comité interdisciplinario evaluador con las siguientes facultades:
 
@@ -1679,9 +1679,9 @@ II. Las solicitudes de ingreso que presenten las autoridades estatales o municip
 
 III. Los registros de víctimas existentes al momento de la entrada en vigor de la presente Ley que se encuentren en cualquier institución o entidad del ámbito estatal o municipal, así como de la Comisión de Defensa de los Derechos Humanos para el Estado de Nayarit, en aquellos casos en donde se hayan dictado recomendaciones, medidas precautorias o bien, se hayan celebrado acuerdos de conciliación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 96.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Para el reconocimiento de la calidad de víctima y la inscripción de datos de la víctima en el Registro se deberá atender a lo que dispone sobre el particular la Ley General de Víctimas.
 
@@ -1755,23 +1755,23 @@ La decisión que cancela el ingreso en el Registro deberá ser fundada y motivad
 
 La notificación se hará en forma directa. En el caso de no existir otro medio más eficaz para hacer la notificación personal se le enviará a la víctima una citación a la dirección, al número de fax o al correo electrónico que figuren en el formato único de declaración o en los demás sistemas de información a fin de que comparezca a la diligencia de notificación personal. El envío de la citación se hará dentro de los cinco días siguientes a la adopción de la decisión de no inclusión y de la diligencia de notificación se dejará constancia en el expediente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO IV · DEL FONDO DE AYUDA, ASISTENCIA Y
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2017*
 
 REPARACIÓN INTEGRAL A VÍCTIMAS
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 El Fondo tiene por objeto brindar los Recursos de Ayuda y la reparación integral de las víctimas del delito y las víctimas de violaciones a los derechos humanos, siguiendo criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
 
 La víctima podrá acceder de manera subsidiaria al Fondo en los términos de esta Ley, sin perjuicio de las responsabilidades y sanciones administrativas, penales y civiles que resulten.
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2019*
 
 El patrimonio del Fondo se integrará con:
 
@@ -1795,15 +1795,15 @@ IX. Los rendimientos que generen los recursos del Fondo.
 
 La Comisión se coordinará con las dependencias, entidades, organismos y autoridades competentes en dichas materias para conjuntar esfuerzos a través de la celebración de los actos, convenios o contratos que resulten necesarios con la finalidad de que dichas instancias tomen conocimiento de que los recursos provenientes de dichos conceptos deben formar parte integrante del patrimonio del Fondo y se definan los mecanismos, las acciones o los procesos que permitan cumplir con oportunidad sus atribuciones.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 La constitución del Fondo será con independencia de la existencia de otros ya establecidos para la atención a víctimas. La aplicación de recursos establecidos en otros mecanismos a favor de las víctimas y los de esta Ley, se hará de manera complementaria, a fin de evitar su duplicidad. El acceso a los recursos a favor de cada víctima no podrá ser superior a los límites establecidos en esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2019*
 
 El Fondo será administrado por institución bancaria avalada por la Comisión Nacional Bancaria y de Valores que funja como fiduciaria, de acuerdo a las instrucciones de la Comisión en su calidad de fideicomitente, siguiendo criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
 
@@ -1811,9 +1811,9 @@ La Comisión proveerá a las víctimas que corresponda los recursos para cubrir 
 
 La Comisión deberá emitir las reglas de operación para el funcionamiento del Fondo, las cuales se regirán por lo establecido en esta Ley.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Los recursos del Fondo serán administrados y operados por medio de un fideicomiso público.
 
@@ -1827,9 +1827,9 @@ III. Presentar periódicamente informes y rendición de cuentas, a la Junta de G
 
 IV. Realizar las previsiones necesarias a fin de procurar la solvencia del Fondo.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 106 Bis.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Los recursos del Fondo se aplicarán también para otorgar a la víctima los apoyos a que se refieren los Títulos Segundo, Tercero y Cuarto, en los casos de víctimas de delitos o de violación a derechos humanos, a la medida de compensación, en los términos de esta Ley y conforme al Reglamento respectivo.
 
@@ -1841,9 +1841,9 @@ El Reglamento precisará el funcionamiento, alcance y criterios específicos de 
 
 #### CAPÍTULO V · PROCEDIMIENTO PARA ACCEDER AL FONDO
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2017*
 
 Para acceder a los recursos del Fondo, la víctima deberá estar inscrita en el Registro y presentar su solicitud ante la Comisión de acuerdo a los términos que se establezcan en el Reglamento de esta Ley.
 

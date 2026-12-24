@@ -35,9 +35,9 @@ IV. Regular el reconocimiento, eficacia jurídica y la utilización de la firma 
 
 V. Desarrollar, coordinar e implementar acciones, herramientas, instrumentos o programas en materia de simplificación, mejora regulatoria y digitalización de trámites y servicios, con base en la legislación nacional en la materia.
 
-*REFORMADO EN SU TOTALIDAD P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO EN SU TOTALIDAD P.O. 8692 SPTO. V 24-DIC-2025*
 
 Son Sujetos Obligados de la presente Ley, las Dependencias, Órganos Desconcentrados y Entidades de la Administración Pública Estatal y Municipal, así como los Fedatarios Públicos.
 
@@ -45,9 +45,9 @@ Los Poderes Legislativo y Judicial, así como los organismos con Autonomía Cons
 
 Este ordenamiento no será aplicable a las materias de carácter fiscal tratándose de las contribuciones y los accesorios que deriven directamente de aquellas responsabilidades de los servidores públicos; tampoco lo será para el Ministerio Público en ejercicio de sus funciones constitucionales.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La interpretación de esta Ley para efectos administrativos corresponde a la Agencia Estatal de Transformación Digital, así como a la unidad administrativa equivalente en los Poderes Legislativo y Judicial, órganos autónomos y los Ayuntamientos, en el ámbito de sus respectivas atribuciones.
 
@@ -55,9 +55,9 @@ La interpretación de esta Ley para efectos administrativos corresponde a la Age
 
 Quedan exceptuados de la aplicación de esta Ley, los actos de autoridad en que la Constitución Política del Estado Libre y Soberano de Tabasco y demás ordenamientos jurídicos exijan la firma autógrafa de manera expresa o cualquier otra formalidad no susceptible de cumplirse a través del uso de Tecnologías de la Información y Comunicaciones, o cuando requieran la concurrencia personal de los servidores públicos o los usuarios, así como los actos relacionados con la materia fiscal.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Además de las definiciones establecidas en la Ley Nacional para Eliminar Trámites Burocráticos, para los efectos de la presente ley, se entenderá por:
 
@@ -129,9 +129,9 @@ XVIII. Tecnologías de la Información y Comunicaciones o TIC: Conjunto de dispo
 
 ##### SECCIÓN SEGUNDA · DE LOS PRINCIPIOS RECTORES DEL GOBIERNO DIGITAL
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Además de los establecidos en la Ley Nacional para Eliminar Trámites Burocráticos, los principios rectores del Gobierno Digital serán los siguientes:
 
@@ -163,8 +163,6 @@ VIII. Se deroga.
 
 IX. Se deroga.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 #### CAPÍTULO II · DE LAS INSTANCIAS PARA LA CONDUCCIÓN Y COORDINACIÓN DE LA POLÍTICA DE SIMPLIFICACIÓN Y DIGITALIZACIÓN
 
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
@@ -174,6 +172,8 @@ IX. Se deroga.
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 ###### ARTÍCULO 7.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Se crea el Consejo Estatal para la Simplificación y Digitalización en el Estado de Tabasco que será la instancia encargada de proponer, promover, diseñar, facilitar y aprobar las políticas, programas, soluciones, instrumentos y medidas en materia de simplificación y digitalización para los Sujetos Obligados de la presente Ley.
 
@@ -319,13 +319,13 @@ VII. Constituir Comités o grupos de trabajo para la realización de estudios, p
 
 VIII. Las demás que le confieran esta Ley y otros ordenamientos legales aplicables en la materia.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ##### SECCIÓN TERCERA · DE LA AGENCIA ESTATAL
 
-*REFORMADO EN SU TOTALIDAD P.O. 8692 SPTO. V 24-DIC-2025*
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 ###### ARTÍCULO 11.
+
+*REFORMADO EN SU TOTALIDAD P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Agencia Estatal de Transformación Digital es una unidad administrativa adscrita a la Oficina de la Gubernatura en términos de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco, cuya persona titular será nombrada por la persona titular del Poder Ejecutivo.
 
@@ -365,25 +365,25 @@ XVI. Las demás que le confieran la presente Ley y otras disposiciones jurídica
 
 #### CAPÍTULO III · DE LOS INSTRUMENTOS DEL GOBIERNO DIGITAL
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ##### SECCIÓN PRIMERA · DE LA ESTRATEGIA DIGITAL
 
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 ###### ARTÍCULO 12.
 
-La Estrategia Digital contiene los lineamientos, criterios y disposiciones para impulsar el uso, desarrollo, aprovisionamiento y aprovechamiento de las tecnologías de la información y comunicación, la infraestructura, la conectividad y la seguridad de la información en los Sujetos Obligados.
-
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+La Estrategia Digital contiene los lineamientos, criterios y disposiciones para impulsar el uso, desarrollo, aprovisionamiento y aprovechamiento de las tecnologías de la información y comunicación, la infraestructura, la conectividad y la seguridad de la información en los Sujetos Obligados.
 
 ###### ARTÍCULO 13.
 
-La Estrategia Digital se actualizará sexenalmente y deberá estar alineada al Plan Estatal de Desarrollo, tendrá una visión de largo plazo, a fin de impulsar como elementos permanentes el desarrollo estatal.
-
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
+La Estrategia Digital se actualizará sexenalmente y deberá estar alineada al Plan Estatal de Desarrollo, tendrá una visión de largo plazo, a fin de impulsar como elementos permanentes el desarrollo estatal.
+
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 El Consejo Estatal deberá aprobar la Estrategia Digital durante el primer año del periodo constitucional del Ejecutivo Estatal, y podrá ser revisada cada dos años, a propuesta de los Sujetos Obligados.
 
@@ -391,9 +391,9 @@ El Consejo Estatal deberá aprobar la Estrategia Digital durante el primer año 
 
 Las propuestas de modificación a los lineamientos estratégicos de la Estrategia Digital, se enviarán al Consejo Estatal a través del Secretario Ejecutivo.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Para la aplicación de las políticas y acciones de la Estrategia Digital, cada sujeto obligado de la presente Ley privilegiará el uso y desarrollo de software libre respecto de software privativo, en programas, aplicaciones y/o sistemas informáticos, considerando lo siguiente:
 
@@ -405,23 +405,23 @@ III. Libertad para redistribuir copias entre los Sujetos Obligados; y
 
 IV. Libertad para mejorar el programa y publicarlo para todos los Sujetos Obligados.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Estrategia Digital deberá contener la estructura que se establezca en el Reglamento de la presente Ley.
 
 ##### SECCIÓN SEGUNDA · DE LOS ESTÁNDARES EN MATERIA DE TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIONES
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Estándares en materia de Tecnologías de la Información y Comunicaciones son las normas y directrices tecnológicas aplicables a los Sujetos Obligados, basados en las mejores prácticas nacionales e internacionales.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Podrán determinarse Estándares en materia de TIC, para los Sujetos Obligados, en los siguientes rubros:
 
@@ -447,17 +447,17 @@ X. Las demás que considere el Consejo Estatal, con motivo de avances tecnológi
 
 ##### SECCIÓN TERCERA · DE LOS PORTALES INFORMATIVOS A LOS PORTALES TRANSACCIONALES
 
+###### ARTÍCULO 19.
+
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 *Reformado P.O. 8412 SPTO. D 19-Abril-2023*
 
-###### ARTÍCULO 19.
-
 Los Sujetos Obligados deberán transformar sus portales informativos en transaccionales, para que los usuarios puedan realizar, de manera ágil y sencilla todos aquellos procedimientos electrónicos que ofrezcan en sus respectivos ámbitos de competencia, debiendo observar para tal efecto la normatividad que resulte aplicable.
 
-*DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
-
 ###### ARTÍCULO 20.
+
+*DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
 Se deroga.
 
@@ -469,8 +469,6 @@ Los usuarios que decidan iniciar un trámite o servicio en línea deberán poder
 
 Los Sujetos Obligados deberán hacer las adecuaciones tecnológicas necesarias para habilitar opciones de pago en línea, conforme a lo establecido en los Estándares en materia de TIC emitidos por el Consejo Estatal, además de mantener disponibles las formas de pago tradicionales.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 #### CAPÍTULO IV · DE LOS SUJETOS OBLIGADOS
 
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
@@ -480,6 +478,8 @@ Los Sujetos Obligados deberán hacer las adecuaciones tecnológicas necesarias p
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Además de lo establecido en la Ley Nacional para Eliminar Trámites Burocráticos, los Sujetos Obligados tendrán las siguientes obligaciones:
 
@@ -533,9 +533,9 @@ XIII. Las demás que considere necesarias el Consejo Estatal.
 
 ##### SECCIÓN SEGUNDA · DE LAS FUNCIONES DE LOS AYUNTAMIENTOS
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Ayuntamientos, además de lo establecido en la Ley Nacional para Eliminar Trámites Burocráticos y en el artículo 22 de la presente Ley, tendrán las funciones siguientes:
 
@@ -549,8 +549,6 @@ II. Fomentar la celebración de convenios de coordinación, colaboración y conc
 
 III. Las demás que les otorguen esta Ley u otros ordenamientos jurídicos.
 
-*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 #### CAPÍTULO V · SE DEROGA
 
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
@@ -561,21 +559,21 @@ III. Las demás que les otorguen esta Ley u otros ordenamientos jurídicos.
 
 ###### ARTÍCULO 24.
 
-Se deroga.
-
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+Se deroga.
 
 ###### ARTÍCULO 25.
 
-Se deroga.
-
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+Se deroga.
 
 ###### ARTÍCULO 26.
 
-Se deroga.
-
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+Se deroga.
 
 ##### SECCIÓN SEGUNDA · SE DEROGA
 
@@ -583,11 +581,13 @@ Se deroga.
 
 ###### ARTÍCULO 27.
 
-Se deroga.
-
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
+Se deroga.
+
 ###### ARTÍCULO 28.
+
+*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Se deroga.
 
@@ -595,41 +595,41 @@ Se deroga.
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Para hacer posible la interoperabilidad de sistemas en la gestión gubernamental en el Estado de Tabasco, los Sujetos Obligados atenderán las normas y directrices tecnológicas que emita el Consejo Estatal en materia de homologación de datos, estandarización de la información y operación de plataformas tecnológicas comunes; asimismo desarrollarán metodologías de planificación específicas, que incluyan la evaluación y monitoreo, para generar estrategias de gestión como parte del proceso de formación y mejora continua.
 
-*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 30.
+
+*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Se deroga.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Sujetos Obligados, en el ámbito de sus respectivas competencias, propiciarán la capacitación de las personas servidoras públicas a su cargo en materia de política de simplificación y digitalización, así como en las demás que establezca la Ley Nacional para Eliminar Trámites Burocráticos.
 
 ##### SECCIÓN SEGUNDA · DE LA INCLUSIÓN DIGITAL
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Sujetos Obligados establecerán estrategias de inclusión digital para los usuarios, reduciendo la brecha digital y eliminando las barreras existentes para el acceso a los servicios digitales, en concordancia con lo establecido en la Ley Nacional para Eliminar Trámites Burocráticos y los Estándares en materia de TIC que establece la presente ley.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Para fomentar el sector y la inclusión digital, los Sujetos Obligados, en el ámbito de su competencia, podrán generar mecanismos de promoción, financiamiento, creación de fideicomisos, capacitación, inversión y desarrollo de proyectos de Tecnologías de la Información y Comunicaciones, impulso a la conectividad a internet en banda ancha y adopción de herramientas digitales y tecnológicas.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los sitios web y aplicaciones móviles de los Sujetos Obligados contarán con las siguientes características:
 
@@ -641,15 +641,15 @@ III. Contendrán información actualizada y enfocada a las necesidades de los us
 
 IV. Los demás que establezca el Reglamento de la presente Ley.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Sujetos Obligados alentarán, por medio de todas las acciones e instancias pertinentes, la producción de todo tipo de contenidos digitales y aplicaciones de carácter informático, sean educativos, científicos, culturales o recreativos, así como la accesibilidad a esos contenidos y las aplicaciones informáticas que involucran.
 
-*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 36.
+
+*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Se deroga.
 
@@ -681,23 +681,21 @@ VII. Comprobar su identidad a través de medios electrónicos o a través de los
 
 VIII. Los demás que establezca esta Ley y su Reglamento.
 
-*DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
-
 #### CAPÍTULO VIII · Se deroga
 
 *DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
 ###### ARTÍCULO 38.
 
-Se deroga.
-
 *DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
+
+Se deroga.
 
 ###### ARTÍCULO 39.
 
-Se deroga.
-
 *DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
+
+Se deroga.
 
 #### CAPÍTULO IX · Se deroga
 
@@ -705,17 +703,19 @@ Se deroga.
 
 ###### ARTÍCULO 40.
 
-Se deroga.
-
 *DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
+
+Se deroga.
 
 ###### ARTÍCULO 41.
 
-Se deroga.
-
 *DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
+Se deroga.
+
 ###### ARTÍCULO 42.
+
+*DEROGADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
 Se deroga.
 
@@ -729,13 +729,11 @@ La infraestructura tecnológica, la interoperabilidad y la conectividad serán c
 
 Para una mejor gestión de la infraestructura de red de comunicaciones y transferencia de datos de gobierno digital, se contará con el Centro de Administración de Servidores y Telecomunicaciones del Gobierno Estatal, desde el cual se administrará la red troncal y las subredes de última milla.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 45.
 
-Los Sujetos Obligados elaborarán e implementarán políticas que propicien la inversión de recursos para el desarrollo de la infraestructura de las Tecnologías de la información y comunicaciones, que permitan dar cumplimiento de las obligaciones del acceso universal en regiones desfavorecidas.
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
+Los Sujetos Obligados elaborarán e implementarán políticas que propicien la inversión de recursos para el desarrollo de la infraestructura de las Tecnologías de la información y comunicaciones, que permitan dar cumplimiento de las obligaciones del acceso universal en regiones desfavorecidas.
 
 #### CAPÍTULO XI · SE DEROGA
 
@@ -743,15 +741,15 @@ Los Sujetos Obligados elaborarán e implementarán políticas que propicien la i
 
 ###### ARTÍCULO 46.
 
-Se deroga.
-
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+Se deroga.
 
 ###### ARTÍCULO 47.
 
-Se deroga.
+*DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
+Se deroga.
 
 #### CAPÍTULO XI BIS · DE LA LLAVE TABASCO
 
@@ -759,47 +757,47 @@ Se deroga.
 
 ###### ARTÍCULO 47 BIS.
 
-La Llave Tabasco es la Clave Única de Trámites y Servicios del Gobierno del Estado de Tabasco, que funcionará como identidad digital, personalizada y segura, que permitirá a los ciudadanos identificarse de manera única en la Ventanilla Digital Estatal. Esta clave única funcionará como un identificador obligatorio que estará vinculado a datos personales validados como la CURP, el correo electrónico y el número telefónico; lo que garantizará la autenticidad y evitará la duplicidad de registros.
-
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
+La Llave Tabasco es la Clave Única de Trámites y Servicios del Gobierno del Estado de Tabasco, que funcionará como identidad digital, personalizada y segura, que permitirá a los ciudadanos identificarse de manera única en la Ventanilla Digital Estatal. Esta clave única funcionará como un identificador obligatorio que estará vinculado a datos personales validados como la CURP, el correo electrónico y el número telefónico; lo que garantizará la autenticidad y evitará la duplicidad de registros.
+
 ###### ARTÍCULO 47 TER.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Para la gestión de trámites y servicios que se realicen a través de la Ventanilla Digital Estatal, los usuarios deberán acreditar su identidad electrónica con Llave Tabasco, la cual estará vinculada al Expediente Digital Ciudadano y será el único medio autorizado de autenticación en la Ventanilla Digital Estatal.
 
 La Llave Tabasco, permitirá a los usuarios acceder a información cultural, turística, de movilidad y atención ciudadana y demás que se considere útil para la ciudadanía.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 QUATER.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Sujetos obligados deberán garantizar el uso responsable, seguro y conforme a derecho de los datos que integran la Llave Tabasco, mediante controles de trazabilidad, acceso restringido, y en apego a la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Tabasco.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 QUINQUIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Para contar con Llave Tabasco, el usuario deberá realizar su solicitud en línea proporcionando su CURP y demás datos verificables, para ser validados a través de un método de doble factor de autenticación. Su registro le permitirá vincularse automáticamente al Expediente Digital Ciudadano.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 SEXIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Agencia Estatal realizará la validación de la CURP a través del servicio web proporcionado por la Dirección General del Registro Nacional de Población e Identidad de la Secretaría de Gobernación del Gobierno de México.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 SEPTIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Llave Tabasco será personal e intransferible. Los Sujetos obligados serán responsables de su adecuada integridad, seguridad y protección institucional, sin perjuicio de la responsabilidad del usuario sobre su uso. Para efectuar trámites y servicios ante la Ventanilla Digital Estatal bastará con que las personas usuarias ingresen la Llave Tabasco.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 OCTIES.
 
-Las personas usuarias podrán solicitar la baja de su Llave Tabasco mediante acreditación de personalidad. La solicitud no exime del cumplimiento de obligaciones legales o administrativas previamente adquiridas con dicha identificación.
-
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+Las personas usuarias podrán solicitar la baja de su Llave Tabasco mediante acreditación de personalidad. La solicitud no exime del cumplimiento de obligaciones legales o administrativas previamente adquiridas con dicha identificación.
 
 #### CAPÍTULO XI TER · DE LA VENTANILLA DIGITAL ESTATAL
 
@@ -807,19 +805,21 @@ Las personas usuarias podrán solicitar la baja de su Llave Tabasco mediante acr
 
 ###### ARTÍCULO 47 NONIES.
 
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 La Ventanilla Digital Estatal, es la solución tecnológica que tiene por objeto que los usuarios puedan gestionar trámites y acceder a servicios en línea de forma fácil, segura y personalizada, sin tener que realizarlos de forma presencial; vinculada a lo establecido en la Ley Nacional para Eliminar Trámites Burocráticos.
 
 La Ventanilla Digital Estatal tendrá como único medio de identificación la Llave Tabasco.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 DECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Ventanilla Digital Estatal, estará disponible a través de un portal web y una aplicación móvil, que de igual forma permitirá consultar el estatus de los trámites y servicios solicitados.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 UNDECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Ventanilla Digital Estatal tendrá los objetivos siguientes:
 
@@ -831,33 +831,31 @@ III. Dotar de una imagen institucional integral y homogénea que permita a los u
 
 IV. Proporcionar información respecto de los trámites, de manera homologada, estandarizada e integrada;
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 DUODECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La implementación de la Ventanilla Digital Estatal, no excluye ni limita la posibilidad de la realización de trámites y servicios de manera presencial directamente ante los Sujetos obligados. No obstante, los Sujetos obligados deberán progresivamente integrar la totalidad de sus trámites y servicios a la Ventanilla Digital Estatal, con apego al principio de multicanalidad.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 TERDECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Agencia Estatal, se coordinará con los Sujetos obligados a fin de apoyar y supervisar la integración de sus trámites y servicios a la Ventanilla Digital Estatal.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 QUATERDECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Es responsabilidad de los Sujetos obligados mantener permanentemente actualizada la información y el modelado de sus trámites y servicios en la Ventanilla Digital Estatal, incluyendo su revalidación, conforme a lo previsto en la Ley Nacional para Eliminar Trámites Burocráticos.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 QUINDECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Cuando la documentación presentada contenga inconsistencias subsanables, se notificará al usuario para su corrección. En caso de detectarse documentos apócrifos o falsedad dolosa, se procederá a la cancelación del trámite y se dará parte a la autoridad competente.
 
 Las notificaciones electrónicas derivadas del uso de la Ventanilla Digital Estatal se realizarán al correo electrónico registrado en la Llave Tabasco, y tendrán plena validez legal, conforme a la legislación administrativa aplicable.
-
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 #### CAPÍTULO XI QUATER · DEL EXPEDIENTE DIGITAL CIUDADANO
 
@@ -865,39 +863,41 @@ Las notificaciones electrónicas derivadas del uso de la Ventanilla Digital Esta
 
 ###### ARTÍCULO 47 SEXDECIES.
 
-El Expediente Digital Ciudadano, es la herramienta tecnológica, que constituye el conjunto de documentos electrónicos asociados a personas físicas o jurídicas colectivas, que pueden ser utilizados por cualquier autoridad competente para resolver trámites y servicios.
-
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+El Expediente Digital Ciudadano, es la herramienta tecnológica, que constituye el conjunto de documentos electrónicos asociados a personas físicas o jurídicas colectivas, que pueden ser utilizados por cualquier autoridad competente para resolver trámites y servicios.
 
 ###### ARTÍCULO 47 SEPTENDECIES.
 
-En la Ventanilla Digital Estatal serán resguardados los datos de los usuarios, mismos que deberán estandarizarse para promover la interoperabilidad y trazabilidad.
-
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
+
+En la Ventanilla Digital Estatal serán resguardados los datos de los usuarios, mismos que deberán estandarizarse para promover la interoperabilidad y trazabilidad.
 
 ###### ARTÍCULO 47 OCTODECIES.
 
-La operación de la Ventanilla Digital Estatal debe acatar lo establecido en la legislación en materia de protección de datos personales.
-
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
+La operación de la Ventanilla Digital Estatal debe acatar lo establecido en la legislación en materia de protección de datos personales.
+
 ###### ARTÍCULO 47 NOVODECIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los documentos electrónicos que se integren a la Ventanilla Digital Estatal, producirán los mismos efectos que las leyes otorgan a los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorgan a estos.
 
 La Ventanilla Digital Estatal deberá considerar mecanismos confiables de seguridad, disponibilidad, integridad, autenticidad, confidencialidad y custodia; como controles de acceso, bitácoras electrónicas, medidas criptográficas, evaluaciones de riesgo y auditorias técnicas, con base en la legislación en materia de gobierno digital.
 
-*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 47 VICIES.
+
+*ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 La Firma Electrónica Avanzada podrá ser utilizada por los usuarios en la Ventanilla Digital Estatal y con ello garantizar la acreditación de la personalidad jurídica, con base en la legislación y acuerdos correspondientes.
 
 #### CAPÍTULO XII · DE LA FIRMA ELECTRÓNICA
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 En los actos, comunicaciones, procedimientos administrativos, trámites y servicios que corresponda a los Sujetos Obligados, podrá emplearse la Firma Electrónica Avanzada, la cual tendrá los mismos efectos jurídicos que la firma autógrafa.
 
@@ -913,31 +913,31 @@ III. Los representantes legales de personas jurídicas colectivas; y
 
 IV. Las personas físicas o sus representantes legales, en su caso.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los Sujetos Obligados deberán verificar ante la Autoridad Certificadora la autenticidad de la Firma Electrónica Avanzada, la vigencia del certificado de Firma Electrónica Avanzada y la fecha electrónica, en los actos, comunicaciones, procedimientos administrativos, trámites y la prestación de los servicios públicos que correspondan a éstos; así como en las solicitudes y escritos que en relación con los mismos realicen los usuarios.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 51.
 
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 La certificación de las firmas electrónicas de los Sujetos Obligados y los usuarios se realizará mediante la Autoridad Certificadora.
+
+###### ARTÍCULO 52.
 
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 *REFORMADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
-###### ARTÍCULO 52.
-
 Se deroga
+
+###### ARTÍCULO 52 BIS.
 
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 *ADICIONADO P.O. 8412 SPTO. D 19-ABRIL-2023*
-
-###### ARTÍCULO 52 BIS.
 
 Se deroga.
 
@@ -979,9 +979,9 @@ VIII. Por haberse comprobado que en el momento en que se expidió el certificado
 
 IX. Cancelación o suspensión del certificado a solicitud del interesado.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Cuando un servidor público deje de prestar sus servicios y cuente con un certificado de Firma Electrónica Avanzada de acuerdo a las funciones que se le confirieron, el sujeto obligado que corresponda ordenará la cancelación de manera inmediata de todos los accesos que le permiten el desahogo de Firma Electrónica Avanzada para los trámites o servicios que le fueron encomendados en el ejercicio de sus funciones.
 
@@ -1001,15 +1001,15 @@ Los certificados de Firma Electrónica Avanzada expedidos fuera del Estado, a tr
 
 #### CAPÍTULO XIII · DE LA SEGURIDAD Y PROTECCIÓN DE DATOS PERSONALES
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Los datos personales proporcionados por los Sujetos Obligados deberán ser protegidos en términos de la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Tabasco. Para ello, el Consejo Estatal deberá incluir en los estándares en materia de TIC, medidas tecnológicas y protocolos que otorguen seguridad a los registros y repositorios electrónicos, a fin de evitar la pérdida, alteración, distorsión o el uso, acceso o tratamiento no autorizado de datos personales.
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Las personas servidoras públicas de los Sujetos Obligados serán directamente responsables del manejo, disposición, protección y seguridad de los datos personales que se proporcionen para la realización de los trámites y servicios digitales, por lo que no los podrán ceder a terceros, salvo autorización expresa en contrario.
 
@@ -1019,9 +1019,9 @@ Las disposiciones establecidas en este capítulo serán complementarias y deber�
 
 #### CAPÍTULO XIV · RESPONSABILIDADES Y SANCIONES
 
-*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 Las personas servidoras públicas que infrinjan las disposiciones de esta Ley serán sancionados conforme lo determina la Ley General de Responsabilidades Administrativas.
 

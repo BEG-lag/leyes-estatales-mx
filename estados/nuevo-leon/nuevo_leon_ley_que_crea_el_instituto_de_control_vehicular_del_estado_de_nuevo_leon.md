@@ -17,9 +17,9 @@ congress_last_reform: '2026-06-26'
 
 #### Capítulo I · Creación, objeto y atribuciones del Instituto
 
-*REFORMADO, P.O. 13 DE ENERO DE 2023*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2023*
 
 La presente Ley tiene por objeto regular la función y el servicio público del control vehicular en el Estado, a través de la creación del Instituto de Control Vehicular como Organismo Público Descentralizado del Gobierno del Estado de Nuevo León, con personalidad jurídica y patrimonio propio, así como con autonomía técnica y de gestión para el cumplimiento de su objeto y atribuciones, el cual podrá ser identificado también por sus siglas ICV.
 
@@ -89,17 +89,17 @@ XVIII. Las demás que señalen esta Ley y demás disposiciones jurídicas aplica
 
 #### Capítulo I Bis · Del Observatorio Ciudadano de Movilidad y Seguridad Vial
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 3 Bis.
+
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Observatorio Ciudadano de Movilidad y Seguridad Vial, es un órgano de participación ciudadana que tiene por objeto coadyuvar con el Instituto de Control Vehicular en el análisis de los incidentes de tránsito ocurridos en el Estado, su naturaleza, frecuencia, distribución, causas y consecuencias, para diseñar y, en su caso, proponer a las autoridades competentes las estrategias, programas y políticas públicas encaminadas a la prevención de estos hechos. Así como el estudio, investigación y propuestas; evaluación de las políticas públicas, programas y acciones; capacitación a la comunidad; difusión de información y conocimientos sobre la problemática de la movilidad, la accesibilidad, la eficiencia, la sostenibilidad, la calidad y la inclusión e igualdad y sus implicaciones en el ordenamiento territorial.
 
 El Instituto de Control Vehicular, destinara recursos humanos, materiales y económicos suficientes al Observatorio Ciudadano de Movilidad y Seguridad Vial para el desempeño de sus funciones.
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 3 Bis I.
+
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Observatorio Ciudadano de Movilidad y Seguridad Vial sesionará de forma ordinaria cada tres meses o las veces que estime necesaria su Presidente.
 
@@ -155,9 +155,9 @@ Los miembros integrantes del Observatorio Ciudadano de Seguridad Vial duraran en
 
 El Observatorio Ciudadano de Seguridad Vial podrá emitir recomendaciones no vinculatorias a los entes de gobierno estatal y municipal sobre temas de carácter normativo, infraestructura vial, aplicación y usos de tecnología, educación y cultura vial, capacitación profesionalización y planeación de uso de espacios públicos.
 
-*ADICIONADO, P.O. 12 DE ENERO DE 2018*
-
 ###### Artículo 3 Bis II.
+
+*ADICIONADO, P.O. 12 DE ENERO DE 2018*
 
 El Observatorio tendrá las siguientes facultades:
 
@@ -191,9 +191,9 @@ XIII. Emitir y publicar en sus portales electrónicos reportes trimestrales acer
 
 El Observatorio Ciudadano de Movilidad y Seguridad Vial emitirá su Reglamento Interior, estableciendo los aspectos relacionados con la organización y funcionamiento del mismo, el procedimiento para la realización de las sesiones, sus procedimientos internos y demás para el cumplimiento de sus fines.
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 3 Bis III.
+
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Presidente del Observatorio Ciudadano de Movilidad y Seguridad Vial, tendrá las siguientes facultades:
 
@@ -211,9 +211,9 @@ IV. Proponer al Pleno del Observatorio Ciudadano de Movilidad y Seguridad Vial e
 
 V. Dar cumplimiento a los acuerdos del Pleno del Observatorio Ciudadano de Movilidad y Seguridad Vial. Para el ejercicio de sus facultades.
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 3 Bis IV.
+
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Secretario Técnico del Observatorio Ciudadano de Movilidad y Seguridad Vial tendrá las siguientes facultades y atribuciones:
 
@@ -231,9 +231,9 @@ VI. Colaborar con el Presidente en los asuntos que este le encomiende; y
 
 VII. Las demás facultades que le señale su Reglamento Interior.
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 3 Bis V.
+
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 Las autoridades municipales y estatales designarán enlaces operativos a través de los cuales deberán dentro de los primeros quince días después de concluido cada mes, entregar la información del formato homologado y en general todo lo relacionado con los incidentes viales, a fin de cumplir con el objeto para el cual fue creado el Observatorio Ciudadano de Movilidad y Seguridad Vial.
 
@@ -409,9 +409,9 @@ XII. Emitir lineamientos y acuerdos administrativos de carácter general relacio
 
 XIII. Las demás que determinen esta Ley y los demás ordenamientos jurídicos aplicables.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
 
 Para el cumplimiento de sus atribuciones y responsabilidades, el Director General se auxiliará de la estructura orgánica y funcional que apruebe la Junta de Gobierno, autorizándole la adscripción de unidades administrativas.
 
@@ -449,9 +449,9 @@ La rectificación de las inscripciones procederá cuando en ellas se advierta er
 
 Las autoridades competentes del Instituto dictaminarán la procedencia de las rectificaciones a petición de cualquiera de las partes, e inclusive de oficio, previa audiencia de todos los interesados y sin perjuicio de las acciones legales que correspondan a las partes.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 La información relativa a los registros será pública, a excepción de aquella que se encuentre clasificada como reservada o confidencial en los términos de esta misma Ley, o cualquier otra legislación aplicable; el Instituto podrá emitir constancias, certificaciones y demás resoluciones respecto de la existencia o no de registros, así como de la información pública que contengan; respetando en todo momento los supuestos de reserva y confidencialidad de la información.
 
@@ -469,9 +469,9 @@ I. Sección Segunda: Conductores; y
 
 III. Sección Tercera: Gravámenes.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
 
 El Instituto no registrará inscripción o aviso alguno cuando existan contribuciones federales, estatales o municipales pendientes de pago, cuyo cobro corresponda al Instituto por aplicación de esta u otra Ley o por convenios, así como sanciones vigentes, correspondientes al vehículo o al conductor respecto del cual se pretenda manifestar el aviso, excepto cuando los avisos sean recabados de las autoridades que se encuentran obligadas por disposición de esta Ley.
 
@@ -479,9 +479,9 @@ Asimismo, el Instituto podrá no registrar inscripciones o avisos en caso de pet
 
 #### Capítulo V · De la inscripción de vehículos
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
 
 Las personas físicas o morales con domicilio o unidades de negocio, establecimientos o sucursales en el Estado, que adquieran vehículos, así como los residentes en el Estado propietarios de vehículos con placas expedidas por otra entidad federativa, deberán inscribirlos ante el Instituto, dentro de los treinta días naturales siguientes a la fecha en que esto suceda.
 
@@ -537,15 +537,15 @@ El registro de los vehículos inscritos en la Sección Primera deberá refrendar
 
 El Instituto vigilará que al tiempo de refrendarse el registro de cada vehículo la licencia para conducir de su conductor habitual se encuentre vigente.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 24 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2026*
 
 Las personas adultas mayores de 60 años que sean propietarias de vehículos registrados en el Estado, podrán ser acreedores a un descuento anual de por lo menos el 20% en el pago del refrendo, el cual será compatible a cualquier otro descuento a la fecha del pago.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2025*
 
 Los titulares de los registros de la Sección Primera deberán presentar, en los formatos o medios autorizados por el Instituto, los siguientes avisos:
 
@@ -717,9 +717,9 @@ Los titulares de las licencias son responsables del pago de las multas que se le
 
 No procederá el refrendo o la reposición de las licencias para conducir en tanto se encuentren vigentes sanciones que le hayan sido impuestas a su titular.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 32 Bis.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 Los propietarios de vehículos eléctricos, estarán exentos de la obligación de pago de refrendo vehicular anual tratándose de vehículos nuevos, aplicable por una sola ocasión luego de su inscripción en la Sección Primera: Vehículos.
 

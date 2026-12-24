@@ -142,9 +142,9 @@ La aplicación de la presente Ley corresponde al Sistema Estatal, al Consejo Est
 
 Este ordenamiento no será aplicable a las materias de carácter fiscal tratándose de las contribuciones y los accesorios que deriven directamente de aquellas responsabilidades de los servidores públicos; tampoco lo será para el Ministerio Público en ejercicio de sus funciones constitucionales.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Para los efectos de la presente Ley, se aplicará de manera supletoria la Ley del Procedimiento Administrativo del Estado de Aguascalientes, el Código Civil del Estado de Aguascalientes y, en su caso, los principios generales del derecho, así como la demás normatividad aplicable en la materia.
 
@@ -280,9 +280,9 @@ III. Las Autoridades de Mejora Regulatoria; y
 
 IV. Los sujetos obligados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Son herramientas del Sistema Estatal:
 
@@ -530,9 +530,9 @@ XVIII. Los mecanismos que regulen el procedimiento a que se sujete la Protesta C
 
 XIX. Los demás que señale esta Ley, otras disposiciones jurídicas aplicables y las necesarias para el cumplimiento de sus objetos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### Sección Cuarta · Secretaría de Innovación y Gobierno Digital
+
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 22.
 
@@ -542,9 +542,9 @@ En materia de Mejora Regulatoria la Secretaría tiene como objetivo promover la 
 
 La Secretaría en materia de Mejora Regulatoria y la Secretaría de Desarrollo Económico en lo relativo a la Gestión Empresarial, deberán contar en su estructura orgánica, con las Unidades Administrativas necesarias, de acuerdo con el presupuesto establecido para tal efecto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría, a través de su Unidad Administrativa encargada de la Mejora Regulatoria, tendrá las siguientes atribuciones:
 
@@ -662,9 +662,9 @@ VI. Las demás que le confiera esta Ley y demás disposiciones normativas aplica
 
 ##### Sección Sexta · Sujetos obligados
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Los titulares de los sujetos obligados designarán a un servidor público como Enlace de Mejora regulatoria, conforme a lo previsto en el artículo 13 de la Ley General, mismo que será responsable de coordinar, articular y vigilar el cumplimiento de la política de mejora regulatoria y la Estrategia Estatal al interior de cada sujeto obligado, de conformidad con lo dispuesto en la propia Ley General, en esta Ley y en las demás disposiciones normativas aplicables.
 
@@ -672,15 +672,15 @@ Para la coordinación e implementación de la política de la mejora regulatoria
 
 La coordinación y comunicación entre el sujeto obligado y la Autoridad de Mejora Regulatoria correspondiente, se llevará a cabo a través del Enlace de Mejora Regulatoria.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 29 Bis.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 Los Sujetos Obligados deberán asegurase de que las Regulaciones vigentes que apliquen estén debidamente inscritas en el Registro Estatal de Regulaciones. En caso de que la Autoridad de Mejora Regulatoria identifique errores u omisiones en la información inscrita, efectuará un apercibimiento al Sujeto Obligado para que éste subsane la información en un plazo que no deberá exceder de diez días.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE MAYO DE 2023*
 
 Son atribuciones del Enlace de Mejora Regulatoria las siguientes:
 
@@ -726,9 +726,9 @@ XII. Las demás que señalen las disposiciones normativas aplicables.
 
 #### CAPÍTULO IV · Implementación de la Política de Mejora Regulatoria por los Poderes Legislativo y Judicial y los Órganos Constitucionales Autónomos
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Los Poderes Legislativo y Judicial, así como los Órganos Constitucionales Autónomos, atendiendo a su presupuesto, deberán designar, dentro de su estructura orgánica, una instancia responsable encargada de aplicar lo establecido en el Capítulo I del Título Tercero de la Ley General en relación con el Catálogo Nacional de Regulaciones, Trámites y Servicios, o bien, coordinarse con la Secretaria.
 
@@ -736,19 +736,19 @@ Lo previsto en el párrafo anterior no será aplicable para procesos jurisdiccio
 
 ### TÍTULO TERCERO · HERRAMIENTAS DE MEJORA REGULATORIA
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE MAYO DE 2023*
-
 #### CAPÍTULO I · Catálogo Estatal de Regulaciones, Trámites y Servicios
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE MAYO DE 2023*
 
 ###### Artículo 32.
 
-El Catálogo Estatal de Regulaciones, Trámites y Servicios es la herramienta tecnológica que compila las regulaciones, los trámites y los servicios de los sujetos obligados, con el objeto de otorgar seguridad jurídica a las personas, dar transparencia, facilitar el cumplimiento regulatorio, así como fomentar el uso de tecnologías de la información. Dicha herramienta tiene carácter público y su información es vinculante para los sujetos obligados, en el ámbito de sus competencias.
-
 *REFORMADO, P.O. 24 DE MAYO DE 2023*
 
+El Catálogo Estatal de Regulaciones, Trámites y Servicios es la herramienta tecnológica que compila las regulaciones, los trámites y los servicios de los sujetos obligados, con el objeto de otorgar seguridad jurídica a las personas, dar transparencia, facilitar el cumplimiento regulatorio, así como fomentar el uso de tecnologías de la información. Dicha herramienta tiene carácter público y su información es vinculante para los sujetos obligados, en el ámbito de sus competencias.
+
 ###### Artículo 33.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 El Catálogo estará integrado por:
 
@@ -764,17 +764,17 @@ V. La Protesta Ciudadana.
 
 ##### Sección Primera · Registro Estatal de Trámites y Servicios
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 34.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El Registro Estatal es la herramienta tecnológica, con carácter público, que compila los trámites y servicios de los sujetos obligados, con el objeto de otorgar seguridad jurídica a las personas, dar transparencia, facilitar el cumplimiento regulatorio, así como fomentar el uso de tecnologías de la información.
 
 La inscripción y actualización del Registro Estatal es de carácter permanente y obligatorio para los sujetos obligados.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 35.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 La Secretaría será la responsable de administrar y operar el Registro Estatal; sin embargo, es responsabilidad de los sujetos obligados, ingresar y actualizar los registros de sus trámites y servicios. La legalidad y el contenido de la información que inscriban los sujetos obligados son de su estricta responsabilidad.
 
@@ -786,9 +786,9 @@ La Secretaría deberá publicar el Registro Estatal en el portal de internet ins
 
 La normatividad aplicable a los registros de trámites y servicios se ajustará a lo previsto en esta Ley y sus disposiciones reglamentarias.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 36.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Los sujetos obligados deberán inscribir y mantener actualizada al menos la siguiente información y documentación de sus trámites y servicios:
 
@@ -834,9 +834,9 @@ El Registro Estatal deberá contar con formatos homogéneos que permitan la clar
 
 Tratándose de las fracciones V, VI, VIII, X, XI, XII, XIII, XIV y XVIII los sujetos obligados deberán establecer el fundamento jurídico aplicable, relacionándolo con la regulación inscrita en los Registros Nacional y Estatal de Regulaciones.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 37.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Los sujetos obligados deberán inscribir en el Registro Estatal la información a que se refiere el artículo anterior y la Secretaría deberá efectuar la publicación sin cambio alguno, dentro de los cinco días hábiles siguientes, siempre que la disposición que dé fundamento a la actualización de la información contenida en el Catálogo se encuentre vigente. En caso contrario, la Secretaría no podrá efectuar la publicación correspondiente sino hasta la entrada en vigor de la disposición que fundamente tal modificación.
 
@@ -844,9 +844,9 @@ Los sujetos obligados deberán inscribir, modificar o eliminar trámites y servi
 
 Los sujetos obligados que apliquen trámites y servicios deberán tener a disposición del público la información que al respecto esté inscrita en el Catálogo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 38.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Los sujetos obligados no deberán aplicar trámites y servicios adicionales a los establecidos en el Registro Estatal, ni podrán exigir requisitos adicionales o en forma distinta a como se inscriban en el mismo, salvo que:
 
@@ -860,9 +860,9 @@ En caso de incumplimiento del artículo anterior, la Secretaría dará aviso a l
 
 ##### Sección Segunda · Registro de Regulaciones
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 39.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El Registro de Regulaciones es una herramienta tecnológica que compila las regulaciones aplicables a los sujetos obligados.
 
@@ -872,9 +872,9 @@ Los sujetos obligados serán los responsables de inscribir y actualizar permanen
 
 Cuando exista una regulación cuya aplicación no se atribuya a algún sujeto obligado, corresponderá a la Secretaría su registro y actualización.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 40.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El Registro de Regulaciones deberá contemplar, de conformidad con lo establecido en la Ley General, lo siguiente:
 
@@ -912,29 +912,29 @@ XVI. La demás información que se prevea en las disposiciones normativas aplica
 
 ##### Sección Tercera · Expediente para Trámites y Servicios
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 41.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El Expediente para Trámites y Servicios operará conforme a los lineamientos que aprueben el Consejo Nacional y el Consejo Estatal, considerando mecanismos confiables de seguridad, disponibilidad, integridad, autenticidad, confidencialidad y custodia.
 
 Los sujetos obligados, en el ámbito de su competencia, incluirán en sus programas de mejora regulatoria las acciones para facilitar a otros sujetos obligados, a través del Expediente para Trámites y Servicios, el acceso, consulta y transferencia de manera segura de las actuaciones electrónicas que se generen con motivo de un trámite o servicio.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 42.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Los sujetos obligados no podrán solicitar información que ya consté en el Expediente para Trámites y Servicios, ni podrán requerir documentación que tengan en su poder, por lo que sólo podrán solicitar aquella información y documentación particular o adicional, que esté prevista en el Catálogo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 43.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Los documentos electrónicos que integren los sujetos obligados al Expediente para Trámites y Servicios conforme a lo dispuesto por esta Ley, producirán los mismos efectos que las leyes otorgan a los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorgan a éstos.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 44.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Los sujetos obligados integrarán al Expediente para Trámites y Servicios los documentos firmados autógrafamente cuando se encuentre en su poder el documento original y se cumpla con lo siguiente:
 
@@ -946,17 +946,17 @@ III. Que el documento electrónico permita conservar el formato del documento im
 
 IV. Que cuente con la firma electrónica avanzada del servidor público al que se refiere la fracción I de este artículo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 45.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Para efectos de esta Ley, tratándose de procedimientos administrativos relacionados con la apertura y operación de las empresas, el Expediente Electrónico Empresarial hará las veces del Expediente para Trámites y Servicios.
 
 ##### Sección Cuarta · Registro de Visitas Domiciliarias, Inspecciones y Verificaciones
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 46.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El Registro de Visitas Domiciliarias, Inspecciones y Verificaciones estará integrado por:
 
@@ -970,25 +970,25 @@ IV. Los números telefónicos de las autoridades competentes encargadas de orden
 
 V. La información que se determine en los lineamientos que al efecto expidan el Consejo Nacional y el Consejo Estatal.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 46 Bis.
+
+*ADICIONADO, P.O. 24 DE MAYO DE 2023*
 
 Lo dispuesto en el artículo anterior no será aplicable a aquellas inspecciones, verificaciones o visitas domiciliarias requeridas para atender una situación de emergencia.
 
 Para tales efectos, dentro de un plazo de cinco días posteriores a la emergencia, el Sujeto Obligado deberá inscribir al registro las inspecciones o inspectores correspondientes, así mismo deberá informar y justificar a la Autoridad de Mejora Regulatoria las razones para habilitar a nuevos inspectores, verificadores, ejecutores, visitadores o supervisores requeridos para atender la situación de emergencia, o en su caso, las inspecciones, verificaciones y visitas domiciliarias.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 47.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El Padrón contendrá la lista de servidores públicos autorizados para realizar las visitas domiciliarias, inspecciones y verificaciones en el ámbito administrativo.
 
 En caso de visitas domiciliarias, inspecciones y verificaciones requeridas para atender situaciones de emergencia, los sujetos obligados podrán habilitar a nuevos inspectores o verificadores, siempre y cuando dentro de un plazo máximo cinco días hábiles se informe y justifique la razón ante la Autoridad de Mejora Regulatoria correspondiente.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 48.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 La Secretaría será la responsable de administrar y publicar la información del Padrón.
 
@@ -1002,15 +1002,15 @@ Estas observaciones tendrán carácter vinculante para el sujeto obligado, quien
 
 ##### Sección Quinta · Protesta Ciudadana
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 49.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 El solicitante podrá presentar una Protesta Ciudadana cuando con acciones u omisiones el servidor público encargado del trámite o servicio, sin causa justificada, niegue la gestión, o altere o incumpla lo previsto en los artículos 36 fracciones V, VI, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII y XVIII, y 38 de la Ley.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 50.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2023*
 
 Las Autoridades de Mejora Regulatoria dispondrán lo necesario para que las personas puedan presentar la Protesta Ciudadana tanto de manera presencial como electrónica. Recibida la Protesta, la Autoridad de Mejora Regulatoria emitirá su opinión en un plazo de cinco días, dando contestación al ciudadano que la presentó, dará vista de la misma al sujeto obligado y, en su caso, al órgano competente en materia de responsabilidades.
 
@@ -1020,17 +1020,17 @@ Las Autoridades de Mejora Regulatoria darán seguimiento a la atención que los 
 
 #### CAPÍTULO II · Agenda Regulatoria
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 La Agenda Regulatoria es la herramienta regulada en el Título Tercero, Capítulo II de la Ley General, misma que los sujetos obligados deben presentar ante la Autoridad de Mejora Regulatoria en los primeros cinco días de los meses de mayo y noviembre de cada año, para que pueda ser aplicada en los periodos subsecuentes de junio a noviembre y de diciembre a mayo respectivamente.
 
 La Agenda Regulatoria de cada sujeto obligado deberá informar al público la Regulación que pretenden expedir en dichos periodos, sujetándose al trámite que, para el efecto, establece la Ley General.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 La Agenda Regulatoria será pública, podrá consultarse a través del portal de internet y deberá contener, al menos, la información que refiere el artículo 64 de la Ley General.
 
@@ -1040,17 +1040,17 @@ La Agenda Regulatoria será pública, podrá consultarse a través del portal de
 
 #### CAPÍTULO III · Análisis de Impacto Regulatorio
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 El Análisis de Impacto Regulatorio es la herramienta regulada en el Título Tercero, Capítulo III de la Ley General, que tiene por objeto garantizar que los beneficios de las regulaciones sean superiores a sus costos y que éstas representen la mejor alternativa para atender una problemática específica; su finalidad es garantizar que las Regulaciones salvaguarden el interés general, considerando los impactos o riesgos de la actividad a regular, así como las condiciones institucionales de los sujetos obligados.
 
 Conforme al artículo 5o de la Ley General, las regulaciones, para que produzcan efectos jurídicos, deberán ser publicadas por los sujetos obligados en el Periódico Oficial del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Conforme al artículo 66 de la Ley General, en el ámbito estatal y municipal, cada Autoridad de Mejora Regulatoria expedirá el Manual del Análisis de Impacto Regulatorio respetando los lineamientos generales aprobados por el Consejo Nacional.
 
@@ -1114,9 +1114,9 @@ Conforme al artículo 66 de la Ley General, en el ámbito estatal y municipal, c
 
 ##### Sección Primera · Programas de Mejora Regulatoria
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Los Programas de Mejora Regulatoria, son una herramienta regulada en el Título Tercero, Capítulo IV, Sección I de la Ley General, que tienen por objeto mejorar la Regulación vigente e implementar acciones de simplificación de Trámites y Servicios.
 
@@ -1152,9 +1152,9 @@ En términos de lo establecido en el artículo 80 de la Ley General, la Autorida
 
 ##### Sección Segunda · Programas Específicos de Simplificación y Mejora Regulatoria
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Los programas específicos de simplificación y mejora regulatoria, son la herramienta regulada en el Título Tercero, Capítulo IV, Sección II de la Ley General, para promover que las regulaciones, trámites y servicios de los sujetos obligados cumplan con el objeto de la Ley General y esta Ley, a través de certificaciones otorgadas por la Autoridad de Mejora Regulatoria, y para fomentar la aplicación de buenas prácticas nacionales e internacionales en materia de mejora regulatoria.
 
@@ -1174,15 +1174,15 @@ Conforme al artículo 85 de la Ley General, en la creación y diseño de los Pro
 
 #### CAPÍTULO V · Encuestas, Información Estadística y Evaluación en Materia de Mejora Regulatoria
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 Las Encuestas, Información Estadística y Evaluación en Materia de Mejora Regulatoria, son la herramienta regulada (sic) en el Título Tercero, Capítulo V de la Ley General.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2023*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2023*
 
 El Consejo Estatal coadyuvará con el Consejo Nacional de Mejora Regulatoria, a fin de compartir la información relativa a los registros administrativos, censos y encuestas que, por su naturaleza estadística, sean requeridos por el Instituto Nacional de Estadística y Geografía para el desarrollo adecuado de sus propios censos y encuestas nacionales en materia de mejora regulatoria.
 
@@ -1196,9 +1196,9 @@ Adicionalmente, la Secretaría deberá promover, entre los sectores social, priv
 
 #### CAPÍTULO I · Apertura y Operación de Negocios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría de Innovación y Gobierno Digital con el objetivo de generar y promover un mejor clima de negocios, trabajará de manera coordinada con los sujetos obligados en materia de simplificación administrativa y mejora regulatoria en los trámites involucrados con el ciclo de la apertura y operación de negocios. Para ello se apoyará de:
 
@@ -1232,9 +1232,9 @@ El SARE es la herramienta que integra y consolida todos los trámites municipale
 
 Las dependencias y entidades municipales instrumentarán en el ámbito de su competencia el SARE en sus diversas modalidades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 88.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SARE será implementado por los municipios en coordinación con la Secretaría de Innovación y Gobierno Digital y la Comisión Nacional de Mejora Regulatoria, con base en los acuerdos o Convenios signados al respecto contemplando los siguientes elementos:
 

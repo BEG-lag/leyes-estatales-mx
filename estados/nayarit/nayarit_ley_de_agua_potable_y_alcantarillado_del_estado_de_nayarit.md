@@ -86,9 +86,9 @@ XI.- La corresponsabilidad de la administración pública estatal y municipal y 
 
 XII.- Llevar el inventario y registro de las aguas que tienen el carácter de estatales, entendiendo como tales las que se consideren parte integrante de los terrenos estatales por los que corren o en los que se encuentren sus depósitos, y que se localicen dentro de la jurisdicción territorial del Estado de Nayarit y que no sean aguas nacionales en los términos del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y de la Ley de Aguas Nacionales.
 
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
 
 Con base en el principio de que el agua de lluvia, granizo o escarcha es un fenómeno natural del ciclo hidrológico que no tiene una distribución uniforme en el territorio del Estado, esta Ley otorga a las dependencias, entidades, organismos, instituciones, organizaciones y entes públicos, privados y sociales, los ejidos, comunidades, colonias, barrios y pueblos, así como las y los habitantes del Estado los derechos a:
 
@@ -102,9 +102,9 @@ IV. Gestionar y obtener apoyo, asistencia y capacitación de técnicos y profesi
 
 V. Ser informados; debatir con seriedad, rigor y tolerancia; proponer; y, decidir democráticamente las políticas gubernamentales en materia de cosecha de agua del Estado.
 
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
-
 ###### Artículo 4 Ter.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
 
 El Estado y Municipios deberán promover, organizar e incentivar la cosecha de agua de lluvia, su potabilización para el consumo humano y uso directo en actividades, urbanas, comerciales, industriales y de cualquier otro uso en el Estado de Nayarit, en congruencia con lo establecido en esta Ley y con el fin de consolidar y fortalecer las políticas, estrategias, programas y acciones gubernamentales y de participación de la población para la gestión sustentable de los recursos hídricos y la prestación de los servicios públicos de agua potable, drenaje y alcantarillado, así como el tratamiento y reúso de aguas residuales:
 
@@ -114,9 +114,9 @@ II. Contribuir a fortalecer las leyes, políticas, programas, estrategias, presu
 
 III. Profundizar la conciencia de las y los habitantes del Estado sobre la urgente necesidad de construir una cultura del agua para garantizar el equilibrio ambiental del Estado y su imprescindible participación ciudadana para contribuir a mejorar la salud y la protección civil de la población.
 
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
-
 ###### Artículo 4 Quáter.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
 
 Los ejes principales de la formulación, ejecución y vigilancia de las políticas, estrategias, programas, presupuestos y acciones que deberán observar las autoridades competentes en materia de promoción, organización y otorgamiento de incentivos a la población por acciones individuales o colectivas de cosecha de agua de lluvia en el Estado de Nayarit son:
 
@@ -266,9 +266,9 @@ En los casos de utilidad pública y para los efectos del presente artículo, los
 
 Se consideran de utilidad pública y quedan sujetas a las disposiciones que dicte el Estado, las aguas que sin estar en la enumeración de aguas nacionales que se contiene en el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, se localizaren en dos o más predios.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2022*
 
 Los usuarios de los servicios de agua potable y alcantarillado participarán en el "Sistema de Agua Potable del Estado", en la planeación, programación, administración, operación, supervisión o vigilancia de los sistemas hidráulicos, en los términos de la presente Ley.
 
@@ -740,9 +740,9 @@ IV. Efectuar, previo acuerdo con el ayuntamiento municipal, con carácter transi
 
 En el caso previsto en la fracción IV, la comisión prestará los servicios públicos de agua potable, alcantarillado y saneamiento, en forma desconcentrada en cada municipio, a tal efecto deberá proveer a la instalación y desarrollo de un órgano desconcentrado con autonomía técnica y administrativa en el municipio respectivo, con las facultades necesarias para atender y solucionar en la localidad los asuntos relacionados con la prestación del servicio público respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 La Comisión Estatal de Agua Potable y Alcantarillado, para alcanzar tales objetivos tendrá las siguientes atribuciones:
 
@@ -1184,9 +1184,9 @@ Los usuarios que se surtan de servicios por medio de derivaciones autorizadas po
 
 Por cada derivación, el usuario pagará al organismo operador o, en su defecto, a la Comisión Estatal de Agua Potable y Alcantarillado, el importe de las cuotas de conexión que corresponda a una toma de agua directa, así como el servicio respectivo.
 
-*REFORMADO, P.O. 16 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 16 DE SEPTIEMBRE DE 2009*
 
 Con el objeto de hacer más racional el consumo de agua, los usuarios deberán:
 
@@ -1284,9 +1284,9 @@ Queda prohibido a los organismos descentralizados a que se refiere la presente L
 
 Las cuotas o tarifas que cobran los organismos operadores o, en su defecto, la Comisión Estatal de Agua Potable y Alcantarillado, será independiente de los pagos que se establezcan en la legislación fiscal.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2019*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2019*
 
 La falta de pago de dos o más mensualidades faculta al organismo operador, a la Comisión Estatal de Agua Potable y Alcantarillado o al concesionario en su caso, para limitar el servicio hasta que se regularice su pago y a trasladar al usuario el costo que haya originado. Para tal efecto se expedirá notificación que aperciba al usuario de que en un plazo adicional de quince días hábiles convenie el pago o cubra su adeudo. Esta última regla no se aplicará a los reincidentes habituales.
 
@@ -1462,25 +1462,25 @@ El organismo operador o, en su defecto, la Comisión Estatal de Agua Potable y A
 
 Queda facultado el organismo operador o, en su defecto, la Comisión Estatal de Agua Potable y Alcantarillado a realizar las acciones necesarias para impedir, obstruir o cerrar la posibilidad de descargar aguas residuales a las redes de drenaje y alcantarillado, a aquellos usuarios que incumplen con el pago respectivo conforme a lo dispuesto en la presente Ley; o bien, en colaboración a las autoridades ecológicas competentes y la Comisión Nacional del Agua, cuando las descargas no cumplen con lo dispuesto en la legislación de Equilibrio Ecológico y Protección al Ambiente y la Ley de Aguas Nacionales.
 
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
-
 #### Capítulo V · DEL MANEJO SUSTENTABLE DEL AGUA
 
 *ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
 
 ###### Artículo 113 Bis.
 
-Para las nuevas edificaciones, instalaciones, equipamientos, fraccionamientos, obras públicas y viviendas construidas por las dependencias de gobierno en el Estado de Nayarit será obligatorio, realizar las obras e instalar los equipos e instrumentos necesarios para contar con redes separadas de agua potable, de agua residual tratada y cosecha de agua de lluvia, debiéndose utilizar esta última en todos aquellos usos que no requieran agua potable.
-
 *ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
+
+Para las nuevas edificaciones, instalaciones, equipamientos, fraccionamientos, obras públicas y viviendas construidas por las dependencias de gobierno en el Estado de Nayarit será obligatorio, realizar las obras e instalar los equipos e instrumentos necesarios para contar con redes separadas de agua potable, de agua residual tratada y cosecha de agua de lluvia, debiéndose utilizar esta última en todos aquellos usos que no requieran agua potable.
 
 ###### Artículo 113 Ter.
 
-Las edificaciones existentes que modifiquen sus instalaciones hidráulicas para la reducción en el consumo de agua potable e incrementen la reutilización y tratamiento de la misma, obtendrán la certificación de edificación sustentable,
-
 *ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
 
+Las edificaciones existentes que modifiquen sus instalaciones hidráulicas para la reducción en el consumo de agua potable e incrementen la reutilización y tratamiento de la misma, obtendrán la certificación de edificación sustentable,
+
 ###### Artículo 113 Quáter.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
 
 Los Municipios, a través de su Organismo Operador Municipal, expedirán la certificación de edificación sustentable, previa revisión a las instalaciones en la que se evalúe el cumplimiento de los requisitos establecidos en el reglamento correspondiente.
 
@@ -1526,9 +1526,9 @@ XVI. El que reciba al servicio público de agua potable y alcantarillado o quien
 
 XVII. El que en cualquier forma transgreda o incumpla lo dispuesto en esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 115.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Las infracciones a que se refiere el artículo anterior serán sancionadas administrativamente a juicio del organismo operador respectivo, o en su defecto, por la Comisión Estatal de Agua Potable y Alcantarillado, con multa de diez a quinientas veces el valor diario de la Unidad de Medida y Actualización calculada en términos de la ley reglamentaria del artículo 26, Apartado B, párrafo sexto, de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -1582,9 +1582,9 @@ Los ingresos a que se refiere el presente artículo, para efectos de cobro, en l
 
 #### Capítulo II · RECURSOS ADMINISTRATIVOS.
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
-
 ###### Artículo 121.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2002*
 
 Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá interponerse el recurso administrativo de inconformidad o el juicio ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 

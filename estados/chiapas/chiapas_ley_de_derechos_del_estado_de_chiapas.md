@@ -244,31 +244,31 @@ n) Certificación de la reposición de actas del estado civil por extravío.
 
 El registro de nacimiento y la primera copia certificada del acta de registro de nacimiento que se realicen por las oficialías se otorgará gratuitamente, lo anterior, de conformidad a lo establecido en el artículo 4º de la Constitución Política de los Estados Unidos Mexicanos. Así también, será gratuita la inserción de actas del estado civil adquirido por niñas, niños y adolescentes chiapanecos en el extranjero.
 
-(SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
-
 ##### Sección Segunda · (SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
+
+(SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 ###### Artículo 13.
 
 Se deroga.
 
-(SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
-
 ###### Artículo 14.
+
+(SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 Se deroga.
 
-(SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
-
 ###### Artículo 15.
+
+(SE DEROGA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 Se deroga.
 
 ##### Sección Tercera · Servicios que presta la Dirección de Notarías del Estado
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 16.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios de certificación y expedición que preste la Dirección de
 
@@ -492,9 +492,9 @@ VIII. Expedición de copias certificadas de documentos que obran en el archivo d
 
 ##### Sección Primera · Servicios que presta la Dirección de Catastro del Estado
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 19.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Las personas físicas o morales que constituyan fraccionamientos, régimen de propiedad en condominio o predios resultantes de la regularización de la tenencia de la tierra, pagarán derechos por registro de cada lote de área vendible de fraccionamiento o unidad de propiedad en condominio o regularización, en la forma siguiente:
 
@@ -516,9 +516,9 @@ IV. Colonias, barrios o asentamientos humanos regularizados por
 
 los municipios o las dependencias facultadas. \$485.00
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 20.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Catastro del Estado, se causarán y pagarán, por cada uno de los conceptos, los siguientes derechos:
 
@@ -864,9 +864,9 @@ Estado en el padrón catastral, para la emisión de \$1,500.00
 
 Cédulas Catastrales y para la emisión electrónica de la Manifestación de Traslación de Dominios, a través del Sistema Catastro WEB para Notarías Públicas del Estado de la Dirección de Catastro del Estado.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 21.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Catastro del Estado, se causarán y pagarán, por cada uno de los conceptos, los siguientes derechos:
 
@@ -982,9 +982,9 @@ I. Por los servicios que presta la Dirección de Obligaciones Fiscales y Retenci
 
 ##### Sección Cuarta · Servicios que presta la Dirección de Ingresos
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 24.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Ingresos, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -1204,9 +1204,9 @@ Tratándose del contribuyente que tenga licencia de conducir con más de tres me
 
 ##### Sección Quinta · Servicios que presta por Control Vehicular
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 25.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por servicios de control vehicular, se causarán y pagarán por cada uno, los siguientes derechos:
 
@@ -1424,9 +1424,9 @@ Servicios Tarifa
 
 I. Por la expedición de constancias de antigüedad de licencia de conducir, incluyendo su búsqueda, se cobrará.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 #### Capítulo IV Bis · Derechos por los Servicios que presta la Secretaría de Agricultura, Ganadería y Pesca
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 ##### Sección Primera · Servicios que presta la Dirección de Regulación Pecuaria
 
@@ -1558,9 +1558,9 @@ II. Por la certificación de copias de los expedientes derivados de los procedim
 
 ##### Sección Primera · Servicios que presta la Subsecretaría de Servicios Estratégicos de Seguridad
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 31.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta el Departamento de Regulación de Servicios Privados de Seguridad en materia de seguridad privada, a las personas físicas y morales que prestan servicios de seguridad privada en el Estado, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -1646,9 +1646,9 @@ electrónica. \$11,761.00
 
 XIII. Por la autorización o revalidación anual, para prestar servicio de seguridad privada, en la modalidad Sistema de Prevención y Responsabilidades. \$11,761.00
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 32.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Control de Servicios de Seguridad Privada, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -1708,10 +1708,6 @@ Por cada \$25,000.00 adicionales, se pagará. \$2,484.00
 
 XII. Se cobrará \$145.00 por cada cinco kilómetros recorridos, tratándose de localidades que se encuentren fuera del lugar en donde se contrate el servicio.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
-
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ##### Sección Segunda · Servicios que presta la Dirección de la Guardia Estatal Vial Preventiva
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
@@ -1719,6 +1715,10 @@ XII. Se cobrará \$145.00 por cada cinco kilómetros recorridos, tratándose de 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 ###### Artículo 33.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de la Guardia Estatal Vial Preventiva se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -1812,13 +1812,13 @@ primera vez, se cobrará: \$150.00
 
 En caso de que del resultado del primer examen no sea aprobatorio al solicitante, este podrá aplicarse en una segunda y tercera oportunidad con el mismo recibo oficial al contribuyente, siempre que estos se realicen dentro de un plazo máximo de 30 días hábiles posteriores al primero y sólo podrán ser aplicados y validos si se aplican dentro del ejercicio fiscal que transcurra el pago.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ##### Sección Tercera · Servicios que presta la Universidad de Seguridad Pública del Sureste
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 ###### Artículo 34.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Universidad de Seguridad Pública del Sureste, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -2142,9 +2142,9 @@ chofer. \$4,750.00
 
 ##### Sección Tercera · Servicios que presta la Dirección de Proyectos Estratégicos y Capacitación Integral al Sector
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 38.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Proyectos Estratégicos y Capacitación Integral al Sector, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -2218,9 +2218,9 @@ Por hoja adicional se pagará. \$11.00
 
 ##### Sección Quinta · Servicios que presta la Dirección de Movilidad
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 38 Ter.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Movilidad, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -2236,9 +2236,9 @@ Vial. \$3,340.00
 
 #### Capítulo VII · Derechos por los Servicios que Presta la Secretaría de Educación
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 39.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Secretaría de Educación, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -2522,9 +2522,9 @@ con reconocimiento de validez oficial.
 
 ##### Sección Primera · Servicios que presta la Dirección de Protección contra Riesgos Sanitarios
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 41.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Protección contra Riesgos Sanitarios, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -2560,9 +2560,9 @@ IV. Por la modificación de datos y/o reposición por robo o extravío de la Lic
 
 venta de bebidas alcohólicas. \$1,213.00
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 42.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Los derechos por revalidación de licencias para venta de bebidas alcohólicas, deberán cubrirse en el período comprendido de enero a marzo de cada año; debiendo acreditar el pago de los derechos señalados en el artículo 24 de esta Ley, lo cual será requisito indispensable para que la Autoridad Sanitaria no inicie el trámite de cancelación de la licencia correspondiente.
 
@@ -3200,13 +3200,13 @@ protección civil.
 
 XVI. Por asesoría para la conformación de unidades internas de protección civil, dirigida a instituciones, organismos y \$1,260.00 asociaciones privadas y del sector social.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 #### Capítulo XII · Derechos por los servicios que presta la Agencia Digital Tecnológica del Estado
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 ###### Artículo 47 Bis.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Por los servicios que presta la Dirección de Infraestructura Tecnológica y Comunicaciones, se causarán y pagarán, por cada uno, los siguientes
 
@@ -3268,13 +3268,13 @@ b) Servidores Virtuales con Acceso Internet/VPN, VLAN Pública 1, VLAN Local 1, 
 
 2.7 8vcpu - 32GbRam 1.5TB HDD \$12,501.00
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
-
 #### Capítulo XII Bis · Derechos por los servicios que presta el Instituto Registral del Estado de Chiapas
 
 (SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 ###### Artículo 47 Ter.
+
+(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 Por los servicios de inscripción, refrendo y cancelación que presta el Instituto Registral del Estado de Chiapas, se causarán y pagarán por cada uno, los siguientes derechos:
 
@@ -3582,9 +3582,9 @@ XLVIII. Por el registro de sellos de autorización de corredores públicos,
 
 así como el registro de sus firmas y antefirmas. \$3,500.00
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
-
 ###### Artículo 47 Quater.
+
+(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 Por los servicios de certificación y expedición que preste el Instituto Registral del Estado de Chiapas, se causarán y pagarán, por cada uno, los siguientes derechos:
 
@@ -3650,9 +3650,9 @@ XIII. Servicio anual de alerta inmobiliaria por folio real. \$800.00
 
 XIV. Por servicio exprés, además de lo previsto en el presente artículo y el artículo 47 Ter de esta Ley, se causará el pago del derecho equivalente al 50% sobre la tarifa establecida, siempre que el peticionario del servicio lo solicite, con el fin de que el servicio registral requerido le sea entregado dentro de un plazo no mayor a las 48 horas hábiles siguientes a la solicitud.
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
-
 ###### Artículo 47 Quinquies.
+
+(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 Tratándose de pago de derechos por trámites ante el Instituto Registral del Estado de Chiapas, relativos al traslado de dominio de bienes inmuebles, será obligación del interesado demostrar con el comprobante autorizado, que no tiene adeudos fiscales de impuestos inmobiliarios.
 

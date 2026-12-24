@@ -123,9 +123,9 @@ IV. Permitir a la sociedad en general, el acceso permanente y abierto a la infor
 
 Las personas atendidas por la Comisión no podrán ser obligados a pagar cantidad alguna, ni a realizar acciones en contraprestación, por los actos que realice en su defensa el personal de la Comisión. Cualquier contravención a esta disposición es causa grave de responsabilidad.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2016*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2016*
 
 Queda estrictamente prohibido al personal de la Comisión recibir cualquier tipo de regalo, prestación, servicio o bien, de parte de las personas usuarias de la Comisión, cuando el valor del mismo rebase el equivalente a tres días de la Unidad de Medida y Actualización. Cualquier contravención a esta disposición es causa grave de responsabilidad.
 
@@ -161,9 +161,9 @@ En general, todos los principios del Derecho Internacional de los Derechos Human
 
 En aplicación del Principio Pro Persona, la Comisión obligatoriamente interpretará toda norma y situación buscando el mayor beneficio para la persona humana. Así mismo, aplicará y exigirá la aplicación de la norma más amplia o a la interpretación extensiva cuando se trata de derechos protegidos y, por el contrario, a la norma o a la interpretación más restringida, cuando se trata de establecer límites al ejercicio de derechos.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2013*
 
 En aplicación del Principio Pro Homine, la Comisión obligatoriamente interpretará toda norma y situación buscando el mayor beneficio para la persona humana que, en una relación de competencia o litigio, se encuentre mayormente afectada en sus Derechos Humanos, o esté en peor condición para defenderse, o para hacer efectivos sus derechos, ante lo cual debe aplicar, en todos los casos, la suplencia en la deficiencia de la queja.
 
@@ -181,9 +181,9 @@ En aplicación del principio de Equidad y No Discriminación, la Comisión inter
 
 En todas sus acciones, la Comisión tomará medidas para que a las personas afectadas por circunstancias de desventaja, discriminación o vulnerabilidad, les sean reconocidas las condiciones mínimas de dignidad que les sitúen en condiciones de equidad respecto del resto de la población.
 
-*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
 
 Para garantizar el principio de Equidad y No Discriminación, la Comisión prestará especial atención, bajo un enfoque diferenciado, a la situación de la persona o grupos de personas en situación de vulnerabilidad, que han sufrido y sufren especiales vejaciones por su circunstancia:
 
@@ -663,9 +663,9 @@ El Consejo está compuesto por ciudadanas y ciudadanos, siendo el representante 
 
 Las personas que integran este consejo serán regidas por lo establecido en el artículo 49 de la presente Ley, y no podrán ser considerados Servidores Públicos.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2022*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2022*
 
 El Consejo estará compuesto por diez personas ciudadanas consejeras y la persona titular de la Presidencia, quienes serán designadas y removidas por el Congreso del Estado. Todos los integrantes del Consejo tendrán derecho a voz y voto en los asuntos que se traten en las sesiones respectivas. La persona que presida la Comisión también presidirá el Consejo y tendrá el voto de calidad.
 
@@ -721,17 +721,17 @@ VII. El Pleno podrá pedir a la Comisión Legislativa que presente más detalles
 
 El Congreso del Estado recurrirá a la aplicación de los instrumentos internacionales relacionados con los principios y funcionamiento de las instituciones nacionales de protección y promoción de los Derechos Humanos, en la selección de las personas que integren el Consejo de la Comisión.
 
-*REFORMADO, P.O. 24 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 24 DE SEPTIEMBRE DE 2024*
 
 El Congreso procurará la representación plural de la sociedad civil al elegir a las personas que integren el Consejo. Por lo mismo, buscara que haya representación de todas las regiones del Estado, paridad de género y que haya representación de los pueblos indígenas del Estado. Asimismo, procurara que se integren personas bajo el criterio de vulnerabilidad y diversidad, en términos de lo establecido en el artículo 2º, fracción I Bis de la presente ley.
 
 Asimismo, evitará la exclusión de quienes no tengan estudios profesionales.
 
-*REFORMADO, P.O. 20 DE AGOSTO DE 2020);*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 20 DE AGOSTO DE 2020);*
 
 El Congreso del Estado elegirá bajo el principio de paridad de género, diez personas para integrar el Consejo con el carácter de titulares, de las cuales cinco serán mujeres y cinco serán hombres. Bajo el mismo principio elegirá diez personas con el carácter de suplentes, de las cuales cinco serán mujeres y cinco serán hombres.
 
@@ -747,9 +747,9 @@ Las y los consejeros suplentes pueden solicitar a la Presidencia toda la informa
 
 Las mismas reglas aplicadas para seleccionar a las y los consejeros titulares, se usarán para designar a quienes sean suplentes.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2022*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2022*
 
 Las y los integrantes del Consejo serán designadas por el Congreso del Estado, durarán cuatro años en su cargo, y podrán ser reelectos por única ocasión para un segundo período de cuatro años, y podrán ser removidos por el Congreso del Estado por el incumplimiento de cualquiera de las obligaciones, funciones o responsabilidades que la Ley les atribuya, así como por la realización de cualquier acto que constituya una violación a derechos humanos o cualquier otro acto que resulte contrario al objeto de la Comisión.
 
@@ -759,9 +759,9 @@ Las personas Consejeras serán electas en el mismo procedimiento de elección y 
 
 (DEROGADO, P.O. 10 DE MAYO DE 2022)
 
-*REFORMADO, P.O. 10 DE MAYO DE 2022*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2022*
 
 El cargo de Consejera y Consejero es renunciable, y honorífico por lo que no recibirán retribución alguna por su ejercicio. La Comisión dotará a las y los integrantes del Consejo que no radiquen en la Capital del Estado, de los apoyos económicos necesarios para su traslado y estancia en la misma cuando se les cite a las sesiones del Consejo y, en general, los apoyos económicos necesarios para el cumplimiento de sus funciones.
 
@@ -863,9 +863,9 @@ La Comisión estará integrada por personas profesionales y técnicas que asegur
 
 Para lograr lo anterior, se buscará formar equipos multidisciplinarios con personal capacitado en al menos las siguientes áreas de conocimiento: Derecho y ciencias jurídicas, Antropología y Sociología, Psicología, Trabajo Social y Ciencias de la Salud.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2020);*
-
 ###### ARTÍCULO 56 Bis.
+
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2020);*
 
 La designación de las personas titulares de la Secretaría Ejecutiva, Secretaría Técnica, Visitadurías Generales, y Direcciones Operativas, a que se refiere el artículo 54 de esta Ley, se realizará conforme al principio de paridad de género.
 
@@ -989,9 +989,9 @@ V. Gozar de buena reputación, honradez, ser de probidad reconocida y no haber s
 
 VI. Tener título de licenciado en derecho y cinco años de ejercicio profesional cuando menos.
 
-*[N. DE E. (REFORMADO Y ADICIONADO EN EL P.O. DEL EDO. 05 SEPTIEMBRE 2025)]*
-
 ###### ARTICULO 63.
+
+*[N. DE E. (REFORMADO Y ADICIONADO EN EL P.O. DEL EDO. 05 SEPTIEMBRE 2025)]*
 
 La Comisión contará con Visitadurías Generales especializadas en el número y materia que se determine en el Reglamento Interno.
 
@@ -1033,9 +1033,9 @@ II. Realizar visitas periódicas a los pueblos, albergues o zonas de concentraci
 
 III. Contar con personal que domine las lenguas de los pueblos en su jurisdicción, o tener acceso expedito a personal de estas características, mediante acuerdos con instituciones públicas o privadas.
 
-*REFORMADO EN EL P.O. DEL 02 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO EN EL P.O. DEL 02 DE OCTUBRE 2025*
 
 La Presidencia, y el Consejo, de acuerdo a la carga de trabajo en las distintas regiones, o a la necesidad de atender a un determinado grupo de atención prioritaria, podrán ordenar que una Visitaduría General se dedique a la atención especializada de un tema o grupo.
 
@@ -1145,9 +1145,9 @@ IV. La implementación del Mecanismo Independiente de Monitoreo Estatal de la Co
 
 #### CAPÍTULO IX · De la Dirección de Administración
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2011*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2011*
 
 La Dirección de Administración, siguiendo los lineamientos de la Presidencia, estará a cargo del manejo de los recursos humanos, materiales y financieros de la Comisión, así como de la presentación de los estados financieros mensuales.
 
@@ -1161,13 +1161,13 @@ Esta Dirección tiene como objeto central facilitar las tareas sustantivas de la
 
 Del Órgano Interno de Control
 
+###### ARTÍCULO 78.
+
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2011*
 
 *REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2016*
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 78.
 
 El Órgano Interno de Control es la instancia de la Comisión dotada de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones; y contará con las atribuciones que le prescribe la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 
@@ -1205,13 +1205,13 @@ VIII. Vigilar el cumplimiento de las normas y disposiciones sobre el registro, c
 
 IX. Rendir anualmente al Congreso del Estado en el mes de enero de cada año, un informe de labores que explique sobre el cumplimiento de las responsabilidades que le consigna esta Ley y demás disposiciones aplicables.
 
+###### ARTÍCULO 79.
+
 *REFORMADO, P.O. 22 DE NOVIEMBRE DE 2011*
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2021);*
-
-###### ARTÍCULO 79.
 
 La persona titular del Órgano Interno de Control será electa, previa convocatoria pública, por el Congreso del Estado, con el voto de la mayoría de sus miembros. Durará en su encargo cuatro años, y podrá ser reelecta por una sola vez; y así mismo, no podrá ser removida sino por causa justificada, debidamente fundada y motivada cuando así lo determine el Pleno del Congreso por mayoría de sus integrantes, y el nuevo nombramiento será por el término que le reste a la autoridad sujeta a remoción.
 
@@ -1245,11 +1245,11 @@ IV. El Pleno del Congreso por mayoría de sus miembros presentes, de la lista pr
 
 V. Efectuada la elección, se citará a la persona electa para que rinda la protesta de ley, ante el Pleno del Congreso.
 
+###### ARTÍCULO 79 Bis.
+
 *ADICIONADO P.O. 27 DE DICIEMBRE DE 2019*
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2021);*
-
-###### ARTÍCULO 79 Bis.
 
 Las autoridades, Investigadora; y Substanciadora, integrantes del Órgano Interno de Control, serán electas, previa convocatoria pública, por el Congreso del Estado, con el voto de la mayoría de sus miembros. Durarán en su encargo cuatro años, y podrán ser reelectas por una sola vez; no podrán ser removidas sino por causa justificada, debidamente fundada y motivada cuando así lo determine el Pleno del Congreso por mayoría de sus integrantes, y el nuevo nombramiento será por el término que le reste a la autoridad sujeta a remoción.
 
@@ -1273,9 +1273,9 @@ IV. El Pleno del Congreso por mayoría de sus miembros presentes, de la lista pr
 
 V. Efectuada la elección, se citará a las personas electas para que se les tome la protesta de ley, ante el Pleno del Congreso.
 
-*ADICIONADO P.O. 27 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 79 TER.
+
+*ADICIONADO P.O. 27 DE DICIEMBRE DE 2019*
 
 El titular del Órgano Interno de Control deberá reunir los siguientes requisitos:
 
@@ -1303,9 +1303,9 @@ VIII. No haber sido titular de los poderes; Ejecutivo; Legislativo; o Judicial, 
 
 El Órgano Interno de Control contará con los recursos necesarios para mantener un sistema de vigilancia de los procesos administrativos de la Comisión. A este efecto, deberá coordinarse con el Instituto de Fiscalización Superior del Estado.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
 
 El Órgano Interno de Control privilegiará siempre la evaluación operativa, buscando mejorar permanentemente los servicios de defensa y promoción de los Derechos Humanos. Para ello utilizará los principios establecidos en el Capítulo Segundo del Título Primero de esta Ley.
 
@@ -1341,11 +1341,11 @@ La Comisión no exigirá en este caso que la persona denunciante dé seguimiento
 
 La persona peticionaria puede actuar de modo individual o colectivo. La Comisión no exigirá que los colectivos tengan una forma jurídica definida o acrediten personalidad jurídica, y sólo para efecto de notificación y comunicación expedita se solicitará al colectivo el nombramiento de una persona-contacto. Sin embargo, cuando una organización civil o social actúe como peticionaria, la Comisión podrá solicitarle, cuando exista, la presentación de la documentación legal que acredite su forma jurídica y la personalidad de sus representantes.
 
+###### ARTICULO 85 BIS.
+
 *ADICIONADO, P.O. 07 DE MAYO DE 2016*
 
 *REFORMADO P.O. 18 DE NOVIEMBRE DE 2026*
-
-###### ARTICULO 85 BIS.
 
 Las niñas, los niños y las personas adolescentes podrán denunciar y presentar quejas ante la Comisión, sobre presuntas violaciones a los derechos humanos, sin necesidad de la intervención de un representante legal, salvaguardando el interés superior de la niñez, y debiendo atenderlas con perspectiva de infancia y adolescencia. En todos los casos la Comisión dará intervención a la Procuraduría de Protección de Niñas, Niños, Adolescentes, la Mujer, la Familia y Adulto Mayor del Estado de San Luis Potosí, para los efectos de que actúe en el ámbito de su competencia.
 
@@ -1411,9 +1411,9 @@ Los expedientes que la Comisión inicie serán de gestión y queja.
 
 El expediente de gestión tiene como objetivo atender los casos de violaciones a Derechos Humanos, en los que pudiese lograrse el cese inmediato o muy rápido de la violación denunciada por la persona víctima, quejosa, peticionaria o denunciante.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 97.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2013*
 
 La persona víctima, quejosa o peticionaria, podrá presentar su asunto ante la Comisión, a más tardar dentro del plazo de un año, contado a partir de iniciada la ejecución de los hechos violatorios de los Derechos Humanos o, en su caso, el día en que quien presente el asunto haya tenido conocimiento de ellos.
 

@@ -342,9 +342,9 @@ Los resultados de los análisis de estrategias y evaluaciones de desempeño que 
 
 La revisión de los programas sectoriales, regionales y especiales será responsabilidad de la Administración Pública Estatal y serán actualizados de conformidad con los ajustes que se hicieren al Plan Estratégico y al Plan Estatal, dadas las circunstancias de sus correspondientes ámbitos de acción.
 
-*ADICIONADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 22 bis.
+
+*ADICIONADO, P.O. 15 DE ABRIL DE 2016*
 
 El Consejo remitirá al Congreso del Estado la información relativa a las evaluaciones realizadas al Plan Estratégico y al Plan Estatal, así como los resultados de las mismas, en un plazo que no exceda de diez días hábiles posteriores a la conclusión de las evaluaciones.
 

@@ -233,9 +233,9 @@ De acuerdo con el principio de inscripción, cuando conforme a la ley algún act
 
 Para efectos del párrafo anterior, tercero es la persona que adquiera a título particular y por acto entre vivos, la propiedad o derechos reales de quienes aparezcan en las inscripciones como titulares de aquélla o de estos derechos.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Con base en el principio de especialidad o determinación, el Instituto otorga información completa sobre los actos inscritos, precisando el folio o la clave catastral en el que se lleva a cabo, el objeto del acto, las partes, las características del bien, la naturaleza y alcances de derechos, los montos, la fecha de inscripción, el título en que consta y, en general, las circunstancias necesarias para su publicidad.
 
@@ -261,9 +261,9 @@ Los asientos registrales deben correlacionarse de tal forma, que entre uno y otr
 
 Los bienes raíces o derechos reales, impuestos sobre los mismos, no deben inscribirse a la vez a favor de dos o más personas distintas, a menos que éstas sean copropietarios o se trate de una desmembración de la propiedad.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Por el principio de rogación la inscripción de los títulos puede pedirse por quien tenga interés legítimo en asegurar el derecho que se va a inscribir, por la o el notario que hubiere autorizado el acto o por mandato judicial o administrativo.
 
@@ -307,9 +307,9 @@ ESTRUCTURA Y PATRIMONIO
 
 #### CAPÍTULO I · DEL INSTITUTO
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Se crea el organismo público descentralizado denominado Instituto para el Registro del Territorio del Estado de Colima, dotado de personalidad jurídica y patrimonio propios, así como de autonomía de gestión para normar sus funciones, conforme a lo establecido por la presente Ley.
 
@@ -339,9 +339,9 @@ Se deroga.
 
 Se deroga.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Instituto para llevar a efecto su actividad, contará con el apoyo de la Dirección del Registro Público de la Propiedad y la Dirección de Catastro, con las funciones y atribuciones que determine esta Ley y su Reglamento.
 
@@ -365,15 +365,15 @@ Igualmente tienen la obligación de expedir copias certificadas con la firma aut
 
 Los derechos por la prestación de los servicios públicos del Instituto, se causarán de acuerdo con la tarifa consignada en la Ley de Hacienda del Estado de Colima y con relación a la Ley de Ingresos del Estado en vigor, en la fecha en que se solicite el servicio. El pago de los mismos deberá cubrirse al momento de la solicitud del servicio.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para el adecuado cumplimiento de sus funciones, el Instituto estará dotado de la estructura orgánica operativa y funcional necesaria para la consecución de sus fines, conforme lo establezca esta Ley y otras disposiciones legales.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las funciones del Instituto se llevarán a cabo de acuerdo con los criterios de organización, modernidad, vanguardia, eficacia, transparencia, normas de calidad, control de gestión, uso adecuado de tecnologías, procesos registrales electrónicos, accesibilidad, legitimidad, publicidad de los actos, seguridad jurídica, agilidad, profesionalización, capacitación y especialización permanentes de su personal, preservación del acervo documental, vinculación intergubernamental y todos aquellos que contribuyan a garantizar la eficiencia en la prestación del servicio público.
 
@@ -385,9 +385,9 @@ Para los efectos de la presente Ley, la firma electrónica certificada utilizada
 
 El uso de los medios electrónicos y la firma electrónica certificada en todas y cada una de las funciones del Instituto, será conforme a la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Colima y el Reglamento de esa norma.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La interpretación administrativa del presente ordenamiento estará a cargo de la persona titular del Poder Ejecutivo del Estado; a falta de disposición expresa, se aplicarán supletoriamente el Código Civil, la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios, la Ley de Entidades Paraestatales del Estado de Colima y la Legislación Procesal Civil que se encuentre vigente en la entidad.
 
@@ -463,15 +463,15 @@ XXVIII. Las demás que expresamente determine la Ley, su Reglamento y otras disp
 
 ##### SECCIÓN PRIMERA · DEL CONSEJO DIRECTIVO
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El órgano de gobierno del Instituto será el Consejo.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Consejo será la máxima autoridad del Instituto y estará integrado por:
 
@@ -541,15 +541,15 @@ El desempeño de las y los miembros del Consejo será honorífico, con excepció
 
 Se convocará a los Ayuntamientos en lo particular cuando se traten asuntos referentes a su Catastro y se hará una invitación general cuando el asunto a tratar competa a todos, en cada caso sus representantes tendrán derecho a voz y voto.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Quien ocupe la Presidencia del Consejo podrá invitar a las o los servidores públicos de las administraciones públicas Federal, Estatal y Municipal, así como a personas de la sociedad civil, vinculadas con la materia, para que asistan a reuniones, pudiendo opinar en relación con lo que en ella se trate. Las y los invitados tendrán derecho únicamente a voz.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Consejo tendrá las siguientes atribuciones:
 
@@ -627,9 +627,9 @@ XXII BIS 2. Conocer de los informes, dictámenes, recomendaciones, resultados de
 
 XXIII. Las demás que le confiera la Ley, así como otras disposiciones legales.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Consejo sesionará en forma ordinaria cuando menos dos veces en el año y en forma extraordinaria cuando la persona titular de la Presidencia lo considere necesario o a petición de la mayoría de sus miembros.
 
@@ -651,9 +651,9 @@ Los acuerdos del Consejo se tomarán por mayoría de votos y, en caso de empate,
 
 ##### SECCIÓN SEGUNDA · DEL PRESIDENTE
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona titular de la Presidencia del Consejo tendrá las siguientes atribuciones:
 
@@ -707,9 +707,9 @@ XI. Las demás que le otorgue esta Ley, su Reglamento y otros ordenamientos lega
 
 ##### SECCIÓN TERCERA · DEL VICEPRESIDENTE
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona titular de la vicepresidencia del Consejo tendrá las mismas facultades que la persona titular de la Presidencia, quien sólo podrá ejercerlas cuando supla las ausencias de aquella.
 
@@ -725,9 +725,9 @@ P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025)
 
 DE LA SECRETARÍA EJECUTIVA
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona titular de la Secretaría Ejecutiva tendrá las atribuciones siguientes:
 
@@ -777,21 +777,21 @@ VII. Las demás facultades que le otorgue la presente Ley, su Reglamento y por l
 
 ##### SECCIÓN QUINTA · DEL COMISARIO
 
-*DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 37.
 
-Se deroga.
-
 *DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
+
+Se deroga.
 
 ###### ARTÍCULO 38.
 
-Se deroga.
-
 *DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
+Se deroga.
+
 ###### ARTÍCULO 39.
+
+*DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Se deroga.
 
@@ -803,9 +803,9 @@ P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025)
 
 DE LAS Y LOS VOCALES
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las y los vocales del Consejo tendrán las atribuciones siguientes:
 
@@ -835,15 +835,15 @@ P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025)
 
 DE LA DIRECCIÓN GENERAL
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La administración del Instituto estará a cargo de la persona titular de la Dirección General, quien será nombrada por la persona titular del Poder Ejecutivo, tomando en cuenta el perfil básico definido en esta Ley y su Reglamento.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para ser titular de la Dirección General se requiere:
 
@@ -869,9 +869,9 @@ VI. No haber sido sentenciada o sentenciado por delitos graves y patrimoniales o
 
 La función de la persona titular de la Dirección General resulta incompatible con la de juez, notario en funciones, corredor o abogado en el libre ejercicio de su profesión y, en general, con todo empleo o cargo público, a excepción de las actividades de docencia e investigación académica.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona titular de la Dirección General tendrá las siguientes atribuciones:
 
@@ -1153,9 +1153,9 @@ CATASTRAL Y TERRITORIAL
 
 El Instituto, a través de la Dirección del Registro Público, proporcionará el servicio de publicidad registral, seguridad jurídica, certeza jurídica, veracidad de la realidad jurídica con la realidad técnica-histórica de los actos inscritos, conforme a las leyes, los principios registrales o en razón de la voluntad de las partes, que requieren de dicho requisito para surtir efectos ante terceros.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La Dirección del Registro Público funcionará conforme al sistema y métodos que determine el Reglamento de la presente Ley.
 
@@ -1171,15 +1171,15 @@ La o el usuario podrá optar por llevar el trámite en forma electrónica. En es
 
 Cuando se trate de documentos en soporte material que se conviertan a documentos en soporte electrónico y que tales documentos estén disponibles en Internet, la o el usuario deberá obtenerlos directamente y conservar el documento electrónico, para su ulterior consulta.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Reglamento de la presente Ley, el Reglamento Interior y el Manual de Organización establecerán los requisitos necesarios para desempeñar los cargos que requiera el funcionamiento de la Dirección del Registro Público.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La o el Director y las personas servidoras públicas de la Dirección del Registro Público, además de las penas que les sean aplicables por los delitos en que puedan incurrir, responderán civilmente de los daños y perjuicios a que dieren lugar cuando:
 
@@ -1207,15 +1207,15 @@ Los documentos físicos o electrónicos que conforme a esta Ley sean registrable
 
 La inscripción que se efectúe de los actos o contratos en la Dirección del Registro Público, en cualquiera de sus formas física y electrónica, tienen efectos declarativos.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 56 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La inscripción no convalida los actos o contratos que sean nulos con arreglo a las leyes, ello con excepción de lo dispuesto por el Código Civil, de esta Ley y de su Reglamento.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 No obstante lo dispuesto en el artículo 56 de esta Ley, los actos o contratos que se otorguen o celebren por personas que en el registro aparezcan con derecho a ello, no se invalidarán en cuanto a tercero de buena fe, una vez inscritos, aunque después se anule o resuelva el derecho del otorgante en virtud de título anterior no inscrito o de causas que no resulten claramente del mismo registro.
 
@@ -1259,9 +1259,9 @@ Si sólo se hubiere presentado el aviso preventivo, tampoco podrá inscribirse o
 
 ##### SECCIÓN SEGUNDA · DE LA PUBLICIDAD Y DE LOS TÉRMINOS
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Registro será público. Las y los encargados del mismo tienen la obligación de permitir a las personas que lo soliciten, ya sea de forma física o vía electrónica, que se enteren de los asientos que obren en los folios físicos o electrónicos de la Dirección del Registro Público y de los documentos relacionados con las inscripciones que estén archivados física o electrónicamente. También tienen la obligación de expedir copias simples, así como certificadas, con la firma autógrafa o con la firma electrónica certificada, de las inscripciones o constancias que figuren en los folios físicos o electrónicos de la Dirección del Registro Público, así como certificaciones de existir o no asientos relativos a los bienes que se señalen, previo pago de los derechos fiscales correspondientes. En todos los casos deberá cumplirse con el proceso establecido en el Reglamento y en los manuales de procedimientos.
 
@@ -1289,9 +1289,9 @@ Durante la vigencia del aviso preventivo, no podrá realizarse en el folio real 
 
 En caso de que la o el notario presente la solicitud de aviso de otorgamiento y firma de escrituras fuera del término a que se refiere el presente artículo, el trámite será denegado.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las anotaciones preventivas que no sean ordenadas por una autoridad caducarán a los tres años de su fecha de presentación, salvo aquéllas a las que se les fije un plazo de caducidad más breve, siempre y cuando no contravenga lo estipulado en los ordenamientos en el cual sustentan su origen. No obstante, a petición de parte podrá prorrogarse dicho plazo una o más veces por dos años cada vez, siempre que la prórroga sea anotada antes de que caduque el asiento.
 
@@ -1299,9 +1299,9 @@ Las anotaciones preventivas que no sean ordenadas por una autoridad caducarán a
 
 La caducidad produce la extinción del asiento respectivo por el simple transcurso del tiempo; pero cualquier persona interesada podrá solicitar en este caso que se registre la cancelación de dicho asiento.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 66 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Instituto deberá contar con un respaldo digital de toda la información que obre en los archivos electrónicos.
 
@@ -1385,9 +1385,9 @@ V. Los poderes y demás actos jurídicos registrables, otorgados por las persona
 
 VI. Los demás actos jurídicos que señale el Reglamento de la Ley o aquellos en que la legislación aplicable ordene expresamente que sean registrados en forma física o electrónica.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 74 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las personas titulares de los derechos inscritos, por si o a través de sus representantes, podrán solicitar ante el Instituto, a efecto de que se les informe, mediante una Alerta Patrimonial, cualquier acto que se esté llevando a cabo en la o las inscripciones que se encuentren registradas a su nombre o denominación o en las que cuenten con algún derecho inscrito, según sea el caso.
 
@@ -1431,9 +1431,9 @@ Las demás inscripciones que se practiquen en los folios de las personas morales
 
 Las inscripciones que se practiquen en los folios relativos a bienes muebles y personas morales no producirán más efectos que los señalados en los artículos 2201, fracción II, 2203, 2563, 2584 y 2748 del Código Civil, y le serán aplicables a los registros las disposiciones relativas a los bienes inmuebles, en cuanto sean compatibles con la naturaleza de los actos o contratos materia del presente capítulo y con los efectos que las inscripciones producen.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las o los registradores, bajo su responsabilidad, calificarán los documentos físicos o electrónicos que se presenten para la práctica de alguna inscripción o anotación, la que suspenderá o denegará en los casos siguientes:
 
@@ -1455,9 +1455,9 @@ VI. Cuando no se individualicen los bienes de la o el deudor sobre los que se co
 
 VII. Cuando falte algún otro requisito que deba llevar el documento físico o electrónico de acuerdo con esta Ley, su Reglamento y otras Leyes aplicables.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La calificación hecha por la o el registrador podrá recurrirse ante la persona titular de la Dirección del Registro Público. Si ésta confirma la calificación, quien resulte perjudicado por ella podrá reclamarla en juicio.
 
@@ -1505,9 +1505,9 @@ Cuando se trate de documentos físicos firmados con firma electrónica certifica
 
 ##### SECCIÓN SEXTA · DE LAS ANOTACIONES Y CANCELACIONES
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 83 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La anotación a que se refiere la presente Ley y demás disposiciones legales de la materia, podrá ser realizada mediante el uso de medios electrónicos o a través de cualquier otro medio, físico o digital, estableciendo los procedimientos de seguridad necesarios para vincularlos a su autor y que la información respectiva sea accesible para su ulterior consulta.
 
@@ -1575,9 +1575,9 @@ Para que el asiento pueda cancelarse por consentimiento, éste deberá constar e
 
 La cancelación de las inscripciones y anotaciones preventivas podrá ser total o parcial.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 89 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La cancelación es el registro que implica la extinción total o parcial de las inscripciones, y puede hacerse:
 
@@ -1591,9 +1591,9 @@ IV. En los demás casos que así lo determine la Legislación aplicable.
 
 Para la procedencia de las cancelaciones descritas en las fracciones II, III y IV será necesario que la autoridad respectiva lo ordene mediante oficio generado para tal efecto, salvo los casos en los que la legislación que las rige señale otra determinación.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 89 TER.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para que la inscripción pueda cancelarse por consentimiento de las partes, se requiere que hagan constar su voluntad en escritura pública.
 
@@ -1601,9 +1601,9 @@ Si el registro a cancelar fue registrado mediante contrato privado, este podrá 
 
 Las cancelaciones realizadas por las autoridades gubernamentales se podrán realizar mediante el oficio respectivo conforme a las disposiciones legales.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 89 QUARTER.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La cancelación de las anotaciones preventivas, embargos o cualquier otro registro ordenado por una autoridad sólo podrá hacerse por mandamiento de la misma autoridad que ordenó o quien la substituya en el conocimiento del caso o por diversa autoridad, en tal caso deberá motivar y fundamentar la causa generadora de la cancelación salvo los casos contemplados en la presente Ley, su reglamento y otras disposiciones legales.
 
@@ -1613,9 +1613,9 @@ En los casos que los procedimientos o juicios estén concluidos, el propietario 
 
 Los documentos originales donde se haga constar los actos o hechos jurídicos o las copias certificadas de los mismos, serán los idóneos para acreditar fehacientemente las situaciones observadas en los párrafos anteriores.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Podrá pedir y deberá ordenar la autoridad competente la cancelación total:
 
@@ -1645,9 +1645,9 @@ II. Cuando se reduzca el derecho inscrito o anotado.
 
 Cancelado un asiento, se presume extinto el derecho a que dicho asiento se refiera.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las madres y los padres como administradores de los bienes de sus hijos, las y los tutores de menores, persona de apoyo y cualesquiera otros administradores, aun habilitados para recibir pagos y dar recibos, sólo pueden consentir la cancelación del registro hecho en favor de sus representados, en el caso de pago o por sentencia judicial.
 
@@ -1675,9 +1675,9 @@ Podrá también cancelarse total o parcialmente la hipoteca que garantice tanto 
 
 ##### SECCIÓN SÉPTIMA · DE LA RECTIFICACIÓN Y EXTINCIÓN DE LOS ASIENTOS
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 97 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las anotaciones preventivas se extinguen por cancelación, por caducidad o por su conversión en inscripción.
 
@@ -1685,9 +1685,9 @@ Las anotaciones preventivas se extinguen por cancelación, por caducidad o por s
 
 La rectificación de los asientos por causa de error material o de concepto, sólo procede cuando exista discrepancia entre el título y la inscripción.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 98 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Los registros que se hagan o se hubieren hecho por medio de asientos en los libros o folios, podrán ser rectificadas cuando en ellas se advirtiere error material o de concepto, existiendo discrepancia entre la inscripción y su anotación.
 
@@ -1695,9 +1695,9 @@ Los registros que se hagan o se hubieren hecho por medio de asientos en los libr
 
 Se entenderá que se comete error material cuando sin intención conocida se escriban unas palabras por otras, se omita la expresión de alguna circunstancia o se equivoquen los nombres propios o las cantidades al copiarlas del título, sin cambiar por eso el sentido general de la inscripción ni el de ninguno de sus conceptos.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Se entenderá que se comete error de concepto cuando al expresar en la inscripción, alguno de los contenidos en el título, se altere o varíe su sentido porque la o el registrador se hubiere formado un juicio equivocado del mismo, por una errónea calificación del contrato o acto en él consignado o por cualquiera otra circunstancia.
 
@@ -1725,9 +1725,9 @@ Lo anterior se aplicará de la misma forma tratándose de las inscripciones efec
 
 El concepto rectificado surtirá efectos desde la fecha de la rectificación.
 
-*DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 103.
+
+*DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Se deroga.
 
@@ -1747,9 +1747,9 @@ III. Mediante resolución judicial que la ordene y que se haya dictado como cons
 
 IV. Mediante la inscripción física y electrónica del decreto publicado en el Periódico Oficial “El Estado de Colima” y en la página de internet del Gobierno del Estado que convierta en bien de dominio privado un inmueble que no tenga tal carácter, o del título o títulos que se expidan con fundamento en aquel decreto.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona que haya poseído bienes inmuebles por el tiempo y con las condiciones exigidas para prescribirlos y no tenga título de propiedad o teniéndolo no sea inscribible por defectuoso, si no está en el caso de deducir la acción que le concede el artículo 1152 del Código Civil, por no estar inscrita en forma física y electrónica en la Dirección del Registro Público en favor de persona alguna, podrá demostrar ante la o el juez competente que ha tenido esa posesión, rindiendo la información respectiva en los términos que establezca el Código de Procedimientos Civiles para el Estado de Colima. A su solicitud acompañará precisamente el certificado firmado en forma autógrafa o con la firma electrónica certificada de la Dirección del Registro Público que demuestre que los bienes no están inscritos y otro relativo al estado actual del inmueble, en el Catastro.
 
@@ -1765,9 +1765,9 @@ No se recibirá la información sin que previamente se publique la solicitud del
 
 Comprobada debidamente la posesión, la o el juez declarará que la o el poseedor se ha convertido en propietaria o propietario, en virtud de la prescripción, y tal declaración se tendrá como título de propiedad y será inscrita física y electrónicamente en la Dirección del Registro Público
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona que tenga una posesión apta para prescribir, de bienes inmuebles no inscritos en el Registro Público en favor de persona alguna, aun antes de que transcurra el tiempo necesario para prescribir, puede registrar su posesión mediante resolución judicial que dicte la o el juez competente, ante quien la acredita del modo que fije el Código de Procedimientos Civiles para el Estado de Colima.
 
@@ -1797,9 +1797,9 @@ La presentación del escrito de oposición, en la forma que establece el Código
 
 Si la o el opositor deja transcurrir seis meses sin promover en el procedimiento de oposición, quedará éste sin efecto, haciéndose en su caso la cancelación que proceda.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Transcurridos cinco años desde que se practicó la inscripción, sin que la Dirección del Registro Público aparezca algún asiento que contradiga la posesión inscrita, tiene derecho la o el poseedor, comprobando este hecho mediante la presentación del certificado respectivo, a que la o el juez competente declare que se ha convertido en propietaria o propietario en virtud de la prescripción y ordene se haga en la Dirección del Registro Público la inscripción de dominio correspondiente.
 
@@ -1807,9 +1807,9 @@ Transcurridos cinco años desde que se practicó la inscripción, sin que la Dir
 
 No podrán inscribirse mediante información posesoria, las servidumbres continuas no aparentes, ni las discontinuas, sean o no aparentes, ni tampoco el derecho hipotecario.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La persona que tenga títulos fehacientes que abarquen cuando menos un período ininterrumpido de cinco años inmediatamente anteriores a su promoción, podrá inmatricular su predio mediante resolución judicial, siempre y cuando se satisfagan los siguientes requisitos:
 
@@ -1897,15 +1897,15 @@ Las notas marginales deberán contener las indicaciones necesarias para relacion
 
 Los requisitos que según los artículos anteriores deban contener los asientos, podrán omitirse cuando ya consten en otros del registro de la finca, haciéndose sólo referencia al asiento que los contenga.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Todos los asientos físicos o electrónicos, de la clase que fueren, deberán ir firmados en forma autógrafa o con la firma electrónica certificada por la o el registrador y expresar la fecha en que se practiquen, así como el día y la hora del asiento de presentación.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Los asientos físicos o electrónicos del Registro Público no surtirán efecto mientras no estén firmados por la o el registrador o la o el servidor público que lo substituya; pero la firma de aquellos puede exigirse por quien tenga el título con la certificación de haber sido registrado.
 
@@ -1969,9 +1969,9 @@ Los actos y resoluciones de la Dirección de Catastro serán tramitados en la fo
 
 A falta de disposición expresa, se considerarán como normas supletorias las disposiciones contenidas en el Código Civil, Código Fiscal del Estado y la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las personas propietarias y poseedoras de bienes inmuebles ubicados en el territorio del Estado, están obligadas a inscribirlos en el padrón catastral municipal y a manifestar sus características y las modificaciones de que sean objeto.
 
@@ -2011,9 +2011,9 @@ IX. Inscribir los bienes inmuebles en el padrón catastral y mantenerlo actualiz
 
 X. Las demás que determinen esta Ley y otras disposiciones aplicables.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Los catastros municipales practicarán, a petición de parte interesada, previo pago de los derechos fiscales correspondientes, trabajos de apeo y deslinde administrativo de bienes inmuebles, que deberán ejecutarse por personal autorizado, en presencia de las o los propietarios o poseedores legítimos del inmueble, o de sus representantes legales, asistiendo además las o los propietarios o poseedores de los inmuebles colindantes, quienes deberán ser notificados con tres días hábiles de anticipación, pudiendo hacer las observaciones y aclaraciones que a su derecho convengan.
 
@@ -2033,9 +2033,9 @@ Los catastros municipales comunicarán al Instituto el resultado de los trabajos
 
 En caso de que alguno de las o los propietarios o poseedores de los inmuebles colindantes se opongan a la rectificación de superficie, el catastro municipal se declarará incompetente, dicha rectificación solo podrá resolverse por resolución judicial, haciendo constar esta circunstancia en el acta que se levante para tal efecto.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 128.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 En el ejercicio de las atribuciones a que se refiere el artículo 126 de este ordenamiento, los Ayuntamientos deberán observar las disposiciones contenidas en el presente ordenamiento y proporcionar a la Dirección de Catastro, cada quince días, la información relativa para integrar y actualizar el padrón catastral de cada uno de ellos. Las observaciones que formule la Dirección de Catastro a la información enviada por los municipios, deberá ser corregida y reingresada en un plazo no mayor de cinco días hábiles siguientes a su recepción.
 
@@ -2051,9 +2051,9 @@ P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025)
 
 DE LA DELIMITACIÓN E IDENTIFICACIÓN CATASTRAL
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 128 BIS.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La Dirección de Catastro, en coordinación con los catastros municipales, tendrá a su cargo la realización de los trabajos de delimitación catastral con base a los límites territoriales de cada Municipio del Estado, en conjunto con otras dependencias en caso de ser necesario.
 
@@ -2061,9 +2061,9 @@ Así mismo, la Dirección de Catastro llevará el registro, control y actualizac
 
 Para la actualización catastral, se efectuarán todas aquellas labores técnicas que se consideren convenientes y que den como resultado la correcta conservación de la información relativa a los datos catastrales contenidos en el padrón y cartografía catastral, con el fin de garantizar que éstos sean fiables, veraces y precisos.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 128 TER.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 De acuerdo con lo dispuesto en el artículo anterior de la presente Ley, la Dirección de Catastro, en coordinación con los catastros municipales, procederá a la delimitación y levantamiento topográfico, a efecto de elaborar planos de predios rústicos y urbanos mediante una Validación Cartográfica, de conformidad a la información proporcionada por la persona solicitante o el Municipio que corresponda y actualizará la Cartografía Digital de los límites catastrales que obren en los antecedentes de la Dirección de Catastro.
 
@@ -2099,9 +2099,9 @@ V. Índice socioeconómico de las y los habitantes; y
 
 VI. Las políticas de ordenamiento y regulación del territorio que sean aplicables.
 
-*REFORMADO, DECRETO 233, P.O. NÚM. 128, 29 DICIEMBRE 2025*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO, DECRETO 233, P.O. NÚM. 128, 29 DICIEMBRE 2025*
 
 La determinación de los valores unitarios de terreno aplicables en los sectores catastrales de las áreas rústicas, se harán atendiendo a los factores siguientes:
 
@@ -2167,21 +2167,21 @@ Los valores unitarios de terreno y de construcción aprobados, así como los val
 
 ##### SECCIÓN SEGUNDA · DEL PADRÓN CATASTRAL Y DE LA INSCRIPCIÓN DE PREDIOS
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Los predios ubicados dentro del territorio del Estado, cualquiera que sea el régimen legal de tenencia a que estén sujetos, se inscribirán en el padrón catastral municipal, señalando las características físicas de su ubicación, de uso y de valor, los datos socioeconómicos y estadísticos necesarios para cumplir los objetivos del catastro.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 139.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Al inscribir un predio en el padrón catastral municipal, se le asignará una clave catastral, la que se integrará con el número de municipio, de zona catastral, de manzana y de |predio; en el caso de condominios, se agregará el número de edificio y de la unidad condominal. Cada uno de los departamentos, despachos, viviendas o locales, se inscribirán por separado en el padrón con diferente clave catastral.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La inscripción o actualización de los predios en el padrón catastral, deberá ser manifestada por las o los propietarios o poseedores ante la autoridad catastral del municipio de ubicación de los predios, dentro de los treinta días naturales siguientes a la fecha en que se formalice su adquisición o se efectúe la modificación que deba ser manifestada.
 
@@ -2193,27 +2193,27 @@ La manifestación de los actos a que se refiere este artículo, podrá ser prese
 
 Cuando las o los propietarios o poseedores de predios no presenten en el plazo establecido en esta Ley la manifestación respectiva, el catastro municipal correspondiente procederá de oficio a realizar la inscripción o actualización de que se trate, sin perjuicio de que se aplique la sanción correspondiente.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El catastro municipal podrá verificar, mediante visitas de campo y estudios técnicos, los datos contenidos en la manifestación de que se trate. Cuando no coincidan dichos datos con las características reales del inmueble, se realizarán los trabajos catastrales relativos a costa del interesado y se impondrán las sanciones que procedan.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 142.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para el otorgamiento de la licencia o autorización para fraccionar, subdividir, relotificar o fusionar un predio, la autoridad competente requerirá de la persona solicitante la certificación de clave y valor catastral del predio respectivo.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 143.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para el otorgamiento de la licencia de construcción, reconstrucción, ampliación, demolición o uso del suelo, las autoridades competentes requerirán de la o del solicitante la certificación de clave y valor catastral del inmueble respectivo.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las personas físicas o morales que obtengan licencia para construir, reconstruir, ampliar, demoler o que modifiquen el uso del suelo, una vez concluida la obra, dispondrán de un plazo no mayor de quince días hábiles para informar a la autoridad catastral municipal conducente.
 
@@ -2221,9 +2221,9 @@ Las personas físicas o morales que obtengan licencia para construir, reconstrui
 
 La o el profesionista o persona encargada de la realización de las obras, será responsable solidario de la obligación de dar los avisos a que se hace referencia, mismos que deberá firmar junto con la o el propietario o propietarios, o bien en forma indistinta.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 145.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las o los notarios públicos requerirán de las personas físicas o morales que pretendan transmitir e inscribir, en su caso, la propiedad de un inmueble, la certificación de clave y valor catastral correspondientes. Asimismo, enviarán mensualmente al catastro municipal correspondiente una relación de las transmisiones e inscripciones de la propiedad de que conozcan en el período respectivo, en los formatos que para tal efecto proporcione la autoridad catastral.
 
@@ -2231,15 +2231,15 @@ Las o los notarios públicos requerirán de las personas físicas o morales que 
 
 La inscripción de un predio en el padrón catastral no genera ningún derecho de propiedad o posesión del mismo en favor de la persona a cuyo nombre aparezca inscrito.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 147.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El padrón catastral estatal estará bajo el control y administración de la Dirección de Catastro y podrá ser consultado por otras dependencias y organismos auxiliares del Ejecutivo Estatal y por los Ayuntamientos con base en los requisitos establecido en el Reglamento de la presente Ley.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La Dirección de Catastro proporcionará información y expedirá constancias de no propiedad y certificaciones de los planos y datos que obren en el padrón catastral, previa solicitud por escrito de las o los particulares que acrediten su interés y hayan realizado el pago de los derechos respectivos.
 
@@ -2267,15 +2267,15 @@ El valor catastral que se determine para cada predio será el que se obtenga de 
 
 Para los predios que están sujetos al régimen de propiedad condominal, la valuación catastral deberá hacerse respecto de cada uno de los departamentos, despachos, viviendas o cualquier otro tipo de locales, comprendiéndose en la valuación la parte proporcional indivisa de los bienes comunes.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 153.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La valuación o revaluación será realizada por los catastros municipales con base en la información obtenida de los levantamientos técnicos desarrollados por el instituto de acuerdo a los datos proporcionados por la o el interesado en la solicitud de inscripción o de actualización en el padrón catastral. En todos los casos, los avalúos serán autorizados por cada autoridad municipal. Los catastros municipales, en ejercicio de sus funciones, realizarán, en su caso, las visitas y estudios técnicos de campo que sean necesarios para constatar la veracidad de los datos proporcionados por la o el interesado.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La o el propietario o poseedor de un predio tiene la obligación de proporcionar al catastro municipal correspondiente, los datos o informes que les sean solicitados acerca de dicho predio, de permitir el acceso a su interior al personal debidamente autorizado, previa identificación y presentación de la orden de valuación o revaluación correspondiente y de los trabajos catastrales. En caso de no cumplir con esta disposición la o el propietario o poseedor se hará acreedor a la sanción correspondiente.
 
@@ -2315,9 +2315,9 @@ VII. Cuando se tengan valores unitarios aprobados para el sector o sector catast
 
 VIII. Cuando el predio sea materia de traslación de dominio.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La valuación o revaluación catastral se sujetarán a lo dispuesto por esta Ley y a las normas y procedimientos técnicos y administrativos establecidos por el Instituto. En todos los casos la valuación y revaluación catastral deberán ser realizados por valuadores autorizados por los catastros municipal.
 
@@ -2325,9 +2325,9 @@ La valuación o revaluación catastral se sujetarán a lo dispuesto por esta Ley
 
 En las construcciones que por sus características no se adecuen a ninguna de las clasificaciones de los valores unitarios aprobados por la autoridad catastral, ésta fijará el valor de las mismas hasta en tanto se aprueben los valores unitarios que les correspondan.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Cuando por causas imputables a la o al propietario o poseedor de un predio, no se puedan realizar en el campo los trabajos catastrales que resulten necesarios para determinar o verificar las características del predio respectivo o determinar el valor catastral correspondiente, el catastro municipal valuará o revaluará el predio con base en los elementos de que disponga, sin perjuicio de imponer al infractor las sanciones que resulten procedentes.
 
@@ -2341,23 +2341,23 @@ Para los efectos de esta Ley las notificaciones serán por lista que se publicar
 
 Para los efectos de esta Ley los términos se contarán en días hábiles.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 162.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El catastro municipal deberá notificar personalmente a las o los propietarios o poseedores de predios o a sus representantes legales, toda clase de citatorios, acuerdos, resoluciones, avalúos y demás operaciones catastrales que se efectúen en el predio objeto de la operación o en el domicilio señalado por escrito para oír y recibir notificaciones, siempre que este último se encuentre establecido dentro del territorio del Estado; en su defecto, la notificación se hará por edictos, debiéndose publicar por tres veces consecutivas en el Periódico Oficial “El Estado de Colima” y en uno de los periódicos de mayor circulación en la Entidad. En las notificaciones personales, deberán observarse las formalidades procesales establecidas en los artículos 41 y del 123 al 132 del Código Fiscal del Estado.
 
 #### CAPÍTULO III · DE LA FUNCIÓN TERRITORIAL
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 163.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La Dirección de Catastro tendrá a su cargo la función territorial, la cual instrumentará el eje de la información territorial indispensable desde una perspectiva actual y moderna mediante el uso de recursos humanos, sistemas, procesos, tecnología y datos para realizar un inventario completo, organizado, protegido, integrado y actualizado de los bienes inmuebles públicos, privados y de regímenes de excepción por cuestiones geográficas o históricas y tener resguardado el establecimiento de una base de datos territorial para su consulta pública y la aplicación de la información con fines múltiples y de carácter legal, con la participación de los municipios, las dependencias federales y estatales, los grupos colegiados y especializados en el tema.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 164.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La Dirección de Catastro, en uso de la función territorial, es la encargada de generar la información geográfica con los antecedentes históricos que ofrecen las dependencias, organismos e instituciones implicadas en ámbito territorial con el fin de crear el mapa base del Estado de Colima, así como los metadatos para cada capa de información geográfica.
 
@@ -2365,15 +2365,15 @@ La Dirección de Catastro, en uso de la función territorial, es la encargada de
 
 El Instituto será el responsable del uso y divulgación de la información territorial, así como de proporcionarla en los tres órdenes de Gobierno involucrados con la actividad y a la sociedad en general, según lo soliciten, conforme a los medios con que cuente la Institución, bajo los procedimientos establecidos en el Reglamento.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 La Dirección de Catastro, en uso de La función territorial, es la encargada de asesorar en la adquisición, distribución y uso de imágenes de satélite para las diferentes dependencias de Gobierno del Estado y los municipios que así lo soliciten.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 167.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para efectos de la presente Ley, el Instituto llevará a cabo cada dos años la actualización de la información territorial, conforme a los datos geográficos y alfanuméricos, utilizando técnicas de percepción remota, así como de tecnologías y procedimientos técnicos y operacionales de levantamiento que se establecerán en el manual de procedimientos, en apego a la normatividad nacional e internacional concerniente a la generación y manejo de información geográfica.
 
@@ -2385,15 +2385,15 @@ Se registrarán en el mapa base, las zonas urbanas y rurales así como los datos
 
 Con el fin de mantener integrado el mosaico territorial del Estado, las autoridades, organismos y dependencias, que en sus diferentes ámbitos de Gobierno tengan competencia, tendrán la obligación de proporcionar la información necesaria para generar las capas de información geográfica que serán incorporadas en el mapa base Estatal, siguiendo los lineamientos establecidos por el Reglamento.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 170.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Cuando así lo considere necesario, la Dirección de Catastro hará levantamientos topográficos y geodésicos en las aéreas que hayan sufrido cambios dentro del territorio del Estado, con el fin de apoyar el desarrollo sustentable.
 
-*DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 171.
+
+*DEROGADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Se deroga.
 
@@ -2409,9 +2409,9 @@ El Instituto funcionará conforme al sistema y métodos que determine esta Ley, 
 
 El Instituto tendrá el registro de las áreas y puntos de interés urbano y suburbano, rústico y rural, para los fines del desarrollo cultural, social y económico del Estado, incorporando en la base de datos las zonas hidrológicas, de recreación, deportivas, ecológicas, agropecuarias, turísticas, industriales, vías de comunicación y cualquier rasgo geográfico que se represente cartográficamente.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Con la finalidad de crear el atlas de riesgos que refiere el artículo 28, fracción XXVII de esta Ley, la Dirección de Catastro solicitará a las dependencias públicas de los tres órdenes de gobierno, así como a organismos privados, la información necesaria que deberá actualizarse constantemente.
 
@@ -2421,21 +2421,21 @@ DE LOS PROCESOS ADMINISTRATIVOS
 
 #### CAPÍTULO I · DEL PERSONAL DEL INSTITUTO
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 176.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Para el cumplimiento de su objeto, el Instituto contará con personas servidoras públicas de base, de confianza, contrato y supernumerarios; y sus relaciones laborales se regirán en los términos de la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El Instituto establecerá y pondrá en operación programas, sistemas y procedimientos para la profesionalización de las personas servidoras públicas, a efecto de procurar la contratación de candidatos idóneos y la eficiencia y eficacia en la prestación de sus servicios.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las personas servidoras públicas del Instituto deberán cumplir los requisitos para su ingreso y permanencia en la institución, de conformidad con lo que al respecto establezcan las disposiciones aplicables en la materia.
 
@@ -2469,9 +2469,9 @@ V. Se deroga.
 
 La admisión, tramitación y resolución del recurso de revisión se sustanciará de conformidad con lo dispuesto en el Reglamento de la presente Ley.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 El recurso de revisión deberá ser interpuesto por las o los propietarios, poseedores o sus representantes legales, dentro de los quince días hábiles siguientes al de la notificación del acto que se impugne, por escrito, en original y copia dirigida al tesorero municipal, debiendo presentarse para su recepción ante la autoridad que emitió el acto.
 
@@ -2533,9 +2533,9 @@ V. Oponerse o interferir en las verificaciones y visitas para la realización de
 
 VI. Realizar cualquier acción o incurrir en omisión a los preceptos de esta Ley o de su reglamento, que sean distintas a las previstas en las fracciones anteriores.
 
-*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
-
 ###### ARTÍCULO 188.
+
+*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
 
 Las infracciones a la presente Ley señaladas en el artículo anterior, serán sancionadas por la Autoridad Catastral Municipal, con multa expresada en unidades de medida y actualización, conforme a los siguientes montos:
 
@@ -2551,15 +2551,15 @@ Las sanciones señaladas en este artículo serán aplicadas por la Autoridad Cat
 
 La aplicación de las sanciones administrativas se hará sin perjuicio de que se exija el cumplimiento de los preceptos infringidos.
 
-*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las y los servidores públicos del Instituto serán sancionados por la autoridad competente conforme lo establece la Ley General de Responsabilidades Administrativas, independientemente de la responsabilidad civil o penal en que incurran éstos.
 
-*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
-
 ###### ARTÍCULO 190.
+
+*ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
 Las y los servidores públicos del Instituto, que por dolo o negligencia alteren o falsifiquen cualesquiera de los datos de un predio, que favorezcan o perjudiquen a un propietario o poseedor o que permitan la infracción de esta Ley, y su Reglamento, serán suspendidos o destituidos de su empleo, según la gravedad de la falta, pudiendo ser consignados a las autoridades competentes, sin perjuicio del resarcimiento del daño.
 

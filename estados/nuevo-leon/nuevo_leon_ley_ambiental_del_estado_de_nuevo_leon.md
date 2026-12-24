@@ -514,9 +514,9 @@ Para la resolución de los casos no previstos por la presente Ley, serán aplica
 
 #### CAPÍTULO II · DISTRIBUCIÓN DE COMPETENCIAS Y COORDINACIÓN DE AUTORIDADES
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2026*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2026*
 
 El Estado y los Municipios ejercerán sus atribuciones en materia de preservación, restauración y conservación del equilibrio ecológico la protección al ambiente, de conformidad con la distribución de competencias previstas en la Ley General, Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Economía Circular, en esta Ley y en otros ordenamientos aplicables. Los Municipios, en el ámbito de su competencia, podrán aplicar de manera supletoria lo dispuesto en esta Ley, a falta de reglamentación municipal específica en la materia.
 
@@ -576,9 +576,9 @@ XII. Promover el aprovechamiento sostenible, la conservación, ahorro, reciclaje
 
 XIII. Las demás atribuciones que le otorgue la presente Ley u otros ordenamientos aplicables en la materia.
 
-*REFORMADO, P.O. 20 DE JUNIO DE 2014*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 20 DE JUNIO DE 2014*
 
 Corresponde a la Secretaría, además de las facultades que le otorguen otros ordenamientos, el ejercicio de las siguientes atribuciones:
 
@@ -1116,19 +1116,19 @@ V. Incluir la política de promoción del desarrollo basado en el conocimiento, 
 
 VI. Incorporar variables o parámetros ecológicos en la planeación y promoción del desarrollo, para que éste sea equilibrado y sustentable.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 05 DE ABRIL DE 2023*
-
 ##### SECCIÓN III BIS · CIUDADES VERDES
 
-*ADICIONADO, P.O. 05 DE ABRIL DE 2023*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 05 DE ABRIL DE 2023*
 
 ###### Artículo 30 Bis.
 
-Los Municipios que lleven a cabo de manera constante acciones, programas, planes o mecanismos que ayuden a reducir la contaminación, podrán tener la distinción de “Ciudad Verde”, dicho reconocimiento será otorgado por la Secretaria previa evaluación del Consejo de Participación Ciudadana.
-
 *ADICIONADO, P.O. 05 DE ABRIL DE 2023*
 
+Los Municipios que lleven a cabo de manera constante acciones, programas, planes o mecanismos que ayuden a reducir la contaminación, podrán tener la distinción de “Ciudad Verde”, dicho reconocimiento será otorgado por la Secretaria previa evaluación del Consejo de Participación Ciudadana.
+
 ###### Artículo 30 Bis 1.
+
+*ADICIONADO, P.O. 05 DE ABRIL DE 2023*
 
 Para efecto de la obtención de la distinción “ciudad verde”, los Municipios podrán realizar su solicitud a la Secretaría, esta a su vez, deberá enviarla al consejo de participación ciudadana para efecto de evaluar que cumplan por lo menos con los siguientes aspectos:
 
@@ -1242,9 +1242,9 @@ VIII. La creación de áreas verdes mediante la delimitación del crecimiento ur
 
 ##### SECCIÓN VI · EVALUACIÓN DEL IMPACTO AMBIENTAL
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La evaluación del impacto ambiental es el procedimiento a través del cual la Secretaría, establecerá las condiciones a que se sujetará la realización de obras y actividades que puedan causar desequilibrio ecológico o rebasar los límites y condiciones establecidos en los ordenamientos aplicables para proteger al ambiente, preservar y restaurar a los ecosistemas, a fin de evitar o reducir al mínimo sus efectos negativos sobre el ambiente.
 
@@ -1304,9 +1304,9 @@ Una vez recibida la documentación de los interesados, la Secretaría, en un pla
 
 Los efectos negativos, que sobre el ambiente y los recursos naturales, pudieran causar las obras o actividades de competencia estatal o municipal que no requieran someterse a los procedimientos de evaluación de impacto ambiental a que se refiere la presente sección, se sujetarán desde luego a las disposiciones de esta Ley, su Reglamento, las Normas Oficiales Mexicanas en materia ambiental, las Normas Ambientales Estatales, los ordenamientos legales aplicables, así como a través de los permisos, licencias, autorizaciones y concesiones que conforme a dicha normatividad se requiera.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para obtener la autorización a que se refiere el Artículo 37 de esta Ley, los interesados deberán presentar a la Secretaría, una manifestación de impacto ambiental la cual deberá contener, por lo menos, una descripción de los posibles efectos en el o los ecosistemas que pudieren ser afectados por la obra o actividad de que se trate, considerando el conjunto de los elementos que conforman dichos ecosistemas, así como las medidas preventivas, de mitigación y las demás necesarias para evitar y reducir al mínimo los efectos negativos sobre el ambiente.
 
@@ -1316,9 +1316,9 @@ Si después de la presentación de una manifestación de impacto ambiental se re
 
 Los contenidos del informe preventivo, así como las características y modalidades de las manifestaciones de impacto ambiental y los estudios de riesgo, serán establecidos en el Reglamento de la presente Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Cuando se trate de obras o actividades que deban sujetarse al procedimiento de evaluación de impacto ambiental y que a juicio de la Secretaría, y con base en su complejidad o dimensiones, se requiera la ampliación de elementos y datos para desarrollar dicho procedimiento, la Secretaría notificará al Municipio correspondiente, dentro de los 10-diez días hábiles siguientes a la integración del expediente, que ha recibido la manifestación de impacto ambiental respectiva, a fin de que, éste haga las observaciones que considere oportunas. Dicha solicitud deberá de ser respondida por el Municipio en un plazo no mayor a 10-diez días hábiles contados a partir de la notificación. De no recibir respuesta, se entenderá que no hay elementos que aportar y se continuará con el procedimiento de evaluación, conforme a lo dispuesto en éste capítulo.
 
@@ -1342,9 +1342,9 @@ III. Se trate de instalaciones industriales ubicadas en parques industriales aut
 
 Una vez analizado el informe preventivo, la Secretaría determinará en un plazo no mayor de 20-veinte días hábiles si procede o no la presentación de una manifestación del impacto ambiental, así como la modalidad conforme a la que deba formularse. Transcurrido el plazo señalado, sin que la Secretaría emita la comunicación correspondiente, el interesado deberá formular una nueva petición, y en caso de que la Secretaría no emita su respuesta a dicha solicitud, dentro de un plazo no mayor a 10-diez días hábiles, se entenderá que no es necesaria la presentación de una manifestación de impacto ambiental. No se podrán iniciar las obras o actividades hasta en tanto se emita la resolución correspondiente.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Una vez que la Secretaría reciba una manifestación de impacto ambiental e integre el expediente respectivo a que se refiere la presente Ley, podrá ponerla a disposición de los interesados que acrediten su interés jurídico.
 
@@ -1354,9 +1354,9 @@ Los promoventes de la obra o actividad podrán requerir que se mantenga en reser
 
 La Secretaría, a solicitud del que tenga interés jurídico, podrá llevar a cabo una consulta pública, respecto de proyectos sometidos a su consideración a través de una manifestación de impacto ambiental, conforme a las bases que se establezcan en el Reglamento.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Una vez presentada la manifestación de impacto ambiental, la Secretaría iniciará el procedimiento de evaluación para lo cual revisará que la solicitud se ajuste a las formalidades previstas en esta Ley, su Reglamento, las Normas Oficiales Mexicanas y las Normas Estatales Ambientales que resulten aplicables, e integrará el expediente respectivo en un plazo no mayor de 10-diez días hábiles.
 
@@ -1364,9 +1364,9 @@ Para la autorización de obras y actividades a que se refiere el Artículo 37 de
 
 Asimismo, para la autorización a que se refiere este Artículo, la Secretaría, deberá evaluar los posibles efectos de dichas obras o actividades en el o los ecosistemas de que se trate, considerando el conjunto de elementos que los conforman y no únicamente los recursos que, en su caso, serían sujetos de aprovechamiento o afectación.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Una vez evaluada la manifestación de impacto ambiental, la Secretaría, emitirá debidamente fundada y motivada, la resolución correspondiente, en la que podrá:
 
@@ -1394,9 +1394,9 @@ La Secretaría podrá exigir el otorgamiento de seguros o garantías respecto de
 
 La resolución de la Secretaría, sólo se referirá a los aspectos ambientales de las obras y actividades de que se trate.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría, dentro del plazo de 30-treinta días hábiles, contados a partir de la integración del expediente de la manifestación de impacto ambiental, deberá emitir la resolución correspondiente.
 
@@ -1420,9 +1420,9 @@ Solo podrán prestar servicios en materia de impacto y riesgo ambiental, en el t
 
 No será necesaria la inscripción en el Registro mencionado para el caso de los interesados que presenten sus manifestaciones de impacto ambiental y estudios de riesgo, en los términos del párrafo segundo del artículo 196 de esta Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las obras o actividades de competencia estatal no comprendidas en el Artículo 38 de esta Ley, cuando por su ubicación, dimensiones o características produzcan impactos ambientales significativos sobre el medio ambiente, en los términos previstos en la presente ley, serán evaluados por la Secretaría considerando la opinión de las autoridades municipales respectivas.
 
@@ -1430,23 +1430,23 @@ En estos casos, la evaluación de impacto ambiental se podrá efectuar dentro de
 
 Dichos ordenamientos proveerán lo necesario a fin de hacer compatibles la política ambiental con la de desarrollo urbano y de evitar la duplicidad innecesaria de procedimientos administrativos en la materia.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría podrá regularizar, de acuerdo a lo que señale el Reglamento de esta Ley, las obras iniciadas que no cuenten con la autorización en materia de impacto ambiental, independientemente de las sanciones económicas a que hubiere lugar. En todo caso, podrá decretarse la suspensión de la obra o actividad, atendiendo al sitio y las condiciones que motivaron la actuación irregular, en los términos de esta Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Los Municipios podrán emitir, por sí mismos o a petición de la Secretaría, opiniones técnicas relativas a la obra o actividad de que se trate, durante el proceso de evaluación de impacto o riesgo ambiental que desarrolle la Secretaría, en términos de lo dispuesto en la presente Ley y su Reglamento.
 
 ##### SECCIÓN VII · NORMAS AMBIENTALES ESTATALES
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para garantizar la protección del medio ambiente, la prevención y control de la contaminación, la sustentabilidad de las actividades económicas y el aprovechamiento sustentable de los recursos naturales, la Secretaría emitirá Normas Ambientales Estatales, que tendrán por objeto:
 
@@ -1480,9 +1480,9 @@ El procedimiento para proponer, someter a consulta y formular Normas Ambientales
 
 Una vez publicada una Norma Ambiental Estatal en el Periódico Oficial del Estado, será obligatoria. Las Normas Ambientales Estatales señalarán su ámbito de validez, vigencia y gradualidad en su aplicación.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2015*
-
 ###### Artículo 56 Bis.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2015*
 
 En casos de emergencia, la Secretaría podrá elaborar y aprobar directamente, las Normas Ambientales Estatales, misma que ordenará se publique en el Periódico Oficial del Estado con una vigencia máxima de seis meses. En ningún caso se podrá expedir más de dos veces consecutivas la misma norma en los términos de este artículo.
 
@@ -1496,9 +1496,9 @@ La Norma Ambiental Estatal deberá cumplir con lo dispuesto en el artículo 53, 
 
 Y AUDITORÍAS AMBIENTALES
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Los productores, empresas u organizaciones empresariales podrán desarrollar procesos voluntarios de autorregulación ambiental, a través de los cuales mejoren su desempeño ambiental, respetando los ordenamientos aplicables en la materia y se comprometan a cumplir o alcanzar mayores niveles, metas y beneficios en materia de protección ambiental. La Secretaría inducirá o concertará:
 
@@ -1516,9 +1516,9 @@ V. Las demás acciones que induzcan a las empresas a alcanzar los objetivos de l
 
 Los responsables del funcionamiento de una empresa podrán en forma voluntaria, a través de la auditoria ambiental, realizar el examen metodológico de sus operaciones, respecto de la contaminación y el riesgo que generan, así como el grado de cumplimiento de la normatividad ambiental y de los parámetros internacionales y de buenas prácticas de operación e ingeniería aplicables, con el objeto de definir las medidas preventivas y correctivas necesarias para proteger el ambiente.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría desarrollará un programa dirigido a fomentar la realización de auditorías ambientales voluntarias y podrá supervisar su ejecución, de conformidad con los ordenamientos que se expidan, debiendo:
 
@@ -1534,23 +1534,23 @@ V. Convenir o concertar con personas físicas o morales, públicas o privadas, l
 
 VI. Promover el apoyo a la mediana y pequeña industria, con el fin de inducir y facilitar la realización de auditorias en dichos sectores.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría pondrá los programas preventivos y correctivos derivados de las auditorías ambientales, así como el diagnóstico básico del cual derivan, a disposición de quienes resulten o puedan resultar directamente afectados, respetando en todo caso, las disposiciones legales en relación con la confidencialidad de la información industrial y comercial.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría proporcionará la asesoría técnica y normativa necesaria, a fin de fomentar la realización de auditorías ambientales en el sector productivo, de acuerdo a los lineamientos señalados en las Normas Oficiales Mexicanas o Normas Ambientales Estatales, y deberá promover la aplicación de dichos procedimientos en el ámbito municipal.
 
 Para coadyuvar en las acciones para la implementación de lo dispuesto en la presente Sección, la Secretaría integrará un comité de trabajo, en el que participarán los representantes de instituciones de investigación, colegios y asociaciones profesionales y organizaciones del sector industrial y privado.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Con el propósito de que los resultados que se obtengan de la realización de auditorías ambientales sean reconocidos por las dependencias y entidades Federales, Estatales y Municipales, en el ámbito de sus respectivas competencias, la Secretaría promoverá la celebración de acuerdos de coordinación.
 
@@ -1568,15 +1568,15 @@ El Estado y los Municipios, en coordinación con las autoridades competentes, pr
 
 Asimismo, propiciarán la participación comprometida de los medios de comunicación masiva en el fortalecimiento de la conciencia ecológica y la socialización de proyectos de desarrollo sustentable.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría, con la participación de las autoridades educativas competentes, promoverá ante las instituciones de educación media y superior en el Estado y ante organismos dedicados a la investigación tecnológica y científica, el desarrollo de planes para la formación de especialistas en la materia y para la investigación de las causas y efectos de los fenómenos ambientales en el Estado.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría promoverá, en coordinación con las autoridades laborales correspondientes, sean federales o locales, el desarrollo de la capacitación y adiestramiento en y para el trabajo en materia de protección al ambiente y de preservación y restauración del equilibrio ecológico. Además, propiciará la incorporación de contenidos ecológicos en los programas de las comisiones mixtas de seguridad e higiene.
 
@@ -1590,9 +1590,9 @@ El Estado y los Municipios fomentarán la investigación científica y promover�
 
 ##### SECCIÓN I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 El Estado y los Municipios establecerán las medidas de preservación, protección y restauración en las áreas naturales protegidas de su competencia. La Secretaría participará, junto con los Municipios, en los términos de la Ley General y de esta Ley, en la formulación de los programas de manejo y de aquellas medidas que establezca la Federación para la protección de las áreas naturales de su competencia, así como asumir la administración de dichas áreas conforme a los convenios y acuerdos de coordinación que para estos efectos se celebren.
 
@@ -1652,9 +1652,9 @@ Las áreas naturales protegidas estatales no podrán establecerse en zonas previ
 
 Cada área natural protegida deberá de contar con su Programa de Manejo, que será elaborado por la autoridad competente, conforme a lo dispuesto en esta Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En el establecimiento, administración y manejo de las áreas naturales protegidas a que se refiere el artículo anterior, la Secretaría y los Municipios, en sus respectivos ámbitos de competencia, promoverán la participación de los propietarios o poseedores de los terrenos ubicados en dichas áreas, así como de sus habitantes, autoridades correspondientes y demás organizaciones sociales, públicas y privadas, de conformidad con los convenios de concertación o acuerdos de coordinación que al efecto se celebren, con objeto de propiciar el desarrollo integral de la comunidad y asegurar la protección y preservación de los ecosistemas y de su biodiversidad.
 
@@ -1708,17 +1708,17 @@ Estas áreas podrán ser adquiridas y desarrolladas directamente por las autorid
 
 En estos parques podrán llevarse a cabo todas las actividades que sean compatibles con la naturaleza y características propias del área, además podrá permitirse actividades que se destinen a conservar los elementos naturales indispensables para el equilibrio ecológico y el bienestar de la población en general.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las autoridades estatales podrán promover ante las autoridades federales competentes, el reconocimiento de las áreas naturales protegidas que conforme a lo dispuesto en esta Ley se establezcan, con la finalidad de compatibilizar los regímenes de protección correspondientes. A estos efectos, las autoridades municipales también podrán promover ante la Secretaría, el reconocimiento de las áreas naturales protegidas que conforme a la presente Ley establezcan en el ámbito de su competencia.
 
 Asimismo, la Secretaría podrá solicitar a las autoridades federales, el establecimiento de las áreas naturales protegidas de competencia de dicho orden de gobierno, para la conservación de ecosistemas, hábitats, especies silvestres nativas, monumentos naturales y demás elementos de la biodiversidad representativa del Estado.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría constituirá el Consejo Estatal de Áreas Naturales Protegidas, que estará integrado por representantes de la misma, de otras dependencias y entidades de la Administración Pública Estatal, de instituciones académicas, centros de investigación, productores y empresarios, organizaciones no gubernamentales y de otros organismos de carácter social o privado, así como por personas físicas, de reconocido prestigio en la materia.
 
@@ -1750,9 +1750,9 @@ II. Las organizaciones sociales, públicas o privadas y demás personas físicas
 
 III. Las universidades, centros de investigación, instituciones y organismos de los sectores público, social y privado interesados en el establecimiento, administración y vigilancia de las áreas naturales protegidas.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las comunidades del lugar, las organizaciones sociales, públicas o privadas y demás personas interesadas, podrán promover ante la Secretaría o los Municipios respectivos, según sea el caso, el establecimiento de áreas naturales protegidas en terrenos de su propiedad o mediante contratos con terceros.
 
@@ -1808,17 +1808,17 @@ II. Establecerán o en su caso, promoverán la creación de fideicomisos públic
 
 III. Promoverán los incentivos económicos o los estímulos fiscales para las personas u organizaciones sociales, públicas o privadas, que participen en la administración y vigilancia de las áreas naturales protegidas, así como para quienes aporten bienes y recursos financieros a estos efectos, o para aquellas personas físicas o morales que realicen actividades de investigación, fomento y desarrollo de las mismas.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría y los Municipios, en el ámbito de sus respectivas competencias, podrán otorgar a los propietarios, poseedores, organizaciones sociales, públicas o privadas, y demás personas interesadas, concesiones, permisos o autorizaciones para la realización de obras o actividades en las áreas naturales protegidas, de conformidad con lo que establece esta Ley, la declaratoria y el programa de manejo correspondiente.
 
 Los núcleos agrarios y demás propietarios o poseedores de los predios en los que se pretenda desarrollar las obras o actividades anteriormente señaladas, tendrán un derecho preferente para obtener las autorizaciones, concesiones o permisos respectivos.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría y los Municipios, en el ámbito de sus respectivas competencias, y sin contravenir disposiciones señaladas en otros ordenamientos aplicables, podrán otorgar o expedir permisos, licencias, concesiones o en general autorizaciones a que se sujetare la exploración, explotación o aprovechamiento de recursos en áreas naturales protegidas, de conformidad con lo que establece la presente Ley, la declaratoria y el programa de manejo correspondiente.
 
@@ -1828,9 +1828,9 @@ Los interesados en tales aprovechamientos, deberán demostrar ante la autoridad 
 
 La Secretaría y los Municipios, en el ámbito de su competencia, tomando como base los estudios técnicos y socioeconómicos practicados, podrán cancelar o revocar el permiso, concesión o autorización correspondiente, cuando la exploración o aprovechamiento de recursos naturales ocasione o pueda ocasionar deterioro al equilibrio ecológico. Cuando dichos actos no sean de su competencia, promoverán la cancelación o revocación ante la autoridad que los haya otorgado.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría y los Municipios podrán celebrar acuerdos de coordinación para efecto de determinar la participación que les corresponda en la administración, preservación, y vigilancia de las áreas naturales protegidas que se establezcan, así como convenios de concertación con los sectores social y privado.
 
@@ -1866,17 +1866,17 @@ VII. Los inventarios biológicos existentes y los que se prevea realizar; y
 
 VIII. Las reglas de carácter administrativo a que se sujetarán las actividades que se desarrollen en el área natural protegida de que se trate.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría y los Municipios correspondientes, formularán dentro del plazo de un año contado a partir de la publicación de la declaratoria respectiva en el Periódico Oficial del Estado o en la Gaceta Municipal, según sea el caso, el Programa de Manejo del área natural protegida de que se trate, dando participación a los habitantes, propietarios y poseedores de los predios en ella incluidos, a las demás dependencias competentes y los gobiernos municipales, en su caso, así como organizaciones sociales, públicas o privadas y demás personas interesadas.
 
 El Titular del Ejecutivo del Estado y los Ayuntamientos, deberán publicar en el Periódico Oficial del Estado o en la Gaceta Municipal respectiva, según sea el caso, un resumen del plan de manejo respectivo y el plano de localización del área natural protegida.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Una vez establecida un área natural protegida, la Secretaría o los Municipios correspondientes, en el ámbito de sus competencias, podrá designar un responsable del área de que se trate, quien será coadyuvante en la formulación, ejecución y evaluación del Programa de manejo correspondiente, de conformidad con lo dispuesto en esta Ley y los ordenamientos que de ella se deriven.
 
@@ -1896,9 +1896,9 @@ Los ingresos que el Estado y los Municipios recauden por concepto del otorgamien
 
 Las áreas naturales protegidas establecidas por el Titular del Ejecutivo del Estado y los Ayuntamientos constituyen en su conjunto, el Sistema Estatal de Áreas Naturales Protegidas.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría integrará el Sistema Estatal de Áreas Naturales Protegidas, en donde se inscribirán los Decretos mediante los cuales se declaren las áreas naturales protegidas y los instrumentos que los modifiquen, su Programa de Manejo, así como los datos relativos a su inscripción en el Registro Público de la Propiedad y del Comercio o en el Registro Agrario Nacional, según sea el caso.
 
@@ -1950,9 +1950,9 @@ V. Las tierras sujetas a contratos de preservación y conservación; y
 
 VI. Las demás que tengan este carácter conforme a los ordenamientos aplicables.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para el establecimiento de un área natural protegida privada o social de conservación se deberá contar con el reconocimiento respectivo por parte de la Secretaría. El certificado que emita dicha autoridad deberá contener, por lo menos, el nombre del promovente, la denominación del área respectiva, su ubicación, superficie y colindancias, la categoría de conservación y, en su caso, el plazo de vigencia. La administración, restauración, aprovechamiento y promoción de dichas áreas, una vez que se cuente con el reconocimiento respectivo, podrá ser asumida por organizaciones del sector social o privado.
 
@@ -1978,17 +1978,17 @@ Se consideran contratos de preservación o conservación, aquellos acuerdos de v
 
 #### CAPÍTULO III · ZONAS DE RESTAURACIÓN
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En aquellas áreas que presenten procesos de degradación o desertificación o graves desequilibrios ecológicos, el Estado, a través de la Secretaría, deberá formular y ejecutar planes de restauración ecológica, con el propósito de que se lleven a cabo las acciones necesarias para la recuperación y restablecimiento de las condiciones que propicien la evolución y continuidad de los procesos naturales que en ellas se desarrollaban.
 
 En la formulación, ejecución y seguimiento de dichos programas, el Estado deberá promover la participación de los propietarios, poseedores, organizaciones sociales, públicas o privadas, instituciones académicas y centros de investigación, habitantes de las comunidades locales, autoridades municipales y demás personas interesadas.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En aquellos casos en que se estén produciendo procesos acelerados de erosión, desertificación o degradación que impliquen la pérdida de recursos de muy difícil restauración, recuperación o afectaciones irreversibles a los ecosistemas o sus elementos, la Secretaría promoverá ante el Titular del Ejecutivo del Estado o la Federación según corresponda, la expedición de declaratorias para el establecimiento de zonas de restauración ecológicas. Para tal efecto elaborará previamente, los estudios que las justifiquen. Las declaratorias deberán publicarse en el Periódico Oficial del Estado y serán inscritas en el Registro Público de la Propiedad y del Comercio correspondiente, así como en el Registro Agrario Nacional.
 
@@ -2052,9 +2052,9 @@ El aprovechamiento de los recursos naturales en áreas que sean el hábitat de e
 
 La Secretaría, de conformidad con los ordenamientos aplicables, promoverá y apoyará el manejo de la flora y fauna silvestre, con base en el conocimiento biológico tradicional, y la información técnica, científica y económica disponible, con el propósito de hacer un aprovechamiento sustentable de las especies. Además, promoverá ante la autoridad federal competente el establecimiento de medidas de regulación o restricción, en forma total o parcial, a la exportación o importación de especímenes de la flora y fauna silvestres e impondrá las restricciones necesarias para la circulación o tránsito por el territorio nacional de especies de la flora y fauna silvestres procedentes del y destinadas al extranjero.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 A la Secretaría, y en su caso, a las entidades sectorizadas que al efecto formen parte de su estructura, le corresponde aplicar en el ámbito estatal las disposiciones que sobre aprovechamiento sustentable y conservación de especies de la fauna silvestre establezcan ésta y otras leyes, y los reglamentos que de ellas se deriven, y autorizar su aprovechamiento en actividades económicas, sin perjuicio de las facultades que correspondan a otras dependencias, conforme a otras leyes.
 
@@ -2122,25 +2122,25 @@ VIII. La reutilización de aguas residuales tratadas en el riego de áreas verde
 
 IX. La coordinación con las autoridades Federales competentes en la regulación y aprovechamiento de los pozos de agua de uso.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE OCTUBRE DE 2023*
-
 #### CAPÍTULO I BIS · DEL REUSO DE AGUAS RESIDUALES
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE OCTUBRE DE 2023*
 
 ###### Artículo 121 Bis.
 
-El tratamiento de aguas residuales y su reúso deberán cumplir con las disposiciones contenidas en las Normas Oficiales Mexicanas.
-
 *ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
+
+El tratamiento de aguas residuales y su reúso deberán cumplir con las disposiciones contenidas en las Normas Oficiales Mexicanas.
 
 ###### Artículo 121 Bis 1.
 
-El Gobierno del Estado en conjunto con los Municipios y en cumplimiento de los criterios ambientales establecidos en la presente Ley y las leyes generales en la materia, promoverán el reúso de las aguas residuales que se descarguen en el sistema de drenaje o las que resulten de los procesos de tratamiento, los cuales se ajustarán a los términos establecidos en las Normas Oficiales Mexicanas.
-
 *ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
+El Gobierno del Estado en conjunto con los Municipios y en cumplimiento de los criterios ambientales establecidos en la presente Ley y las leyes generales en la materia, promoverán el reúso de las aguas residuales que se descarguen en el sistema de drenaje o las que resulten de los procesos de tratamiento, los cuales se ajustarán a los términos establecidos en las Normas Oficiales Mexicanas.
+
 ###### Artículo 121 Bis 2.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 El Gobierno del Estado en conjunto con los Municipios promoverán en el territorio de Nuevo León el desarrollo de la infraestructura que permita el mayor aprovechamiento de las aguas residuales tratadas.
 
@@ -2158,9 +2158,9 @@ IV. Abrevaderos de vida silvestre;
 
 V. Recarga de Acuíferos mediante pozos de inyección o estanques de infiltración, previo cumplimiento de las Normas Oficiales Mexicanas de calidad de agua potable y especificaciones que fije la autoridad competente en función del origen de las aguas residuales y del uso potencial del acuífero subterráneo.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 4.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Las industrias deberán priorizar el uso de aguas residuales tratadas o en su caso aguas pluviales, considerando en todo momento las disposiciones legales y las Normas Oficiales Mexicanas, en las siguientes actividades:
 
@@ -2172,9 +2172,9 @@ III. En la limpieza de las instalaciones.
 
 Las industrias que emplean agua potable en el proceso de elaboración de sus productos deberán contar con los tratamientos del agua residual cuando así lo determinen las autoridades, para permitir su reutilización dentro de la misma industria en los diferentes usos, siempre considerando las Normas Oficiales Mexicanas, y las Leyes Federales y Locales reglamentarias en materia de calidad y reúso de las aguas residuales, así como de Protección al medio ambiente.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 5.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Los giros mercantiles, de servicios, de recreación y centros comerciales, emplearan el uso de aguas residuales tratadas o pluviales, considerando en todo momento las disposiciones legales y las Normas Oficiales Mexicanas, siempre y cuando haya disponibilidad, en las siguientes actividades:
 
@@ -2188,9 +2188,9 @@ III. Sistemas contra incendios; y
 
 IV. Construcción, ampliación, rehabilitación o mejoramiento de inmuebles.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 6.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Para el caso de la agricultura y ganadería se priorizará el uso de aguas residuales tratadas, libres de patógenos y de compuestos tóxicos o aguas pluviales que cumplan con las Normas Oficiales Mexicanas, para los siguientes casos:
 
@@ -2202,27 +2202,27 @@ III. Riego de terrenos de cultivo de forrajes y pastura; y
 
 IV. Limpieza de animales y las áreas destinadas a su habitación.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 7.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 En la industria, giros mercantiles, edificios corporativos, escuelas públicas y privadas, en oficinas públicas y privadas y hospitales, se utilizará preferentemente agua residual tratada, siempre y cuando haya disponibilidad, para la limpieza y aseo de áreas de servicios, en mingitorios y muebles sanitarios.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 8.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Los consumos de agua potable en instalaciones de hospedaje, alojamiento, baños públicos y centros de deporte que cuenten con vestidores y regaderas, el propietario deberá abocarse a la instalación de dispositivos ahorradores.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 9.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 El uso del agua en fuentes y ornamentaciones públicas o privadas, será por medio de un sistema de recirculación y tratamiento del agua, debiendo instalar el propietario o poseedor del predio, en un lugar visible, la información de la procedencia de las aguas, en su caso, la leyenda “no apta para consumo humano”, y señalará también los periodos de cambio del líquido y su servicio.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### Artículo 121 Bis 10.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 En las nuevas construcciones o edificaciones deberán usarse los materiales avalados por las Normas Oficiales Mexicanas aplicables, que al respecto garanticen su resistencia, duración y funcionamiento adecuado a que serán sometidas las líneas de conducción, medidor, cisterna o tinaco, y los muebles sanitarios o de limpieza que se tengan en el predio, así como en materia de ahorro del agua.
 
@@ -2266,21 +2266,21 @@ V. Los planes sectoriales estatales y municipales.
 
 #### CAPÍTULO III · APROVECHAMIENTO DE MATERIALES NO RESERVADOS A LA FEDERACIÓN
 
-*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Se sujetarán al cumplimiento de las disposiciones señaladas dentro de la presente Ley, las personas físicas o morales, públicas o privadas, que pretendan realizar actividades de explotación y aprovechamiento de materiales no reservados a la Federación.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 125.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En la ejecución de las actividades señaladas en el Artículo anterior, se observará lo previsto en la presente Ley, su Reglamento y demás ordenamientos que emita el Estado por conducto de la Secretaría.
 
-*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Las personas físicas o morales que lleven a cabo las actividades a que se refiere el presente Capítulo, tienen las siguientes obligaciones:
 
@@ -2310,15 +2310,15 @@ VI. Presentar proyecto para la restauración del área ya explotada en donde se 
 
 VII. que concluya la vida útil del banco o yacimiento aprovechado.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Los resoluciones favorables a que se refiere la fracción II del artículo 126 de esta Ley, sólo se concederán a las personas físicas o morales legalmente constituidas y que puedan operar de acuerdo a la Ley, siempre que su objeto social se refiera a la explotación de bancos de material pétreo o yacimientos geológicos o actividad relacionada a que se refiere el presente capítulo.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 1.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Para prevenir, controlar y disminuir las emisiones fugitivas de polvos y otros contaminantes, quienes lleven a cabo actividades de explotación y/o aprovechamiento de materiales no reservados a la Federación, deberán:
 
@@ -2388,9 +2388,9 @@ Para que se dé el supuesto descrito en el párrafo anterior, el Estado deberá 
 
 Todos los costos relacionados a cumplir con lo establecido en la presente fracción correrán a cargo de la empresa de extracción pétrea.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 2.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Quienes realicen actividades de explotación y aprovechamiento de materiales no reservados a la Federación estarán sujetos a las siguientes obligaciones:
 
@@ -2406,67 +2406,67 @@ V. Presentar ante la Secretaría, los Planes de Contingencia Ambiental y ante la
 
 VI. Elaborar un Programa Anual de Acciones Ambientales, sobre los aspectos operativos mejorables, mismo que deberá estar debidamente calendarizado, con tiempos y costos, entregando una copia a la Secretaría durante el mes de diciembre del año anterior al que corresponde su programación; sin que esto limite el cumplimiento de lo estipulado en el presente capítulo.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 3.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Los límites máximos de emisión de partículas suspendidas conducidas por ductos o chimeneas deberán de ajustarse a lo establecido en la NOM-043-SEMARNAT-1993 o aquella que la sustituya.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 4.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Las Normas Ambientales Estatales que emita la Secretaría deberán asegurar que las emisiones que salgan de los predios donde se lleve a cabo el aprovechamiento de materiales no reservados a la Federación no rebasen los límites máximos permisibles establecidos en las normas oficiales mexicanas de salud referentes a los criterios de calidad de aire ambiental.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 5.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Cuando las aguas residuales descarguen en alguno de los cuerpos receptores definidos en la NOM-001- SEMARNAT-1996 o la que la sustituya, deberán cumplir con los parámetros en ella establecidos.
 
 Cuando las aguas residuales se descarguen y almacenen temporalmente en fosas sépticas impermeables o dispositivos que cumplan con dicha característica y función, deberán ser registrados ante la Secretaría.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 6.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Las personas físicas o morales que lleven a cabo el aprovechamiento de materiales no reservados a la Federación deberán presentar ante la Secretaría, para su valoración pertinente, el estudio hidrológico del predio en el que se desarrolla el aprovechamiento, acompañado de un plan de construcción de obras de ingeniería, en el que se contemple la conservación de los escurrimientos naturales, tales como: pendientes adecuadas, cunetas, bordillos y cajas desarenadoras, para lo cual la Secretaría deberá emitir las observaciones, condicionantes y lineamientos que considere aplicables al caso concreto.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 7.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Las emisiones de ruido no podrán sobrepasar los límites máximos permisibles establecidos en la Norma Oficial Mexicana NOM - 081-SEMARNAT -1994 o la que la sustituya.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 8.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Además de lo anterior, se deberá dar cumplimiento a lo indicado por las autoridades de la Secretaria del Trabajo y Prevención Social, Secretaría de Salud, Secretaría de la Defensa Nacional, Secretaría de Medio Ambiente y Recursos Naturales, Protección Civil y la Comisión Nacional del Agua, así como demás autoridades competentes, en lo relativo a los capítulos relacionados con la seguridad, la salud del personal, el manejo de explosivos, la prevención y control de riesgos y lo relativo al agua potable y a las aguas residuales.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 9.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 El área de explotación no excederá del ochenta por ciento de la superficie del área donde se realizará el aprovechamiento. Siempre se dejará al menos 500 metros medidos a partir del límite del predio del que tenga propiedad o legítima posesión hacia el interior del mismo.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 10.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Cuando parte del predio en el cual se realiza el aprovechamiento se considere no apto para realizar y/o continuar realizando las operaciones respectivas, se deberá proceder a su restauración ambiental, tendiente a restablecer las condiciones naturales del sitio, en lo que se refiere a la reposición de suelo.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 11.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 En cumplimiento del artículo 126 Bis 2, fracción VI de la presente Ley, se deberá de elaborar un Plan de Abandono que refleje la vida útil del predio en donde se encuentra el área de extracción, el cual será presentado ante la Secretaría, acompañando al mismo, el Plan o Propuesta de Restauración o Medidas Ambientales Compensatorias y estabilización de taludes, para su revisión y autorización por parte de la Secretaría.
 
 De ser autorizado el Plan o la Propuesta aludida, se deberá proceder a la restauración del sitio o a realizar las medidas compensatorias aprobadas, de acuerdo a las indicaciones que para el efecto sean proporcionadas por la Secretaría y demás autoridades competentes. Entendiendo por abandono de sitio, concluir de manera definitiva el uso o aprovechamiento de alguna área o zona.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 12.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 El Plan de Abandono a que refiere el artículo anterior deberá contener:
 
@@ -2480,9 +2480,9 @@ IV. Estudios hidráulicos para el manejo de escorrentías; y
 
 V. Programa de mantenimiento.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 13.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 Cuando la Secretaría emita la alerta de contingencia atmosférica, en base a los niveles de calidad del aire contemplado en el Programa de Respuesta a Contingencias Atmosféricas, los lugares de aprovechamiento deberán suspender sus procesos durante las horas que dure la alerta respectiva, conforme lo disponga el mismo programa. Las personas físicas o morales que lleven a cabo las actividades a que se refiere el presente capítulo, tendrán de igual manera la obligación de consultar con la Secretaria, los mecanismos de difusión, de ésta y otras alertas, con la finalidad de que en forma conjunta los encargados del aprovechamiento y la Secretaría, presenten una mejor respuesta, durante el período de contingencia.
 
@@ -2494,15 +2494,15 @@ Cuando la Secretaría advierta una concentración de contaminantes dañinos para
 
 De manera independiente de la emisión de una Alerta de Contingencia Atmosférica, la Secretaría deberá dar a conocer y difundir de forma inmediata por medios electrónicos oficiales, medios de comunicación y aplicaciones digitales la calidad del aire de acuerdo a los sistemas de monitoreo ambiental.
 
-*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 126 Bis 14.
+
+*ADICIONADO, P.O. 01 DE NOVIEMBRE DE 2017*
 
 El incumplimiento a las disposiciones establecidas en el presente capítulo será sancionado en términos de lo dispuesto por la presente Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 127.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría vigilará que las personas físicas o morales responsables de la exploración, explotación y aprovechamiento de los recursos minerales a que se refiere este Capítulo, cumplan con las disposiciones que sobre la materia señala la presente Ley.
 
@@ -2520,17 +2520,17 @@ II. Que la obligación de prevenir y, en su caso, controlar la contaminación de
 
 III. Que las emisiones, descargas, infiltración o depósito de contaminantes, sean de fuentes naturales o artificiales, fijas o móviles, deben ser reducidas y controladas para mejorar la calidad de vida y el bienestar de la población, así como para evitar daños a los diversos elementos que conforman los ecosistemas.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría, en coordinación con los Municipios y, en su caso, las dependencias y entidades de la Administración Pública Estatal, deberá integrar un inventario de emisiones atmosféricas, descargas de aguas residuales en sistemas de alcantarillado de su competencia, materiales y residuos que no se encuentren reservados a la Federación, en los términos que señale el Reglamento de la presente Ley, así como coordinar los registros que la misma establezca. Asimismo, deberán contar con un sistema de información basado en las autorizaciones, licencias o permisos que en la materia deberán otorgarse.
 
 La Secretaría, en el ámbito estatal, implementará lo relativo al registro de emisiones y transferencia de contaminantes, de conformidad con las disposiciones que al efecto establezca la normatividad Federal aplicable.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En el ámbito de su competencia, la Secretaría deberá establecer los mecanismos y procedimientos necesarios con el propósito de que los interesados realicen un solo trámite, en aquellos casos en que para la operación y funcionamiento de establecimientos industriales, comerciales o de servicios, se requiera obtener diversos permisos, licencias o autorizaciones que deban ser otorgados por la propia dependencia estatal.
 
@@ -2552,9 +2552,9 @@ IV. Considerar programas de reforestación, verificación de las emisiones conta
 
 V. La preservación y el aprovechamiento sustentable de la atmósfera es responsabilidad concurrente de las autoridades y ciudadanos.
 
-*ADICIONADO, P.O. 14 DE OCTUBRE DE 2022*
-
 ###### Artículo 131 Bis.
+
+*ADICIONADO, P.O. 14 DE OCTUBRE DE 2022*
 
 Para lograr la prevención, reducción y control de la contaminación lumínica en la atmósfera se deberán considerar los siguientes objetivos:
 
@@ -2610,17 +2610,17 @@ VII. Promover ante los responsables de la operación de fuentes contaminantes, l
 
 VIII. Ejercer las demás facultades que les confieren esta Ley y los demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2022*
-
 ###### Artículo 133 Bis.
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2022*
 
 Con el fin de reducir las emisiones contaminantes a la atmósfera, el Estado y los Municipios evitarán el uso de artificios pirotécnicos en los eventos públicos que estos lleven o cabo, cuando exista una contingencia ambiental.
 
 Los municipios deberán establecer como condicionante, al otorgar las autorizaciones o permisos para la realización de espectáculos, o en su caso, uso de uso de suelo para salones de eventos sociales o similares, la no utilización de artificios pirotécnicos, si existe al día del evento la declaración de contingencia ambiental.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En las zonas que se hubieren determinado aptas para uso industrial, próximas a áreas habitacionales, la Secretaría promoverá la utilización de tecnologías y combustibles que generen menos contaminación, conforme a los límites establecidos por las Normas Oficiales Mexicanas, Normas Ambientales Estatales y los criterios o lineamientos ambientales que establezcan los ordenamientos aplicables.
 
@@ -2648,17 +2648,17 @@ GENERADAS POR FUENTES FIJAS
 
 Se prohíbe emitir contaminantes a la atmósfera, que rebasen los niveles máximos permisibles establecidos en las Normas Oficiales Mexicanas y en las Normas Ambientales Estatales. Los responsables de emisiones provenientes de fuentes fijas, también deberán cumplir con lo dispuesto en la Ley General, la presente Ley y los Reglamentos de estas leyes.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Sin perjuicio de las autorizaciones que expidan otras autoridades competentes, las fuentes fijas de competencia estatal o municipal que emitan o puedan emitir olores, gases, partículas contaminantes sólidas o líquidas a la atmósfera, requerirán según el ámbito de competencia conforme a esta Ley, licencia de funcionamiento expedida por la Secretaría o lineamientos de operación por parte del Municipio que corresponda.
 
 El Reglamento de esta Ley determinará los subsectores específicos pertenecientes a cada uno de los sectores industriales que competan al Estado, cuyos establecimientos se sujetarán a las disposiciones de la presente Ley, en lo que se refiere a la emisión de contaminantes a la atmósfera.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para obtener la licencia de funcionamiento o lineamientos de operación a que se refiere el artículo anterior, los responsables de las fuentes fijas deberán presentar a la autoridad competente, solicitud por escrito acompañada de la información y documentación que señale el Reglamento de esta Ley. Una vez recibida tal información, la Secretaría o el Municipio otorgará o negará la licencia de funcionamiento o lineamientos de operación respectivamente, dentro del plazo de 20-veinte días hábiles, contados a partir de la fecha en que se reciba la solicitud.
 
@@ -2694,15 +2694,15 @@ X. Elaborar y someter a la autoridad competente su programa de prevención, mini
 
 XI. Las demás que se establezcan en esta Ley, los ordenamientos que de ella se deriven o determinen las autoridades en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las emisiones de contaminantes a la atmósfera, generadas por fuentes fijas de competencia local, deberán canalizarse a través de ductos o chimeneas de descarga, cuando esto no sea posible, por razones de índole técnica, el responsable de la fuente emisora deberá presentar un estudio justificativo ante la Secretaría o ante la autoridad municipal que corresponda, a fin de que se dicten las medidas que correspondan.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 Queda prohibida la quema a cielo abierto de los residuos sólidos urbanos, así como del material vegetal resultante de la limpia, desmonte o despalme de cualquier terreno, para efectos de construcción o cualquier otro fin, salvo cuando se realicen con la autorización escrita de la Secretaría o, en su caso, de las autoridades municipales que correspondan. La Secretaría o los Municipios solamente podrán expedir autorizaciones en los supuestos en que la quema no cause un riesgo ambiental o impacte la calidad del aire y se justifique por razones sociales o agrícolas, u otras aplicables a juicio de las autoridades respectivas. Asimismo, queda prohibida la incineración de residuos sólidos urbanos.
 
@@ -2732,9 +2732,9 @@ DEROGADO.- P.O. 28-DICIEMBRE DE 2006.
 
 DEROGADO.- P.O. 28-DICIEMBRE DE 2006.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 147.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría, previa justificación de que las emisiones de contaminantes a la atmósfera rebasen los límites máximos permisibles establecidos en las Normas Oficiales Mexicanas o Normas Ambientales Estatales, podrá establecer y operar sistemas de verificación vehicular para prevenir y controlar las emisiones contaminantes provenientes de los vehículos automotores destinados al servicio de transporte estatal. Dicha verificación deberá efectuarse conforme al programa que al efecto establezca la Secretaría, y al procedimiento que fije el Reglamento de esta ley, en coordinación con las autoridades correspondientes.
 
@@ -2742,9 +2742,9 @@ La Secretaría, previa justificación de que las emisiones de contaminantes a la
 
 Los vehículos automotores que circulen en el territorio de la entidad, deberán utilizar sistemas, equipos y combustible, de la tecnología y características necesarias para minimizar sus emisiones contaminantes, de conformidad con lo dispuesto en las Normas Oficiales Mexicanas y Normas Ambientales Estatales.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría, con la intervención de los Municipios, establecerá los requisitos, limitaciones y procedimientos para prevenir y controlar las emisiones contaminantes provenientes del transporte público estatal, incluida la promoción ante la autoridad competente de la suspensión o retiro de la circulación, en casos de contaminación ostensible, o se incumpla con los limites máximos permisibles establecidos por las Normas Oficiales Mexicanas y Normas Ambientales Estatales.
 
@@ -2752,29 +2752,29 @@ La Secretaría, con la intervención de los Municipios, establecerá los requisi
 
 DEROGADO.- P.O. 28-DICIEMBRE DE 2006.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 151.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En el supuesto de que la Secretaría establezca y opere sistemas de verificación vehicular, la omisión de las verificaciones a que se refiere la presente sección o la falta de cumplimiento de las medidas que para la prevención y el control de emisiones se establezcan, serán objeto de sanciones en los términos que prevenga esta Ley y su Reglamento.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 El Estado, a través de la Secretaría, y en coordinación con las autoridades estatales y municipales que correspondan, podrá restringir y sujetar a horarios nocturnos el tránsito vehicular y las maniobras respectivas en la vía pública de los vehículos de carga, a fin de agilizar la circulación vehicular diurna y reducir, de esta forma, las emisiones contaminantes generadas por las fuentes móviles. Podrán además requerir a la autoridad competente en el ámbito federal, o al operador del servicio que corresponda, la restricción de horarios para la circulación de ferrocarriles en áreas urbanas para los mismos efectos.
 
 Para dar cumplimiento a lo dispuesto en el párrafo anterior, el Titular del Ejecutivo del Estado publicará el Acuerdo correspondiente en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría podrá otorgar permisos, autorizaciones y acreditaciones a fabricantes, distribuidores, importadores y talleres, para el servicio de diagnóstico, reparación, comercialización e instalación de dispositivos y equipos de reducción de emisiones contaminantes y de sistemas de gas, conforme a las convocatorias que al efecto emita, en las que se incluyan las condiciones y características a que deba sujetarse su actividad.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para prevenir y reducir la emisión de contaminantes a la atmósfera, la Secretaría promoverá ante las autoridades municipales competentes, programas de ordenamiento vial y de agilización del tránsito vehicular, especialmente en las horas de mayor incidencia de tráfico vehicular.
 
@@ -2814,9 +2814,9 @@ III. Los programas para el control y vigilancia de descargas de aguas residuales
 
 IV. Los permisos, autorizaciones o registros que se otorguen para descargar aguas residuales al alcantarillado de las poblaciones, fosas sépticas impermeables o en los cuerpos de agua de jurisdicción estatal.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 157.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En materia de prevención y control de la contaminación del agua, corresponde a la Secretaría, de conformidad con la presente Ley, y demás ordenamientos aplicables:
 
@@ -2832,9 +2832,9 @@ V. Promover y establecer programas de pretratamiento de aguas residuales, para c
 
 VI. Promover la difusión entre la población, de programas y acciones de control y prevención para evitar la contaminación del agua.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para evitar la contaminación de las aguas que estén bajo jurisdicción estatal, quedan sujetos a regulación de la Secretaría:
 
@@ -2852,9 +2852,9 @@ VI. El vertimiento de residuos sólidos en cuerpos y corrientes de agua; y
 
 VII. La disposición final adecuada de los lodos generados en los sistemas de tratamiento.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 159.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 No podrán descargarse en los sistemas de drenaje y alcantarillado, aguas residuales de cualquier tipo, que no cumplan con lo establecido por las Normas Oficiales Mexicanas, Normas Ambientales Estatales o condiciones particulares de descarga que dicte la Secretaría.
 
@@ -2864,9 +2864,9 @@ Las descargas de agua de origen doméstico, no estarán sujetas al previo tratam
 
 El otorgamiento de asignaciones, concesiones o permiso para la explotación, uso o aprovechamiento de aguas de jurisdicción estatal, o de aguas asignadas al Estado, estará condicionado al cumplimiento de las Normas Oficiales Mexicanas, Normas Ambientales Estatales o condiciones particulares de descarga.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Todas las descargas de aguas residuales a los sistemas de drenaje y alcantarillado de los centros de población, deberán satisfacer las condiciones generales, así como las que se señalen en las condiciones particulares de descarga que fije la Secretaría, conforme a lo dispuesto en esta Ley, para prevenir:
 
@@ -2876,21 +2876,21 @@ II. Las interferencias en los procesos de depuración de las aguas; y
 
 III. Los fenómenos que pongan en riesgo los ecosistemas o la capacidad hidráulica de las cuencas.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 161.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Cuando se afecten o puedan afectar fuentes de abastecimiento de agua, se dará aviso de inmediato a la Secretaría y a la autoridad sanitaria más próxima. En estos casos, y en coordinación con la Secretaría de Salud en el Estado, la Secretaría y el Municipio, en el ámbito de sus respectivas competencias tomarán las medidas que consideren necesarias.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Los Municipios observarán, según corresponda, las condiciones particulares de descarga que les sean fijadas, de acuerdo a los parámetros establecidos por la Secretaría, y conforme a las Normas Oficiales Mexicanas, o Normas Ambientales Estatales, para el diseño, operación o administración de sus equipos y sistemas de tratamiento de aguas residuales de origen urbano.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 163.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Se informará por escrito a la Secretaría las especificaciones técnicas para el diseño o modificación de los sistemas de tratamiento cuyos efluentes se descarguen en aguas de jurisdicción estatal, y cuando se descarguen en los sistemas de drenaje y alcantarillado de los centros de población.
 
@@ -2902,9 +2902,9 @@ Cuando no existan sistemas municipales para evacuación de las aguas residuales,
 
 El Estado se coordinará con las autoridades federales competentes, para realizar un sistemático y permanente monitoreo de calidad de las aguas de jurisdicción estatal y aplicar las medidas que procedan o en su caso promover su ejecución.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE ENERO DE 2018*
-
 #### CAPÍTULO IV · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DEL SUELO, Y DE LOS MATERIALES RESTRINGIDOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE ENERO DE 2018*
 
 ###### Artículo 166.
 
@@ -2940,9 +2940,9 @@ IV. El uso de sistemas de reciclamiento de desechos sólidos que permitan dismin
 
 V. El aprovechamiento sustentable de minerales y sustancias no reservadas a la Federación.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2019*
-
 ###### ARTICULO 168 Bis.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2019*
 
 Para la protección ambiental del Estado de Nuevo León y sujeto a los términos señalados en esta Ley y de las disposiciones que de ella emanen, se prohíbe la venta y la dadiva de bolsas en las cajas de cobro en supermercados, tiendas de autoservicio, tiendas de conveniencia, mercados, comercios, y demás similares, elaboradas con polietileno de baja densidad, polietileno lineal, polietileno de alta densidad, polipropileno, polímero de plástico y cualquier otro de sus derivados, para fines de envoltura, transportación, carga o traslado de alimentos, bebidas o productos que ahí se expendan.
 
@@ -2950,15 +2950,15 @@ Queda prohibida la venta y la dádiva de bolsas de plástico, dentro de los esta
 
 El porcentaje de material reciclado y la referencia de ágil degradación referidos en el párrafo anterior servirán como base para que las autoridades correspondientes, en la elaboración de los programas, normas y planes de manejo correspondientes, establezcan metas graduales de producción y consumo más limpias, las cuales anualmente deberán ajustarse
 
-*REFORMADO, P.O. 25 DE ENERO DE 2019*
-
 ###### ARTÍCULO 168 BIS I.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2019*
 
 Para la protección ambiental del Estado de Nuevo León, se prohíbe la venta, dádiva y uso de popotes elaborados con polietileno de baja densidad, polietileno lineal, polietileno de alta densidad, polipropileno, polímero de plástico y cualquier otro de sus derivados, en restaurantes, bares, cafeterías y demás similares.
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2019*
-
 ###### ARTÍCULO 168 BIS II.
+
+*ADICIONADO, P.O. 25 DE ENERO DE 2019*
 
 Toda persona física o moral que tenga como objetivo un fin preponderantemente comercial e infrinja lo establecido en los artículos 168 BIS y 168 BIS I, será acreedor de una multa de mil quinientas a veinte mil UMAS.
 
@@ -2992,23 +2992,23 @@ Toda persona física o moral que genere residuos sólidos urbanos tiene la respo
 
 Toda persona física o moral que genere residuos de manejo especial, tiene la responsabilidad de su manejo hasta su disposición final, pudiendo trasladar dicha responsabilidad a los prestadores del servicio de recolección, transporte o tratamiento de dichos residuos, que al efecto contraten.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 172 Bis.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Los prestadores del servicio de recolección, transporte o tratamiento de los residuos de manejo especial, deberán estar autorizados y registrados para tales efectos por la Secretaría, debiéndose cerciorar los generadores de dichos residuos que las empresas que presten los servicios de manejo y disposición final de los mismos, cuenten con las autorizaciones respectivas y vigentes, en caso contrario serán responsables de los daños y perjuicios que se ocasionen por su manejo.
 
 En caso de que se contraten los servicios de manejo y disposición final de residuos de manejo especial por empresas autorizadas por la Secretaría y los residuos sean entregados a estas, la responsabilidad por las operaciones le corresponderán a dicha empresa, independientemente de la responsabilidad que tiene el generador.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 172 Bis 1.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Los residuos de manejo especial, podrán ser transferidos a industrias para su utilización como insumos dentro de sus procesos, haciéndolo previamente del conocimiento de la Secretaría mediante un Plan de Manejo para dichos insumos, el cual estará basado en la minimización de sus riesgos.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE E 2020*
-
 ###### Artículo 172 Bis 2.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE E 2020*
 
 Las dependencias y entidades de la Administración Pública Estatal, los Municipios, así como los poderes Legislativo y Judicial procurarán contar en sus instalaciones con al menos un contenedor de depósito de pilas.
 
@@ -3018,9 +3018,9 @@ Tanto las dependencias de gobierno, así como los distribuidores o vendedores, e
 
 La Secretaría podrá llevar a cabo campañas informativas para dar a conocer a la ciudadanía los lugares de depósito a donde puede llevar las pilas, baterías eléctricas o acumuladores para su disposición final.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2022*
-
 ###### Artículo 172 Bis 3.
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2022*
 
 Las personas físicas o morales responsables de la comercialización de dispositivos eléctricos o electrónicos, entendido como tal, cualquier aparato que para funcionar utilice corriente eléctrica o campos electromagnéticos, así como aquellos que cuentan con componentes o circuitos que generan, transmiten, miden, controlan, o en general aprovechan la corriente y campos electromagnéticos, cumplirán con las siguientes obligaciones:
 
@@ -3048,9 +3048,9 @@ El Reglamento de la presente Ley establecerá los casos en que se considere que 
 
 Para la prevención de la generación, valorización y manejo de los residuos que en esta Ley se regulan, se incluirán en el Reglamento las disposiciones para formular planes de manejo, guías y lineamientos para los grandes generadores de dichos residuos.
 
-*ADICIONADO, P.O. 20 DE JUNIO DE 2014*
-
 ###### Artículo 174 Bis.
+
+*ADICIONADO, P.O. 20 DE JUNIO DE 2014*
 
 Las bolsas de plástico que se entreguen a título gratuito, de manera onerosa o con motivo de cualquier acto comercial, para transportación, carga o traslado al consumidor final, deberán cumplir con los criterios y normas de producción y consumo sustentable señalados en el reglamento u ordenamientos administrativos respectivos, conforme a lo establecido en la fracción XI del Artículo 7 de la presente Ley.
 
@@ -3082,9 +3082,9 @@ X. Utilizar vehículos o medios de transporte para la recolección, manejo, acop
 
 Las violaciones a lo establecido en este artículo se sancionarán de conformidad con lo dispuesto en esta Ley, sin perjuicio de lo establecido en otros ordenamientos aplicables.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 176.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría elaborará y mantendrá actualizado, un inventario de los residuos de manejo especial y sus tipos de fuentes generadoras, con la finalidad de:
 
@@ -3094,9 +3094,9 @@ II. Proporcionar a quien genere, recolecte, trate, recicle o disponga finalmente
 
 III. Identificar las fuentes generadoras de residuos de manejo especial y residuos sólidos urbanos, las diferentes características que los constituyen y los aspectos relacionados con su valorización.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 177.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En materia de residuos, la Secretaría emitirá las autorizaciones para:
 
@@ -3140,9 +3140,9 @@ Los respectivos reglamentos municipales, establecerán los procedimientos para l
 
 Los sitios que se pretendan utilizar para la disposición final de los residuos contemplados en la presente Ley, deberán apegarse a las Normas Oficiales Mexicanas aplicables y a las resolutivas de impacto ambiental que al efecto se expidan. También deberán apegarse a los lineamientos previstos en los planes de desarrollo urbano Estatal y municipales, así como en los programas de ordenamiento ecológico y territorial.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2026*
-
 ###### Artículo 180.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2026*
 
 Las autoridades adoptarán las medidas necesarias para racionalizar la generación de los residuos regulados en la presente Ley, y promoverán las técnicas y procedimientos para su reducción, separación, clasificación, reutilización y reciclaje. Asimismo, fomentarán la fabricación y utilización, en sus respectivas jurisdicciones, de empaques y envases para todo tipo de productos cuyos materiales permitan reducir la contaminación al ambiente, de acuerdo con lo establecido con la Ley General para la Prevención y Gestión Integral de los Residuos y la Ley General de Economía Circular y las Leyes locales de la materia.
 
@@ -3158,9 +3158,9 @@ Asimismo, en la formulación y ejecución de las políticas y programas en mater
 
 Para tal efecto, podrán promover la actualización e instalación de infraestructura, así como de innovaciones tecnológicas necesarias y diseñar mecanismos de incentivos económicos o administrativos que fomenten la prevención en la generación de residuos y su valorización.
 
-*ADICIONADO P.O. 14 DE DICIEMBRE DE 2005*
-
 ###### Artículo 181-Bis.
+
+*ADICIONADO P.O. 14 DE DICIEMBRE DE 2005*
 
 Tratándose de llantas o neumáticos nuevos o previamente utilizados por vehículos automotores o de otra índole se procurará su reutilización, de forma total o parcial, en los procesos productivos o industriales, así como en las aplicaciones que no impliquen un riesgo ambiental, evitándose su aprovechamiento mediante métodos de incineración, privilegiando su reutilización o reciclaje a través de los sistemas mecánicos de corte o análogos.
 
@@ -3168,9 +3168,9 @@ En su caso deberán ser debidamente confinados en los sitios de disposición fin
 
 El Estado y Municipios, estimularán políticas de fomento que permitan el reuso o reciclaje de este tipo de residuos, con apego a las normas oficiales mexicanas, normas ambientales estatales u otros ordenamientos aplicables.
 
-*ADICIONADO P.O. 14 DE DICIEMBRE DE 2005*
-
 ###### Artículo 181 Bis 1.
+
+*ADICIONADO P.O. 14 DE DICIEMBRE DE 2005*
 
 Queda prohibida la acumulación a cielo abierto de llantas o neumáticos nuevos o previamente utilizados por vehículos automotores o de otra índole, así como su incineración bajo estas condiciones.
 
@@ -3182,9 +3182,9 @@ La contravención a lo dispuesto en este artículo, será objeto de sanción, pa
 
 #### CAPÍTULO VI · ACTIVIDADES QUE NO SEAN CONSIDERADAS COMO ALTAMENTE RIESGOSAS
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 182.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría establecerá la clasificación, a través de un listado, de las actividades que no sean consideradas como altamente riesgosas, conforme a lo dispuesto en la Ley General, y que puedan generar efectos negativos en los ecosistemas o en el ambiente de la entidad, conforme a la presente Ley y las Normas Ambientales Estatales. El respectivo listado deberá ser publicado en el Periódico Oficial del Estado.
 
@@ -3214,9 +3214,9 @@ Las personas físicas o morales que realicen actividades que no sean considerada
 
 Asimismo, deberán considerar dentro de sus proyectos el establecimiento de una zona intermedia de salvaguarda, con base en el estudio y resolutiva de riesgo correspondiente emitido por la Secretaría, para prevenir efectos negativos en los ecosistemas, o el ambiente en la entidad.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 185.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Quienes realicen actividades que no sean consideradas como altamente riesgosas, deberán formular y presentar ante la Secretaría un estudio de riesgo ambiental, previo al inicio de las mismas, por otra parte, deberán presentar un programa relativo a la prevención de accidentes y un plan de contingencia ambiental avalado por las autoridades de protección civil y el Municipio, correspondiente a la actividad a desarrollar.
 
@@ -3230,17 +3230,17 @@ II. Tratándose de actividades relacionadas con los servicios públicos municipa
 
 #### CAPÍTULO VII · PREVENCIÓN Y CONTROL DEL RUIDO, VIBRACIONES, OLORES PERJUDICIALES, ENERGÍA TÉRMICA Y LUMÍNICA Y LA CONTAMINACIÓN VISUAL
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2022*
-
 ###### Artículo 187.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2022*
 
 Quedan prohibidas las emisiones contaminantes provenientes de cualquier fuente fija o móvil, ocasionadas por ruido, vibraciones, olores perjudiciales, energía térmica y luz intrusa y radiaciones electromagnéticas en cuanto rebasen los límites máximos establecidos en las Normas Oficiales Mexicanas o en las Normas Ambientales Estatales.
 
 Las autoridades que ésta Ley señala, en los ámbitos de sus competencias, adoptarán las medidas necesarias para impedir que se rebasen dichos límites y en su caso, aplicarán las sanciones correspondientes.
 
-*ADICIONADO, P.O. 13 DE ABRIL DE 2012*
-
 ###### Artículo 187 bis.
+
+*ADICIONADO, P.O. 13 DE ABRIL DE 2012*
 
 Los límites máximos de emisiones sonoras dentro de establecimientos comerciales o de servicios cuyo giro sea el de restaurante-bar, bar, discoteca, centro nocturno o centro de espectáculo, se determinarán en función de decibeles ponderados en A[dB(A)], correspondiendo a los Municipios establecer en sus reglamentos de la materia los horarios y rangos de emisiones sonoras permisibles, ello sin menoscabo de las regulaciones específicas en cuanto a los horarios de funcionamiento.
 
@@ -3250,15 +3250,15 @@ Asimismo, la autoridad municipal establecerá los casos en los cuales los titula
 
 De la misma forma, corresponderá a los Municipios verificar que las emisiones sonoras dentro de los establecimientos señalados se mantengan en los decibeles autorizados, empleando para ello instrumentos de medición debidamente calibrados.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2022*
-
 ###### Artículo 187 Bis 1.
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2022*
 
 Para el caso de zonas habitacionales conformadas por viviendas unifamiliares y/o multifamiliares, los Municipios establecerán en sus reglamentos en la materia los límites máximos de emisiones sonoras, los cuales serán de 55 decibeles para el horario comprendido de las 6:00 a las 22:00 horas y de 50 decibeles para el de las 22:00 a las 6:00 horas.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2022*
-
 ###### Artículo 188.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2022*
 
 En la construcción de obras o instalaciones que generen los contaminantes señalados en los artículos 187, 187 Bis y 187 Bis 1, así como en la operación o funcionamiento de las mismas, deberán llevarse a cabo las acciones preventivas y correctivas necesarias para evitar y mitigar los efectos negativos de tales contaminantes en los ecosistemas y en el ambiente y en su caso la reparación de los daños en bienes o personas, previo dictamen de la autoridad correspondiente.
 
@@ -3308,23 +3308,23 @@ Los Municipios deberán incorporar en sus bandos de policía y buen gobierno y r
 
 #### CAPÍTULO VIII · CONTINGENCIAS AMBIENTALES
 
-*REFORMADO, P.O. 11 DE MAYO DE 2022*
-
 ###### Artículo 191.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2022*
 
 El Estado y los Municipios, de manera coordinada, participarán en la medición de la calidad del aire de forma permanente para lograr tomar las medidas necesarias para hacer frente a las situaciones de contingencia ambiental, conforme a las políticas y programas en materia ambiental, así como de protección civil que establezca el Ejecutivo del Estado.
 
 El Estado intervendrá cuando la magnitud o gravedad de los desequilibrios ecológicos o efectos negativos al ambiente afecten el territorio de dos o más Municipios.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 192.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría emitirá programas de contingencia ambiental en los que se establecerán las condiciones ante las cuales es procedente la determinación de estado de contingencia, así como las medidas aplicables para hacerles frente.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2022*
-
 ###### Artículo 193.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2022*
 
 Las autoridades competentes deberán declarar contingencia ambiental cuando se presente una concentración de contaminantes o un riesgo ambiental, derivado de actividades humanas o fenómenos naturales, que puedan afectar la salud de la población o al ambiente de acuerdo con las Normas Ambientales Estatales y los elementos técnicos aplicables.
 
@@ -3340,9 +3340,9 @@ Los programas de contingencia ambiental establecerán las condiciones bajo las c
 
 Los responsables de fuentes de contaminación estarán obligados a cumplir con las medidas de prevención y control establecidas en los programas de contingencia correspondientes, en situación de contingencia ambiental.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 194 BIS.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Los programas de contingencia ambiental deberán contener al menos:
 
@@ -3366,25 +3366,25 @@ VI. Las sanciones contempladas en la Ley a personas físicas y morales que hagan
 
 #### CAPÍTULO IX · PRESTADORES DE SERVICIOS EN MATERIA AMBIENTAL
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 195.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 De conformidad con lo establecido en la presente Ley, las personas físicas o morales que presten servicios en materia ambiental en general, y en materia de impacto y riesgo ambiental, así como los laboratorios ambientales y centros de preverificación de fuentes móviles, deberán de estar inscritas en un registro estatal de prestadores de servicio en materia ambiental que estará a cargo de la Secretaría. Aquellos prestadores que carezcan de dicha inscripción, o no hayan solicitado a la Secretaría la actualización de su registro, en los términos que establece el Reglamento de la presente Ley, no podrán prestar sus servicios de gestoría, tramitación o intermediación de ninguna de las materias que establece la presente Ley y los ordenamientos e instrumentos que de ella se deriven.
 
 Los prestadores que incumplan lo dispuesto en el presente artículo serán sancionados en los términos que establece esta Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 196.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Los prestadores de servicios en materia de impacto y riesgo ambiental, serán responsables ante la Secretaría de los informes preventivos, manifestaciones de impacto ambiental y estudios de riesgo que elaboren, quienes declararán bajo protesta de decir verdad que en ellos se incorporarán las mejores técnicas y metodologías existentes, así como la información y medidas de prevención y mitigación más efectivas respecto de las obras y actividades que evalúen.
 
 Asimismo, los informes preventivos, las manifestaciones de impacto ambiental y los estudios de riesgo podrán ser presentados directamente por los interesados, en este caso la responsabilidad respecto del contenido del documento corresponderá a quien lo suscriba.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 197.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Para integrar y actualizar el registro a que se refiere el Artículo 195 de esta Ley, la Secretaría elaborará una lista de prestadores de servicios en materia de impacto y riesgo ambiental, al efecto se consultará periódicamente a los colegios de profesionistas, a las cámaras empresariales e industriales y a las instituciones de investigación y de educación superior, cuyos representantes integrarán un Consejo Técnico, que podrá practicar las investigaciones y evaluaciones necesarias para verificar la capacidad y aptitud de los prestadores de servicios en materia de impacto y riesgo ambiental.
 
@@ -3394,23 +3394,23 @@ El Reglamento de la presente Ley establecerá los procedimientos correspondiente
 
 Los prestadores de servicios en materia de impacto y riesgo ambiental son responsables de la calidad y veracidad de la información, así como del nivel profesional de los estudios que elaboren, y deberán recomendar a los promoventes sobre la adecuada realización de las medidas de mitigación y compensación derivadas de los estudios.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 199.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría podrá convenir programas de evaluación o capacitación de prestadores de servicios en materia ambiental, en coordinación con los Colegios y Asociaciones de Profesionales e instituciones de investigación y de educación superior correspondientes.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 200.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría podrá otorgar autorizaciones a los interesados en prestar servicios de preverificación de fuentes móviles de su competencia, previa satisfacción de los requisitos correspondientes que establezca el Reglamento de la presente Ley. La prestación de estos servicios se hará de manera independiente al servicio público de verificación de vehículos automotores que en su caso establezca la Secretaría, de conformidad con lo establecido en la presente Ley y su Reglamento.
 
 Quienes realicen verificaciones de vehículos automotores y entreguen documentos que acrediten su revisión sin contar con la autorización correspondiente, o contando con éstas emitan datos falsos o inexactos al respecto del nivel de emisiones de dichos vehículos, serán sancionados en los términos de esta Ley y las demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 201.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría establecerá los lineamientos y procedimientos para incorporar al Registro señalado en el presente Capítulo, a los laboratorios ambientales de análisis de contaminantes en el aire, agua, suelo, subsuelo, materiales o residuos, atendiendo las acreditaciones, certificaciones o reconocimientos que hayan obtenido dichos laboratorios.
 
@@ -3438,9 +3438,9 @@ VII. Concertar acciones e inversiones en beneficio de la conservación de la bio
 
 #### CAPITULO II · CONSEJOS DE PARTICIPACIÓN CIUDADANA
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 203.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 En el ámbito estatal, la Secretaría contará con un Consejo de Participación Ciudadana, incluyente, plural y de carácter honorífico, representativo de la sociedad civil, cuyas funciones, estructura y atribuciones, estarán establecidos en el Reglamento de la presente Ley.
 
@@ -3448,9 +3448,9 @@ Los Municipios, en el ámbito de su jurisdicción territorial, podrán contar co
 
 #### CAPÍTULO III · SISTEMA ESTATAL DE INFORMACIÓN AMBIENTAL Y DE RECURSOS NATURALES
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Articulo 204.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Se establece el Sistema Estatal de Información Ambiental y de Recursos Naturales, mismo que será coordinado por la Secretaría, y tendrá por objeto registrar, organizar, actualizar y difundir la información ambiental del Estado, misma que estará disponible para su consulta y que se coordinará y complementará con el Sistema Nacional correspondiente.
 
@@ -3462,17 +3462,17 @@ La Secretaría reunirá informes y documentos relevantes que resulten de las act
 
 #### CAPÍTULO IV · DENUNCIA CIUDADANA
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 205.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 Cualquier persona física o moral, tiene el derecho y el deber de denunciar ante la Secretaría o el Municipio que corresponda, todo hecho, acción u omisión que contravenga las disposiciones de esta Ley y demás ordenamientos que regulen las materias relacionadas con la protección al ambiente y recursos naturales.
 
 La autoridad que tenga conocimiento de los hechos u omisiones señalados en el párrafo anterior, deberá denunciarlos ante la autoridad competente en la materia a fin de que se siga el procedimiento correspondiente.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2025*
-
 ###### Artículo 206.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2025*
 
 La denuncia ciudadana podrá realizarse por cualquier ciudadano, mediante cualquiera de las siguientes vías: de forma verbal, por escrito, llamada telefónica, por correo electrónico o por buzón, la cual podrá ser de manera anónima, que para tal efecto establezca la Secretaría o cualquier otro medio que la Secretaría estime conveniente; proporcionando como mínimo el denunciante:
 
@@ -3496,9 +3496,9 @@ No se admitirán denuncias notoriamente improcedentes o infundadas, aquéllas en
 
 Si el denunciante solicita guardar secreto respecto de su identidad, por razones de seguridad e interés particular, la Secretaría llevará a cabo el seguimiento de la denuncia conforme a las atribuciones que la presente Ley y demás disposiciones jurídicas aplicables le otorgan.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 207.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 La autoridad, una vez recibida la denuncia, acusará recibo de su recepción, le asignará un número de expediente y la registrará.
 
@@ -3508,49 +3508,49 @@ Una vez registrada la denuncia, dentro de los 10 días hábiles siguientes a su 
 
 Si la denuncia presentada fuera competencia de otra autoridad, se acusará de recibo al denunciante pero no se admitirá la instancia y se turnará a la autoridad competente para su trámite y resolución, notificándole de tal hecho al denunciante, mediante acuerdo fundado y motivado.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 208.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 Una vez admitida la denuncia, la autoridad iniciará el procedimiento administrativo de inspección y vigilancia, y efectuará las diligencias necesarias con el propósito de determinar la existencia de hechos, acciones u omisiones constitutivos de la denuncia.
 
 Si de la diligencia se desprende que no es asunto de la competencia de la autoridad que haya recibido la denuncia, dentro de un plazo no mayor a 10-diez días hábiles, turnará el asunto a la autoridad competente, notificándole de tal hecho al denunciante, mediante acuerdo fundado y motivado.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 209.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 En todo caso, los denunciantes podrán coadyuvar con la autoridad para la comprobación de los hechos, acciones u omisiones denunciados, aportando las pruebas, documentación e información que estime pertinentes.
 
 Así mismo, los denunciantes podrán ser informados en todo momento sobre el avance del procedimiento administrativo de inspección y vigilancia que la autoridad inicie a raíz de la denuncia presentada, debiendo la autoridad correspondiente proteger en todo momento, tanto la información específica del procedimiento administrativo que se considere reservada, como los datos personales existentes dentro del expediente respectivo que sean considerados confidenciales, en términos de lo dispuesto en la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 210.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 La autoridad exhortará de manera permanente al público en general a denunciar hechos, acciones u omisiones que produzcan o puedan producir desequilibrio ecológico o daños al ambiente. Estableciendo campañas de concientización sobre la importancia de la cultura de la denuncia ambiental. Además, tendrá la obligación de informar al denunciante el resultado de su gestión, cuando el interesado lo solicite.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 211.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 Si del resultado de las investigaciones realizadas por la Secretaría, se desprende que se trata de hechos, acciones u omisiones en que hubieren incurrido autoridades federales, estatales o municipales, emitirá las recomendaciones necesarias para promover ante éstas u otras, la ejecución de las acciones procedentes.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### Artículo 211 BIS.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 La autoridad estatal ambiental podrá solicitar a las instituciones académicas, centros de investigación y organismos del sector público, social y privado, la elaboración de estudios, dictámenes o peritajes sobre cuestiones planteadas en las denuncias que le sean presentadas.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 211 BIS 1.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 La formulación de la denuncia, así como los acuerdos, resoluciones y recomendaciones que emita la autoridad estatal ambiental, no afectarán el ejercicio de otros derechos o medios de defensa que pudieran corresponder a los afectados conforme a las disposiciones jurídicas aplicables, no suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 211 BIS 2.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2014*
 
 Los expedientes de denuncia ciudadana que hubieren sido abiertos, podrán ser concluidos por las siguientes causas:
 
@@ -3582,9 +3582,9 @@ Toda petición deberá presentarse por escrito, especificando claramente la info
 
 Las autoridades en materia ambiental, negarán la entrega de información, únicamente en los casos que establece la Ley de Acceso a la Información Pública.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2007*
-
 ###### Artículo 214.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2007*
 
 Las autoridades ambientales deberán responder por escrito a los solicitantes de información ambiental, en un plazo no mayor a 10–diez días hábiles, contados a partir de la recepción de la petición respectiva. En caso de que la autoridad conteste en sentido negativo la solicitud, deberá señalar las razones que motivaron su determinación.
 
@@ -3604,9 +3604,9 @@ Y RECURSO DE INCONFORMIDAD
 
 #### CAPÍTULO I · INSPECCION Y VIGILANCIA
 
-*REFORMADO, P.O. 09 DE OCTUBRE DE 2019*
-
 ###### Artículo 216.
+
+*REFORMADO, P.O. 09 DE OCTUBRE DE 2019*
 
 La Secretaría y los Municipios, en el ámbito de sus respectivas competencias, conforme a las disposiciones de esta Ley realizarán visitas de inspección periódicas para comprobar el cumplimiento de la misma, sus Reglamentos, Normas Oficiales Mexicanas, Normas Ambientales Estatales y demás ordenamientos aplicables en la materia, incluyendo todas aquellas disposiciones que se desprendan de los acuerdos o convenios que se suscriban entre la Federación, el Estado y/o los Municipios, que tiendan a la preservación del equilibrio ecológico y a la prevención y disminución de la contaminación ambiental. En su caso, podrán ordenar y ejecutar las medidas de seguridad y sanciones previstas en la presente Ley.
 
@@ -3708,9 +3708,9 @@ La autoridad competente podrá ordenar la realización de posteriores visitas de
 
 Si de dichas visitas se desprende que no se ha dado cumplimiento a las medidas previamente ordenadas, la autoridad competente impondrá las sanciones que correspondan, de conformidad con la presente Ley.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 230.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Cuando se detecte alguna presunta irregularidad de competencia federal, y la Secretaría o los Municipios, según sea el caso, determinen la existencia de elementos suficientes para configurar una infracción a las disposiciones ambientales que correspondan, podrán aplicar por sí, las medidas de seguridad que resulten necesarias para proteger el equilibrio ecológico y evitar daños al ambiente, sin perjuicio de las facultades que a la Federación competen en la materia, y en un término no mayor a 2-días hábiles, pondrán los hechos en conocimiento de la autoridad que corresponda y le remitirán copia de todo lo actuado; en caso de ser un asunto de competencia Municipal que atienda el Estado o viceversa, se actuará conforme al mismo procedimiento.
 
@@ -3718,9 +3718,9 @@ La autoridad responsable deberá de hacer del conocimiento de la autoridad que h
 
 #### CAPÍTULO II · MEDIDAS DE SEGURIDAD
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 231.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Cuando exista riesgo inminente de desequilibrio ecológico, riesgo ambiental, actividades riesgosas, daño o deterioro grave a los recursos naturales o casos de contaminación ostensible o con repercusiones peligrosas para los ecosistemas, sus componentes o para la salud de los seres vivos, la Secretaría o el Municipio correspondiente, en el ámbito de su competencia, fundada y motivadamente podrán ordenar alguna o algunas de las siguientes medidas de seguridad:
 
@@ -3738,9 +3738,9 @@ Las medidas de seguridad ordenadas por las autoridades competentes en caso de ri
 
 #### CAPÍTULO III · SANCIONES ADMINISTRATIVAS
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 232.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las violaciones a los preceptos de esta Ley, su Reglamento y las disposiciones que de ella emanen, constituyen infracciones administrativas y serán sancionadas por la Secretaría o los Municipios, en el ámbito de su respectiva competencia, sin perjuicio de las penas que correspondan cuando sean constitutivas de delitos.
 
@@ -3798,9 +3798,9 @@ Se considera reincidente al infractor que incurra más de una vez en conductas q
 
 En los casos de las infracciones administrativas establecidas en las fracciones I, II, IV, IX, X, XII, XVI, XVII, del artículo 236 se aplicará multa de cien a treinta mil veces el valor diario de la Unidad de Medida de Actualización, además de las que resulten.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2019*
-
 ###### Artículo 233.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2019*
 
 El plazo de prescripción para la aplicación de las sanciones será de diez años y empezará a computarse desde el día en que se hubiere cometido la infracción si fuera consumada, o desde que cesó; si fuera continúa.
 
@@ -3826,9 +3826,9 @@ En el caso de que el infractor realice las medidas correctivas o de urgente apli
 
 La autoridad correspondiente, por si o a solicitud del infractor podrá otorgar a éste, de acuerdo a los criterios que aquella establezca, la opción para pagar la multa o realizar inversiones equivalentes en la adquisición e instalación de equipo para evitar contaminación o en la protección, preservación o restauración del ambiente y los recursos naturales, siempre y cuando sea en beneficio de la comunidad y se garanticen las obligaciones del infractor, debiendo la autoridad justificar plenamente su decisión.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 236.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Se consideran conductas violatorias a la presente Ley, las siguientes:
 
@@ -3942,9 +3942,9 @@ La clausura temporal de las obras o actividades, se levantará hasta que se haya
 
 Cuando la gravedad de la infracción lo amerite, la autoridad competente solicitará la suspensión, revocación o cancelación de la concesión, permiso, licencia y en general de toda autorización expedida para la realización de la actividad o proceso que haya dado lugar a la infracción ante la autoridad correspondiente.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 240.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La Secretaría podrá promover ante las autoridades federales o locales competentes, con base en los estudios que haga para ese efecto, la limitación, suspensión o cancelación de la instalación o funcionamiento de industrias, comercios, servicios, desarrollos y fraccionamientos urbanos, turísticos o cualquier actividad que afecte o pueda afectar el ambiente, los recursos naturales o causar desequilibrio ecológico, daños a la salud de la población o de los seres vivos o pérdida de la biodiversidad, mediante el procedimiento administrativo que establece la presente Ley.
 
@@ -4138,9 +4138,9 @@ Para el desahogo del procedimiento en el que se ejerza la acción por daños al 
 
 En materia de responsabilidad por daños al ambiente serán competentes los jueces del Estado de Nuevo León, atendiendo a las disposiciones relativas a la distribución de competencias, por territorio y por cuantía que establecen las disposiciones correspondientes.
 
-*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 262.
+
+*REFORMADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Cuando por infracción a las disposiciones de esta Ley y demás ordenamientos aplicables en materia ambiental, se hubieren ocasionado daños o perjuicios, los afectados podrán solicitar a la Secretaría la formulación de un dictamen técnico al respecto, el cual tendrá valor de prueba, en caso de ser presentado en juicio. La Secretaría deberá dar respuesta a la petición señalada, dentro de los treinta días hábiles siguientes a la recepción de la solicitud.
 
@@ -4166,15 +4166,15 @@ Si los daños ambientes fueren reversibles, al responsable de este delito se le 
 
 Un daño se considerará irreversible cuando, con las tecnologías y conocimientos disponibles, no fuere posible recuperar el ambiente para volverlo al estado anterior al hecho punible.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2025*
-
 ###### Articulo 265.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2025*
 
 Para proceder penalmente por el delito previsto en este Capítulo y otras disposiciones de la materia, cualquier persona podrá interponer la denuncia correspondiente ante la Fiscalía General de Justicia del Estado de Nuevo León, la cual analizará la presunta conducta delictiva denunciada y resolverá lo conducente, conforme a los ordenamientos aplicables.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2025*
-
 ###### Articulo 266.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2025*
 
 La Secretaría proporcionará, en las materias de su competencia, los dictámenes técnicos o periciales que le sean solicitados por las personas denunciantes, el Ministerio Público o por las autoridades judiciales, con motivo de las denuncias presentadas por la comisión de delitos ambientales. La falta de respuesta de la Secretaría no impedirá la investigación de oficio de las conductas presuntamente delictivas.
 

@@ -554,9 +554,9 @@ Las relaciones de trabajo entre el INDEG y sus trabajadores se regirán por la L
 
 #### Capítulo Segundo · Del Sector Público
 
-(SE ADICIONA UNA SECCIÓN CON SUS CORREPONDIENTES ARTÍCULOS, P.O. EDICIÓN No. 39 ALCANCE V, DE FECHA MARTES 14 DE MAYO DE 2024)
-
 ##### Sección Primera Bis · Programa Becas Deportivas
+
+(SE ADICIONA UNA SECCIÓN CON SUS CORREPONDIENTES ARTÍCULOS, P.O. EDICIÓN No. 39 ALCANCE V, DE FECHA MARTES 14 DE MAYO DE 2024)
 
 ###### Artículo 32 Bis.
 
@@ -1262,9 +1262,9 @@ El INDEG presentará al Congreso del Estado un informe anual de los resultados a
 
 El Instituto del Deporte de Guerrero planeará y promoverá un programa específico para la población con discapacidad y los adultos mayores, con la finalidad de fomentar en las distintas regiones de la entidad actividades físicas y deportivas, en diversas modalidades, entre otras: Olimpiadas Especiales para personas con discapacidad y adultos mayores.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE II, VIERNES 12 DE JUNIO DE 2026*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE II, VIERNES 12 DE JUNIO DE 2026*
 
 El NDEG, en coordinación con los ayuntamientos del Estado de Guerrero, garantizará el acceso al deporte adaptado mediante programas de inclusión sustantiva.
 

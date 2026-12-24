@@ -575,49 +575,49 @@ Todo avicultor debe tramitar su registro ante la Secretaría y observar las disp
 
 Es facultad de la Secretaría, autoridades de salud y ambientales, señalar y autorizar el radio distante de los centros de población, para la instalación de las unidades de producción avícola.
 
-*Derogado P.O. 8519 “H”, 27-abril-2024*
-
 #### CAPÍTULO IV · Se deroga
 
 *Derogado P.O. 8519 “H”, 27-abril-2024*
 
 ###### ARTÍCULO 57.
 
-Se deroga.
-
 *Derogado P.O. 8519 “H”, 27-abril-2024*
+
+Se deroga.
 
 ###### ARTÍCULO 58.
 
-Se deroga.
-
 *Derogado P.O. 8519 “H”, 27-abril-2024*
+
+Se deroga.
 
 ###### ARTÍCULO 59.
 
-Se deroga.
-
 *Derogado P.O. 8519 “H”, 27-abril-2024*
+
+Se deroga.
 
 ###### ARTÍCULO 60.
 
-Se deroga.
-
 *Derogado P.O. 8519 “H”, 27-abril-2024*
+
+Se deroga.
 
 ###### ARTÍCULO 61.
 
-Se deroga.
-
 *Derogado P.O. 8519 “H”, 27-abril-2024*
+
+Se deroga.
 
 ###### ARTÍCULO 62.
 
-Se deroga.
-
 *Derogado P.O. 8519 “H”, 27-abril-2024*
 
+Se deroga.
+
 ###### ARTÍCULO 63.
+
+*Derogado P.O. 8519 “H”, 27-abril-2024*
 
 Se deroga.
 
@@ -685,9 +685,9 @@ XI. Las demás que le señale la presente Ley y demás disposiciones aplicables.
 
 #### CAPITULO II · DE LA MOVILIZACIÓN
 
-*Reformada P.O. 8007 “B”, 01-Junio-2019*
-
 ###### ARTÍCULO 69.
+
+*Reformada P.O. 8007 “B”, 01-Junio-2019*
 
 La Secretaría, tendrá la facultad exclusiva de autorizar, regular, controlar y expedir las guías de tránsito. La expedición podrá ser delegada a los ayuntamientos mediante la suscripción de los convenios de colaboración correspondientes; o a las asociaciones ganaderas legalmente constituidas, reconocidas y autorizadas, en los términos y condiciones que establezca esta Ley y su reglamento.
 
@@ -709,9 +709,9 @@ III. Certificado zoosanitario; y
 
 IV. Los demás que determine la Secretaría, su Reglamento y demás normas oficiales y disposiciones legales aplicables.
 
-*Reformada P.O. 8007 “B”, 01-Junio-2019*
-
 ###### ARTÍCULO 71.
+
+*Reformada P.O. 8007 “B”, 01-Junio-2019*
 
 La Guía de tránsito deberá cumplir con los requisitos que para tal efecto se establezcan en el Reglamento de la Ley.
 

@@ -21,15 +21,15 @@ congress_last_reform: '2026-08-28'
 
 #### CAPÍTULO I · Objeto de la Ley
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las disposiciones de esta Ley son de orden público y de observancia general en el territorio del Estado de Tlaxcala. Tienen por objeto regular la función estatal de organizar las elecciones para la renovación de los poderes Legislativo, Ejecutivo y Judicial, de los Tribunales de Justicia Administrativa y de Conciliación y Arbitraje, así como los ayuntamientos y presidencias de comunidad; así como lo relativo a los derechos político-electorales de las ciudadanas y los ciudadanos en el Estado de Tlaxcala. La renovación de los cargos se llevará a cabo mediante elecciones libres, auténticas y periódicas, bajo los principios de sufragio universal, libre, secreto y directo.
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2020*
 
 Son principios rectores de la función estatal electoral los de constitucionalidad, legalidad, certeza, autonomía, independencia, imparcialidad, equidad, objetividad, paridad, profesionalismo y máxima publicidad.
 
@@ -109,15 +109,15 @@ Para el desempeño de sus funciones, los órganos electorales establecidos por l
 
 El Instituto podrá celebrar los convenios que sean necesarios para la consecución de sus fines y cumplimiento de sus atribuciones y funciones.
 
-*REFORMADO, P.O. 03 DE JUNIO DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 03 DE JUNIO DE 2026*
 
 La ciudadanía y los partidos políticos, son corresponsables en propiciar condiciones de convivencia en las contiendas democráticas, las cuales serán libres de violencia política, a efecto de respetar plenamente los derechos político-electorales de las personas que se encuentren en una condición de vulnerabilidad y de discriminación histórica, social, política o cultural, derivada de razones de género; preferencias sexuales o religiosas, edad; o de sus circunstancias físico-motrices o de inteligencia diferenciada, y que, en consecuencia, sean expuestas o exhibidas públicamente a la estigmatización, la denigración, la degradación, el acoso, la intimidación, el uso de estereotipos y la exclusión intencional de las oportunidades propias de la ciudadanía.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 6 Bis.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Instituto, los partidos políticos, los comités de evaluación, las personas precandidatas y candidatas, deberán garantizar el principio de paridad de género en el ejercicio de sus derechos político electorales, así como el respeto a los derechos humanos de las mujeres.
 
@@ -133,9 +133,9 @@ Derechos y Obligaciones Político Electorales de los Ciudadanos
 
 #### CAPÍTULO I · Derechos y Obligaciones Fundamentales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE JUNIO DE 2026*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE JUNIO DE 2026*
 
 Son derechos político electorales de las ciudadanas y ciudadanos:
 
@@ -167,15 +167,15 @@ VIII. (DEROGADA, P.O. 03 DE JUNIO DE 2026)
 
 Los derechos mencionados anteriormente se ejercerán libres de violencia política contra las mujeres en razón de género y sin discriminación por origen étnico o nacional, género, edad, discapacidades, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otra que atente contra la dignidad humana o tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
-*REFORMADO, P.O. 03 DE JUNIO DE 2026*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 03 DE JUNIO DE 2026*
 
 Los derechos político electorales de las ciudadanas y ciudadanos serán protegidos y garantizados conforme a los principios de universalidad, interdependencia, indivisibilidad, progresividad e igualdad de derechos y se ejercerán libres de violencia política contra las mujeres en razón de género, sin discriminación por género, edad, discapacidades, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otra que atente contra la dignidad humana o tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los partidos políticos y las coaliciones garantizarán la igualdad de género en proporciones de cincuenta por ciento en candidaturas propietarias y suplentes en las elecciones ordinarias y extraordinarias de diputados locales y de ayuntamientos; dicha igualdad, deberán cumplir las planillas de candidatos independientes a los ayuntamientos, garantizando el principio de paridad de género previsto en la constitución federal; y los comités de evaluación observarán la paridad de género en la integración de los listados de las dos personas mejor evaluadas, según se trate para ocupar los cargos de Personas Juzgadoras.
 
@@ -187,9 +187,9 @@ Ningún partido político o coalición excederá del cincuenta por ciento de can
 
 #### CAPÍTULO II · Del Voto
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Votar es un derecho y una obligación de los ciudadanos que se ejerce para cumplir la función estatal de integrar los órganos jurisdiccionales, de gobierno y de representación popular.
 
@@ -261,9 +261,9 @@ III. Haber sido declarado en estado de interdicción.
 
 #### CAPÍTULO IV · Requisitos de Elegibilidad
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para ser Diputado Local, Gobernador, integrante de Ayuntamiento y presidente de comunidad, o Persona Juzgadora, además de los que señala la Constitución Local, deberán reunirse los requisitos siguientes:
 
@@ -299,9 +299,9 @@ El Instituto es un organismo público autónomo e independiente en su funcionami
 
 La autonomía e independencia del Instituto tienen carácter político, jurídico, administrativo, financiero y presupuestal, y se expresan en la facultad de resolver con libertad y con una estructura orgánica propia los asuntos de su competencia, sin interferencia de otros poderes, órganos públicos y particulares, salvo las que se deriven de los medios de control que establecen las Constituciones Federal y Local, esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Instituto es el depositario de la autoridad electoral de carácter político administrativo dentro del régimen interior del Estado: es responsable del ejercicio de la función estatal de preparación, organización, desarrollo, vigilancia y validez de los procesos de elección para renovar los poderes del Estado, y los Tribunales de Justicia Administrativa y de Conciliación y Arbitraje, los ayuntamientos y las presidencias de comunidad, y de la salvaguarda del sistema de partidos políticos y de los derechos político electorales de los ciudadanos; así como de los procesos de consulta ciudadana, de acuerdo con lo que prescriben la Constitución Federal, la Local y las leyes aplicables.
 
@@ -919,9 +919,9 @@ El reglamento respectivo que expida el Consejo General establecerá las funcione
 
 #### CAPÍTULO VIII · Junta General Ejecutiva
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Junta General Ejecutiva del Instituto será presidida por el Presidente del Consejo General y se integrará con el Secretario Ejecutivo y con los directores ejecutivos de Prerrogativas, Administración y Fiscalización, de Organización Electoral Capacitación y Educación Cívica, y de Asuntos Jurídicos, así como los titulares de las áreas técnicas de Informática, de Comunicación Social y Prensa, de Consulta Ciudadana y de Transparencia y Acceso a la Información y el titular de la Unidad Técnica de lo Contencioso Electoral.
 
@@ -1169,9 +1169,9 @@ La Contraloría General es el órgano de control interno del Instituto Tlaxcalte
 
 Para los efectos administrativos, el titular de la Contraloría tendrá el nivel equivalente a un área técnica, sin que ello afecte la autonomía que le otorga la Constitución Local.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 81.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 El titular de la Contraloría será designado por el Congreso con el voto de las dos terceras partes de sus miembros presentes, durará en su encargo cuatro años y podrá ser reelecto por un periodo más. El electo rendirá la protesta de ley ante el Congreso.
 
@@ -1275,9 +1275,9 @@ c) Sustraer, destruir, ocultar o utilizar indebidamente la documentación e info
 
 d) Conducirse con parcialidad en los procedimientos de supervisión e imposición de sanciones a que se refiere esta Ley.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 El Contralor General podrá ser sancionado conforme a lo establecido en la Ley de Responsabilidades de los Servidores Públicos para el Estado de Tlaxcala.
 
@@ -1551,15 +1551,15 @@ Las elecciones para ocupar cargos de Personas Juzgadoras se sujetarán al proced
 
 #### CAPÍTULO II · Etapas del Proceso Electoral
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2020*
 
 Proceso electoral es el conjunto de actos que realizan los órganos electorales, los partidos políticos y la ciudadanía, tendientes a renovar periódicamente a los poderes Ejecutivo y Legislativo, así como a los ayuntamientos y las presidencias de comunidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 112.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2026*
 
 El proceso electoral ordinario se iniciará mediante sesión solemne que se celebrará a más tardar el primer domingo del mes de diciembre del año anterior a la elección de que se trate y concluirá con la declaratoria de validez que realicen los órganos del Instituto o con la última resolución que emitan los órganos jurisdiccionales relativa a los medios de impugnación interpuestos.
 
@@ -1835,9 +1835,9 @@ Cualquier persona física o moral, podrá realizar y difundir encuestas, sondeos
 
 Registro de Candidatos y Plataformas Electorales
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
 
 Corresponde a los partidos políticos el derecho de solicitar el registro de candidaturas a la gubernatura, diputaciones locales, integrantes de los ayuntamientos y presidencias de comunidad.
 
@@ -1849,9 +1849,9 @@ Los partidos políticos no podrán postular candidaturas a presidencias de comun
 
 Los partidos políticos y las coaliciones deberán presentar su plataforma electoral, o en su caso, su propuesta de programa de gobierno común a más tardar quince días antes del inicio del periodo de registro de candidatos de que se trate, lo que será condición previa para el registro de sus candidatos.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
 
 Los plazos de registro de candidaturas serán los siguientes, en el año del proceso electoral de que se trate:
 
@@ -1907,9 +1907,9 @@ IV. Ocupación; y
 
 V. Clave de la credencial para votar.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
 
 Las solicitudes de registro de las candidaturas se acompañarán de los documentos originales siguientes:
 
@@ -1935,9 +1935,9 @@ IX. Las demás que establezcan otras disposiciones.
 
 El Instituto recibirá las solicitudes de registro y expedirá acuse de recibo, el que contendrá la fecha y hora de recepción de la solicitud y mención de cada uno de los documentos que se hubieren recibido.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
 
 El registro de candidaturas no procederá cuando:
 
@@ -1963,9 +1963,9 @@ Si de la revisión realizada se advierte que se omitió el cumplimiento de uno o
 
 Las solicitudes que se presenten dentro de las cuarenta y ocho horas anteriores al vencimiento del plazo de registro de candidatos no podrán ser objeto de requerimiento por escrito de parte del Instituto para subsanarse. En todo caso, el partido político, coalición o candidato podrá acompañar los documentos faltantes hasta antes del cierre del periodo de registro de candidatos de que se trate.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2026*
 
 El Consejo General resolverá sobre
 
@@ -2239,9 +2239,9 @@ c) Elección de integrantes de los ayuntamientos, por planillas y municipios; y
 
 d) Elección de presidentes de comunidad, en cada una de las comunidades, excepto los casos en que se eligen por usos y costumbres.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 181 Bis.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los gastos de las candidatas y candidatos a integrantes del Poder Judicial del Estado, en función del tipo de elección a que se trate, los cuales no podrán ser superiores al límite de aportaciones individuales que pueden realizar las personas candidatas independientes a diputaciones.
 
@@ -2927,9 +2927,9 @@ Los partidos políticos y las coaliciones deberán registrar, en el conjunto de 
 
 En ningún caso un partido político podrá tener más de quince diputados por ambos principios.
 
-(NOTA: EL 3 DE DICIEMBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE DICIEMBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).
-
 ###### Artículo 256.
+
+(NOTA: EL 3 DE DICIEMBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE DICIEMBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).
 
 Para hacer la declaratoria de los partidos políticos estatales y nacionales que no obtuvieron por lo menos tres por ciento de la votación total válida en cualquiera de las elecciones que se celebren para Gobernador, Diputados locales Y AYUNTAMIENTOS por el principio de mayoría relativa, el Consejo General se regirá por el procedimiento siguiente:
 
@@ -3025,9 +3025,9 @@ Al partido político o Candidatos Independientes cuya planilla obtenga el mayor 
 
 Para realizar la asignación de regidurías se atenderá el orden de prelación en que aparecen los candidatos en la planilla de cada partido político o de candidatos independientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 271.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 En la misma sesión prevista en el artículo 245 de esta Ley y una vez concluidos los cómputos de gobernador y de asignación de diputaciones de representación proporcional, el Consejo General realizará el procedimiento de asignación de regidurías de representación proporcional, mismo que se desarrollará conforme a la fórmula de dos rondas y los métodos de cociente electoral y resto mayor:
 
@@ -4535,9 +4535,9 @@ III. A partir de que la Comisión de Quejas y Denuncias reciba la denuncia, empe
 
 IV. Fuera de los procesos electorales, las denuncias serán interpuestas ante la Comisión de Quejas y Denuncias.
 
-*ADICIONADO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 390. Bis.
+
+*ADICIONADO, P.O. 17 DE AGOSTO DE 2020*
 
 En los procedimientos relacionadas (sic) con violencia política contra las mujeres en razón de género la Comisión de Quejas y Denuncias, instruirá el procedimiento, y resolverá sobre las medidas cautelares y de protección que fueren necesarias.
 
@@ -4607,13 +4607,13 @@ Para ello, deberá contar con una Unidad especializada que coadyuve a tener los 
 
 A falta de disposición expresa en el presente Capítulo, serán de aplicación supletoria, en lo conducente, las reglas de sustanciación y resolución del procedimiento sancionador previsto en esta Ley y en la Ley del Sistema de Medios de Impugnación en Materia Electoral para el Estado de Tlaxcala.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE AGOSTO DE 2020*
-
 #### CAPÍTULO IV BIS · De las Medidas Cautelares y de Reparación
 
-*ADICIONADO, P.O. 17 DE AGOSTO DE 2020*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE AGOSTO DE 2020*
 
 ###### Artículo 392 Bis.
+
+*ADICIONADO, P.O. 17 DE AGOSTO DE 2020*
 
 Las medidas cautelares que podrán ser ordenadas por infracciones que constituyan violencia política contra las mujeres en razón de género, son las siguientes:
 
@@ -4627,9 +4627,9 @@ d) Ordenar la suspensión del cargo partidista, de la persona agresora, e (sic)
 
 e) Cualquier otra requerida para la protección de la mujer víctima, o quien ella solicite.
 
-*ADICIONADO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 392 Ter.
+
+*ADICIONADO, P.O. 17 DE AGOSTO DE 2020*
 
 En la resolución de los procedimientos sancionadores, por violencia política en contra de las mujeres por razón de género, la autoridad resolutora deberá considerar ordenar las medidas de reparación integral que correspondan considerando al menos las siguientes:
 
@@ -4653,9 +4653,9 @@ Toda acción u omisión realizada por cualquiera de los integrantes de los órga
 
 La sustanciación del procedimiento respectivo se hará por el Contralor General del Instituto, en los términos del Capítulo siguiente y de los lineamientos que al efecto emitan el Consejo General y el Contralor General.
 
-*ADICIONADO CONTENIDO EN LOS ARTÍCULOS DEL 395 AL 458, P.O. 23 DE DICIEMBRE DE 2024*
-
 ## LIBRO SEXTO · De la Integración del Poder Judicial del Estado, del Tribunal de Justicia Administrativa y del Tribunal de Conciliación y Arbitraje
+
+*ADICIONADO CONTENIDO EN LOS ARTÍCULOS DEL 395 AL 458, P.O. 23 DE DICIEMBRE DE 2024*
 
 ### TÍTULO PRIMERO · De la Participación de la Ciudadanía en la Renovación del Poder Judicial del Estado
 
@@ -4697,9 +4697,9 @@ V. Asignación de cargos, y
 
 VI. La entrega de constancias de mayoría y declaración de validez de la elección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 399.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2026*
 
 La etapa de preparación de la elección inicia con la primera sesión que el Consejo General celebre a más tardar el primer domingo del mes de diciembre del año anterior a la elección, y concluye al iniciarse la jornada electoral.
 

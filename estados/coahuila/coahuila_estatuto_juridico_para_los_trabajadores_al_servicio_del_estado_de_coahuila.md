@@ -22,9 +22,9 @@ Las relaciones laborales entre los Organismos Públicos Autónomos y sus trabaja
 
 Las entidades paraestatales y los organismos públicos no estarán sujetos a las disposiciones de este Estatuto, salvo que en su decreto de creación, legislación específica o normativa interna se disponga expresamente lo contrario.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE JULIO DE 2007*
-
 ###### ARTÍCULO 2o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE JULIO DE 2007*
 
 El trabajo es un derecho y un deber social. No es un artículo de comercio y debe ejercerse con respeto a las libertades y a la dignidad de la persona que lo presta.
 
@@ -52,15 +52,15 @@ Es interés social, promover y vigilar la capacitación y el adiestramiento, as�
 
 El funcionamiento de dichas Comisiones se normará de acuerdo a los Reglamentos Internos que ellas emitan.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTÍCULO 3o.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 Para los efectos de este Estatuto, la relación jurídica se entiende establecida entre las dependencias y entidades de los Poderes del Estado, y las personas trabajadoras a su servicio, con excepción del Poder Judicial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 4o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Siendo las personas titulares de las dependencias e instituciones citadas quienes las representan, exclusivamente para los efectos de este Estatuto.
 
@@ -90,9 +90,9 @@ En el caso de los municipios y los organismos públicos autónomos y descentrali
 
 Son irrenunciables los derechos que la presente ley otorga a los trabajadores.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 5o BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Para los efectos de este Estatuto, se entenderá por:
 
@@ -114,21 +114,21 @@ VII. TRIBUNAL: El Tribunal de Conciliación y Arbitraje del Estado de Coahuila d
 
 Las actuaciones y certificaciones que hubieren de hacerse con motivo de la aplicación de las disposiciones contenidas en la presente Ley no causarán impuesto alguno.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 En todo lo no previsto por esta Ley o disposiciones especiales, se aplicarán supletoriamente y en su orden, la Ley Federal de los Trabajadores al Servicio del Estado Reglamentaria del Apartado B del artículo 123 Constitucional, la Ley Federal del Trabajo, el Código de Procedimientos Civiles del Estado de Coahuila, la costumbre, el uso y los principios generales de Derecho.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 Para la interpretación de las normas de trabajo se tomarán en consideración las finalidades del Apartado "B" del artículo 123 de la Constitución General de la República.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 9o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Son garantías sociales de las personas trabajadoras en la forma y términos que determina este Estatuto, las siguientes:
 
@@ -176,9 +176,9 @@ XVII.- Las trabajadoras mujeres tienen derecho a descansos por gravidez y lactan
 
 XVIII.- Las demás que señale esta Ley.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 12 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 9 BIS.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 12 DE ABRIL DE 2019*
 
 Los procesos de selección, contratación y promoción de personal que realicen las y los empleadores deberán cumplirse con criterios de igualdad y no discriminación, considerando las habilidades y capacidades de las candidaturas.
 
@@ -188,9 +188,9 @@ No se considerarán discriminatorias las distinciones, exclusiones o preferencia
 
 Es de interés social garantizar un ambiente laboral libre de discriminación y de violencia, promover y vigilar la capacitación, la formación para y en el trabajo, la certificación de competencias laborales, la productividad y la calidad en el trabajo, la sustentabilidad ambiental, así como los beneficios que estas deban generar tanto a las personas trabajadoras como las dependencias.
 
-*ADICIONADA, P.O. 12 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 9 BIS 1.
+
+*ADICIONADA, P.O. 12 DE ABRIL DE 2019*
 
 Las dependencias y entidades de los Poderes del Estado, en el ámbito de sus respectivas competencias, propiciarán la contratación dentro de su planta laboral de personas con discapacidad y adultos mayores que reúnan las condiciones y los requisitos que para esos puestos señala cada una de las dependencias y entidades.
 
@@ -206,21 +206,21 @@ En el caso de las dependencias a cargo de la seguridad pública o protección ci
 
 #### CAPITULO I · DISPOSICIONES GENERALES.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2020) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2020) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Trabajador es toda persona física mayor de 15 años de edad que presta un servicio físico, intelectual o de ambos géneros a los Poderes del Estado, en virtud de nombramiento expedido legalmente o por figurar en las nóminas de trabajadores temporales.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 Los trabajadores de base deberán ser de nacionalidad mexicana y sólo podrán ser sustituidos por extranjeros cuando no existan mexicanos que puedan desarrollar el servicio respectivo. La sustitución será decidida por los titulares a que se refiere el artículo 4o. de la presente Ley.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las personas trabajadoras son:
 
@@ -234,15 +234,15 @@ IV. Eventuales o temporales, y
 
 V. Interinas.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Al crearse categorías o cargos no comprendidos en el Capítulo III de este Título, la clasificación de base, base sindicalizado o de confianza que les corresponda, se determinará expresamente por la disposición legal que formalice su creación y por las funciones que realicen.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 13 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Se consideran trabajadores o trabajadoras eventuales o temporales aquellas que ocupan una plaza por tiempo determinado, ya sea con motivo de una necesidad transitoria del servicio, para la ejecución de funciones específicas o durante un periodo previamente establecido en el contrato respectivo.
 
@@ -252,9 +252,9 @@ Serán personas servidoras públicas interinas, aquellas que presten sus servici
 
 Este nombramiento no genera derechos escalafonarios ni definitividad y cesa automáticamente al momento en que se reincorpore la persona titular o se cubra la plaza de forma definitiva.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Quedan excluidas del régimen de este Estatuto:
 
@@ -272,9 +272,9 @@ IV. Las personas trabajadoras del Poder Judicial.
 
 TRABAJADORES DE BASE Y DE BASE SINDICALIZADOS.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Son trabajadores:
 
@@ -282,9 +282,9 @@ a).- De base: los que desempeñan cargos o puestos no enumerados en el Capítulo
 
 b).- De base sindicalizados: los que desempeñan cargos o puestos no enumerados en el Capítulo III de este Título y pertenecen al Sindicato Único de Trabajadores al Servicio del Gobierno del Estado.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La persona trabajadora de base podrá ser cambiada de adscripción, haciéndolo de su conocimiento y del sindicato correspondiente en caso de estar sindicalizada. El cambio de adscripción únicamente podrá ordenarse por las siguientes causas:
 
@@ -304,17 +304,17 @@ II. La o el empleador deberá hacer los trámites correspondientes, con la premu
 
 Cuando el cambio de adscripción implique también cambio de localidad, la notificación deberá hacerse con treinta días naturales de anticipación, tanto a la persona trabajadora como, en su caso, al sindicato correspondiente.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 En el caso de las personas trabajadoras de nuevo ingreso, su inamovilidad procederá hasta transcurridos seis meses de servicios sin nota desfavorable en su expediente, siempre y cuando se les haga entrega de un nombramiento definitivo a una plaza de base o base sindicalizada, o de su reincorporación a plaza de base o plaza de base sindical mediante solicitud de basificación realizada por el sindicato que corresponda.
 
 No adquirirán la calidad de personas trabajadoras de base, las eventuales o temporales, las personas interinas, de confianza, ni aquellas que sean contratadas para obra o por tiempo determinado, aún cuando la prestación del servicio se prolongue más de seis meses y por varias ocasiones.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2017) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2017) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 En caso de despido injustificado, el trabajador de base o de base sindicalizado tendrá derecho a optar por la reinstalación en su trabajo o por la indemnización de tres meses de salario, a razón del que corresponda a la fecha en que se realice el pago.
 
@@ -326,21 +326,21 @@ Si al término del plazo señalado en el párrafo anterior no ha concluido el pr
 
 Cuando la persona trabajadora de base interponga demanda por despido injustificado y solicite la reinstalación, la plaza que ocupaba no podrá ser asignada a otra persona mientras se resuelve el procedimiento correspondiente, sin perjuicio de que pueda cubrirse provisionalmente si así lo requiere el servicio.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los trabajadores de base y de base sindicalizados sólo podrán ser suspendidos o cesados por causa justificada en los términos que fija la Ley.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Cuando la persona trabajadora de base sindicalizada ocupe un puesto de confianza en alguna dependencia de la o el empleador, su plaza de base quedará en reserva y conservará el derecho a reincorporarse a ella en cualquier momento.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 20 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La persona trabajadora de base sindicalizada que obtenga licencia sin goce de sueldo para ocupar un puesto de confianza conservará el derecho a reincorporarse a su plaza de origen, conforme a lo previsto en el artículo 139 del presente Estatuto.
 
@@ -358,17 +358,17 @@ Si la persona trabajadora no manifiesta su decisión dentro del plazo establecid
 
 En todos los casos, el empleador deberá informar por escrito a la Unidad Administrativa correspondiente y, en su caso, al sindicato, sobre la continuidad o terminación del nombramiento, al menos quince días naturales antes de su vencimiento.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 En ningún caso el cambio de titulares de una dependencia afectará a los trabajadores de base y de base sindicalizados, excepto cuando se trate de la aplicación de alguna de las sanciones establecidas por esta Ley.
 
 #### CAPITULO III · TRABAJADORES DE CONFIANZA.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La categoría de persona trabajadora de confianza depende de la naturaleza de las funciones desempeñadas y no de la designación que se dé al puesto.
 
@@ -438,9 +438,9 @@ Las mujeres disfrutan de los mismos derechos y tienen las mismas obligaciones qu
 
 Los propósitos fundamentales de las modalidades consignadas en este capítulo para el trabajo de las mujeres, consisten en cuidar con mayor esmero su salud, proteger la maternidad en relación tanto a la madre como al niño y facilitarles el cuidado del hogar en beneficio de la sociedad mexicana.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las mujeres trabajadoras pueden ser de base, de base sindicalizadas o de confianza, según el puesto que desempeñan, para lo cual se estará a lo dispuesto por los Capítulos II y III de este Título.
 
@@ -456,9 +456,9 @@ Son labores peligrosas o insalubres las que, por naturaleza del trabajo, o las c
 
 Cuando las mujeres presten sus servicios durante la jornada mixta, durante las horas del período nocturno deberán tomarse las medidas necesarias para que se cumplan los fines del artículo 27.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las madres trabajadoras tendrán los siguientes derechos:
 
@@ -492,9 +492,9 @@ a) Cuando requieran atender médicamente a sus hijas o hijos, previa acreditaci�
 
 b) Cuando sean víctimas de violencia y su asistencia al centro de trabajo represente un riesgo para su integridad personal o la de sus hijas o hijos menores de edad. Podrá otorgarse un permiso de hasta cinco días hábiles, presentando copia simple de la denuncia, orden de protección o cualquier otro medio fehaciente. Una vez superado el riesgo, deberá informarse a la dependencia mediante escrito libre, constancia o reincorporación laboral.
 
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2011*
-
 ###### ARTICULO 32 bis.
+
+*ADICIONADO, P.O. 1 DE FEBRERO DE 2011*
 
 La mujer trabajadora gozará de un día de licencia al año, para realizarse los exámenes médicos necesarios para la prevención y/o detección del cáncer, para lo cual deberá dar aviso con una semana de anticipación sobre la cita al ginecólogo.
 
@@ -502,9 +502,9 @@ Una vez que se hayan realizado los exámenes médicos correspondientes, la mujer
 
 Derivado de la cita mencionada en el párrafo primero, se podrá aumentar un día más de licencia al año, en caso de que el ginecólogo lo considere necesario, para lo cual deberá exhibir la carta médica con la justificación correspondiente y el comprobante médico que lo acredite.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 32 BIS 1.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las mujeres trabajadoras menstruantes a quienes se les diagnostique con endometriosis severa o dismenorrea primaria o secundaria en grado incapacitante, podrán ausentarse hasta dos días, sustituyéndolos por trabajo a distancia, mediante el uso de las tecnologías de información y de la comunicación.
 
@@ -522,9 +522,9 @@ Las madres trabajadoras que tengan hijos menores de 14 años, por ningún motivo
 
 #### CAPITULO V · TRABAJO DE LOS MENORES.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2020*
 
 Queda prohibido el empleo de personas menores de 15 años en el Gobierno del Estado.
 
@@ -564,15 +564,15 @@ En todo lo referente al trabajo de personas menores de edad, se aplicarán las d
 
 #### CAPITULO I · DE LOS EFECTOS DEL NOMBRAMIENTO.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 El nombramiento es el instrumento jurídico que formaliza la relación de trabajo entre la dependencia o entidades y el trabajador.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las personas trabajadoras prestarán sus servicios en virtud de nombramiento expedido por la persona funcionaria facultada expresamente por la ley para otorgarlo.
 
@@ -586,9 +586,9 @@ III. Nombramiento temporal o por obra determinada: Aquel que se otorga por tiemp
 
 IV. Nombramiento provisional: Aquel que se otorga para cubrir temporalmente una plaza ocupada por persona titular, cuando dicha ausencia supere los seis meses, manteniéndose la expectativa de retorno de la persona titular.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 El hecho de que la persona trabajadora aparezca en las nóminas físicas de la o el empleador, o que se le expidan comprobantes fiscales digitales por internet por concepto de salario, equivale a la existencia de un nombramiento, y se considera aceptado cuando se presta el servicio correspondiente.
 
@@ -654,9 +654,9 @@ V. Cuando esté sujeto a proceso ante el Tribunal de Conciliación y Arbitraje.
 
 #### CAPITULO III · DE LA TERMINACION DE LOS EFECTOS DEL NOMBRAMIENTO.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2025) (REFORMADO, PRIMER PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2025) (REFORMADO, PRIMER PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Ninguna persona trabajadora de base o de base sindicalizado podrá ser cesado sino por justa causa; en consecuencia, el nombramiento o designación de las y los trabajadores de base o de base sindicalizados sólo dejará de surtir efecto, sin responsabilidad para las dependencias, por las siguientes causas:
 
@@ -712,9 +712,9 @@ En el caso de que la terminación sea justificada, la persona trabajadora no tie
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 48 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Para los supuestos previstos en la fracción VI del artículo anterior, la persona titular del área o la persona servidora pública que, conforme a las disposiciones legales o administrativas de la o el Empleador, esté facultada para ello, procederá a levantar acta administrativa en la que se harán constar los hechos que motivan la terminación, oyéndose a la persona trabajadora siempre que se encuentre presente en el centro de trabajo. De tratarse de una persona trabajadora de base sindicalizada, intervendrá la representación sindical.
 
@@ -748,9 +748,9 @@ En el caso del párrafo anterior, se tendrá al trabajador con licencia sin goce
 
 Las condiciones de trabajo en ningún caso podrán ser inferiores a las fijadas en esta Ley y deberán ser proporcionadas de acuerdo a la importancia de los servicios e iguales para trabajos iguales.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las condiciones generales de trabajo serán fijadas por las personas titulares de cada dependencia habiendo escuchado al sindicato respectivo, al inicio del período constitucional de cada uno de los Poderes del Estado.
 
@@ -828,9 +828,9 @@ Las jornadas máximas señaladas en el Artículo anterior se reducirán, cuando 
 
 Cuando el trabajador labore en forma continua cualquiera de las jornadas máximas, disfrutará de media hora de descanso para tomar sus alimentos que se computará como tiempo de trabajo efectivo.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Cuando por circunstancias especiales deban aumentarse las horas de la jornada ordinaria, este trabajo será considerado como extraordinario y no podrá exceder de tres horas diarias, ni realizarse más de tres veces consecutivas, ni más de tres veces en una semana. Dicho tiempo se pagará conforme a lo establecido en el artículo 75 de este Estatuto.
 
@@ -848,9 +848,9 @@ Las horas a que se refiere el párrafo anterior, se pagarán con una cantidad ig
 
 Serán días de descanso obligatorio los que señale el Calendario Oficial del Gobierno del Estado.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Por cada cinco días de trabajo disfrutará la persona trabajadora de dos días de descanso, cuando menos, con goce de salario íntegro.
 
@@ -860,9 +860,9 @@ En los trabajos que requieran una labor continua, el sindicato y los titulares d
 
 #### CAPITULO IV · VACACIONES
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 67.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los trabajadores que tengan más de seis meses de prestar sus servicios de manera continua, tendrán derecho a dos períodos anuales de vacaciones pagadas, de cuando menos diez días hábiles cada uno, los cuales en su totalidad no podrán ser de más de treinta días hábiles consecutivos.
 
@@ -872,9 +872,9 @@ Por cada cinco años de servicios continuos el Período de vacaciones se aumenta
 
 Las vacaciones deberán concederse y disfrutarse dentro de los seis meses siguientes al vencimiento del período correspondiente. Los trabajadores deberán recabar de las dependencias respectivas encargadas del control del personal en cada uno de los poderes, una constancia que certifique su antigüedad y de acuerdo con ella, el período de vacaciones que les corresponda. La fecha en que deberán disfrutarlas será fijada de común acuerdo por los titulares de la dependencia y el trabajador, teniendo en cuenta las necesidades del servicio.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 69.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Una vez definida la fecha del período de vacaciones que disfrutará el trabajador, el titular de la dependencia la comunicará a la Secretaría de Finanzas del Estado y a las áreas administrativas correspondientes.
 
@@ -882,9 +882,9 @@ Una vez definida la fecha del período de vacaciones que disfrutará el trabajad
 
 El sueldo que corresponda a los trabajadores durante el período de vacaciones, les será liquidado con anticipación del mismo.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las vacaciones no podrán compensarse con una remuneración, sino que la persona trabajadora deberá disfrutar de ellas.
 
@@ -892,9 +892,9 @@ Cuando por necesidades del servicio, enfermedad debidamente comprobada o acciden
 
 El derecho a vacaciones es irrenunciable y no se pierde por causas ajenas a la voluntad de la persona trabajadora.
 
-*ADICIONADO, 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 71 BIS.
+
+*ADICIONADO, 05 DE DICIEMBRE DE 2025*
 
 Las personas trabajadoras tendrán derecho a una prima no menor de veinticinco por ciento sobre los salarios que les correspondan durante el período de vacaciones.
 
@@ -908,9 +908,9 @@ El salario es la retribución que debe pagarse al trabajador a cambio de los ser
 
 El salario será uniforme para cada una de las categorías de trabajadores y será fijado en el Presupuesto de Egresos del Gobierno del Estado, sin que su cuantía pueda ser disminuida durante la vigencia de éste.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El plazo para el pago del salario no será mayor de quince días y se efectuará en el domicilio oficial de la dependencia o en el lugar donde los trabajadores presten sus servicios, en día laborable, ya sea durante las horas de trabajo o inmediatamente después de su terminación, debiendo hacerse precisamente en moneda del curso legal, en cheque o en pago por medios electrónicos.
 
@@ -918,9 +918,9 @@ El plazo para el pago del salario no será mayor de quince días y se efectuará
 
 Las horas extraordinarias de trabajo se pagarán con un ciento por ciento más del salario asignado a las horas de jornada ordinaria.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 Cuando por necesidad del servicio se labore en días de descanso, las horas de trabajo extraordinarias se pagarán con un cien por ciento más del salario que corresponde al trabajador en los días ordinarios de trabajo.
 
@@ -940,17 +940,17 @@ En los días de descanso y en las vacaciones a que se refieren los artículos 65
 
 En los casos de los riesgos profesionales o no profesionales, los trabajadores tendrán derecho a percibir el salario en los términos que señala el título sexto de esta Ley.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las personas trabajadoras tendrán derecho a un aguinaldo anual equivalente a quince días de salario por lo menos y deberá pagarse dentro de los primeros veinte días del mes de diciembre.
 
 Las personas trabajadoras que no hayan cumplido el año de servicio tendrán derecho a que se les pague esta prestación en proporción al tiempo trabajado.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 81 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Aún y cuando el tabulador salarial u otros instrumentos establezcan el pago de prestaciones superiores a las estipuladas en el presente estatuto, esta obligación estará sujeta a la disponibilidad presupuestal y financiera de la o el empleador.
 
@@ -958,9 +958,9 @@ Aún y cuando el tabulador salarial u otros instrumentos establezcan el pago de 
 
 El salario de los trabajadores no es susceptible de embargo judicial o administrativo, excepto en los casos prevenidos por el artículo siguiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Solo podrán hacerse retenciones, descuentos o deducciones al salario de las personas trabajadoras cuando se trate:
 
@@ -984,9 +984,9 @@ VII. Del pago de indemnizaciones determinadas por una condena, laudo o sentencia
 
 El monto total de los descuentos aplicables conforme a las fracciones I, II y VII no podrá exceder del treinta por ciento del salario neto de la persona trabajadora. Quedan excluidos de este límite los descuentos contemplados en las fracciones III, IV, V y VI.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 84.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 En caso del fallecimiento del trabajador y si éste no ha designado beneficiarios, tendrán derecho a percibir las prestaciones e indemnizaciones pendientes de cubrirse, ejercitar las acciones y continuar los juicios sin necesidad de proceso sucesorio:
 
@@ -1014,9 +1014,9 @@ VI.- En el caso de que no concurra ninguna de las personas mencionadas en las fr
 
 #### CAPITULO I · DE LAS OBLIGACIONES DE LOS TRABAJADORES.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Son obligaciones de las personas trabajadoras al servicio del Estado:
 
@@ -1070,9 +1070,9 @@ XXIV. Las demás que establezca este Estatuto y demás disposiciones legales apl
 
 #### CAPITULO II · DE LAS OBLIGACIONES DE LAS DEPENDENCIAS.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Son obligaciones de las y los empleadores:
 
@@ -1222,9 +1222,9 @@ XXIII. Las demás que establezcan este Estatuto y otras disposiciones legales ap
 
 Los titulares de las dependencias no podrán intervenir en forma alguna en el régimen interno del sindicato, ni ejecutar cualquier acto que restrinja a los trabajadores los derechos que otorgan las leyes.
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 87 Bis.
+
+*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2019*
 
 Los beneficiarios del trabajador que tenga la calidad de persona desaparecida de conformidad con la ley de la materia, durante los cinco meses siguientes a la fecha de presentación de la denuncia, reporte o queja de su desaparición, conservarán el derecho a recibir la asistencia médica, de maternidad, quirúrgica, farmacéutica y hospitalaria que sea necesaria, en términos de las disposiciones aplicables, salvo que las leyes dispongan lo contrario.
 
@@ -1236,9 +1236,9 @@ Cuando a favor del trabajador, se decrete la declaración especial de ausencia, 
 
 #### CAPITULO I · RIESGOS DE TRABAJO.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTICULO 88.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 Los riesgos de trabajo se regirán por lo dispuesto en la Ley Federal de los Trabajadores al Servicio del Estado Reglamentaria del Apartado B del Artículo 123 Constitucional, aplicándose supletoriamente la Ley Federal del Trabajo y la Constitución Política del Estado de Coahuila.
 
@@ -1254,9 +1254,9 @@ II.- Si al vencer la licencia con goce de sueldo continúa la incapacidad, se pr
 
 Las licencias serán continuas o discontinúas, una sola vez cada año, contando a partir del momento en que se tomó posesión del puesto.
 
-*ADICIONADO CON SUS ARTÍCULADOS, P.O. 05 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO III · DEL PERMISO DE LA PREJUBILACIÓN
+
+*ADICIONADO CON SUS ARTÍCULADOS, P.O. 05 DE DICIEMBRE DE 2025*
 
 ###### ARTÍCULO 89 BIS.
 
@@ -1300,15 +1300,15 @@ El sindicato tendrá su central en la Capital del Estado, así como secciones re
 
 Se podrá reconocer la existencia de un sindicato en las entidades paraestatales, siempre y cuando se reúnan los requisitos legales que se establecen para el Sindicato de la Administración Estatal Central.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 91 bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El sindicato de trabajadores al servicio de los tres Poderes del Gobierno del Estado, se denomina Sindicato Único de Trabajadores al Servicio del Gobierno del Estado, sin perjuicio de lo previsto en el primer párrafo del artículo 91 de esta ley.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Todos los trabajadores de base tienen derecho a formar parte del sindicato; salvo que fueren expulsados o pretendan afiliarse a alguna fracción sindical dentro del mismo gobierno.
 
@@ -1316,9 +1316,9 @@ Todos los trabajadores de base tienen derecho a formar parte del sindicato; salv
 
 Los trabajadores de confianza no podrán formar parte del Sindicato y si pertenecieren a éste por haber sido trabajadores de base, quedarán en suspenso todas sus obligaciones y derechos sindicales mientras desempeñan el cargo de confianza.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 94.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El sindicato tendrá pleno derecho a redactar y aprobar sus estatutos y reglamentos, elegir libremente a sus representantes, en la forma que lo determinen, organizar su administración y sus actividades, y formular su programa de acción.
 
@@ -1348,9 +1348,9 @@ Si transcurrido un plazo de dos meses a partir de la fecha de presentación de l
 
 El registro del Sindicato y de su directiva, produce efectos ante todas las autoridades.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 99.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El registro del Sindicato se cancelará:
 
@@ -1362,23 +1362,23 @@ III.- Cuando apareciere diversa agrupación sindical que fuere mayoritaria. En e
 
 La solicitud de cancelación podrá hacerse por cualquier persona interesada y el Tribunal, en los casos de conflicto entre dos organizaciones que pretendan ser mayoritarias, ordenará desde luego el recuento correspondiente y resolverá de plano el asunto.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 100 bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La expulsión a que se refiere el artículo anterior, también podrá dictarse por acuerdo de las dos terceras partes de los delegados sindicales designados en el congreso estatal, cuya convocatoria haya comprendido en la orden del día la expulsión y previa defensa del acusado.
 
 ARTICULO 100.- Los trabajadores que por su mala conducta o falta de solidaridad, fueren expulsados del Sindicato, perderán, por ese solo hecho, todos los derechos sindicales que esta Ley les concede. La expulsión sólo podrá dictarse por acuerdo de las dos terceras partes de los miembros del Sindicato en asamblea especial, cuya convocatoria haya comprendido en la orden del día la expulsión previa defensa del acusado.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 101.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La duración del periodo del Comité Directivo Estatal estará prevista en los acuerdos que se tomen en el seno del Congreso Estatal.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 102.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los integrantes del Comité Directivo Estatal y de las secciones regionales no podrán ser reelectos para el mismo cargo en el período inmediato.
 
@@ -1386,9 +1386,9 @@ Los integrantes del Comité Directivo Estatal y de las secciones regionales no p
 
 No podrán formar parte de la directiva del sindicato los trabajadores menores de 16 años, ni los extranjeros.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 104.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Sindicato celebrará congresos, convenciones y plenos, cuando menos una vez al año, a través del Comité Directivo Estatal, en donde la directiva rendirá cuenta completa y detallada de la administración del patrimonio sindical, haciéndose constar en el acta que al efecto se levante. Esta obligación no es dispensable.
 
@@ -1468,9 +1468,9 @@ III.- Por que deje de reunir los requisitos señalados por esta Ley; y
 
 IV.- Por determinación del Tribunal de Conciliación y Arbitraje prevista en el artículo 109.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTICULO 113.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 En caso de disolución del Sindicato por cualquiera de las causas señaladas en el Artículo anterior, una vez cubierto el importe del pasivo, el remanente que resulte será entregado en forma equitativa a todos los miembros activos del Sindicato.
 
@@ -1482,27 +1482,27 @@ Las remuneraciones que se paguen a los directivos y empleados del Sindicato y en
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El presente Título es aplicable a los trabajadores de base y de base sindicalizados en la forma y términos que establece.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Escalafón es el sistema organizado en cada dependencia o entidad pública estatal conforme a las bases establecidas en este Título, para efectuar las promociones de ascensos de los trabajadores de base y de base sindicalizados, y autorizar las permutas.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Se expedirán las disposiciones legales de escalafón para los trabajadores de base y de base sindicalizados que integran los tres Poderes del Gobierno del Estado, de conformidad con las bases establecidas en este Título.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Son factores escalafonarios:
 
@@ -1530,9 +1530,9 @@ e).- Por antigüedad: los años de servicio prestados al Gobierno del Estado, y
 
 f).- Por participación sindical: el cumplimiento de comisiones de trabajo y asistencia a eventos de carácter sindical, cuando el trabajador forme parte del sindicato.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 119.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los factores escalafonarios se calificarán a través de los sistemas adecuados de registro y evaluación que señalen las disposiciones legales respectivas.
 
@@ -1540,9 +1540,9 @@ Los factores escalafonarios se calificarán a través de los sistemas adecuados 
 
 El procedimiento para resolver las permutas de empleos, así como las inconformidades de los trabajadores afectados por alguna resolución de la Comisión Mixta de Escalafón, será previsto en el Reglamento.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los trabajadores de cada dependencia y/o entidad pública estatal se clasificarán conforme a las categorías y denominaciones señaladas en el reglamento correspondiente y establecidas en el Presupuesto de Egresos.
 
@@ -1552,15 +1552,15 @@ Los trabajadores de cada dependencia y/o entidad pública estatal se clasificar�
 
 COMISIONES U ÓRGANOS DE ESCALAFON
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 122.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El órgano legalmente facultado para intervenir en la formación, manejo y movimientos escalafonarios de los trabajadores de base y de base sindicalizados de los tres Poderes que integran el Gobierno del Estado, será una comisión u órgano de escalafón, el cual funcionará de acuerdo a las disposiciones aplicables.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 123.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los integrantes de la comisión de escalafón deberán ser mayores de edad.
 
@@ -1570,15 +1570,15 @@ Las comisiones de escalafón estarán integradas de acuerdo a lo previsto en las
 
 (DEROGADO, P.O. 11 DE DICIEMBRE DE 2009)
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 125.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Gobierno del Estado proporcionará a las comisiones de escalafón los recursos materiales y financieros para su eficaz funcionamiento.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 126.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las facultades, obligaciones, atribuciones, procedimientos y derechos de las comisiones de escalafón y de sus organismos auxiliares en su caso, quedarán señaladas en las disposiciones reglamentarias correspondientes.
 
@@ -1590,15 +1590,15 @@ PROCEDIMIENTOS PARA ASCENSOS DE LOS TRABAJADORES DE BASE
 
 Y DE BASE SINDICALIZADOS
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 127.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Los cambios de nivel de los trabajadores de base y de base sindicalizados, son los ascensos a que tienen derecho para cubrir temporal o definitivamente las vacantes existentes en una dependencia o entidad pública estatal en los términos que establezcan las disposiciones legales de escalafón respectivas.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 128.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Para los fines de este capítulo se considera como ascenso todo cambio de categoría de un trabajador, que implique aumento en su sueldo. Los ascensos podrán darse por:
 
@@ -1606,45 +1606,45 @@ La aplicación de exámenes en las plazas vacantes de las diferentes áreas admi
 
 La calificación anual de los diversos factores escalafonarios conforme a las disposiciones reglamentarias aplicables.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 129.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Tienen derecho a participar en los procedimientos de ascenso, todos los trabajadores de base y de base sindicalizados con un mínimo de seis meses de antigüedad, en el caso de concursos de plazas vacantes, y cuatro años de antigüedad como trabajador sindicalizado para la aplicación de los derechos escalafonarios, de acuerdo a las disposiciones reglamentarias aplicables.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 130.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las dependencias y entidades públicas estatales de los diferentes poderes u órganos del Gobierno del Estado, informarán a la comisión de escalafón correspondiente, en un término que no exceda de diez días, las vacantes que se presenten, para que convoquen a la aplicación de exámenes, conforme a las disposiciones reglamentarias aplicables.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 131.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Al tener conocimiento de las vacantes, la comisión de escalafón correspondiente procederá a convocar a la aplicación de exámenes entre los trabajadores de las categorías inferiores del área administrativa de que se trate, mediante circulares o boletines que se fijarán en lugares visibles de los centros de trabajo correspondientes.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 132.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las convocatorias señalarán los requisitos para aplicar exámenes, plazos para presentar solicitudes de participación y demás datos que determinen las disposiciones jurídicas respectivas..
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 133.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 En los procedimientos de ascenso se procederá por la comisión de escalafón a la aplicación y evaluación de los exámenes que consistirán en una prueba teórica y otra práctica, en los términos fijados por el reglamento respectivo.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 134.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La vacante se otorgará a quien obtenga la mayor calificación y el resultado se dará a conocer por escrito a los participantes en el procedimiento de ascenso.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 135.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las plazas disponibles en cada grupo, una vez corridos los escalafones respectivos con motivo de las vacantes que ocurrieren, serán cubiertas conforme a lo establecido en las disposiciones reglamentarias.
 
@@ -1660,9 +1660,9 @@ Cuando se trate de vacantes temporales mayores de tres meses, pero menores de se
 
 Las vacantes temporales mayores de seis meses serán ocupadas por riguroso escalafón; pero los trabajadores ascendidos serán nombrados en todo caso con el carácter de provisionales, de tal modo que si quien disfrute de la licencia reingresare al servicio, automáticamente se correrá en forma inversa el escalafón y el trabajador provisional de la última categoría correspondiente dejará de prestar sus servicios sin responsabilidad para la dependencia.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 139.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las vacantes temporales mayores de seis meses serán las que se originen por licencias o permisos otorgados a un trabajador de base o de base sindicalizado en los términos siguientes:
 
@@ -1672,9 +1672,9 @@ II. Con goce de sueldo para el cumplimiento de las comisiones sindicales; y
 
 III. Con o sin goce de sueldo para la realización de estudios o cursos de capacitación, especialización o de postgrados.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 140.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Todo aquel trabajador que siendo titular de una plaza de base o de base sindicalizado, haya obtenido una licencia o permiso en los términos del artículo anterior, al concluir ésta tendrá derecho a regresar a su plaza de base original y a que se le compute todo el tiempo que haya gozado de la licencia o permiso, para efectos de antigüedad en su plaza.
 
@@ -1682,9 +1682,9 @@ Todo aquel trabajador que siendo titular de una plaza de base o de base sindical
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 141.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Huelga es la suspensión temporal del trabajo como resultado de una coalición de trabajadores de base y/o de base sindicalizados, decretada en la forma y términos que esta ley establece.
 
@@ -1748,9 +1748,9 @@ II.- Que sea declarada por mayoría absoluta de las dos terceras partes de los t
 
 III.- Que no ponga en peligro la soberanía nacional o del Estado, la paz pública o la integridad de las instituciones públicas, a juicio del Gobernador o del H. Congreso del Estado.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 151.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Antes de suspender las labores de las personas trabajadoras deberán presentar a quien presida el Tribunal de Conciliación y Arbitraje su pliego de peticiones con la copia del acta de la asamblea en que se haya acordado declarar la huelga. Quien presida el Tribunal, una vez recibido el escrito y sus anexos, correrá traslado con la copia de ellos a la o las personas funcionarias de quienes dependa la concesión de las peticiones, para que resuelvan en el término de diez días, a partir de la notificación.
 
@@ -1894,9 +1894,9 @@ En el caso señalado en la fracción I del artículo 161, la prescripción se co
 
 En el caso de la fracción IV del mismo artículo, desde el momento en que sea notificado el trabajador, del despido o la suspensión injustificados.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 168.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Para los casos señalados en la fracción I del artículo 162, la prescripción se contará a partir de la fecha en que se emita el dictamen escalafonario; y en los casos de la fracción II del mismo artículo, desde el momento en que la autoridad competente notifique al trabajador la acreditación de la causa justificada que motive la suspensión o cese.
 
@@ -1908,9 +1908,9 @@ En los casos señalados en la fracción I del artículo 163, la prescripción se
 
 Para los efectos de la prescripción los meses y los años se regularán por el número de días que les correspondan; el primer día se contará completo y cuando sea inhábil el último, no se tendrá por completa la prescripción, sino completo el primer día hábil siguiente.
 
-*REFORMADA SU DENOMINACION, P.O. 12 DE MARZO DE 1991*
-
 ### TITULO DECIMO PRIMERO
+
+*REFORMADA SU DENOMINACION, P.O. 12 DE MARZO DE 1991*
 
 *REFORMADO SU DENOMINACIÓN, P.O. 11 DE DICIEMBRE DE 2009*
 
@@ -1918,9 +1918,9 @@ DEL TRIBUNAL DE CONCILIACION Y ARBITRAJE
 
 #### CAPITULO I · INTEGRACION DEL TRIBUNAL DE CONCILIACION Y ARBITRAJE
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 171.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Tribunal de Conciliación y Arbitraje es un órgano administrativo desconcentrado de la Secretaría de Gobierno del Poder Ejecutivo del Estado de Coahuila de Zaragoza, especializado e imparcial, autónomo en sus decisiones, encargado de conocer y resolver los conflictos laborales que se susciten entre las personas trabajadoras al servicio de los Poderes Ejecutivo y Legislativo, municipios y los organismos públicos autónomos, conforme al Apartado B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y lo establecido en este Estatuto.
 
@@ -1928,9 +1928,9 @@ El Tribunal de Conciliación y Arbitraje estará integrado por tres personas Mag
 
 El Tribunal contará con una Secretaría General de Acuerdos, con personas servidoras públicas que desempeñen funciones de conciliación, secretarias o secretarios de estudio y cuenta, de acuerdo y trámite, actuarias y demás personal que resulte necesario, de conformidad con la disponibilidad presupuestal.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 171 BIS.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las personas Magistradas Titulares y Suplentes del Tribunal de Conciliación y Arbitraje serán designadas conforme al siguiente procedimiento:
 
@@ -1946,9 +1946,9 @@ V. La persona o personas designadas rendirán protesta de ley ante el Congreso d
 
 En caso de reelección en el cargo, se deberá cumplir con lo establecido en el presente artículo.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 171 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Al Pleno del Tribunal le corresponde:
 
@@ -1972,9 +1972,9 @@ IX. Conocer de quejas fundadas contra personas Magistradas Titulares o Suplentes
 
 X. Las demás que les confiera este Estatuto y demás disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 171 QUATER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La persona Magistrada que presida el Tribunal será electa por mayoría de votos de las mismas personas Magistradas en funciones, y durará en su encargo dos años, pudiendo ser reelecta por un periodo igual por una sola ocasión.
 
@@ -2002,9 +2002,9 @@ VIII. Integrar Sala, y
 
 IX. Las demás que establezcan este Estatuto, el reglamento del Tribunal y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 172.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Tribunal contará con tres salas, cada una integrada por una persona Magistrada Titular, y tendrá el personal necesario para su funcionamiento, de conformidad con la disponibilidad presupuestal.
 
@@ -2028,17 +2028,17 @@ Cada sala conocerá los asuntos que le sean turnados, de manera independiente y 
 
 El reparto de asuntos se realizará conforme al orden de recepción y con base en un sistema de turnos que garantice la equidad en la distribución de carga de trabajo entre las salas. El reglamento interno del Tribunal deberá desarrollar las reglas específicas para su operación, incluyendo los procedimientos de sustitución, coordinación, y resolución de criterios contradictorios entre salas, en su caso.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 172 BIS.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La administración de los recursos humanos, materiales y financieros del Tribunal de Conciliación y Arbitraje corresponderá a la Secretaría de Gobierno, en los términos que señale la ley, sin que ello interfiera en la autonomía jurisdiccional del Tribunal.
 
 La vigilancia sobre el cumplimiento de las funciones del Tribunal, así como la disciplina en términos de comportamiento profesional y normas de gestión, estarán a cargo de la Secretaría de Gobierno de conformidad con las disposiciones aplicables, siempre respetando la autonomía funcional y de decisión jurisdiccional del Tribunal.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las ausencias de las personas Magistradas Titulares del Tribunal de Conciliación y Arbitraje se suplirán en los términos siguientes:
 
@@ -2050,9 +2050,9 @@ II. En ausencias mayores a noventa días o ausencia definitiva, la persona Titul
 
 Si no existieren Magistradas o Magistrados Suplentes para cubrir la vacante, mediante el procedimiento de designación establecido en este Estatuto, se nombrará un nuevo Magistrado o Magistrada para cubrir el periodo restante de conformidad con lo establecido en este Estatuto.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 174.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Para ser Magistrada o Magistrado del Tribunal de Conciliación y Arbitraje se requiere:
 
@@ -2074,9 +2074,9 @@ Los nombramientos de los magistrados deberán recaer preferentemente entre aquel
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las personas Magistradas Titulares podrán participar nuevamente en los procedimientos de selección para ser reelectas por una sola ocasión adicional, conforme al procedimiento establecido en este Estatuto.
 
@@ -2086,9 +2086,9 @@ Las personas Magistradas Titulares podrán participar nuevamente en los procedim
 
 (DEROGADO, P.O. 05 DE DICIEMBRE DE 2025)
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Para ser Titular de la Secretaría General del Tribunal de Conciliación y Arbitraje se requiere:
 
@@ -2106,9 +2106,9 @@ IV.- Gozar de buena reputación y no haber sido condenado por delito intencional
 
 V. Tener como mínimo tres años de experiencia acreditable en materia laboral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Para ser Actuaria o Actuario del Tribunal de Conciliación y Arbitraje se requiere:
 
@@ -2134,9 +2134,9 @@ V.- Sustentar y aprobar el examen de méritos.
 
 El resto del personal deberá llenar los requisitos que esta Ley señala para ser trabajador.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 178 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La persona titular de la Secretaría General del Tribunal de Conciliación y Arbitraje tendrá las siguientes funciones:
 
@@ -2176,9 +2176,9 @@ XVII. Ejercer la supervisión y control sobre todas las personas servidoras de s
 
 XVIII. Las demás funciones que la ley, el pleno y su superior le encomienden.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 178 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las y los Secretarios de Estudio y Cuenta del Tribunal de Conciliación y Arbitraje tendrán las siguientes funciones:
 
@@ -2192,9 +2192,9 @@ IV. Desahogar diligencias y celebrar audiencias en apoyo a la o el Magistrado In
 
 V. Las demás funciones que la ley, el pleno y su superior les encomienden.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 178 QUATER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las y los actuarios tendrán las obligaciones siguientes:
 
@@ -2204,9 +2204,9 @@ II. Hacer la notificación personal y practicar las diligencias decretadas, dent
 
 III. Las demás que la ley, el Pleno o sus superiores les encomienden.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 179.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Tribunal nombrará, removerá o suspenderá a sus trabajadores y trabajadoras en los términos de este estatuto.
 
@@ -2218,9 +2218,9 @@ Los gastos que origine el funcionamiento del Tribunal serán cubiertos por el Es
 
 #### CAPITULO III · COMPETENCIA DEL TRIBUNAL DE CONCILIACION Y ARBITRAJE.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Tribunal de Conciliación y Arbitraje es competente para conocer y resolver:
 
@@ -2244,9 +2244,9 @@ IX. Del registro de las condiciones generales de trabajo, y
 
 X. De todos demás los casos previstos por este Estatuto y las disposiciones legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 180 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 El Tribunal de Conciliación y Arbitraje es competente para conocer y resolver los conflictos que se susciten entre los Poderes del Ejecutivo y Legislativo del Estado, entidades y demás instancias descritas en el artículo anterior, que podrán ser:
 
@@ -2274,47 +2274,47 @@ IX.- (DEROGADA, P.O. 05 DE DICIEMBRE DE 2025)
 
 #### CAPITULO I · DISPOSICIONES GENERALES.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 181.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Son partes en el proceso del trabajo laboral burocrático, las personas físicas; el Poder Ejecutivo; el Poder Legislativo; los organismos públicos autónomos; los municipios, que acrediten su interés jurídico en el proceso y ejerciten acciones u opongan excepciones.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 182.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Tan pronto reciba la primera promoción relativa a un conflicto colectivo o sindical, el Presidente del Tribunal de Conciliación y Arbitraje, citará a las partes dentro de las veinticuatro horas siguientes a una audiencia de conciliación, que deberá llevarse a cabo dentro del término de tres días contados a partir de la fecha de la citación. En esta audiencia procurará avenir a las partes; de celebrarse convenio, se elevará a la categoría de laudo, que las obligará como si se tratara de sentencia ejecutoriada. Si no se avienen, remitirá el expediente a la Secretaría de Acuerdos para que proceda al arbitraje de conformidad con el procedimiento que establece este Capítulo.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 En los procedimientos ante el Tribunal de Conciliación y Arbitraje del Estado, no se requieren formas o solemnidad especial en la promoción o intervención de las partes, los cuales se rigen por los principios de inmediación, inmediatez, continuidad, celeridad, veracidad, concentración, economía y sencillez procesal. Asimismo, será público, gratuito, predominantemente oral y conciliatorio y se inicia a instancia de parte.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 184.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 El juicio laboral y los procedimientos relacionados se sustanciarán y decidirán conforme a lo dispuesto en este Estatuto.
 
 El Tribunal deberá regularizar el procedimiento ante cualquier irregularidad u omisión que advierta durante la sustanciación del proceso, sin que ello implique la revocación de sus propias resoluciones, salvo los casos expresamente previstos en este ordenamiento.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 184 BIS.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2014*
 
 El procedimiento ante el Tribunal se inicia a instancia de parte, es público, gratuito e inmediato; por lo cual se deben tomar las medidas conducentes encaminadas a lograr la mayor economía del tiempo, concentración y sencillez en el proceso.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 184 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Durante la tramitación de los juicios y hasta el cierre de su instrucción, la persona Magistrada instructora del expediente en que se actúa, deberá estar presente en el desarrollo de las audiencias, auxiliándose de una o un Secretario de Acuerdo y Trámite para dictar los acuerdos correspondientes, mismo que deberá verificar y, en su caso, certificar que las notificaciones personales se practicaron debidamente.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las sesiones ordinarias del Tribunal se celebrarán por lo menos un día hábil de cada semana, sin perjuicio de las sesiones extraordinarias que convoque quien presida el Tribunal.
 
@@ -2322,9 +2322,9 @@ Para la celebración de las sesiones se requerirá la presencia de las tres pers
 
 Cada persona Magistrada será responsable de la ponencia de los asuntos que le sean turnados, conforme al sistema de distribución previamente acordado.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La demanda se presentará por escrito y deberá contener:
 
@@ -2346,9 +2346,9 @@ A la contestación se acompañarán las pruebas que la parte demandada ofrezca, 
 
 En caso de que la parte actora lo considere pertinente, podrá hacer referencia al derecho que estime aplicable a su reclamación, sin que ello constituya un requisito para la procedencia de su demanda.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La presentación de la demanda se hará ante la Oficialía de Partes del Tribunal, la cual la turnará a la sala correspondiente, conforme al sistema de distribución de asuntos previsto en el presente Estatuto.
 
@@ -2364,9 +2364,9 @@ Se ordenará la notificación personal de las partes, la cual deberá realizarse
 
 Asimismo, se le requerirá para que señalen domicilio en la residencia del Tribunal, haciéndoles saber que, en caso de omisión, las subsecuentes notificaciones, aún las de carácter personal, se practicarán por medio de los estrados del Tribunal.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las partes serán apercibidas por el Tribunal respecto a las consecuencias legales de no comparecer a la audiencia de conciliación en los siguientes términos:
 
@@ -2390,9 +2390,9 @@ IV. Fecha de emisión: el certificado debe tener una fecha clara, ya que esto pu
 
 V. Veracidad y precisión: el certificado debe ser veraz, legible, descriptivo, coherente y documentado.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 186 QUATER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 En todos los procedimientos laborales será obligatorio agotar la etapa de conciliación. Dicha audiencia será conducida por una persona funcionaria conciliadora habilitada para tal efecto, de conformidad con este Estatuto y los lineamientos que emita el Pleno.
 
@@ -2400,9 +2400,9 @@ La inasistencia injustificada de alguna de las partes será sancionada conforme 
 
 La etapa conciliatoria no podrá prolongarse más allá de un plazo de cuarenta y cinco días hábiles, salvo que ambas partes manifiesten su voluntad expresa de continuarla.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186 QUINQUIES.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Quedan exceptuados de agotar la instancia conciliatoria, cuando se trate de conflictos inherentes a:
 
@@ -2426,9 +2426,9 @@ V. La disputa de la titularidad de contratos colectivos o contratos ley, y
 
 VI. La impugnación de los estatutos de los sindicatos o su modificación.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186 SEXIES.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La etapa conciliatoria se desarrollará de la forma siguiente:
 
@@ -2452,9 +2452,9 @@ Si la parte demandada no comparece, se le impondrá una multa equivalente a trei
 
 En este caso, la etapa se tendrá por fracasada, y deberá señalarse día y hora para el desahogo de la audiencia preliminar, la cual se realizará dentro de los siguientes diez días, quedando notificadas en ese acto las partes, y se continuará con el procedimiento conforme a este capítulo.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186 SEPTIES.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La resolución que pronuncie el Tribunal respecto de la etapa de conciliación tendrá los efectos procesales siguientes:
 
@@ -2468,9 +2468,9 @@ IV. En caso de inasistencia injustificada de la parte demandada, se le impondrá
 
 La autoridad laboral deberá tomar en cuenta lo resuelto en esta etapa al momento de emitir el laudo, en especial lo relacionado con la voluntad de conciliación, el cumplimiento parcial o total de las prestaciones reclamadas, y la procedencia de salarios vencidos y sus límites temporales.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 186 OCTIES.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Este Estatuto reconoce expresamente el derecho de las partes demandadas, de acogerse a los beneficios de la insumisión al arbitraje, como medio de solución de los conflictos individuales laborales. Dicha insumisión se sujetará a las normas de la mediación estipuladas en el artículo 49 y 947 de la Ley Federal del Trabajo, y; 43 fracción IV de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Aparatado B) del Artículo 123 Constitucional, y se tramitará vía incidental.
 
@@ -2488,9 +2488,9 @@ III. Partes proporcionales de vacaciones no disfrutadas, prima vacacional y agui
 
 El ejercicio de esta facultad procesal extinguirá el conflicto respecto del fondo principal del asunto, sin que ello implique admisión de responsabilidad ni perjuicio a derechos futuros, y deberá constar por acuerdo debidamente fundado y motivado del Tribunal.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 187.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La parte demandada contará con un plazo de cinco días hábiles, contados a partir del día siguiente en que se declare fracasada la etapa conciliatoria, para presentar su escrito de contestación, debiendo referirse de manera expresa y puntual a todos y cada uno de los hechos contenidos en la demanda, y ofrecer las pruebas que estime pertinentes para su defensa.
 
@@ -2506,9 +2506,9 @@ La falta de contestación dentro del término legal se tendrá como rebeldía pr
 
 (DEROGADO, P.O. 05 DE DICIEMBRE DE 2025)
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 La audiencia preliminar tiene por objeto:
 
@@ -2522,9 +2522,9 @@ IV. Citar para audiencia de juicio, y
 
 V. Resolver los incidentes presentados.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 190.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La audiencia preliminar se desarrollará conforme a lo siguiente:
 
@@ -2546,17 +2546,17 @@ Solamente en casos excepcionales, debido a la naturaleza de las pruebas admitida
 
 Cerrada la audiencia preliminar, se señalará fecha y hora para la audiencia de juicio, que deberá efectuarse dentro del lapso de veinte días siguientes a la emisión del acuerdo respectivo, si se admiten pruebas que deban desahogarse fuera de las instalaciones del Tribunal señalará fecha y hora para el desarrollo de las diligencias. Quedando notificadas las partes que asistieron en ese acto, las que no hayan asistido quedarán notificadas por estrados.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 190 BIS.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las pruebas deberán ofrecerse con la demanda y la contestación conforme a lo previsto en este Estatuto, observando las disposiciones contenidas en la Ley Federal del Trabajo, en tanto no contravengan lo dispuesto por el presente Estatuto.
 
 Las pruebas de hechos supervenientes podrán ofrecerse hasta antes de emitir el laudo, dentro de los tres siguientes en que se tenga conocimiento de los mismos. El Tribunal deberá dar vista a las partes con dichas pruebas, para que manifiesten lo que a su derecho e interés convenga. En caso de ser necesario se señalará día y hora para su desahogo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 191.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las personas trabajadoras podrán comparecer por sí o por personas representantes acreditadas en los términos del derecho común, o aún mediante simple carta poder.
 
@@ -2566,9 +2566,9 @@ Los titulares de las dependencias podrán hacerse representar por apoderados que
 
 Las partes podrán comparecer acompañadas de los asesores que a su interés convenga.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 192 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las partes serán apercibidas por el Tribunal que, en caso de no comparecer a las audiencias preliminar y de juicio, se tendrán por consentidas las actuaciones judiciales y quedarán precluidos los derechos procesales que debieron ejercitar en cada una de las etapas de la audiencia.
 
@@ -2576,23 +2576,23 @@ Las partes serán apercibidas por el Tribunal que, en caso de no comparecer a la
 
 Cuando el demandado no conteste la demanda dentro del término concedido o si resulta mal representado, se tendrá por contestada la demanda en sentido afirmativo, salvo prueba en contrario.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 193 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 El Tribunal girará los oficios y exhortos necesarios para recabar los informes o copias que deba expedir alguna autoridad o exhibir terceros ajenos al juicio, que haya solicitado la persona oferente, con los apercibimientos señalados en este Estatuto y dictará las medidas necesarias para que, el día de la audiencia se desahoguen las pruebas admitidas.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 193 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La audiencia de juicio se desahogará con la comparecencia de las partes que estén presentes en su apertura. Las que no hayan comparecido en su inicio, podrán intervenir en el momento en que se presenten, siempre que no haya concluido la audiencia. Si las partes no comparecen se efectuará la audiencia con los elementos que existan en autos y se harán efectivos los apercibimientos realizados previamente a las partes.
 
 El Tribunal dará cuenta de la presencia de las partes que comparezcan a la audiencia, así como de los testigos y peritos; verificará la disponibilidad de los documentos a exhibirse y moderará el desarrollo de las manifestaciones de quienes intervengan en la audiencia; en su caso, analizará y calificará las pruebas que presenten las partes como supervenientes para su admisión o desechamiento según corresponda.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 193 QUATER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 El Tribunal, abrirá la fase de desahogo de pruebas, conforme a lo siguiente:
 
@@ -2602,23 +2602,23 @@ II. Si alguna de las pruebas admitidas no se encuentra debidamente preparada y e
 
 III. El Tribunal deberá requerir a la persona que comparezca a desahogar la prueba correspondiente para que se identifique con cualquier documento oficial; y, si no lo hace en el momento de la audiencia, se le concederán tres días para ello, apercibiéndola de que en caso contrario se dejará sin efectos la declaración correspondiente.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 193 QUINQUIES.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Para la admisión y desahogo de pruebas se aplicarán las disposiciones contenidas en la Ley Federal del Trabajo, en tanto no contravengan lo dispuesto por el presente Estatuto.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 194.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Al concluir el desahogo de las pruebas, se concederá el uso de la voz a las partes para que formulen de manera breve sus alegatos. Hecho lo anterior, el Tribunal declarará cerrada la etapa de juicio y se turnará el expediente para resolución.
 
 La persona Magistrada apreciará en conciencia las pruebas admitidas y desahogadas sin sujetarse a reglas fijas para su estimación, y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en su laudo las consideraciones en que funde su decisión.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 194 BIS.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las sesiones en donde tenga verificativo la resolución de un asunto de su competencia, se sujetarán a las bases siguientes:
 
@@ -2640,9 +2640,9 @@ VIII. La o el Secretario General levantará el acta de cada sesión que contendr
 
 IX. Al día siguiente de la sesión, la o el Secretario General de Acuerdos publicará en los estrados la lista de los asuntos resueltos.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 194 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 La falta de notificación de alguna o de todas las personas demandadas, obliga al Tribunal a señalar de oficio nuevo día y hora para la celebración de la audiencia, salvo que las partes concurran a la misma o cuando la persona actora se desista de las acciones intentadas en contra de las demandadas que no hayan sido notificadas.
 
@@ -2662,17 +2662,17 @@ Se tendrá por desistida de la acción y de la demanda intentada, a toda persona
 
 No operará la caducidad, aún cuando el término transcurra, por el desahogo de diligencias que deban practicarse fuera del local del Tribunal o por estar pendientes de recibirse informes o copias certificadas que hayan sido solicitadas.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 198.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Los incidentes que se interpongan con motivo de la personalidad de las partes o de sus representantes, de la competencia del Tribunal, del interés de tercera persona, de nulidad de actuaciones u otros motivos, se tramitarán como incidentes de previo y especial pronunciamiento y serán resueltos de plano.
 
 Las personas abogadas, litigantes o representantes que promuevan acciones, excepciones, incidentes, diligencias, ofrecimiento de pruebas, recursos y, en general toda actuación en forma notoriamente improcedente, con la finalidad de prolongar, dilatar u obstaculizar la sustanciación o resolución de un juicio laboral, se le impondrá una multa de 100 a 1000 veces el valor diario de la Unidad de Medida y Actualización.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 198 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Cuando se promueva un incidente durante la celebración de una audiencia o diligencia, este se substanciará y resolverá de plano, oyendo brevemente a las partes, y se continuará el procedimiento de inmediato.
 
@@ -2680,15 +2680,15 @@ Cuando se trate de incidentes de nulidad de notificaciones, competencia o acumul
 
 Cuando en autos conste que una persona tuvo conocimiento efectivo de una resolución o actuación procesal, el Tribunal podrá considerar dicho conocimiento para valorar si existió o no afectación al derecho de defensa. No obstante, el incidente de nulidad no podrá desecharse de plano únicamente por esa circunstancia.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 198 TER.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 En los procesos laborales que se encuentren en trámite ante el Tribunal, procede la acumulación de oficio o a instancia de parte en todos aquellos casos en que, por su propia naturaleza, las prestaciones reclamadas o los hechos que la motivaron puedan originar resoluciones contradictorias. Si se declara procedente la acumulación, el juicio o juicios más recientes se acumularán al más antiguo.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 199.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Se notificará personalmente a las partes:
 
@@ -2706,9 +2706,9 @@ VI. Las demás notificaciones se harán por estrados.
 
 Todos los términos procesales comenzarán a contarse a partir del día hábil siguiente a aquel en que se haya practicado el emplazamiento, citación o notificación correspondiente, y se incluirá el día del vencimiento en el cómputo.
 
-*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 199 BIS.
+
+*ADICIONADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las diligencias que no puedan practicarse en el lugar de residencia del Tribunal de Conciliación y Arbitraje del Estado, deberán de encomendarse por medio de exhorto a la autoridad laboral competente que corresponda, o a la autoridad más próxima al lugar en que deba practicarse dentro del territorio nacional.
 
@@ -2716,9 +2716,9 @@ No se requiere la legalización de firmas de la autoridad que las expida. El Tri
 
 Cuando se demore el cumplimiento de un exhorto, a instancia de parte se recordará a la Autoridad exhortada. Si a pesar del recordatorio continúa la demora, el Tribunal exhortante lo pondrá en conocimiento de la o el superior inmediato de la persona exhortada.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 200.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las faltas de respeto al Tribunal serán sancionadas con amonestación o con multa de quinientas a dos mil quinientas veces el valor diario de la Unidad de Medida y Actualización, conforme a lo dispuesto por la Ley Federal del Trabajo, en lo que resulte aplicable.
 
@@ -2726,9 +2726,9 @@ Las faltas de respeto al Tribunal serán sancionadas con amonestación o con mul
 
 El Tribunal de Conciliación y Arbitraje no podrá condenar el pago de costas.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 202.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las personas Magistradas del Tribunal de Conciliación y Arbitraje solo podrán excusarse de conocer de un expediente, o ser recusadas, por causas legalmente justificadas.
 
@@ -2742,9 +2742,9 @@ Tratándose de otras personas integrantes del Tribunal, la recusación será res
 
 El procedimiento no se suspenderá mientras se tramita la excusa o recusación, salvo que expresamente lo disponga la ley. La persona que promueva una excusa o recusación sin causa justificada podrá hacerse acreedora a las medidas disciplinarias previstas en este Estatuto.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 202 BIS.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (ADICIONADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las resoluciones serán tomadas por unanimidad o mayoría de votos de las personas Magistradas en funciones, quienes no podrán abstenerse de votar sino por impedimento, excusa o recusación conforme a la ley de la materia. En este caso, se llamará a la persona Magistrada Suplente que designe quien presida el Tribunal, para que conozca de los autos del expediente del cual se trate.
 
@@ -2752,61 +2752,61 @@ Las resoluciones definitivas llevarán la firma de las personas Magistradas pres
 
 Los votos particulares y las observaciones por escrito deberán ser firmadas por la persona Magistrada que los formule y, en su caso, formarán parte de la resolución que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 203.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Las resoluciones dictadas por el Tribunal de Conciliación y Arbitraje serán definitivas e inatacables y deberán cumplirse por las autoridades correspondientes.
 
 Pronunciado el laudo, el Tribunal lo notificará a las partes.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 204.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las autoridades del Estado deberán prestar auxilio al Tribunal para la ejecución de sus resoluciones, cuando sean requeridas.
 
 #### CAPITULO II · MEDIOS DE APREMIO
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
-
 ###### ARTÍCULO 205.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 31 DE DICIEMBRE DE 1991*
 
 El Tribunal, para hacer cumplir sus determinaciones, podrá imponer multas hasta de cien a mil veces el valor diario de la Unidad de Medida y Actualización.
 
-*REFORMADO, P.O. 12 DE MARZO DE 1991*
-
 ###### ARTICULO 206.
+
+*REFORMADO, P.O. 12 DE MARZO DE 1991*
 
 Las multas se harán efectivas por la Secretaría de Finanzas del Estado, para lo cual girará el oficio correspondiente. La Secretaría informará al Tribunal de haber hecho efectiva la multa, señalando los datos relativos que acrediten su cobro.
 
 #### CAPITULO III · EJECUCION DE LAUDOS.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 17 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 207.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 17 DE DICIEMBRE DE 2013*
 
 La ejecución de los laudos firmes corresponderá al Tribunal, el cual podrá dictar las medidas necesarias para hacer cumplir sus resoluciones, incluso mediante el auxilio de la fuerza pública, si fuera necesario.
 
 Tratándose de laudos o resoluciones que requieran ser ejecutadas vía exhorto, rogatorias, suplicatorias, requisitorias y despachos, los tribunales y personas juzgadoras del Poder Judicial del Estado, están obligadas a prestar el auxilio que sea necesario para su cumplimiento.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
-
 ###### ARTÍCULO 208.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 11 DE DICIEMBRE DE 2009*
 
 Cuando se pida la ejecución de un laudo, el Tribunal a través de la persona Magistrada ponente despachará el acto de ejecución y comisionará a una persona actuaria para que se constituya en el domicilio de la parte demandada y la requiera para que cumpla la resolución, apercibiéndola que, de no hacerlo, se procederá conforme a lo dispuesto en el presente Estatuto.
 
 #### CAPITULO IV · CORRECCIONES DISCIPLINARIAS Y SANCIONES.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 El Tribunal de Conciliación y Arbitraje impondrá correcciones disciplinarias a las partes y a las personas particulares que falten al respeto y al orden debidos durante las actuaciones del Tribunal.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 210.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Son correcciones disciplinarias:
 
@@ -2816,15 +2816,15 @@ II. Multa que no podrá exceder de quince veces el valor diario de la Unidad de 
 
 III. Expulsión de la audiencia.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 211.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025*
 
 Las correcciones disciplinarias se impondrán escuchando al interesado y tomando en cuenta las circunstancias en que tuvo lugar la falta cometida, debiendo quedar constancia en autos.
 
-*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 12 DE MARZO DE 1991*
-
 ###### ARTÍCULO 212.
+
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2025) (REFORMADO, P.O. 12 DE MARZO DE 1991*
 
 Las infracciones al presente Estatuto que no tengan establecidas otra sanción, se castigarán con multas hasta de cinco veces el valor diario de la Unidad de Medida y Actualización vigente en la Capital del Estado.
 
@@ -2832,9 +2832,9 @@ Las infracciones al presente Estatuto que no tengan establecidas otra sanción, 
 
 Las sanciones serán impuestas por el Tribunal de Conciliación y Arbitraje.
 
-*ADICIONADO CON SUS ARTICULADOS, P.O. 05 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO V · PROCEDIMIENTOS PARAPROCESALES O VOLUNTARIOS
+
+*ADICIONADO CON SUS ARTICULADOS, P.O. 05 DE DICIEMBRE DE 2025*
 
 ###### ARTÍCULO 214.
 

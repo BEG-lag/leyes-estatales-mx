@@ -20,9 +20,9 @@ audit_date: '2026-12-23'
 
 #### CAPÍTULO I · Aspectos preliminares
 
-*Reformado P.O. 8519 “I” 27-abril-2024*
-
 ###### Artículo 1.
+
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 La presente Ley es de orden público e interés social, de observancia general para el estado de Tabasco y tiene por objeto establecer las bases y directrices para planear, regular, supervisar, evaluar y gestionar la movilidad de las personas, bienes y mercancías, garantizando el derecho humano a la movilidad, en condiciones de seguridad, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad.
 
@@ -88,9 +88,9 @@ XIV. Promover la toma de decisiones con base en evidencia científica y territor
 
 XV. Cumplir con los tratados internacionales firmados por el Estado mexicano en materia de preservación del medio ambiente en lo relativo al derecho humano a la movilidad.
 
-*Reformado en su totalidad P.O. 8519 “I” 27-abril-2024*
-
 ###### Artículo 3.
+
+*Reformado en su totalidad P.O. 8519 “I” 27-abril-2024*
 
 Para aplicación, interpretación y efectos de esta Ley se entenderá por:
 
@@ -272,9 +272,9 @@ La Secretaría de Movilidad definirá las políticas públicas y lineamientos pa
 
 El Poder Ejecutivo del Estado podrá convenir con las autoridades municipales competentes para que, dentro de su jurisdicción y mediante las instancias correspondientes, ejerzan las atribuciones previstas en esta Ley en materia de inspección, verificación e imposición de sanciones respecto del servicio de transporte público en todas sus modalidades, cuando ello resulte conveniente para el desarrollo económico y social del Municipio, así como para la mejor protección de los derechos de los usuarios.
 
-*Reformado en su totalidad P.O. 8519 “I” 27-abril-2024*
-
 ###### Artículo 7.
+
+*Reformado en su totalidad P.O. 8519 “I” 27-abril-2024*
 
 La administración pública estatal y las municipales al planear, diseñar, implementar y ejecutar las políticas públicas, programas y acciones que involucren la materia de movilidad de personas, bienes y mercancías, observarán los principios rectores siguientes:
 
@@ -1174,9 +1174,9 @@ I. Los servicios auxiliares, obras, construcciones y demás accesorios o conexos
 
 II. Los terrenos que sean necesarios para el derecho de vía y para el establecimiento de los servicios y obras a que se refiere la fracción anterior.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 61 Bis.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 Los accesos que se construyan dentro del derecho de vía se considerarán auxiliares a las vías de comunicación terrestre.
 
@@ -1186,9 +1186,9 @@ En los terrenos adyacentes a las vías de comunicación terrestre materia de est
 
 Para la utilización en cualquier forma de los derechos de vía en materia de movilidad y transporte en el Estado, se requiere contar con la autorización de la autoridad competente conforme a la Ley y demás normatividad jurídica aplicable.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 62 Bis.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 El derecho de vía y las instalaciones asentadas en él, cuando se trate de infraestructura vial estratégica, no estarán sujetas a servidumbre.
 
@@ -1196,9 +1196,9 @@ El derecho de vía y las instalaciones asentadas en él, cuando se trate de infr
 
 Los permisionarios de autotransporte federal cuando utilicen vías de jurisdicción estatal, deberán solicitar a la Secretaría los permisos para realizar ascenso y descenso de pasajeros, carga o descarga de materiales, servicio de arrastre o para establecer sitios, paradas o terminales, sin menoscabo de lo dispuesto por la normatividad federal. La Secretaría dispondrá la expedición de estos permisos, cuidando la no afectación de las concesiones o permisos estatales, en términos de lo dispuesto por el Reglamento de esta Ley.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 63 Bis.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 Los cruzamientos en la infraestructura vial estratégica sólo podrán efectuarse previo permiso de la SOTOP, con el auxilio de la JEC en el ámbito de su competencia.
 
@@ -1600,9 +1600,9 @@ Los vehículos utilizados para este servicio deberán ser unidades tipo volteos 
 
 Las condiciones del servicio, de acuerdo al tipo de unidad, serán establecidas en el Reglamento respectivo.
 
-*Reformado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 102.
+
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 El servicio público de grúas, remolques y depósitos vehicular, es aquel que tiene como finalidad trasladar vehículos impedidos física o legalmente para su autodesplazamiento, ya sea mediante remolque, arrastre, plataforma o elevación, sin sujetarse a itinerarios fijos ni horario, así como el depósito en el lugar correspondiente, sujeto a las tarifas previamente autorizadas por la Secretaría, en términos de lo dispuesto en el artículo 104 de esta Ley, previa opinión del Consejo Estatal de Movilidad.
 
@@ -1626,9 +1626,9 @@ Ningún concepto podrá cobrarse si no se encuentra expresamente previsto en las
 
 El cobro de conceptos no autorizados, la determinación discrecional de cargos o el condicionamiento de la prestación del servicio, del traslado o de la entrega del vehículo constituirán infracciones y serán sancionadas en términos de esta Ley, su Reglamento y demás disposiciones aplicables, sin perjuicio de la suspensión o revocación de la concesión o permiso en caso de reincidencia.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 102 Bis.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 Para la aplicación del artículo anterior, se entenderá por:
 
@@ -1654,9 +1654,9 @@ Tratándose del remolque y del arrastre, el cobro se realizará por kilometraje,
 
 Por cada evento únicamente podrán cobrarse los conceptos correspondientes a la modalidad de servicio efectivamente prestada, conforme a las tarifas autorizadas, quedando prohibida la duplicidad, acumulación indebida o aplicación de cargos adicionales no previstos expresamente en la normatividad aplicable.
 
-*Reformado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 103.
+
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 Cuando exista más de un concesionario o permisionario del servicio público de grúas y remolque en un mismo Municipio y el servicio se preste a solicitud de las autoridades de tránsito municipal o de la Dirección General de la Policía Estatal de Caminos, los prestadores deberán sujetarse al rol de trabajo que mediante acuerdo establezca la Secretaría, el cual deberá ser actualizado y notificado al menos trimestralmente de manera electrónica a esas autoridades. El rol, deberá garantizar la igualdad de oportunidades, la prestación ininterrumpida, puntual y eficiente del servicio, tomando en consideración lo siguiente:
 
@@ -1680,9 +1680,9 @@ V. Las demás que en su caso considere necesarias la Secretaría, para la debida
 
 Los servicios que presten los concesionarios de esta modalidad, solo podrán cobrar las tarifas que para tal efecto autorice previamente la Secretaría en colaboración con el Consejo Estatal de Movilidad, misma que no podrá ser modificada a voluntad, ni por el usuario ni por el prestador de servicios, en caso de no observar la presente disposición, el concesionario será acreedor a las sanciones determinadas en la Ley, el Reglamento y demás normatividad jurídica aplicable.
 
-*Reformado P.O. 8519 “J” 27-abril-2024*
-
 ###### Artículo 105.
+
+*Reformado P.O. 8519 “J” 27-abril-2024*
 
 Los concesionarios o permisionarios de este servicio deberán tener un depósito de vehículos autorizado por la Secretaría, que cuente con las características establecidas en el Reglamento y los lineamientos que al respecto se determinen y quienes solo podrán cobrar las tarifas autorizadas en los términos del artículo anterior.
 
@@ -1692,33 +1692,33 @@ Los concesionarios o permisionarios de este servicio serán responsables de los 
 
 Para el traslado de los vehículos a los depósitos, se estará a lo señalado en la Ley General de Tránsito y Vialidad del Estado de Tabasco y demás disposiciones aplicables.
 
+###### Artículo 105 Bis.
+
 *Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 *Adicionado P.O. 8519 “J” 27-abril-2024*
 
-###### Artículo 105 Bis.
-
 El Poder Ejecutivo del Estado y los Ayuntamientos que conforme a su ámbito de competencia y disposiciones legales, presten el servicio público de Tránsito y Vialidad, si las condiciones presupuestales lo permiten, podrán prestar el servicio de grúas, remolque y depósito vehicular a que se refiere esta sección, en cuyo caso, se estará a las tarifas que al efecto se establezcan en las disposiciones legales en los reglamentos respectivos, que en ningún caso, serán superiores a las establecidas por la Secretaría de Movilidad. En este caso, no se estará al rol a que se refiere el artículo 103.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 105 Ter.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 El cobro por concepto de depósito vehicular se realizará por día natural efectivamente transcurrido, expresado en Unidades de Medida y Actualización (UMA) vigente, conforme al tabulador autorizado por la Secretaría.
 
 No se considerará día completo el periodo inferior a doce horas contadas a partir del ingreso del vehículo al depósito vehicular.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 105 Quáter.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 Las tarifas autorizadas para los servicios de grúas, remolques y depósito vehicular deberán ser publicadas en el Periódico Oficial del Gobierno del Estado, así como en la página de inicio de los portales de internet de la Secretaría de Movilidad, de la Secretaría de Seguridad y Protección Ciudadana y de los Ayuntamientos Municipales. De igual manera, en las páginas y los domicilios de los concesionarios respectivos. En todos los casos en la modalidad de fácil acceso para su expedita consulta a través de cualquier dispositivo electrónico.
 
 En ningún caso, la persona concesionaria o permisionaria podrá realizar cobros superiores a la tarifa autorizada o incrementar ésta, o retener unidades vehiculares, argumentando circunstancias de emergencia, fenómenos naturales, meteorológicos, acuerdo de voluntades, siniestros o cualquier otra causa. La violación a esta disposición dará lugar a la aplicación de las sanciones a que se refiere esta Ley y en caso de reincidencia a que se revoque la concesión o el permiso correspondiente.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 105 Quinquies.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 En caso de que la persona usuaria o interesada solicite el cálculo de lo que se le cobrará por el servicio o servicios prestados, la persona concesionaria o permisionaria está obligada a darle a conocer el monto actualizado y desglosado.
 
@@ -1726,21 +1726,21 @@ Cuando la persona usuaria tenga dudas o considere que las tarifas que se le est�
 
 En caso de negativa a cobrar las cantidades autorizadas y determinadas conforme al párrafo anterior, la persona concesionaria o permisionaria será sancionada en términos de esta Ley y su reglamento, y con la revocación de la concesión o permiso correspondiente, en caso de reincidencia. Sin perjuicio de ello, a solicitud de la parte interesada, a efectos de evitar que se sigan acumulando las cantidades a cobrar, la Secretaría ordenará que, con el auxilio de la Secretaría de Seguridad y Protección Ciudadana, el vehículo de que se trate sea retirado del depósito vehicular en que se encuentre para ser entregado al propietario o poseedor, quien deberá consignar previamente el pago correspondiente a las tarifas autorizadas ante la autoridad judicial respectiva.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 105 Sexies.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 Las personas concesionarias o permisionarias de los servicios de grúas, remolques, arrastre, salvamento y depósitos vehiculares deben expedir el correspondiente comprobante fiscal por el cobro de los servicios que presten, el incumplimiento a esta disposición será sancionado en los términos que señalan las disposiciones aplicables.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 105 Septies.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 No procederá el pago de tarifa por el servicio de grúa, remolque, arrastre, salvamento o depósito vehicular, cuando derivado de los procedimientos instaurados ante la autoridad competente se determine que la causa que originó la prestación del servicio fue inexistente, ilegal o no constituyó falta administrativa o hecho ilícito alguno.
 
-*Adicionado P.O. 8733 “B” 16-Mayo-2026*
-
 ###### Artículo 105 Octies.
+
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 Sin perjuicio de las sanciones previstas en la presente Ley y las demás disposiciones aplicables, las personas que se consideren afectadas podrán hacer del conocimiento del Congreso del Estado los hechos que estimen relevantes. Cuando del análisis se advierta la posible existencia de prácticas reiteradas, abusos sistemáticos o hechos de interés público, a través de sus órganos competentes y dentro del ámbito de sus atribuciones, el Congreso del Estado podrá realizar acciones de seguimiento, revisión, exhorto o vinculación institucional con las autoridades competentes.
 
@@ -2500,15 +2500,15 @@ Para la revocación de las concesiones o permisos de transporte público se reco
 
 La fijación de la indemnización considerará únicamente el valor de los vehículos autorizados para la prestación del servicio público, sin que proceda fijar o reconocer valor alguno a la concesión o permiso de transporte público.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ### TÍTULO OCTAVO BIS · CONCESIONES DE LA INFRAESTRUCTURA VIAL ESTRATÉGICA
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Bis.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 La construcción, operación, explotación, conservación y mantenimiento de la infraestructura vial estratégica requiere concesión del Poder Ejecutivo a través de la SOTOP y se sujetarán a lo dispuesto en este Título, sus reglamentos y las condiciones de la concesión respectiva.
 
@@ -2518,9 +2518,9 @@ Para el ejercicio de las atribuciones reguladas en el presente Título, la SOTOP
 
 Para otorgar la concesión, la SOTOP incluirá en los requisitos del concurso público y en los títulos de concesión respectivos la obligación de cumplir con criterios de sustentabilidad ambiental, como el uso de materiales reciclados, el aprovechamiento de energías renovables y la adopción de medidas de mitigación e infraestructura verde que protejan el medio ambiente y el equilibrio ecológico.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Ter.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 Para otorgar las concesiones la SOTOP se sujetará al concurso público en los términos siguientes:
 
@@ -2538,9 +2538,9 @@ VI. Emitir el fallo debidamente fundado y motivado con base en el análisis comp
 
 VII. Se declarará desierto el concurso y se expedirá una nueva convocatoria cuando ninguna propuesta cumpla con las bases o por caso fortuito o fuerza mayor.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Quáter.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 El título de concesión se otorgará por un plazo máximo inicial de hasta treinta años, prorrogable por un periodo equivalente al autorizado, a solicitud del concesionario, siempre que subsistan las causas de interés público que le dieron origen a la concesión y se cumplan los siguientes requisitos:
 
@@ -2552,9 +2552,9 @@ III. Acreditar retrasos sustanciales en la ejecución de la obra o el inicio de 
 
 La SOTOP contestará en definitiva la solicitud de prórroga a que se refiere el párrafo anterior, dentro de un plazo de sesenta días naturales contados a partir de la fecha de presentación de la misma, y establecerá las nuevas condiciones de la concesión, para lo cual deberá tomar en cuenta la inversión, los costos futuros de ampliación y mejoramiento y las demás proyecciones financieras y operativas que consideren la rentabilidad de la concesión.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Quinquies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 No podrán ejecutarse trabajos de construcción o reconstrucción en los caminos y puentes concesionados, sin la previa aprobación de un director responsable de obra o perito independiente, de los planos, memoria descriptiva y demás documentos relacionados con las obras que pretendan ejecutarse.
 
@@ -2566,13 +2566,13 @@ No podrá abrirse al uso público la infraestructura vial estratégica que se co
 
 Los concesionarios a que se refiere esta Ley están obligados a proteger a los usuarios de la infraestructura vial estratégica por los daños que puedan sufrir con motivo de su uso durante el trayecto de la misma.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 #### CAPÍTULO II · De las Concesiones de la Infraestructura vial estratégica a la JEC o Entidades Paraestatales
 
 *Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Sexies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 El Ejecutivo del Estado, por conducto de la SOTOP, cuando concurran circunstancias de utilidad o interés público, beneficio social o seguridad podrá otorgar concesiones a la JEC o a Entidades Paraestatales del Gobierno del Estado para construir, operar, explotar, conservar y mantener la infraestructura vial estratégica, sin que deban sujetarse al concurso público previsto en el artículo 183 Ter de la presente Ley.
 
@@ -2580,13 +2580,13 @@ La JEC o Entidades Paraestatales, previa aprobación de la SOTOP, podrán contra
 
 La JEC y las Entidades Paraestatales deberán cumplir con los criterios de sustentabilidad ambiental, como el uso de materiales reciclados, el aprovechamiento de energías renovables y la adopción de medidas de mitigación e infraestructura verde que protejan el medio ambiente y el equilibrio ecológico, observando las disposiciones normativas aplicables en materia de protección al medio ambiente y sustentabilidad. Asimismo, se sujetarán a las mismas obligaciones técnicas de construcción, operación, explotación, conservación y mantenimiento que esta Ley y el título de concesión respectivo imponen a los concesionarios.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 #### CAPÍTULO III · De los requisitos, prórrogas y terminación de las Concesiones
 
 *Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Septies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 Para otorgar los títulos de concesión o resolver sobre sus prórrogas, la SOTOP deberá considerar:
 
@@ -2598,9 +2598,9 @@ Se entenderá por viabilidad económica el resultado de comparar los ingresos mo
 
 Para tal efecto, emitirá fallo debidamente fundado y motivado con base en el análisis comparativo de las propuestas admitidas para el otorgamiento de la concesión o para resolver las solicitudes de prórroga, en su caso, con el auxilio de la JEC en el ámbito de su competencia.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Octies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 El título de concesión deberá contener, entre otros elementos:
 
@@ -2622,17 +2622,17 @@ VIII. Las contraprestaciones por cubrir al Gobierno del Estado; y
 
 IX. Las causas específicas de renovación, revocación y terminación.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Nonies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 La SOTOP podrá autorizar dentro de un plazo de sesenta días naturales, contados a partir de la presentación de la solicitud, la cesión total de los derechos y obligaciones establecidos en las concesiones, siempre que éstos hubieren estado vigentes por un lapso no menor a tres años; que el cedente haya cumplido con todas sus obligaciones; y que el concesionario reúna los mismos requisitos que se tuvieron en cuenta para el otorgamiento de la concesión. Ante la falta de respuesta en el plazo será considerada en sentido negativo.
 
 La SOTOP podrá autorizar dentro de un plazo de sesenta días naturales contado a partir de la presentación de la solicitud, la cesión parcial de los derechos y obligaciones establecidos en las concesiones que resulten necesaria para el desarrollo de los proyectos, siempre que, el cedente haya cumplido con todas sus obligaciones.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Decies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 Las concesiones de la infraestructura vial estratégica terminan por:
 
@@ -2648,9 +2648,9 @@ V. Liquidación o quiebra.
 
 Cumplido el plazo por el que fue otorgada la concesión y, en su caso, de la prórroga que se hubiere otorgado, la infraestructura vial estratégica con los derechos de vía y sus servicios auxiliares, pasarán al dominio del Estado, sin costo alguno y libre de todo gravamen.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Undecies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 La SOTOP podrá revocar las concesiones por las siguientes causas:
 
@@ -2666,19 +2666,17 @@ V. Modificar sustancialmente la naturaleza de la infraestructura sin autorizaci�
 
 VI. Las previstas en el título de concesión.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Dúodecies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 Es de utilidad pública la construcción, mantenimiento, conservación y explotación de la infraestructura vial estratégica. La SOTOP, por sí o a petición de los interesados, efectuará la compraventa o promoverá la expropiación de los terrenos, construcciones y bancos de material necesarios para tal fin. La compraventa o expropiación se llevará a cabo conforme a la legislación aplicable.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Terdecies.
 
-Se requiere permiso previo de la SOTOP para la instalación de líneas de transmisión eléctrica, postes, cercas, ductos de transmisión de productos derivados del petróleo, así como cualquier otra obra subterránea, superficial o aérea en la infraestructura vial estratégica que puedan entorpecer su buen funcionamiento. Para tal efecto se auxiliará de la JEC en el ámbito de su competencia.
-
 *Adicionado P.O. 8769 “F” 19-Sep-2026*
+
+Se requiere permiso previo de la SOTOP para la instalación de líneas de transmisión eléctrica, postes, cercas, ductos de transmisión de productos derivados del petróleo, así como cualquier otra obra subterránea, superficial o aérea en la infraestructura vial estratégica que puedan entorpecer su buen funcionamiento. Para tal efecto se auxiliará de la JEC en el ámbito de su competencia.
 
 #### CAPÍTULO IV · De la interpretación y de la JEC
 
@@ -2686,19 +2684,21 @@ Se requiere permiso previo de la SOTOP para la instalación de líneas de transm
 
 ###### Artículo 183 Quáterdecies.
 
-La interpretación para efectos administrativos de las materias relacionadas con la infraestructura vial estratégica previstas en esta Ley corresponde a la SOTOP.
-
 *Adicionado P.O. 8769 “F” 19-Sep-2026*
 
+La interpretación para efectos administrativos de las materias relacionadas con la infraestructura vial estratégica previstas en esta Ley corresponde a la SOTOP.
+
 ###### Artículo 183 Quindecies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 La SOTOP se auxiliará de la JEC para la instrumentación técnica, supervisión, evaluación y seguimiento a las concesiones reguladas en el presente Título, así como para integrar en la infraestructura vial estratégica los elementos de ingeniería de tránsito de dicha materia, de conformidad con las disposiciones aplicables.
 
 Tratándose de concesiones otorgadas a la JEC, la SOTOP designará al personal encargado de llevar a cabo la supervisión de dicha concesión.
 
-*Adicionado P.O. 8769 “F” 19-Sep-2026*
-
 ###### Artículo 183 Sedecies.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 La JEC ejecutará las acciones técnicas de seguimiento, evaluación y control de la infraestructura vial estratégica con base en indicadores de factibilidad económica, social y de cumplimiento estricto de las disposiciones aplicables en materias de impacto ambiental y mitigación de riesgos para la población.
 

@@ -59,9 +59,9 @@ Los derechos cuyo pago se haya omitido y que las autoridades fiscales determinen
 
 Los servidores públicos que presten el servicio por el cual se paguen los derechos, procederán a la prestación del mismo, al presentar el interesado el recibo que acredite su pago.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 La educación que el Estado imparta será gratuita en términos de lo que establecen la Constitución y las leyes de la materia. Las donaciones o cuotas voluntarias destinadas a dicha educación en ningún caso se entenderán como contraprestaciones del servicio educativo.
 
@@ -143,9 +143,9 @@ La Secretaría, a través del área que determine su Reglamento Interior, tendr�
 
 #### Capítulo Primero · De los Derechos por Servicios Prestados por la Secretaría de Gobierno
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por servicios prestados por la Secretaría de Gobierno, a través de las Dependencias que se mencionan a continuación, se causarán y pagarán los derechos siguientes:
 
@@ -715,9 +715,9 @@ dictamen de arrendamiento: 1.0603 UMA
 
 Se exceptúan del pago de derechos por la expedición de avalúos comerciales, dictámenes de arrendamiento y la corrección de datos o la actualización de la vigencia correspondiente, relativos a bienes propiedad del Estado o de los Ayuntamientos. Asimismo, se exceptúan a las autoridades fiscales, cuando soliciten avalúos comerciales dentro de la substanciación del procedimiento administrativo de ejecución.
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría de Gobierno en materia de Gobernación, se causarán y pagarán los derechos siguientes:
 
@@ -773,9 +773,9 @@ De igual manera, no se causarán los derechos a que se refiere el inciso a) de l
 
 #### Capítulo Segundo · De los Derechos por Servicios Prestados por la Secretaría de Seguridad Pública
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría de Seguridad Pública, se causarán y cobrarán los derechos siguientes:
 
@@ -1009,9 +1009,9 @@ Actualización
 
 #### Capítulo Tercero · De los Derechos Prestados por La Secretaría de Finanzas y Planeación
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 16.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría, se causarán y pagarán los derechos siguientes:
 
@@ -1165,9 +1165,9 @@ Cuando se entregue el documento donde se establezca que el vehículo fue rechaza
 
 De los Derechos por Servicios Prestados por la Secretaría de Infraestructura y Obras Públicas
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 17.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios telegráficos, telefónicos y radiotelefónicos que presta la Secretaría de Infraestructura y Obras Públicas, a través de su red de telecomunicaciones del Estado, se causarán los derechos conforme a las siguientes cuotas:
 
@@ -1185,9 +1185,9 @@ II. Abonados. Telefónicos en línea comunal de magneto, mensualmente:
 
 #### Capítulo Quinto · De los Derechos por Servicios Prestados por la Secretaria de Educación
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría de Educación, se causarán:
 
@@ -1449,9 +1449,9 @@ No se cobrarán los derechos a que se refiere esta fracción cuando se dé cualq
 
 #### Capítulo Sexto · De los Derechos por Servicios Prestados por la Secretaría de Medio Ambiente
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría de Medio Ambiente, se causarán y pagarán los derechos siguientes:
 
@@ -1847,9 +1847,9 @@ Los ingresos que se obtengan por los conceptos determinados en la presente fracc
 
 #### Capítulo Séptimo · De los Derechos por Servicios Prestados por la Secretaría de Desarrollo Social
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 20.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría de Desarrollo Social en materia de Desarrollo Urbano y Ordenamiento Territorial, se causarán y cobrarán los siguientes derechos:
 
@@ -1985,9 +1985,9 @@ XII Elaboración de acta de entrega final del fraccionamiento: 16.0631 UMA
 
 #### Capítulo Octavo · De los Derechos por Servicios Prestados por la Secretaría de Protección Civil
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados a los sectores públicos y privados que los soliciten, a la Secretaría de Protección Civil se causarán y cobrarán los siguientes derechos:
 
@@ -2057,9 +2057,9 @@ El monto de recaudación de los derechos mencionados en este precepto, se destin
 
 #### Capítulo Noveno · De los Derechos por Servicios Prestados por la Secretaría de Salud
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Secretaría de Salud, se causarán y pagarán los derechos siguientes:
 
@@ -2131,13 +2131,13 @@ abastecimiento de agua (incluye toma de muestras, traslado al 84.8218 UMA (por
 
 laboratorio y dictamen): sistema)
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 #### Capítulo Décimo · De los Derechos por Servicios Prestados por la Contraloría General
 
-*ADICIONADO, G.O. 26 DE DICIEMBRE DE 2017*
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 ###### Artículo 22 Bis.
+
+*ADICIONADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Contraloría General se causarán y pagarán los derechos siguientes:
 
@@ -2149,13 +2149,13 @@ Patrimonial:
 
 a) Por la expedición de cada constancia de no inhabilitación: 1.2152 UMA
 
-*ADICIONADO, G.O. 17 DE SEPTIEMBRE DE 2020*
-
 #### Capítulo Décimo Primero · De los Derechos por Servicios Prestados por la Secretaría de Desarrollo Agropecuario, Rural y Pesca
 
 *ADICIONADO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 ###### Artículo 22 Ter.
+
+*ADICIONADO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios prestados por la Secretaría de Desarrollo Agropecuario, Rural y Pesca se causarán y pagarán los derechos siguientes:
 
@@ -2195,15 +2195,15 @@ VI. Permiso para acuacultura de didáctica: 29.0566 UMA
 
 #### Capítulo Único
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Se causarán y pagarán derechos por servicios prestados por la Administración Pública Paraestatal a través de las entidades que se mencionan a continuación:
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Colegio de Bachilleres del Estado de Veracruz:
 
@@ -2285,9 +2285,9 @@ horario discontinuo (UNA):
 
 XXI. Constancia de expedición de Libros de Texto 5.7995 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por servicios prestados por el Colegio de Educación Profesional Técnica del Estado de Veracruz:
 
@@ -2375,9 +2375,9 @@ XXIV. Parcialidades del trámite de expedición de la constancia de cumplimiento
 
 XXV. Parcialidades del trámite de expedición de la constancia de 6.7009 UMA cumplimiento de requisitos para reinscripción carrera de servicios:
 
-*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 26.
+
+*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por servicios prestados por el Colegio de Estudios Científicos y Tecnológicos del Estado de Veracruz:
 
@@ -2569,9 +2569,9 @@ Apartado b. Demás planteles: 3.0748 UMA
 
 XXII. Trámite de expedición de constancia de cumplimiento de 1.4500 UMA requisitos para presentar examen extraordinario:
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Comisión del Agua del Estado de Veracruz:
 
@@ -2707,9 +2707,9 @@ a) Servicio de interés social de agua potable: 29.0108 UMA
 
 b) Servicio de interés social de saneamiento: 21.7366 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 28.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto de Capacitación para el Trabajo del Estado de Veracruz:
 
@@ -2801,9 +2801,9 @@ r) Certificado (ECO050): 3.5507 UMA
 
 VIII. Reexpedición de documentos: 1.1836 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto de Espacios Educativos del Estado de Veracruz:
 
@@ -2821,9 +2821,9 @@ VI. Bases de licitación para adquisición de mobiliario (recurso estatal) 74.78
 
 VII. Expedición de copias certificadas: 0.2500 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por el uso temporal de bienes o servicios prestados por el Instituto Veracruzano del Deporte:
 
@@ -3087,9 +3087,9 @@ a) Alquiler por 5 horas: 69.1298 UMA
 
 b) Cuota mínima (ensayo): 34.5649 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Veracruzano de la Vivienda:
 
@@ -3101,9 +3101,9 @@ III. Gastos de cobranza: 2.1205 UMA
 
 IV. Gastos de operación: 12.0871 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto de la Policía Auxiliar y Protección Patrimonial, cuotas en turnos de 12 horas:
 
@@ -3117,9 +3117,9 @@ III. Vigilancia y seguridad de eventos públicos y privados: 5.6088 UMA
 
 IV. Servicio de patrulla con conductor: 49.6128 UMA
 
-*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 33.
+
+*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2017*
 
 Por el uso temporal de bienes o servicios prestados por el Instituto Veracruzano del Deporte:
 
@@ -3469,9 +3469,9 @@ c) Mensualidad 3 días a la semana (60 minutos por día): 7.3159 UMA
 
 d) Mensualidad 2 días a la semana (60 minutos por día): 6.6234 UMA
 
-*ADICIONADO, G.O. 17 DE SEPTIEMBRE DE2020*
-
 ###### Artículo 33 Bis.
+
+*ADICIONADO, G.O. 17 DE SEPTIEMBRE DE2020*
 
 Por los servicios prestados por el Instituto Veracruzano de Desarrollo Municipal:
 
@@ -3503,9 +3503,9 @@ X. Asesoría tipo 2, por hora: 20.0000 UMA
 
 XI. Asesoría tipo 3, por hora: 30.0000 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Acayucan:
 
@@ -3619,9 +3619,9 @@ XXIV. Trámite de expedición de cédula para curso de verano (por curso):
 
 136.4422 UMA
 
-*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 35.
+
+*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Álamo - Temapache:
 
@@ -3711,9 +3711,9 @@ XXXV Trámite de reposición de carga académica: 0.8048 UMA
 
 XXXVI. Trámite de expedición de cédula de inscripción a curso de 32.6564 UMA titulación:
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Alvarado:
 
@@ -3903,9 +3903,9 @@ XLII. Colegiatura de maestría (20% descuento): 113.6229 UMA
 
 XLIII. Mensualidad de maestría (20% descuento): 18.9372 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Chicontepec:
 
@@ -3999,9 +3999,9 @@ XXX. Trámite de reinscripción con condonación del 100% por acuerdo del
 
 comité académico: 0.0000 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 38.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Coatzacoalcos:
 
@@ -4163,9 +4163,9 @@ XXXVI. Trámite de reposición de credencial de biblioteca: 1.7754 UMA
 
 XXXVII. Uso de material bibliotecario, por día adicional al vencimiento del 0.4734 UMA préstamo:
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Cosamaloapan:
 
@@ -4237,9 +4237,9 @@ XXIX. Trámite de expedición de carta de buena conducta: 1.6964 UMA
 
 XXX. Trámite de expedición de cédula para curso de inglés tradicional: 12.0871 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Huatusco:
 
@@ -4433,9 +4433,9 @@ Crédito adicional: 5.4720 UMA
 
 LIX.
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 41.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Juan Rodríguez Clara:
 
@@ -4485,9 +4485,9 @@ XIII. Trámite de expedición de carta de pasante: 5.1847 UMA
 
 XIV. Acto protocolario de titulación: 22.4566 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Las Choapas:
 
@@ -4557,9 +4557,9 @@ XXIV. Trámite de expedición de duplicado de constancia de residencia profesion
 
 XXV. Trámite de expedición de historial académico: 0.8164 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 43.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Martínez de la Torre:
 
@@ -4749,9 +4749,9 @@ XXXIX. Gastos de graduación: 7.2316 UMA
 
 XL. Impartición del diplomado: 39.4958 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Misantla:
 
@@ -4905,9 +4905,9 @@ L. Tramite de expedición de acta de examen profesional de maestría: 1.6646 UMA
 
 LI. Trámite de examen profesional de Maestría: 16.6251 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 45.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Naranjos:
 
@@ -5031,9 +5031,9 @@ XXXVI. Trámite de liberación por retraso en entrega de libros en la biblioteca
 
 escolar: 0.1378 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Pánuco:
 
@@ -5105,9 +5105,9 @@ XXV. Trámite de expedición de cédula de inscripción con beca institucional 3
 
 XXVI. Trámite de expedición de cédula de inscripción con beca institucional 50%: 12.4052 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 47.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Perote:
 
@@ -5189,9 +5189,9 @@ XXV. Inscripción por semestre de Maestría Planificación de Empresas y Desarro
 
 Regional: 17.7536 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 48.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Poza Rica:
 
@@ -5289,9 +5289,9 @@ Coyutla y Zozocolco de Hidalgo: 24.0510 UMA
 
 XXXI. Trámite de expedición de constancia de reinscripción para extensiones de 19.9800 UMA Coyutla y Zozocolco de Hidalgo:
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 49.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de San Andrés Tuxtla:
 
@@ -5623,9 +5623,9 @@ LXX. Trámite de expedición de constancia de cumplimiento de requisitos para
 
 ingresar al curso de PLC nivel avanzado: 11.8357 UMA
 
-*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 50.
+
+*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Tantoyuca:
 
@@ -5863,9 +5863,9 @@ LIII. (REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020)
 
 Servicios en sala audiovisual por hora: 3.2974 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 51.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Tierra Blanca:
 
@@ -5991,9 +5991,9 @@ XXVIII. Trámite de expedición de cédula de inscripción de Maestría: 47.4257
 
 XXIX. Diplomado: 89.3597 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 52.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Xalapa:
 
@@ -6137,9 +6137,9 @@ XLI. Trámite de acto protocolario de titulación de posgrado: 63.6164 UMA
 
 XLII. Trámite de expedición de cédula para examen de certificación de 10.6619 UMA lengua extranjera:
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 53.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Zongolica:
 
@@ -6187,9 +6187,9 @@ XVII. Derogada.
 
 XVIII. Trámite de examen de titulación: 24.9376 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 54.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Universidad Politécnica de Huatusco:
 
@@ -6393,9 +6393,9 @@ XLV. Legalización de Certificado de Bachillerato: 9.8000 UMA
 
 XLVI. Constancia de Libro (Donación-Egresados): 7.1014 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 55.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Universidad Tecnológica de Gutiérrez Zamora:
 
@@ -6455,9 +6455,9 @@ XVI. Trámite de expedición de certificados para Microsoft (alumno): 3.4989 UMA
 
 XVII. Trámite de expedición de certificados para Microsoft (usuario externo): 17.2824 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 56.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Universidad Tecnológica del Centro de Veracruz:
 
@@ -6549,9 +6549,9 @@ XXV. Trámite de inscripción en ingeniería: 11.1329 UMA
 
 XXVI. Trámite de reinscripción en ingeniería: 2.7779 UMA
 
-*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 57.
+
+*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios prestados por la Universidad Tecnológica del Sureste de Veracruz:
 
@@ -6637,9 +6637,9 @@ XXI. Trámite de expedición de duplicado de arancel: 0.3034
 
 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 58.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por el otorgamiento del uso temporal de bienes por parte de RadioTelevisión de Veracruz:
 
@@ -6823,9 +6823,9 @@ LXII. Unidad de Control Remoto de Televisión Análoga: 753.8000 UMA
 
 LXIII. Unidad de Control Remoto de Radio Análoga: 753.8000 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 59.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Instituto Tecnológico Superior de Jesús Carranza:
 
@@ -6917,9 +6917,9 @@ XXXVII. Trámite de reposición de recibo de cobro: 0.8270 UMA
 
 XXXVIII. Trámite de expedición de diploma de especialidad: 1.9933 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 59 Bis.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Colegio de Veracruz:
 
@@ -6993,9 +6993,9 @@ j) Trámite de expedición de constancia de no adeudo: 3.7958 UMA
 
 k) Trámite para la expedición de título: 47.5002 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 59 Ter.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por la Academia Veracruzana de Lenguas Indígenas:
 
@@ -7035,9 +7035,9 @@ f) Muy complejo 12.9459 UMA
 
 g) Altamente complejo 20.0286 UMA
 
-*ADICIONADAO, G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 59 Quáter.
+
+*ADICIONADAO, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios prestados por la Universidad Popular Autónoma de Veracruz:
 
@@ -7111,9 +7111,9 @@ XXIX. Trámite de aplicación diagnóstica de perfil psicológico: 3.5507 UMA
 
 XXX. Trámite de reexpedición de constancia de liberación de servicio social: 2.3671 UMA
 
-*ADICIONADO, G.O. 9 DE MAYO DE 2025*
-
 ###### Articulo 59 Quinquies.
+
+*ADICIONADO, G.O. 9 DE MAYO DE 2025*
 
 Por el uso Temporal del Aquarium del Puerto de Veracruz, mediante recorridos para observación de fauna silvestre y marina, visitas guiadas y no guiadas, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -7127,9 +7127,9 @@ En los supuestos establecidos en este artículo, no se causará el Impuesto Adic
 
 Los ingresos que se obtengan por los conceptos determinados en el presente artículo se destinarán al desarrollo de programas, proyectos y actividades vinculadas con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia de vida marina.
 
-*ADICIONADO, G.O. 9 DE MAYO DE 2025*
-
 ###### Artículo 59 Sexies.
+
+*ADICIONADO, G.O. 9 DE MAYO DE 2025*
 
 Por los servicios prestados por la Academia Regional de Seguridad Publica del Sureste:
 
@@ -7369,9 +7369,9 @@ Ministerio Público Orientador en el Sistema de Justicia Penal
 
 ### Título Cuarto · De los Derechos por Servicios Prestados Por el Poder Judicial del Estado
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 60.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por los servicios prestados por el Tribunal Superior de Justicia, Juzgados de Primera Instancia, Juzgados Menores y Juzgados Municipales, se causarán y pagarán derechos, por la expedición de copias certificadas, por cada hoja o fracción: 0. 2651 UMA
 
@@ -7381,9 +7381,9 @@ En los Juicios de alimentos y en los de reconocimiento de hijos, así como en el
 
 #### Capítulo Único · De los Derechos por Servicios Diversos
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 61.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por servicios diversos prestados por dependencias de los Poderes Legislativo y Ejecutivo, se causarán y pagarán los derechos siguientes:
 
@@ -7403,9 +7403,9 @@ IV. Por la expedición de copias certificadas de diligencias de averiguaciones
 
 previas levantada por el Ministerio Público, por cada hoja o fracción: 0.2651 UMA
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 62.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Por servicios prestados por los sujetos obligados mencionados en el artículo 9, fracciones I, II, III y IV, de la Ley de Transparencia y Acceso a la Información Pública para el Estado de Veracruz de Ignacio de la Llave, por costos de reproducción de información que les sea solicitada en términos de la Ley correspondiente; se causarán y pagarán los derechos siguientes:
 

@@ -127,9 +127,9 @@ El servicio de estacionamiento de vehículos con acomodadores tiene por objeto l
 
 El servicio de estacionamiento público de paga, podrá prestarse por hora, día o mes, a cambio del pago que señale la tarifa autorizada. Este servicio podrá comprender la guarda o pensión de vehículos.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2020*
-
 ###### ARTICULO 14 A.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2020*
 
 Las personas con discapacidad, adultos mayores y/o las mujeres embarazadas tendrán derecho exclusivo a ocupar los espacios de estacionamiento que sean destinados para ellos.
 

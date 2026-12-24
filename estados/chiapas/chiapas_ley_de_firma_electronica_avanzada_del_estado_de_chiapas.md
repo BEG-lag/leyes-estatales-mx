@@ -91,15 +91,15 @@ Esta Ley tampoco será aplicable en los procedimientos seguidos en forma de juic
 
 #### Capítulo II · De La Firma Electrónica Avanzada
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 6.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Los entes públicos sujetos a esta Ley, deberán verificar que la Firma Electrónica Avanzada sea expedida por la Autoridad Certificadora;
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 7.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 La Firma Electrónica Avanzada, tendrá ese carácter cuando:
 
@@ -117,29 +117,29 @@ V. Esté vinculada al mensaje de datos de modo tal que cualquier modificación d
 
 #### Capítulo III · Del Uso de Medios Electrónicos y Mensajes de Datos
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 8.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Para que surta efectos un mensaje de datos con la Firma Electrónica Avanzada, se requiere de un acuse de recibo electrónico, entendiéndose como tal el generado por el sistema de información del destinatario.
 
 Se considera que el mensaje de datos con la Firma Electrónica Avanzada ha sido enviado y recibido, cuando se pruebe la existencia del acuse de recibo electrónico o impreso respectivo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 9.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El contenido de los mensajes de datos que incluya la Firma Electrónica Avanzada, deberán conservarse conforme a lo establecido en la Ley que Garantiza la Transparencia y el Derecho a la Información Pública para el Estado de Chiapas y demás disposiciones aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 10.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Todo mensaje de datos con la Firma Electrónica Avanzada se tendrá por expedido en el lugar donde el emisor tenga su domicilio y por recibido en el lugar donde el destinatario tenga el suyo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 11.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 La reproducción en formato impreso del mensaje de datos con la Firma Electrónica Avanzada tendrá valor probatorio pleno, cuando se ha conservado en su integridad la información contenida en el mismo a partir de que se generó por primera vez en su forma definitiva como tal y, no sea impugnada la autenticidad o exactitud del mensaje y la Firma Electrónica Avanzada.
 
@@ -163,15 +163,15 @@ Se presumirá salvo prueba en contrario, que un mensaje de datos proviene de una
 
 El momento de recepción de un mensaje de datos se determinará al ingresar en el sistema de información designado por el destinatario.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 15.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Cuando los particulares realicen mensaje de datos con Firma Electrónica Avanzada en hora o día inhábil, se tendrán por presentados en la primera hora hábil del siguiente día laborable.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 16.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Cuando las leyes requieran que una información o documento sea presentado y conservado en su forma original, se tendrá por satisfecho este requisito respecto a un mensaje de datos con la Firma Electrónica Avanzada:
 
@@ -179,17 +179,17 @@ I. Si existe, en términos de esta ley, la certeza de que se ha conservado la in
 
 II. La misma, podrá presentarse únicamente a los que intervinieron en el mensaje y mediante requerimiento judicial.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 17.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 A los mensajes de datos con la Firma Electrónica Avanzada les serán aplicables las disposiciones legales, en materia de protección de datos personales.
 
 #### Capítulo IV · De las facultades de la Autoridad Certificadora
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 18.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 La Autoridad Certificadora tendrá las siguientes facultades:
 
@@ -243,9 +243,9 @@ IV. Las demás que les otorguen la presente Ley y su reglamento.
 
 #### Capítulo VI · De los Servicios de Certificación
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 21.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Las autoridades certificadoras dé conformidad con el reglamento respectivo, establecerán los requisitos jurídicos y técnicos, necesarios para la expedición del certificado digital, siendo indispensables:
 
@@ -257,15 +257,15 @@ III. Comprobante de domicilio reciente.
 
 IV. Comprobante de pago reciente, en el supuesto de ser servidor público.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 22.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El registro del Certificado Digital será público y deberá mantenerse actualizado, con base en el procedimiento establecido en el reglamento que emane de esta Ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 23.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El Certificado Digital expedido de conformidad con esta Ley y su reglamento, sólo surtirá efectos respecto a los mensajes de datos con la Firma Electrónica Avanzada que correspondan a los entes públicos y particulares.
 
@@ -295,13 +295,11 @@ VI. Conservar registrada toda la información y documentación relativa a un Cer
 
 VII. Cumplir con las demás obligaciones que deriven de ésta y otras leyes y demás disposiciones jurídicas aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 25.
 
-El Agente Certificador, al momento de expedir un Certificado Digital, solicitará únicamente datos exclusivos del firmante, los cuales se encuentran establecidos en la presente Ley y su reglamento.
-
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
+El Agente Certificador, al momento de expedir un Certificado Digital, solicitará únicamente datos exclusivos del firmante, los cuales se encuentran establecidos en la presente Ley y su reglamento.
 
 #### Capítulo VIII · Del Certificado Digital
 
@@ -309,11 +307,13 @@ El Agente Certificador, al momento de expedir un Certificado Digital, solicitar�
 
 ###### Artículo 26.
 
-El Certificado Digital permite al Firmante, identificarse ante terceros, evitar la suplantación de identidad, proteger la información transmitida y garantizar la integridad de la comunicación entre las partes.
-
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
+El Certificado Digital permite al Firmante, identificarse ante terceros, evitar la suplantación de identidad, proteger la información transmitida y garantizar la integridad de la comunicación entre las partes.
+
 ###### Artículo 27.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El Certificado Digital deberá contener:
 
@@ -333,9 +333,9 @@ V. El periodo de su vigencia.
 
 VI. La referencia de la tecnología empleada para su creación.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 28.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Los efectos del Certificado Digital son los siguientes:
 
@@ -343,9 +343,9 @@ I. Autentificar que la Firma Electrónica Avanzada pertenece a determinada perso
 
 II. Verificar la vigencia del mismo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 29.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El Certificado Digital, se extinguirá por las siguientes causas:
 
@@ -353,43 +353,43 @@ I. Resolución judicial o administrativa.
 
 II. Fallecimiento, incapacidad superveniente, total o parcial del Firmante.
 
-*DEROGADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 30.
+
+*DEROGADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Se deroga.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 31.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El Certificado Digital tendrá un periodo de vigencia máximo de dos años, contados a partir de la fecha de expedición, el cual expirará el día y la hora en él expresado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 32.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 La Autoridad Certificadora deberá publicar en su página de internet las herramientas necesarias para conocer la situación del Certificado Digital, para efecto de que cualquier persona pueda conocer la vigencia del mismo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 33.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Todo Certificado Digital deberá ser reconocido por las autoridades certificadoras establecidas en la presente Ley, para efectos de que el Firmante cuente con una sola Firma Electrónica Avanzada en el Estado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 34.
 
-Todo Certificado Digital expedido por una autoridad certificadora distinta a las que esta Ley les otorga competencia para ello, podrá ser homologado ante las autoridades certificadoras, para que produzca los mismos efectos jurídicos que un Certificado Digital expedido conforme a esta Ley.
-
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
+Todo Certificado Digital expedido por una autoridad certificadora distinta a las que esta Ley les otorga competencia para ello, podrá ser homologado ante las autoridades certificadoras, para que produzca los mismos efectos jurídicos que un Certificado Digital expedido conforme a esta Ley.
 
 #### Capítulo IX · De la Revocación del Certificado Digital
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 ###### Artículo 35.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El Certificado Digital deberá ser revocado por la Autoridad Certificadora y/o el Agente Certificador, cuando ocurra alguna de las siguientes circunstancias:
 
@@ -407,25 +407,25 @@ VI. Cuando el Firmante manifieste el olvido de la contraseña.
 
 VII. A petición del Firmante, expresando el motivo por el cual requiere tal acción.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 36.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 El Firmante deberá presentar alguna identificación oficial vigente con fotografía al Agente Certificador, cuando este último no lo haya expedido, su actual Agente Certificador deberá solicitar la revocación a la Autoridad Certificadora a través del sistema electrónico correspondiente.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 37.
 
-Para efectos de dar cumplimiento a lo establecido en el artículo que antecede, el Agente Certificador cuenta con un plazo de tres días hábiles, contados a partir de la recepción de la solicitud vía electrónica.
-
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
+Para efectos de dar cumplimiento a lo establecido en el artículo que antecede, el Agente Certificador cuenta con un plazo de tres días hábiles, contados a partir de la recepción de la solicitud vía electrónica.
 
 #### Capítulo X · De los Derechos y Obligaciones del Firmante
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 ###### Artículo 38.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Sin perjuicio de lo establecido por otras leyes, el firmante tendrá los siguientes derechos:
 
@@ -439,9 +439,9 @@ IV. A que se guarde confidencialidad sobre la información proporcionada.
 
 V. A conocer el domicilio físico, la página de internet y el correo electrónico de la autoridad certificadora para solicitar aclaraciones, presentar quejas o reportes.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 39.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Son obligaciones del Firmante:
 
@@ -455,41 +455,41 @@ IV. Informar al Agente Certificador, cuando así proceda, la actualización de l
 
 #### Capítulo XI · Disposiciones Complementarias
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 40.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 En contra de los actos o resoluciones de la Autoridad Certificadora o Agente Certificador, procederá el juicio en la forma y términos señalados en la Ley de Procedimientos Administrativos para el Estado de Chiapas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 41.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Los entes públicos, en sus reglamentos respectivos, establecerán las formalidades, modalidades, condiciones y diseño de los formatos que deben observar los particulares en la presentación del mensaje de datos con la Firma Electrónica Avanzada en términos de esta normatividad.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 42.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Las quejas y fallas técnicas respecto a la Firma Electrónica Avanzada, deberán reportarse ante la Autoridad Certificadora o el Agente Certificador correspondiente, para que determine lo conducente y de acuerdo a lo que establezca la normatividad en la materia.
 
 #### Capítulo XII · De las Responsabilidades y Sanciones
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 43.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 La Autoridad o Agente Certificador que incumpla con las obligaciones establecidas en la presente Ley, serán sancionados en los términos de la Ley de Responsabilidades de los Servidores Públicos del Estado de Chiapas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 44.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 La Autoridad o Agente Certificador sujeto a un procedimiento de responsabilidad administrativa o penal, le serán suspendidas las facultades establecidas en esta Ley y sus reglamentos; revocándosele, además, el Certificado Digital de éste, hasta en tanto se emita sentencia definitiva favorable.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 45.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
 Al Firmante que utilice o se sirva de un Certificado Digital, como medio para cometer actos, hechos u omisiones que constituyan algún tipo de responsabilidad o delito, en términos de la Ley de Responsabilidades de los Servidores Públicos para el Estado de Chiapas, el Código Penal para el Estado de Chiapas o de cualquier otro ordenamiento legal, le serán aplicables las sanciones que en ellas se establezcan.
 

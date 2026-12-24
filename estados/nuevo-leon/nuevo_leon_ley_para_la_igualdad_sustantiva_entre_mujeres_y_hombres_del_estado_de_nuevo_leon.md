@@ -22,15 +22,15 @@ audit_date: '2026-12-19'
 
 Esta Ley es de orden público, de interés social y de observancia general en el Estado de Nuevo León.
 
-*REFORMADO, P.O. 02 DE ABRIL DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 02 DE ABRIL DE 2025*
 
 La presente Ley tiene por objeto regular, proteger, fomentar, promover y hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, el empoderamiento de las mujeres, la paridad de género y la lucha contra toda discriminación basada en el sexo, en los ámbitos público y privado, mediante lineamientos y mecanismos institucionales que orienten al Estado y al sector privado, en los ámbitos social, económico, político, civil, cultural y familiar hacia el cumplimiento de la igualdad sustantiva.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2017*
-
 ###### Artículo 3o.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2017*
 
 Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio estatal, que por razón de su sexo, independientemente de su edad, preferencia sexual, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión o discapacidad, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad que esta Ley tutela.
 
@@ -350,9 +350,9 @@ X. Vigilar las buenas prácticas de igualdad y no discriminación en la Administ
 
 XI. Las demás que sean necesarias para cumplir los objetivos de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 El Municipio a través de las instancias administrativas que se ocupen de los programas de igualdad de género, podrá suscribir convenios o acuerdos de coordinación con el Instituto, a fin de:
 
@@ -370,9 +370,9 @@ V. Las demás que sean necesarias para cumplir los objetivos de esta Ley.
 
 #### CAPÍTULO PRIMERO · DE LA POLÍTICA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La Política Estatal en Materia de Igualdad Sustantiva entre mujeres y hombres establecerá las acciones conducentes para lograr la igualdad sustantiva en los ámbitos familiar, de cuidados, económico, político, de salud, social, laboral y cultural, entre otros.
 
@@ -496,9 +496,9 @@ La Comisión y el Instituto, serán los encargados de la observancia en el segui
 
 El Sistema Estatal para la Igualdad entre Mujeres y Hombres, es el conjunto orgánico y articulado de estructuras, relaciones funcionales, métodos y procedimientos que establecen las dependencias y las entidades de la Administración Pública del Estado entre sí, con las organizaciones de los sectores sociales y privados, así como con los municipios, en el que participan además los Poderes Judicial y el Legislativo, a fin de efectuar acciones de común acuerdo destinadas a la promoción y procuración de la igualdad entre mujeres y hombres.
 
-*REFORMADO, P.O. 02 DE ABRIL DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 02 DE ABRIL DE 2025*
 
 El Sistema Estatal se conformará por las o los titulares y representantes de las siguientes instancias:
 
@@ -554,9 +554,9 @@ El Sistema sesionara semestralmente de manera ordinaria y podrá celebrar las re
 
 A las sesiones ordinarias o extraordinarias del Sistema Estatal acudirán quienes sean Titulares de dichas instancias, pudiendo asistir como representantes personas que ocupen el nivel jerárquico inmediato inferior al Titular de la dependencia en el caso; del Poder Ejecutivo será quien él designe y por la Comisión de Derechos Humanos del Estado, quien designe su titular. Tratándose del Poder Legislativo, la suplencia deberá recaer en una Diputada o Diputado integrante de la Comisión que forma parte del Sistema Estatal. En el caso del Poder Judicial, la suplencia deberá recaer en un Magistrado designado para tal efecto por la Presidencia del Tribunal.
 
-*REFORMADO, P.O. 02 DE ABRIL DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 02 DE ABRIL DE 2025*
 
 El Sistema Estatal tendrá las siguientes atribuciones:
 
@@ -756,9 +756,9 @@ IV. Diseñar, implementar y evaluar políticas públicas y medidas para fortalec
 
 V. Promover la igualdad de oportunidades entre mujeres y hombres en el uso y aprovechamiento de los derechos reales de propiedad, así como el uso, goce y disfrute de la tierra, su participación en el desarrollo rural y en sus beneficios.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Para los efectos de lo previsto en el Artículo anterior, la Secretaría de Economía y Trabajo del Estado; así como los Municipios, el sector privado y social en sus diversos ámbitos de competencia garantizarán el principio de igualdad sustantiva en el ámbito del empleo, para lo cual desarrollarán las siguientes acciones:
 
@@ -830,9 +830,9 @@ XX. Difundir, previo consentimiento de las empresas o personas, los planes que a
 
 XXI. Impulsar e implementar mecanismos que garanticen la prevención, atención, sanción y erradicación de la violencia y discriminación en razón de género en el ámbito laboral.
 
-*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 37 Bis.
+
+*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La Secretaría del Trabajo del Estado expedirá los certificados de Igualdad Laboral de Género y No Discriminación a las empresas que acrediten el cumplimiento de los requisitos previstos en este artículo y administrará el padrón estatal de los centros de trabajo que obtengan dicha certificación.
 
@@ -846,9 +846,9 @@ III. La aplicación de procesos igualitarios en la selección del personal, cont
 
 IV. Las demás consideraciones en materia de salubridad, protección y prevención de la desigualdad en el ámbito laboral.
 
-*REFORMADA LA DENOMINACIÓN, P.O. 06 DE NOVIEMBRE DE 2026*
-
 #### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA PARITARIA DE LAS MUJERES Y LOS HOMBRES
+
+*REFORMADA LA DENOMINACIÓN, P.O. 06 DE NOVIEMBRE DE 2026*
 
 ###### Artículo 38.
 
@@ -862,9 +862,9 @@ I. Proponer mecanismos de operación adecuados para la participación paritaria 
 
 II. Establecer mecanismos de política interna que fomenten la paridad e igualdad de oportunidades en las contrataciones de la administración pública estatal y municipal.
 
-*REFORMADO, P.O. 02 DE ABRIL DE 2025*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 02 DE ABRIL DE 2025*
 
 Para los efectos de lo previsto en el Artículo anterior, las autoridades correspondientes estatales y municipales, desarrollarán las siguientes acciones:
 
@@ -1036,9 +1036,9 @@ VIII. Procurar el respeto de los Derechos Humanos de mujeres, hombres, niñas, n
 
 IX. Impulsar la capacitación de las personas operadoras de los sistemas de procuración y administración de justicia en materia de perspectiva de género.
 
-*REFORMADO, P.O. 27 DE MARZO DE 2019*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 27 DE MARZO DE 2019*
 
 Para los efectos de lo previsto en el artículo anterior la Fiscalía General de Justicia del Estado de Nuevo León, la Secretaría de Seguridad Pública y el Instituto de Defensoría Pública de Nuevo León, así como el Tribunal Superior de Justicia del Estado y demás autoridades competentes, desarrollarán las siguientes acciones:
 
@@ -1120,9 +1120,9 @@ Los titulares de las dependencias y entidades, serán responsables de que se eje
 
 Será obligatorio para todas las unidades administrativas responsables del gasto, la inclusión de programas orientados a promover la igualdad de género, las acciones previstas en sus respectivos programas y presupuestos.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La Contraloría y Transparencia Gubernamental, verificará periódicamente los resultados de la ejecución de los programas y presupuestos de las dependencias y de las entidades, en materia de igualdad de género.
 
@@ -1146,9 +1146,9 @@ VI. Incluir en sus programas y campañas de comunicación social contenidos que 
 
 ENTRE MUJERES Y HOMBRES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE SEPTIEMBRE DE 2019*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE SEPTIEMBRE DE 2019*
 
 El Instituto y la Comisión son los encargados de la observancia en el seguimiento, evaluación y monitoreo de la política estatal y municipal en materia de igualdad entre mujeres y hombres.
 

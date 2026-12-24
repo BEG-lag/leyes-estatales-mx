@@ -23,9 +23,9 @@ congress_last_reform: '2026-04-29'
 
 La presente ley es de orden público y tiene por objeto regular las acciones relativas a la planeación, programación, presupuestación, contratación, ejecución, supervisión, gasto, control y demás acciones complementarias a la obra pública; excepto en aquellos casos que se encuentren reservados por disposición de Ley o Decreto de Creación del Ejecutivo a un organismo especializado; con el fin de asegurar al Estado y sus municipios, las condiciones disponibles en cuanto a su precio, calidad, financiamiento, oportunidad y demás circunstancias que beneficien el interés público.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 217 SEGUNDA SECCIÓN, DE FECHA 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 2.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 217 SEGUNDA SECCIÓN, DE FECHA 31 DE DICIEMBRE DE 2015*
 
 Están sujetos a la disposición de esta ley:
 
@@ -43,11 +43,11 @@ Las personas de derecho público de carácter estatal o municipal con autonomía
 
 La ejecución de la obra pública que realice el Poder Ejecutivo del Estado o los Municipios con cargo total o parcial a fondos federales, estará sujeta a las disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las mismas, la Ley Federal de Presupuesto y Responsabilidad Hacendaria y demás normatividad federal concurrente. No obstante lo anterior, se aplicará la presente ley en aquellos casos en que por disposición de los ordenamientos fiscales respectivos, los recursos transferidos al Estado o los Municipios pierdan el carácter federal, así como en aquellos en que los convenios de coordinación fiscal que con este mismo objeto suscriban con la federación, expresamente se establezca la aplicación del ordenamiento local en materia de obra pública.
 
+###### Artículo 3.
+
 (SE REFORMA MEDIANTE P.O. NUM. 136, DE FECHA 12 DE SEPTIEMBRE DE 2014.)
 
 *REFORMA MEDIANTE P.O. NUM. 187- 2ª. SECCIÓN, TOMO III, DE FECHA 01 DE JULIO DE 2015).*
-
-###### Artículo 3.
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -147,9 +147,9 @@ Cuando esta ley se refiera a la obra pública, se entenderá implícito los serv
 
 El gasto de la obra pública se sujetará a las previsiones contenidas en las leyes que regulan el presupuesto, contabilidad y el gasto público del Estado y de los Municipios, según corresponda.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 6.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 La Secretaría Anticorrupción y Buen Gobierno y la Secretaría de Finanzas, en el ámbito estatal y conforme a sus respectivas competencias, dictarán las disposiciones administrativas y normativas que requieran la adecuada aplicación de esta Ley y su Reglamento. En lo que respecta a los municipios, estas disposiciones serán dictadas por el síndico y el tesorero municipal en el ámbito de su respectiva competencia. Cuando tales disposiciones sean de carácter general se publicarán en el Periódico Oficial.
 
@@ -271,9 +271,9 @@ La Secretaría o los Municipios dentro de sus programas, elaborarán los presupu
 
 Estas formas de ejecución de la obra pública podrán ser cambiadas, una por otra, previa autorización de la Secretaría de Finanzas o de la Tesorería Municipal, según corresponda.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 19.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 La Secretaría o los Municipios estarán obligados a prever los efectos sobre el ambiente que pueda causar la ejecución de la obra pública, con sustento en los estudios de impacto ambiental, previstos por la Ley General del Equilibrio Ecológico y Protección al Ambiente de Aplicación Federal, o por la Ley Ambiental del Estado de Chiapas, sus respectivos reglamentos y las normas oficiales que emitan las autoridades competentes, según sea el caso.
 
@@ -303,17 +303,17 @@ En el caso de la obra pública cuya ejecución rebase un ejercicio presupuestal,
 
 Para participar en los procedimientos de adjudicación y contratación de la obra pública que establece esta Ley, el interesado deberá estar inscrito en el registro de contratistas, situación que se acreditará con la constancia que se emita en términos del artículo 26 de esta Ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 24.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 La Secretaría Anticorrupción y Buen Gobierno y el Síndico Municipal, en el ámbito de sus respectivas competencias, tendrán a su cargo el registro de contratistas, fijando los criterios y procedimientos para constatar su capacidad financiera y especialidad técnica.
 
 Los municipios podrán convenir entre sí o con la Secretaría Anticorrupción y Buen Gobierno, la utilización de un mismo registro de contratistas. La Secretaría Anticorrupción y Buen Gobierno y los Municipios, intercambiarán información periódicamente del estado que guarden sus registros, la relación de contratistas con inscripción vigente y los demás datos de identificación de los mismos; semestralmente se darán a conocer el contenido de sus registros, indicando los datos de identificación de los contratistas inscritos, a través de su publicación en el Periódico Oficial o por los medios de comunicación electrónica.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
 ###### Artículo 25.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
 
 Para obtener la inscripción en el registro de contratistas, los interesados deberán acreditar su existencia legal y personalidad jurídica, así como su capacidad financiera para responder de las obligaciones contractuales, su especialidad técnica en la materia de la obra pública de que se trate, por si, a través de los representantes técnicos que designe o a través de las personas morales que sean accionistas o formen parte del grupo corporativo de los interesados, y estar en cumplimiento de sus obligaciones fiscales; para lo cual presentarán los siguientes documentos:
 
@@ -469,11 +469,11 @@ El contratista a quien le haya sido cancelada su inscripción en el registro, po
 
 #### Capítulo IV · Del Registro de Supervisores Externos
 
+###### Artículo 35.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
-###### Artículo 35.
 
 Para ser Supervisor de Obra Pública, salvo por lo establecido en el presente artículo, el interesado deberá estar inscrito en el registro de supervisores, situación que se acreditará con la constancia que emita la Secretaría Anticorrupción y Buen Gobierno, en el ámbito de sus respectivas competencias, quien estará a cargo del registro de supervisores del Estado.
 
@@ -631,9 +631,9 @@ En el ejercicio de sus atribuciones el órgano de control respectivo podrá inte
 
 #### Capítulo II · De los Comités de Obra Pública
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 46.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 Para la contratación de la obra pública en cualquiera de las modalidades a las que se refiere el artículo 40 de la presente Ley, se constituye el Comité de Obra Pública del Poder Ejecutivo del Estado y los Comités de Obra Pública en cada uno de los municipios de la Entidad. El primero estará a cargo de lo concerniente a la obra pública en el ámbito estatal que no se encuentre reservada por disposición de ley a un organismo especializado, los segundos en el ámbito territorial del municipio de que se trate.
 
@@ -1231,9 +1231,9 @@ A criterio de la Secretaría o el Municipio, en este tipo de procedimiento de ad
 
 Todos los documentos que forman parte de este procedimiento de adjudicación directa deberán ser firmados por el contratista. La Secretaría o el Municipio que realice el procedimiento de adjudicación directa, será responsable de que para la asignación de contratos de obra pública, se observen los criterios que garanticen su cumplimiento, la continuidad de los trabajos, su supervisión y control, así como los medios para exigir responsabilidad al contratista.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 La Secretaría podrá adjudicar de manera directa, en los términos de lo prescrito en el capítulo V, del Título Tercero de esta Ley a aquellos trabajos de supervisión externa correspondientes a la obra del ejecutivo, a favor de los miembros de los colegios de profesionistas relacionados con la infraestructura del Estado inscritos en el registro de supervisores de la Secretaría Anticorrupción y Buen Gobierno, siempre que dichos colegios hayan celebrado previamente convenios relativos a esta materia con la Secretaría Anticorrupción y Buen Gobierno.
 
@@ -1241,9 +1241,9 @@ Para la designación de los supervisores externos, los colegios de profesionista
 
 #### Capítulo IV · De los Contratos de Obra Pública
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
 ###### Artículo 78.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
 
 La adjudicación del contrato obligará a la Secretaría o el Municipio y a la persona o personas en quien hubiere recaído esta y/o, en su caso, la persona moral constituida para tales efectos, según sea el caso, a formalizar el contrato dentro de los veinte días naturales siguientes al fallo de adjudicación.
 
@@ -1335,15 +1335,15 @@ I.- El contenido del contrato en que se haga constar la orden de trabajo respect
 
 II.- La contratación de las ordenes de trabajo, se realizará bajo el procedimiento de adjudicación directa y cuando se trate del supuesto correspondiente al monto previsto en el primer párrafo de este artículo. El Comité de Obra Pública respectivo podrá autorizar a un servidor público para que realice la adjudicación, quien estará obligado a informar al comité respectivo, dentro de los cinco días hábiles siguientes al término de cada mes, de las órdenes de trabajo aprobadas en el mes inmediato anterior.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
 ###### Artículo 83.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
 
 El contratista a quien se adjudique el contrato, o bien, la persona moral de propósito específico constituida para efectos de su suscripción, no podrá hacer ejecutar la obra por otro, pero con autorización previa del titular de que se trate, podrá hacerla respecto de partes de la obra o cuando adquiera materiales o equipos que incluyan su instalación en la obra. Esta autorización, no se requerirá cuando se señale específicamente en las bases de la licitación y/o en el contrato de obra respectivo, las partes de la obra que podrán ser objeto de subcontratación. En todo caso, el contratista seguirá siendo el único responsable de la ejecución de la obra ante la Secretaría o el Municipio de que se trate.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
 ###### Artículo 84.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
 
 Los derechos y obligaciones que se deriven de los contratos de obra pública, no podrán cederse en forma parcial o total a favor de cualquier otra persona física o moral, con excepción de los derechos de cobro, en cuyo supuesto se deberá contar con la conformidad previa de la Secretaría o el Municipio de que se trate.
 
@@ -1391,9 +1391,9 @@ El supervisor se ubicara en el sitio de la ejecución de los trabajos, cuando la
 
 Los números generadores, las estimaciones, prorrogas, bitácoras, el finiquito de la entrega y recepción de la obra y demás actos en que intervenga el supervisor, deberán ir acompañados de la firma del supervisor externo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 87.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 La Secretaría Anticorrupción y Buen Gobierno, determinará los casos en que se realizaran o no los actos de supervisión de la obra pública del Ejecutivo a través de los supervisores externos, tomando en cuenta los criterios presupuestales, cuantía y características técnicas de la obra.
 
@@ -1421,9 +1421,9 @@ El diferimiento se autorizará por oficio y previa solicitud del contratista en 
 
 En caso de diferimiento, el contratista deberá presentar un nuevo programa de obra debidamente firmado, considerando el plazo de ejecución originalmente pactado, a partir de la nueva fecha prevista para el inicio de la ejecución de los trabajos; mismo diferimiento que será autorizado por el responsable de la ejecución de los trabajos de la Secretaría o el Municipio.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
 ###### Artículo 91.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
 
 La Secretaría o los Municipios podrán, dentro del programa de inversiones aprobado, bajo su responsabilidad y por razones fundadas y justificadas, conforme al dictamen técnico que emita el área responsable de ejecución de los trabajos; modificar los contratos de obra pública, mediante convenios, siempre y cuando estos, considerados conjunta o separadamente, no rebasen el veinticinco por ciento del monto o del plazo pactado en el contrato, ni impliquen variaciones sustanciales al proyecto original, ni se celebren para eludir en cualquier forma el cumplimiento de la Ley.
 
@@ -1697,9 +1697,9 @@ Una vez concluida la obra o parte utilizable de la misma, la Secretaría o los M
 
 #### Capítulo V · De la Supervisión Externa
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 105.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 En lo relativo a la obra del Poder Ejecutivo, la Secretaría podrá contratar la supervisión externa, en los términos establecidos en el artículo 77, de la presente Ley, sujetándose al siguiente procedimiento:
 
@@ -1715,11 +1715,11 @@ V. Recibida la respuesta por parte del Colegio de Profesionistas, la Secretaría
 
 La Secretaría Anticorrupción y Buen Gobierno, podrá en todos los casos, designar de manera directa a quien realizará la supervisión externa, cuando cumplido lo establecido en la fracción IV de este artículo, los colegios de profesionistas relacionados con la infraestructura no designe a ningún agremiado o bien, cuando se designe a una persona que, desde la opinión de esta, no cumpla o no tenga la capacidad para realizar los trabajos de supervisión externa que se requieran o cuando no exista persona física o moral agremiada a los Colegios de Ingenieros que pueda realizar los mismos, lo cual hará de manera discrecional.
 
+###### Artículo 106.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 *REFORMAPUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
-###### Artículo 106.
 
 Salvo por lo establecido en el artículo 35 de la presente Ley, los contratos en materia de supervisión externa, se entenderán celebrados entre la Secretaría y los supervisores externos, debiendo sujetarse los mismos, a los lineamientos que para tal efecto emita la Secretaría Anticorrupción y Buen Gobierno.
 
@@ -1851,9 +1851,9 @@ Las personas interesadas podrán recurrir cualquier acto de procedimiento de con
 
 Lo anterior, sin perjuicio de que las personas interesadas previamente manifiesten a la Secretaría Anticorrupción y Buen Gobierno o al Síndico Municipal las irregularidades que a su juicio hayan cometido en el procedimiento de contratación, a fin de que las mismas se corrijan.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
-
 ###### Artículo 122.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 043 DE FECHA 04 DE JUNIO DE 2025*
 
 La Secretaría Anticorrupción y Buen Gobierno o el Síndico Municipal, sin perjuicio al procedimiento señalado en la Ley de Procedimientos Administrativos para el Estado de Chiapas, podrá realizar las investigaciones que resulten pertinentes, a fin de verificar que los actos de cualquier procedimiento de contratación se ajusten a las disposiciones de esta Ley, dentro de un plazo que no excederá de treinta días hábiles contados a partir de la fecha en que tengan conocimiento del presunto acto irregular. Transcurrido dicho plazo, deberán emitir la resolución correspondiente, dentro de los treinta días hábiles siguientes.
 

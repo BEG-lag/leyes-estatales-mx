@@ -228,9 +228,9 @@ LXIV: PESCA NO REGLAMENTADA: Es cuando no está en consonancia con las medidas d
 
 #### CAPÍTULO III · DE LAS AUTORIDADES EN MATERIA DE ACUICULTURA Y PESCA
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
 
 Son autoridades en materia de Acuicultura y Pesca:
 
@@ -266,9 +266,9 @@ Estado;
 
 II. Los Organismos de Coadyuvancia, autorizados por el Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
 
 La Secretaría de Fomento y Desarrollo Económico del Gobierno del Estado, coadyuvará con la Secretaría y otras entidades del gobierno Estatal, organizaciones gremiales y productores, en la planeación, proyección y ejecución de los diferentes programas, proyectos y esquemas de apoyo económico y financiero al sector acuícola y pesquero.
 
@@ -416,9 +416,9 @@ XLVII.- Integrar el Consejo Estatal de Acuicultura y Pesca Sustentable para prom
 
 XLVIII.- Las demás que establezcan la presente Ley y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
 
 La Secretaría de Finanzas y Administración tendrá a su cargo el cobro de las sanciones económicas impuestas de conformidad a las disposiciones establecidas en la presente Ley. Debiendo informar cada seis meses al Congreso del Estado de ello.
 
@@ -484,9 +484,9 @@ XVIII. Las demás previstas en la presente Ley y otras disposiciones.
 
 La Secretaría se auxiliará de los Delegados Regionales, para realizar las actividades establecidas en la presente Ley, con las facultades que el acto o actividad ameriten.
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
 
 Queda estrictamente prohibido a las personas titulares de las Delegaciones Regionales, y servidoras públicas de la Secretaría, solicitar pago alguno por los servicios profesionales prestados u obtener beneficios personales en el ejercicio de sus funciones; quienes incurran en estas prácticas se harán acreedoras a las sanciones establecidas en la Ley de Responsabilidades Administrativas para el Estado de Guerrero.
 
@@ -604,9 +604,9 @@ Los permisionarios que se constituyan en una Unidad de Manejo Acuícola son resp
 
 #### CAPÍTULO IV · DEL CONSEJO ESTATAL DE ACUICULTURA Y PESCA SUSTENTABLE
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE I, VIERNES 24 DE OCTUBRE DE 2025*
 
 El Consejo Estatal de Acuicultura y Pesca Sustentable es un órgano de consulta, promoción y análisis, para la formulación y evaluación de las políticas, programas y acciones que se desarrollen en materia de pesca y acuicultura, cuyas atribuciones y la de sus integrantes serán las que señale el Reglamento de la presente Ley, y tendrá como objetivos:
 
@@ -1584,15 +1584,15 @@ La Secretaría resolverá la solicitud de permiso de siembra en un plazo máximo
 
 La Secretaría autorizará la siembra de camarón de segundo ciclo de cultivo continuo cuando así lo soliciten los acuicultores presentando la solicitud, información y documentos señalados en esta Ley, además de la constancia emitida por el OASA u Organismo de Coadyuvancia, que avalen el cumplimiento de medidas sanitarias pre- operativas.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Para realizar la siembra en segundo ciclo de cultivo continuo en aquellos estanques que hayan tenido eventos de mortalidad o que hayan resultado positivos a algún agente patógeno de alto impacto, la Secretaría en coadyuvancia con el SENASICA y SADER, deberán hacer un análisis de esta situación y autorizará en forma especial dicha siembra, siempre que se compruebe que no representa riesgo sanitario alguno.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría en coadyuvancia con el SENASICA y la SADER, autorizará la siembra en áreas afectadas por eventos de mortalidad o que hayan presentado resultados positivos a algún agente patógeno de alto impacto, previo análisis de la solicitud de permiso que haga en cada caso y que el otorgamiento no represente riesgo sanitario alguno..
 
@@ -1632,9 +1632,9 @@ XIII. Constancia del OASA que avale al permisionario para realizar la cosecha.
 
 La Secretaría resolverá la solicitud de permiso en un plazo máximo de cinco días hábiles siguientes al de su recepción, y la notificará personalmente al interesado dentro de los tres días hábiles posteriores a su emisión.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría en coadyuvancia con el SENASICA y la SADER, autorizará cosechas extemporáneas previo análisis de las solicitudes que realice en cada caso, siempre que el otorgamiento no represente riesgo sanitario.
 
@@ -1840,9 +1840,9 @@ Los organismos acuáticos, productos y subproductos acuícolas y pesqueros que s
 
 La retención podrá ser realizada la autoridad que conozca del caso, así como por los inspectores de los Puntos de Verificación e Inspección Sanitaria, levantando el acta circunstanciada de los hechos y turnándola a la autoridad correspondiente.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Los organismos acuáticos, productos y subproductos que ingresen al Estado de manera irregular y/o que presenten signos de alguna enfermedad, poniendo en riesgo la condición sanitaria de una región o del Estado, se procederá a su aseguramiento, observándose las siguientes reglas:
 
@@ -1884,9 +1884,9 @@ III. Certificado de Sanidad Acuícola, expedido por la SADER, a través del SENA
 
 IV. Las demás que la normatividad en la materia exija.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Queda prohibido en el Estado, movilizar y comercializar organismos acuáticos enfermos o presuntamente enfermos, de una zona o región a otra. Si durante el tránsito se observaran signos de alguna enfermedad, será retenido todo el embarque, quedando sujeto a las medidas sanitarias que la SADER y la Secretaría determinen.
 
@@ -1930,15 +1930,15 @@ Los establecimientos instalados en el Estado en los que se desarrollen, cultiven
 
 La Secretaría llevará a cabo en el territorio estatal, el servicio de inspección y control de la movilización de organismos acuícolas, de pesca, productos y subproductos, y podrá solicitar la colaboración de las Autoridades Estatales, Municipales, OASA u Organismos de Coadyuvancia.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 153.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 \- Los Puntos de Verificación e Inspección son instalaciones fijas o móviles establecidos por la Secretaría, en coordinación con la SADER, para garantizar que el ingreso y traslado en el Estado de los recursos pesqueros y acuícolas, cumplan con la normatividad federal aplicable, con los requisitos establecidos en la presente ley y las demás disposiciones que correspondan.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La ubicación de los Puntos de Verificación e Inspección fijos será determinada por la Secretaría y la SADER, conforme a normatividad federal, los requerimientos y lineamientos que se establezcan en esta Ley. La Secretaría podrá acordar la instalación temporal de puntos de verificación móviles, en caminos, vías de comunicación terrestre o aérea, instalaciones de procesamiento o distribución de organismos acuícolas y pesqueros, sus productos o subproductos.
 
@@ -1946,9 +1946,9 @@ La ubicación de los Puntos de Verificación e Inspección fijos será determina
 
 Es obligatoria la inspección física y documental de embarques de organismos acuícolas, de pesca, sus productos y subproductos, para verificar su condición sanitaria y la propiedad, por lo que todo trasportista deberá hacer alto total en los PVI´S o PVIF´S para su revisión, otorgando las facilidades al personal oficial para el desempeño de sus funciones, caso contrario será sancionado conforme a la legislación estatal y federal aplicable.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 156.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría en coordinación con la SADER, determinará el número y ubicación de los puntos de verificación e inspección en el Estado, los cuales se ubicarán, preferentemente, en los límites de las zonas fronterizas que cuenten con un estatus sanitario menor o que representen un riesgo sanitario por la entrada irregular de embarques.
 
@@ -1966,9 +1966,9 @@ IV. Impedir el ingreso de vehículos cuya carga no cumpla con los requisitos de 
 
 V. Aplicar las demás medidas sanitarias que procedan conforme a la presente ley.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 158.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Cuando se detecten irregularidades o alteraciones en la guía de pesca, en la factura, o en los documentos sanitarios; en los datos que correspondan a: cantidad, peso, identificación del embarque o producto, especie, su origen o destino, así como la vigencia de la guía, los inspectores procederán a levantar un acta circunstanciada, inmovilizarán el embarque y darán parte de inmediato a la Secretaría y a la SADER
 
@@ -2000,9 +2000,9 @@ Recibida el acta de visita de verificación o domiciliaria por la autoridad orde
 
 La Secretaría orientará al productor para obtener de la instancia federal una constancia de verificación sanitaria a las instalaciones acuícolas cuyas instalaciones hayan cumplido con los requerimientos de la presente Ley, su reglamento y los planes de manejo.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 164.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Si durante la realización de verificaciones sanitarias se encuentren evidencias de agentes patógenos generadores de enfermedades de alto riesgo, la Secretaría en conjunto con la SADER y el SENASICA, con el apoyo del OASA u Organismo de Coadyuvancia determinará inmediatamente la aplicación de las acciones sanitarias que procedan.
 
@@ -2022,15 +2022,15 @@ Toda persona está obligada a denunciar ante las autoridades competentes, cualqu
 
 La sanidad acuícola es de observancia general, obligatoria y permanente en el Estado, por lo que las autoridades estatales, municipales, organizaciones y particulares a que se refiere esta Ley, deberán acatar las disposiciones y participar activamente en las campañas sanitarias orientadas al control y erradicación de las enfermedades y plagas que afectan a la acuicultura, así como en todas las medidas de control en la movilización que minimicen los riesgos de introducción o diseminación de enfermedades o plagas de importancia acuícola o pesquera.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 168.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría, a través de un área específica encargada del ramo, y en coordinación con la SADER, elaborará las estrategias para las campañas sanitarias para el control y erradicación de las plagas y enfermedades, que permitan elevar la condición sanitaria en el Estado.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría coadyuvará con la SADER en la vigilancia epidemiológica de las plagas o enfermedades que afecten los organismos acuáticos para evitar su propagación y establecer las medidas de control a que haya lugar
 
@@ -2072,27 +2072,27 @@ XIII. Las demás que se estimen necesarias para combatir la enfermedad o impedir
 
 Para garantizar la sanidad de los recursos pesqueros y acuícolas, los permisionarios deberán tener en las instalaciones y en los laboratorios respectivos, infraestructura y equipo material necesarios para desinfectar los materiales de empaque, embalaje y vehículos de transporte, que cumplan los requisitos técnicos que se establezcan en el plan de manejo acuícola.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Es obligación de toda persona que tenga conocimiento de la aparición de cualquier plaga o enfermedad epizoótica, comunicarlo de inmediato a la Secretaría, a la SADER y al OASA, para que se tomen las medidas pertinentes.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 174.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Desde el momento en que el propietario o encargado de un establecimiento, note la presencia de alguna enfermedad contagiosa, deberá proceder al aislamiento y confinamiento de los organismos enfermos, separándolos de los sanos; el mismo aislamiento se llevará a cabo con los organismos que han muerto de enfermedades infecto contagiosas, los cuales deberán enterrarse o incinerarse, dando aviso a la Secretaría y a la SADER a través del SENASICA
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Los permisionarios deberán dar aviso inmediato a la Secretaría y a la SADER, por cualquier medio, de la presencia de enfermedades epizoóticas que afecten los recursos acuícolas o pesqueros. Cuando los permisionarios detecten durante el cultivo de especies la presencia de enfermedades de alto riesgo en uno o más estanques o jaulas, además del referido aviso a la Secretaría, deberán suspender, en su caso, la descarga del agua al drenaje correspondiente y esperar el diagnóstico y dictamen de las autoridades estatales y federales.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 176.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 En los casos de aparición de un brote epizoótico, confirmado por la SADER, el Ejecutivo del Estado emitirá la declaratoria oficial, coadyuvando en la aplicación de las medidas sanitarias que se determinen por las autoridades en la materia, comunicándolo a las organizaciones y a los Ayuntamientos, para que brinden el apoyo necesario.
 
@@ -2104,9 +2104,9 @@ La declaratoria deberá publicarse en el Periódico Oficial y en los diarios loc
 
 Toda persona que compre, venda, traslade o lleve a cabo cualquier operación o contrato con despojos de organismos muertos a causa de una enfermedad infecto contagiosa, será responsable de los daños y perjuicios a que haya lugar.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 179.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 Los organismos muertos por causa de enfermedad infectocontagiosa deberá ser destruido por su propietario, incinerando la totalidad de sus despojos; cuando esto no sea posible, deberá sepultar los restos y cenizas, cubriéndolos con una capa de cal a una profundidad no menor de metro y medio, por encima del nivel freático, debiendo dar aviso inmediato a la Secretaría y a la SADER.
 
@@ -2124,9 +2124,9 @@ La Secretaría promoverá la implementación de sistemas de reducción de riesgo
 
 La inocuidad y calidad de los productos acuícolas y pesqueros comprenden los productos acuícolas y pesqueros, desde su captura, extracción o cosecha hasta su procesamiento primario, incluyendo actividades tales como cortado, almacenamiento, cadena de frio y transporte.
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría en coordinación con la SADER y el OASA, vigilará que durante las diferentes etapas de la producción no se apliquen aditivos o substancias que repercutan en los organismos que pongan en riesgo la salud pública.
 
@@ -2136,9 +2136,9 @@ La persona que comercialice, almacene o utilice en los alimentos o en el agua pa
 
 #### CAPÍTULO III · DE LOS SISTEMAS DE REDUCCIÓN DE RIESGOS DE CONTAMINACIÓN Y LA CERTIFICACIÓN EN SANIDAD ACUÍCOLA
 
-*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO, P.O. 100 ALCANCE I, DE FECHA VIERNES 15 DE DICIEMBRE DE 2023*
 
 La Secretaría en coadyuvancia con la SADER, promoverá la implementación de las buenas prácticas de manejo acuícola, buscando que los procesos de producción obtengan la certificación sanitaria y el reconocimiento en sistemas de reducción de riesgos en contaminación, que otorga el SENASICA; para tales efectos, verificará las instalaciones y acciones comprendidas desde la obtención de cría o post-larva, hasta la cosecha y el procesamiento primario en la unidad acuícola.
 

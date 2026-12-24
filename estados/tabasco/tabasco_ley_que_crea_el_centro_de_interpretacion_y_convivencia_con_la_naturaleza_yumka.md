@@ -71,11 +71,11 @@ XV. Promover y realizar intercambios, préstamos reproductivos o de exhibición,
 
 #### CAPÍTULO II · DE LA ORGANIZACIÓN.
 
+###### ARTÍCULO 4.
+
 *ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
-
-###### ARTÍCULO 4.
 
 Son autoridades del “YUMKA´”:
 
@@ -83,11 +83,11 @@ I. La Junta de Gobierno; y
 
 II. La Dirección General.
 
+###### ARTÍCULO 5.
+
 *ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
-
-###### ARTÍCULO 5.
 
 La Junta de Gobierno es el máximo órgano de gobierno del “YUMKA´” y estará integrada por:
 
@@ -125,11 +125,11 @@ Los integrantes de la Junta de Gobierno, podrán nombrar mediante oficio a sus r
 
 El desempeño del cargo de integrante de la Junta de Gobierno será honorífico, sin retribución de emolumento o compensación.
 
-*ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
-
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
 
 ###### ARTÍCULO 6.
+
+*ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 A la Junta de Gobierno del “YUMKA´” le corresponden las atribuciones siguientes:
 
@@ -173,13 +173,13 @@ XIII. Aprobar los intercambios, préstamos reproductivos o de exhibición, donac
 
 XIV. Las demás que sean necesarias para el cumplimiento del objeto del “YUMKA´”.
 
+###### ARTÍCULO 7.
+
 *REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
 
 *ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
-
-###### ARTÍCULO 7.
 
 La Junta de Gobierno sesionará de forma ordinaria cuando menos dos veces al año y de forma extraordinaria cuando por la naturaleza de los temas a tratar, sea necesario a juicio de la presidenta o presidente o de por lo menos tres integrantes de la Junta de Gobierno.
 
@@ -191,21 +191,21 @@ Para sesionar se requerirá la asistencia de por lo menos la mitad más uno de l
 
 La Junta de Gobierno previo acuerdo de la mayoría de sus integrantes, podrá invitar a sus sesiones a las personas que considere pertinentes, quienes contarán con voz pero sin voto.
 
+###### ARTÍCULO 8.
+
 *REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
 
 *REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 *REFORMADO P.O. 16 DE JUNIO DE 1999*
 
-###### ARTÍCULO 8.
-
 El "YUMKA'" estará a cargo de una Directora o Director General quien será designado y removido por la Gobernadora o Gobernador del Estado.
+
+###### ARTÍCULO 9.
 
 *REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
 
 *REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
-
-###### ARTÍCULO 9.
 
 Son facultades y obligaciones de la Directora o Director General las siguientes:
 
@@ -287,13 +287,13 @@ XIV.- Proporcionar al órgano interno de control todo tipo de informes, facilida
 
 XV.- Las demás que se establezcan en el estatuto orgánico, le instruya la Junta de Gobierno y le confieran las demás disposiciones legales aplicables.
 
-*REFORMADO, P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
-
 #### CAPÍTULO III · DEL PATRONATO.
 
-*REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
+*REFORMADO, P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 El Patronato estará integrado por:
 
@@ -311,9 +311,9 @@ El desempeño del cargo de integrante del Patronato será honorífico, sin retri
 
 El Patronato, previo acuerdo de la mayoría de sus integrantes, podrá invitar a sus sesiones a representantes de la sociedad civil o cualquier persona que considere necesaria, quienes contarán con voz, pero sin voto.
 
-*ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
-
 ###### ARTÍCULO 10 BIS.
+
+*ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 Al Patronato le corresponden las siguientes atribuciones:
 
@@ -323,23 +323,23 @@ II. Participar y apoyar al organismo en las actividades tendientes al cumplimien
 
 III. Las demás que señalen las disposiciones normativas aplicables.
 
+###### ARTÍCULO 11.
+
 *ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
-
-###### ARTÍCULO 11.
 
 El estatuto orgánico del “YUMKA´” normará las bases para la organización y funcionamiento de las unidades administrativas que integran la estructura orgánica del organismo. Asimismo, establecerá las disposiciones normativas a las que se sujetará el Patronato.
 
+#### CAPÍTULO IV · DEL PATRIMONIO
+
 *REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
-#### CAPÍTULO IV · DEL PATRIMONIO
+###### ARTÍCULO 12.
 
 *ADICIONADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
-
-###### ARTÍCULO 12.
 
 El patrimonio del “YUMKA´” estará constituido por:
 
@@ -351,9 +351,11 @@ III. Los rendimientos financieros que le correspondan; y
 
 IV. Los demás bienes y recursos que reciba por cualquier otro título.
 
+#### CAPÍTULO V · DEL ÓRGANO INTERNO DE CONTROL
+
 *REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
-#### CAPÍTULO V · DEL ÓRGANO INTERNO DE CONTROL
+###### ARTÍCULO 13.
 
 *REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
 
@@ -361,17 +363,15 @@ IV. Los demás bienes y recursos que reciba por cualquier otro título.
 
 *DEROGADO P.O. 16 DE JUNIO DE 1999*
 
-###### ARTÍCULO 13.
-
 El "YUMKA"" contará con un órgano interno de control, cuyo titular será designado y removido por la Secretaría Anticorrupción y Buen Gobierno y dependerá jerárquica y funcionalmente de la misma, de conformidad con lo establecido en la fracción XLI del artículo 30 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
 
 *REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
 
 Tendrá las funciones y responsabilidades que establece la Ley General de Responsabilidades Administrativas, las que señalen otros ordenamientos y lo que disponga la Secretaría Anticorrupción y Buen Gobierno, y contará con la estructura orgánica necesaria para realizar las funciones correspondientes a las autoridades investigadoras y substanciadoras con la finalidad de garantizar la independencia entre ambas en el ejercicio de dichas funciones.
 
-*REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 Las relaciones laborales entre el “YUMKA´” y sus trabajadores, se regirán por la Ley de los Trabajadores al Servicio del Estado de Tabasco, el estatuto orgánico, por las Condiciones Generales de Trabajo, las disposiciones que expida la Junta de Gobierno y demás ordenamientos jurídicos aplicables.
 

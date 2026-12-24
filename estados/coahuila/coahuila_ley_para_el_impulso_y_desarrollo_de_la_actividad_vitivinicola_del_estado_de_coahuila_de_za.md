@@ -20,9 +20,9 @@ audit_date: '2026-12-19'
 
 La presente ley es de orden público e interés general en el estado de Coahuila de Zaragoza; tiene por objeto impulsar, fomentar, promover y difundir las actividades relacionadas al sector vitivinícola, así como proporcionar acciones de protección y defensa de productores y consumidores, propiciando la participación de los distintos órdenes de gobierno y el sector privado.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde la aplicación de esta ley al Poder Ejecutivo del Estado de Coahuila de Zaragoza, por conducto de la
 
@@ -112,9 +112,9 @@ El Ejecutivo del Estado, a través de sus dependencias, podrá celebrar convenio
 
 Las dependencias de la administración pública del estado, sin perjuicio de las atribuciones específicas que les confiera la presente ley, deberán coordinarse en el ámbito de sus atribuciones para el impulso y desarrollo de la actividad vitivinícola en el estado.
 
-*REFORMADO, PRIMER PÁRRAFO P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 10.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La persona titular de la Secretaría de Economía, tendrá las siguientes facultades:
 
@@ -164,9 +164,9 @@ III. Proponer acciones para la generación y protección de empleos en el sector
 
 IV. Las demás que le sean conferidas en esta ley y otros ordenamientos aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La persona titular de la Secretaría de Medio Ambiente, tendrá las siguientes facultades:
 
@@ -178,9 +178,9 @@ III. Velar por el respeto al equilibrio ecológico y las condiciones de los háb
 
 IV. Las demás que le sean conferidas en esta ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 22 DE OCTUBRE DE 2019*
-
 ###### Artículo 14 BIS.
+
+*ADICIONADO, P.O. 22 DE OCTUBRE DE 2019*
 
 La persona titular de la Secretaría de Turismo y Desarrollo de Pueblos Mágicos, tendrá las siguientes facultades:
 
@@ -388,9 +388,9 @@ El estado, los municipios y sus organismos descentralizados podrán convenir la 
 
 #### Capítulo VI · Del Registro Estatal de Vitivinicultores
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2019) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Economía, estará a cargo del Registro Estatal de Vitivinicultores, el cual deberá contener el
 

@@ -58,9 +58,9 @@ XI. Reglamento: Al Reglamento del Consejo; y,
 
 XII. Secretariado Ejecutivo: Al Secretario Ejecutivo del Consejo.
 
-*REFORMADO, P.O. 22 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 22 DE ABRIL DE 2016*
 
 El Consejo se integrará por cuarenta ciudadanos, emanados de las siguientes áreas:
 
@@ -156,9 +156,9 @@ XIII. Emitir el Reglamento Interno del Consejo, para su buen funcionamiento; as�
 
 XIV. Las demás funciones que le otorgue la Ley.
 
-*REFORMADO, P.O. 22 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. 22 DE ABRIL DE 2016*
 
 La Asamblea General, se renovará al término del nombramiento de los consejeros, de conformidad al escalonamiento que garantizará la temporalidad de éstos.
 

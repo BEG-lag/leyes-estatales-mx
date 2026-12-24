@@ -466,9 +466,9 @@ II. Pliegos de recomendaciones.
 
 La Auditoría Superior, con base en las disposiciones de esta ley, formulará y notificará a las entidades, dentro de los treinta días hábiles siguientes a la conclusión de la visita domiciliaria o la revisión de gabinete, en su caso, los pliegos de observaciones y los pliegos de recomendaciones derivados de las auditorías practicadas. En los pliegos de observaciones se cuantificará el importe de las observaciones detectadas que sean causa de presunta responsabilidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.10 DE JULIO DE 2020*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.10 DE JULIO DE 2020*
 
 Las entidades, dentro de un plazo improrrogable de 40 días hábiles deberán solventar los pliegos de observaciones ante la Auditoría Superior. Cuando los pliegos de observaciones no sean solventados dentro del plazo señalado o la documentación, argumentos o demás evidencias presentadas no sean suficientes para solventar las observaciones, la Auditoría Superior procederá en los términos de lo dispuesto por el artículo 69 de esta ley.
 
@@ -476,9 +476,9 @@ Las entidades, dentro de un plazo improrrogable de 40 días hábiles deberán so
 
 Con base en la revisión a la información y/o documentación proporcionada por las entidades para solventar los pliegos de observaciones y/o atender los pliegos de recomendaciones, la Auditoría Superior emitirá el dictamen final de auditoría mediante el cual determinará los resultados finales de las auditorías practicadas. Dicho dictamen se anexará al Informe Anual de Resultados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.10 DE JULIO DE 2020*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.10 DE JULIO DE 2020*
 
 Las entidades, dentro de un plazo improrrogable de 40 días hábiles deberán atender los pliegos de recomendaciones ante la Auditoría Superior.
 

@@ -53,9 +53,9 @@ X. Fomentar la educación, investigación y desarrollo científico y tecnológic
 
 XI. Promover la transición hacia una economía estatal competitiva, sustentable y de bajas emisiones de carbono.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Para efectos de esta Ley se entenderá por:
 
@@ -179,9 +179,9 @@ a) Los Ayuntamientos; y
 
 b) Las dependencias o unidades administrativas que al efecto designen en los términos de la reglamentación aplicable en el ámbito municipal.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Corresponde al Titular del Poder Ejecutivo del Estado, las siguientes atribuciones y obligaciones:
 
@@ -203,9 +203,9 @@ V. Expedir, en el ámbito administrativo, los ordenamientos necesarios para prov
 
 VI. Las demás atribuciones que le otorgue la presente Ley u otros ordenamientos aplicables en la materia.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Corresponde a la Secretaría, las siguientes atribuciones:
 
@@ -307,9 +307,9 @@ XXXV. Desarrollar y aplicar incentivos a la inversión tanto pública como priva
 
 Para dar cumplimiento a lo previsto en el presente artículo, la Secretaría establecerá una unidad responsable en materia de cambio climático como parte de su estructura orgánica.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Corresponde a los Municipios, las siguientes atribuciones:
 
@@ -469,9 +469,9 @@ Los vocales podrán nombrar un representante de nivel Subsecretario o su equival
 
 La Comisión contará con un Secretario Técnico que dependerá de la Secretaría de Desarrollo Sustentable, sus facultades y atribuciones se establecerán en el Reglamento de la presente Ley.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 La Comisión tendrá las siguientes atribuciones:
 
@@ -601,9 +601,9 @@ El Reglamento de la presente Ley determinará la integración y el funcionamient
 
 ##### SECCIÓN I · EL PROGRAMA ESTATAL DE CAMBIO CLIMÁTICO
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Se crea el Programa Estatal como un instrumento de política transversal derivado del Plan Estatal de Desarrollo, el cual tiene por objeto diseñar e implementar estrategias, políticas y acciones que permitan la adaptación y mitigación a los efectos del cambio climático, a través del aprovechamiento racional de los recursos naturales, garantizando el bienestar social.
 
@@ -611,9 +611,9 @@ Se crea el Programa Estatal como un instrumento de política transversal derivad
 
 El Programa Estatal será elaborado por la Secretaría, siguiendo las pautas que marcan el Acuerdo de París y los estudios sobre cambio climático del Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC) de la Organización de las Naciones Unidas. Será puesto a consideración y aprobado por la Comisión tras la revisión previa del Consejo Técnico.
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 25 Bis.
+
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 El programa deberá de incluir como mínimo:
 
@@ -955,9 +955,9 @@ Para evaluar la implementación de políticas públicas estatales, planes, progr
 
 El Ejecutivo del Estado promoverá la participación de la ciudadanía, para la toma de decisiones en el desarrollo, implementación y verificación del Programa Estatal, así como en las medidas de adaptación y mitigación del cambio climático.
 
-*REFORMADO, P.P. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 54.
+
+*REFORMADO, P.P. 25 DE NOVIEMBRE DE 2022*
 
 Para promover la participación corresponsable de la ciudadanía, la Secretaría:
 

@@ -19,15 +19,15 @@ congress_last_reform: '2026-11-25'
 
 #### Capítulo Único · De las Disposiciones Preliminares
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 1o.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 La presente Ley es de orden público e interés social y tiene por objeto el fomento cuantitativo y cualitativo de las actividades pecuarias, así como regular las bases de la producción, sanidad, inocuidad, protección, clasificación, rastreabilidad, trazabilidad y selección de las especies pecuarias en el Estado de Guanajuato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 2o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Quedan sujetas a las disposiciones de esta Ley las personas que se dediquen en forma habitual o eventual a las siguientes actividades pecuarias:
 
@@ -49,9 +49,9 @@ V. Producción, comercio o transporte de alimentos, raciones, forrajes, concentr
 
 VI. Uso de predios destinados a la ganadería.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 3o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MAYO DE 2016*
 
 Para los efectos de esta Ley se entiende por especies pecuarias al ganado bovino, caprino, ovino, cunícola, porcícola, equino, apícola, y todas aquellas especies ganaderas que puedan entrar en las actividades del comercio o sean útiles a los seres humanos. Asimismo, se considera productor pecuario el que se dedique a cualquiera de las actividades a que se refiere el artículo anterior.
 
@@ -59,23 +59,23 @@ Para los efectos de esta Ley se entiende por especies pecuarias al ganado bovino
 
 Se entiende por producto pecuario, a aquel que resulta de la producción primaria del ganado y que no ha sufrido un proceso de transformación industrial.
 
-*ADICIONADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 3o Bis.
+
+*ADICIONADO, P.O. 3 DE MAYO DE 2016*
 
 Para efectos de esta Ley se entenderá por SINIDA, al Sistema Nacional de identificación animal para bovinos y colmenas, mismo que establece la identificación animal individual de carácter permanente e irrepetible de estas especies.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 Las unidades de producción dedicadas a las actividades pecuarias deberán contar con la infraestructura adecuada y equipo higiénico, de acuerdo con las normas técnicas aplicables en la materia.
 
 ### TITULO SEGUNDO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
-
 #### CAPITULO PRIMERO · DE LAS AUTORIDADES Y ORGANISMOS SOCIALES DE COOPERACION
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 5o.
 
@@ -283,9 +283,9 @@ XXX. Coadyuvar con la autoridad federal que corresponda para atender la restricc
 
 XXXI. Las demás que le señale esta Ley y otros ordenamientos jurídicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Corresponde a la Secretaría de Salud:
 
@@ -319,9 +319,9 @@ IX. Atender las denuncias que se presenten, y en su caso, turnarlas a las autori
 
 X. Las demás que le señale esta Ley y otros ordenamientos jurídicos.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 La Secretaría del Campo designará verificadores estatales de ganadería, propietarios y suplentes, a propuesta del Comité Estatal para el Fomento y Protección Pecuaria de Guanajuato.
 
@@ -341,9 +341,9 @@ IV. Ser de reconocida honorabilidad; y
 
 V. Ser profesionista o técnico en materia pecuaria y tener la capacidad técnica certificada de conformidad con la Ley de Profesiones para el Estado de Guanajuato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Corresponde a los verificadores estatales de ganadería:
 
@@ -443,9 +443,9 @@ XXV. Intervenir como conciliadores en la invasión de especies pecuarias en pred
 
 XXVI. Sujetarse a lo dispuesto en esta Ley y su reglamento, al momento de practicar las visitas de inspección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Corresponde a los ayuntamientos:
 
@@ -499,15 +499,15 @@ XIII. Las demás que le señale esta Ley y otros ordenamientos jurídicos.
 
 Los ayuntamientos designarán verificadores municipales de ganadería propietarios y suplentes, a propuesta de las asociaciones ganaderas locales. Para ser verificador municipal de ganadería, se requieren los mismos requisitos exigidos para ser verificador estatal.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 Los verificadores municipales de ganadería tendrán atribuciones equivalentes a las que corresponden a los verificadores estatales, en la jurisdicción municipal a la que pertenezcan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Corresponde a los presidentes municipales:
 
@@ -537,9 +537,9 @@ IX. Atender las denuncias que se presenten e imponer sanciones; y
 
 X. Las demás que le señale esta Ley y otros ordenamientos jurídicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Corresponde a la unidad administrativa municipal:
 
@@ -611,13 +611,13 @@ XV. Las demás que le señale esta Ley y otros ordenamientos jurídicos.
 
 La unidad administrativa municipal en la aplicación de esta Ley y su reglamento podrá apoyarse en los cuerpos de seguridad pública municipal y de los verificadores estatales y municipales en coordinación con las autoridades competentes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
-
 #### CAPITULO TERCERO · DE LOS ORGANISMOS SOCIALES DE COOPERACION
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Los organismos sociales de cooperación a que se refiere el artículo 7º de esta Ley, tendrán en lo conducente, los siguientes objetivos sociales:
 
@@ -665,9 +665,9 @@ XV. Las demás que le señale esta Ley y otros ordenamientos jurídicos.
 
 #### CAPITULO UNICO · DE LAS ORGANIZACIONES GANADERAS
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 Los productores pecuarios del Estado podrán organizarse de conformidad con la Ley de Organizaciones Ganaderas en:
 
@@ -693,9 +693,9 @@ Los estatutos de las organizaciones ganaderas deberán consignar, cuando menos, 
 
 La elección de los dirigentes de las organizaciones ganaderas se hará mediante voto libre, secreto y directo de los integrantes.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Los productores pecuarios de manera directa o por conducto de sus asociaciones y uniones, podrán disfrutar de los beneficios derivados de los programas que el Gobierno del Estado implemente y difunda a través de la Secretaría del Campo.
 
@@ -709,21 +709,21 @@ El titular del Poder Ejecutivo del Estado, formulará el programa ganadero para 
 
 Asimismo, el programa ganadero deberá contener acciones para la conservación de agostaderos, procurando evitar la erosión y la desertificación producidas por el sobrepastoreo.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 El programa a que se refiere el artículo anterior se deberá formular de conformidad con el Plan Nacional de Desarrollo y el Plan Estatal de Desarrollo.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Corresponde a la persona titular del Poder Ejecutivo del Estado, a través de la Secretaría del Campo, fomentar entre los productores pecuarios la utilización de métodos científicos y tecnológicos, sistemas y procedimientos que mejoren la productividad, así como las acciones para evitar enfermedades en el ganado, mediante programas de inversión.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 La Secretaría del Campo podrá promover ante la banca de desarrollo, el otorgamiento de créditos a aquellas personas que cumplan con los requisitos de control, vigilancia y sanidad que establece esta Ley, con la finalidad de que estos puedan mejorar la producción y la comercialización de sus productos y subproductos.
 
@@ -731,9 +731,9 @@ La Secretaría del Campo podrá promover ante la banca de desarrollo, el otorgam
 
 #### CAPITULO PRIMERO · DE LA PROPIEDAD DE LAS ESPECIES PECUARIAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MAYO DE 2016*
 
 La propiedad de las especies pecuarias, según corresponda, se acredita con cualquiera de los siguientes medios:
 
@@ -753,9 +753,9 @@ V. La factura que expida el ganadero, que contenga los datos de identificación 
 
 VI. (DEROGADA, P.O. 3 DE MAYO DE 2016)
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 La propiedad de las pieles se acreditará con la factura correspondiente, la guía de tránsito y el certificado zoosanitario.
 
@@ -791,9 +791,9 @@ La persona que careciendo de título de marca de herrar, señal de sangre o tatu
 
 (DEROGADO, P.O. 25 DE NOVIEMBRE DE 2019)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 3 DE MAYO DE 2016*
-
 #### CAPITULO SEGUNDO · DE LAS OBLIGACIONES DE LOS PRODUCTORES PECUARIOS Y DE LOS INDUSTRIALES CONEXOS A LA PRODUCCIÓN PECUARIA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE MAYO DE 2016*
 
 ###### Artículo 37.
 
@@ -843,9 +843,9 @@ VII. Coadyuvar con las autoridades, denunciando los hechos, actos u omisiones qu
 
 #### CAPITULO TERCERO · DE LAS MARCAS Y SEÑALES DEL GANADO
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 La autorización y registro de fierros, señales, identificación electrónica, el SINIDA y expedición de patentes, se solicitará ante la Secretaría del Campo o ante las asociaciones ganaderas locales u otros organismos sociales de cooperación, en atención a los convenios que se celebren.
 
@@ -869,15 +869,15 @@ El registro de fierro, marca, señal, tatuaje o identificación electrónica, as
 
 Será obligatoria la adopción y uso del SINIDA.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Cuando los productores pecuarios hayan cumplido con el registro correspondiente del SINIDA o de los medios de identificación que obligue esta Ley y las Normas Oficiales Mexicanas, la Secretaría del Campo les expedirá como título de propiedad la patente de registro.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Se implantará el medio de identificación autorizado por la Secretaría del Campo y el SINIDA en las comunidades rurales, mismo que quedará bajo estricto control y responsabilidad de la unidad administrativa municipal o en su defecto del delegado municipal, en los términos y con las modalidades que se establezcan en los reglamentos respectivos.
 
@@ -915,9 +915,9 @@ V. Cuando el titular tenga antecedentes penales de robo de ganado.
 
 El procedimiento de cancelación podrá iniciarse oficiosamente o a solicitud de parte interesada. En todo caso se oirá al propietario del título que se pretenda cancelar.
 
-*REFORMADO, P.O. DE 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. DE 25 DE NOVIEMBRE DE 2026*
 
 En caso de cancelación de títulos por falta de refrendo, la Secretaría del Campo no podrá autorizar a terceras personas las marcas y señales que amparen dichos títulos; salvo que hayan transcurrido dos años contados a partir de la fecha de cancelación de los mismos.
 
@@ -933,9 +933,9 @@ Cuando los predios ganaderos colinden entre sí, o con terrenos agrícolas, los 
 
 Es obligatorio construir parrillas o guarda ganados en los lugares de acceso de un predio ganadero a otro agrícola o a una vía pública, a fin de evitar las introducciones o salidas de ganado y los daños que el mismo pudiera ocasionar.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 Cuando haya constancia que demuestre quién construyó el cerco divisorio, el que lo costeó es dueño exclusivo de él; si consta que se construyó por los colindantes, o no consta quién lo instaló, es de propiedad común, salvo prueba en contrario.
 
@@ -947,9 +947,9 @@ El propietario de un predio contiguo a un cerco divisorio que no sea común, só
 
 Los daños causados en propiedad o posesión ajena con introducción intencional de ganado, serán sancionados en los términos de la legislación penal.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Cuando se introduzca ganado a un terreno ajeno y cercado, el propietario del terreno deberá reunir y depositar el ganado en un lugar de separo, dando aviso a su propietario para que lo recoja. En caso de que el ganado le haya causado daños y perjuicios, deberá dar aviso a la autoridad municipal poniendo a su disposición el ganado, la que procurará conciliar a las partes; la cuantía del daño se estimará por convenio entre las mismas y en caso de que no lleguen a un acuerdo, se solicitará el avalúo de la Secretaría del Campo. La autoridad municipal emitirá su resolución estimando el monto de los daños causados y requerirá al dueño del ganado para que cubra los mismos. En caso de incumplimiento entregará el ganado a su propietario y el afectado podrá acudir ante las autoridades judiciales civiles o penales según corresponda.
 
@@ -973,21 +973,21 @@ III. Los trasherrados y traseñalados en los cuales no sea posible identificar l
 
 IV. Aquellos que ostenten marcas que no se encuentren en el libro de registro de la Secretaría del Campo o de la asociación ganadera local.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Cuando se ponga a disposición de la autoridad municipal un animal extraviado, ésta informará inmediatamente a la asociación ganadera local y lo depositará en los corrales municipales, debiendo consultar a la Secretaría del Campo sobre el registro de fierros, marcas o tatuajes o identificación electrónica y de encontrar el nombre del propietario lo comunicará a éste para que recoja al semoviente y cubra los gastos de lazo, manutención y transporte, originados por la recuperación.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Si el propietario no acude a recoger al semoviente dentro del plazo de diez días hábiles contados a partir de que se le notificó el aseguramiento, la autoridad municipal dispondrá desde luego, que el o los semovientes se tasen o valoricen por dos peritos designados por la Secretaría del Campo y procederá a la venta en almoneda pública, conforme las formalidades establecidas en el Código de Procedimientos Civiles para el Estado de Guanajuato.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 En el caso de que no se logre identificar al propietario del bien mostrenco, la autoridad ordenará publicar tres edictos durante un mes, de diez en diez días, en los estrados de las presidencias municipales, delegaciones y asociaciones ganaderas locales o en lugares públicos, anunciándose que de no presentarse reclamante alguno, se procederá al remate en la fecha y hora que al efecto se señale, adjudicándose al mejor postor.
 
@@ -1001,9 +1001,9 @@ Si durante el plazo a que se refiere el artículo anterior, se presenta el dueñ
 
 Se prohibe la adquisición de animales mostrencos, por sí o por interpósita persona a las autoridades ante quienes se celebre la almoneda pública, así como a sus parientes afines o consanguíneos dentro del cuarto grado y a los peritos que hayan intervenido.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Los bienes mostrencos y orejanos que fueren enajenados serán veteados con la marca que autorice la Secretaría del Campo, y se extenderá como título de propiedad la copia certificada de la adjudicación del remate.
 
@@ -1011,33 +1011,33 @@ Los bienes mostrencos y orejanos que fueren enajenados serán veteados con la ma
 
 (DEROGADO, P.O. 16 DE JUNIO DE 2006)
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 En lo no previsto por este Capítulo se aplicará de manera supletoria el Código de Procedimientos Civiles para el Estado de Guanajuato.
 
 ### TITULO SEXTO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 3 DE MAYO DE 2016*
-
 #### CAPITULO PRIMERO · DE LA MOVILIZACIÓN DE LAS ESPECIES PECUARIAS Y SUS PRODUCTOS
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE MAYO DE 2016*
 
 ###### Artículo 64.
 
-La movilización de especies pecuarias y sus productos que se realice en el Estado, se sujetará a las disposiciones de esta Ley y su reglamento.
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
+La movilización de especies pecuarias y sus productos que se realice en el Estado, se sujetará a las disposiciones de esta Ley y su reglamento.
 
 ###### Artículo 65.
 
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
+
 La movilización de especies pecuarias y sus productos deberá ampararse con la guía de tránsito que expedirá la Secretaría del Campo o los organismos sociales de cooperación, de conformidad con los convenios respectivos.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 El embarque y movilización de las especies pecuarias dentro del Estado, deberá realizarse en condiciones que permitan su visibilidad, atendiendo a las características de dichas especies debiéndose observar los horarios de movilización y las rutas pecuarias establecidas por el Ejecutivo del Estado.
 
@@ -1051,17 +1051,17 @@ Además deberá llevar dibujado el fierro del propietario y, sobre éste, el sel
 
 #### CAPITULO SEGUNDO · DEL SACRIFICIO DE LAS ESPECIES PECUARIAS PARA EL ABASTO PUBLICO
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 El sacrificio de las especies pecuarias sólo deberá hacerse en los rastros o establecimientos de sacrificio, y en su caso, en los lugares previamente autorizados.
 
 El sacrificio clandestino será sancionado conforme a la legislación vigente.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 Se prohíbe la venta, traslado e ingreso a los rastros o establecimientos de sacrificio de animales muertos, éstos sólo podrán trasladarse a algún laboratorio de patología o planta de rendimiento.
 
@@ -1073,15 +1073,15 @@ La autorización de traslado solo deberá otorgarse por las unidades administrat
 
 Se prohibe el sacrificio de hembras con más de la mitad del periodo de gestación.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 Los rastros o establecimientos de sacrificio que operen en la entidad deberán cumplir con los requisitos y procedimientos exigidos para las plantas tipo inspección federal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 En cada rastro o establecimiento de sacrificio los municipios contarán con médicos veterinarios zootecnistas, quienes deberán:
 
@@ -1123,9 +1123,9 @@ La venta de carne fresca, congelada o seca deberá realizarse en los lugares deb
 
 Los productos y subproductos procedentes de rastros o establecimientos de sacrificio autorizados en la zona rural, se destinarán únicamente para consumo o comercialización de la propia comunidad.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 En los rastros o establecimientos de sacrificio, la carne se expenderá en canal, de acuerdo con la clasificación de la carne que se establezca.
 
@@ -1147,21 +1147,21 @@ La Secretaría del Campo propiciará y verificará que los centros de sacrificio
 
 Las autoridades a que se refiere esta Ley aplicarán las medidas zoosanitarias necesarias para proteger las especies pecuarias, contra las enfermedades que las afecten y determinará los medios para su prevención, diagnóstico, tratamiento y erradicación, fijando en cada caso la vigencia que tendrá en el área geográfica correspondiente.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 El Ejecutivo del Estado, los organismos sociales de cooperación y los ayuntamientos, podrán celebrar convenios de coordinación en los que se establezcan bases de colaboración para el diagnóstico, prevención, control y erradicación de las enfermedades de las especies pecuarias. Los convenios deberán publicarse en el periódico oficial del gobierno del Estado.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 Se consideran de interés público y, por lo tanto, obligatorias y permanentes, las campañas oficiales para prevenir y combatir las enfermedades de las especies pecuarias, así como las enfermedades clasificadas como zoonóticas y exóticas.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 Los propietarios o encargados de las especies pecuarias, deberán aislar a los infectados e informar a la autoridad correspondiente, tomando las medidas necesarias para evitar la propagación de enfermedades infecto-contagiosas, asimismo cooperarán en los trabajos de prevención y combate de las mismas.
 
@@ -1169,21 +1169,21 @@ Los propietarios o encargados de las especies pecuarias, deberán aislar a los i
 
 Los animales que se encuentren muertos y ya no puedan ser reconocidos por el dueño o poseedor del terreno en que se hallaren, inmediatamente serán incinerados o sepultados, procurando utilizar métodos que no alteren el medio ambiente, debiendo notificar a las autoridades competentes. En caso de que el animal estuviese abandonado en algún camino sin conocerse su dueño o poseedor, el propietario del predio más próximo al lugar en que se encontrase procederá en los mismos términos.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Los propietarios o encargados de ganado, estarán obligados a conservar los baños parasiticidas existentes y a construir los que sean necesarios, conforme al modelo aprobado por la Secretaría del Campo.
 
 ### TITULO OCTAVO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
-
 #### CAPITULO UNICO · DE LA DENUNCIA POPULAR
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 81.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2006*
 
 Toda persona deberá denunciar ante las autoridades previstas en esta Ley:
 
@@ -1195,9 +1195,9 @@ III. Los hechos, actos u omisiones que pudieran ser constitutivos de delitos; y
 
 IV. Las infracciones a las disposiciones de esta Ley y sus reglamentos.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 La denuncia deberá señalar los datos necesarios que permitan identificar o localizar el hecho, acto u omisión denunciado, así como la persona o personas que lo cometieron.
 
@@ -1209,13 +1209,13 @@ Cuando la denuncia recaiga sobre conductas que pudieran ser constitutivas de del
 
 ### TITULO NOVENO
 
-*REFORMADA SU NUMERACIÓN, P.O. 16 DE JUNIO DE 2006*
-
 #### CAPITULO PRIMERO · DE LAS INFRACCIONES Y SANCIONES
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
+*REFORMADA SU NUMERACIÓN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 84.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Las violaciones a los preceptos de esta Ley y demás disposiciones que emanen de la misma, así como de sus reglamentos, serán sancionadas administrativamente por la Secretaría del Campo o por la persona titular de la presidencia municipal en su caso, sin perjuicio de las penas que correspondan cuando sean constitutivas de delito.
 
@@ -1347,9 +1347,9 @@ II. Decomiso; y
 
 III. Arresto hasta por 36 horas.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 La multa se aplicará, atendiendo al tipo de la infracción cometida, de la siguiente manera:
 
@@ -1363,21 +1363,21 @@ IV. A las establecidas en la fracción XV del artículo 85, de treinta a cincuen
 
 Lo anterior con independencia a que los hechos descritos pueden llegar a ser constitutivos de responsabilidad civil o penal.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2016*
 
 La reincidencia en las infracciones señaladas en el artículo 85, se sancionará duplicando la multa que corresponda.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2006*
 
 Para la imposición de las multas se comunicará por oficio al infractor, con copia a las autoridades fiscales estatales o municipales, según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MAYO DE 2016*
-
 ###### Artículo 90.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MAYO DE 2016*
 
 El decomiso de especies pecuarias y productos, tendrá lugar cuando no se reúnan las condiciones sanitarias para consumo humano o se detecte la presencia de sustancias que se consideren nocivas para las especies pecuarias y la salud pública o no se acredite debidamente su propiedad.
 
@@ -1389,17 +1389,17 @@ Se decomisará y se pondrá a disposición de la autoridad competente, las susta
 
 Si las especies pecuarias o productos, previo dictamen emitido por el médico veterinario zootecnista autorizado, no reúnen las condiciones sanitarias y son nocivos para la salud humana y pecuaria, la autoridad podrá determinar su remisión a la planta de rendimiento, laboratorio de patología, destrucción, incineración o inhumación, procurando utilizar métodos que no alteren el medio ambiente, debiendo notificar a las autoridades competentes.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 91.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
 
 El arresto hasta por treinta y seis horas se aplicará a la persona que interfiera u oponga al ejercicio de las funciones de las autoridades señaladas en esta Ley, antes de aplicarla la autoridad prevendrá al infractor que de persistir en su conducta se aplicará la sanción de arresto.
 
 Impuesto el arresto, se pondrá a disposición de la autoridad municipal para que la ejecute.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 92.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
 
 A los infractores se les aplicarán las sanciones que correspondan, atendiendo a los siguientes criterios:
 
@@ -1411,37 +1411,37 @@ III. El monto del beneficio obtenido y el daño o perjuicio ocasionado con la in
 
 IV. Las circunstancias de ejecución de la infracción.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE JUNIO DE 2006*
-
 #### CAPITULO SEGUNDO · DEL PROCEDIMIENTO PARA APLICAR LAS SANCIONES
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 93.
 
-La autoridad estatal o municipal competente con base en el resultado del acta de inspección, citará al interesado personalmente o por correo certificado con acuse de recibo, para que dentro de un plazo no menor de cinco ni mayor de quince días, comparezca a manifestar lo que a su derecho convenga y ofrezca las pruebas que estime procedentes, en relación con los hechos asentados en la propia acta.
-
 *REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
+
+La autoridad estatal o municipal competente con base en el resultado del acta de inspección, citará al interesado personalmente o por correo certificado con acuse de recibo, para que dentro de un plazo no menor de cinco ni mayor de quince días, comparezca a manifestar lo que a su derecho convenga y ofrezca las pruebas que estime procedentes, en relación con los hechos asentados en la propia acta.
 
 ###### Artículo 94.
 
-El cómputo de los plazos que señale la autoridad competente para el cumplimiento de sus disposiciones, se hará entendiendo los días como hábiles.
-
 *REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
+
+El cómputo de los plazos que señale la autoridad competente para el cumplimiento de sus disposiciones, se hará entendiendo los días como hábiles.
 
 ###### Artículo 95.
 
-Una vez oído al presunto infractor o a su representante legal y desahogadas las pruebas que ofreciere y fueren admitidas, se procederá dentro de los cinco días hábiles siguientes, a dictar, por escrito, la resolución que proceda, la cual será notificada en forma personal o por correo certificado con acuse de recibo al interesado o a su representante legal.
-
 *REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
+
+Una vez oído al presunto infractor o a su representante legal y desahogadas las pruebas que ofreciere y fueren admitidas, se procederá dentro de los cinco días hábiles siguientes, a dictar, por escrito, la resolución que proceda, la cual será notificada en forma personal o por correo certificado con acuse de recibo al interesado o a su representante legal.
 
 ###### Artículo 96.
 
-En caso de que el presunto infractor no compareciera dentro del plazo fijado por el artículo 93 se procederá a dictar, en rebeldía, la resolución definitiva y a notificarla personalmente o por correo certificado con acuse de recibo.
-
 *REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
 
+En caso de que el presunto infractor no compareciera dentro del plazo fijado por el artículo 93 se procederá a dictar, en rebeldía, la resolución definitiva y a notificarla personalmente o por correo certificado con acuse de recibo.
+
 ###### Artículo 97.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2006*
 
 Cuando del contenido de un acta de inspección se desprenda la posible comisión de uno o varios delitos, la autoridad estatal o municipal competente formulará la denuncia correspondiente ante el Ministerio Público, sin perjuicio de la aplicación de las sanciones administrativas que procedan.
 
@@ -1449,15 +1449,15 @@ Cuando del contenido de un acta de inspección se desprenda la posible comisión
 
 #### CAPITULO UNICO · DEL RECURSO DE INCONFORMIDAD
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 90], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 98.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 90], P.O. 16 DE JUNIO DE 2006*
 
 En contra de las resoluciones dictadas por la autoridad estatal, procederá el recurso de inconformidad, el cual se interpondrá por escrito, ante el titular del Poder Ejecutivo, en un plazo de diez días hábiles siguientes a aquel en que surte efectos la notificación de la misma.
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 91], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 99.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 91], P.O. 16 DE JUNIO DE 2006*
 
 El escrito con que se interponga el recurso de inconformidad deberá contener los siguientes requisitos:
 
@@ -1471,9 +1471,9 @@ IV. Una exposición sucinta de los hechos y motivos de inconformidad, y
 
 V. Una relación de pruebas que se ofrezcan, para justificar los hechos en que se apoya el recurso.
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 92], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 100.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 92], P.O. 16 DE JUNIO DE 2006*
 
 El recurrente deberá acompañar a su escrito de inconformidad, lo siguiente:
 
@@ -1481,9 +1481,9 @@ I. El documento que acredite su personalidad, cuando el recurso se interponga po
 
 II. Las pruebas que ofrezca para acreditar los hechos motivo de la inconformidad.
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 93], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 101.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 93], P.O. 16 DE JUNIO DE 2006*
 
 Al interponerse el recurso podrá decretarse la suspensión de los efectos de la sanción, siempre que concurran los siguientes requisitos:
 
@@ -1495,27 +1495,27 @@ II. Que al concederse no se contravengan disposiciones de orden público o de in
 
 III. Tratándose de multas, que se garantice mediante depósito la cantidad que se cobra, ante la Secretaría de Finanzas, Inversión y Administración.
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 94], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 102.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 94], P.O. 16 DE JUNIO DE 2006*
 
 Interpuesto el recurso de inconformidad el titular del Poder Ejecutivo procederá a su calificación, admitiendo o desechando el recurso.
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 95], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 103.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 95], P.O. 16 DE JUNIO DE 2006*
 
 Admitido el recurso de inconformidad se abrirá un periodo probatorio de diez días hábiles, en el que se desahogaran las pruebas que hayan sido ofrecidas y admitidas.
 
-*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 96], P.O. 16 DE JUNIO DE 2006*
-
 ###### Artículo 104.
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO, ANTES ARTICULO 96], P.O. 16 DE JUNIO DE 2006*
 
 Concluido el periodo probatorio se emitirá la resolución correspondiente en un plazo de diez días hábiles, confirmando, modificando o revocando la resolución.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2026*
 
 Los actos y resoluciones que dicten las autoridades municipales con motivo de la aplicación de esta Ley y de las disposiciones que de ella emanen podrán ser impugnados en los términos previstos en la Ley para el Gobierno y Administración de los Municipios del Estado de Guanajuato y en el Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 

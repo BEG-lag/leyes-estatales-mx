@@ -79,9 +79,9 @@ h)Por Omisión: Abuso de poder mediante supresión o privación de alimento, man
 
 Corresponde al Gobernador, a las dependencias y entidades que integran la administración pública estatal, la aplicación de esta Ley, así como la coordinación y vinculación con los municipios y los organismos de los sectores privado y social.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2022*
-
 ###### Artículo 4°.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2022*
 
 El Consejo Estatal para la Prevención y Atención Integral de la Violencia Familiar en el Estado de Nuevo León, es un órgano que tendrá por objeto coordinar las acciones derivadas de los programas a cargo de las dependencias y entidades de la administración pública estatal, tendientes a prevenir y atender la violencia familiar, en colaboración con los otros Poderes del Estado, las instituciones y organismos de los sectores público, privado y social.
 
@@ -265,29 +265,29 @@ IX. La difusión de los derechos de las mujeres para fomentar en la sociedad la 
 
 El programa será permanente y deberá ser revisado y actualizado cada que sea necesario con la aprobación de la mayoría de los miembros presentes en la sesión del Consejo.
 
-*REFORMADA SU DENOMINACION P.O. 07 DE JULIO DE 2008*
-
 #### CAPÍTULO IV · DE LAS VICTIMAS DE VIOLENCIA FAMILIAR
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
+*REFORMADA SU DENOMINACION P.O. 07 DE JULIO DE 2008*
 
 ###### Artículo 15 Bis.
 
-Se entiende por víctima de violencia familiar a la persona que haya sufrido daño, como consecuencia de acciones u omisiones realizadas en su contra, que constituyan violencia familiar, independientemente de que habiten o no en el mismo domicilio del generador de la violencia familiar, se produzcan o no lesiones, o se proceda penalmente en contra del agresor.
-
 *ADICIONADO P.O. 07 DE JULIO DE 2008*
+
+Se entiende por víctima de violencia familiar a la persona que haya sufrido daño, como consecuencia de acciones u omisiones realizadas en su contra, que constituyan violencia familiar, independientemente de que habiten o no en el mismo domicilio del generador de la violencia familiar, se produzcan o no lesiones, o se proceda penalmente en contra del agresor.
 
 ###### Artículo 15 Bis 1.
 
-Se entiende por daño las lesiones, físicas, mentales o psicológicas, o la pérdida patrimonial de cualquier naturaleza, como consecuencias de hechos de violencia familiar.
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
-*REFORMADA SU DENOMINACION P.O. 07 DE JULIO DE 2008*
+Se entiende por daño las lesiones, físicas, mentales o psicológicas, o la pérdida patrimonial de cualquier naturaleza, como consecuencias de hechos de violencia familiar.
 
 #### CAPÍTULO V · DE LOS DERECHOS DE LAS VÍCTIMAS DE VIOLENCIA FAMILIAR
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
+*REFORMADA SU DENOMINACION P.O. 07 DE JULIO DE 2008*
 
 ###### Artículo 15 Bis 2.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 Las víctimas de violencia familiar tendrán derecho, según corresponda, a:
 
@@ -305,9 +305,9 @@ VI. Ser restituidas en sus derechos, cuando éstos se encuentren acreditados; y
 
 VII. Solicitar las medidas y providencias para proteger su vida, integridad física y moral, bienes y posesiones o derechos, que la Ley prevea.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 #### CAPÍTULO VI · DE LA PREVENCIÓN Y DE LA ATENCIÓN
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 ###### Artículo 16.
 
@@ -325,9 +325,9 @@ Las personas físicas o morales que brinden servicios en materia de violencia fa
 
 La prevención y atención integral de la violencia deberá incluir el registro de casos, el seguimiento de éstos, la evaluación de los servicios prestados y la investigación de la problemática materia de esta Ley.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2022*
-
 ###### Articulo 20.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2022*
 
 Corresponde a las instancias que integran el Consejo Estatal de Prevención y Atención Integral de la Violencia Familiar del Estado de Nuevo León, además de las funciones que tienen asignadas, las siguientes:
 
@@ -347,13 +347,13 @@ VII. Impulsar la formación de promotores y promotoras comunitarias para la iden
 
 VIII. Establecer la coordinación intra e intersectorial adecuada de las rutas de atención, referencia y seguimiento requeridas.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 #### CAPÍTULO VII · DE LA ATENCIÓN
 
 *ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 ###### Artículo 20 Bis.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 La atención a las víctimas de violencia familiar debe ser proporcionada mediante la prestación de servicios especializados, en un solo espacio físico, mediante el modelo de atención integral, que será:
 
@@ -363,15 +363,15 @@ II. Secuencial; e
 
 III. Interinstitucional.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 20 Bis 1.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 El carácter interdisciplinario del modelo se basa en la participación de los diferentes profesionales en la atención a víctimas de violencia familiar que, desde la perspectiva de su especialidad, aborden integralmente la problemática.
 
-*ADICIONADO CON LOS INCISOS QUE LO INTEGRAN P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 20 Bis 2.
+
+*ADICIONADO CON LOS INCISOS QUE LO INTEGRAN P.O. 07 DE JULIO DE 2008*
 
 En atención al carácter interdisciplinario, la atención se brindará colegiadamente a través de los siguientes ámbitos de actuación:
 
@@ -385,9 +385,9 @@ d) Psicológico: consistente en la presentación de servicios terapéuticos para
 
 e) Educativo: tendiente a proporcionar la información necesaria respecto al tema de violencia familiar.
 
-*ADICIONADO CON LOS INCISOS QUE LO INTEGRAN P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 20 Bis 3.
+
+*ADICIONADO CON LOS INCISOS QUE LO INTEGRAN P.O. 07 DE JULIO DE 2008*
 
 El carácter secuencial del modelo considera necesaria la intervención desde el momento en que se detecta la posibilidad de comisión de hechos constitutivos de violencia familiar, hasta cuando éstos ya han sido cometidos, buscando ofrecer una atención inmediata a la víctima. Las etapas del modelo son:
 
@@ -403,57 +403,57 @@ e) Etapa de análisis, en base a los datos estadísticos, se proporcionan parám
 
 f) Etapa de evaluación y seguimiento: establecer mediciones cualitativas y cuantitativas para determinar la incidencia de la problemática.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 20 Bis 4.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 El carácter interinstitucional del modelo se realiza mediante la participación coordinada de las dependencias, públicas y privadas, que incidan en la atención a víctimas de violencia familiar.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 20 Bis 5.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 Las dependencias del sector público serán aquellas instancias de gobierno que conforme a sus atribuciones legales sean competentes para prestar atención a las víctimas de violencia familiar.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 20 Bis 6.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 Los participantes del sector privado serán aquellas organizaciones, universidades, colegios de profesionistas o instituciones que, legalmente constituidas y continuamente acreditadas, desarrollen actividades relacionadas con el tema de violencia familiar.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE FEBRERO DE 2022*
-
 #### CAPITULO VII BIS · DE LAS ATRIBUCIONES Y OBLIGACIONES DEL SISTEMA
+
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE FEBRERO DE 2022*
 
 PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DEL ESTADO.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2022*
-
 ###### Artículo 20 Bis 7.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2022*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado tendrá a su cargo la coordinación de la ejecución por parte de las distintas dependencias y entidades del Ejecutivo, el Programa Estatal para la Prevención y Atención Integral de la Violencia Familiar.
 
 Así mismo será la dependencia encargada de coordinar la formulación de políticas públicas para la prevención de la violencia familiar en el Estado y ejecutar mediante las unidades administrativas de la misma, la atención a las víctimas de violencia familiar.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2022*
-
 ###### Artículo 20 Bis 8.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2022*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado para la ejecución del Programa Estatal para la Prevención y Atención Integral de la Violencia Familiar, también se coordinará con los Sistemas para el Desarrollo de la Familia de los Municipios del Estado.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2022*
-
 ###### Artículo 20 Bis 9.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2022*
 
 El Sistema Estatal para el Desarrollo Integral de la Familia del Estado, coordinará la participación y coadyuvancia con las autoridades del Estado, de las diversas organizaciones de la sociedad civil, cuyo objeto sea el combate a la violencia familiar, en cualquiera de sus manifestaciones.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 #### CAPÍTULO VIII · DE LAS SANCIONES
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2022*
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 ###### Artículo 21.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2022*
 
 El incumplimiento de esta Ley por parte de los servidores públicos, se sancionará conforme a las disposiciones que señale la Ley de Responsabilidades Administrativas del Estado de Nuevo León. Las acciones de las organizaciones públicas, privadas o sociales y de las personas físicas que presten servicios en materia de violencia familiar en contra de esta Ley, se sancionarán en los términos de la legislación común.
 

@@ -17,15 +17,15 @@ congress_last_reform: '2025-10-20'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 La presente Ley tiene por objeto proteger a los animales de cualquier acto de crueldad con que se les martirice o maltrate y garantizar su bienestar, por considerar que todos los seres vivos son seres que sienten que tienen una función dentro de los ecosistemas y que el respeto a éstos repercute en múltiples beneficios al ser humano.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 1o BIS.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 En el Estado de Aguascalientes goza de plena vigencia y aplicación la Declaratoria de los Derechos de los Animales emitida por la Organización de las Naciones Unidas (ONU), de la cual forma parte México, emitida el 15 de octubre de 1978, por lo cual, la misma es de observancia y aplicación obligatoria para todas las autoridades y habitantes del Estado.
 
@@ -83,9 +83,9 @@ VI.- Establecer programas que contribuyan a la formación y promoción del indiv
 
 VII.- Promover y apoyar la creación de sociedades o asociaciones cuyo fin sea el de proteger a los animales.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Para los efectos de esta Ley, además de los conceptos definidos en la Ley de Protección Ambiental para el Estado de Aguascalientes, la Ley General del Equilibrio Ecológico y Protección al Ambiente, la Ley General de Vida Silvestre, la Ley Federal de Sanidad Animal, las Normas Oficiales Mexicanas y las Normas Zoológicas, se entenderá por:
 
@@ -223,9 +223,9 @@ XLIII. Zoonosis: La transmisión de enfermedades entre seres humanos y animales.
 
 #### CAPITULO II · De la Competencia
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Las autoridades a las que esta Ley hace referencia quedan obligadas a difundir, aplicar, vigilar y exigir el cumplimiento de las disposiciones contenidas en esta Ley, en el marco de sus respectivas competencias.
 
@@ -245,9 +245,9 @@ IV. Crear los instrumentos económicos adecuados para incentivar a las organizac
 
 V. Las demás que le confiera esta Ley, su Reglamento y ordenamientos jurídicos aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 5º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 Corresponde a la Secretaría, en el ámbito de su competencia, el ejercicio de las siguientes facultades:
 
@@ -283,9 +283,9 @@ VII. Crear y operar el Padrón de las Asociaciones Protectoras de Animales y de 
 
 VIII. Las demás que esta Ley y aquellos ordenamientos jurídicos aplicables le confieran.
 
-*ADICIONADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 5o BIS.
+
+*ADICIONADO, P.O. 23 DE FEBRERO DE 2009*
 
 Corresponde a la Procuraduría:
 
@@ -313,9 +313,9 @@ VI. Coadyuvar con las autoridades federales, estatales y municipales para la pro
 
 VII. Las demás que esta Ley, su Reglamento y demás disposiciones jurídicas aplicables le confieran.
 
-*ADICIONADO, P.O. 22 DE AGOSTO DE 2016*
-
 ###### ARTICULO 5o TER.
+
+*ADICIONADO, P.O. 22 DE AGOSTO DE 2016*
 
 Corresponde a la Subprocuraduría:
 
@@ -329,9 +329,9 @@ IV. Coadyuvar con las autoridades federales, estatales y municipales para la pro
 
 V. Las demás facultades delegadas por el Procurador, en términos de la Ley de la Procuraduría Estatal de Protección al Ambiente del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Los municipios, a través de la Secretaría de Servicios Públicos y Ecología o su similar ejercerán las siguientes facultades en el ámbito de su competencia:
 
@@ -375,9 +375,9 @@ XIII. Las demás que esta Ley y demás ordenamientos jurídicos aplicables les c
 
 El ejercicio de la caza, pesca, captura, posesión y venta de animales silvestres vivos o muertos, se realizará conforme a la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Vida Silvestre, Ley de Pesca, su Reglamento, Ley de Protección Ambiental para el Estado de Aguascalientes, las Normas Oficiales Mexicanas y demás disposiciones aplicables, así como con la autorización y bajo las condiciones que establezca la Secretaría de Medio Ambiente y Recursos Naturales.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Corresponde a las autoridades Estatales y Municipales, con auxilio de las Federales, la salvaguarda del interés de toda persona de exigir el cumplimiento del derecho que la Nación ejerce sobre las especies de fauna silvestre y su hábitat como parte de su patrimonio natural y cultural, salvo aquellas especies que se encuentren en cautiverio y cuyos dueños cuenten con documentos que amparen su procedencia legal, ya sea como mascota o como parte de una colección zoológica pública o privada y cumplan con las disposiciones de trato digno y respetuoso a los animales que esta Ley establece.
 
@@ -385,9 +385,9 @@ Las autoridades estatales y municipales deberán auxiliar a las federales para a
 
 #### CAPITULO IV · De la Cría, Expendio, Exhibición, Venta, Entrenamiento, Adiestramiento y Traslado de Animales
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Queda prohibido:
 
@@ -417,9 +417,9 @@ VIII. Realizar espectáculos circenses que ofrezcan, ya sea como atractivo princ
 
 IX. La mutilación con fines estéticos o de practicidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2009*
 
 Los establecimientos que se dediquen a la cría, a la comercialización, a la exhibición, entrenamiento y los de tiro de animales domésticos vivos que no sean para consumo humano, estarán sujetos a las disposiciones previstas en esta Ley y demás ordenamientos aplicables y deberán contar con:
 
@@ -471,15 +471,15 @@ Dicho manual deberá estar certificado por el veterinario zootecnista responsabl
 
 Una vez recibida la información a que se refiere el artículo anterior, el Municipio revisará la documentación respectiva, inspeccionará el inmueble para comprobar que las instalaciones sean las adecuadas y, en su caso, otorgará el permiso correspondiente, en un plazo no mayor a quince días naturales.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Las personas que pretendan criar, comercializar, exhibir, trasladar o entrenar animales vivos o utilicen animales para ofrecer algún servicio, deberán presentar la información especificada en la "Guía de información general para la Cría, Exhibición, Venta, Entrenamiento, Adiestramiento, y Traslado de Animales Vivos" ante la autoridad estatal o municipal competente con cinco días previos el aviso correspondiente. La autoridad podrá en todo momento verificar la veracidad de la información proporcionada.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
 
 La Secretaría elaborará la “Guía de Información General para la Cría, Exhibición, Venta, Entrenamiento, Adiestramiento, y Traslado de Animales Vivos”, en la cual se asentará toda la información necesaria y requerida para que el manejo de los animales vivos sea adecuado y conforme a la presente Ley, anexando los documentos que comprueben su legal procedencia y en su caso, tramitará la autorización correspondiente.
 
@@ -539,31 +539,31 @@ XX.- Ninguna revisión sanitaria o de policía será motivo para ocasionar sufri
 
 Quienes violen esta disposición, o cualquier otra de las establecidas en la presente Ley, además de las sanciones establecidas en la misma, serán responsables en términos de la Ley General de Responsabilidades Administrativas y de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 En el caso de que los vehículos en donde se transporten animales tengan que detenerse en el trayecto por complicaciones accidentales, causas fortuitas o de fuerza mayor, el responsable del traslado está obligado a llevarlos al sitio que para tal fin el Municipio correspondiente designe, y éste deberá proporcionarles, con cargo al dueño o responsable del traslado, el alojamiento amplio y ventilado, abrevaderos y alimentos, hasta que sean rescatados y devueltos, o bien entregados a las instituciones autorizadas para su custodia y disposición.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Toda persona física o moral que se dedique a la crianza y comercialización de animales, está obligada a contar con la autorización correspondiente y a aplicar los procedimientos establecidos en las normas, manuales y planes de manejo avalados por las autoridades competentes a fin de que durante cada etapa de desarrollo de los animales: reproducción, crecimiento, desarrollo y sanidad, reciban un trato humanitario y se garantice el bienestar de los animales.
 
 Asimismo, no podrá vender, alquilar, prestar o donar animales para que se realicen experimentos con ellos o sean objeto de vivisección.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
 
 Quienes se dediquen al entrenamiento o adiestramiento de animales domésticos con fines de guardia, protección y cuidado, rehabilitación de personas y bienes, deberán contar con el permiso de la Secretaría, para lo cual previo al inicio de sus actividades presentarán ante la autoridad la "Guía de Información General para la Cría, Exhibición, Venta, Entrenamiento, Adiestramiento, y Traslado de Animales Vivos", la cual podrá verificar la información correspondiente y, en su caso, emitirá la resolución en un término que no exceda a los quince días naturales siguientes a la entrega de la información solicitada.
 
 Asimismo, las personas a que se refiere el párrafo anterior, deberán cumplir con las disposiciones previstas en esta Ley y demás relacionadas con la materia.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Para el entrenamiento o adiestramiento de animales de guardia, protección y cuidado o para verificar la agresividad de éstos, queda prohibido el uso de técnicas agresivas, uso de dispositivos electrónicos o manuales, causar sufrimiento y utilizar animales vivos para el adiestramiento.
 
@@ -573,9 +573,9 @@ El entrenador deberá evitar todo hecho, acto u omisión que pueda causar dolor,
 
 #### CAPITULO V · Del Sacrificio de Animales
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 El sacrificio de los animales destinados al consumo humano, se realizará tomando en consideración lo que para tal efecto establece la Ley de Desarrollo Ganadero para el Estado de Aguascalientes y las Normas Oficiales Mexicanas NOM-033-ZOO-1995, NOM-008-ZOO-1994 y NOM-009-ZOO-1994.
 
@@ -583,15 +583,15 @@ El sacrificio de los animales destinados al consumo humano, se realizará tomand
 
 En el sacrificio humanitario de los animales en general se deberá llevar a cabo por personal debidamente capacitado y deberá contar con un programa de mantenimiento y verificación periódico de equipos para este fin, con el objetivo de garantizar el cumplimiento de las normas establecidas.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Antes del sacrificio de los animales de abasto, se les deberá mantener en descanso en los corrales del rastro por un tiempo mínimo de doce horas, durante el cual deberán recibir agua limpia y alimento suficiente, salvo los animales lactantes y las aves que deberán sacrificarse inmediatamente después de su ingreso al rastro.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2009*
 
 El sacrificio de los animales de abasto deberá realizarse de manera humanitaria, con personal capacitado y con equipo adecuado, debidamente regulado y verificado, de acuerdo a la Norma Oficial Mexicana NOM-033-ZOO-1995. Los animales deberán ser insensibilizados antes del sacrificio, de acuerdo a los siguientes métodos según la especie que se trate:
 
@@ -685,15 +685,15 @@ Los productos del sacrificio de animales que no puedan destinarse a consumo huma
 
 En el caso del sacrificio de animales que se encuentren enfermos, los cadáveres deberán ser preferentemente incinerados, previo a su adecuada disposición final.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Los animales destinados al sacrificio, no podrán ser inmovilizados sino en el momento que esta operación se realice, quedando estrictamente prohibido fracturar las extremidades, reventar los ojos de los animales, el sadismo, la zoofilia o cualquier acción análoga que implique sufrimiento o tortura al animal o mutilar alguno de sus órganos antes de ser sacrificados; en ningún caso serán introducidos vivos o agonizantes en los refrigeradores, las aves y los cerdos en ningún momento podrán ser arrojados vivos al agua hirviendo. No podrán sacrificarse animales en presencia de menores.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 El sacrifico de un animal doméstico no destinado al consumo humano, sólo podrá realizarse en razón del sufrimiento que le cause un accidente, enfermedad, incapacidad física o vejez extrema, con excepción de aquellos animales que constituyan una amenaza para la salud y los que por exceso de la población de su especie constituyan un riesgo grave para la sociedad.
 
@@ -717,15 +717,15 @@ II.- Los métodos de insensibilización a utilizar para animales de tiro, carga 
 
 III.- El sacrificio de perros y gatos entregados voluntariamente, recogidos en la vía pública y después de haber cumplido con periodos de observación en centros de acopio o control canino, será efectuado con métodos autorizados y bajo la supervisión del médico veterinario responsable del Centro.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Los propietarios, transportistas, encargados, administradores o empleados de expendios de animales o rastros, deberán estar capacitados para aplicar sacrificio de emergencia, conforme a los procedimientos de los Artículos 21 al 24 de esta Ley, inmediatamente a los animales que por cualquier causa se hubieran lesionado gravemente y esto ocasione su sufrimiento o agonía.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Nadie puede sacrificar a un animal por envenenamiento, asfixia, estrangulamiento, golpes, ácidos corrosivos, estricnina, warfarina, cianuro, arsénico u otras sustancias o procedimientos que causen dolor innecesario o prolonguen la agonía, ni sacrificarlos con tubos, palos, varas con puntas de acero, látigos, instrumentos punzocortantes u objetos que produzcan traumatismos, con excepción de los programas de salud pública que utilizan sustancias para controlar plagas y evitar la transmisión de enfermedades.
 
@@ -733,17 +733,17 @@ En todo caso se estará a lo dispuesto en las normas oficiales mexicanas que se 
 
 #### CAPITULO VI · De los Centros Antirrábicos
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
 
 Los Municipios deberán promover el establecimiento de Centros de Control, Atención y Bienestar Animal o similares, ya sea con recursos propios o con la participación de los particulares. En este caso quienes pretendan instalar un centro o similar deberán contar con la autorización del Municipio correspondiente y cumplir con las disposiciones previstas en esta Ley.
 
 El personal que intervenga en el sacrificio de animales, deberá estar plenamente autorizado, capacitado y certificado en la aplicación de las diversas técnicas de manejo de sustancias y conocimiento de sus efectos, vías de administración y dosis requeridas, así como en métodos para el sacrificio humanitario, en estricto cumplimiento de las Normas Oficiales Mexicanas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 Los Centros de Control, Atención y Bienestar Animal y similares deberán tener como función principal:
 
@@ -761,9 +761,9 @@ III.- Realizar campañas que fomenten la conciencia de responsabilidad sobre los
 
 IV.- Proporcionar los collares de identificación de vacunación antirrábica.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 Los Centros de Control, Atención y Bienestar Animal y similares contarán con la infraestructura necesaria para brindar a los animales que ahí se resguarden, una estancia digna, segura y saludable, por lo que deberán:
 
@@ -797,9 +797,9 @@ IX. Separar y atender a los animales que recojan y estén lastimados, heridos o 
 
 X. Permitir a las asociaciones protectoras de animales debidamente constituidas, visitar las instalaciones para verificar el trato digno y el sacrificio humanitario a los animales que se encuentren en el centro, guardando las medidas sanitarias procedentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTICULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Cuando un animal sea asegurado por agresión, éste deberá ser sometido a prueba de sociabilización realizada por las escuelas de adiestramiento canino y en caso de mostrar problemas de agresividad, los propietarios tienen la obligación de ingresarlos en un programa de rehabilitación canina.
 
@@ -815,9 +815,9 @@ En caso de que el centro antirrábico y/o centro de control, atención y bienest
 
 Cuando un animal sea asegurado por agresión y se demuestre que ha tenido un control de vacunación y se garantice su estado de salud, el período de observación podrá llevarse a cabo en una clínica veterinaria, siempre y cuando se presente una responsiva de un médico veterinario zootecnista certificado.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 La captura de animales que se realice por motivos de salud o porque éstos deambulen sin dueño aparente, ni placa de identidad o de vacunación antirrábica deberá ser libre de maltrato, se efectuará únicamente con la supervisión e intervención de la autoridad competente, de acuerdo con la especie del animal de que se trate y por personas especialmente capacitadas y debidamente equipadas para tal efecto, quienes evitarán cualquier acto de crueldad o tormento.
 
@@ -825,9 +825,9 @@ La captura no se llevará a cabo si una persona comprueba ser propietaria del an
 
 Asimismo, se sancionará a aquella persona que agreda al personal encargado de la captura de animales abandonados y que causen algún daño a vehículos o al equipo utilizado para tal fin.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Un animal doméstico y/o animal de compañía capturado por deambular en la vía pública podrá ser reclamado por su dueño en un plazo que no exceda de cinco días hábiles siguientes, presentando para su recuperación el documento o cualquier otro medio que demuestre su propiedad o posesión o llevar testigos que, bajo protesta de decir verdad ante la autoridad, testifiquen la auténtica propiedad o posesión de la mascota de la o el reclamante.
 
@@ -835,17 +835,17 @@ Las asociaciones encargadas del albergue de animales domésticos y/o animales de
 
 En caso de que no sea reclamado a tiempo por su dueño (a), será esterilizado y la autoridad podrá destinarlo para su adopción a asociaciones protectoras de animales constituidas legalmente e inscritas en el padrón correspondiente.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
 
 Los Centros de Control, Atención y Bienestar Animal o similares y demás dependencias relacionadas, podrán asesorarse y aceptar la colaboración de las sociedades protectoras de animales, para coadyuvar en el desarrollo de sus funciones.
 
 #### CAPITULO VII · De la Experimentación con Animales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 Para realizar experimentación con animales, los interesados deberán demostrar ante las autoridades correspondientes que el acto por realizar es en beneficio de la investigación científica o docencia, la cual sólo se autorizará en las carreras de nivel superior relacionadas con la materia y sean imprescindibles para el estudio o avance de la ciencia; para tal efecto se requiere el permiso de experimentación en animales debidamente autorizado por la Secretaría.
 
@@ -857,9 +857,9 @@ Ningún alumno podrá ser obligado a experimentar con animales en contra de su v
 
 Se deberá levantar un reporte por las autoridades de la Institución, respecto de la cantidad y tipo de animales por utilizar y su periodicidad, describiendo las técnicas empleadas para evitar su sufrimiento, así como los objetivos que con ello se persiguen, reporte que podrá ser auditado las veces que se estime necesario por las autoridades encargadas de aplicar la presente Ley; siendo procedente la revocación de la autorización para la experimentación con animales, de resultar falso el contenido de dicho reporte.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 Para obtener el permiso a que se refiere el artículo anterior se deberá demostrar:
 
@@ -873,9 +873,9 @@ II.- Que los conocimientos que se desean obtener son necesarios para la prevenci
 
 III. Que los experimentos en animales vivos no puedan ser sustituidos por cultivo de tejidos, formas computarizadas, dibujos, películas, fotografías, video u otros procedimientos análogos.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Los animales usados en técnicas quirúrgicas y de disección, deberán ser previamente insensibilización, curados y alimentados antes, y en su caso, después de la intervención.
 
@@ -915,29 +915,29 @@ b) Los procedimientos para la prevención del dolor innecesario incluyendo el us
 
 El comité de ética recomendará la suspensión del experimento cuando considere la violación de alguna de las disposiciones previstas en esta ley y en su caso, el sacrificio del animal cuando se le haya causado enfermedad o lesión incurable.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Se prohíbe la experimentación con animales, sin la supervisión de personas con capacidad comprobable en áreas de las ciencias biológicas, estas prácticas se llevarán a cabo aplicando los métodos de insensibilización y trato humanitario previstos en esta Ley.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 En los procedimientos de control y supervisión en empresas o cualquier establecimiento comercial, deberán ponerse en práctica los principios de trato humanitario y protección que se establecen en esta Ley.
 
 #### CAPITULO VIII · De las Prohibiciones y Obligaciones
 
-*REFORMADO, P.O. 18 DE JULIO DE 2022*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2022*
 
 El propietario, poseedor o encargado de animales será responsable de éstos y de los daños y perjuicios que ocasionen, aún y cuando el animal haya sido abandonado. Las indemnizaciones correspondientes serán exigidas mediante el procedimiento que señalen las leyes aplicables, sin perjuicio de las sanciones que correspondan conforme a ésta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2016*
-
 ###### ARTICULO 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2016*
 
 Son obligaciones del propietario, poseedor o encargado de mascotas, las siguientes:
 
@@ -1003,9 +1003,9 @@ Queda prohibido organizar, inducir o provocar peleas de perros y de cualquier es
 
 Quedan excluidos para los efectos de esta Ley, las peleas de gallos, las corridas de toros, las novilladas y festivales taurinos, así como las faenas camperas, como tientas, necesarias para la ganadería de lidia. En igual forma, las charreadas, jaripeos, coleaderos y en general, todas las suertes de la charrería. Todas ellas habrán de sujetarse a los reglamentos y disposiciones legales conducentes. Es obligatorio brindar, un trato humanitario a los animales empleados en estas actividades.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Quedan prohibidas las siguientes conductas, las cuales se sancionarán como infracciones graves a la presente Ley.
 
@@ -1053,15 +1053,15 @@ XII.- Destruir los nidos, refugios y madrigueras, excepto cuando se realice como
 
 En el caso de menores de edad, serán responsables de las acciones que éstos cometan, sus padres o tutores o quienes ejerzan la patria potestad sobre ellos.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 En todos los lugares de recreación y cautiverio, tales como circos, ferias, zoológicos, parques de diversiones, bioparques y colecciones privadas de animales vivos, se deberán proporcionar a los animales, locales adecuados que les permitan libertad de movimiento, así como las condiciones climatológicas y alimenticias necesarias según su especie, de igual manera deberán contar con vigilancia médica periódica durante el traslado de cualquier animal se deberán revisar las condiciones de higiene y seguridad necesarias, así como tomar las medidas que para el traslado establece esta Ley y demás disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Queda prohibido cometer actos que pongan en riesgo la vida de los animales, realizar actos de mutilación de órganos o extremidades con fines estéticos o de practicidad, y la modificación de instintos naturales de cualquier animal.
 
@@ -1077,17 +1077,17 @@ III. Las otectomías que se realicen hasta los cuatro meses de edad del animal; 
 
 IV. Las caudectomías que se realicen dentro de los primeros diez días de vida del animal, cuando éstos sean destinados para guarda y protección en instituciones de seguridad pública, o cuando se realicen en caninos, para cumplir la normatividad relativa a un ejemplar de exposición, presentando previamente ante el médico veterinario zootecnista, el registro de Pedigree y la carta expedida por la Federación Canófila Mexicana.
 
-*DEROGADO, P.O. 20 DE OCTUBRE DE 2025*
-
 ###### ARTICULO 47.
+
+*DEROGADO, P.O. 20 DE OCTUBRE DE 2025*
 
 Queda prohibido a toda persona, destruir los nidos, refugios y madrigueras, así como emplear piedras, resorteras o cualquier objeto punzocortante para dar muerte o causar sufrimiento alguno a dichos animales, en el caso de menores de edad, serán responsables de las acciones que éstos cometan, sus padres o tutores o quienes ejerzan la patria potestad sobre ellos.
 
 #### CAPITULO IX · De los Animales de Carga, Tiro y Monta
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Los vehículos de tracción animal, no podrán ser cargados con un peso excesivo o desproporcionado, teniendo en cuenta las condiciones de los animales que se empleen. Además de que se prohíbe el uso y tránsito de estos vehículos en vialidades asfaltadas y para fines distintos al uso agrícola.
 
@@ -1099,15 +1099,15 @@ Las hembras en el período próximo al parto, entendiéndose por éste, el últi
 
 Los animales en condiciones físicas no aptas, enfermos, heridos o con lesiones de las llamadas mataduras o desnutridos, por ningún motivo podrán ser utilizados para tiro, carga o monta.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Los animales que se empleen para tirar de carretas, arados o cualquier otro objeto, deberán ser uncidos sin maltrato y evitando que esto los lesione, debiéndose evitar por los medios necesarios que tal actividad les cause daño o lesión alguna.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 En los casos de animales destinados para carga en el lomo, ésta no podrá ser en ningún caso superior a la tercera parte de su peso, ni agregar a ese peso el de una persona.
 
@@ -1115,15 +1115,15 @@ En los casos de animales destinados para carga en el lomo, ésta no podrá ser e
 
 Si la carga consiste en haces de madera o varillas de metal, cajas u otra clase de bultos de naturaleza análoga, ésta se distribuirá proporcionalmente sobre el cuerpo del animal que la conduzca, evitando que le cause algún maltrato o herida.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 El propietario, poseedor o encargado de animales para la monta, carga y tiro y animales para espectáculo; deben contar con la autorización correspondiente y alimentar y cuidar apropiadamente a sus animales sin que sean sometidos a jornadas excesivas de trabajo conforme a lo establecido en la norma zoológica correspondiente, debiendo mantener las instalaciones de guarda en buen estado higiénico, sanitario y en condiciones adecuadas de espacio para el animal de que se trate, así como cumplir con lo establecido en el Reglamento de la presente Ley y las normas oficiales mexicanas que correspondan.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 A los animales destinados al tiro o a la carga, no se les dejará sin alimentación y sin agua por un tiempo mayor de ocho horas consecutivas. Asimismo, se les deberá brindar descanso en lugares cubiertos del sol y la lluvia y correctamente ventilados.
 
@@ -1131,17 +1131,17 @@ A los animales destinados al tiro o a la carga, no se les dejará sin alimentaci
 
 Los animales destinados al tiro o a la carga no podrán ser golpeados, fustigados o espoleados con exceso y si caen deberán ser descargados y no podrán ser golpeados para que se levanten.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 Las disposiciones contenidas en este Capítulo se aplicarán de igual forma en lo conducente a los animales de monta.
 
 #### CAPITULO X · De la Difusión
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2009*
 
 Las autoridades deberán celebrar acuerdos de colaboración con los diferentes medios de comunicación para difundir sus programas y en general, incidir en una mayor educación ambiental.
 
@@ -1153,23 +1153,23 @@ Las autoridades del Estado y Municipios, en el ámbito de sus facultades, promov
 
 El desarrollo de los programas de educación y capacitación de trato digno y respetuoso a los animales, se llevarán a cabo en coordinación con las autoridades competentes relacionadas con las instituciones de educación básica, media y superior de jurisdicción del Estado de Aguascalientes y con las organizaciones no gubernamentales legalmente constituidas, así como el desarrollo de programas de educación no formal e informal con el sector social, privado y académico como los colegios de médicos veterinarios, donde se impartan estudios de medicina veterinaria y afines.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2011*
 
 En coordinación con los centros de educación ambiental, las autoridades promoverán campañas para informar a los visitantes sobre el cuidado y protección de los animales, estas campañas deberá de extenderse en los circos, ferias, zoológicos, parques de diversiones, bioparques, o análogos.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
-
 ###### ARTICULO 59.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2003*
 
 El titular del Poder Ejecutivo podrá establecer una fecha para conmemorar el día del cuidado y protección a los animales en general.
 
 #### CAPITULO XI · De la Participación Ciudadana
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 60.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Los particulares y las asociaciones protectoras de los animales, prestarán su cooperación para alcanzar los fines que persigue esta Ley y podrán denunciar el incumplimiento de esta Ley ante las autoridades correspondientes, las cuales seguirán el procedimiento previsto en la Ley de Protección Ambiental para el Estado de Aguascalientes respecto a la denuncia ciudadana.
 
@@ -1205,9 +1205,9 @@ III. Promover y fomentar la participación ciudadana en las diversas campañas d
 
 IV. Coadyuvar con las autoridades municipales, en las campañas de vacunación y esterilización de animales.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 64.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Las autoridades podrán celebrar convenios de colaboración con los diferentes sectores de la sociedad, para el establecimiento de albergues, hospitales y en general cualquier establecimiento que cuente con las condiciones adecuadas indicadas en los Artículos 42 y 45 de esta Ley, y que tenga por objeto proteger la vida animal.
 
@@ -1227,13 +1227,13 @@ Las autoridades impulsarán el fortalecimiento de la educación para la protecci
 
 La autoridad, en coordinación con las sociedades protectoras de animales y los productores de alimentos y academias, organizarán encuentros y concursos de habilidades de animales.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE NOVIEMBRE DE 2003*
-
 #### CAPITULO XI BIS · Del Fondo para la Protección a los Animales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE NOVIEMBRE DE 2003*
 
 ###### ARTICULO 67 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 Se crea el Fondo para la Protección a los Animales del Estado de Aguascalientes, que dependerá de la Secretaría, cuyos recursos se destinarán a:
 
@@ -1257,9 +1257,9 @@ IV.- El desarrollo de las acciones establecidas en los convenios que la Secretar
 
 V.- Las demás que esta Ley, su Reglamento y otros ordenamientos jurídicos establezcan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
-
 ###### ARTICULO 67 TER.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2011*
 
 El fondo se regirá por un Consejo Técnico representado por la Secretaría, la Procuraduría, y Asociaciones Protectoras de Animales debidamente acreditadas, este Consejo deberá establecer los instrumentos necesarios para el manejo transparente de los recursos. Los recursos del Fondo se integrarán con:
 
@@ -1281,9 +1281,9 @@ IV.- Los demás recursos que se generen por cualquier otro concepto mediante la 
 
 #### CAPITULO XII · Inspección y Vigilancia
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Las autoridades estatales y municipales en el ámbito de sus respectivas competencias, deberán realizar actos de inspección y vigilancia del cumplimiento de las disposiciones contenidas en la presente Ley.
 
@@ -1301,9 +1301,9 @@ Para los efectos del presente Artículo se apegará a lo dispuesto por el Capít
 
 #### CAPITULO XIII · De las Medidas de Seguridad
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 69.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Cuando exista riesgo inminente para los animales o se pueda poner en peligro su vida debido a actos de crueldad o maltrato hacia ellos, las autoridades estatales y municipales en el ámbito de su competencia, en forma fundada y motivada, ordenarán inmediatamente alguna o algunas de las siguientes medidas de seguridad:
 
@@ -1359,9 +1359,9 @@ En caso de que en la resolución que concluya el procedimiento de inspección re
 
 #### CAPITULO XIV · De las Sanciones Administrativas
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 Se considera como infractor a toda persona o autoridad que por hecho, acto u omisión directa, intencional o imprudencial, colaborando de cualquier forma, o bien, induzca directa o indirectamente a alguien a infringirla, violen las disposiciones de la presente Ley y demás ordenamientos jurídicos aplicables.
 
@@ -1409,9 +1409,9 @@ II.- El domicilio proporcionado por el inspeccionado resulte ser falso o inexact
 
 III.- No se señale domicilio en el lugar en el que se encuentra la autoridad encargada de sustanciar el procedimiento administrativo de inspección.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
-
 ###### ARTICULO 78.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2009*
 
 La autoridad deberá solicitar a instituciones de educación superior, centros de investigación y de expertos reconocidos en la materia, la investigación de dictámenes que, en su caso, serán considerados en la emisión de las resoluciones que pongan fin a los procedimientos administrativos a que se refiere este Capítulo, así como en otros actos que realice la propia autoridad.
 
@@ -1491,9 +1491,9 @@ V.- Los demás que determine la presente Ley y otras disposiciones jurídicas ap
 
 Procede la amonestación por escrito en aquellos casos en que el infractor por primera vez se sitúe en los supuestos previstos en las fracciones III, VIII y XII del artículo 79 de la presente Ley. En el caso de que estas acciones se realicen por segunda vez, se estará a lo dispuesto por el artículo 83 de la presente Ley.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2019*
-
 ###### ARTICULO 82.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2019*
 
 A las personas que se dediquen a la cría, expendio, exhibición, venta, entrenamiento, adiestramiento y traslado de animales que incurran en las fracciones I, II, V, VI, X, XIV y XV del artículo 79 de la presente Ley, les serán suspendidos temporal, parcial o totalmente las autorizaciones o permisos que correspondan, sin perjuicio de la multa correspondiente u otras sanciones aplicables.
 
@@ -1513,9 +1513,9 @@ II.- De ciento cincuenta y uno a trescientas veces el valor diario de la unidad 
 
 III.- De trescientas una a quinientas veces el valor diario de la unidad de medida y actualización a quienes cometan las infracciones señaladas en las fracciones I, II, XI y XIII del artículo 79 de esta Ley.
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 84.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 En los casos previstos en las fracciones II, VII, IX, XI y XIII del Artículo 79 de la presente Ley, se impondrá además de la multa prevista en el Artículo 81, para el infractor por primera vez la clausura temporal o parcial, y en caso de reincidencia la clausura será definitiva o total de las instalaciones o sitios donde se desarrollen las actividades que den lugar a la infracción respectiva.
 

@@ -22,15 +22,15 @@ Se declara de interés Público el Programa de Regularización de la Tenencia de
 
 Esta Ley tiene por objeto establecer las bases a las que debe ajustarse el procedimiento de regularización de la propiedad de predios sub-urbanos y rústicos del Estado de Guerrero.
 
-*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 3o.
+
+*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
 
 Para los efectos de esta Ley se considerarán predios Sub urbanos, los que están localizados en las áreas adyacentes o periféricas de un centro de Población y que son susceptibles de urbanizarse y rústicos, aquellos predios que están destinados al uso agrícola, ganadero y forestal, dividiéndose el primero en “de riego, jugo o humedad” y “de temporal”, y el segundo en “cultivado”, “de agostadero” y “cerril”.
 
-*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 4o.
+
+*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
 
 Quienes estén en posesión de predios sub urbanos y rústicos, que tengan una extensión no mayor de 30 hectáreas en cualquier calidad y cuyo valor no exceda de la cantidad de \$1,000,000.00 (Un Millón de Pesos 00/100 M.N.), reuniendo los requerimientos de tiempo y condiciones exigidas para prescribirlos, y no posean un Título de Propiedad, o teniéndolo y éste sea defectuoso, podrán regularizar su situación legal mediante la presentación de una solicitud por escrito dirigida al Titular del Poder ejecutivo, acompañado de la totalidad de los documentos siguientes:
 
@@ -78,21 +78,21 @@ X. Carta Responsiva de Derechos de Propiedad firmada por el beneficiario, y
 
 XI. Las demás que sean requeridas por la Coordinación General de Catastro de la Secretaría de Finanzas y Administración, siempre que se refieran a la acreditación o identificación la posesión del predio.
 
-*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 5o.
+
+*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
 
 Para el efecto anterior, el Gobierno del Estado a través de la Coordinación General de Catastro de la Secretaría de Finanzas y Administración, en coordinación con los H. Ayuntamientos integrarán sendos expedientes que darán la posibilidad legal para iniciar el trámite de regularización del predio.
 
-*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 6o.
+
+*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
 
 Recibida la promoción y sus anexos o bien el expediente integrado por la Coordinación General de Catastro y el H. Ayuntamiento correspondiente, se procederá a llevar a cabo el estudio y dictamen de la documentación respectiva.
 
-*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 7o.
+
+*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
 
 El Gobierno del Estado por conducto de la Coordinación General de Catastro valorarán el contenido del expediente, y en caso de dictaminarlo procedente, expedirá el Título de Propiedad respectivo para que sea signado por su conducto y por el Titular de la Secretaría de Finanzas y Administración, para que con posterioridad se ordene su inscripción en el Registro Público de la Propiedad, teniendo la obligación de dar aviso al H. Ayuntamiento de la municipalidad donde corresponda el predio, para efectos de contemplar lo necesario para la recaudación del pago de impuesto predial correspondiente.
 
@@ -100,9 +100,9 @@ El Gobierno del Estado por conducto de la Coordinación General de Catastro valo
 
 Si durante el procedimiento y hasta entes de la resolución se presentase persona alguna alegando derechos sobre el procedimiento objeto de la promoción, acreditando interés jurídico, el procedimiento se suspenderá, quedando a salvo los derechos de los interesados para que los hagan valer ante la autoridad judicial competente.
 
-*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 9o.
+
+*REFORMADO P.O. No. 104 ALCANCE IV, MARTES 27 DE DICIEMBRE DE 2016*
 
 El Título de Propiedad que expida el Gobierno del Estado, por conducto de los Titulares de la Secretaría de Finanzas y Administración y de la Coordinación General de Catastro, será inscrito el Registro Público de la Propiedad y del Comercio, sin mayor trámite o protocolización, pudiendo el interesado, elevar dicho Título de Propiedad a Escritura Pública ante el Notario Público.
 

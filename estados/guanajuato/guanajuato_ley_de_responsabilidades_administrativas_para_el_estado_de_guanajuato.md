@@ -509,15 +509,15 @@ Para efectos del artículo anterior, se considera información privilegiada la q
 
 La restricción prevista en el artículo anterior será aplicable inclusive cuando el servidor público se haya retirado del empleo, cargo o comisión, hasta por un plazo de un año.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Incurrirá en abuso de funciones el servidor público que ejerza atribuciones que no tenga conferidas o se valga de las que tenga, para realizar o inducir actos u omisiones arbitrarios, para generar un beneficio para sí o para las personas a las que se refiere el artículo 52 de esta Ley o para causar perjuicio a alguna persona o al servicio público; así como cuando realice por sí o a través de tercera persona, alguna de las conductas descritas en el artículo 20 ter de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, como violencia política y sus formas de comisión.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2025*
-
 ###### Artículo 57 bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2025*
 
 Cometerá acoso sexual quien, con fines sexuales o lascivos, asedie, produzca desventaja, indefensión o riesgo inminente para la persona, independientemente de que el comportamiento ocurra en uno o varios eventos, incluso si no existe una relación de subordinación.
 
@@ -559,9 +559,9 @@ Será responsable de encubrimiento el servidor público que cuando en el ejercic
 
 Cometerá desacato el servidor público que, tratándose de requerimientos o resoluciones de autoridades fiscalizadoras, de control interno, judiciales, electorales o en materia de defensa de los derechos humanos o cualquier otra competente, proporcione información falsa, así como no dé respuesta alguna, retrase deliberadamente y sin justificación la entrega de la información, a pesar de que le hayan sido impuestas medidas de apremio conforme a las disposiciones aplicables.
 
-*ADICIONADO, P.O. 02 DE JUNIO DEL 2023*
-
 ###### Artículo 63-1.
+
+*ADICIONADO, P.O. 02 DE JUNIO DEL 2023*
 
 Cometerá nepotismo el servidor público que, valiéndose de las atribuciones o facultades de su empleo, cargo o comisión, directa o indirectamente, designe, nombre o intervenga para que se contrate como personal de confianza, de estructura, de base o por honorarios en el ente público en que ejerza sus funciones, a personas con las que tenga lazos de parentesco por consanguinidad hasta el cuarto grado, de afinidad hasta el segundo grado, o vínculo de matrimonio o concubinato.
 
@@ -577,9 +577,9 @@ III. Revelen la identidad de un denunciante que pidió la protección del anonim
 
 Para efectos de la fracción anterior, los Servidores Públicos que denuncien una Falta administrativa grave o Faltas de particulares, o sean testigos en el procedimiento, podrán solicitar medidas de protección que resulten razonables. La solicitud deberá ser evaluada y atendida de manera oportuna por el Ente público donde presta sus servicios el denunciante.
 
-*ADICIONADO, P.O. 29 DE JUNIO DEL 2026*
-
 ###### Artículo 64 Bis.
+
+*ADICIONADO, P.O. 29 DE JUNIO DEL 2026*
 
 Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en el artículo 76 Bis la Ley del Trabajo de los Servidores Públicos al Servicio del Estado y de los Municipios.
 
@@ -1695,9 +1695,9 @@ La resolución de la reclamación no admitirá recurso legal alguno.
 
 ##### Sección Tercera · Apelación
 
-*REFORMADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 215.
+
+*REFORMADO, P.O. 29 DE FEBRERO DE 2024*
 
 Las resoluciones emitidas por el Tribunal podrán ser impugnadas por los responsables o por los terceros, mediante el recurso de apelación, ante la instancia y conforme a los medios que determinen la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato.
 
@@ -1737,35 +1737,35 @@ Se exceptúan del párrafo anterior, los Agentes del Ministerio Público, perito
 
 ##### Sección Cuarta · Revisión
 
-*REFORMADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 220.
+
+*REFORMADO, P.O. 29 DE FEBRERO DE 2024*
 
 Las resoluciones definitivas que emita la Sala Especializada del Tribunal podrán ser impugnadas por la Secretaría, los Órganos internos de control de los entes públicos o la Auditoría Superior del Estado, interponiendo el recurso de revisión, mediante escrito que se presente ante la sala que la emitió.
 
-*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 220 bis.
+
+*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
 
 El recurso de revisión se presentará dentro de los quince días hábiles siguientes a aquél en que surta sus efectos la notificación respectiva.
 
 Al recurso se acompañarán los agravios que cause la resolución impugnada.
 
-*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 220 ter.
+
+*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
 
 Interpuesto el recurso, el magistrado sin más trámite, ordenará que se asiente certificación de la fecha en que se notificó la resolución impugnada, así como la fecha de recepción del recurso y mandará el expediente al Presidente del Tribunal, quien acordará sobre su admisión.
 
-*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 220 cuáter.
+
+*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
 
 La presidencia del Pleno del Tribunal, dentro de los tres días siguientes a su recepción, acordará sobre la admisión del recurso, la designación del magistrado ponente y, en su caso, las prevenciones que se requieran.
 
-*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
-
 ###### Artículo 220 quinquies.
+
+*ADICIONADO, P.O. 29 DE FEBRERO DE 2024*
 
 De admitirse, se les dará vista a las partes con copia del recurso para que en el término de tres días hagan valer lo que a su interés convenga. Transcurrido el término, se turnará de inmediato el expediente al magistrado ponente, para que formule el proyecto de resolución respectivo sin que sea asignado el expediente al que emitió la sentencia definitiva.
 
@@ -1791,9 +1791,9 @@ Tratándose de los Servidores Públicos de base, la suspensión y la destitució
 
 Faltas administrativas graves y faltas de particulares
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
-
 ###### Artículo 224.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
 
 Las sanciones económicas impuestas por el Tribunal constituirán créditos fiscales a favor de la Hacienda Pública estatal o municipal, o del patrimonio de los entes públicos, según corresponda. Dichos créditos fiscales se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Finanzas o en su caso, por las tesorerías municipales según corresponda a la que será notificada la resolución emitida por el Tribunal.
 

@@ -30,9 +30,9 @@ La presente Ley es de orden público y de observancia general en el Estado y tie
 
 El Gobierno del Estado, los Municipios y, en general, los Entes Públicos del Estado de Tabasco se sujetarán a las disposiciones establecidas en la Ley de Disciplina Financiera de las Entidades Federativas y los municipios en materia de deuda púbica y obligaciones, así como en la presente Ley, con base en los principios de legalidad, honestidad, eficacia, eficiencia, economía, racionalidad, austeridad, transparencia, control y rendición de cuentas.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 2.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 La Deuda Pública está constituida por las obligaciones de pasivo, directas o contingentes derivadas de financiamientos y estén a cargo de los siguientes Entes Públicos:
 
@@ -48,13 +48,13 @@ IV. Las Empresas de Participación Estatal o Municipal Mayoritaria; y
 
 V. Los Fideicomisos en el que el Fideicomitente sea alguno de los Entes Públicos señalados en las fracciones anteriores.
 
+###### Artículo 3.
+
 *Reformado P.O. 8692 Spto. D 24-Dic-2025*
 
 *Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
-
-###### Artículo 3.
 
 Para los efectos de esta Ley además de los conceptos del glosario establecido en los artículos 2 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios; y 3 de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios, se entenderá por:
 
@@ -150,11 +150,11 @@ XL. Valores: los títulos de crédito o cualesquier otro instrumento de deuda co
 
 A falta de disposición expresa en esta Ley, se aplicarán supletoriamente la Ley de Disciplina Financiera de Estados y Municipios, Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Ley Federal de Deuda Pública, la Ley General de Contabilidad Gubernamental y la Ley de Coordinación Fiscal. Para efectos administrativos, se estará a la interpretación de la Secretaría.
 
+###### Artículo 4.
+
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
-
-###### Artículo 4.
 
 La contratación de Financiamientos u Obligaciones que generen Deuda Pública a cargo del Estado o de los Municipios, se sujetará a lo establecido en la Ley de Disciplina Financiera, la presente Ley y demás ordenamientos aplicables.
 
@@ -166,15 +166,15 @@ Los demás términos y condiciones relacionados con la validez y exigibilidad de
 
 #### Capítulo I · Autoridades en materia de Deuda Pública Estatal y sus Facultades, Atribuciones y Obligaciones
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 5.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Son autoridades en materia de Deuda Pública Estatal, dentro de sus respectivas competencias: el Ejecutivo del Estado, a través de la Secretaría; y el Congreso del Estado.
 
-*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 6.
+
+*Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 El Congreso del Estado tendrá las facultades, atribuciones y obligaciones en materia de Deuda Pública Estatal que le confieran la Constitución Política del Estado, la Ley de Disciplina Financiera, la presente Ley y otras disposiciones legales
 
@@ -190,9 +190,9 @@ III. No se amplíe el plazo de vencimiento original de los Financiamientos respe
 
 Dentro de los 15 días naturales siguientes a la celebración del Refinanciamiento o Reestructuración, el Ente Público deberá informar al Congreso del Estado sobre la celebración de este tipo de operaciones, así como inscribir dicho Refinanciamiento o Reestructuración ante el Registro Público Único.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 7.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 El Ejecutivo del Estado, a través de la Secretaría, la cual será la dependencia encargada de interpretar administrativamente la presente Ley, tendrá las facultades, atribuciones y obligaciones en materia de Deuda Pública Estatal que le confieran la Constitución Política del Estado, la Ley de Disciplina Financiera, la presente Ley y otras disposiciones legales, incluyendo sin limitación las siguientes:
 
@@ -230,9 +230,9 @@ X. Celebrar Operaciones Financieras de Cobertura que tiendan a reducir o evitar 
 
 XI. Vigilar que la capacidad de pago de los Municipios, Entidades Paraestatales y Paramunicipales que contraten Financiamientos u Obligaciones y en los que funja el Estado como garante, aval o fiador, sea suficiente para cubrir puntualmente los compromisos que contraigan.
 
-*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 7 bis.
+
+*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
 
 El Estado de Tabasco y sus Municipios podrán celebrar convenio con la Secretaría de Hacienda y Crédito Público del Gobierno Federal para adherirse al mecanismo de contratación de Deuda Estatal Garantizada, con el fin de que se afecten participaciones federales suficientes que les correspondan, conforme a la Ley de Coordinación Fiscal, bajo un vehículo específico de pago y en los términos que se convengan con dicha dependencia federal.
 
@@ -240,9 +240,9 @@ En su caso, los montos, límites, condiciones, requisitos y procedimientos para 
 
 Asimismo, el Estado y los municipios serán responsables de la validez y exactitud de la documentación que a cada orden de gobierno corresponda entregar a las Autoridades del orden Federal.
 
-*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 7 bis-1.
+
+*Adicionado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Corresponde al Congreso del Estado y, en su caso, a los Ayuntamientos la autorización para celebrar los convenios a que se refiere el artículo anterior. Los convenios deberán contener como mínimo los requisitos señalados en la Ley de Disciplina Financiera y serán publicados en el Diario Oficial de la Federación, así como en el Periódico Oficial del Estado de Tabasco.
 
@@ -250,13 +250,13 @@ En caso de que el Estado de Tabasco incluya a sus Municipios en el mecanismo de 
 
 #### Capítulo II · Reglas Generales en Materia de Contratación de Deuda Pública Estatal
 
+###### Artículo 8.
+
 *Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 8.
 
 Para el ejercicio oportuno del Presupuesto de Egresos y la adecuación de los flujos financieros autorizados por el Congreso del Estado, el Ejecutivo del Estado, podrá contratar Obligaciones a corto plazo, sin autorización del Congreso del Estado, conforme a lo siguiente:
 
@@ -272,13 +272,13 @@ Para dar cumplimiento a la contratación de las Obligaciones a corto plazo bajo 
 
 Los recursos provenientes de Obligaciones a corto plazo, serán destinados exclusivamente a cubrir necesidades de corto plazo, entendiendo dichas necesidades como insuficiencias de liquidez de carácter temporal. En todo caso, los Entes Públicos contratantes, deberán presentar los informes a que se refiere el artículo 31 de la Ley de Disciplina Financiera.
 
+###### Artículo 8 bis.
+
 *Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
 
 *Adicionado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 8 bis.
 
 El Ejecutivo del Estado deberá contar con la autorización del Congreso del Estado para llevar a cabo la contratación de Financiamientos y Obligaciones cuya vigencia sea mayor de un año. Para obtener dicha autorización, el Ejecutivo del Estado deberá enviar una solicitud por escrito al Congreso del Estado.
 
@@ -296,13 +296,13 @@ V. En caso de autorizaciones específicas, establecerá la vigencia de la autori
 
 Los requisitos a que se refiere este artículo deberán cumplirse, en lo conducente, para la autorización del Congreso local para el otorgamiento de avales o Garantías que pretenda otorgar el Estado.
 
+###### Artículo 8 bis-1.
+
 *Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
 
 *Adicionado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 8 bis-1.
 
 Los Entes Públicos estarán obligados a contratar los Financiamientos y Obligaciones a su cargo bajo las mejores condiciones de mercado.
 
@@ -320,21 +320,21 @@ III. Calendario de amortización del financiamiento u Obligación; y
 
 IV. Datos de la inscripción del financiamiento u obligación en el Registro Público Único.
 
+###### Artículo 9.
+
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 9.
 
 Sólo se podrán contraer Financiamientos u Obligaciones cuando se destinen a Inversiones públicas productivas y a Refinanciamiento o Reestructura, incluyendo los gastos y costos relacionados con la contratación de dichas Obligaciones y Financiamientos, así como las reservas que deban constituirse en relación con las mismas.
 
 Queda prohibido contraer obligaciones de pasivo, que constituyan deuda pública para financiar gasto corriente.
 
+###### Artículo 10.
+
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 10.
 
 Los Entes Públicos del Estado de Tabasco no podrán contraer, directa o indirectamente, Financiamientos u Obligaciones con gobiernos de otras naciones, con sociedades o particulares extranjeros, ni cuando deban pagarse en moneda extranjera o fuera del territorio nacional. Asimismo, sólo podrán contraer Obligaciones o Financiamientos cuando se destinen a Inversiones públicas productivas y a Refinanciamiento o Reestructura, incluyendo los gastos y costos relacionados con la contratación de dichas Obligaciones y Financiamientos, así como las reservas que deban constituirse en relación con las mismas.
 
@@ -346,25 +346,25 @@ Cuando las Obligaciones se deriven de esquemas de Asociaciones Público-Privadas
 
 Lo dispuesto en este Capítulo no será aplicable a la contratación de Financiamientos en términos de programas federales o de los convenios con la Federación, los cuales se regirán por lo acordado entre las partes en el convenio correspondiente, así como por la Ley de Coordinación Fiscal.
 
-*Reformado P.O. 6916 Spto S, 17-dic-08*
-
 ###### Artículo 11.
+
+*Reformado P.O. 6916 Spto S, 17-dic-08*
 
 Ninguna ley o decreto, disposición de carácter general o acto administrativo podrá afectar los derechos previamente adquiridos y derivados de la celebración de Financiamientos.
 
+###### Artículo 12.
+
 *Reformado O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 12.
 
 De conformidad con lo señalado en la presente Ley, el Estado podrá contratar Financiamientos de manera mancomunada con Municipios, Entidades Paraestatales, Entidades Paramunicipales u otros entes públicos.
 
+###### Artículo 13.
+
 *Reformado O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 13.
 
 El Estado podrá constituirse en garante, avalista o fiador de los Municipios, previa solicitud de los mismos mediante autorización de la Secretaría, sólo en los casos en que la magnitud o el impacto social del proyecto que se pretenda financiar así lo amerite, o cuando existan circunstancias extraordinarias, plenamente justificadas, que así lo requieran y que no pongan en riesgo la solvencia de los Municipios y las finanzas del Estado, a juicio de la Secretaría.
 
@@ -382,11 +382,11 @@ En aquellos casos en que los Municipios no requieran que el Ejecutivo se constit
 
 #### Capítulo III · Reglas Generales para la Afectación de Ingresos del Estado
 
+###### Artículo 14.
+
 *Reformado O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
-
-###### Artículo 14.
 
 El Ejecutivo del Estado, previa autorización del Congreso del Estado, podrá afectar como fuente o garantía de pago o ambas, de los financiamientos y obligaciones que contraiga, sus contribuciones, productos, aprovechamientos y accesorios, o cualquier otro ingreso susceptible de afectación, en el entendido que se podrán afectar dichos ingresos, el derecho a percibirlos o ambos. Así mismo, el Ejecutivo del Estado, previa autorización del Congreso del Estado, podrá afectar los ingresos, el derecho a percibir dichos ingresos o ambos, derivado de las Participaciones y/o Aportaciones Federales, así como de otros recursos federales susceptibles de afectación, el derecho a percibirlos o ambos. En todo caso, se deberá cumplir con los requisitos, trámites y demás disposiciones que señalen esta Ley, la Ley de Disciplina Financiera y demás ordenamientos aplicables.
 
@@ -418,9 +418,9 @@ En caso de que se actualicen los supuestos mencionados en este Artículo, los in
 
 #### Capítulo IV · De la Contratación de Financiamientos de Entidades Paraestatales
 
-*Reformado O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 18.
+
+*Reformado O. 7774 Spto. B 8-Marzo-2017*
 
 Las Entidades Paraestatales deberán contar con la autorización de la Secretaría para llevar a cabo la contratación de Financiamientos u obligaciones. Para obtener dicha autorización, las Entidades Paraestatales deberán enviar una solicitud a la Secretaría, en la que se describa el Financiamiento a ser contratado, el cual deberá cumplir con los requisitos establecidos en esta Ley, la Ley de Disciplina Financiera y demás ordenamientos aplicables.
 
@@ -440,9 +440,9 @@ El Estado únicamente podrá constituirse en garante, avalista o fiador de las E
 
 Son autoridades en materia de Deuda Pública Municipal, dentro de sus respectivas competencias: el Congreso del Estado; el Ejecutivo del Estado a través de la Secretaría y los Ayuntamientos.
 
-*Reformado en su totalidad O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 22.
+
+*Reformado en su totalidad O. 7774 Spto. B 8-Marzo-2017*
 
 El Congreso del Estado tendrá las facultades, atribuciones y obligaciones en materia de Deuda Pública Municipal que le confiera la Constitución Política del Estado, la presente Ley, la Ley de Disciplina Financiera y demás ordenamientos aplicables:
 
@@ -452,15 +452,15 @@ Las operaciones de Refinanciamiento o Reestructura no requerirán autorización 
 
 Dentro de los 15 días naturales siguientes a la celebración del Refinanciamiento o Reestructuración, el Ente Público municipal deberá informar al Congreso del Estado sobre la celebración de este tipo de operaciones, así como inscribir dicho Refinanciamiento o Reestructuración ante el Registro Público Único y en el Registro Estatal.
 
-*Reformado O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 23.
+
+*Reformado O. 7774 Spto. B 8-Marzo-2017*
 
 El Ejecutivo del Estado, a través de la Secretaría, tendrá las facultades, atribuciones y obligaciones en materia de Deuda Pública Municipal que le confieran la Constitución Política del Estado, la Ley de Disciplina Financiera, esta Ley y demás ordenamientos aplicables.
 
-*Reformado O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 24.
+
+*Reformado O. 7774 Spto. B 8-Marzo-2017*
 
 Los Ayuntamientos tendrán las facultades, atribuciones y obligaciones en materia de Deuda Pública Municipal que les confiera la Constitución Política del Estado, la Ley de Disciplina Financiera, esta Ley y demás ordenamientos aplicables. Además, deberán:
 
@@ -472,11 +472,11 @@ III. Proporcionar al Congreso del Estado y a la Secretaría la información que 
 
 #### Capítulo II · Reglas Generales en Materia de Contratación de Deuda Pública Municipal
 
+###### Artículo 25.
+
 *Reformado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 25.
 
 Para el ejercicio oportuno del Presupuesto de Egresos correspondiente y la adecuación de los flujos financieros autorizados por el cabildo correspondiente, los Municipios podrán contratar Obligaciones a corto plazo, sin autorización del Congreso del Estado, conforme a lo siguiente:
 
@@ -492,11 +492,11 @@ Para dar cumplimiento a la contratación de las Obligaciones a corto plazo bajo 
 
 Los recursos provenientes de Obligaciones a corto plazo, serán destinados exclusivamente a cubrir necesidades de corto plazo, entendiendo dichas necesidades como insuficiencias de liquidez de carácter temporal. En todo caso, los Entes Públicos contratantes, deberán presentar los informes a que se refiere el artículo 31 de la Ley de Disciplina Financiera.
 
+###### Artículo 25 bis.
+
 *Reformado en su totalidad O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
-
-###### Artículo 25 bis.
 
 Los Municipios deberán contar con la autorización del Congreso del Estado para llevar a cabo la contratación de Financiamientos y Obligaciones cuya vigencia sea mayor a un año. Para obtener dicha autorización, deberán enviar una solicitud por escrito al Congreso del Estado, la cual deberá cumplir con los siguientes requisitos:
 
@@ -514,11 +514,11 @@ V. En caso de autorizaciones específicas, establecerá la vigencia de la autori
 
 Los requisitos a que se refiere este artículo deberán cumplirse, en lo conducente, para la autorización del Congreso local para el otorgamiento de avales o Garantías que pretendan otorgar el Estado o los Municipios.
 
+###### Artículo 25 bis-1.
+
 *Reformado en su totalidad O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
-
-###### Artículo 25 bis-1.
 
 Los Municipios y sus Entes Públicos estarán obligados a contratar los Financiamientos y Obligaciones a su cargo bajo las mejores condiciones de mercado.
 
@@ -536,21 +536,21 @@ III. Calendario de amortización del financiamiento u Obligación; y
 
 IV. Datos de la inscripción del financiamiento u obligación en el Registro Público Único.
 
+###### Artículo 26.
+
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 26.
 
 Sólo se podrán contraer Financiamientos u Obligaciones cuando se destinen a Inversiones públicas productivas y a Refinanciamiento o Reestructura, incluyendo los gastos y costos relacionados con la contratación de dichas Obligaciones y Financiamientos, así como las reservas que deban constituirse en relación con las mismas.
 
 Queda prohibido contraer obligaciones de pasivo, que constituyan deuda pública para financiar gasto corriente.
 
+###### Artículo 27.
+
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
-
-###### Artículo 27.
 
 Los Municipios y sus Entes Públicos no podrán contraer, directa o indirectamente, Financiamientos u Obligaciones con gobiernos de otras naciones, con sociedades o particulares extranjeros, ni cuando deban pagarse en moneda extranjera o fuera del territorio nacional. Asimismo, sólo podrán contraer Obligaciones o Financiamientos cuando se destinen a Inversiones públicas productivas y a Refinanciamiento o Reestructura, incluyendo los gastos y costos relacionados con la contratación de dichas Obligaciones y Financiamientos, así como las reservas que deban constituirse en relación con las mismas.
 
@@ -562,39 +562,39 @@ Cuando las Obligaciones se deriven de esquemas de Asociaciones Público-Privadas
 
 Lo dispuesto en este Capítulo no será aplicable a la contratación de Financiamientos en términos de programas federales o de los convenios con la Federación, los cuales se regirán por lo acordado entre las partes en el convenio correspondiente, así como por la Ley de Coordinación Fiscal.
 
-*Reformado P.O. 6916 Spto S, 17-dic-08*
-
 ###### Artículo 28.
+
+*Reformado P.O. 6916 Spto S, 17-dic-08*
 
 Ninguna Ley o Decreto, disposición de carácter general o acto administrativo podrá afectar los derechos previamente adquiridos y derivados de la celebración de Financiamientos.
 
-*Reformado P.O. 6916 Spto S, 17-dic-08*
-
 ###### Artículo 29.
 
+*Reformado P.O. 6916 Spto S, 17-dic-08*
+
 De conformidad a lo señalado en la presente Ley, los Municipios podrán contratar Financiamientos de manera mancomunada con el Estado, otros Municipios, Entidades Paramunicipales, Entidades Paraestatales u otros Entes Públicos.
+
+###### Artículo 30.
 
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. 6916 Spto S, 17-dic-08*
 
-###### Artículo 30.
-
 Los Ayuntamientos estarán facultados para celebrar u otorgar, en el ámbito de su competencia, los actos jurídicos necesarios para implementar los Financiamientos, así como para acordar los términos y condiciones que consideren convenientes, salvo aquellos en los que requieran autorización del Congreso del Estado o de la Secretaría, según sea el caso, de conformidad con la Ley de Disciplina Financiera, la presente Ley y demás normatividad aplicable.
 
-*Reformado P.O. 6916 Spto S, 17-dic-08*
-
 ###### Artículo 31.
+
+*Reformado P.O. 6916 Spto S, 17-dic-08*
 
 Los Municipios podrán constituirse en garantes, avalistas o fiadores de las Entidades Paramunicipales mediante autorización del Ayuntamiento, previa solicitud por parte de las primeras y sólo en los casos en que la magnitud o el impacto social del proyecto que se pretenda financiar así lo amerite, o cuando existan circunstancias extraordinarias, plenamente justificadas, que así lo requieran y que no pongan en grave riesgo la solvencia de las Entidades Paraestatales y las finanzas del Municipio, a juicio del Ayuntamiento.
 
 #### Capítulo III · Reglas Generales para la Afectación de Ingresos de los Municipio
 
+###### Artículo 32.
+
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 *Reformado P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
-
-###### Artículo 32.
 
 Los Municipios, previa autorización del Congreso del Estado, podrán afectar como fuente o garantía de pago o ambas, de los Financiamientos y Obligaciones que contraigan, sus contribuciones, productos, aprovechamientos y accesorios, o cualquier otro ingreso susceptible de afectación, en el entendido que se podrán afectar dichos ingresos, el derecho a percibirlos o ambos. Así mismo, los Municipios, previa autorización del Congreso del Estado, podrán afectar los ingresos, el derecho a percibir dichos ingresos o ambos, derivado de las Participaciones y/o Aportaciones Federales, así como de otros recursos federales susceptibles de afectación, el derecho a percibirlos o ambos, de conformidad con la legislación aplicable.
 
@@ -630,9 +630,9 @@ En caso de que se actualicen los supuestos mencionados en este Artículo, los in
 
 #### Capítulo IV · De la Contratación de Financiamientos de Entidades Paramunicipales
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 36.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Las Entidades Paramunicipales deberán contar con la autorización de sus respectivos Ayuntamientos para llevar a cabo la contratación de Financiamientos u Obligaciones. A fin de obtener dicha autorización, las Entidades Paramunicipales deberán enviar una solicitud al Ayuntamiento correspondiente, en la que se describa el Financiamiento a ser contratado, el cual deberá cumplir con los requisitos establecidos en esta Ley, la Ley de Disciplina Financiera y demás ordenamientos aplicables.
 
@@ -648,9 +648,9 @@ El Estado únicamente podrá constituirse en garante, avalista o fiador de las E
 
 #### Capítulo Único · Prelación y preferencia en el pago de Financiamientos
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 39.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Todos los Financiamientos y Obligaciones que contraigan los entes públicos, estatales y municipales, se inscribirán en el Registro Público Único, de conformidad con lo señalado en el Capítulo VI del Título Tercero de la Ley de Disciplina Financiera.
 
@@ -690,9 +690,9 @@ En aquellos casos en que, de conformidad con lo establecido en la presente Ley, 
 
 #### Capítulo I · Obligaciones Registrables del Estado y de los Municipios
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 46.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 En el Registro Estatal se inscribirán, a solicitud del Estado, de los Municipios o de los fiduciarios de los fideicomisos a que se refieren el Capítulo III del Título Segundo de la presente Ley y el Capítulo III del Título Tercero de la presente Ley respectivamente, los Financiamientos y Obligaciones que constituyan Deuda Pública Estatal o Deuda Pública Municipal, así como cualquier modificación a los mismos. La inscripción en el Registro es independiente de aquella que el Estado, los Municipios o los fiduciarios de los fideicomisos, a que se refieren el Capítulo III del Título Segundo de la presente Ley y el Capítulo III del Título Tercero de la presente Ley respectivamente, deba realizar conforme a la legislación aplicable, en el Registro Público Único.
 
@@ -702,9 +702,9 @@ En el Registro Estatal se inscribirán en un apartado específico las Obligacion
 
 #### Capítulo II · Procedimiento para llevar a cabo la Inscripción
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 47.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Para la inscripción de un Financiamiento u Obligación en el Registro Estatal, los Entes Públicos que se refieren el Capítulo III del Título Segundo de la presente Ley y el Capítulo III del Título Tercero de la presente Ley respectivamente, deberán presentar a la Secretaría una solicitud en la que se incluirá un resumen de los principales datos del Financiamiento u Obligación. La solicitud estará acompañada de los siguientes documentos:
 
@@ -738,9 +738,9 @@ V. Presentar dictamen de una institución calificadora autorizada por la Comisi�
 
 La Secretaría, una vez cumplidos los requisitos antes mencionados, procederá a la inscripción solicitada y notificará al Ente Público solicitante lo conducente. En caso de no cumplir con los requisitos para la inscripción, la Secretaría lo notificará al Ente Público solicitante para que, en su caso, subsane la omisión correspondiente en un término no mayor de diez días hábiles contados a partir de la recepción de la notificación. De lo contrario se procederá con la devolución de dicha solicitud, sin responsabilidad alguna para la Secretaría.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 48.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 En la inscripción al Registro Estatal se anotará lo siguiente:
 
@@ -774,9 +774,9 @@ X. Las cesiones de derechos que se lleven a cabo de conformidad con lo estableci
 
 XI. Lo demás que determinen otras leyes y disposiciones. En el caso de fideicomisos o cualquier otro mecanismo legal que se implemente de conformidad con el Capítulo III del Título Segundo de la presente Ley y el Capítulo III del Título Tercero de la presente Ley respectivamente, se deberá inscribir además los siguientes datos: A. Número y fecha de inscripción; B. Las características generales del fideicomiso o del mecanismo legal correspondiente, indicando los conceptos mencionados que integren su patrimonio; C. La fecha del decreto de autorización del Congreso del Estado para la afectación correspondiente; D. Las obligaciones de deuda que tengan como fuente o garantía de pago al fideicomiso o al mecanismo legal correspondiente, identificando los acreedores originales, montos, plazos y tasas de interés; E. Las reglas de distribución de recursos previstas en el fideicomiso o del mecanismo legal correspondiente; y F. Las reglas o condiciones para la admisión de nuevos fideicomisarios o acreedores al fideicomiso o mecanismo legal correspondiente. La Secretaría fijará, mediante disposiciones generales de carácter administrativo, el detalle de los datos, requisitos y procedimientos para el registro de la Deuda Pública Estatal y de la Deuda Pública Municipal.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 49.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 Para modificar la inscripción de Financiamientos u Obligaciones en el Registro Estatal, el Ente Público deberá presentar a la Secretaría una solicitud que acompañe la siguiente información:
 
@@ -786,9 +786,9 @@ II. Un ejemplar original del instrumento jurídico en el que se haga constar la 
 
 III. Cualquier otra información que la Secretaría solicite anexar a la documentación original.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 50.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 El Titular de la Unidad responsable del Registro Estatal, expedirá las certificaciones que se soliciten a aquellos que acrediten su interés jurídico respecto de los Financiamientos inscritos.
 
@@ -796,17 +796,17 @@ El Titular de la Unidad responsable del Registro Estatal, expedirá las certific
 
 #### Capítulo Único · De las Responsabilidades con relación a la Deuda Pública Estatal y Deuda Pública Municipal
 
+###### Artículo 51.
+
 *Reformado P.O. 8692 Spto. D 24-Dic-2025*
 
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
-###### Artículo 51.
-
 Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la Ley de Disciplina Financiera, la presente Ley y demás disposiciones aplicables en la materia, serán sancionados de conformidad con lo previsto en la legislación en materia de responsabilidades administrativas de los servidores públicos y demás disposiciones aplicables, en términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y del Título Séptimo de la Constitución Política del Estado.
 
-*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 52.
+
+*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 Los servidores públicos y las personas físicas o jurídico colectivas que causen daño o perjuicio estimable en dinero a la hacienda del Estado de Tabasco o de los Municipios, incluyendo en su caso, los beneficios obtenidos indebidamente por actos u omisiones que les sean imputables, o por incumplimiento de obligaciones derivadas de esta Ley, serán responsables del pago de la indemnización correspondiente, en los términos de las disposiciones aplicables.
 
@@ -814,9 +814,9 @@ Las responsabilidades se fincarán en primer término a quienes directamente hay
 
 Serán responsables solidarios con los servidores públicos respectivos, las personas físicas o jurídico colectivas privadas en los casos en que hayan participado y originen una responsabilidad.
 
-*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 53.
+
+*Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 
 Las sanciones e indemnizaciones que se determinen por el incumplimiento a las disposiciones de esta Ley tendrán el carácter de créditos fiscales y se fijarán en cantidad líquida, sujetándose al procedimiento de ejecución que establece la legislación aplicable.
 

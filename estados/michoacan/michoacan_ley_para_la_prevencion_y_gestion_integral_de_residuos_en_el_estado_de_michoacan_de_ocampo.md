@@ -19,9 +19,9 @@ congress_last_reform: '2022-02-18'
 
 #### CAPÍTULO ÚNICO · DEL OBJETO DE LA LEY
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 La presente Ley es de orden público e interés social y tiene por objeto garantizar el derecho de toda persona a un medio ambiente adecuado y saludable, al propiciar el desarrollo sustentable; así como prevenir y remediar la contaminación de sitios con residuos urbanos y de manejo especial, a través de la prevención, generación, valorización y gestión integral de dichos residuos. Se observarán los siguientes principios:
 
@@ -51,9 +51,9 @@ k) Trazabilidad: Conjunto de procedimientos preestablecidos y autosuficientes qu
 
 Para lo no previsto en la presente Ley, se aplicarán las disposiciones contenidas en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, Ley General para la Prevención y Gestión Integral de los Residuos, la Ley Ambiental y de Protección del Patrimonio Natural del Estado de Michoacán de Ocampo, así como en sus respectivos reglamentos.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 Para los efectos de la presente Ley, son aplicables las definiciones contenidas en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, Ley General para la Prevención y Gestión Integral de los Residuos, la Ley para la Conservación y Sustentabilidad Ambiental del Estado de Michoacán de Ocampo, así como las siguientes:
 
@@ -469,9 +469,9 @@ Los sujetos obligados a presentar un plan de manejo podrán incorporarse a los p
 
 Los planes de manejo podrán ser individuales o colectivos. El plan de manejo individual, es aquél en el cual el sujeto obligado lo formula y ejecuta respecto de sus propios residuos. El plan de manejo colectivo, es aquél que determina el manejo integral que se dará a uno o más residuos específicos y para lo cual podrá elaborarse o aplicarse por varios sujetos obligados.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 El generador es responsable del adecuado manejo de los residuos que genere mientras se encuentren en su posesión, así como de entregarlos al servicio de recolección autorizado o a la siguiente etapa del plan de manejo, de conformidad con los requisitos que el mismo plan establezca; o bien depositarlos en los contenedores o sitios autorizados, que para tal efecto designe la autoridad competente, conforme el plan de manejo correspondiente elaborado por la misma, teniendo que señalar el destino final y dando prioridad a centros de reciclaje.
 
@@ -493,9 +493,9 @@ VI. Los responsables de la implantación y seguimiento de los planes de manejo c
 
 VII. Los indicadores para evaluar el desempeño del plan de manejo.
 
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 22 BIS.
+
+*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
 
 Los desechos plásticos no considerados como de un sólo uso deberán sujetarse a un plan de manejo presentado por sus generadores ante la Secretaría.
 
@@ -587,9 +587,9 @@ Sin perjuicio de lo anterior, los consumidores industriales podrán valorizar, p
 
 VII. Las demás que establezca la presente Ley y los ordenamientos jurídicos aplicables.
 
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 31 BIS.
+
+*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
 
 Los planes de manejo y otras obligaciones asociadas deberán disponer que los distribuidores o comercializadores de productos prioritarios, estén obligados a:
 
@@ -743,21 +743,21 @@ Estos residuos, deben depositarse en el contenedor correspondiente, para su reco
 
 El Reglamento definirá la subclasificación que deberá aplicar para la separación obligatoria de residuos, con base a las disposiciones del presente artículo para cada una de las clasificaciones establecidas, así como para los distintos tipos de generadores.
 
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 42 BIS.
+
+*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
 
 Para que puedan operar los establecimientos que se dediquen a la venta de neumáticos, deberán presentar su plan de manejo, el cual debe incluir un esquema de canje e incentivos a cambio de los neumáticos usados.
 
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 42 TER.
+
+*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
 
 Los Ayuntamientos, en coordinación con la Secretaría, deberán impulsar campañas de recopilación de pilas y baterías. Todos los Ayuntamientos deberán instalar un centro de acopio de pilas y baterías, quienes se coordinarán con la Secretaría para su disposición final.
 
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 42 QUÁTER.
+
+*ADICIONADO, P.O. 18 DE FEBRERO DE 2022*
 
 Toda persona física o moral que en sus actividades genere la valorización de los residuos o que su actividad económica esté relacionada con el manejo integral de los mismos, deberá tramitar ante la Secretaría su plan de manejo, incluyendo a los pequeños generadores.
 

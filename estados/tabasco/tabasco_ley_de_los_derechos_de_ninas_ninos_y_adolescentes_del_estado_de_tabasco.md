@@ -133,9 +133,9 @@ XXXVII. Tratados Internacionales: Los tratados internacionales vigentes en mater
 
 XXXVIII. Unidad de Atención a Estudiantes que Padecen Acoso Escolar: Instancia multidisciplinaria de la Secretaría de Educación del Estado de Tabasco, encargada del tratamiento de los casos de hostigamiento sobre un educando y de su protección.
 
-*Reformada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 5.
+
+*Reformada P.O. 8523 “B” 11-Mayo-2024*
 
 Conforme a la Ley General, son niñas y niños las personas menores de doce años, y adolescentes las personas que se encuentren entre doce años cumplidos y menos de dieciocho años de edad. Para efectos de los tratados internacionales y la mayoría de edad, los menores de dieciocho años de edad serán considerados niños y niñas.
 
@@ -1113,9 +1113,9 @@ El Ministerio Público podrá intervenir de oficio en beneficio de la salvaguard
 
 No podrá declararse la caducidad ni la prescripción en perjuicio de niñas, niños y adolescentes.
 
-*Adicionada P.O. 8527 “F” 25-Mayo-2024*
-
 ###### Artículo 90 Bis.
+
+*Adicionada P.O. 8527 “F” 25-Mayo-2024*
 
 Se crea el Registro de Obligaciones Alimentarias, cuyo objeto es concentrar la información de deudores y acreedores de obligaciones alimentarias, a fin de dar efectiva protección y restitución de los derechos de niñas, niños y adolescentes.
 
@@ -1127,17 +1127,17 @@ El Tribunal Superior de Justicia del Estado de Tabasco, se encargará de suminis
 
 La actualización del citado registro deberá realizarse de forma mensual.
 
-*Adicionada P.O. 8527 “F” 25-Mayo-2024*
-
 ###### Artículo 90 Ter.
+
+*Adicionada P.O. 8527 “F” 25-Mayo-2024*
 
 Toda persona a quien, por su cargo, corresponda proporcionar informes sobre la capacidad económica de los deudores alimentarios, está obligada a suministrar los datos exactos que le solicite el Juez o la autoridad responsable del fuero local; de no hacerlo, será sancionada y responderá solidariamente para el pago de daños y perjuicios que cause al acreedor alimentario por las omisiones o informes falsos, sin perjuicio de lo dispuesto por otros ordenamientos legales.
 
 El deudor alimentario deberá informar, en un máximo de quince días hábiles, al acreedor alimentario y al Juez o la autoridad responsable del fuero local, cualquier cambio en su empleo, la ubicación de éste y el puesto o cargo que desempeñará, a efecto de que se actualice la pensión alimenticia decretada.
 
-*Adicionada P.O. 8527 “F” 25-Mayo-2024*
-
 ###### Artículo 90 Quáter.
+
+*Adicionada P.O. 8527 “F” 25-Mayo-2024*
 
 La inscripción al Registro de Obligaciones Alimentarias deberá especificar cuando menos:
 
@@ -1149,9 +1149,9 @@ III. Datos del expediente o causa jurisdiccional de la cual deriva la inscripci�
 
 IV. Plazo de permanencia en el Registro, conforme a la resolución que lo ordene.
 
-*Adicionada P.O. 8527 “F” 25-Mayo-2024*
-
 ###### Artículo 90 Quinquies.
+
+*Adicionada P.O. 8527 “F” 25-Mayo-2024*
 
 El Registro de Obligaciones Alimentarias emitirá certificados de no inscripción, a petición de la parte interesada. Para efecto de lo anterior, se dispondrá de un sitio web en el cual se genere automáticamente el certificado de forma gratuita, mismo que contendrá como mínimo la siguiente información:
 
@@ -1159,9 +1159,9 @@ I. Nombre o nombres, apellidos y Clave Única de Registro de Población del deud
 
 II. Órgano jurisdiccional que ordenó el registro, cuantía de la pensión y estado de cumplimiento.
 
-*Adicionada P.O. 8527 “F” 25-Mayo-2024*
-
 ###### Artículo 90 Sexties.
+
+*Adicionada P.O. 8527 “F” 25-Mayo-2024*
 
 El Sistema Estatal de Protección Integral de los Derechos de los Niñas, Niños y Adolescentes celebrará convenios con las sociedades de información crediticia a que se refiere la Ley de la materia, a fin de proporcionar la información del Registro de Obligaciones Alimentarias.
 
@@ -1181,9 +1181,9 @@ VI. En las solicitudes de matrimonio, el juez del Registro Civil hará del conoc
 
 VII. Los que se establezcan en las disposiciones que resulten aplicables.
 
-*Adicionada P.O. 8527 “F” 25-Mayo-2024*
-
 ###### Artículo 90 Septies.
+
+*Adicionada P.O. 8527 “F” 25-Mayo-2024*
 
 Las autoridades estatales competentes, instrumentarán las medidas de restricción migratoria que establezcan que ninguna persona inscrita en el Registro de Obligaciones Alimentarias pueda salir del país, cuando:
 
@@ -1969,15 +1969,15 @@ VI. Establecer medidas de protección a fin de evitar presiones indebidas y coac
 
 VII. El Órgano Jurisdiccional correspondiente garantizará que los procedimientos de adopción se lleven de conformidad con esta ley.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Bis.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Toda persona que encontrare una niña, niño o adolescente en estado de indefensión o que hubiere sido puesto en situación de desamparo familiar, deberá presentarlo ante cualquiera de las Procuradurías de Protección, o ante el Sistema DIF Estatal o Municipal, con las prendas, valores o cualesquiera otros objetos encontrados en su persona, y declarará el día, lugar y circunstancias en que lo hubiere hallado.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Ter.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Los centros de asistencia social que reciban niñas, niños y adolescentes en situación de indefensión o desamparo familiar solo podrán recibir niñas, niños y adolescentes por disposición de la Procuraduría de Protección correspondiente o de autoridad competente.
 
@@ -1989,9 +1989,9 @@ Durante el término referido se investigará el origen de niñas, niños y adole
 
 Una vez transcurrido dicho término sin obtener información respecto del origen de niñas, niños o adolescentes, o no habiendo logrado su reintegración al seno familiar, la Procuraduría de Protección correspondiente levantará un acta circunstanciada publicando la certificación referida en el presente artículo y a partir de ese momento las niñas, niños o adolescentes serán susceptibles de adopción.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Quater.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Para los fines de esta ley se prohíbe:
 
@@ -2021,9 +2021,9 @@ Las autoridades vigilarán el desarrollo del proceso de adaptación a través de
 
 Las autoridades podrán suspender el proceso de adopción cuando tengan razones para creer que la adopción se realiza en contravención de lo establecido por la presente ley. En caso de que el proceso de adopción haya concluido judicialmente, la Procuraduría de Protección o el sistema DIF correspondiente tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes en los términos que disponga la ley para los hijos consanguíneos.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Quinquies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Pueden ser adoptados niñas, niños y adolescentes que:
 
@@ -2037,41 +2037,41 @@ IV. Estando bajo patria potestad o tutela, quien la ejerce manifieste por escrit
 
 En todo caso se deberá contar con el informe de adoptabilidad.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Sexies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Los solicitantes deberán acudir a las Procuradurías de Protección, o al Sistema DIF Estatal para realizar sus trámites de adopción, atendiendo a lo previsto en la reglamentación correspondiente.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Septies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Una vez reunidos los requisitos e integrado el expediente, la autoridad competente emitirá su opinión respecto a la expedición del certificado de idoneidad en un término que no excederá de cuarenta y cinco días naturales, salvo que no tenga certeza respecto de la documentación que integra el expediente o que no cuente con suficientes elementos, caso en el que se podrá ampliar el plazo hasta por treinta días naturales más.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Octies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 El juez dispondrá de 90 días hábiles improrrogables para emitir la sentencia sobre resolución de la patria potestad de menores de edad, en los juicios respectivos. Dicho término será contado a partir del día siguiente de la presentación de la demanda.
 
 Respecto a las resoluciones de adopción, el juez contará con 15 días hábiles improrrogables, contados a partir del día siguiente de la entrega, por parte de la autoridad administrativa, del expediente de adopción completo. Dicha autoridad administrativa contará con cinco días hábiles para la entrega de tal expediente al juzgado de la materia, una vez cumplimentado lo referido en el artículo 122 Septies de la presente Ley.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Novies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 En igualdad de circunstancias se dará preferencia en la adopción a solicitantes mexicanos sobre extranjeros. Asimismo, se dará preferencia a las adopciones nacionales sobre las internacionales.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Decies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Los Centros de Asistencia Social públicos y privados que tengan bajo su custodia adolescentes que cumplan la mayoría de edad deberán garantizarles los servicios de atención que les permitan una óptima inclusión al entorno social.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Undecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Para que la adopción pueda tener lugar deberán consentirla, por escrito y ante el juez que conozca del procedimiento, la Procuraduría de Protección correspondiente, el solicitante y, en su caso, el adolescente sujeto de adopción.
 
@@ -2081,45 +2081,45 @@ En el caso de adolescentes con discapacidad, será necesario su consentimiento, 
 
 Si la Procuraduría de Protección competente no consiente la adopción, deberá expresar la causa, misma que el juez calificará tomando en cuenta el interés superior de la niñez.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Duodecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 Las Procuradurías de Protección y los sistemas DIF, en el ámbito de sus respectivas competencias, crearán los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Terdecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 En ningún caso se solicitará certificado médico de infertilidad como requisito para adoptar.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Quaterdecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 A fin de acompañar la adaptación de niñas, niños y adolescentes a su nueva familia y entorno, así como conocer la evolución de su desarrollo, los sistemas DIF, en coordinación con la Procuraduría de Protección que corresponda, realizarán su seguimiento al menos cada seis meses durante los tres años posteriores a la adopción.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Quindecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 En caso de que el adoptante sea extranjero con residencia permanente en el territorio nacional, las autoridades competentes incluirán, como requisito del certificado de idoneidad, la comprobación de la situación migratoria regular en el territorio nacional.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Sexdecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 La adopción en todo caso será plena e irrevocable.
 
-*Adicionada P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 122 Septendecies.
+
+*Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
 El Sistema DIF Estatal y la Procuraduría Estatal de Protección celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares municipales o con las autoridades que se requiera.
 
-*Reformada en su totalidad P.O. 8523 “B” 11-Mayo-2024*
-
 ###### Artículo 123.
+
+*Reformada en su totalidad P.O. 8523 “B” 11-Mayo-2024*
 
 Tratándose de adopción internacional, esta Ley, el Código Civil para el Estado, el Código Penal para el Estado y la Ley del Sistema Estatal de Asistencia Social, disponen de manera complementaria lo necesario para asegurar que los derechos de niñas, niños y adolescentes que sean adoptados, sean garantizados en todo momento y se ajusten el interés superior de la niñez, así como para garantizar que la adopción no sea realizada para fines de venta, sustracción, retención u ocultación ilícita, tráfico, trata de personas, explotación o utilización de las peores formas de trabajo infantil o cualquier ilícito en contra de los mismos. Lo anterior, en términos de las leyes generales, federales o estatales aplicables.
 
@@ -2439,9 +2439,9 @@ IV. Las demás contravenciones a lo dispuesto en esta Ley de competencia del ord
 
 En el caso de las infracciones cometidas por concesionarios o permisionarios de radio y televisión o de quien dirija medios impresos, previstas en la ley General, se estará a lo dispuesto por dicho ordenamiento, en cuyo contexto las autoridades estatales o municipales promoverán lo conducente y prestarán la orientación y asesoría necesarias a los afectados, a fin de que, conforme a la legislación federal e instancias competentes en ese orden, se presenten las quejas o denuncias correspondientes.
 
-*Reformada P.O. 7808, 05-Julio-2017*
-
 ###### Artículo 148.
+
+*Reformada P.O. 7808, 05-Julio-2017*
 
 A quienes incurran en las infracciones previstas en el artículo anterior, se les impondrá multa de hasta mil quinientas veces el valor diario de la Unidad de Medida y Actualización al momento de realizarse la conducta sancionada.
 

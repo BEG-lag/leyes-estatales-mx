@@ -45,9 +45,9 @@ V. Constituir las bases generales para la participación de los sectores privado
 
 VI. Observar y garantizar los derechos de la niñez, adolescencia y juventud indígena y afromexicana, en los términos que establece el artículo 2° de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Son niñas y niños los menores de doce años; y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad. Para los efectos de los Tratados internacionales y la mayoría de edad, son niños los menores de dieciocho años de edad.
 
@@ -255,9 +255,9 @@ Es obligación de toda persona que tenga conocimiento de casos de niñas, niños
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO EN EL P.O. DEL EDO. EL 14 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 14 DE OCTUBRE 2025*
 
 La protección de los derechos de niñas, niños y adolescentes tiene como objetivo asegurarles un desarrollo pleno con perspectiva de género, de infancia y adolescencia, lo que implica que tengan la oportunidad de formarse física, mental, emocional, social y moralmente en condiciones de igualdad. Para ello, son aplicación de esta Ley, los siguientes:
 
@@ -325,9 +325,9 @@ XVII. No revictimización en juicios cuando intervienen en procedimientos judici
 
 Cuando se suscite un conflicto respecto de los derechos consignados en esta Ley, la autoridad aplicará los principios rectores previstos en el artículo anterior, sustentándose en los medios de prueba de que disponga, que acrediten la necesidad de ponderar la supremacía de un derecho respecto del otro.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0637*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0637*
 
 Las autoridades en el ámbito de sus respectivas competencias, proveerán lo necesario para la protección especial de quienes estén carentes o privados de sus derechos, para terminar con esa situación y, una vez resuelta, incluirlos en los servicios y programas regulares, de conformidad con los deberes reforzados de protección del Estado con las niñas, niños y adolescentes, para garantizar sus derechos sin discriminación de ningún tipo o condición.
 
@@ -569,9 +569,9 @@ Cuando se verifique cualquier tipo de violación a sus derechos asignados, la Pr
 
 Los procedimientos de adopción se desahogarán de conformidad con la legislación civil y familiar aplicables
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Corresponde al Sistema Estatal DIF, así como a los Sistemas Municipales DIF, en coordinación con la Procuraduría de Protección, en el ámbito de sus respectivas competencias:
 
@@ -583,9 +583,9 @@ II. Realizar evaluaciones sobre la idoneidad de las condiciones de quienes prete
 
 III. Contar con un sistema de información y registro permanentemente actualizado, que incluya niñas, niños y adolescentes, cuya situación jurídica o familiar permita que sean susceptibles de adopción, y aquellos que cuenten con certificado de idoneidad, adopciones concluidas desagregadas en nacionales e internacionales, así como niñas, niños y adolescentes adoptados, informando de cada actualización a la Procuraduría de Protección Federal. También se llevará un Registro de Familias de Acogida y de niñas, niños y adolescentes acogidos por éstas.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
 
 En materia de adopción, todas las autoridades deberán observar lo siguiente:
 
@@ -611,15 +611,15 @@ V. Establecer medidas de protección a fin de evitar presiones indebidas y coacc
 
 VI. El Poder Judicial del Estado garantizará que los procedimientos de adopción, se lleven de conformidad con esta Ley.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 BIS.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Toda persona que encontrare una niña, niño o adolescente en estado de indefensión, o que hubiere sido puesto en situación de desamparo familiar, deberá presentarlo ante la Procuraduría de Protección, o ante el Sistema Estatal DIF, con las prendas, valores o cualesquiera otros objetos encontrados en su persona, y declarará el día, lugar y circunstancias en que lo hubiere hallado.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 TER.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Los centros de asistencia social que reciban niñas, niños y adolescentes en situación de indefensión o desamparo familiar, sólo podrán recibir niñas, niños y adolescentes por disposición de la Procuraduría de Protección o de autoridad competente.
 
@@ -637,9 +637,9 @@ Durante el término referido se investigará el origen de niñas, niños y adole
 
 Una vez transcurrido dicho término, sin obtener información respecto del origen de niñas, niños o adolescentes, o no habiendo logrado su reintegración al seno familiar, la Procuraduría de Protección levantará un acta circunstanciada publicando la certificación referida en el presente artículo, y, a partir de ese momento, las niñas, niños o adolescentes serán susceptibles de adopción.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 QUÁTER.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Para los fines de esta Ley se prohíbe:
 
@@ -669,9 +669,9 @@ Las autoridades vigilarán el desarrollo del proceso de adaptación, a través d
 
 Las autoridades podrán suspender el proceso de adopción cuando tengan razones para creer que la adopción se realiza en contravención de lo establecido por la presente Ley. En caso de que el proceso de adopción haya concluido judicialmente, la Procuraduría de Protección o el Sistema Estatal DIF, tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes en los términos que disponga la ley para los hijos consanguíneos.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 QUINQUE.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Pueden ser adoptados niñas, niños y adolescentes que:
 
@@ -685,41 +685,41 @@ IV. Estando bajo patria potestad o tutela, quien la ejerce manifieste por escrit
 
 En todo caso se deberá contar con el informe de adoptabilidad.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 SEXTIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Los solicitantes deberán acudir a la Procuraduría de Protección, o al Sistema Estatal DIF, para realizar sus trámites de adopción, atendiendo a lo previsto en la reglamentación correspondiente.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 SEPTIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Una vez reunidos los requisitos e integrado el expediente, la autoridad competente emitirá su opinión respecto a la expedición del certificado de idoneidad, en un término que no excederá de cuarenta y cinco días naturales, salvo que no tenga certeza respecto de la documentación que integra el expediente, o que no cuente con suficientes elementos, caso en el que se podrá ampliar el plazo hasta por treinta días naturales más.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 OCTIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 El juez familiar o, en su caso, el juez especializado en la materia, dispondrá de noventa días hábiles improrrogables para emitir la sentencia sobre resolución de la patria potestad de menores de edad, en los juicios respectivos. Dicho término será contado a partir del día siguiente de la presentación de la demanda.
 
 Respecto a las resoluciones de adopción, el juez contará con quince días hábiles improrrogables, contados a partir del día siguiente de la entrega, por parte de la autoridad administrativa, del expediente de adopción completo. Dicha autoridad administrativa contará con cinco días hábiles para la entrega de tal expediente al juzgado de la materia, una vez cumplimentado lo referido en el artículo 30 SEPTIES de la presente Ley.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 NONIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 En igualdad de circunstancias se dará preferencia en la adopción a solicitantes mexicanos sobre extranjeros. Asimismo, se dará preferencia a las adopciones nacionales sobre las internacionales.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 DECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Los Centros de Asistencia Social públicos y privados que tengan bajo su custodia adolescentes que cumplan la mayoría de edad, deberán garantizarles los servicios de atención que les permitan una óptima inclusión al entorno social.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 UNDECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 Para que la adopción pueda tener lugar deberán consentirla, por escrito y ante el juez que conozca del procedimiento, la Procuraduría de Protección, el solicitante y, en su caso, el adolescente sujeto de adopción.
 
@@ -729,15 +729,15 @@ En el caso de adolescentes con discapacidad, será necesario su consentimiento, 
 
 Si la Procuraduría de Protección no consiente la adopción, deberá expresar la causa, misma que el juez calificará tomando en cuenta el interés superior de la niñez.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 DUODECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 La Procuraduría de Protección, en el ámbito de su competencia, creará los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 TERDECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 En su ámbito de competencia, el Sistema Estatal DIF, en coordinación con la Procuraduría de Protección, dispondrá lo necesario a efecto de homologar los requisitos y procedimientos administrativos de adopción a nivel estatal. En ningún caso se solicitará certificado médico de infertilidad como requisito para adoptar.
 
@@ -747,21 +747,21 @@ En su ámbito de competencia, el Sistema Estatal DIF, en coordinación con la Pr
 
 A fin de acompañar la adaptación de niñas, niños y adolescentes a su nueva familia y entorno, así como conocer la evolución de su desarrollo, el Sistema Estatal DIF, en coordinación con la Procuraduría de Protección, realizarán su seguimiento al menos cada seis meses durante los tres años posteriores a la adopción.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 QUINDECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 En caso de que el adoptante sea extranjero con residencia permanente en el territorio nacional, las autoridades competentes incluirán, como requisito del certificado de idoneidad, la comprobación de la situación migratoria regular en el territorio nacional.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 SEXDECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 La adopción en todo caso será plena e irrevocable.
 
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 30 SEPTENDECIES.
+
+*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
 El Sistema Estatal DIF y la Procuraduría de Protección celebrarán los convenios de colaboración que se consideren necesarios, para garantizar el derecho a vivir en familia, con las autoridades que se requiera.
 
@@ -875,9 +875,9 @@ Dichos reportes deberán desagregar la información, por lo menos, en razón de 
 
 Las niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, tanto físico como mental, material, espiritual, ético, cultural y social.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0638*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0638*
 
 Corresponde a quienes ejerzan su patria potestad, tutela o guarda y custodia, la obligación de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas.
 
@@ -885,15 +885,15 @@ Para garantizar este derecho, se establece como edad legal para contraer matrimo
 
 #### CAPÍTULO VIII · DEL DERECHO DE ACCESO A UNA VIDA LIBRE DE VIOLENCIA Y A LA INTEGRIDAD PERSONAL
 
-*REFORMADO, P.O. 24 DE ENERO DE 2023*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 24 DE ENERO DE 2023*
 
 Niñas, niños y adolescentes tienen derecho a vivir una vida libre de toda forma de violencia, a recibir protección, orientación, educación cuidado y crianza de la madre, el padre, otros familiares o de quienes ejerzan la patria potestad, tutela, o guarda y custodia; a fin de que se resguarde su integridad personal para lograr las mejores condiciones y favorecer su bienestar y el libre desarrollo de su personalidad.
 
-*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
 
 Las autoridades de forma coordinada y en el ámbito de sus respectivas competencias están obligadas a tomar las medidas necesarias, de conformidad a las legislaciones, Familiar; Civil; Penal; y Administrativa en la materia, para prevenir, atender, sancionar, erradicar y reparar los casos en que se vean afectados niñas, niños o adolescentes por lo siguiente:
 
@@ -1309,11 +1309,11 @@ En todos los casos, serán los padres o quienes ejerzan la patria potestad, tute
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, promoverán mecanismos para la protección de los intereses de niñas, niños y adolescentes respecto de los riesgos derivados del acceso a medios de comunicación y uso de sistemas de información que afecten o impidan objetivamente su desarrollo integral.
 
+###### ARTÍCULO 63.
+
 *REFORMADO, P.O. 10 DE ABRIL DE 2023*
 
 *REFORMADO P.O. 05 DE MARZO DE 2026*
-
-###### ARTÍCULO 63.
 
 Sin perjuicio de lo previsto en las disposiciones aplicables a los medios de comunicación, las autoridades estatales, municipales, educativas, de salud, de seguridad pública, de prevención y de protección de niñas, niños y adolescentes, y demás a las que por sus atribuciones corresponda, deberán difundir información y materiales relacionados con:
 
@@ -1501,9 +1501,9 @@ El órgano jurisdiccional federal competente, con base en este artículo y en la
 
 Las niñas, niños y adolescentes gozarán de los derechos y garantías de seguridad jurídica y debido proceso establecidos en la Constitución Política de los Estados Unidos Mexicanos; los tratados internacionales; esta Ley; y demás disposiciones aplicables.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0637*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0637*
 
 Las autoridades estatales y municipales que sustancien procedimientos de carácter jurisdiccional o administrativo o que realicen cualquier acto de autoridad en los que estén relacionados niñas, niños o adolescentes, de conformidad con su edad, desarrollo evolutivo, cognitivo y grado de madurez y con base en el deber reforzado de protección para asegurar la igualdad sustantiva y su derecho a una vida libre de violencias, estarán obligadas a observar, cuando menos a:
 
@@ -1577,9 +1577,9 @@ La legislación a que se refiere el párrafo anterior, deberá garantizar los de
 
 #### CAPÍTULO XIX · DE LAS NIÑAS, NIÑOS Y ADOLESCENTES MIGRANTES
 
-*REFORMADO P.O 17 DE NOVIEMBRE DE 2026. DC. 0637*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO P.O 17 DE NOVIEMBRE DE 2026. DC. 0637*
 
 Las autoridades estatales y municipales deberán proporcionar, de conformidad con sus competencias, los servicios correspondientes, a las niñas, niños, o adolescentes, independientemente de su nacionalidad o su situación migratoria, debiendo observar en todo momento el principio del interés superior de la niñez, la perspectiva de género y de derechos humanos, así como los estándares internacionales en ambas materias.
 
@@ -1601,9 +1601,9 @@ Los espacios de alojamiento, respetarán el principio de separación y el derech
 
 En ningún caso una situación migratoria irregular, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 84 BIS.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2021*
 
 El Sistema Estatal DIF o los sistemas municipales correspondientes, mediante una evaluación apegada a las garantías de seguridad y privacidad, identificarán a niñas, niños o adolescentes extranjeros que sean susceptibles de reconocimiento de condición de refugiado o de asilo. En caso de identificación positiva se notificará al Instituto Nacional de Migración, con el fin de aplicar en su beneficio las medidas de protección especial que resulten necesarias.
 
@@ -1647,11 +1647,11 @@ VIII. Todas las demás conductas que violenten la ley y el ejercicio pleno de su
 
 #### CAPÍTULO XXII · DEL DERECHO DE ACCESO A LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN, ASÍ COMO A LOS SERVICIOS DE RADIODIFUSIÓN Y TELECOMUNICACIONES
 
+###### ARTÍCULO 88.
+
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
 *REFORMADO P.O. 24 DE JUNIO DE 2026. DC. 0557*
-
-###### ARTÍCULO 88.
 
 Las niñas, niños y adolescentes tienen derecho de acceso a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, en un ambiente seguro, para ello, las autoridades del Estado darán todas las facilidades a efecto de coordinarse con la Secretaría de Comunicaciones y Transportes, en términos de lo previsto en la Ley en Materia de Telecomunicaciones y Radiodifusión.
 
@@ -1659,9 +1659,9 @@ En el ejercicio del derecho al acceso a las tecnologías de la información y co
 
 Los medios tecnológicos deberán ser un canal efectivo para que las niñas, niños y adolescentes ejerzan su derecho a la información, comunicación, educación, salud, y no discriminación, siempre y cuando no afecten su integridad física y emocional, y puedan acceder a contenidos acordes a su grado de desarrollo y madurez.
 
-*ADICIONADO P.O. DEL 24 DE JUNIO DE 2026. DC. 0557*
-
 ###### ARTÍCULO 88 BIS.
+
+*ADICIONADO P.O. DEL 24 DE JUNIO DE 2026. DC. 0557*
 
 Las niñas, niños, y adolescentes mayores de doce años, podrán acceder a las redes sociales digitales con el consentimiento y supervisión del padre, madre, o quienes ejerzan la patria potestad, tutela o guarda y custodia, tanto en el proceso de registro a las mismas, como en su uso.
 
@@ -2777,9 +2777,9 @@ II. Tratándose de servidores públicos, así como empleados o trabajadores de e
 
 III. El Sistema Estatal DIF, en los casos de la fracción III del artículo 139 de esta Ley.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTICULO 141.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 A quienes incurran en las infracciones previstas en las fracciones I, II y III del artículo 139 de esta Ley, se les impondrá multa de hasta mil quinientos días de la Unidad de Medida y Actualización vigente al momento de realizarse la conducta sancionada, sin perjuicio de otras sanciones que procedan; en caso de que el infractor sea servidor público, se podrá denunciar ante el superior jerárquico, para que inicie el procedimiento en materia de responsabilidades de servidores públicos en los términos de la legislación aplicable.
 

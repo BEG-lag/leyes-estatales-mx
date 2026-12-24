@@ -76,9 +76,9 @@ VII. El asunto general
 
 VIII. El juicio para la protección de los derechos políticos-judiciales.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 4°.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 En ningún caso la interposición de los medios de impugnación en materia político-electoral previstos en el artículo anterior producirá efectos suspensivos sobre el acto o la resolución impugnada, excepto en los casos inherentes a los conflictos laborales que surjan entre el Instituto y su personal o entre el Tribunal Electoral y su personal, cuando así lo determine el Pleno.
 
@@ -110,9 +110,9 @@ El Tribunal Electoral resolverá los asuntos de su competencia con plena jurisdi
 
 El Tribunal Electoral implementará el Sistema de Justicia Electoral Digital como un mecanismo adicional para la presentación, sustanciación y resolución de los asuntos de su competencia, para lo cual, celebrará los convenios que estime convenientes, además establecerá los requisitos de uso y pautas de funcionamiento en su reglamento interno.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020) (REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020) (REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Para la organización y el funcionamiento del Tribunal Electoral, se observarán las disposiciones previstas en los Tratados Internacionales de los que el Estado mexicano sea parte, la Constitución Política de los Estados Unidos Mexicanos, en la particular del Estado de Coahuila, en el Código Electoral del Estado de Coahuila, en esta ley, en el Reglamento Interior del Tribunal Electoral, la legislación laboral atinente y demás disposiciones aplicables.
 
@@ -122,9 +122,9 @@ Para el ejercicio de sus atribuciones, el Tribunal Electoral podrá requerir el 
 
 En los casos que lo amerite, también podrá solicitar el auxilio de las autoridades federales.
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 9°.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Para la resolución de los medios de impugnación previstos en esta ley, las normas se interpretarán conforme a los criterios gramatical, sistemático y funcional. A falta de disposición expresa, se aplicarán los principios generales del derecho que emanen de las normas constitucionales y de la interpretación judicial.
 
@@ -134,9 +134,9 @@ En todo caso, el Tribunal Electoral deberá preservar las garantías constitucio
 
 La tramitación de los medios de impugnación previstos en esta ley, está confiada al Tribunal Electoral, a través de sus órganos correspondientes, los que la realizarán de acuerdo con las disposiciones de esta ley y demás aplicables.
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Presentado un medio de impugnación, el Tribunal Electoral tomará de oficio las medidas que estime conducentes para su debida sustanciación y trámite.
 
@@ -160,9 +160,9 @@ El Pleno de este Tribunal Electoral deberá pronunciarse mediante sentencia inte
 
 La acumulación o escisión podrá decretarla de oficio el Pleno del Tribunal Electoral o a solicitud de cualquiera de las magistraturas o las partes sin mayor trámite.
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Las sesiones de resolución del Pleno del Tribunal Electoral serán públicas, salvo que expresamente la ley disponga lo contrario o el Tribunal Electoral así lo decida por razones de seguridad u orden público.
 
@@ -276,9 +276,9 @@ Se entiende por días hábiles todos los del año, exceptuando los sábados y do
 
 Para los efectos de este artículo, se entenderá que el proceso electoral ha concluido, cuando las constancias de mayoría o de asignación respectivas y las declaratorias de validez correspondientes, hayan quedado firmes e inatacables.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020) (REFORMADO, P.O. 2 DE AGOSTO DE 2007*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020) (REFORMADO, P.O. 2 DE AGOSTO DE 2007*
 
 Los medios de impugnación, con excepción del Juicio Laboral, previstos en esta ley deberán presentarse dentro de los cuatro días contados a partir del día siguiente a aquél en que se tenga conocimiento del acto o resolución impugnada, o se hubiese notificado de conformidad con la ley aplicable.
 
@@ -288,9 +288,9 @@ Los demás plazos se computarán a partir del día siguiente a aquel en que haya
 
 ##### SECCIÓN SEGUNDA · LAS NOTIFICACIONES
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Las notificaciones se podrán hacer personalmente, por lista o cédula publicada en los estrados, por oficio, por correo certificado, por correo electrónico, por telegrama o por vía fax, según se requiera para la eficacia del acto, resolución o sentencia a notificar, salvo disposición expresa de esta ley.
 
@@ -370,9 +370,9 @@ La notificación por correo se hará en pieza certificada agregándose al expedi
 
 Exclusivamente en casos urgentes o extraordinarios y a juicio del Pleno del Tribunal Electoral o el magistrado instructor, las notificaciones que se ordenen podrán hacerse a través de correo electrónico o fax y surtirán sus efectos a partir de que se tenga constancia de su recepción o se acuse de recibido. La notificación por esa vía deberá hacerse constar en autos por la Secretaría General de Acuerdos del Tribunal Electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 El partido político cuya representación haya estado presente en la sesión o reunión de la autoridad responsable que actuó o resolvió el acto a impugnar, se entenderá automáticamente notificado del acto o resolución correspondiente desde ese momento para todos los efectos legales, siempre y cuando tenga a su alcance todos los elementos necesarios para quedar enterado de su contenido.
 
@@ -390,9 +390,9 @@ Las notificaciones en los medios de impugnación previstos en esta ley, surtirá
 
 ##### SECCIÓN TERCERA · LA ACUMULACIÓN
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 Para la resolución pronta y expedita de los medios de impugnación previstos en esta ley, el Tribunal Electoral podrá determinar su acumulación o escisión.
 
@@ -400,9 +400,9 @@ Para la resolución pronta y expedita de los medios de impugnación previstos en
 
 La acumulación o escisión podrá decretarla de oficio la Magistratura instructora o a solicitud de las partes, sin mayor trámite.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 La acumulación o la escisión podrán decretarse al inicio o durante la sustanciación o para la resolución de los medios de impugnación.
 
@@ -452,9 +452,9 @@ II. Una copia del escrito para cada parte.
 
 III. Las pruebas documentales o técnicas que ofrezca o bien el documento que justifique haberlas solicitado por escrito en tiempo y no haberlas podido obtener, señalando la autoridad que las tenga en su poder. En caso contrario precluirá el derecho para ofrecerlas a excepción de las supervenientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
 
 Cuando el medio de impugnación incumpla con los requisitos esenciales para sustanciar y resolver el asunto, previstos en los artículos 39 y 40 de esta ley; resulte evidentemente frívolo o su notoria improcedencia se derive de las disposiciones de la presente ley; se desechará de plano.
 
@@ -550,9 +550,9 @@ El Tribunal Electoral, a través del magistrado instructor, emitirá las resoluc
 
 El incumplimiento de las obligaciones a que se refieren los artículos anteriores, será sancionado en los términos previstos en la presente ley, sin perjuicio de las demás sanciones aplicables en las leyes respectivas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
 
 Dentro del plazo a que se refiere la fracción II del artículo 45 de esta ley, la tercería interesada podrá comparecer mediante los escritos que consideren pertinentes, mismos que deberán cumplir los requisitos siguientes:
 
@@ -600,9 +600,9 @@ V. El informe circunstanciado.
 
 VI. Cualquier otro documento que estime necesario para la resolución del asunto.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 50 Bis.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 Tratándose de medios de impugnación presentados en el Sistema de Justicia Electoral Digital:
 
@@ -622,9 +622,9 @@ III. La firma del funcionario que lo rinde.
 
 ##### SECCIÓN SEGUNDA · EL TRÁMITE ANTE EL TRIBUNAL ELECTORAL
 
-*ADICIONADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 52.
+
+*ADICIONADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
 
 Recibida la documentación a que se refiere el artículo 50 de esta ley, el Tribunal Electoral, por conducto de la o el magistrado instructor, realizará los actos y ordenará las diligencias que sean necesarias para la sustanciación del medio de impugnación de que se trate, de acuerdo con lo siguiente:
 
@@ -754,9 +754,9 @@ III. En ningún caso se tomarán en cuenta para resolver las pruebas constituida
 
 ##### SECCIÓN CUARTA · LA RESOLUCIÓN DE LOS MEDIOS DE IMPUGNACIÓN
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 El Tribunal Electoral, resolverá el fondo de los asuntos de su competencia en sesión pública y en forma colegiada. La sesión podrá llevarse a cabo de manera presencial o de manera remota.
 
@@ -764,9 +764,9 @@ El Tribunal Electoral, resolverá el fondo de los asuntos de su competencia en s
 
 El magistrado instructor ordenará que se publique en los estrados respectivos, por lo menos con veinticuatro horas de antelación, la lista de los asuntos que serán ventilados en cada sesión.
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Las sesiones del Tribunal Electoral se desarrollarán conforme al Libro Séptimo del Código Electoral del Estado de Coahuila, a esta ley, al Reglamento Interior del Tribunal Electoral y demás disposiciones aplicables.
 
@@ -794,9 +794,9 @@ Al resolver los medios de impugnación establecidos en esta ley, el Tribunal Ele
 
 En todo caso, si se omite señalar los preceptos jurídicos presuntamente violados o se citan de manera equivocada, el Tribunal Electoral resolverá tomando en consideración los que debieron ser invocados o los que resulten aplicables al caso concreto.
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2016*
 
 Las sentencias del Tribunal Electoral, serán definitivas e inatacables cuando no sean impugnadas ante el Tribunal Electoral del Poder Judicial de la Federación y podrán tener los efectos siguientes:
 
@@ -826,17 +826,17 @@ VIII. Los demás que determine el Pleno.
 
 En todo caso, el acto o resolución impugnado o su parte conducente se dejará subsistente en los términos que establezca el Tribunal Electoral en su resolución.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2024) (ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 71 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2024) (ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Una vez que se encuentren debidamente integrados, los medios de impugnación relacionados con un proceso electoral local se resolverán en un plazo no mayor de veinte días naturales; aquellos que no lo estén, se resolverán en un plazo máximo de treinta días hábiles, con excepción del recurso de inconformidad, el cual se resolverá en un plazo máximo de quince días hábiles, y el juicio para la protección de los derechos políticos-judiciales, se resolverá en un plazo no mayor a diez días hábiles.
 
 Los plazos para la presentación, sustanciación y resolución de los juicios sobre conflictos laborales entre el Instituto y su personal o entre el Tribunal Electoral y su personal se sujetarán a lo dispuesto en la legislación laboral aplicable, el Reglamento Interior del Instituto y del Tribunal y los Lineamientos que se expidan para tal efecto.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Las resoluciones o sentencias del Tribunal Electoral deberán ser cabal y puntualmente cumplidas por las autoridades y respetadas por las partes.
 
@@ -890,9 +890,9 @@ Los efectos de las nulidades decretadas por el Tribunal Electoral respecto de la
 
 Las elecciones cuyos cómputos, constancias o declaratorias de validez o de mayoría o de asignación no sean impugnadas en tiempo y forma, se considerarán válidas, definitivas e inatacables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 79.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE OCTUBRE DE 2020*
 
 Cuando se declare la inelegibilidad de candidaturas a diputaciones o regidurías electas por el principio de mayoría relativa, tomará el lugar de la candidatura declarada no- elegible su suplente y en el supuesto de que este último también sea inelegible, la elección será nula.
 
@@ -932,9 +932,9 @@ X. Impedir, sin causa justificada, el ejercicio del derecho de voto a los ciudad
 
 XI. Existir irregularidades graves, plenamente acreditadas y no reparables durante la jornada electoral o en las actas de escrutinio y cómputo que, en forma evidente, pongan en duda la certeza de la votación y sean determinantes para el resultado de la misma.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 82.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Son causales de nulidad de una elección de diputación de mayoría relativa, Ayuntamiento, gubernatura del Estado, o de un cargo de elección judicial popular, cualesquiera de las siguientes:
 
@@ -978,15 +978,15 @@ XI. Cuando la candidatura judicial sea declarada inelegible por el Tribunal Elec
 
 Tratándose de lo establecido en las fracciones VI, VII, VIII, IX anteriores, las violaciones deberán acreditarse de manera objetiva y material, y se presumirá que son determinantes cuando la diferencia entre la votación obtenida por el ganador y el segundo lugar sea menor al cinco por ciento.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2024*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2024*
 
 El Tribunal Electoral podrá declarar la nulidad de una elección de diputaciones, Ayuntamientos, gubernatura, de magistraturas o de personas juzgadoras, cuando se hayan cometido en forma generalizada violaciones sustanciales y graves en la jornada electoral de acuerdo con las causales de nulidad previstas en esta ley, en el municipio, distrito, distrito judicial o en la entidad, siempre y cuando éstas se encuentren plenamente acreditadas y se demuestre que las mismas fueron determinantes para el resultado de la elección, salvo que las irregularidades sean imputables a los partidos promoventes, sus candidaturas o las candidaturas judiciales.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2016*
-
 ###### Artículo 83 bis.
+
+*ADICIONADO, P.O. 1 DE AGOSTO DE 2016*
 
 Las elecciones locales serán nulas por violaciones graves, dolosas y determinantes en los casos previstos en la Base VI del artículo 41 de la Constitución General.
 
@@ -1064,9 +1064,9 @@ I. Los partidos políticos o coaliciones con interés legítimo.
 
 II. Los candidatos, exclusivamente cuando por motivos de inelegibilidad la autoridad electoral correspondiente decida no otorgarles la constancia de mayoría. En todos los demás casos, sólo podrán intervenir como coadyuvantes.
 
-*REFORMADA, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 29 DE JUNIO DE 2010*
-
 ###### Artículo 89.
+
+*REFORMADA, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 29 DE JUNIO DE 2010*
 
 En los casos específicos en los que el motivo del juicio electoral se relacione con la práctica de los cómputos, el término previsto en esta ley de cuatro días para presentar el medio de impugnación correspondiente, deberá computarse a partir del día siguiente al en que concluya la práctica de dichos cómputos.
 
@@ -1084,27 +1084,27 @@ En los casos del artículo anterior, el Tribunal Electoral podrá modificar el a
 
 Cuando en la sección de ejecución, por efecto de la acumulación de las sentencias de los distintos juicios, se actualicen los supuestos de nulidad de elección de gobernador, diputados o Ayuntamientos previstos en esta ley; el Tribunal Electoral declarará lo conducente, aún cuando no se haya solicitado en ninguno de los juicios resueltos individualmente.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 2 DE AGOSTO DE 2007*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 2 DE AGOSTO DE 2007*
 
 El juicio electoral, se presentará, sustanciará y resolverá en los términos previstos en esta ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 ##### SECCIÓN SEGUNDA · EL JUICIO PARA LA PROTECCIÓN DE LOS DERECHOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 POLÍTICOS-ELECTORALES DE LA CIUDADANÍA
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 El juicio para la protección de los derechos político-electorales de la ciudadanía tiene por objeto la protección de los derechos político-electorales en el estado, cuando el ciudadano o ciudadana por sí mismo y en forma individual, hagan valer presuntas violaciones a sus derechos de votar y de ser votada; de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos, y de afiliarse libre e individualmente a los partidos políticos, así como de ejercer plenamente el derecho a conformar y ejercer un encargo público para el que fue electa o designada; siempre y cuando se hubieren reunido los requisitos constitucionales y los que se señalan en las leyes para el ejercicio de esos derechos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 El juicio será promovido por la ciudadanía con interés legítimo en los casos siguientes:
 
@@ -1218,49 +1218,49 @@ VI. La autoridad que omita informar oportunamente y sin causa justificada, se ha
 
 El recurso de queja en materia electoral y de participación ciudadana se presentará, sustanciará y resolverá conforme a las disposiciones previstas en este título, sin perjuicio de aplicar en lo conducente las reglas generales previstas en esta ley para todos los medios de impugnación.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022) (ADICIONADA, P.O. 01 DE OCTUBRE DE 2020*
-
 ##### SECCIÓN QUINTA · RECURSO DE INCONFORMIDAD
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022) (ADICIONADA, P.O. 01 DE OCTUBRE DE 2020*
 
 ###### Artículo 106.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El recurso de inconformidad procederá, a petición de parte, contra las omisiones y acuerdos de trámite dictados por la magistratura instructora de los asuntos que son sustanciados en el Tribunal.
 
 Una vez presentado, sin mayor trámite, la Secretaría General de Acuerdo y Trámite deberá dar cuenta al Pleno de su interposición y posteriormente, se turnará a una magistratura distinta a la instructora, para que proponga al Pleno la resolución.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 107.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La magistratura cuyo acto u omisión se está impugnando, deberá excusarse de resolver el asunto.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 108.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El recurso de inconformidad podrá interponerse por cualquiera de las partes, cumpliendo con los requisitos que establece el artículo 39 de esta ley.
 
 El plazo para interponer el recurso de inconformidad es de tres días, contados a partir del día siguiente al que surta efectos la notificación del acuerdo impugnado, o a partir de que se tenga conocimiento de la omisión.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 109.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Pleno del Tribunal resolverá el recurso de inconformidad en un plazo máximo de quince días hábiles.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 110.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Cuando el recurso de inconformidad sea fundado, se dejará sin efectos el acuerdo recurrido; la magistratura que lo hubiere emitido deberá dictar uno nuevo en el que se contengan las disposiciones establecidas en la sentencia que lo resolvió.
 
 Asimismo, cuando la omisión reclamada sea fundada, se ordenará practicar la diligencia o subsanarla.
 
-*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
-
 ##### SECCIÓN QUINTA BIS · EL JUICIO PARA LA PROTECCIÓN DE DERECHOS
+
+*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
 
 POLÍTICOS-JUDICIALES
 
@@ -1296,9 +1296,9 @@ El juicio para la protección de derechos políticos-judiciales, solo podrá ser
 
 El juicio para la protección de derechos políticos-judiciales se presentará, sustanciará y resolverá en los términos previstos en esta Ley para los medios de impugnación, en lo conducente.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN SEXTA · DEL ASUNTO GENERAL
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 111.
 
@@ -1312,13 +1312,13 @@ El Asunto General deberá ser tramitado acorde a las reglas previstas para los m
 
 La magistratura ponente, agotados los trámites de ley y hecho el estudio del asunto, propondrá al Pleno el proyecto de resolución que por su relevancia o trascendencia podrá ser resuelto en sesión pública.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO XII · PROCEDIMIENTOS PARA RESOLVER CONFLICTOS LABORALES
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 114.
 
@@ -1378,9 +1378,9 @@ VI. Cierre de instrucción y formulación del proyecto.
 
 VII. Sentencia.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN SEGUNDA · PRESENTACIÓN DE LA DEMANDA
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 121.
 
@@ -1448,9 +1448,9 @@ II. Cuando se presente de manera extemporánea o habiendo prescrito las acciones
 
 III. Cuando no se agote el principio de definitividad.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN TERCERA · CONTESTACIÓN A LA DEMANDA
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 128.
 
@@ -1458,9 +1458,9 @@ Dentro del plazo de diez días hábiles, contados a partir del día siguiente de
 
 En caso de no dar contestación en el plazo señalado en el párrafo anterior, previo apercibimiento, se tendrá por contestada en sentido afirmativo.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN CUARTA · AUDIENCIA DE CONCILIACIÓN
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 129.
 
@@ -1478,9 +1478,9 @@ II. Dicho convenio será puesto a la consideración del Pleno dentro de las vein
 
 III. Si se determina que no existieron irregularidades en la audiencia de conciliación, lo sostenido por las partes resulta obligatorio para su cumplimiento, por lo que una vez que se levante el acta correspondiente el procedimiento se tendrá por concluido, para todos sus efectos procesales.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN QUINTA · OFRECIMIENTO, ADMISIÓN Y DESAHOGO DE PRUEBAS
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 131.
 
@@ -1552,9 +1552,9 @@ XII. Monto y pago de salario.
 
 XIII. Incorporación a los sistemas de seguridad social.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN SEXTA · ALEGATOS Y CIERRE DE INSTRUCCIÓN
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 137.
 
@@ -1564,9 +1564,9 @@ Los partes podrán presentar alegatos por escrito dentro de los tres días hábi
 
 Presentados los escritos de alegatos o habiendo transcurrido el plazo para ello, se cerrará la instrucción y en un plazo de quince días hábiles se dictará sentencia.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN SÉPTIMA · SENTENCIA
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 139.
 
@@ -1574,9 +1574,9 @@ Los efectos de la sentencia del Tribunal podrán ser en el sentido de confirmar,
 
 En el supuesto de que la sentencia ordene dejar sin efectos la destitución del servidor, el demandado podrá negarse a reinstalarlo, pagando la indemnización equivalente a tres meses de salario más doce días por cada año trabajado, por concepto de prima de antigüedad.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN OCTAVA · DE LOS INCIDENTES
+
+*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 140.
 

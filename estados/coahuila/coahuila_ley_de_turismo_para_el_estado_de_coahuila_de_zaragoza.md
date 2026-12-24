@@ -216,9 +216,9 @@ XII. Las demás que le atribuya esta ley, y demás disposiciones aplicables.
 
 Los municipios que hayan adquirido la denominación de Pueblo Mágico, deberán cumplir con los lineamientos de permanencia que dispone la Secretaría de Turismo Federal.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2021*
 
 La Secretaría promoverá el establecimiento de los mecanismos jurídicos, sociales, económicos y administrativos para impulsar el desarrollo turístico de las localidades con la denominación de Pueblo Mágico en el Estado, para lo cual deberá:
 
@@ -524,9 +524,9 @@ La información que deberán proporcionar los prestadores de servicios a que se 
 
 Podrán requerir mediante los mecanismos establecidos y previa identificación, información en los términos de este artículo quienes sean titulares de la Secretaría de Seguridad Pública y de la Fiscalía General del Estado, los subsecretarios o Fiscales respectivamente, o aquellos funcionarios que sean autorizados para tal efecto por los titulares, mediante acuerdo general publicado en el Periódico Oficial del Gobierno del Estado, la información que obtengan será reservada conforme a lo dispuesto en la Ley de Acceso a la Información Pública para el Estado de Coahuila de Zaragoza.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
 
 Tratándose de los prestadores de servicio de hospedaje mediante modalidades no tradicionales, deberán cumplir los siguientes requisitos:
 
@@ -558,9 +558,9 @@ IV. Cumplir con las obligaciones de los prestadores de servicios turísticos pre
 
 V. Cumplir con las obligaciones fiscales que establecen las leyes correspondientes a la materia, así como con las normas de seguridad, protección civil e higiene que se marcan dentro de las respectivas leyes que norman la materia.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 41 bis.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2020*
 
 No se considerará prestación de servicios de hospedaje mediante modalidades no tradicionales, aquellos que:
 

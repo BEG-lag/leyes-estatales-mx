@@ -237,9 +237,9 @@ Las conductas enlistadas deberán entenderse de manera enunciativa más no limit
 
 XII. Violencia por acecho: La acción de quien, por cualquier vía, sin autorización legítima ni consentimiento de la mujer, realice en dos o más ocasiones actos de vigilancia, persecución o acercamiento, o actos orientados a establecer contacto con ella, y que ponga en riesgo o afecte su libertad, su seguridad, su integridad psicológica o el desarrollo normal de su vida cotidiana.
 
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 2021*
 
 Cuando se trate de violencia digital o mediática para garantizar la integridad de la víctima, el Ministerio Público, la jueza o el juez, ordenarán de manera inmediata, las medidas de protección necesarias, determinando vía electrónica o mediante escrito a las empresas de plataformas digitales, de medios de comunicación, redes sociales o páginas electrónicas, personas físicas o morales, la interrupción, bloqueo, destrucción, o eliminación de imágenes, audios o videos relacionados con la investigación previa satisfacción de los requisitos de Ley.
 
@@ -393,23 +393,21 @@ Los gobiernos estatal y municipal se organizarán, realizarán las adecuaciones 
 
 Los gobiernos estatal y municipal aplicarán inmediatamente las medidas establecidas en esta Ley ante la ocurrencia de esta forma extrema de violencia de género.
 
-*ADICIONADO, G.O. 26 DE JULIO DE 2016*
-
 #### CAPÍTULO VIII · DE LA VIOLENCIA POLÍTICA
 
 *ADICIONADO, G.O. 26 DE JULIO DE 2016*
 
 ###### Artículo 13 Bis.
 
-Las autoridades estatales, municipales y los organismos autónomos en el ámbito de sus competencias, garantizarán a las mujeres el acceso y ejercicio pleno de sus derechos de participación política.
+*ADICIONADO, G.O. 26 DE JULIO DE 2016*
 
-*REFORMADO, G.O. 15 DE SEPTIEMBRE DE 2020*
+Las autoridades estatales, municipales y los organismos autónomos en el ámbito de sus competencias, garantizarán a las mujeres el acceso y ejercicio pleno de sus derechos de participación política.
 
 ###### Artículo 13 Ter.
 
-En los poderes Ejecutivo, Legislativo y Judicial, en los órdenes del gobierno estatal y municipal, así como en los organismos autónomos, las servidoras y los servidores públicos tienen la obligación de asegurar, en el ejercicio de sus funciones, el derecho de las mujeres a una vida libre de violencia política por razones de género; por tanto, están obligados a abstenerse de realizar por sí o a través de un tercero, alguna de las conductas descritas en el Artículo 8, fracción VII, de esta Ley.
+*REFORMADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
-*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
+En los poderes Ejecutivo, Legislativo y Judicial, en los órdenes del gobierno estatal y municipal, así como en los organismos autónomos, las servidoras y los servidores públicos tienen la obligación de asegurar, en el ejercicio de sus funciones, el derecho de las mujeres a una vida libre de violencia política por razones de género; por tanto, están obligados a abstenerse de realizar por sí o a través de un tercero, alguna de las conductas descritas en el Artículo 8, fracción VII, de esta Ley.
 
 #### CAPÍTULO IX · DEL OBSERVATORIO DE PARTICIPACIÓN POLÍTICA DE LAS MUJERES EN EL ESTADO DE VERACRUZ
 
@@ -417,11 +415,13 @@ En los poderes Ejecutivo, Legislativo y Judicial, en los órdenes del gobierno e
 
 ###### Artículo 13 Quater.
 
-El Observatorio de la Participación Política de las Mujeres de Veracruz es el sistema encargado de fomentar el desarrollo de la participación política de las mujeres a través de acciones estratégicas para la toma de decisiones que garanticen el derecho a la igualdad, la no violencia política contra las mujeres, el reconocimiento de los derechos políticos y electorales, como derechos humanos desde una perspectiva de género.
-
 *ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
+El Observatorio de la Participación Política de las Mujeres de Veracruz es el sistema encargado de fomentar el desarrollo de la participación política de las mujeres a través de acciones estratégicas para la toma de decisiones que garanticen el derecho a la igualdad, la no violencia política contra las mujeres, el reconocimiento de los derechos políticos y electorales, como derechos humanos desde una perspectiva de género.
+
 ###### Artículo 13 Quinquies.
+
+*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 El Observatorio de la Participación Política de las Mujeres de Veracruz estará integrado de manera permanente por las y los titulares de las siguientes instituciones:
 
@@ -453,21 +453,21 @@ Las personas representantes de las instituciones públicas deberán ser sus titu
 
 Al Observatorio podrán invitarse otros organismos e instituciones vinculadas con los procesos electorales.
 
-*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 13 Sexies.
+
+*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 Quienes integran el Observatorio formularán la reglamentación y los lineamientos que regirán el funcionamiento del mismo.
 
-*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 13 Septies.
+
+*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 Las personas representantes de la sociedad civil y de la academia serán nombradas a partir de una convocatoria emitida de manera conjunta por el Instituto Veracruzano de las Mujeres, el Organismo Público Local Electoral del Estado de Veracruz y el Tribunal Electoral de Veracruz, quienes revisarán la documentación y elegirán a las personas que participarán en el Observatorio.
 
-*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 13 Octies.
+
+*ADICIONADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 El Observatorio de la Participación Política de las Mujeres de Veracruz tiene como responsabilidades, las siguientes:
 
@@ -495,23 +495,23 @@ XI. Realizar material de promoción y difusión de las acciones del Observatorio
 
 XII. Las demás que sean propuestas por las instituciones que integran el Observatorio.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 15 DE NOVIEMBRE DE 2021*
-
 #### CAPÍTULO X · DE LA VIOLENCIA DIGITAL Y MEDIÁTICA
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2021*
+*REFORMADA SU DENOMINACIÓN, G.O. 15 DE NOVIEMBRE DE 2021*
 
 ###### Artículo 13 Nonies.
 
-Los gobiernos estatal y municipales, así como las autoridades jurisdiccionales, en el ámbito de sus competencias garantizarán a las mujeres el derecho a una vida libre de violencia digital y mediática y tomarán en consideración los daños que éstas puedan generar en las víctimas.
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2021*
 
-*ADICIONADO, G.O. 7 DE MARZO DE 2025*
+Los gobiernos estatal y municipales, así como las autoridades jurisdiccionales, en el ámbito de sus competencias garantizarán a las mujeres el derecho a una vida libre de violencia digital y mediática y tomarán en consideración los daños que éstas puedan generar en las víctimas.
 
 #### CAPÍTULO XI · DE LA VIOLENCIA VICARIA
 
 *ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 ###### Artículo 13 Decies.
+
+*ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 Ante cualquier caso de violencia vicaria, los gobiernos estatal y municipales, así como las autoridades jurisdiccionales, en el ámbito de sus respectivas atribuciones, gratuitamente y con el apoyo de especialistas, deberán proporcionar atención y tratamiento psicológico a las víctimas directas e indirectas, en aras de consolidar un vínculo familiar entre hijas e hijos con la madre o tutora, y vínculos materno filiales y de reparar el daño que se les haya causado, atendiendo los estándares y elementos para juzgar con perspectiva de género, incorporándolos en la administración de justicia y reparación del daño, garantizando a la mujer el derecho de acceso a una vida libre de violencia.
 
@@ -747,9 +747,9 @@ XXXII. Derogada.
 
 XXXIII. Las demás que le confieran esta Ley u otros ordenamientos aplicables.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Corresponde a la Fiscalía General del Estado:
 
@@ -785,9 +785,9 @@ IX. Desarrollar campañas de difusión sobre los derechos de las mujeres víctim
 
 X. Las demás que le señalen las disposiciones legales aplicables.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 19 Ter.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Al Tribunal Superior de Justicia del Estado le corresponde:
 
@@ -899,9 +899,9 @@ VII. Aplicar los principios y derechos de esta Ley y de cualquier otro Instrumen
 
 VIII. Proporcionar al Instituto, información sobre los casos relacionados con cualquiera de los tipos y modalidades de la violencia señaladas en la Ley, para la integración del Banco Estatal de Datos.
 
-*REFORMADO, G.O. 15 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 21 Bis.
+
+*REFORMADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 Corresponde al Organismo Público Local Electoral de Veracruz, en el ámbito de sus atribuciones:
 
@@ -999,9 +999,9 @@ VI. Ser valoradas y educadas libres de estereotipos de comportamiento y práctic
 
 VII. Los demás que deriven de esta Ley.
 
-*REFORMADA, G.O. 8 DE AGOSTO DE 2019*
-
 ###### Artículo 25.
+
+*REFORMADA, G.O. 8 DE AGOSTO DE 2019*
 
 Se prohíbe someter a la víctima a mecanismos de conciliación, de mediación o cualquier otro alternativo con la persona agresora, por ser inviables en una relación de sometimiento entre el agresor y la víctima.
 

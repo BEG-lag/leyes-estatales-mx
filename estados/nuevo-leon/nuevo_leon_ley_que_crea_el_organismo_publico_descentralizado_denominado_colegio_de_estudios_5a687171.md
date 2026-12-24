@@ -19,21 +19,21 @@ congress_last_reform: '2003-05-19'
 
 Se crea un Organismo Público Descentralizado que se denominará Colegio de Estudios Científicos y Tecnológicos del Estado de Nuevo León, que en lo sucesivo y para efectos de la presente Ley se le denominará CECyTENL, con personalidad jurídica y patrimonio propio.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 2º.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2003*
 
 El CECyTENL tendrá por objeto principal crear, operar, impulsar y consolidar los programas de educación media superior tecnológica y bachillerato general a través de sus planteles en los que se ofrezca la enseñanza, la investigación y la difusión de una cultura científica y tecnológica, haciendo uso de diferentes modalidades y métodos a fin de lograr en los educandos una formación del bachillerato bivalente tecnológico y general en torno a un enfoque de calidad total, conforme a lo establecido en la Constitución Política de los Estados Unidos Mexicanos, la del propio Estado, la Ley General de Educación, la Ley de Educación del Estado de Nuevo León y las demás leyes, disposiciones y convenios que sobre la materia existan.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 3º.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2003*
 
 El CECyTENL contará con planteles propios ubicados en diversos municipios de la entidad, a fin de atender las necesidades de desarrollo de cada región y encauzar las especialidades hacia la integración del sector productivo del Estado. Para la instalación de dichos planteles, el CECyTENL deberá obtener la aprobación de la Secretaría de Educación Pública del Gobierno Federal, por escrito, de conformidad con los estudios de factibilidad que someta a su consideración el Gobierno del Estado.
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 4º.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
 
 El CECyTENL tendrá las siguientes atribuciones:
 
@@ -75,13 +75,13 @@ XXII (SIC).- Otorgar becas a estudiantes que se distingan por su dedicación, es
 
 XIII.- Las demás que le establezcan los ordenamientos legales aplicables.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
-
 #### CAPITULO II · Del Órgano de Gobierno
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
+*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
 
 ###### Artículo 5º.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
 
 El CECyTENL, tendrá como órgano de gobierno a una Junta Directiva integrada por:
 
@@ -173,19 +173,19 @@ XX.- Reportar anualmente a la Secretaría de Educación Pública del Gobierno Fe
 
 XXI.- Las demás que establezcan las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 7º.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2003*
 
 La Junta Directiva del CECyTENL sesionará por lo menos cuatro veces al año, en forma ordinaria y en forma extraordinaria, cuantas veces sea necesario. Las convocatorias de las sesiones deberán ser expedidas por el presidente de la Junta de Gobierno. Para la validez de los acuerdos que se tomen se requiere la aprobación de la mayoría y, en caso de empate, el presidente tendrá voto de calidad.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
-
 #### CAPÍTULO III · Del Director General
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
+*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
 
 ###### Artículo 8º.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
 
 El CECyTENL contará con un Director General que será nombrado y removido libremente por el Gobernador del Estado; durará en su cargo cuatro años, podrá ser ratificado por otro período igual y tendrá las funciones siguientes:
 
@@ -315,9 +315,9 @@ XXXVI.- Recibir asesoría de la Secretaría de Educación Pública del Gobierno 
 
 XXXVII.- Las demás que le confieran la Junta Directiva y los demás ordenamientos legales.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 8º Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2003*
 
 Son requisitos para ser Director General, los siguientes:
 
@@ -329,9 +329,9 @@ III.- Tener experiencia académica o profesional mínima de cinco años; y
 
 IV.- Ser una persona de reconocida solvencia moral y académica.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 8º Bis-1.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2003*
 
 Los directores de los planteles dependientes del CECyTENL tendrán las funciones siguientes:
 
@@ -375,13 +375,13 @@ XIX.- Presentar, al Director General, un informe de actividades al final de cada
 
 XX.- Las demás que le confiera el Director General, el Reglamento de esta Ley o demás disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
-
 #### CAPÍTULO IV · De los Recursos Humanos
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
+*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
 
 ###### Artículo 9º.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
 
 El CECyTENL contará con el siguiente personal:
 
@@ -399,21 +399,21 @@ El personal técnico académico se contratará para realizar actividades especí
 
 El personal administrativo y directivo se constituirá por el que se contrate para el desempeño de las tareas de dicha índole.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2003*
 
 El ingreso de los profesores de asignatura al CECyTENL se realizará por concurso que calificarán comisiones externas. Dichas comisiones estarán integradas por profesionistas de alto reconocimiento, nombrados por el Director General.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2003*
 
 La promoción de los profesores de asignatura se regirá por las disposiciones de carácter general sobre promoción docente de los Colegios de Estudios Científicos y Tecnológicos que emita el Gobierno Federal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
 
 La permanencia y definitividad del nombramiento del personal docente y administrativo será a partir del quinto año de servicios ininterrumpidos, y serán calificados y evaluados por una comisión interna nombrada por la Junta Directiva a propuesta del Director General.
 
@@ -427,13 +427,13 @@ El personal técnico académico será propuesto por el Director del plantel y el
 
 El personal administrativo y directivo será nombrado y removido por el Director General atendiendo a los perfiles de puestos y lineamientos establecidos por la Junta Directiva para tal efecto.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
-
 #### CAPÍTULO V · Del Patrimonio
 
-*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
+*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2003*
 
 ###### Artículo 15º.
+
+*REFORMADO PRIMER PARRAFO, P.O. 19 DE MAYO DE 2003*
 
 El patrimonio del CECyTENL estará constituido por:
 

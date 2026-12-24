@@ -20,9 +20,9 @@ audit_date: '2026-12-19'
 
 El objeto de la presente ley es asegurar la observancia y protección de los derechos de la mujer embarazada, resguardar su salud, la del producto en gestación y la infancia temprana.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### Artículo 2.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
 
 La protección de esta ley, incluye las etapas de embarazo, parto, puerperio y maternidad en infancia temprana.
 
@@ -92,9 +92,9 @@ Deberá enfatizarse la difusión de esta información, tratándose de población
 
 Asimismo, deberá informarle a la paciente, que si es portadora del virus VIH o sífilis, podrá recibir, en los tres trimestres del embarazo, tratamiento gratuito por parte de las instituciones de salud en el Estado, para evitar la transmisión materno infantil.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### Artículo 7.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
 
 El Gobierno del Estado a través de sus instituciones podrá brindar protección a la maternidad, en términos de la reglamentación correspondiente, con el fin de garantizar los derechos, y la estabilidad económica, educativa y social de madres e hijos.
 
@@ -102,17 +102,17 @@ El Gobierno del Estado a través de sus instituciones podrá brindar protección
 
 Igualmente favorecerá todo tipo de acciones institucionales encaminadas a eliminar la transmisión de madre a hijo del VIH/sida y de la sífilis congénita, para lo cual podrá efectuar diagnósticos a mujeres embarazadas.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Gobierno de Coahuila podrá implementar una Red de Apoyo a Mujeres Embarazadas a través del Instituto Coahuilense de las Mujeres y demás entidades estatales y municipales involucradas en la materia. Esta Red tendrá por objeto la participación y corresponsabilidad de la sociedad en la política de protección a la maternidad.
 
 Para tales efectos, el Instituto Coahuilense de las Mujeres promoverá la participación, tanto de las instituciones públicas, privadas, académicas, empresariales, de cooperación, así como de organizaciones de la sociedad civil para la ejecución de proyectos en esta materia.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### Artículo 9.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
 
 El objeto de la Red de Apoyo a Mujeres Embarazadas, será reunir a las organizaciones públicas y privadas para que brinden asesoría y apoyo a la mujeres para superar cualquier conflicto que se les presente durante el embarazo y el puerperio.
 
@@ -128,9 +128,9 @@ Igualmente deberán respetar en todo momento las creencias religiosas, la libert
 
 Las organizaciones responderán objetivamente por la violación a la confidencialidad prevista en este precepto, así como por la práctica de conductas discriminatorias o que atenten contra las garantías individuales y libertades de las mujeres que soliciten su ayuda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Instituto Coahuilense de las Mujeres contará con un Programa Integral de Apoyo a las Mujeres Embarazadas, que establezca líneas de acción y objetivos para lograr el propósito. Este programa deberá definir:
 
@@ -244,9 +244,9 @@ A efecto de dar cumplimiento a lo dispuesto por la fracción IV de este artícul
 
 Para dar cumplimiento a lo dispuesto por la fracción XI de este artículo, el Gobierno del Estado, por conducto de la Secretaría de Salud, implementará un programa para eliminar la transmisión materno infantil del VIH y sífilis en la entidad.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2019*
 
 En el caso de mujeres embarazadas a las que haya sido diagnosticado síndrome de inmunodeficiencia adquirida VIH o sífilis congénita, contarán además con atención especializada a efecto de garantizar su salud y la del niño en gestación, otorgando las mejores condiciones de atención médica procurando que los responsables de la atención cuenten con la certificación de médico especialista, conforme a lo dispuesto por el artículo 81 de la Ley General de Salud. La Secretaría de Salud del Estado llevará un registro de mujeres embarazadas y diagnosticadas con VIH o sífilis congénita, para asegurar que reciban el tratamiento correspondiente y prevenir la transmisión materno infantil.
 
@@ -378,9 +378,9 @@ XI. A que se fomente desde el momento mismo del nacimiento e independientemente 
 
 XII. A recibir atención de acuerdo con los protocolos de parto humanizado, lo anterior en términos de la Ley General de Salud, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Norma Oficial Mexicana NOM-007-SSA2-2016 y demás normatividad aplicable.
 
-*ADICIONADO, P.O. 18 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 21 BIS.
+
+*ADICIONADO, P.O. 18 DE ABRIL DE 2017*
 
 Las madres trabajadoras, particularmente en la asignatura de la protección de la maternidad, tendrán además los siguientes derechos:
 
@@ -414,9 +414,9 @@ Las mismas disposiciones previstas en este artículo se observarán cuando el pa
 
 Tratándose de partos múltiples o de niños con necesidades especiales, el Gobierno de Coahuila, podrá brindar un apoyo económico o en especie para que la madre pueda hacer frente a las necesidades imprevistas en la atención de sus hijos.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2019*
 
 Tratándose de partos prematuros o de madres con el síndrome de inmunodeficiencia adquirida VIH o sífilis, el Gobierno de Coahuila, podrá llevar a cabo acciones que garanticen atención médica y quirúrgica especializada bajo los más altos estándares de calidad en el servicio de la salud.
 
@@ -430,17 +430,17 @@ Con independencia de las disposiciones de seguridad social previstas en otras le
 
 Asimismo, los descansos extraordinarios de media hora para lactancia, se hacen extensivos a todas las madres trabajadoras, estudiantes, funcionarias públicas, representantes populares, y en cualquier otro ámbito de su desarrollo.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2022*
-
 ###### Artículo 26 BIS.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2022*
 
 Se considerará como acto discriminatorio en todo el estado coahuilense el prohibir, negar, limitar o restringir el acto de amamantar en espacios públicos o privados.
 
 #### CAPITULO VI · DE LOS DERECHOS EN RELACION CON LA INFANCIA TEMPRANA
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2019*
 
 La protección de la maternidad con relación a la infancia temprana, se extiende tanto a madres biológicas como filiales derivadas de la adopción, o algún otro familiar que tenga a su cargo la custodia o patria potestad de un menor de edad en etapa inicial.
 

@@ -61,9 +61,9 @@ Las autoridades electorales del Estado, los partidos políticos, las personas pr
 
 El Consejo, en el ámbito de sus atribuciones, dispondrá lo necesario para asegurar el cumplimiento de las normas antes establecidas y de las demás dispuestas en esta Ley
 
-*REFORMADA EN EL P.O, EL 19 DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADA EN EL P.O, EL 19 DICIEMBRE DE 2024*
 
 La organización, preparación, desarrollo y vigilancia de los procesos electorales ordinarios y extraordinarios de elección de Gobernador o Gobernadora del Estado; diputadas y diputados; ayuntamientos y personas juzgadoras del Poder Judicial del Estado, estará a cargo del Consejo, y del Instituto Nacional Electoral, de conformidad con lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Instituciones y Procedimientos Electorales, el Reglamento de Elecciones, y la presente Ley en los términos siguientes:
 
@@ -307,9 +307,9 @@ En la renovación de la titularidad del Poder Ejecutivo, se deberá de garantiza
 
 El Poder Legislativo se deposita en una asamblea que se denomina Congreso del Estado, integrada por quince diputadas y diputados electos bajo el principio de mayoría relativa, uno por cada distrito electoral, y hasta doce diputadas y diputados electos según el principio de representación proporcional, mediante el sistema de listas de candidatas y candidatos votados en el Estado, propuestas por los partidos políticos. Por cada diputada o diputado propietario se elegirá un suplente. El Congreso del Estado se integra a partir del principio de paridad de género.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Las personas integrantes de los ayuntamientos se elegirán bajo los principios de mayoría relativa y de representación proporcional, de conformidad con lo establecido en la Constitución Federal, la Constitución del Estado, la Ley Orgánica del Municipio, y la presente Ley. El ayuntamiento se integra a partir del principio de paridad de género.
 
@@ -425,9 +425,9 @@ Las personas ministras de culto, como ciudadanas, tendrán derecho a votar, pero
 
 Las y los ministros de culto no podrán asociarse con fines políticos, ni realizar proselitismo a favor o en contra de una candidatura, partido o asociación política alguna. En el supuesto de que se presente el caso, se estará a lo previsto en el artículo 463 de esta Ley.
 
-*REFORMADO EN EL P.O DEL EDO, EL 19 DICIEMBRE 2024*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO EN EL P.O DEL EDO, EL 19 DICIEMBRE 2024*
 
 Son elegibles para ocupar el cargo de Gobernador o Gobernadora del Estado, diputaciones, y miembros de los ayuntamientos, las personas que reúnan los requisitos y no tengan los impedimentos que la Constitución Federal, y la particular del Estado precisan para cada cargo, esta Ley, y en lo conducente, la Ley Orgánica del Municipio.
 
@@ -529,9 +529,9 @@ El Consejo General elaborará el catálogo e inventario de sus bienes muebles e 
 
 Los recursos presupuestarios destinados al financiamiento público de los partidos políticos y candidatos independientes, en cualquiera de sus modalidades, son inembargables y no forman parte del patrimonio del Consejo General, incluyendo los que por concepto de rendimientos financieros se generen, por lo que éste no podrá disponer, ni alterar el cálculo para su determinación, ni los montos que del mismo resulten conforme a la Constitución del Estado, y esta Ley.
 
-*REFORMADO EN EL P.O. DEL 14 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO EN EL P.O. DEL 14 DE ABRIL DE 2026*
 
 Los recursos obtenidos por la aplicación de sanciones económicas derivadas de infracciones cometidas por los sujetos del régimen sancionador electoral serán destinados al Consejo Potosino de Ciencia y Tecnología, organismo público descentralizado encargado de la promoción, fomento y desarrollo de la ciencia, tecnología e innovación.
 
@@ -809,19 +809,19 @@ j) Las demás que confiere tanto la Ley de Acceso de las Mujeres a una Vida Libr
 
 El Consejo General se reunirá en sesión ordinaria por lo menos una vez al mes. La persona que presida podrá convocar a sesión extraordinaria cuando lo estime necesario o a petición que le sea formulada por la mayoría de las y los consejeros electorales o de las y los representantes de los partidos políticos, conjunta o indistintamente.
 
+###### ARTÍCULO 51.
+
 *REFORMADO EN EL P.O. DEL 29 DE JULIO DE 2023*
 
 *REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
-###### ARTÍCULO 51.
-
 El Consejo General, para la preparación del proceso electoral, se reunirá el día quince del mes de noviembre del año inmediato anterior al de la elección. A partir de esa fecha y hasta la conclusión del proceso, el Consejo General sesionará por lo menos dos veces por mes.
+
+###### ARTÍCULO 52.
 
 *REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 *REFORMADO EN EL P.O DEL 29 DE JUNIO DE 2026*
-
-###### ARTÍCULO 52.
 
 El Consejo General para poder sesionar necesitará que esté presente la mayoría de sus integrantes, entre los que deberá estar la o el presidente, quien será suplido en sus ausencias momentáneas por la consejería que designe. Asimismo, deberá estar presente la o el secretario ejecutivo. Los acuerdos o determinaciones se tomarán por mayoría de votos. La o el Presidente ejercerá, además, voto de calidad.
 
@@ -1023,9 +1023,9 @@ Se fusionarán para cada proceso electoral a fin de integrar la Comisión de Cap
 
 El Consejo General designará, en octubre del año previo al de la elección, a sus integrantes, y a la o al Consejero Electoral que la presidirá.
 
-*REFORMADO P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO P.O. DEL 02 DE JUNIO DE 2026*
 
 La Comisión permanente de igualdad de género y no discriminación tendrá las siguientes atribuciones:
 
@@ -1101,9 +1101,9 @@ XVI. Las demás que le establezca la presente Ley.
 
 La Comisión deberá dar cuenta inmediata al Consejo General, de los resultados obtenidos en las acciones a que se refieren las fracciones anteriores, para los efectos legales procedentes.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Para el adecuado ejercicio de sus funciones, la Comisión de Fiscalización contará con un órgano técnico especializado denominado Unidad de Fiscalización, que dependerá administrativamente de la Dirección Ejecutiva de Prerrogativas y Partidos Políticos, la cual tendrá las siguientes atribuciones:
 
@@ -1137,15 +1137,15 @@ XIV. Requerir de las personas, físicas o morales, públicas o privadas, en rela
 
 XV. Las demás que le confiera esta Ley, el Consejo General, y la Comisión de Fiscalización.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 En el ejercicio de sus atribuciones, la Unidad de Fiscalización deberá garantizar el derecho de audiencia de los partidos políticos y, en general, de toda persona requerida con motivo de los procesos de fiscalización a que se refiere esta Ley y sus disposiciones complementarias. Los partidos y las agrupaciones políticos estatales tendrán derecho a la confronta de los documentos comprobatorios de sus ingresos y gastos, o de sus estados contables, contra los obtenidos o elaborados por la Unidad sobre las mismas operaciones, a fin de aclarar las discrepancias entre unos y otros.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 El personal de la Unidad de Fiscalización está obligado a guardar reserva y confidencialidad sobre el curso de las revisiones y auditorías en las que tenga participación, o sobre las que disponga de información. El Órgano Interno de Control del Consejo conocerá de las violaciones a esta norma y, en su caso, impondrá las sanciones que correspondan conforme a esta Ley.
 
@@ -1475,9 +1475,9 @@ El órgano interno de control contará con la estructura orgánica, personal y r
 
 #### Capítulo VIII · De la Unidad de Prerrogativas y Partidos Políticos
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 La Dirección Ejecutiva de Prerrogativas y Partidos Políticos, dependerá directamente de la Secretaría Ejecutiva, encargada del control técnico de las facultades y atribuciones que realiza la Unidad de Fiscalización, y tendrá las siguientes funciones:
 
@@ -1519,9 +1519,9 @@ XV. Las demás que le confiera esta Ley.
 
 #### Capítulo IX · De las Disposiciones Generales para las Comisiones Distritales, de los Comités Municipales, y de las Mesas Directivas de Casilla
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Las comisiones distritales electorales y comités municipales electorales deberán instalarse a más tardar el último día del mes de enero del año de la elección que se trate y deberán integrarse conforme el principio de paridad de género.
 
@@ -1561,9 +1561,9 @@ X. No estar inhabilitada o inhabilitado para desempeñar funciones empleos, carg
 
 XI. No haber sido sancionado o sancionada por actos de violencia política.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Las personas consejeras ciudadanas que integran las comisiones distritales electorales y los comités municipales electorales deberán rendir la protesta de guardar y hacer guardar la Constitución Federal, la Constitución del Estado y las leyes que de ellas emanen, cumplir con las normas contenidas en esta Ley, y desempeñar leal y patrióticamente la función que se les ha encomendado.
 
@@ -1583,9 +1583,9 @@ Los partidos políticos podrán sustituir en todo tiempo a sus representantes en
 
 El Consejo General designará en cada comisión distrital, y comité municipal, a una secretaria o secretario técnico, encargado de orientar y coadyuvar con los integrantes de los mismos, respecto de la aplicación de la presente Ley en el ámbito de sus respectivas competencias; así como de cumplir con las funciones que el propio Consejo le señale. Dicha secretaria o secretario contará con voz en las sesiones de los organismos señalados, y deberá ser de reconocida solvencia moral y, preferentemente, contar con licenciatura en Derecho, o ser abogada o abogado.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 El Consejo General proveerá la sustitución de las personas integrantes de las comisiones distritales y los comités municipales que falten a dos sesiones consecutivas, sin causa justificada.
 
@@ -1687,9 +1687,9 @@ Habrá dos consejerías ciudadanas suplentes, quienes cubrirán las ausencias de
 
 Las y los representantes de partidos políticos, de las candidaturas independientes, y la o el secretario técnico, contarán con su respectivo suplente.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Para la primera sesión que será citada por su Presidenta o Presidente, y a fin de quedar debidamente instaladas, las comisiones distritales electorales convocarán a los partidos políticos con derecho a participar en las elecciones, para que comparezcan a dicho acto por conducto de sus representantes con acreditación ante el Consejo.
 
@@ -1751,9 +1751,9 @@ XIX. Realizar el conteo, sellado y agrupamiento de boletas electorales de las el
 
 XX. Las demás que le confieren esta Ley, y las disposiciones relativas.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Son atribuciones de las personas presidentas de las comisiones distritales electorales:
 
@@ -1847,9 +1847,9 @@ XV. Lo demás que le sea conferido por esta Ley, el pleno de la comisión y su p
 
 #### Capítulo XI · De los Comités Municipales
 
-*REFORMADO EN EL P.O DEL EDO. EL 19 DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO EN EL P.O DEL EDO. EL 19 DICIEMBRE DE 2024*
 
 Los comités municipales electorales son organismos dependientes del Consejo, encargados de preparar, desarrollar y vigilar el proceso de elección para ayuntamientos en sus respectivos ámbitos, así como el proceso de elección de personas juzgadoras del Poder Judicial del Estado, conforme lo señala la presente Ley.
 
@@ -2533,9 +2533,9 @@ b) La franquicia postal será asignada en forma igualitaria a los partidos polí
 
 c) Las partidas destinadas a cubrir el pago de las franquicias postales y telegráficas, no será entregado a los partidos políticos de manera líquida, sino en especie, y siempre que cada partido político las solicite.
 
-*REFORMADO EN EL P.O. DEL 29 DE JULIO DE 2023*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO EN EL P.O. DEL 29 DE JULIO DE 2023*
 
 El Consejo, en la determinación de los topes de gastos de campaña, que hará en la sesión de instalación que dé inicio del proceso electoral, procederá en los siguientes términos:
 
@@ -2683,9 +2683,9 @@ Los partidos políticos que integren un frente, conservarán su personalidad jur
 
 #### Capítulo VI · Del Registro de las Coaliciones
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 El registro de los convenios de las coaliciones que se conformen en los términos de la LGPP, deberá realizarse treinta días antes del inicio del período de las precampañas de la elección de que se trate.
 
@@ -3115,9 +3115,9 @@ El Consejo General deberá emitir los acuerdos definitivos relacionados con el r
 
 Dichos acuerdos se notificarán a todos los interesados mediante publicación en los estrados y en la página de internet del Consejo, dentro de las veinticuatro horas siguientes a que hayan sido aprobados.
 
-*REFORMADO P.O. 12 DE AGOSTO DE 2026*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO P.O. 12 DE AGOSTO DE 2026*
 
 La etapa de obtención del respaldo ciudadano para cualquier cargo al que se aspire tendrá lugar en las fechas que sean determinadas en el calendario electoral que apruebe el Consejo General, las cuales serán coincidentes con los periodos de precampañas de los partidos políticos, sin que pueda durar más de veinte días para Gubernatura, diputaciones y ayuntamientos.
 
@@ -3287,9 +3287,9 @@ g) Manifestación por escrito, bajo protesta de decir verdad, de que cumple con 
 
 II. A la solicitud de registro se deberán anexar los documentos requeridos en el artículo 277, de esta Ley, y los previstos en los Lineamientos que para tal caso emita el Consejo General, por cada una de las candidaturas titulares y suplentes.
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 220.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 La o el ciudadano que haya obtenido el derecho a registrarse como candidata o candidato independiente a la presidencia municipal, deberá:
 
@@ -3589,11 +3589,11 @@ El Consejo, para efectos de la contratación a que se refiere el artículo inmed
 
 #### Capítulo I · Del Inicio del Proceso Electoral
 
+###### ARTÍCULO 255.
+
 *REFORMADO EN EL P.O. DEL 29 DE JULIO DE 2023*
 
 *REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
-###### ARTÍCULO 255.
 
 El Consejo General dará inicio al proceso electoral, mediante una sesión pública de instalación convocada por la o el Presidente de este, el día quince del mes de noviembre del año inmediato anterior al de la elección, a fin de iniciar la preparación de la elección que corresponda, en la que se procederá a:
 
@@ -3623,13 +3623,13 @@ III. De resultados y declaración de validez de las elecciones: que se inicia co
 
 Tratándose de elección extraordinaria, en la convocatoria respectiva deberá establecerse la fecha exacta para la celebración de la jornada electoral, para que con base en la misma, la Secretaría Ejecutiva del Consejo esté en la posibilidad de elaborar el calendario electoral correspondiente, en el que deberán respetarse todos los plazos que se fijan en esta Ley para cada una de las etapas del proceso electoral ordinario, las que deberán adecuarse al proceso extraordinario.
 
+###### ARTÍCULO 257.
+
 *REFORMADO P.O. 29 JULIO 2023*
 
 *REFORMADO P.O. 19 DICIEMBRE 2024*
 
 *REFORMADO P.O. 12 AGOSTO 2026*
-
-###### ARTÍCULO 257.
 
 El proceso de las elecciones ordinarias a la Gubernatura, diputaciones, ayuntamientos, y personas juzgadoras del Poder Judicial del Estado, comienza a partir de la sesión del Consejo General celebrada el quince de noviembre del año inmediato anterior a la elección; y culmina con la declaración de validez formal pronunciada por el Consejo General, conforme a lo dispuesto por el párrafo segundo del artículo 31 de la Constitución del Estado, y el artículo 49 fracción II inciso l) de esta Ley. Sus fases serán:
 
@@ -3703,9 +3703,9 @@ Los partidos políticos, o las coaliciones con derecho a participar en las elecc
 
 El Consejo dará amplia difusión a las convocatorias de registro de candidatas y candidatos, procurando que sean conocidas oportunamente por la ciudadanía potosina.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 265.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Para garantizar el cumplimiento del principio de paridad de género en la postulación de Gobernador o Gobernadora, los partidos políticos y coaliciones deberán observar la alternancia de género en las solicitudes de registro, considerando el género de la candidatura registrada en la elección inmediata anterior. En el supuesto de que la candidatura que les corresponda postular sea hombre, podrán postular a una candidata mujer sin que esto afecte la alternancia. [N. DE E. PORCIÓN NORMATIVA DECLARADA INVÁLIDA POR RESOLUCIÓN DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, MEDIANTE LA ACCIÓN DE INCONSTITUCIONALIDAD 81/2026 Y SU ACUMULADA 86/2026.]
 
@@ -3739,11 +3739,11 @@ Así también, los partidos políticos, una vez que registren sus fórmulas de c
 
 Las candidatas y candidatos a diputaciones, regidurías y sindicaturas municipales, se registrarán por fórmulas, con una persona propietaria y una suplente para cada cargo.
 
+###### ARTÍCULO 268.
+
 *REFORMADO EN EL P.O. DEL 02 DE JUNIO 2026*
 
 *REFORMADO EN EL P.O DEL 29 DE JUNIO 2026*
-
-###### ARTÍCULO 268.
 
 En la elección de ayuntamientos se elegirán candidaturas propuestas por los principios de mayoría relativa, y representación proporcional. Los de mayoría se registrarán en una planilla con los nombres de quienes se proponen a los cargos de presidenta o presidente municipal, primera regiduría propietaria, y una sindicatura, según corresponda. Por cada regiduría y sindicatura propietarias se elegirá un suplente. Las candidaturas a regidurías de representación proporcional, se presentarán en una lista en orden ascendente en el número que al efecto señala esta Ley, y el artículo 13, de la Ley Orgánica del Municipio.
 
@@ -3773,9 +3773,9 @@ En todo caso, deberá garantizarse que las mujeres y los hombres indígenas ejer
 
 Salvo los casos previstos en la presente Ley, ninguna persona podrá registrarse como candidata o candidato a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidata o candidato para un cargo federal de elección popular y simultáneamente para otro del Estado, o de los municipios. Si el registro para el cargo de elección estatal ya estuviere hecho, se procederá a la cancelación automática del mismo.
 
-*[N. DE E.: EL 11 DE JULIO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VI, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 141/2022 Y SU ACUMULADA 152/2022, DECLARÓ LA INVALIDEZ EL SIGUIENTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 13 DE JULIO DE 2023]*
-
 ###### ARTÍCULO 271.
+
+*[N. DE E.: EL 11 DE JULIO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VI, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 141/2022 Y SU ACUMULADA 152/2022, DECLARÓ LA INVALIDEZ EL SIGUIENTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 13 DE JULIO DE 2023]*
 
 Los partidos políticos o coaliciones con derecho a participar en las elecciones estatales deberán registrar en por lo menos un distrito electoral con población igual o mayor al sesenta por ciento de población indígena, una fórmula de candidaturas personas indígenas para el cargo de diputaciones de mayoría relativa conformada por propietario y suplente, observando además el principio de paridad de género. Asimismo, el Consejo se encargará de vigilar el cumplimiento de la autoadscripción calificada para el registro de candidaturas de personas indígenas; y el porcentaje de población indígena requerido.
 
@@ -3893,9 +3893,9 @@ Para efectos de transparencia, fortalecimiento de la confianza pública e integr
 
 Asimismo, podrán acompañar la constancia, certificado o documento oficial expedido por el centro evaluador que acredite la realización de dichas evaluaciones.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 277 BIS.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Los partidos políticos, en ejercicio de su derecho de auto organización y autodeterminación, podrán implementar acciones y mecanismos orientados a fomentar entre las personas aspirantes a una candidatura la realización voluntaria de evaluaciones de control de confianza ante Centros de Evaluación y Control de Confianza acreditados y certificados conforme a la Ley General del Sistema Nacional de Seguridad Pública.
 
@@ -4225,9 +4225,9 @@ Se dispondrá el uso de plantillas en Braille, para las boletas electorales, y c
 
 El orden en que aparezcan los logotipos de los partidos, o los de las candidatas o candidatos independientes, en las boletas electorales, atenderá a la antigüedad del registro que tenga cada partido político o la candidata o candidato independiente.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 310.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 En caso de cancelación o sustitución de una o más candidatas o candidatos, no habrá modificación a las boletas si éstas ya fueron remitidas para su impresión. En todo caso, los votos contarán para los partidos políticos, las coaliciones, y para las personas candidatas que estuviesen legalmente registradas ante los comités municipales electorales, las comisiones distritales electorales, o el Consejo.
 
@@ -4335,9 +4335,9 @@ Precandidata o precandidato, es la ciudadana o el ciudadano que pretende ser pos
 
 Ninguna ciudadana o ciudadano podrá participar simultáneamente en procesos de selección interna de candidatos a cargos de elección popular por diferentes partidos políticos, salvo que entre ellos medie convenio para participar en coalición.
 
-*REFORMADO EN EL P.O. DEL 29 DE JULIO DE 2023*
-
 ###### ARTÍCULO 321.
+
+*REFORMADO EN EL P.O. DEL 29 DE JULIO DE 2023*
 
 En la sesión de instalación que dé inicio al proceso electoral, el Consejo determinará los topes de gasto de precampaña por precandidata o precandidato y tipo de elección para la que pretenda ser postulado. El tope será equivalente al veinticinco por ciento del establecido para las campañas inmediatas anteriores, según la elección de que se trate.
 
@@ -4493,9 +4493,9 @@ Ninguna persona física o moral, sea a título propio o por cuenta de terceros, 
 
 Durante todo el tiempo que duren los procesos electorales, está prohibido el uso de todo tipo de publicidad o propaganda relacionada con partidos políticos, candidatas o candidatos, tanto en exterior como en el interior de los vehículos destinados al servicio de transporte público, y en los servicios auxiliares del mismo.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 337.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Las campañas electorales para la Gubernatura del Estado tendrán una duración de sesenta días. Las campañas electorales para diputaciones y ayuntamientos tendrán una duración de cuarenta días, debiendo concluir tres días antes de celebrarse la jornada electoral.
 
@@ -4509,11 +4509,11 @@ Durante los tres días previos a la elección y hasta la hora del cierre oficial
 
 Las personas físicas o morales que pretendan llevar a cabo encuestas por muestreo para dar a conocer las preferencias electorales de los ciudadanos, o las tendencias de las votaciones, adoptarán los criterios generales de carácter científico que para tal efecto emita el Instituto, previa consulta con los profesionales del ramo o las organizaciones en que se agrupen.
 
+###### ARTÍCULO 338.
+
 *REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 *REFORMADO EN EL P.O. DEL 29 DE JUNIO DE 2026*
-
-###### ARTÍCULO 338.
 
 Para todas las personas candidatas a la Gubernatura del Estado, será obligatoria la organización y participación en por lo menos dos debates, los cuales deberán celebrarse dentro de los sesenta días de duración de la campaña. También será obligatoria la celebración de por lo menos un debate para todas las personas candidatas al cargo de la presidencia de los cinco municipios con la mayor lista nominal y uno por cada municipio que sea considerado cabecera municipal en los distritos, dentro de los cuarenta días del plazo de la campaña.
 
@@ -5319,9 +5319,9 @@ III. La Secretaría Ejecutiva, por sí o a través del funcionario o los funcion
 
 La Comisión de Quejas y Denuncias mencionada, se integrará por tres consejeros electorales, quienes serán designados, para un periodo de tres años, por el Consejo General. Sus sesiones y procedimientos serán determinados en el reglamento que al efecto apruebe el propio Consejo General.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 408.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Las notificaciones se harán a más tardar dentro de los tres días hábiles siguientes a la fecha en que se dicten las resoluciones que las motiven y surtirán sus efectos el mismo día de su realización.
 
@@ -5669,9 +5669,9 @@ IV. La denuncia sea notoriamente improcedente
 
 La Secretaría Ejecutiva deberá admitir o desechar la denuncia en un plazo no mayor a cuarenta y ocho horas posteriores a su recepción, o una vez que, a su juicio, cuente con los elementos necesarios para emitir dicha determinación; procurando la celeridad de la misma. En caso de desechamiento, notificará a la denunciante su resolución, por el medio más expedito a su alcance dentro del plazo de doce horas. La resolución deberá ser confirmada por escrito y se informará al Tribunal Electoral del Estado, para su conocimiento.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 430.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 La Secretaría Ejecutiva cuando admita la denuncia, emplazará a la persona denunciante y a la persona denunciada para que comparezcan a una audiencia de pruebas y alegatos que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En caso de que posterior a la admisión, se estime necesario ordenar diligencias de investigación para la debida integración del expediente, se reservará el emplazamiento hasta en tanto se desahoguen las diligencias ordenadas.
 
@@ -5737,9 +5737,9 @@ IV. Ofrecer y exhibir las pruebas con que se cuente; o en su caso, mencionar las
 
 V. En su caso, las medidas cautelares y de protección que se soliciten.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 434.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 La Secretaría Ejecutiva, deberá notificar al Tribunal Electoral del Estado la admisión o desechamiento de las denuncias que tramite, para su conocimiento, en un plazo no mayor a 24 horas.
 
@@ -5899,9 +5899,9 @@ II. Incumplir cualquiera de las disposiciones del presente Ordenamiento y las qu
 
 III. Permitir la violencia política atribuible a sus representantes, dirigentes o afiliados.
 
-*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 442.
+
+*REFORMADO EN EL P.O. DEL 02 DE JUNIO DE 2026*
 
 Son infracciones atribuibles a las personas aspirantes precandidatas, y candidatas a cargos de elección popular, a que se refiere esta Ley:
 
@@ -6217,9 +6217,9 @@ El Consejo deberá regular las condiciones generales de trabajo de todo su perso
 
 Para efectos de responsabilidad de servidoras y servidores públicos, tienen ese carácter las consejeras y los consejeros electorales del Consejo General, la o el titular de la Secretaría Ejecutiva; la o el titular del órgano interno de control; y, en general, toda funcionaria o funcionario del Consejo que pertenezca al servicio profesional electoral nacional, que desempeñe una función administrativa en el Consejo, o que con el carácter de consejera o consejero ciudadano presidente, integre organismos electorales, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones, en los términos y para los efectos de lo dispuesto por la Ley de Responsabilidades Administrativas del Estado y Municipios de San Luis Potosí.
 
-*ADICIONADO CON LOS CAPÍTULOS QUE LO INTEGRAN EN EL P.O DEL EDO EL 19 DICIEMBRE DE 2024*
-
 ### TÍTULO DÉCIMO SÉPTIMO · De la Integración del Poder Judicial del Estado
+
+*ADICIONADO CON LOS CAPÍTULOS QUE LO INTEGRAN EN EL P.O DEL EDO EL 19 DICIEMBRE DE 2024*
 
 #### CAPÍTULO I · Disposiciones Generales
 
@@ -6267,13 +6267,13 @@ V. Asignación de cargos, inicia con la identificación por el Consejo de las ca
 
 VI. Entrega de constancias de mayoría y declaración de validez de la elección, inicia al resolverse el último de los medios de impugnación que se hubiesen interpuesto en contra de las elecciones respectivas o cuando se tenga constancia de que no se presentó ninguno, y concluye con la emisión de la declaración de validez respectiva.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO III · De la Convocatoria y Postulación de Candidaturas
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 478.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2024*
 
 Durante el mes de diciembre del año anterior al de la elección que corresponda, el Congreso del Estado emitirá la convocatoria dirigida a los titulares de los Poderes del Estado para integrar los comités de evaluación.
 
@@ -6283,9 +6283,9 @@ Para la emisión de la convocatoria, el órgano de administración judicial comu
 
 En caso de que el órgano de administración judicial no remita oportunamente la información a que se refiere el párrafo anterior, el Congreso del Estado lo integrará con la información pública que disponga.
 
-*REFORMADO EN EL P.O. DEL 22 DE DICIEMBRE 2024*
-
 ###### ARTÍCULO 479.
+
+*REFORMADO EN EL P.O. DEL 22 DE DICIEMBRE 2024*
 
 Es derecho de la ciudadanía a participar en igualdad de condiciones en los procesos de evaluación y selección de candidaturas para todos los cargos de elección del Poder Judicial del Estado. Dichos procesos serán públicos, abiertos, transparentes, inclusivos, accesibles y deberán garantizar la participación de todas las personas interesadas que cumplan con los requisitos, condiciones y términos que determine la Constitución y esta Ley.
 
@@ -6357,9 +6357,9 @@ XII. Emitir los acuerdos necesarios para coadyuvar en la difusión equitativa de
 
 XIII. Dictar los acuerdos necesarios para hacer efectivas las atribuciones establecidas en este párrafo y las demás que establezcan las leyes.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO V · De la Propaganda
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 483.
 
@@ -6403,9 +6403,9 @@ Queda prohibida la contratación, por parte de personas candidatas y de los part
 
 La metodología, costos, personas responsables y resultados de las encuestas o sondeos serán difundidas por el Consejo en su página de Internet.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO VII · De la Elección por Distritos Judiciales
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 489.
 
@@ -6415,17 +6415,17 @@ El Consejo aprobará el plan de coordinación y llevará a cabo la instalación 
 
 En el caso de los procesos de elección de personas juzgadoras del Poder Judicial Federal, el Consejo podrá coadyuvar en las tareas que determine el Instituto.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO VIII · De las Mesas Directivas de Casilla
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 490.
 
 La integración, ubicación y designación de las personas integrantes de las mesas directivas de casillas para la recepción de la votación, así como la capacitación de las personas funcionarias de casilla, se realizará en los términos dispuestos por la LGIPE y por los acuerdos que emitan el Instituto y el Consejo.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO IX · De las Boletas y Materiales Electorales
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 491.
 
@@ -6455,9 +6455,9 @@ VII. El distrito judicial, y
 
 VIII. Especialidad por materia a la que se postula cada persona candidata.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO X · De la Observación Electoral
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 493.
 
@@ -6467,9 +6467,9 @@ Las personas observadoras acreditadas deberán conducirse conforme a los princip
 
 Las organizaciones a las que pertenezcan las personas observadoras acreditadas serán responsables de supervisar las actividades que realicen, así como del cumplimiento de los requisitos y obligaciones que establece esta Ley. Las organizaciones que tengan conocimiento de alguna falta, omisión o irregularidad de una de sus personas observadoras en el desarrollo de sus funciones deberán solicitar al Consejo el retiro de su acreditación. La falta de supervisión imputable a la organización respectiva será causa para que se niegue o retire la acreditación a la organización participante.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XI · Del acceso a los Tiempos en Radio y Televisión
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 494.
 
@@ -6481,9 +6481,9 @@ Los monitoreos y mecanismos para verificar el cumplimiento de los tiempos de rad
 
 El Consejo pondrá a disposición de las personas candidatas espacios digitales para difundir mensajes en redes sociales o Internet.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XII · De las Campañas Electorales
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 496.
 
@@ -6509,9 +6509,9 @@ La fiscalización de dichos gastos será realizada conforme a lo dispuesto por l
 
 Queda prohibido que las personas candidatas, por sí o interpósita persona, hagan erogaciones de recursos públicos o privados para promocionar sus candidaturas.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XIII · De las Actividades en Materia Registral y del Listado Nominal
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 500.
 
@@ -6519,9 +6519,9 @@ Durante la jornada electoral se utilizará la lista nominal de electores con fot
 
 El corte definitivo del estadístico de la lista nominal de electores con fotografía aprobado por el Instituto, será el insumo para el procedimiento de integración y determinación del número de mesas directivas de casilla a emplearse en la elección. La aprobación de la lista nominal de electores con fotografía y su verificación se realizará bajo los procedimientos y disposiciones contenidas en la LGIPE y en los acuerdos que se emitan sobre el particular.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XIV · De la Promoción de la Participación Ciudadana
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 501.
 
@@ -6551,9 +6551,9 @@ II. El Consejo determinará la cantidad de votos válidos que pueda emitir cada 
 
 III. Se contará como nulo cualquier voto depositado en la urna sin haber marcado o asentado alguna opción, o se realice de tal forma que no permita identificar el sentido de un voto.
 
-*REFORMADO P.O. DEL 22 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 504.
+
+*REFORMADO P.O. DEL 22 DE DICIEMBRE DE 2024*
 
 El escrutinio y cómputo de las votaciones en casilla para los cargos de elección del Poder Judicial del Estado, se realizará de forma simultánea a los cómputos a que se refiere el artículo 336 de esta Ley, en el orden siguiente:
 
@@ -6563,9 +6563,9 @@ II. Las personas Magistradas del Tribunal de Disciplina Judicial, y
 
 III. Las personas juzgadoras de Primera Instancia.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XVI · De los Cómputos y Sumatoria
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 505.
 
@@ -6577,9 +6577,9 @@ El Consejo emitirá los lineamientos que regulen esta etapa.
 
 El comité municipal levantará un acta en la que consignará el cómputo de cada elección, mismo que deberá ser remitido al Consejo para que proceda a realizar la sumatoria final por tipo de elección.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XVII · De la Asignación de Cargos
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 507.
 
@@ -6587,9 +6587,9 @@ Una vez que el Consejo realice la sumatoria final, procederá a asignar los carg
 
 Deberá darse máxima publicidad a los resultados de la elección y ser publicados en el Periódico Oficial. El resguardo de los paquetes electorales se realizará conforme a lo dispuesto en esta Ley.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO XVIII · Entrega de Constancias de Mayoría y Declaración de Validez de la Elección.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 508.
 

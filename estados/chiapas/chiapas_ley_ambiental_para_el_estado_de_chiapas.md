@@ -19,9 +19,9 @@ congress_last_reform: '2025-08-06'
 
 #### Capítulo I · Del Objeto y Principios
 
-*Reforma publicada en el P.O. número 120 de fecha 05 de agosto de 2020*
-
 ###### Artículo 1.
+
+*Reforma publicada en el P.O. número 120 de fecha 05 de agosto de 2020*
 
 La presente ley es de orden público, interés social y de observancia general en el territorio del Estado de Chiapas; tiene por objeto la conservación de la biodiversidad, restauración del equilibrio ecológico, la protección del medio ambiente, el aprovechamiento racional de sus recursos, la educación y cultura ambiental para propiciar el desarrollo sustentable del Estado, de conformidad con lo que establece la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Chiapas, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y demás disposiciones legales aplicables en la materia.
 
@@ -727,21 +727,21 @@ Los Ayuntamientos dictarán los ordenamientos, reglamentos, bandos, circulares y
 
 Los Ayuntamientos, en el ámbito de su competencia, podrán aplicar de manera supletoria lo dispuesto en esta Ley y demás disposiciones legales aplicables, a falta de reglamentación municipal específica en la materia.
 
-(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
-
 ###### Artículo 14 Bis.
+
+(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
 
 Los Municipios del Estado, estarán facultados para implementar programas municipales que coadyuven en la prohibición y eliminación de bolsas elaboradas con polietileno de baja densidad, polietileno lineal, polietileno de alta densidad, polipropileno, polímero de plástico y cualquier otro de sus derivados para fines de envoltura, transportación, carga o traslado de productos de mercancías, popotes de plásticos de base polimérica y envases, contenedores y recipientes de poliestireno expandido (unicel), así como prohibir la venta de productos de higiene y/o uso personal, de consumo alimenticio y de diversión diseñados para su desecho después de un solo uso.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 14 Ter.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 Los Municipios integrarán un Comité Ecológico Municipal, para promover la participación de sus habitantes, propietarios y poseedores, organizaciones sociales, públicas, privadas, comunidades indígenas y afromexicanas, con el objeto de propiciar el desarrollo integral y asegurar la protección y preservación del medio ambiente, de los ecosistemas y biodiversidad, así mismo crear viveros municipales o en su defecto, bancos de semillas comunitarios.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 14 Quater.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 El Comité Ecológico Municipal, está integrado por:
 
@@ -755,9 +755,9 @@ Cada uno de los integrantes del Comité Ecológico Municipal tendrá derecho a v
 
 Los cargos de los integrantes de Comité Ecológico Municipal tendrán el carácter de honorifico, por los que no percibirán ningún tipo de remuneración; sus funciones serán inherentes al cargo que desempeñan, realizando las tareas que sean encomendadas.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 14 Quinquies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 El Comité Ecológico Municipal o su Presidente, podrá invitar a expertos en la materia, a representantes de grupos de trabajo y representantes de los sectores académicos, social y privado que trabajen en beneficio del medio ambiente, con voz, pero sin voto.
 
@@ -827,9 +827,9 @@ Las mismas facultades podrán ejercer los Ayuntamientos entre sí, de conformida
 
 Las dependencias y entidades de la Administración Pública Estatal, se coordinarán con la Secretaría para la realización de las acciones conducentes en materia ambiental, así como cuando se considere la existencia de peligro para el equilibrio ecológico de alguna zona o región del Estado.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 19 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 Las Dependencias Municipales y Estatales instalarán, en la medida de sus posibilidades, azoteas verdes en los inmuebles que formen parte de su patrimonio.
 
@@ -889,9 +889,9 @@ X. Evaluación del Impacto y Riesgo Ambiental.
 
 XI. Normas Técnicas Ambientales Estatales.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 22 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 Para transparentar la toma de decisiones en la emisión de cualquiera de los trámites referidos en las fracciones XVIII, XIX, XX, XLIII, XLIV y XLV del artículo 8, la Secretaría conformará un Comité de Trabajo con los titulares de sus distintas Direcciones de la Subsecretaría de Medio Ambiente y Cambio Climático. Las atribuciones, actuación de los integrantes y procedimientos para el desarrollo de sus funciones, estarán sujetas a las disposiciones de su reglamento interno.
 
@@ -929,9 +929,9 @@ En la planeación y realización de acciones a cargo de las dependencias y entid
 
 ##### Sección Segunda · Ordenamiento Ecológico del Territorio
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 30.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 El Ordenamiento Ecológico del Territorio, es el instrumento de política ambiental y de desarrollo urbano de carácter obligatorio, que tiene por objeto definir y regular los usos del suelo, el aprovechamiento de los recursos naturales y las actividades productivas, para hacer compatible la conservación de la biodiversidad con el desarrollo urbano y rural, así como las actividades económicas que se realicen, sirviendo de base para la elaboración de los programas y proyectos de desarrollo, así como para la autorización y Opinión Favorable de obras y actividades que se pretendan ejecutar.
 
@@ -1091,9 +1091,9 @@ I. Los lineamientos y estrategias ecológicas ya no resulten necesarios o adecua
 
 II. Las perturbaciones en los ecosistemas causadas por fenómenos físicos o meteorológicos se traduzcan en contingencias ambientales que serán significativas y pongan en riesgo el aprovechamiento sustentable de los recursos naturales, el mantenimiento de los bienes y servicios ambientales y la conservación de los ecosistemas y la biodiversidad.
 
-*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
-
 ###### Artículo 42.
+
+*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 El programa de ordenamiento ecológico del territorio para la regulación del aprovechamiento de los recursos naturales en la localización de las actividades productivas y asentamientos humanos, se sujetará a los siguientes criterios:
 
@@ -1147,17 +1147,17 @@ d) Financiamiento a las actividades económicas para inducir su adecuada localiz
 
 (Última reforma publicada mediante P.O. núm. 120 de fecha 05 de agosto de 2020).
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 43.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Para la autorización y ejecución de una obra pública o privada, indistintamente de los requerimientos establecidos por otras disposiciones de orden federal, estatal o municipal, será obligatorio para las Dependencias y las Entidades Públicas o Privadas, contar con una Opinión Técnica y/o Dictamen de Viabilidad Técnica, o Dictamen Técnico en materia de Ordenamiento Ecológico emitido por la Secretaría, el cual tendrá vigencia de un año.
 
 (Adición publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017) En el caso de obras relacionadas con proyectos estratégicos federales y en áreas prioritarias del desarrollo nacional, se estará a lo dispuesto al párrafo segundo del artículo 42 de la presente Ley.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 43 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 De manera excepcional y únicamente cuando existan razones de interés público debidamente fundamentadas y motivadas, la Secretaría podrá emitir un Dictamen de Viabilidad Técnica positivo de un predio, sitio o territorio, para la realización de obras o proyectos en zonas, cuyo uso pretendido no sea compatible con las disposiciones establecidas por el ordenamiento ecológico vigente, a excepción de las Unidades de Gestión Ambiental con Política Ambiental de Protección, siempre que se cumpla el siguiente procedimiento:
 
@@ -1315,9 +1315,9 @@ Asimismo, la Secretaría, promoverá el reconocimiento a los esfuerzos más dest
 
 ##### Sección Cuarta · Sistema Estatal de Información Ambiental
 
-*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
-
 ###### Artículo 51.
+
+*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 Para fortalecer el derecho de acceso a la información ambiental en la Entidad, la Secretaría creará e implementará el Sistema Estatal de Información Ambiental, que tendrá como objetivo general registrar, organizar, actualizar y difundir información ambiental local, en cumplimiento a lo que establece la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas, y demás disposiciones legales aplicables.
 
@@ -1381,15 +1381,15 @@ La Secretaría, promoverá la creación de centros comunitarios de información 
 
 La Secretaría, elaborará y presentará anualmente el informe sobre la gestión ambiental de la Entidad, el cual, será turnado al Congreso del Estado para conocer su opinión previamente a su publicación.
 
-*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
-
 ###### Artículo 56.
+
+*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 La Secretaría, proporcionará o negará la información ambiental que le sea solicitada, dependiendo de la clasificación de la misma en términos de lo previsto por la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas y demás disposiciones legales aplicables.
 
-*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
-
 ###### Artículo 57.
+
+*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 La Secretaría, contará en su estructura orgánica con una área de participación social y transparencia, como el órgano responsable de promover y coordinar la participación de individuos y grupos, así como de garantizar la transparencia y acceso a la información pública en materia de conservación, mejoramiento ambiental, aprovechamiento sustentable de los recursos naturales y adecuado manejo de residuos, en cumplimiento a lo que establece la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas y demás ordenamientos legales aplicables.
 
@@ -1553,9 +1553,9 @@ La Secretaría brindará asesoría técnica y jurídica a los Ayuntamientos, par
 
 La Secretaría, con el apoyo de los Ayuntamientos correspondientes, y previa solicitud, brindará asesoría permanente a las comunidades y pueblos indígenas, a medianas y pequeñas empresas y a las personas físicas y morales interesadas, a fin de procurar el cumplimiento de la normatividad ecológica.
 
-(Adición publicada mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 69 Bis.
+
+(Adición publicada mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 La Secretaría, en coordinación con las dependencias estatales competentes, promoverá sistemas de capacitación para la acreditación como empresa comprometida con el ambiente de los sectores público, social y privado.
 
@@ -1641,13 +1641,13 @@ X. En general, promueva y ejecute aquellas acciones relacionadas con la preserva
 
 No podrán ejercer el beneficio de los estímulos fiscales a quienes, habiéndolo obtenido, incurran en violaciones a la presente Ley. La autoridad ambiental solicitará a la autoridad hacendaria estatal o municipal, según corresponda la pérdida de los estímulos fiscales.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ##### Sección Octava · De la Regularización de Lotificaciones establecidas a través del Ordenamiento Ecológico del Territorio
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 ###### Artículo 77.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 El Ordenamiento Ecológico del Territorio será el instrumento base para identificar, diagnosticar y establecer estrategias específicas para la regularización de lotificaciones que presenten conflictos con la normatividad ambiental y de uso de suelo.
 
@@ -1667,9 +1667,9 @@ V. Promover la participación social de los habitantes de la lotificación en el
 
 VI. Establecer un cronograma y mecanismos de seguimiento y evaluación.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 78.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 La autorización de obras o actividades dentro de las lotificaciones sujetas a estos Programas Especiales estará condicionada al cumplimiento de las directrices establecidas en los mismos y en el Ordenamiento Ecológico del Territorio.
 
@@ -1753,9 +1753,9 @@ VI. Manejo integral de residuos.
 
 (ÚLTIMA REFORMA PUBLICADA MEDIANTE P.O. NÚM. 020 DE FECHA 13 DE FEBRERO DE 2025)
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 87.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Corresponde a la Secretaría, la evaluación de la manifestación de impacto ambiental y/o estudios de riesgo ambiental, donde a través del documento que se emita, sea autorización de impacto y/o riesgo ambiental, o en su caso, opinión favorable, se establecerán los términos y condiciones a que se sujetara la realización de las obras y/o actividades de competencia estatal que puedan causar desequilibrio ecológico o rebasar los límites y condiciones establecidos en las disposiciones aplicables para proteger el medio ambiente, así como preservar y restaurar los ecosistemas, a fin de evitar o mitigar sus efectos negativos sobre el medio ambiente. (ÚLTIMA REFORMA PUBLICADA MEDIANTE P.O. NÚM. 020 DE FECHA 13 DE FEBRERO DE 2025)
 
@@ -1813,11 +1813,11 @@ La evaluación del impacto y riesgo ambiental, se realizará mediante los estudi
 
 Los efectos negativos que sobre el ambiente y los recursos naturales a que se refiere esta Ley, pudieran causar las obras o actividades de competencia estatal que no requieran someterse al procedimiento de evaluación de impacto ambiental mencionado en el presente capítulo, estarán sujetos en lo conducente, a las disposiciones legales y normatividad aplicables en la materia, así como lo que señalen los permisos, licencias, autorizaciones, concesiones y normas técnicas que conforme a las mismas se requieran en las materias a que se refiere la presente Ley.
 
+###### Artículo 91.
+
 *Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
-###### Artículo 91.
 
 Para obtener la autorización o en su caso, la Opinión Favorable a que se refiere el artículo 87 de esta Ley, los interesados deberán presentar ante la Secretaría, una manifestación o estudio de impacto ambiental en cualquiera de sus modalidades, el cual deberá acreditar la propiedad del inmueble y exhibir previamente las autorizaciones municipales, estatales y/o federales necesarias para la ejecución del proyecto, así como la descripción de los posibles efectos en el o los ecosistemas que pudieran ser afectados por la obra o actividad que se trate, considerando el conjunto de los elementos que conforman dichos ecosistemas, así como las medidas preventivas, de mitigación y las demás necesarias para evitar los efectos negativos sobre el ambiente, conforme a los lineamientos expedidos por la Secretaría para tal efecto.
 
@@ -1825,9 +1825,9 @@ Cuando se trate de actividades consideradas riesgosas, en los términos de la pr
 
 (Última reforma publicada mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 92.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Los interesados en la realización de las obras o actividades reguladas en esta sección, deberán sujetarse a las condicionantes y limitaciones que señale la Opinión Favorable o autorización respectiva. Para el seguimiento y cumplimiento de las condicionantes, que, en su caso, se establezcan en la autorización u Opinión Favorable, resultado, en su caso, de la evaluación de la Manifestación de Impacto en la modalidad que corresponda o estudio de Riesgo Ambiental, el promovente deberá designar un representante técnico, debidamente acreditado, previo al inicio de las obras. Dicho representante deberá presentar a la Procuraduría Ambiental, los informes periódicos, sobre el cumplimiento de las condicionantes establecidas en la autorización u Opinión Favorable, en los términos que se señalen.
 
@@ -1835,9 +1835,9 @@ Los interesados en obtener la autorización de un proyecto de alguna obra o acti
 
 Quedan excluidas de esta disposición las autorizaciones en materia de impacto ambiental para la extracción de materiales pétreos no reservados a la Federación.
 
-(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 93.
+
+(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 Se deroga
 
@@ -1871,9 +1871,9 @@ La Secretaría, de conformidad con los plazos establecidos en el Reglamento de l
 
 La Secretaria dentro del plazo de 60 días naturales contados a partir de la recepción de la Manifestación de Impacto Ambiental, deberá emitir la resolución correspondiente.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 98.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Una vez evaluada la manifestación de impacto ambiental, la Secretaría emitirá debidamente fundada y motivada, la resolución correspondiente, en la que podrá:
 
@@ -1889,15 +1889,15 @@ b) La obra o actividad de que se trate pueda propiciar que una o más especies s
 
 c) Exista falsedad en la información proporcionada por los promoventes, respecto de los impactos ambientales de la obra o actividad de que se trate.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 99.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 La Secretaría, podrá exigir el otorgamiento de seguros o garantías respecto del cumplimiento de las condiciones establecidas en la autorización o en la Opinión Favorable, cuando se trate de obras y/o actividades cuya realización pueda producir afectaciones graves a los ecosistemas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 100.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Se deberá tramitar la autorización u Opinión Favorable en materia de impacto ambiental, previo al inicio de cualquier obra o actividad que pudiera alterar las condiciones naturales del sitio donde se pretenda desarrollar el proyecto.
 
@@ -1905,9 +1905,9 @@ En los casos, en que las obras o actividades señaladas en el artículo 87 de es
 
 En aquellas obras o actividades que requieran contar con la autorización en materia de impacto ambiental en el ámbito federal y además requieran la autorización o la Opinión Favorable de impacto ambiental en el ámbito estatal, en los términos de la presente Ley, la Secretaría podrá emitir la resolución correspondiente, tomando como base el mismo estudio de impacto ambiental presentado a la autoridad federal, siempre y cuando el promovente incorpore y destaque en la manifestación de impacto ambiental presentada a la Secretaría, los aspectos que sirvan para la evaluación del mismo, en los términos del presente capítulo.
 
-(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 101.
+
+(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 Se deroga
 
@@ -1917,15 +1917,15 @@ Las personas que presten servicios en materia de Impacto ambiental, serán respo
 
 Asimismo, los informes preventivos, las manifestaciones de impacto ambiental, los estudios de riesgo ambiental y manifiestos de residuos de manejo especial, podrán ser presentados por las personas físicas o morales, instituciones de investigación, colegios o asociaciones profesionales, correspondiendo la responsabilidad respecto del contenido del documento quien lo suscriba.
 
-(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 103.
+
+(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 Se deroga.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 104.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 En los casos en que se lleven a cabo obras o actividades que requieran someterse al procedimiento de evaluación de impacto y riesgo ambiental previsto en esta Ley y su reglamento en la materia, sin contar con la autorización o la Opinión Favorable correspondiente, la Procuraduría Ambiental, ordenará las medidas de seguridad, correctivas o de urgente aplicación que procedan, así como las sanciones correspondientes aplicables.
 
@@ -1981,9 +1981,9 @@ En el caso de cancelación de alguna Norma Técnica Ambiental Estatal, se deber�
 
 En casos de emergencia que ponga en riesgo la integridad de las personas o daños ambientales, la Secretaría podrá publicar en el Periódico Oficial, Normas Técnicas Ambientales emergentes, sin sujetarse al procedimiento establecido en el artículo anterior y en el reglamento respectivo. Estas Normas Técnicas tendrán una vigencia máxima de seis meses. En ningún caso se podrá expedir más de dos veces consecutivas la misma Norma Técnica en los términos de este artículo.
 
-*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
-
 ### Título Tercero · De la Vida Silvestre y el Aprovechamiento Sustentable de los Recursos Naturales
+
+*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 #### Capítulo Único
 
@@ -1995,9 +1995,9 @@ En casos de emergencia que ponga en riesgo la integridad de las personas o daño
 
 Los propietarios o legítimos poseedores de los predios en donde se distribuye la vida silvestre, tendrán derechos de aprovechamiento sustentable sobre sus ejemplares, partes y derivados en los términos en la Ley General de Vida Silvestre, Zonificación de los Programas de Manejo de las Áreas Naturales Protegidas Estatales y demás disposiciones aplicables.
 
-(Adición publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
-
 ###### Artículo 112 Bis.
+
+(Adición publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
 
 La Secretaría, de conformidad con lo dispuesto en la Ley General de Vida Silvestre y demás disposiciones legales aplicables, podrá ejercer las facultades siguientes:
 
@@ -2091,9 +2091,9 @@ Es obligación de las autoridades estatales, municipales y derecho de las person
 
 Los propietarios, poseedores o titulares de otros derechos sobre tierras, aguas y bosques comprendidos dentro de Áreas Naturales Protegidas de competencia estatal, podrán gestionar ante las autoridades competentes el otorgamiento de estímulos fiscales y retribuciones económicas, cuando realicen acciones dirigidas a la conservación, restauración y manejo sustentable.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 121 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 En el establecimiento, administración y manejo de las áreas naturales protegidas, la Secretaría promoverá la participación de sus habitantes, propietarios o poseedores, pueblos y comunidades indígenas y afromexicanas y de organizaciones sociales, públicas y privadas, con objeto de propiciar el desarrollo integral de las comunidades y asegurar la protección y preservación de los ecosistemas y su biodiversidad.
 
@@ -2129,9 +2129,9 @@ VI. Reservas naturales privadas o comunitarias.
 
 Corresponde al titular del Poder Ejecutivo Estatal, a través de la Secretaría determinar el establecimiento, administración, manejo y vigilancia de las Áreas Naturales Protegidas de competencia estatal, en coordinación con las autoridades federales y municipales, y en concertación con los sectores privado y social, así como con las comunidades y pueblos indígenas, en los términos de esta Ley, la Ley General, los convenios o acuerdos de coordinación respectivos y demás disposiciones legales aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 126.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 La Secretaría podrá, una vez que se cuente con el programa de manejo respectivo, otorgar a los Municipios, así como a ejidos comunidades agrarias, pueblos y comunidades indígenas y afromexicanas, grupos y organizaciones sociales y demás personas físicas o morales interesadas, la administración de las Áreas Naturales Protegidas a que se refiere el artículo 124 de esta Ley, en coordinación con las autoridades competentes en los términos de esta Ley.
 
@@ -2335,9 +2335,9 @@ Todos los actos, convenios y contratos relativos a la propiedad, posesión o cua
 
 Los notarios y demás fedatarios públicos sólo podrán autorizar las escrituras públicas, actos jurídicos, convenios o contratos en los que intervengan respecto de los bienes inmuebles ubicados en Áreas Naturales Protegidas, cuando se cumpla lo dispuesto en el artículo anterior.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 148.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Respecto de los ingresos que el Estado perciba por concepto del otorgamiento de permisos, autorizaciones, opiniones favorables, refrendos, dictámenes técnicos, concesiones, licencias y multas en materia de Áreas Naturales Protegidas de competencia Estatal, la autoridad en materia hacendaria destinará dichos recursos al Fondo Estatal Ambiental, para la realización de acciones de manejo, administración, investigación, preservación y restauración en dichas áreas.
 
@@ -2345,21 +2345,21 @@ Respecto de los ingresos que el Estado perciba por concepto del otorgamiento de 
 
 La Secretaría identificará y promoverá los mecanismos para que se establezca la transferencia administrativa, así como la asignación de recursos al Gobierno del Estado para el mantenimiento eficaz de las Áreas Naturales Protegidas de jurisdicción federal que se transfieran al Estado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 150.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 El Gobierno del Estado y los Municipios, en el ámbito de su competencia, podrán otorgar a los propietarios, poseedores y organizaciones sociales, públicas o privadas, pueblos, comunidades indígenas y afromexicanas y demás personas interesadas en las concesiones, permisos, autorizaciones, opiniones favorables, refrendos o dictámenes técnicos para la realización de obras o actividades en las Áreas Naturales Protegidas; de conformidad con lo que establece esta Ley, las declaratorias y el programa de manejo correspondiente.
 
 Los núcleos agrarios, pueblos y comunidades indígenas, afromexicanas y demás propietarios o poseedores de los predios en los que se pretendan desarrollar las obras o actividades anteriormente señaladas, tendrán preferencia para obtener los permisos, concesiones, y autorizaciones respectivas.
-
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 #### Capítulo III Bis · Del Establecimiento, Administración y Manejo de Áreas Destinadas Voluntariamente a la Conservación
 
 (ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 ###### Artículo 150 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 Los pueblos y comunidades indígenas y afromexicanas, organizaciones sociales, personas morales, públicas o privadas y demás personas interesadas en destinar voluntariamente a la conservación predios de su propiedad, establecerán, administrarán y manejarán dichas áreas conforme a lo siguiente:
 
@@ -2439,10 +2439,6 @@ La autoridad hacendaria del Estado, a solicitud expresa de la Secretaría, tendr
 
 La Secretaría fijará las tarifas conforme a los costos de operación de cada área natural protegida y los costos de los servicios prestados. Igualmente, las revisará cada año, a fin de ajustarlas de acuerdo con el índice nacional de precios al consumidor.
 
-(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 #### Capítulo V · De la participación de los Pueblos y Comunidades Indígenas y Afromexicanas
 
 (Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
@@ -2451,19 +2447,23 @@ La Secretaría fijará las tarifas conforme a los costos de operación de cada �
 
 ###### Artículo 157.
 
+(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
+
 Cuando las acciones previstas en el presente Título participen pueblos y comunidades indígenas y afromexicanas, la autoridad competente deberá realizar una consulta previa, libre, informada, culturalmente adecuada y de buena fe.
 
 El procedimiento se sujetará estrictamente a la Constitución Política de los Estados Unidos Mexicanos; a los tratados internacionales de los que el Estado mexicano sea parte y a la legislación aplicable.
 
-(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 158.
+
+(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 Se deroga
 
-(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 159.
+
+(Se deroga mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 Se deroga.
 
@@ -2569,9 +2569,9 @@ VIII. Llevar la bitácora de operación, mantenimiento y emisiones de sus equipo
 
 ##### Sección Segunda · Control de Emisiones Provenientes de Fuentes Fijas
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 167.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Para la operación y funcionamiento de las fuentes fijas de competencia estatal, se requerirá contar con la licencia de funcionamiento de fuentes fijas de emisiones atmosféricas, emitida por la Secretaría, misma que deberá refrendarse anualmente.
 
@@ -2591,9 +2591,9 @@ Queda prohibida la emisión de contaminantes a nivel de piso que no estén debid
 
 Sólo se permitirá la quema de combustible a cielo abierto en actividades de adiestramiento y capacitación del combate de incendios, requiriéndose dar aviso con al menos diez días naturales de anticipación al ayuntamiento correspondiente, mismo que podrá suspender de manera temporal o definitiva esta actividad, cuando se presente alguna contingencia ambiental en la zona.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 170 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 La Procuraduría Ambiental se encontrará facultada para limitar o prohibir el funcionamiento y operación de empresas cuyos niveles de emisión de contaminantes rebasen los límites máximos permisibles de las Normas Oficiales Mexicanas para fuentes fijas de emisiones a la atmósfera.
 
@@ -2889,9 +2889,9 @@ La Secretaría diseñará los procedimientos y formatos para la presentación de
 
 #### Capítulo I · Actividades Riesgosas de Competencia Estatal
 
-*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
-
 ###### Artículo 207.
+
+*Reforma publicada mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017*
 
 La Secretaría, observará los criterios y parámetros establecidos en los listados de actividades altamente riesgosas que publique la Federación.
 
@@ -2913,9 +2913,9 @@ II. Descripción de las zonas de protección en torno a las instalaciones.
 
 III. Señalamiento de las medidas de seguridad y protección en materia de riesgo ambiental, las cuales en caso de existir amenaza a la población local se harán del conocimiento de la sociedad, a través de las autoridades correspondientes, según sea la materia.
 
-(Se deroga mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
-
 ###### Artículo 211.
+
+(Se deroga mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
 
 Se Deroga
 
@@ -2925,15 +2925,15 @@ Para garantizar la seguridad de los vecinos de una industria que lleve a cabo ac
 
 En el caso de que una industria que lleve a cabo actividades riesgosas, se encuentre ubicada en el interior de un área urbana, la Secretaría solicitará al responsable un estudio de riesgo en los términos previstos en esta Ley, a fin de que determine las medidas preventivas, correctivas o de urgente aplicación a realizar y, en caso necesario, promoverá la reubicación de la industria.
 
-(Se deroga mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
-
 ###### Artículo 213.
+
+(Se deroga mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
 
 Se Deroga
 
-(Se deroga mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
-
 ###### Artículo 214.
+
+(Se deroga mediante P.O. Núm 292- 2ª. sección de fecha 26 de abril de 2017)
 
 Se Deroga
 
@@ -3137,9 +3137,9 @@ Toda descarga o depósito de residuos sólidos urbanos y de manejo especial en l
 
 Los Ayuntamientos dentro de su circunscripción territorial, deberán sanear y clausurar los tiraderos de residuos a cielo abierto, además de regularizar sus sitios de disposición final conforme a la Norma Oficial Mexicana en la materia.
 
-(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
-
 ###### Artículo 234 Bis.
+
+(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
 
 Derivado de los residuos plásticos, se prohíbe a los establecimientos como supermercados, tiendas departamentales, de autoservicio, de conveniencia, mercados, farmacias, almacenes, negocios y comercios y demás similares, la venta, dádiva, uso y entrega a título gratuito de bolsas elaboradas con polietileno de baja densidad, polietileno lineal, polietileno de alta densidad, polipropileno, polímero de plástico y cualquier otro de sus derivados para fines de envoltura, transportación, carga o traslado de productos de mercancías.
 
@@ -3151,9 +3151,9 @@ Se prohíbe a los establecimientos tales como restaurantes, bares y demás simil
 
 Se prohíbe a los establecimientos comerciales la venta y entrega de productos de higiene y/o uso personal, de consumo alimenticio y de diversión elaborados con material no biodegradable y diseñados para su desecho después de un solo uso.
 
-(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
-
 ###### Artículo 234 Ter.
+
+(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
 
 Quedan excluidas de esta prohibición, aquellas que se empleen por razones de salubridad en el almacenamiento o conservación de alimentos y no resulte factible la utilización de un material sustituto.
 
@@ -3217,9 +3217,9 @@ XI. La reparación del daño ambiental.
 
 Se considera reincidente al infractor que incurra en más de una vez en conductas que impliquen infracciones a este ordenamiento, a partir de la fecha en que se levante el acta en que se hizo constar la primera infracción, siempre que ésta no hubiese sido desvirtuada.
 
-(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
-
 ###### Artículo 238 Bis.
+
+(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019)
 
 Las violaciones a la prohibición de la venta, uso y entrega de bolsas de plástico, popotes, recipientes de unicel y productos a que se refiere la fracción XII del artículo 3 de esta Ley, serán sancionadas administrativamente con una o más de las siguientes:
 
@@ -3245,17 +3245,17 @@ c) La reincidencia en la comisión de infracciones y la gravedad de la conducta,
 
 d) Las demás que señalen las leyes o reglamentos aplicables.
 
-(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019) (Última reforma Publicada mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
-
 ###### Artículo 238 Ter.
+
+(Adición publicada mediante P.O. num. 039 3ra.secciòn de fecha 19 de junio de 2019) (Última reforma Publicada mediante P.O. núm. 120 de fecha 05 de agosto de 2020)
 
 En particular, los ingresos que se obtengan de las multas por infracciones a lo dispuesto en la prohibición de bolsas de plásticos, popotes, artículos de unicel para alimentos, productos de usanza alimenticia, artículos de higiene y/o uso personal y de diversión elaborados con materiales no biodegradables o no compostables, se destinarán a la integración del Fondo Estatal Ambiental, para promover y desarrollar campañas de difusión, actividades de educación ambiental, capacitación y otras similares; para generar conciencia en la población de los efectos perjudiciales que el ambiente generan estos productos.
 
 En el caso de plásticos biodegradables se deberá demostrar la descomposición física o biológica en CO2, biomasa y agua en un plazo menor a seis meses en condiciones naturales.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 239.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Quedan prohibidas las siguientes conductas, mismas que en caso de comisión, serán sancionadas con multa de 20 a 500 veces el valor diario de la Unidad de Medida y Actualización:
 
@@ -3271,9 +3271,9 @@ V. No observar las medidas y restricciones en casos de emergencias y contingenci
 
 VI. No haber sometido a la verificación de emisiones contaminantes a un vehículo automotor, tal y como lo señalen las Normas Técnicas Ambientales Estatales.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 240.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Quedan prohibidas las siguientes conductas, mismas que en caso de comisión, serán sancionadas con multa de 100 a 5,000 veces el valor diario de la Unidad de Medida y Actualización:
 
@@ -3297,9 +3297,9 @@ IX. Rebasar los límites permitidos de ruido, vibraciones, energía térmica y l
 
 X. Descargar a los cuerpos de agua o a los sistemas de drenaje y alcantarillado, sin cumplir con los criterios, reglamentos y normas oficiales mexicanas, y no instalar plantas o sistemas de tratamiento.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 241.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Quedan prohibidas las siguientes conductas, mismas que en caso de comisión, serán sancionadas con multa de 1,000 a 20,000 veces el valor diario de la Unidad de Medida y Actualización:
 
@@ -3317,9 +3317,9 @@ V. No cumplir con el programa de recuperación ecológica, acciones alternativas
 
 VI. No actuar conforme a las obligaciones señaladas en esta Ley, respecto de los prestadores de servicios en materia de impacto ambiental, o actuar con negligencia comprobada, de tal modo de que exista un daño ambiental.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 242.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Serán sancionadas con multa de 10,000 a 50,000 veces el valor diario de la Unidad de Medida y Actualización, a quienes realicen las siguientes obras o actividades, las cuales se consideran como graves:
 
@@ -3409,9 +3409,9 @@ Las personas físicas y morales de las comunidades afectadas por obras o activid
 
 Para tal efecto, deberán interponer el recurso administrativo de revisión a que se refiere este capítulo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 254.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 En caso de que se expidan licencias, permisos, autorizaciones, opiniones favorables, dictámenes técnicos, opiniones técnicas o concesiones contraviniendo disposiciones de esta Ley, serán nulas y no producirán efecto legal alguno; los servidores públicos responsables serán sancionados conforme a lo dispuesto en la legislación en la materia. Dicha nulidad podrá ser promovida por medio del recurso a que se refiere el artículo anterior.
 

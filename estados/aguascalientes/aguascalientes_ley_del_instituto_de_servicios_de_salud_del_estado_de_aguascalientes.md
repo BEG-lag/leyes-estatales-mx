@@ -243,15 +243,15 @@ La Junta de Gobierno funcionará en los términos que disponga la Ley para el Co
 
 #### CAPÍTULO III · De la Dirección General
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2016*
 
 Para garantizar la aplicación de las políticas del Gobierno del Estado en materia de Salud, el cargo de Director General lo podrá ocupar el Secretario de Salud del Estado, en cuyo caso, el segundo de estos cargos será honorífico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JUNIO DE 2023*
 
 Para ser la Persona Titular de la Dirección General se requiere:
 
@@ -327,9 +327,9 @@ Para el cumplimiento de las funciones del Comisario Público, la Junta de Gobier
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2017*
 
 Para la prestación de los servicios de salud, el Instituto se auxiliará, entre otros, de los siguientes hospitales:
 
@@ -337,9 +337,9 @@ I. Centenario Hospital Miguel Hidalgo; y
 
 II. Hospital de Psiquiatría "Dr. Gustavo León Mojica García".
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2017*
 
 Los hospitales enunciados en el Artículo anterior serán unidades administrativas del Instituto, dotadas de autonomía de gestión, estarán sujetas a la normatividad administrativa y financiera del Instituto, y orientarán sus acciones bajo las siguientes bases:
 
@@ -351,9 +351,9 @@ III. La atención médica que proporcionen deberá ser retribuida mediante cuota
 
 IV. En ningún caso la recuperación de cuotas deberá desvirtuar la función social del hospital de que se trate y, en su caso, se podrá exceptuar del pago a que se refiere la Fracción anterior, sólo en el caso de que se acredite la imposibilidad económica del usuario para hacerlo, o por resolución judicial o administrativa.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2017*
 
 Los hospitales enunciados en el Artículo 26 de la Ley tendrán, en el ámbito de su especialidad y competencia, las siguientes atribuciones:
 

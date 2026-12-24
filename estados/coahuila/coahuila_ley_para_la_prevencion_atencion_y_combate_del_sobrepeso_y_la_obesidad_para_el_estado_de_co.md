@@ -300,9 +300,9 @@ III. De la Activación Física:
 
 Con la finalidad de dar cumplimiento a las disposiciones anteriores las escuelas podrán elaborar convenios de servicio social o prácticas profesionales con universidades que ofrezcan la especialidad de nutrición o educación física.
 
-*ADICIONADO, P.O. 12 DE MAYO DE 2020*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 12 DE MAYO DE 2020*
 
 El Estado y los Ayuntamientos promoverán que los entornos educativos y sus respectivas áreas de esparcimiento para niñas, niños y adolescentes estén libres de toda forma de promoción de alimentos ricos en grasas saturadas, ácidos grasos de tipo trans, azúcares libres o sal. Dichos entornos incluyen, sin carácter limitativo, escuelas, guarderías, centros de cuidado infantil, terrenos escolares, centros deportivos, recreativos y culturales.
 

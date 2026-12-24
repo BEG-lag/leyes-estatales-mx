@@ -267,9 +267,9 @@ XI. Las demás que le confiere la presente Ley y otras disposiciones aplicables 
 
 ##### Sección II · Del Secretario Técnico
 
-*REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
-
 ###### Artículo 17.
+
+*REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
 
 Para el apoyo de sus funciones, la Junta de Gobierno contará con un Secretario Técnico, quien será propuesto por el Director General del INCOIFED.
 
@@ -291,25 +291,25 @@ VI. Firmar las actas y constancias necesarias que se deriven de las sesiones de 
 
 VII. Las demás que le señale la presente Ley y otras disposiciones aplicables en la materia.
 
-*REFORMADA SU DENOMINACIÓN, DECRETO 121, P.O. 48, SUP.1, 13 AGOSTO 2016*
-
 ##### Sección III · De la Dirección General
 
-*REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
+*REFORMADA SU DENOMINACIÓN, DECRETO 121, P.O. 48, SUP.1, 13 AGOSTO 2016*
 
 ###### Artículo 19.
 
-La Dirección General es el órgano de administración del INCOIFED, representada por su Director General, a quien corresponde la representación legal, la dirección técnica y administración, así como el trámite y resolución de los asuntos de su competencia.
-
 *REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
+
+La Dirección General es el órgano de administración del INCOIFED, representada por su Director General, a quien corresponde la representación legal, la dirección técnica y administración, así como el trámite y resolución de los asuntos de su competencia.
 
 ###### Artículo 20.
 
-El Director General será nombrado y removido libremente por el Gobernador del Estado.
-
 *REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
 
+El Director General será nombrado y removido libremente por el Gobernador del Estado.
+
 ###### Artículo 21.
+
+*REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
 
 Son atribuciones del Director General, las siguientes:
 
@@ -343,9 +343,9 @@ XIV. Proponer a la Junta de Gobierno el Reglamento Interior, los manuales de org
 
 XV. Las demás que señale la presente Ley y otras disposiciones aplicables en la materia.
 
-*REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
-
 ###### Artículo 22.
+
+*REFORMADO DECRETO 121, P.O. 48, SUP. 1, 13 AGOSTO 2016*
 
 La Dirección General contará con los órganos de apoyo que la Junta determine conforme al Reglamento interior.
 

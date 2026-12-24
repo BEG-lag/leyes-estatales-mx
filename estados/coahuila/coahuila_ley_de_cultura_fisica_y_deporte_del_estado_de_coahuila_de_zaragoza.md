@@ -50,9 +50,9 @@ Las disposiciones de esta ley son complementarias de la Ley Estatal de Educació
 
 El uso de las instalaciones y los servicios que ofrezcan el Estado y los municipios en materia de cultura física y deporte, se procurará que sean gratuitos, salvo aquellos que, por su naturaleza, requieran una cuota de recuperación para solventar su funcionamiento y servicio.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2026*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2026*
 
 Las acciones que, en materia deportiva, lleven a cabo el Estado, los municipios y las organizaciones deportivas que cuenten con registro deberán incorporar de manera transversal la perspectiva de género y garantizar la igualdad sustantiva, y la igualdad de oportunidades de la población en general, y evitarán cualquier decisión o disposición discriminatoria por razones de género, sexo, edad, estado físico, preferencias sexuales, poseer marcas, tatuajes o perforaciones corporales, antecedentes penales o cualquier otra que signifique un detrimento hacia la igualdad de las personas.
 
@@ -232,21 +232,21 @@ XII. Las demás que le confiera esta ley y demás disposiciones aplicables.
 
 Además de las atribuciones a que se refiere el artículo anterior corresponden a los municipios en forma concurrente con la autoridad estatal, las previstas en las fracciones I, VI, VII, VIII y IX del artículo 7 de esta ley.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### ARTÍCULO 9 Bis.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Los ayuntamientos podrán crear y organizar registros municipales del deporte, con el objeto de obtener, generar y procesar la información necesaria para la planeación y evaluación de las actividades en la materia.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### ARTÍCULO 9 Bis 1.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Los ayuntamientos establecerán y operarán registros municipales, en los que se inscribirá de manera sistematizada la información a que se refiere el artículo anterior.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### ARTÍCULO 9 Bis 2.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Los registros municipales incluirán al menos lo siguiente:
 
@@ -344,21 +344,21 @@ III. Inscribirse en el Registro Estatal del Deporte previsto en la fracción XX 
 
 IV. Las demás que señale esta ley y las disposiciones que les sean aplicables.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 #### CAPÍTULO IV · DE LA IGUALDAD DE GÉNERO EN LA CULTURA FÍSICA Y EL DEPORTE
 
 *ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 ###### ARTÍCULO 15 BIS.
 
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
+
 El Estado y los municipios adoptarán las medidas legislativas, administrativas y presupuestales necesarias para garantizar a todas las personas sin ningún tipo de distinción, la igualdad de oportunidades dentro de los programas de desarrollo que en materia de cultura física y de deporte se implementen.
 
 Para ello, deberán asegurar el acceso en igualdad de condiciones a actividades, becas, estímulos y apoyos deportivos, así como el uso de instalaciones, espacios y servicios, sin discriminación alguna.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### ARTÍCULO 15 TER.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 El Plan Estatal del Deporte, así como las políticas, programas y proyectos que de este se deriven, deberán observar los siguientes lineamientos a fin de garantizar los principios de igualdad sustantiva entre mujeres y hombres y la no discriminación:
 
@@ -374,9 +374,9 @@ V. Etiquetar y ejercer su partida presupuestal anual con enfoque de género, y
 
 VI. Los demás que se estimen necesarios para garantizar el derecho de las mujeres de acceder a la cultura física y el deporte con igualdad y no discriminación.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### ARTÍCULO 15 QUATER.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 El Estado, los municipios y las organizaciones deportivas registradas en el Estado deberán contar con protocolos para la prevención, atención y sanción del acoso sexual, hostigamiento y cualquier otra forma de violencia de género en el ámbito deportivo con un apego a la Ley de Acceso a las Mujeres a una Vida Libre de Violencia para el Estado de Coahuila de Zaragoza, y de más normatividad aplicable.
 
@@ -606,9 +606,9 @@ La autoridad estatal y las municipales, definirán en los planes de desarrollo u
 
 Las instalaciones públicas a que se refiere este Capítulo serán destinadas exclusivamente a la práctica de actividades físicas, recreativas y deportivas. La autoridad estatal o municipal, según sea el caso, con el consenso de la comunidad y en especial de los usuarios, podrá autorizar en forma extraordinaria la realización de otras actividades que tengan un notorio beneficio social.
 
-*ADICIONADO, P.O. 10 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 41 Bis.
+
+*ADICIONADO, P.O. 10 DE ABRIL DE 2026*
 
 Para la celebración de eventos deportivos masivos o con fines de espectáculo, las instalaciones en que pretendan realizarse, independientemente del origen de los fondos con que hayan sido construidas, deberán contar con el equipamiento de seguridad y protección civil que establezcan las leyes y demás ordenamientos aplicables.
 
@@ -800,9 +800,9 @@ Los integrantes del Sistema, podrán revisar continuamente sus disposiciones reg
 
 Asimismo, brindarán las facilidades y ayuda necesarias a las autoridades responsables de la aplicación de las disposiciones y lineamientos correspondientes para la prevención de la violencia en el deporte, a fin de conseguir su correcta y adecuada implementación.
 
-(SE MODIFICA SU DENOMINACIÓN, P.O. 13 DE NOVIEMBRE DE 2015)
-
 #### CAPÍTULO VI · INFRACCIONES, SANCIONES ADMINISTRATIVAS Y DELITOS
+
+(SE MODIFICA SU DENOMINACIÓN, P.O. 13 DE NOVIEMBRE DE 2015)
 
 APLICACIÓN DE SANCIONES
 
@@ -850,9 +850,9 @@ Los actos de la autoridad deportiva estatal y de las municipales, así como las 
 
 En todo lo que no se encuentre regulado de manera expresa en la presente ley, deberán aplicarse supletoriamente la Ley de Procedimiento Administrativo para el Estado de Coahuila, el Código Civil para el Estado de Coahuila de Zaragoza, el Código Procesal Civil para el Estado de Coahuila de Zaragoza y las demás disposiciones legales que resulten aplicables.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2015*
-
 ###### ARTÍCULO 76 BIS 1.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2015*
 
 Comete el delito de violencia en eventos deportivos, el espectador o cualquier otra persona que sin ser juez, jugador o parte del cuerpo técnico de los equipos contendientes en eventos deportivos masivos o de espectáculo y encontrándose en el interior de los recintos donde se celebre el evento, en sus instalaciones anexas, en sus inmediaciones o en los medios de transporte organizados para acudir a los mismos, realice por sí mismo o incitando a otros, cualquiera de las siguientes conductas:
 

@@ -19,9 +19,9 @@ congress_last_reform: '2026-10-07'
 
 #### CAPITULO UNICO · Generalidades
 
-*REFORMADO; G.O, 26 DE SEPTIEMBRE DE 2008*
-
 ###### ARTICULO 1°.
+
+*REFORMADO; G.O, 26 DE SEPTIEMBRE DE 2008*
 
 La presente Ley es de observancia general para los Poderes del Estado, los municipios, así como los organismos descentralizados del Estado o municipales y las empresas de participación estatal o municipales, que tengan a su cargo función de servicios públicos, a quienes en lo sucesivo se les denominará entidades públicas y los trabajadores a su servicio.
 
@@ -95,9 +95,9 @@ La clasificación de los puestos de confianza en las Entidades Públicas, atendi
 
 Los trabajadores de las Entidades Públicas se clasificarán conforme a sus propios catálogos generales de puestos que establezcan dentro de su régimen interno, de conformidad con los lineamientos de esta Ley; dichas entidades públicas están obligadas a formular y actualizar anualmente sus catálogos de puestos, para lo que se escuchará la opinión de los sindicatos respectivos.
 
-*REFORMADA, G.O. 30 DE DICIEMBRE 2016*
-
 ###### ARTÍCULO 10.
+
+*REFORMADA, G.O. 30 DE DICIEMBRE 2016*
 
 Los trabajadores de base podrán tener el carácter de definitivos o temporales, de acuerdo al tipo de nombramiento que se les otorgue.
 
@@ -451,9 +451,9 @@ El levantamiento del acta no se suspenderá por la inasistencia del trabajador, 
 
 Cuando en el acta circunstanciada aparezcan elementos que hagan presumir que son ciertos los actos imputados al trabajador, el funcionario autorizado para ello, podrá dar por terminados los efectos del nombramiento, comunicándolo al afectado por escrito, al que se acompañará copia del acta de referencia.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O, 27 DE FEBRERO 2015*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O, 27 DE FEBRERO 2015*
 
 Si durante el juicio que se siga, no se prueba la causa de un cese, el trabajador de base tendrá derecho, a su elección, a que se le indemnice con el importe de tres meses de salario o que se le reinstale en el puesto que desempeñaba y, en ambos casos, tendrá derecho al pago de salarios vencidos computados desde la fecha del despido hasta por un periodo máximo de doce meses.
 
@@ -475,13 +475,13 @@ IV.- Otras análogas a las establecidas en las fracciones anteriores, de igual m
 
 El trabajador podrá separarse del servicio dentro de los dos meses siguientes a la fecha en que ocurra cualquiera de las causas mencionadas en el artículo anterior y tendrá derecho a que se le indemnice con el importe de tres meses de salario, veinte días por cada año de servicios efectivos y los salarios vencidos que se causen desde la fecha de la separación hasta que se pague la indemnización.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 #### CAPÍTULO V · De la Capacitación y Adiestramiento de los Trabajadores
 
 *ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 ###### Artículo 45 Bis.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 Las entidades públicas tienen obligación de proporcionar a todos sus trabajadores, y éstos a recibir, la capacitación y el adiestramiento en su trabajo que les permita elevar su nivel de vida, competencia laboral y productividad, conforme a los planes y programas formulados de común acuerdo, por las propias entidades públicas o los patrones y el sindicato correspondiente o la mayoría de los trabajadores de confianza.
 
@@ -493,17 +493,17 @@ Los cursos y programas de capacitación o adiestramiento, así como los programa
 
 La capacitación o adiestramiento deberán impartirse a los trabajadores durante las horas de su jornada de trabajo, salvo que, atendiendo a la naturaleza de los servicios, la entidad pública y los trabajadores convengan que podrán impartirse de otra manera. Cuando un trabajador desee capacitarse en una actividad distinta a la de la ocupación que desempeñe, la capacitación se realizará fuera de la jornada de trabajo.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Ter.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 La capacitación también tendrá por objeto preparar a los trabajadores de nueva contratación y a los demás interesados en ocupar las vacantes o puestos de nueva creación.
 
 Podrá formar parte de los programas de capacitación el apoyo que la entidad pública preste a los trabajadores para iniciar, continuar o completar ciclos escolares de los niveles básico, medio y superior.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Quater.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 El adiestramiento tendrá por objeto:
 
@@ -515,9 +515,9 @@ III. Incrementar la productividad; y
 
 IV. En general, mejorar el nivel educativo, la competencia laboral y las habilidades de los trabajadores para contar con mano de elementos calificados.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Quinquies.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 Los trabajadores a quienes se impartan capacitaciones o adiestramientos están obligados a:
 
@@ -525,9 +525,9 @@ I. Asistir puntualmente a los cursos, sesiones de grupo y demás actividades que
 
 II. Presentar los exámenes de evaluación de conocimientos, aptitudes o de competencia laboral que sean requeridos por las entidades públicas.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Sexies.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 Las entidades públicas que tengan más de cincuenta trabajadores constituirán comisiones mixtas de capacitación y adiestramiento, integradas por representantes de los trabajadores y de los patrones, en número igual, que serán las encargadas de:
 
@@ -535,21 +535,21 @@ I. Vigilar, instrumentar, operar y mejorar los sistemas y programas de capacitac
 
 II. Proponer los cambios necesarios en la maquinaria, equipos, organización del trabajo y relaciones laborales, de conformidad con las mejores prácticas tecnológicas y administrativas, que incrementen la productividad en función de su grado de desarrollo actual.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Septies.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 Las autoridades laborales cuidarán que las comisiones mixtas de capacitación y adiestramiento se integren y funcionen oportuna y normalmente, vigilando el cumplimiento de sus obligaciones.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Octies.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 Las entidades públicas deberán conservar a disposición de la Secretaría del Trabajo, Previsión Social y Productividad del Estado, los planes y programas de capacitación y adiestramiento que se hubieren acordado establecer o, en su caso, las modificaciones que convinieren acerca de planes y programas ya implantados.
 
-*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
-
 ###### Artículo 45 Nonies.
+
+*ADICIONADO, G.O. 7 DE DICIEMBRE DE 2015*
 
 Los trabajadores que hubieran aprobado los exámenes de capacitación y adiestramiento, en los términos de este Capítulo, tendrán derecho a que la entidad instructora les expida las constancias respectivas, que serán autentificadas por la comisión mixta de capacitación y adiestramiento de la entidad pública o privada y serán del conocimiento de la Secretaria del Trabajo, Previsión Social y Productividad, a fin de que las registre y las tome en cuenta al formular el padrón de trabajadores capacitados que correspondan.
 
@@ -937,9 +937,9 @@ Los empleados de confianza no podrán formar parte de los Sindicatos. Cuando los
 
 Los sindicatos tendrán derecho a formular sus estatutos, elegir libremente a sus representantes, organizar su administración y actividades, así como a formular su programa de acción que persiga los fines que le sean propios.
 
-*ADICIONADO, G.O. 7 DE OCTUBRE DE 2026*
-
 ###### Artículo 111 Bis.
+
+*ADICIONADO, G.O. 7 DE OCTUBRE DE 2026*
 
 Los sindicatos gozarán de protección adecuada contra todo acto de injerencia de las personas servidoras públicas, ya sea que este se realice de manera directa o por medio de sus representantes, en su constitución, funcionamiento, administración y libre desarrollo; así como en las elecciones sindicales, las condiciones de elegibilidad, la reelección y la destitución de sus directivas.
 
@@ -1775,9 +1775,9 @@ VI.- Las razones legales o de equidad, la jurisprudencia y doctrina que le sirva
 
 VII.- Los puntos resolutivos.
 
-*REFORMADO; G.O, 27 DE FEBRERO 2015*
-
 ###### ARTICULO 221.
+
+*REFORMADO; G.O, 27 DE FEBRERO 2015*
 
 Los laudos se dictarán a verdad sabida y buena fe guardada, apreciando los hechos en conciencia, sin necesidad de sujetarse a reglas o formulismo sobre estimación de las pruebas, pero expresarán los motivos y fundamentos legales en que se apoyen, y se emitirán a más tardar en doce meses, a partir del auto de inicio, siempre y cuando las actuaciones procesales lo permitan.
 
@@ -1789,9 +1789,9 @@ Todo lo no previsto en este Capítulo, se resolverá conforme a lo dispuesto por
 
 El Tribunal Estatal de Conciliación y Arbitraje o las Salas, tienen obligación de proveer a la eficaz e inmediata ejecución de los laudos y, a ese efecto, dictarán todas las medidas necesarias en la forma y términos que a su juicio sean procedentes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
-
 ###### ARTICULO 224.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
 
 Cuando se pida la ejecución de un laudo, el Tribunal o las Salas pronunciarán la resolución correspondiente y comisionarán a un Actuario o librarán exhorto en su caso, a quien corresponda, a fin de que, en unión de la parte que obtuvo, se constituyan en el domicilio del condenado y lo requieran para que cumpla la resolución, apercibiéndolo de que no de no hacerlo se procederá conforme a los dispuesto en este artículo.
 

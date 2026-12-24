@@ -99,9 +99,9 @@ Por tanto, los maestros, directores y supervisores tendrán a su cargo tomar las
 
 En ningún caso se podrá condicionar la inscripción, el acceso a la escuela, la aplicación de evaluaciones o exámenes, o la entrega de documentación a los educandos, al pago de contraprestación alguna. Por tanto, se prohíbe cualquier pago que impida o condicione la prestación del servicio educativo a los educandos.
 
-*REFORMADO, PRIMER PÀRRAFO; G.O. 16 DE ABRIL DE 2014*
-
 ###### Artículo 11.
+
+*REFORMADO, PRIMER PÀRRAFO; G.O. 16 DE ABRIL DE 2014*
 
 No se entenderán como contraprestaciones del servicio educativo las donaciones o cuotas voluntarias que se efectúen con motivo de los programas de gestión escolar, para el propósito de coadyuvar a la mejora de la infraestructura escolar, compra de materiales educativos y a resolver problemas de operación básicos y propiciar condiciones de participación para que alumnos, maestros y padres de familia, bajo la autoridad y liderazgo del director, se involucren en la resolución de los retos que cada escuela enfrenta.
 
@@ -869,9 +869,9 @@ b) De manera extraordinaria y sólo cuando se hubiera agotado el procedimiento s
 
 VI. Asignar horas al personal docente que no sea de jornada en términos del artículo 42 de la Ley General del Servicio Profesional Docente.
 
-*REFORMADO, G.O. 16 DE ABRIL DE 2014*
-
 ###### Artículo 60.
+
+*REFORMADO, G.O. 16 DE ABRIL DE 2014*
 
 En los concursos de oposición para el Ingreso que se celebren en los términos de la Ley General del Servicio Profesional Docente, podrán participar todas las personas que cumplan con el perfil relacionado con el nivel, tipo, modalidad y materia educativa correspondiente; así como con los requisitos que establezca la convocatoria respectiva, en igualdad de condiciones, sin demérito de origen, residencia, lugar, formación profesional o participación previa en la función docente. En la Educación Básica dicho perfil corresponderá al académico con formación docente pedagógica o en áreas afines a los niveles educativos, privilegiando el perfil pedagógico docente de los candidatos y también se considerarán perfiles correspondientes a las disciplinas especializadas de la enseñanza, de conformidad con los requisitos establecidos en las convocatorias expedidas para tal fin.
 
@@ -933,9 +933,9 @@ Quienes participen en alguna forma de Promoción a cargos con funciones de direc
 
 Quienes participen en alguna forma de Promoción en la función distinta a lo establecido en la Ley General del Servicio Profesional Docente o en esta ley, autoricen o efectúen algún pago o contraprestación u obtengan algún beneficio, incurrirán en responsabilidad y serán acreedores a las sanciones correspondientes.
 
-*REFORMADO, G.O. 16 DE ABRIL DE 2014*
-
 ###### Artículo 68.
+
+*REFORMADO, G.O. 16 DE ABRIL DE 2014*
 
 La Autoridad Educativa Estatal y los Organismos Descentralizados podrán otorgar otros reconocimientos en función de la evaluación del desempeño docente y de quienes realizan funciones de dirección o supervisión.
 
@@ -977,9 +977,9 @@ En la evaluación del desempeño se utilizarán los perfiles, parámetros e indi
 
 Los Evaluadores que se designen de conformidad con lo dispuesto por esta ley para participar en la evaluación del desempeño, deberán estar evaluados y certificados por el Instituto Nacional para la Evaluación de la Educación.
 
-*REFORMADO, PRIMER PÀRRAFO; G.O. 16 DE ABRIL DE 2014*
-
 ###### Artículo 75.
+
+*REFORMADO, PRIMER PÀRRAFO; G.O. 16 DE ABRIL DE 2014*
 
 Para efectos del artículo anterior serán aplicables las disposiciones previstas en el Capítulo VIII de la Ley General del Servicio Profesional Docente.
 
@@ -1067,9 +1067,9 @@ Los servidores públicos de la Autoridad Educativa Estatal y los Organismos Desc
 
 Será nula y, en consecuencia, no surtirá efecto alguno, toda forma de Ingreso o de Promoción distinta a lo establecido en la Ley General del Servicio Profesional Docente y en esta ley. Dicha nulidad será declarada por el área competente, aplicando para ello el procedimiento previsto en el artículo 75 de la Ley General del Servicio Profesional Docente y en la presente ley.
 
-*REFORMADO, PRIMER PÀRRAFO; G.O. 16 DE ABRIL DE 2014*
-
 ###### Artículo 84.
+
+*REFORMADO, PRIMER PÀRRAFO; G.O. 16 DE ABRIL DE 2014*
 
 Será separado del servicio público sin responsabilidad para la Autoridad Educativa o para el Organismo Descentralizado, y sin necesidad de que exista resolución previa del tribunal laboral competente, el Evaluador que no se excuse de intervenir en la atención, tramitación o resolución de asuntos en los que tenga interés personal, familiar o de negocios, incluyendo aquéllos de los que pueda resultar algún beneficio para él, su cónyuge, su concubina o concubinario, o parientes consanguíneos o por afinidad hasta el cuarto grado, o parientes civiles.
 
@@ -1149,9 +1149,9 @@ XVIII. Impulsar esquemas eficientes para el suministro de alimentos nutritivos p
 
 Las autoridades educativas estatales coadyuvarán con las instituciones que tengan a su cargo los programas de asistencia social y demás medidas tendentes a contrarrestar las condiciones sociales adversas, para contribuir a la efectiva equidad e igualdad de oportunidades de acceso y permanencia en los servicios educativos.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 91 Bis.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Corresponde a la Secretaría de Educación de Veracruz proporcionar becas de transporte a personas con discapacidad transitoria y definitiva que se encuentren inscritos en cualquier nivel educativo tanto oficial como particular, que cuenten con la autorización de estudios y/o reconocimiento de validez oficial de estudios.
 
@@ -1177,9 +1177,9 @@ Las escuelas normales, las universidades pedagógicas, las universidades tecnol�
 
 El proceso educativo tendrá los tipos, niveles y modalidades, que determine la presente ley y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 95.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Conforme a los criterios pedagógicos y didácticos contenidos en los planes y programas vigentes, se ofrecerá de manera obligatoria la enseñanza de un idioma adicional, así como de tecnologías de la información y de la comunicación, para todos los tipos, niveles, modalidades e instituciones educativas que establezcan las disposiciones que deriven de la presente ley, que reglamentarán su organización y funcionamiento.
 
@@ -1409,9 +1409,9 @@ En el caso de los maestros de educación indígena que no tengan licenciatura co
 
 #### CAPÍTULO XII · DE LA EDUCACIÓN ESPECIAL
 
-*REFORMADO, G.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 127.
+
+*REFORMADO, G.O. 29 DE MAYO DE 2018*
 
 La educación especial tendrá como objetivo identificar, prevenir y eliminar las barreras para el aprendizaje y la participación social, plena y efectiva de las personas con discapacidades transitorias o definitivas, con Trastorno del Espectro Autista, con dificultades severas de aprendizaje, de conducta o de comunicación y con aptitudes sobresalientes; por tanto, deberá atender a las y los educandos en un contexto educativo, social y laboral incluyente, fundamentado en los principios de respeto, equidad, igualdad sustantiva, perspectiva de género, no discriminación en garantía del ejercicio de los derechos humanos que reconoce esta ley y las demás disposiciones constitucionales y legales aplicables.
 
@@ -1427,29 +1427,29 @@ Tratándose de niños, adolescentes y jóvenes con aptitudes sobresalientes, las
 
 Las instituciones de educación superior dotadas de autonomía legal podrán celebrar convenios con la autoridad educativa federal, a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a estudiantes con capacidades y aptitudes sobresalientes.
 
-*REFORMADO, G.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 128.
+
+*REFORMADO, G.O. 29 DE MAYO DE 2018*
 
 La educación especial incluye la orientación, asesoría y acompañamiento a madres, padres o tutores, maestras, maestros, alumnas y alumnos de educación básica regular y con requerimientos de educación especial; por tanto, el Estado fortalecerá la formación, capacitación, actualización de personal docente para la proyección de sus competencias.
 
-*REFORMADO, G.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 129.
+
+*REFORMADO, G.O. 29 DE MAYO DE 2018*
 
 Tratándose de personas con discapacidad, con Trastorno del Espectro Autista, con dificultades severas de aprendizaje, de conducta o de comunicación y con aptitudes sobresalientes, se favorecerá su inclusión en los planteles de educación básica o en los servicios de educación especial escolarizados, acorde a sus necesidades específicas.
 
 Se realizarán propuestas de intervención inclusivas que incorporen ajustes razonables a los propósitos y contenidos de la educación básica, así como métodos, técnicas, estrategias, materiales específicos de apoyo que garanticen a las y los alumnos, potenciar el desarrollo y aprendizaje para su autónoma integración e inclusión plenas, a la vida educativa, social y laboral.
 
-*REFORMADO, G.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 130.
+
+*REFORMADO, G.O. 29 DE MAYO DE 2018*
 
 Para la identificación y atención educativa de los alumnos con aptitudes sobresalientes, se estará a las disposiciones y lineamientos de la autoridad educativa federal, relativos a la evaluación diagnóstica, los modelos pedagógicos y los mecanismos de acreditación y certificación necesarios en los niveles de educación básica, así como de la media superior y la superior.
 
-*REFORMADO, G.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 131.
+
+*REFORMADO, G.O. 29 DE MAYO DE 2018*
 
 Las autoridades educativas estatales podrán suscribir convenios con la autoridad educativa federal, así como con instituciones de educación superior, a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a alumnos con aptitudes sobresalientes.
 
@@ -1547,9 +1547,9 @@ La educación artística tiene por objeto propiciar el desarrollo de las faculta
 
 La educación ambiental tiene por objeto que los educandos adquieran conciencia de la importancia del ambiente, como elemento esencial para el desarrollo armónico e integral de las personas; y la asimilación de conocimientos, la formación de valores, el desarrollo de competencias y conductas con el propósito de garantizar la preservación de la vida y el equilibrio ecológico; así como el aprovechamiento racional de los recursos naturales ante los efectos adversos que pudieran presentarse por el cambio climático y otros fenómenos naturales.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 147.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Las autoridades educativas estatales y municipales promoverán la educación ambiental para el desarrollo sustentable en la cual deberán considerar los huertos escolares, así como el fomento de la investigación, el uso de métodos y técnicas para la prevención y la restauración ambiental de los ecosistemas.
 
@@ -1701,9 +1701,9 @@ IV. El reglamento interno que norme las actividades académicas y administrativa
 
 Los particulares deberán refrendar cada cinco años las autorizaciones o los reconocimientos de validez oficial de estudios que les hayan sido otorgados, en términos de las disposiciones reglamentarias aplicables. Para el caso del requisito de uso de suelo sólo será exigible cuando los particulares hayan realizado remodelaciones, ampliaciones o modificaciones al inmueble; o cambio de domicilio.
 
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 165.
+
+*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Las autoridades educativas estatales competentes publicarán, anualmente, en la Gaceta Oficial y en sus portales electrónicos, una relación de las instituciones a las que hayan concedido autorización o reconocimiento de validez oficial de estudios. Asimismo, publicarán oportunamente y en cada caso, la inclusión o la supresión, en esa lista, de las instituciones a las que revoquen o retiren las autorizaciones o reconocimientos respectivos.
 
@@ -1729,9 +1729,9 @@ V. Facilitar y colaborar en las actividades de información, evaluación, inspec
 
 Para garantizar la calidad de la educación obligatoria brindada por los particulares, las autoridades educativas, en el ámbito de sus atribuciones, evaluarán el desempeño de los maestros que prestan sus servicios en estas instituciones. Para tal efecto, dichas autoridades deberán aplicar evaluaciones del desempeño, derivadas de los procedimientos análogos a los determinados por los lineamientos emitidos por el Instituto Nacional para la Evaluación de la Educación, para evaluar el desempeño de los docentes en educación básica y de media superior en instituciones públicas. Las autoridades educativas otorgarán la certificación correspondiente a los maestros que obtengan resultados satisfactorios y ofrecerán cursos de capacitación y programas de regularización a los que presenten deficiencias, para lo cual las instituciones particulares otorgarán las facilidades necesarias a su personal.
 
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 167.
+
+*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Los particulares que presten servicios por los que se impartan estudios sin reconocimiento de validez oficial deberán mencionarlo en su correspondiente documentación y publicidad.
 

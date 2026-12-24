@@ -68,9 +68,9 @@ XIV. Servicios para atención, cuidado y desarrollo integral infantil: Medidas d
 
 La prestación de los servicios para la atención, cuidado y desarrollo integral infantil cuando esté a cargo de las dependencias y entidades estatales o de los Ayuntamientos, podrán otorgarla por sí mismos o a través de las personas del sector social o privado que cuenten con los requisitos y la autorización correspondientes. Se deberá garantizar el efectivo cumplimiento de los derechos laborales y de las prestaciones de seguridad social que deriven de éstos, en materia de atención, cuidado y desarrollo integral infantil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ENERO DE 2021*
 
 Niñas y niños, tienen derecho a recibir los servicios para la atención, cuidado y desarrollo integral infantil, sin discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos y los instrumentos internacionales en la materia, en condiciones de calidad, calidez, seguridad, protección y respeto a sus derechos, identidad e individualidad con el fin de garantizar el interés superior de la niñez. El Poder Ejecutivo Estatal y los Ayuntamientos garantizarán, en el ámbito de sus competencias, que la prestación de estos servicios se oriente a lograr la observancia y ejercicio de los siguientes derechos:
 
@@ -118,15 +118,15 @@ X. Información y apoyo a los padres, tutores o quienes tengan la responsabilida
 
 #### Capítulo III · De la Política Estatal y el Comité en materia de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 La política que se establezca en materia de prestación de los servicios de atención, cuidado y desarrollo integral infantil a que se refiere la presente Ley, permitirá la conjunción de esfuerzos de los distintos órdenes de gobierno y de los sectores público, social y privado, con el objeto de coordinar instrumentos, políticas, planes, programas y acciones interinstitucionales.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 En el diseño de la Política Estatal a la que se refiere el presente Capítulo se deberán contemplar los objetivos que se establecen en el artículo 19 de la Ley General.
 
@@ -292,9 +292,9 @@ VI. Hacer del conocimiento de la autoridad competente toda aquella información 
 
 VII. Las demás que se desprendan de esta ley y otras disposiciones jurídicas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021*
 
 Corresponde a la Subsecretaría de Protección Civil:
 
@@ -410,21 +410,21 @@ Tipo 4: Con capacidad instalada para dar servicio a más de 100 sujetos de atenc
 
 #### Capítulo VII · De las Medidas de Seguridad y Protección Civil
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 Los Centros de Atención deberán contar con un Programa Interno de Protección Civil, el cual deberá contener, por lo menos, el ámbito de competencia y responsabilidad de los prestadores de servicio en cada una de las modalidades, el estado en el que se encuentra el inmueble, las instalaciones, el equipo y el mobiliario utilizado para la prestación del servicio. El Programa Interno deberá ser aprobado por la Subsecretaría de Protección Civil o las autoridades de protección civil de los Municipios, según sea el caso, y será sujeto a evaluación de manera periódica.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021) (REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021) (REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, equipos portátiles y fijos contra incendios, de gas, intercomunicación y especiales, de acuerdo con las reglas o lineamientos que emita la Subsecretaría de Protección Civil o el Comité, observando en todo momento la clasificación de riesgos establecidos en las Normas Oficiales Mexicanas y demás disposiciones jurídicas. Ningún establecimiento podrá estar ubicado a una distancia menor a cincuenta metros de cualquier elemento natural o artificial que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 Para el funcionamiento de los Centros de Atención, se deberán definir las rutas de evacuación, así como la señalización y avisos de protección civil, de acuerdo con las reglas o lineamientos que emita la Subsecretaría de Protección Civil o el Comité y otras disposiciones jurídicas. Al diseñar estas rutas, se deberá tomar en cuenta, además de la seguridad y rapidez, el sitio de refugio al que se les conducirá a niñas, niños y personal que preste sus servicios, el cual tiene que estar lejos del paso de cables que conduzcan energía eléctrica y de ductos que conduzcan gas o sustancias químicas.
 
@@ -542,9 +542,9 @@ La información y los documentos a que se refiere el artículo 37, estarán siem
 
 #### Capítulo IX · De la Capacitación y Certificación
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 El personal que labore en los Centros de Atención que presten servicios, estará obligado a participar en los programas de formación, actualización, capacitación y certificación de competencias, así como de protección civil que establezcan la Secretaría de Educación y la Subsecretaría de Protección Civil.
 
@@ -602,9 +602,9 @@ III. Evitar la discrecionalidad y la corrupción en la asignación de autorizaci
 
 IV. Garantizar la detección y corrección oportuna de cualquier riesgo para la integridad física o psicológica de niñas y niños.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 La madre, el padre, tutor o la persona que tenga la responsabilidad de cuidado y crianza, podrá solicitar la intervención del Comité, la PRONNIF, la Subsecretaría de Protección Civil, la Secretaría de Salud, la Secretaría de Educación, el DIF, el Ayuntamiento o la autoridad que resulte competente, para reportar cualquier irregularidad o incumplimiento a la normatividad o factor que pueda constituir un riesgo en los Centros de Atención.
 

@@ -19,19 +19,19 @@ congress_last_reform: '2025-06-11'
 
 #### Capitulo I · De su objeto y ámbito de aplicación
 
+###### Artículo 1.
+
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 *REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
 
-###### Artículo 1.
-
 La presente Ley es de orden público, interés social y de observancia general, tiene por objeto establecer las bases que rijan la actuación de la Secretaría de Seguridad del Pueblo, a efecto de regular las acciones en materia de seguridad pública, inteligencia, investigación y prevención del fenómeno delictivo, reinserción social y demás inherentes a las mismas, de conformidad a lo establecido en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Chiapas, la Ley General del Sistema Nacional de Seguridad Pública, el Código Nacional de Procedimientos Penales, la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones legales aplicables.
+
+###### Artículo 2.
 
 *REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 *REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
-
-###### Artículo 2.
 
 La Secretaría de Seguridad del Pueblo es una Dependencia del Poder Ejecutivo del Estado, de carácter civil, disciplinada y profesional, su actuación se regirá por las leyes de la materia y sus reglamentos, además, por los principios de legalidad, lealtad, objetividad, eficiencia, profesionalismo, honradez, y respeto a los derechos humanos y garantías constitucionales; tomando en cuenta la diversidad cultural de las distintas etnias en el Estado así como sus usos y costumbres, reconocidos por la Constitución Política de los Estados Unidos Mexicanos; por lo que, deberá fomentar la participación ciudadana como herramienta del combate a la delincuencia y rendir cuentas en términos de ley.
 
@@ -45,11 +45,11 @@ Por ello, las disposiciones contenidas en la presente Ley, son de orden y de obs
 
 (ADICIÓN PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024) Además, la Secretaría de Seguridad del Pueblo contará con las herramientas científicas y tecnológicas necesarias para investigar y combatir el fenómeno delictivo.
 
+###### Artículo 3.
+
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
-###### Artículo 3.
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -167,15 +167,17 @@ XVIII. Ejecutar el Plan de Reeducación para Personas Generadoras de Violencia, 
 
 La Secretaría contará para su funcionamiento y operación con los recursos humanos, materiales y financieros, instrumentos, políticas, acciones y servicios previstos en la normatividad vigente, tendentes a facilitar el cumplimiento de los objetivos establecidos.
 
-*REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
-
 ###### Artículo 6.
+
+*REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
 
 La Secretaría deberá ejercer y controlar la coordinación en materia de Seguridad Pública y Reinserción Social, con la Federación, el Estado y los Municipios, a través de convenios de colaboración, en el marco de cooperación que señala el Sistema Nacional de Seguridad Pública.
 
 ### Título Segundo · De la organización de la Secretaría
 
 #### Capítulo I · De la Estructura Organizacional de la Secretaría
+
+###### Artículo 7.
 
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
@@ -184,8 +186,6 @@ La Secretaría deberá ejercer y controlar la coordinación en materia de Seguri
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
-###### Artículo 7.
 
 La Secretaría, para su funcionamiento, se organizará de la forma siguiente:
 
@@ -311,43 +311,45 @@ VI. Comisión del Servicio Profesional de Carrera.
 
 #### Capítulo II · De las Unidades de Apoyo al Secretario
 
+###### Artículo 8.
+
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 *REFORMA PUBLICADA EN EL P.O. NO 370, DE FECHA 09 DE OCTUBRE DEL 2024*
 
 (SE DEROGA MEDIANTE P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025)
 
-###### Artículo 8.
-
 \- Se deroga.
 
-*REFORMA PUBLICADA EN EL P.O. NO 370, DE FECHA 09 DE OCTUBRE DEL 2024*
-
 ###### Artículo 9.
+
+*REFORMA PUBLICADA EN EL P.O. NO 370, DE FECHA 09 DE OCTUBRE DEL 2024*
 
 La Coordinación Técnica de la Secretaría es el órgano técnico operativo, colaborador inmediato del Secretario, a quien auxilia en las funciones de organización, planeación, preparación y conducción de las operaciones y los asuntos relacionados con la Seguridad Pública y la Reinserción Social, al mando de un Comisario Jefe denominado Coordinador Técnico.
 
 Este órgano transforma las decisiones y órdenes del Secretario en directivas, instrucciones, planes operativos y órdenes generales de operación, según sea el caso, verificando su más estricto cumplimiento. Para las disposiciones de formación y operación la Coordinación Técnica se atenderá a la presente Ley, su Reglamento y manual de operación correspondiente.
 
+###### Artículo 10.
+
 *REFORMA PUBLICADA EN EL P.O. NO 370, DE FECHA 09 DE OCTUBRE DEL 2024*
 
 *REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
 
-###### Artículo 10.
-
 La Coordinación Técnica para su funcionamiento estará conformada por cuatro aspectos fundamentales para la toma de decisiones: personal, información, operaciones, adiestramiento y logística; cada aspecto estará a cargo de un elemento operativo o de servicio con grado de inspector.
-
-*REFORMA PUBLICADA EN EL P.O. NO 370, DE FECHA 09 DE OCTUBRE DEL 2024*
 
 ###### Artículo 11.
 
-La Coordinación Técnica podrá integrar los aspectos que se requieran y especializarlas en asuntos específicos a fin de estar en condiciones de cumplir con las exigencias del Secretario en materia de asesoría e información.
+*REFORMA PUBLICADA EN EL P.O. NO 370, DE FECHA 09 DE OCTUBRE DEL 2024*
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
+La Coordinación Técnica podrá integrar los aspectos que se requieran y especializarlas en asuntos específicos a fin de estar en condiciones de cumplir con las exigencias del Secretario en materia de asesoría e información.
 
 ###### Artículo 12.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
+
 El Secretario podrá, en su caso y mediante acuerdo por escrito, delegar funciones en materia de Seguridad Pública, operación y control de las Guardias Estatales Preventivas; sin menoscabo del control central de las mismas que ejerce el Titular; estando en todo momento en capacidad de retirar las facultades asignadas si así lo determina.
+
+###### Artículo 13.
 
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
@@ -357,17 +359,17 @@ El Secretario podrá, en su caso y mediante acuerdo por escrito, delegar funcion
 
 *REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
-###### Artículo 13.
-
 De conformidad con el inciso a) de la fracción III del artículo 7 de la presente Ley, el titular de la Subsecretaría de Seguridad del Pueblo, tendrá las facultades y obligaciones conferidas en la presente Ley, su reglamento y demás disposiciones legales aplicables.
+
+###### Artículo 13 Bis.
 
 (ADICIÓN PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015)
 
 *REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
 
-###### Artículo 13 Bis.
-
 De conformidad con el inciso b) de la fracción III del artículo 7 de la presente Ley, el titular de la Subsecretaría de Inteligencia e Investigación Policial, tendrá las facultades y obligaciones conferidas en la presente Ley, su reglamento, la Ley de Seguridad Privada para el Estado de Chiapas y demás disposiciones legales aplicables.
+
+###### Artículo 14.
 
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
@@ -375,19 +377,17 @@ De conformidad con el inciso b) de la fracción III del artículo 7 de la presen
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
-###### Artículo 14.
-
 De conformidad con el inciso c) de la fracción III del artículo 7 de la presente Ley, el titular de la Subsecretaría Vial Preventiva y de Turismo, tendrá las facultades y obligaciones conferidas en la presente Ley, su reglamento, y demás disposiciones legales aplicables.
-
-*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 ###### Artículo 15.
 
+*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
+
 De conformidad con el inciso d) de la fracción III del artículo 7 de la presente Ley, el titular de la Subsecretaría de Ejecución de Sanciones Penales y Medidas de Seguridad, tendrá las facultades y obligaciones conferidas en la presente Ley, su reglamento, el Código de Ejecución de Sanciones Penales y Medidas de Libertad Anticipada y demás disposiciones legales aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
-
 ###### Artículo 16.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 La Coordinación General de Administración y Finanzas es la responsable de planear, programar, organizar, supervisar y evaluar el desarrollo de las actividades de las Unidades Administrativas adscritas a la Coordinación.
 
@@ -407,11 +407,13 @@ Para la formación y operación de las Unidades de Apoyo a la Secretaría se ate
 
 #### Capítulo IV · De las Comisiones
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013*
-
 ###### Artículo 19.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013*
+
 La Comisión de Honor y Justicia de la Secretaría, será la encargada de conocer, mediante los procedimientos señalados en la Ley y en su propio Reglamento, de las conductas en que incurran los integrantes de la Secretaría, así como, en caso de ser procedente, se sancionará con su separación o remoción.
+
+###### Artículo 20.
 
 *REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
@@ -419,13 +421,13 @@ La Comisión de Honor y Justicia de la Secretaría, será la encargada de conoce
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 056 2DA. SECC. DE FECHA 18 DE SEPTIEMBRE DEL 2019*
 
-###### Artículo 20.
-
 La Comisión del Servicio Profesional de Carrera, será la encargada de conocer sobre los procedimientos de reclutamiento, selección, ingreso, formación, certificación, permanencia, evaluación, promoción y reconocimiento de los integrantes de la Secretaría.
+
+#### Capítulo V · De los Órganos Desconcentrados
 
 (ADICIÓN PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013)
 
-#### Capítulo V · De los Órganos Desconcentrados
+###### Artículo 20 Bis.
 
 (ADICIÓN PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013)
 
@@ -433,27 +435,25 @@ La Comisión del Servicio Profesional de Carrera, será la encargada de conocer 
 
 *REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
-###### Artículo 20 Bis.
-
 La Universidad es un Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría, con plena autonomía administrativa, presupuestaria, técnica, de gestión y de ejecución, con facultades de decisión y promoción en materia de capacitación y adiestramiento policial, mismo que atenderá los asuntos que su Decreto de Creación, Reglamento Interior y la normatividad aplicable le confieren.
 
 El objeto fundamental de la Universidad es coordinar su funcionamiento, planear, organizar, dirigir y aplicar los planes y programas de estudio y de investigación; así como preparar e impartir cursos de capacitación, adiestramiento continuo, y actualización profesional, dirigido al personal operativo y de servicios que integran la Secretaría, las Instituciones de Seguridad Pública y los prestadores de servicios de seguridad privada.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ### Título Tercero · De los Integrantes de la Secretaría
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 #### Capítulo único · De las obligaciones y características especiales
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 21.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Se entiende por integrante a todo aquel personal que desempeña una función en cualquiera de las áreas de la Secretaría.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 22.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Con el objeto de garantizar el cumplimiento de los principios constitucionales de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, los integrantes de la Secretaría se sujetarán a las siguientes obligaciones:
 
@@ -521,9 +521,9 @@ XXVIII. No permitir que personas ajenas a sus instituciones realicen actos inher
 
 XXIX. Los demás que establezcan las disposiciones legales aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 23.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Además de lo señalado en el artículo anterior, los integrantes de la Secretaría tendrán específicamente las obligaciones siguientes:
 
@@ -557,13 +557,13 @@ XII. Las demás que establezcan las disposiciones legales aplicables.
 
 ### Titulo Cuarto · Del Régimen Interno
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 #### Capítulo I · El Servicio
 
 *REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 ###### Artículo 24.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Se entiende por servicio lo plasmado en el artículo 3 fracción VIII de la presente ley y deberá ser desempeñado bajo los principios previstos en el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -665,15 +665,15 @@ XV. Se Deroga.
 
 XVI. Las demás que establezcan las disposiciones legales aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
-
 ###### Artículo 27.
+
+*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 Los integrantes de la Secretaría contaran con un historial en el cual se anotarán los detalles correspondientes al servicio como comisiones, incapacidades, ascensos, recompensas, correctivos disciplinarios, adscripciones, cambios de sector y oficina.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013*
-
 ###### Artículo 28.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013*
 
 Serán motivos de terminación del servicio de los integrantes de la Secretaría los siguientes:
 
@@ -697,15 +697,15 @@ c) Jubilación o Retiro.
 
 Al concluir el servicio el integrante deberá entregar al funcionario designado para tal efecto, toda la información, documentación, equipo, materiales, identificaciones, valores u otros recursos que hayan sido puestos bajo su responsabilidad o custodia mediante acta de entrega recepción.
 
-*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
-
 ###### Artículo 29.
+
+*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 Los integrantes de la Secretaría, se sujetarán a los periodos y rol de vacaciones que haya autorizado el titular de la Secretaría, previa presentación del proyecto por parte de la Subsecretaría o unidad responsable.
 
-*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
-
 ###### Artículo 30.
+
+*REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
 La seguridad social para los integrantes de la Secretaría deberá garantizar, al menos, las prestaciones previstas para los trabajadores en materia de seguridad social de acuerdo a lo previsto en el artículo 123, apartado B, fracción XIII, segundo párrafo, de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -725,11 +725,11 @@ La Comisión del Servicio Profesional de Carrera Policial es la responsable de e
 
 Los procedimientos y las demás reglas de aplicación de cada comisión serán establecidos en los reglamentos y manuales de operación respectivos.
 
+###### Artículo 32.
+
 *REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
-
-###### Artículo 32.
 
 La disciplina de los Integrantes de la Secretaría, se fundamenta en los principios de legalidad, lealtad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos y garantías constitucionales, en la capacidad de mandar y obedecer y tiene como objetivo fundamental el cumplimiento de las ordenes y misiones que las Instituciones Policiales tienen encomendadas; anteponiendo en todo momento el interés colectivo del pueblo chiapaneco a cualquier interés personal.
 
@@ -747,9 +747,9 @@ Se entiende por correctivo disciplinario a la sanción que se impone a un integr
 
 El correctivo disciplinario deberá contener el motivo y fundamento de la falta, así como la fecha y hora, el grado y número de orden y nombre del infractor y del superior que le impone el correctivo, así como los demás requisitos señalados en el Reglamento de esta Ley.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 36.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 El sistema disciplinario de la Secretaría contempla para faltas disciplinarias graves y muy graves, las sanciones siguientes:
 
@@ -781,9 +781,9 @@ En todo caso, la sanción deberá registrarse en las bases de datos y de persona
 
 #### Capítulo III · Del Escalafón Jerárquico, Reconocimientos y Estímulos
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 039, DE FECHA 07 DE MAYO DEL 2025*
-
 ###### Artículo 37.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NO 039, DE FECHA 07 DE MAYO DEL 2025*
 
 La Secretaría estará a cargo del Secretario, quien tendrá el mando de las Instituciones policiales; el personal que labora estará sujeto al escalafón jerárquico correspondiente dentro de las categorías de escala siguientes:
 
@@ -795,9 +795,9 @@ III. Inspectores.
 
 IV. Comisarios.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 039, DE FECHA 07 DE MAYO DEL 2025*
-
 ###### Artículo 38.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NO 039, DE FECHA 07 DE MAYO DEL 2025*
 
 El escalafón jerárquico estará compuesto por los grados siguientes:
 
@@ -839,9 +839,9 @@ c) Guardia Tercero.
 
 d) Guardia.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 39.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 La forma de ascender dentro del escalafón jerárquico será únicamente por los modelos de promoción que establezca la Secretaría; la promoción es el acto mediante el cual se otorga a los integrantes, el grado inmediato superior al que ostenten, dentro del orden jerárquico previsto en esta Ley, en tal caso, dicha promoción sólo podrá conferirse atendiendo a la normatividad aplicable y cuando exista una vacante para la categoría jerárquica superior inmediata correspondiente a su grado; al personal que sea promovido, le será ratificada su nueva categoría jerárquica mediante la expedición de patente de grado el cual estará firmado por el Titular de la Secretaría y portara sello oficial a fin de que haga la constancia respectiva.
 
@@ -849,9 +849,9 @@ La forma de ascender dentro del escalafón jerárquico será únicamente por los
 
 Para ocupar un grado dentro de la Secretaría, se deberán reunir los requisitos establecidos por la normatividad vigente especializada en la materia.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
 ###### Artículo 40.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
 El orden de las categorías jerárquicas y grado máximo al que puede acceder el personal estará limitado a:
 
@@ -859,9 +859,9 @@ I. Las áreas operativas, de Guardia a Secretario.
 
 II. Las áreas de servicios, de Guardia a Comisario General.
 
-*Reforma Publicada en el P.O. No 214 Tercera sección de fecha 16 de diciembre del 2015*
-
 ###### Artículo 41.
+
+*Reforma Publicada en el P.O. No 214 Tercera sección de fecha 16 de diciembre del 2015*
 
 Los integrantes de la Secretaría, podrán hacerse acreedores a los siguientes reconocimientos y/o condecoraciones:
 
@@ -901,25 +901,25 @@ IX. Mérito Deportivo.
 
 El Desarrollo Policial es un conjunto integral de reglas y procesos debidamente estructurados y enlazados entre sí que comprenden la Carrera Policial, los esquemas de profesionalización, la certificación y el régimen disciplinario de los integrantes y tiene por objeto garantizar el desarrollo institucional, la estabilidad, la seguridad y la igualdad de oportunidades de los mismos; elevar la profesionalización, fomentar la vocación de servicio y el sentido de pertenencia, así como garantizar el cumplimiento de los principios constitucionales y los consagrados en esta Ley.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 43.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Las relaciones jurídicas entre la Secretaría y sus integrantes se rigen por el apartado B, del artículo 123, de la Constitución Política de los Estados Unidos Mexicanos, la presente Ley y demás disposiciones legales aplicables.
 
 Todos los servidores públicos adscritos a la Secretaría que no pertenezcan a la Carrera Policial, se considerarán trabajadores de confianza. Los efectos de su nombramiento se podrán dar por terminados en cualquier momento, de conformidad con las disposiciones aplicables, y en caso de que no acrediten las evaluaciones de control de confianza.
 
+###### Artículo 44.
+
 *REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013*
 
-###### Artículo 44.
-
 Los integrantes de la Secretaría podrán ser separados de sus cargos, si no cumplen con los requisitos que las leyes vigentes en el momento del acto señalen para permanecer en dichas instituciones, o removidos por incurrir en responsabilidad en el desempeño de sus funciones y mediante procedimiento disciplinario ante la Comisión de Honor y Justicia, por las conductas previstas en su reglamento correspondiente, atendiendo en cuanto a la forma de terminación del servicio, lo dispuesto por el párrafo segundo de la fracción XIII, del Apartado B, del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos; procediendo en su caso, el registro correspondiente ante el Registro Nacional de Personal de las Instituciones de Seguridad Pública.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
 ###### Artículo 45.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
 Las Guardias Preventivas del Estado, para el mejor cumplimiento de sus objetivos, desarrollarán, cuando menos, las siguientes funciones:
 
@@ -931,9 +931,9 @@ III. Reacción: a efectos de garantizar, mantener y restablecer el orden y la pa
 
 #### Capítulo II · De la Carrera Policial
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 46.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 La Carrera Policial es el sistema de carácter obligatorio y permanente, conforme al cual se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, formación, certificación, permanencia, evaluación, promoción y reconocimiento; así como la separación o baja del servicio de los integrantes de la Secretaría.
 
@@ -1005,9 +1005,9 @@ XII. La Carrera Policial es independiente de los nombramientos para desempeñar 
 
 XIII. En términos de las disposiciones aplicables, el Secretario podrá designar a los integrantes en cargos administrativos o de Dirección de la estructura orgánica de la Secretaría; asimismo, podrá relevarlos libremente, respetando su grado policial y derecho inherente a la Carrera Policial.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 49.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Las instancias responsables del Servicio de Carrera Policial fomentarán la vocación de servicio, mediante la promoción y permanencia en la Secretaría para satisfacer las expectativas de desarrollo profesional de sus integrantes.
 
@@ -1023,21 +1023,21 @@ Las promociones sólo podrán conferirse atendiendo a la normatividad aplicable,
 
 Al personal que sea promovido, le será ratificada su nueva categoría jerárquica mediante la expedición de la constancia de grado correspondiente.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 53.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Para ocupar un grado dentro de la Secretaría, se deberán reunir los requisitos establecidos por esta Ley y las disposiciones normativas aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 54.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 Se considera escala de rangos policiales a la relación que contiene a todos los integrantes y los ordena en forma descendente de acuerdo a su categoría, jerarquía, división, servicio, antigüedad y demás elementos pertinentes.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
 ###### Artículo 55.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
 La antigüedad se clasificará y computará para cada uno de los integrantes de las Guardias Preventivas del Estado, de la siguiente forma:
 
@@ -1053,17 +1053,17 @@ La antigüedad contará hasta el momento en que esta calidad deba determinarse p
 
 La conclusión del servicio de un integrante es la terminación de su nombramiento o la cesación de sus efectos legales por las causas señaladas en ésta Ley.
 
+###### Artículo 57.
+
 *REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
-###### Artículo 57.
-
 Los integrantes que hayan alcanzado la edad límite para la permanencia, además de aquellos que por razones de salud o discapacidad desempeñen su servicio en áreas operativas, podrán ser reubicados, en otras áreas de servicios de la Secretaría.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
 ###### Artículo 58.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
 La certificación es el proceso mediante el cual los integrantes de las Guardias Estatales Preventivas se someten a las evaluaciones periódicas establecidas por el Centro Estatal de Control de Confianza Certificado, para comprobar el cumplimiento de los perfiles de personalidad, éticos, socioeconómicos y médicos, en los procedimientos de ingreso, promoción y permanencia.
 
@@ -1093,9 +1093,9 @@ f) Cumplimiento de los deberes establecidos en esta Ley.
 
 #### Capítulo III · De la Profesionalización del Personal de la Secretaría
 
-*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
-
 ###### Artículo 60.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 La Profesionalización es el proceso permanente y progresivo de formación que se integra por las etapas de formación inicial, actualización, promoción, especialización y alta dirección, para desarrollar al máximo las competencias, capacidades y habilidades de los integrantes.
 
@@ -1227,11 +1227,11 @@ IV. El acompañamiento y/o canalización a la instancia correspondiente, cuando 
 
 V. Otras, en los términos del artículo 20 de la Constitución Política de los Estados Unidos Mexicanos y la Legislación Local.
 
+###### Artículo 78.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 343-2ª. SECC. TOMO III DE FECHA 24 DE ENERO DE 2018*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
-
-###### Artículo 78.
 
 Las Guardias Estatales Preventivas, las áreas de vinculación ministerial, atención a víctimas y servicios médicos de la Secretaría, así como todas las que están en primer contacto con la víctima procuraran la vinculación de la misma a un área especializada en su atención, garantizando siempre un enfoque transversal de género y diferencial, durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de necesidad inmediata, con plena observancia a los derechos humanos.
 

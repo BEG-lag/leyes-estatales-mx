@@ -247,9 +247,9 @@ Las resoluciones que emita el Comité, con base en este artículo, se aplicarán
 
 El Comité podrá eximir de la obligación de inscribirse previamente en el Padrón de Proveedores de la Administración Pública Estatal y de registrar los precios máximos de venta, a las personas físicas o morales que provean artículos perecederos, o cuando se trate de adquisiciones de carácter urgente, debidamente comprobado.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 En las adquisiciones de mercancías, materias primas y bienes muebles, tanto de las dependencias del Poder Ejecutivo del Estado, de los ayuntamientos y demás sujetos obligados de esta Ley, preferirán como proveedores, en igualdad de circunstancias, a las empresas del sector social de la economía local, tales como las micro, pequeñas y medianas empresas, sociedades cooperativas, empresas ejidales y personas físicas, establecidas en el Estado.
 

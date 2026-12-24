@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · DE LOS OBJETIVOS Y DE LAS DEFINICIONES
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 1º.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La presente ley es reglamentaria del artículo 172 de la Constitución Política del Estado de Coahuila de Zaragoza, de orden público e interés social, así como de observancia general en la entidad y tiene por objeto establecer las bases jurídicas necesarias para:
 
@@ -72,9 +72,9 @@ V.- El establecimiento de museos, zonas de demostración, zoológicos, jardines 
 
 VI.- (DEROGADA, P.O. 24 DE JULIO DE 2020)
 
-*REFORMADO, P.O. 12 DE DICIEMBRE DE 2025*
-
 ###### ARTICULO 3º.
+
+*REFORMADO, P.O. 12 DE DICIEMBRE DE 2025*
 
 Para los efectos de esta ley se entiende por:
 
@@ -256,17 +256,17 @@ Las autoridades encargadas de la aplicación de esta ley, podrán solicitar ases
 
 Para la interpretación y aplicación de las disposiciones previstas en la presente ley se aplicarán, en forma supletoria, las disposiciones contenidas en otras leyes estatales u ordenamientos municipales sobre cuestiones específicas, relacionadas con las materias que regula este ordenamiento.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 5° BIS.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para el inicio, continuación o conclusión de los trámites o procedimientos establecidos en esta ley, los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la dependencia, entidad u organismo de la Administración Pública Estatal o Municipal ante la que se realicen los trámites o procedimientos correspondientes, siempre y cuando señalen los datos de identificación del escrito en el que se citaron o con el que se acompañaron y el nuevo trámite o procedimiento lo realicen ante la propia dependencia, entidad u organismo, aún y cuando se hayan entregado ante otra unidad administrativa de la misma dependencia, entidad u organismo, excepto cuando un procedimiento se tenga que dar vista a terceros.
 
 Los interesados deberán señalar los datos de identificación de las licencias, autorizaciones, permisos y, en general de cualquier documento expedido por la dependencia, entidad u organismo de la Administración Pública Estatal o Municipal ante la que se realicen los trámites o procedimientos, sin que sea necesario hacer entrega del documento original o copia de los mismos.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 5° BIS 1.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 En los trámites y procedimientos establecidos en la presente ley, la dependencia estatal o municipal, entidad u organismo competente, deberá resolver lo conducente en un plazo no mayor a treinta días hábiles, salvo que en otra disposición legal o administrativa de carácter general se establezca otro plazo para algún supuesto en particular.
 
@@ -274,9 +274,9 @@ Transcurrido el plazo aplicable, sin que se haya dictado resolución por la auto
 
 A petición del interesado, se deberá expedir constancia de tal circunstancia dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante quien deba resolver.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 5° BIS 2.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Las licencias, autorizaciones o permisos establecidos en la presente ley, otorgados por la dependencia estatal o municipal, entidad u organismo competente, se entenderán refrendados, renovados o revalidados con la presentación del pago de los derechos correspondientes.
 
@@ -398,9 +398,9 @@ XIII.- Vigilar en el ámbito de su competencia el debido cumplimiento de las nor
 
 XIV.- Las demás que las disposiciones legales le atribuyan.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Además, la Secretaría, tendrá las siguientes atribuciones:
 
@@ -504,9 +504,9 @@ XXXVIII. Vigilar que los establecimientos cumplan con las disposiciones referent
 
 XXXIX. Las demás que las disposiciones legales le atribuyan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE JULIO DE 2019) (REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE JULIO DE 2019) (REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
 
 Para lo dispuesto en esta ley, los ayuntamientos tendrán las siguientes atribuciones:
 
@@ -598,9 +598,9 @@ XXVIII.- Atender los demás asuntos que en materia de preservación del equilibr
 
 ##### SECCION II · De la Coordinación de Competencias entre el Estado y los Municipios
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 12.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
 
 El Ejecutivo del Estado podrá celebrar convenios o acuerdos de coordinación y ejecución con los gobiernos federal y municipal, con la participación, en su caso, de los sectores de la sociedad, a fin de cumplir con los objetivos de la presente ley, así como con las siguientes funciones relativas a:
 
@@ -618,9 +618,9 @@ VI.- La realización de acciones operativas tendientes a cumplir con los fines p
 
 VII.- La realización de acciones para la vigilancia del cumplimiento de las disposiciones de la LGEEPA.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
 
 El Ejecutivo del Estado y las autoridades competentes de los municipios podrán celebrar acuerdos de coordinación para la realización de acciones conjuntas en materia de educación, conservación y desarrollo ecológico y protección al ambiente.
 
@@ -634,23 +634,23 @@ El Estado y los municipios podrán suscribir convenios de concertación con los 
 
 El Ejecutivo del Estado coordinará la participación de las dependencias y entidades de la Administración Pública Estatal, en la atención de los asuntos materia de esta ley, particularmente cuando se trate de la prevención y el control de contingencias ambientales y emergencias ecológicas y, de la formulación de planes y programas de conservación ecológica y protección al ambiente, de alcance general en la entidad.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
 
 Para el debido cumplimiento de las disposiciones de esta ley, el Ejecutivo del Estado y los ayuntamientos deberán asegurar que en los acuerdos de coordinación se establezcan condiciones que faciliten el proceso de federalización de facultades y recursos financieros a los municipios.
 
 En todo caso, el proceso deberá ir acompañada de la asignación de los recursos financieros para el cumplimiento de la función respectiva y cumplir con los demás requisitos que establece la Constitución Política del Estado.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
 
 El Ejecutivo del Estado podrá suscribir con otros estados de la República convenios o acuerdos de coordinación y colaboración administrativa, con el propósito de atender y resolver problemas ambientales comunes y ejercer sus atribuciones a través de las instancias que al efecto determinen, atendiendo a lo dispuesto en las leyes locales que resulten aplicables. Las mismas facultades podrán ejercer los ayuntamientos entre sí o con otros de entidades federativas diferentes, de conformidad con lo que establezcan las disposiciones aplicables.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 17.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
 
 Los convenios o acuerdos de coordinación que suscriba el Ejecutivo del Estado, con los gobiernos federal, de otros estados y de los municipios, deberán sujetarse a las siguientes bases:
 
@@ -726,9 +726,9 @@ Para tal efecto se promoverá la participación de las instituciones de educaci�
 
 El Plan de Desarrollo Municipal deberá incorporar la política ambiental, en los términos previstos en esta ley.
 
-*ADICIONADO, P.O. 05 DE ENERO DE 2018*
-
 ###### ARTICULO 20 BIS.
+
+*ADICIONADO, P.O. 05 DE ENERO DE 2018*
 
 Las instituciones y órganos del poder ejecutivo, legislativo, y judicial pertenecientes al orden estatal, expedirán sus manuales de sistemas de manejo ambiental, que tendrán por objeto el ser una herramienta que guie hacia la optimización de los recursos materiales y energéticos que se utilicen en el desempeño diario de sus funciones administrativas y operativas, con el fin de reducir costos ambientales y financieros.
 
@@ -884,9 +884,9 @@ VII.- Para la elaboración del Ordenamiento Ecológico municipal, en los términ
 
 del Desarrollo Estatal
 
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
 
 En la planeación del desarrollo estatal y municipal y en la realización de obras o actividades de carácter público, las dependencias y entidades de la administración pública estatal y municipal, observarán los criterios ecológicos establecidos en esta ley y demás disposiciones que de ella emanen.
 
@@ -1004,9 +1004,9 @@ VIII.- La delimitación del crecimiento urbano mediante la creación de áreas v
 
 ##### SECCION VI · De la Evaluación del Impacto Ambiental
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La evaluación del impacto ambiental, es el procedimiento a través del cual la Secretaría establece las condiciones a que se sujetará la realización de obras y actividades que puedan causar desequilibrio ecológico o rebasar los límites y condiciones establecidos en las disposiciones aplicables para proteger el ambiente y preservar y restaurar los ecosistemas, a fin de evitar o reducir al mínimo sus efectos negativos sobre el ambiente. Para ello, en los casos que determine el reglamento que al efecto se expida, quienes pretendan llevar a cabo alguna de las siguientes obras o actividades, requerirán previamente la autorización en materia de impacto ambiental de la Secretaría:
 
@@ -1034,9 +1034,9 @@ El reglamento de la presente ley determinará las obras o actividades a que se r
 
 Para los efectos a que se refiere la fracción VIII del presente artículo la Secretaría notificará a los Interesados la determinación para que sometan al procedimiento de evaluación de impacto ambiental la obra o actividad que corresponda explicando las razones que lo justifiquen con el propósito de que aquéllos presenten los informes, dictámenes y consideraciones que juzguen convenientes, en un plazo no mayor a diez días hábiles contados a partir de dicha notificación. Una vez recibida la documentación de los interesados, la Secretaría, en un plazo no mayor de veinte días hábiles, les comunicará si procede o no la presentación de una manifestación de impacto ambiental, así como la modalidad y el plazo para hacerlo. En caso de que la Secretaría no emita la comunicación correspondiente dentro del plazo señalado, se entenderá que no es necesaria la presentación de una manifestación de impacto ambiental.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Para obtener la autorización a que se refiere el artículo 38 de esta ley, los interesados deberán presentar a la Secretaría, una manifestación de Impacto ambiental, la cual deberá contener, por lo menos, una descripción de los posibles efectos en el o los ecosistemas que pudieran ser afectados por la obra o actividad de que se trate, considerando el conjunto de los elementos que conforman dichos ecosistemas, así como las medidas preventivas, de mitigación y las demás necesarias para evitar y reducir al mínimo los efectos negativos sobre el ambiente.
 
@@ -1058,9 +1058,9 @@ III.- Los interesados consideren que la obra o actividad que pretenda llevar a c
 
 En los casos anteriores, la Secretaría una vez analizado el informe preventivo, determinará, en un plazo no mayor de veinte días hábiles, si se requiere la presentación de una manifestación de impacto ambiental en algunas de las modalidades previstas en el reglamento de la presente ley, o si se está en alguno de los supuestos señalados.
 
-*REFORMADA, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 41.
+
+*REFORMADA, P.O. 15 DE DICIEMBRE DE 2006*
 
 Una vez que la Secretaría reciba una manifestación de impacto ambiental e integre el expediente a que se refiere la presente ley, la pondrá a disposición del público, con el fin de que pueda ser consultada por cualquier persona.
 
@@ -1088,9 +1088,9 @@ IV.- Cualquier interesado, dentro del plazo de veinte días hábiles contados a 
 
 V.- La Secretaría agregará las observaciones realizadas por los interesados al expediente respectivo y consignará, en la resolución que emita, el proceso de consulta pública realizado y los resultados de las observaciones y propuestas que por escrito se hayan formulado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Una vez presentada la manifestación de impacto ambiental, la Secretaría en un plazo no mayor a diez días hábiles integrará el expediente respectivo para lo cual revisará que la solicitud se ajuste a las formalidades previstas en esta ley, su reglamento, normas oficiales mexicanas y demás información que resulten aplicables, para posteriormente iniciar con el procedimiento de evaluación.
 
@@ -1120,9 +1120,9 @@ La Dirección podrá exigir el otorgamiento de seguros o garantías respecto del
 
 La resolución de la Dirección sólo se referirá a los aspectos ambientales de las obras y actividades de que se trate.
 
-*REFORMADO P.O. 1 DE MAYO DE 2015*
-
 ###### ARTICULO 43.
+
+*REFORMADO P.O. 1 DE MAYO DE 2015*
 
 La Secretaría, dentro del plazo de cinco días hábiles contados a partir de la recepción de la manifestación de impacto ambiental, deberá emitir la resolución correspondiente.
 
@@ -1136,17 +1136,17 @@ Excepcionalmente, cuando por la complejidad y las dimensiones de una obra o acti
 
 Los interesados en la realización de las obras o actividades reguladas en esta sección, deberán sujetarse a las condiciones y limitaciones que señale la autorización respectiva.
 
-*REFORMADO P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 45.
+
+*REFORMADO P.O. 15 DE DICIEMBRE DE 2006*
 
 Las personas que presten servicios de impacto ambiental, serán responsables ante la Secretaría de los informes preventivos y manifestaciones de impacto ambiental que elaboren y declararán bajo protesta de decir verdad que dichos informes incorporan las mejores técnicas y metodologías existentes, así como la información y medidas de prevención y mitigación más efectivas.
 
 Así mismo, los informes preventivos y las manifestaciones de impacto ambiental podrán ser presentados por los interesados, instituciones de investigación, colegios o asociaciones profesionales, en este caso la responsabilidad respecto del contenido del documento corresponderá a quien lo suscriba.
 
-*REFORMADO P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 46.
+
+*REFORMADO P.O. 15 DE DICIEMBRE DE 2006*
 
 Las obras o actividades de competencia estatal no comprendidas en el articulo 38 de esta ley cuando por su ubicación, dimensiones o características produzcan impactos ambientales significativos sobre el medio ambiente en los términos previstos en la presente ley serán evaluados por la Secretaría oyendo la opinión y con la participación de las autoridades municipales respectivas.
 
@@ -1162,9 +1162,9 @@ Cuando las obras o actividades señaladas en el artículo 38 de esta ley requier
 
 Así mismo, la Secretaría, a solicitud del promovente, integrará a la autorización en materia de impacto ambiental, los demás permisos, licencias y autorizaciones de su competencia, que se requieran para la realización de las obras y actividades a que se refiere este artículo.
 
-*REFORMADO P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 48.
+
+*REFORMADO P.O. 15 DE DICIEMBRE DE 2006*
 
 La Dirección podrá solicitar asistencia técnica a la Secretaría de Medio Ambiente y Recursos Naturales, cuando se trate de la evaluación de manifestaciones de impacto ambiental.
 
@@ -1208,9 +1208,9 @@ V.- Promoverá la creación de centros regionales de apoyo a la mediana y peque�
 
 VI.- Convendrá o concertará con personas físicas o morales, públicas o privadas, la realización de auditorías ambientales.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría pondrá a disposición de quienes resulten o puedan resultar directamente afectados, los programas preventivos y correctivos derivados de las auditorías ambientales, así como el diagnóstico básico del cual derivan.
 
@@ -1218,23 +1218,23 @@ En todo caso, deberán observarse las disposiciones legales relativas a la confi
 
 ##### SECCION VIII · De la Educación Ambiental e Investigación
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría y los ayuntamientos propiciarán el fortalecimiento de la conciencia ambiental, a través de los medios de comunicación masiva, a fin de difundir la problemática ambiental de la entidad y sus posibles alternativas de solución.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría y los ayuntamientos, en sus correspondientes ámbitos de competencia, fomentarán la realización de investigaciones científicas y promoverán programas para el desarrollo de técnicas y procedimientos que permitan prevenir, controlar y abatir la contaminación, así como propiciar el aprovechamiento racional de los recursos y proteger los ecosistemas.
 
 Para tal efecto, se podrán celebrar convenios con instituciones de educación superior, centros de investigación, instituciones del sector social y privado, investigadores y especialistas en la materia.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 54.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
 
 El Ejecutivo del Estado y, en su caso, los municipios, por conducto de las autoridades competentes, llevarán a cabo las siguientes actividades con el fin de impulsar la educación ambiental en la entidad o en sus respectivas jurisdicciones:
 
@@ -1342,17 +1342,17 @@ Para efectos de lo establecido en el presente capítulo, el Ejecutivo del Estado
 
 En caso de que se emita una declaratoria sobre un área previamente declarada de protección de recursos naturales, deberá existir una coordinación entre el Estado y la Federación, respecto a las acciones a llevar a cabo y a los contenidos de los programas de manejo que para tal efecto se emitan.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 En el establecimiento, administración y manejo de las áreas naturales protegidas a que se refiere el artículo anterior, la Secretaría o las autoridades municipales, en sus respectivos ámbitos de competencia, promoverán la participación de los propietarios o poseedores de dichas áreas y demás organizaciones sociales, públicas y privadas, con objeto de propiciar el desarrollo integral de la comunidad y asegurar la protección y preservación de los ecosistemas y su biodiversidad.
 
 Para tal efecto, el Ejecutivo del Estado o las autoridades municipales, según corresponda, podrán suscribir con los interesados los convenios de concertación o acuerdos de coordinación que correspondan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MARZO DE 2016*
 
 En las áreas naturales protegidas quedará expresamente prohibido:
 
@@ -1376,41 +1376,41 @@ V.- Llevar a cabo la fundación de nuevos centros de población, fraccionamiento
 
 VI.- Ejecutar acciones que contravengan lo dispuesto por esta ley, así como aquellas prohibiciones que expresamente establezca la declaratoria respectiva, los planes de manejo y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2016*
 
 Las reservas naturales se constituirán en áreas biogeográficas relevantes a nivel estatal, representativas de uno o más ecosistemas no alterados significativamente por la acción del ser humano o que requieran ser conservados y restaurados, por los servicios ambientales que pudieran proveer y en las cuales habiten especies endémicas, amenazadas, de protección especial o en peligro de extinción.
 
 En ellas podrán realizarse actividades de protección, manejo, conservación y recuperación de sus recursos naturales, el incremento de su flora y fauna nativa, y autorizarse actividades relativas a la investigación científica, recreación, turismo de naturaleza sustentable, educación y cultura ambiental, de conformidad con lo que disponga la declaratoria respectiva, su programa de manejo y las demás disposiciones aplicables. Así mismo, podrá autorizarse el aprovechamiento de los recursos naturales que no alteren los ecosistemas presentes y no afecten los propósitos de conservación, sujetándose a las leyes y reglamentos aplicables, a las normas oficiales mexicanas, normas técnicas estatales, programas de ordenamiento territorial, ecológico y usos del suelo que al efecto se establezcan en la propia declaratoria.
 
-*REFORMADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2016*
 
 Los parques estatales podrán ser ubicados dentro y fuera de las manchas urbanas y se constituirán de uno o más sitios valorados por su belleza escénica, valor científico, de recreo, histórico, de servicios ambientales, por la existencia de flora y fauna, y que además tengan aptitud para el desarrollo de actividades de educación y cultura ambiental, recreativas, de esparcimiento y otras actividades análogas.
 
 En los parques estatales podrá permitirse la realización de actividades relacionadas con la protección y recuperación de recursos naturales y servicios ambientales, así como con la investigación, recreación, turismo de naturaleza sustentable, educación y cultura ambiental y, en general aquellas actividades que promuevan el bienestar social, el desarrollo sustentable, sin que pongan en riesgo las condiciones ambientales del sitio.
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61 BIS.
+
+*ADICIONADO, P.O. 8 DE MARZO DE 2016*
 
 Los entornos de conservación se establecerán en áreas que contengan uno o varios elementos naturales, que por su carácter único o excepcional, interés estético, valor histórico, cultural, antropológico o científico, se resuelva incorporar a un régimen de conservación, cuyo objeto sea el de proteger los bienes naturales, históricos, culturales, de infraestructura, de usos y costumbres y demás características de naturaleza análoga.
 
 En los entornos de conservación pueden realizarse actividades de carácter doméstico, comercial, económico, recreativo, social, educativo, cultural, de usos y costumbres y cualquier otra relacionada con el desarrollo social de las comunidades presentes en el sitio. Así mismo, se promoverán las actividades relacionadas a la conservación y recuperación de los recursos naturales, investigación científica, recreación, turismo de naturaleza sustentable, actividades de educación y cultura ambiental y demás de naturaleza análoga. Las actividades que se lleven a cabo, deberán observar lo previsto en la propia declaratoria, los planes y programas de desarrollo urbano estatales y municipales, de ordenamiento territorial, ordenamiento ecológico y demás disposiciones que resulten aplicables.
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61 BIS 1.
+
+*ADICIONADO, P.O. 8 DE MARZO DE 2016*
 
 Los sitios de protección de usos primarios se constituirán en aquellas zonas en las que se lleven a cabo actividades de carácter primario, tales como la ganadería extensiva, agricultura tradicional, aprovechamiento de recursos forestales y actividades cinegéticas relacionadas a valores ambientales, culturales, tradicionales o históricos, en las que se aprovechen recursos naturales de manera sustentable y continua, sin ocasionar alteraciones en los ecosistemas presentes.
 
 En los sitios de protección de usos primarios, se promoverá la continuidad de las actividades primarias que se lleven a cabo dentro de la misma, siempre y cuando sean esenciales para el desarrollo social, se promueva la permanencia de las prácticas tradicionales, culturales e históricas, además de que se lleven a cabo sin deteriorar los ecosistemas, modificar el paisaje de forma sustancial, ni causar impactos ambientales irreversibles en los elementos naturales que los conforman.
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61 BIS 2.
+
+*ADICIONADO, P.O. 8 DE MARZO DE 2016*
 
 Las reservas naturales voluntarias se constituirán en aquellas zonas en las que los propietarios promuevan esquemas de manejo, conservación y recuperación de los recursos naturales presentes.
 
@@ -1430,25 +1430,25 @@ Podrá autorizarse el aprovechamiento de los recursos naturales que no alteren l
 
 Se permitirá delimitar dentro de estas áreas, zonas de sacrificio en donde se desarrollen actividades extractivas o de uso de alto impacto.
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61 BIS 3.
+
+*ADICIONADO, P.O. 8 DE MARZO DE 2016*
 
 Los monumentos naturales estatales, se constituyen por uno o varios elementos naturales de singular valor paisajístico, histórico o geológico, que representen un símbolo de identidad o se considere emblemático para el Estado, razones por las cuales se resuelva incorporarlos a un régimen de protección especial.
 
 En los monumentos naturales estatales, podrán permitirse acciones de investigación, conservación, recuperación, recreación y turismo de naturaleza sustentable, en los casos que así se determine dentro del programa de manejo correspondiente y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61 BIS 4.
+
+*ADICIONADO, P.O. 8 DE MARZO DE 2016*
 
 Las zonas de conservación ecológica municipal, se constituirán en áreas biogeográficas relevantes a nivel municipal, fuera de las áreas urbanas, representativas de uno o más ecosistemas que requieran ser conservados y restaurados, por los servicios ambientales que pudieran proveer y en las cuales habiten especies de flora y fauna nativa de interés para la región.
 
 En ellas podrán realizarse las actividades que para tal efecto determinen las disposiciones de carácter local.
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 61 BIS 5.
+
+*ADICIONADO, P.O. 8 DE MARZO DE 2016*
 
 Los parques urbanos municipales se ubicarán dentro de las manchas urbanas y se constituirán de uno o más sitios valorados por su belleza escénica, valor científico, de recreo, histórico, de servicios ambientales, por la existencia de flora y fauna, y que además tengan aptitud para el desarrollo de actividades de educación y cultura ambiental, recreativas, de esparcimiento y otras actividades análogas.
 
@@ -1494,9 +1494,9 @@ III.- Organizaciones sociales públicas o privadas y demás personas físicas o 
 
 IV.- Universidades, centros de investigación, instituciones y organismos de los sectores público, social y privado interesados en el establecimiento, administración y vigilancia de áreas naturales protegidas.
 
-*REFORMADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2016*
 
 Las organizaciones sociales, públicas o privadas, y demás personas interesadas, podrán promover ante el Ejecutivo del Estado, el establecimiento, en terrenos de su propiedad o mediante contrato con terceros, de áreas naturales protegidas, cuando se trate de áreas destinadas a la conservación, protección y restauración de la biodiversidad bajo el esquema de reservas naturales voluntarias, en los términos del artículo 61 BIS 2.
 
@@ -1536,9 +1536,9 @@ Las medidas que el Ejecutivo estatal podrá imponer para la conservación y prot
 
 El Ejecutivo del Estado promoverá la elaboración de los programas de ordenamiento ecológico del territorio dentro y en las zonas de influencia de las áreas naturales protegidas, con el propósito de generar nuevos patrones de desarrollo regional acordes con objetivos de sustentabilidad.
 
-*REFORMADO, P.O. 8 DE MARZO DE 2016*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2016*
 
 Las declaratorias de las áreas naturales protegidas deberán publicarse en el Periódico Oficial del Gobierno del Estado, y deberán observarse los siguientes lineamientos:
 
@@ -1598,15 +1598,15 @@ El estado y los municipios, en el ámbito de sus respectivas competencias, podr�
 
 Los núcleos agrarios y demás propietarios o poseedores de los predios en los que se pretendan desarrollar las obras o actividades anteriormente señaladas, tendrán preferencia para obtener los permisos, concesiones y autorizaciones respectivos.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Si al declararse un área natural protegida se encuentra que en dicha área se realizan aprovechamientos de recursos naturales que causen o pudieren llegar a causar daños a los ecosistemas, el Ejecutivo del Estado, por conducto de la Secretaría o, en su caso, los municipios correspondientes, podrán promover ante las autoridades competentes la cancelación de los permisos, licencias, concesiones o autorizaciones que al efecto se hayan otorgado; o bien las modificaciones que se estimen necesarias.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 75.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría formulará dentro del plazo de un año contado a partir de la publicación de la declaratoria respectiva en el Periódico Oficial del Gobierno del Estado, el programa de manejo del área natural protegida de que se trate, dando participación a los habitantes, propietarios y poseedores de los predios en ella incluidos, a las demás dependencias y entidades competentes, a los gobiernos municipales, así como a organizaciones sociales, públicas o privadas y demás personas interesadas.
 
@@ -1636,9 +1636,9 @@ VII.- Las reglas de carácter administrativo a que se sujetarán las actividades
 
 El Ejecutivo del Estado deberá publicar en el Periódico Oficial del Gobierno del Estado un resumen del programa de manejo respectivo y el plano de localización del área.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 77.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE MARZO DE 2001*
 
 El Ejecutivo del Estado podrá, una vez que se cuente con el programa de manejo respectivo, otorgar a los gobiernos municipales así como a ejidos, comunidades agrarias, grupos y organizaciones sociales, empresariales y demás personas físicas o morales interesadas, la administración de las áreas naturales protegidas a que se refieren las fracciones I y II del artículo 57 de esta ley. Para tal efecto, se deberán suscribir los acuerdos o convenios que conforme a la legislación aplicable procedan.
 
@@ -1648,17 +1648,17 @@ Quienes en virtud de lo dispuesto en este artículo adquieran la responsabilidad
 
 El Ejecutivo del Estado, a través de la Secretaría, deberá supervisar y evaluar el cumplimiento de los acuerdos y convenios a que se refiere este precepto. Así mismo, deberá asegurarse que en las autorizaciones para la realización de actividades en áreas naturales protegidas de competencia estatal se observen las previsiones anteriormente señaladas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Ejecutivo del Estado, por conducto de la Secretaría, integrará el Registro Estatal de Áreas Naturales Protegidas, en donde deberán inscribirse los decretos mediante los cuales se declaren las áreas naturales protegidas de interés estatal y los instrumentos que los modifiquen. Deberán consignarse en dicho Registro, los datos de la inscripción de los decretos respectivos en las oficinas del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza que correspondan.
 
 Cualquier persona podrá consultar el Registro Estatal de Areas Naturales Protegidas, el cual deberá ser integrado al Sistema Nacional de Información Ambiental y de Recursos Naturales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Todos los actos, convenios y contratos relativos a la propiedad, posesión o cualquier derecho relacionado con bienes inmuebles ubicados en áreas naturales protegidas deberán contener referencia de la declaratoria correspondiente y de sus datos de inscripción en el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza.
 
@@ -1666,25 +1666,25 @@ Los notarios y cualesquiera otros fedatarios públicos sólo podrán autorizar l
 
 ##### SECCION IV · Del Sistema Estatal de Areas Naturales Protegidas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Ejecutivo del Estado integrará el Sistema Estatal de Áreas Naturales Protegidas, con el propósito de incluir en el mismo las áreas que por su biodiversidad y características ecológicas sean consideradas de especial relevancia en el estado. Así mismo, se consignarán en dicho sistema los datos a que se refiere el artículo 56 de la presente ley, contenidos en las declaratorias respectivas, así como su inscripción en el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza.
 
 La integración de áreas naturales protegidas de competencia estatal, al Sistema Estatal de Areas Naturales Protegidas, requerirá la previa opinión favorable del Consejo Estatal de Areas Naturales Protegidas.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 81.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Las dependencias y entidades de la administración pública estatal y los municipios, deberán considerar las previsiones contenidas en la presente ley y sus reglamentos, y las normas oficiales mexicanas así como de las normas técnicas estatales que se emitan que se expidan en la materia, en los decretos por los que se establezcan las áreas naturales protegidas y en los programas de manejo respectivos en sus programas y acciones que afecten el territorio de un área natural protegida de competencia estatal, así como en el otorgamiento de permisos, concesiones y autorizaciones para obras o actividades que se desarrollen en dichas áreas.
 
 #### CAPITULO II · DE LAS ZONAS DE RESTAURACION
 
-*REFORMADO, P.O. 8 DE MARZO DE 2016) (REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2016) (REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 El Ejecutivo del Estado, por conducto de la Secretaría, y en su caso, en coordinación con municipios, universidades y sociedad civil, podrá emitir la declaratoria de Zona de Restauración, en aquellas áreas en las que:
 
@@ -1698,9 +1698,9 @@ IV. Se presente cualquier otra actividad que implique una afectación grave a lo
 
 La declaratoria de las zonas de restauración, se emitirá con el propósito de que se lleven a cabo las acciones necesarias para la recuperación y restablecimiento de las condiciones que propicien la evolución y continuidad de los procesos naturales que en ella se desarrollaban, y provean de servicios ambientales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MARZO DE 2016) (ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTÍCULO 82 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MARZO DE 2016) (ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 El Ejecutivo del Estado, por conducto de la Secretaría, emitirá la declaratoria para el establecimiento de zonas de restauración, debiendo elaborar previamente los estudios que justifiquen dicha solicitud.
 
@@ -1730,9 +1730,9 @@ V. Los plazos para la ejecución del programa de restauración respectivo.
 
 Para el establecimiento de zonas de restauración deberán observarse lo previsto en los artículos 64, 65, 67, 68 fracción I, 69, 70, 71, 72, 73, 74, 75, 76 y 77 de esta ley y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 82 BIS 1.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Todos los actos y convenios relativos a la propiedad, posesión o cualquier otro derecho relacionado con bienes inmuebles ubicados en las zonas que fueren materia de las declaratorias a que se refiere el artículo 82 BIS quedarán sujetas a la aplicación de las modalidades previstas en las propias declaratorias.
 
@@ -1742,21 +1742,21 @@ Será nulo todo acto, convenio o contrato que contravenga lo establecido en la m
 
 #### CAPITULO III · DE LA FLORA Y FAUNA SILVESTRES
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 83.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 El Titular del Ejecutivo del Estado solicitará a la Secretaría de Medio Ambiente y Recursos Naturales del Gobierno Federal, que incluya dentro de sus programas de conservación de flora y fauna las especies de interés para el estado.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 84.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría, deberá promover y apoyar el manejo de la flora y fauna silvestres nativas, con base en el conocimiento biológico tradicional, y la información técnica, científica y económica, con el propósito de hacer un aprovechamiento sustentable de las especies. Así mismo, promoverá con los centros de investigación y enseñanza el estudio e investigación de especies nativas de interés para el estado.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 85.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría y las autoridades municipales, en el ámbito de sus respectivas competencias, regularán el trato digno y respetuoso que deberá darse a los animales.
 
@@ -1820,15 +1820,15 @@ El Ejecutivo del Estado podrá establecer zonas prioritarias de conservación ec
 
 NO RESERVADOS A LA FEDERACION
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 91.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Para el aprovechamiento de minerales o sustancias no reservadas a la Federación, que constituyan depósitos de naturaleza semejante a los componentes de los terrenos, tales como rocas o productos de su fragmentación, que sólo puedan utilizarse para la fabricación de materiales para la construcción u ornamento, se requerirá autorización previa de la Secretaría.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTÍCULO 92.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Quienes pretendan llevar a cabo las actividades de exploración, explotación y aprovechamiento de los recursos objeto del presente capitulo, deberán contar previamente con la autorización que para tal efecto emita la Secretaría, están obligados a:
 
@@ -1852,9 +1852,9 @@ IX. Rescatar el suelo y subsuelo afectados, y;
 
 X. Reforestar y regenerar las estructura geomorfolicas dañadas, en los términos de esta ley, sus reglamentos, las normas oficiales mexicanas, las normas técnicas y demás ordenamientos que resulten aplicables.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Para el aprovechamiento de los minerales o sustancias objeto del presente Capítulo, deberán observarse las disposiciones de la LGEEPA, de ésta ley, sus reglamentos, normas oficiales mexicanas, normas técnicas y demás disposiciones aplicables, así como las medidas de protección ambiental y restauración que emita la Secretaría. Así mismo, deberá tomarse en cuenta lo siguiente:
 
@@ -1884,21 +1884,21 @@ V. Evitar la contaminación del agua y la atmósfera.
 
 Tratándose de la evaluación del impacto ambiental, corresponde a la Secretaría emitir el dictamen correspondiente.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 93 BIS 1.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La realización de dichas actividades en zonas urbanas, suelos cercanos a centros de población o áreas naturales protegidas bajo la jurisdicción y competencia del Estado o de los municipios, podrá negarse o suspenderse cuando, a juicio de la Secretaría, se ponga en serio peligro o en riesgo inminente el equilibrio ecológico o el ambiente de la localidad.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 94.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Tratándose de la evaluación del impacto ambiental, corresponde a la Secretaría emitir el dictamen o resolución correspondiente, en su caso, con la asesoría técnica de la Secretaría de Medio Ambiente y Recursos Naturales Federal.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTÍCULO 94 BIS.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 El Ejecutivo del Estado, a través de la Secretaría, podrá celebrar Convenios con los municipios a fin de delegarles atribuciones de autorización para las personas que realicen actividades de aprovechamiento de minerales o sustancias no reservadas a la Federación, que constituyan depósitos de naturaleza semejante a los componentes de los terrenos, tales como rocas o productos de su fragmentación y que sólo puedan utilizarse para la fabricación de materiales para la construcción u ornamento, así como para vigilar dichas actividades en observancia al artículo próximo anterior.
 
@@ -1930,9 +1930,9 @@ II.- Que la obligación de prevenir y, en su caso, controlar la contaminación d
 
 III.- Que las emisiones, descargas, infiltración o depósito de contaminantes, sean de fuentes naturales o artificiales, fijas o móviles, deben ser reducidas y controladas para asegurar la calidad de vida y el bienestar de la población, así como para evitar daños a los diversos elementos que conforman los ecosistemas.
 
-*REFORMADO, P.O. 05 DE JULIO DE 2019) (REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 99.
+
+*REFORMADO, P.O. 05 DE JULIO DE 2019) (REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría, en coordinación con las dependencias y entidades de la Administración Pública Estatal, y las autoridades municipales, en sus respectivos ámbitos de competencia, deberán llevar un registro integrado por la información de los establecimientos sujetos a reporte sobre sus emisiones y transferencia de contaminantes al aire, aguar suelo y subsuelo, materiales y residuos así como de aquellas sustancias que determinen las autoridades competentes. Dicho registro será operado y administrado por la Secretaría de Medio Ambiente y Recursos Naturales.
 
@@ -1976,9 +1976,9 @@ c) En general, todas aquellas que no sean de competencia estatal o federal.
 
 En la determinación de usos del suelo que definan los planes o programas de desarrollo urbano de la entidad, será obligatorio considerar las condiciones topográficas, climatológicas y meteorológicas del área, para asegurar la adecuada dispersión de contaminantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 06 DE FEBRERO DE 2026*
-
 ###### ARTICULO 103.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 06 DE FEBRERO DE 2026*
 
 En materia de prevención y control de la contaminación atmosférica, la Secretaría y los municipios, de conformidad con la distribución de competencias establecidas en esta ley, tendrán las siguientes atribuciones:
 
@@ -2014,15 +2014,15 @@ X.- Formular y aplicar, para dar cumplimiento a las normas oficiales mexicanas r
 
 XI.- Ejercer las demás facultades que les confieran las disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 104.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 No deberán emitirse contaminantes a la atmósfera que ocasionen o puedan ocasionar desequilibrios ecológicos o daños al ambiente. En todas las emisiones a la atmósfera, deberán de ser observadas las previsiones de esta ley y de las disposiciones reglamentarias que de ella emanen, así como las normas oficiales mexicanas, así como de las normas técnicas estatales que se emitan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 ###### ARTICULO 104 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 Se prohíbe a todo establecimiento comercial dentro del territorio del Estado de Coahuila, proporcionar a los consumidores cualquier tipo de bolsa de plástico para acarreo, carga, envoltura o empaque de productos de manera gratuita.
 
@@ -2032,17 +2032,17 @@ Se prohíbe a todo establecimiento comercial dentro del territorio del Estado de
 
 ##### SECCION II · Del Control de Emisiones Provenientes de Fuentes Fijas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Para la operación y funcionamiento de las fuentes fijas de jurisdicción estatal que emitan o puedan emitir olores, gases o partículas sólidas o líquidas a la atmósfera, se requerirá autorización de la Secretaría.
 
 El reglamento que al efecto se expida determinará los subsectores específicos pertenecientes a cada uno de los sectores industriales que competan al estado, cuyos establecimientos se sujetarán a las disposiciones de la presente ley, en lo que se refiere a la emisión de contaminantes a la atmósfera.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 106.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Se prohíbe emitir contaminantes a la atmósfera que rebasen los niveles máximos permisibles establecidos en las normas oficiales mexicanas emitidas por la Secretaría de Medio Ambiente. Recursos Naturales del Gobierno Federal así como de las normas técnicas estatales que se emitan. Los responsables de emisiones provenientes de fuentes fijas, deberán observar así mismo las previsiones de la LGEEPA, de la presente ley y las disposiciones reglamentarias que de ella emanen
 
@@ -2072,35 +2072,35 @@ VII.- Dar aviso inmediato a la autoridad competente en caso de descompostura o f
 
 VIII.- Llevar la bitácora de operación y mantenimiento de sus equipos de proceso y de control, y dar cumplimiento a las demás obligaciones señaladas a los responsables por la presente ley y sus reglamentos.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 109.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Las fuentes fijas emisoras de contaminantes de jurisdicción local, requerirán licencia de funcionamiento que será expedida, conforme al procedimiento correspondiente y previa la satisfacción de los requisitos establecidos en el reglamento de esta ley, por la Secretaría o el municipio que corresponda, según sus atribuciones, sin perjuicio de las autorizaciones que deban expedir otras autoridades competentes.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 110.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Una vez otorgada la licencia de funcionamiento, el responsable de las emisiones deberá actualizarla ante la Secretaría, o ante las autoridades municipales correspondientes, dentro de la fecha que señalen las autoridades respectivas, y conforme a los procedimientos que determinen los reglamentos aplicables.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 111.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Las emisiones de contaminantes a la atmósfera, generadas por fuentes fijas de competencia local, deberán canalizarse a través de ductos o chimeneas de descarga, cuando esto no sea posible, por razones de índole técnica, el responsable de la fuente emisora deberá presentar un estudio justificativo ante la Secretaría o ante la autoridad municipal que corresponda, a fin de que se resuelva lo conducente.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 112.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaria o, en su caso, las autoridades municipales podrán expedir, conforme a los procedimientos y previa la satisfacción de los requisitos establecidos en los reglamentos de la presente ley, permisos de funcionamiento temporales para aquellas fuentes emisoras estacionarias que permanezcan en operación un término no mayor de sesenta días naturales en el mismo sitio.
 
 Los responsables de dichas fuentes deberán apegarse a las disposiciones previstas en esta ley, así como a las relativas a impacto ambiental para la elaboración del manifiesto cuando por su actividad se requiera.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 113.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Queda prohibida la quema de los residuos sólidos municipales, así como del material vegetal resultante de la limpia, desmonte o despalme de cualquier terreno para efectos de construcción o cualquier otro fin, salvo cuando se realicen al amparo del permiso que por escrito podrán expedir exclusivamente la Secretaría o, en su caso, los municipios. Sólo en los supuestos en que la quema no impacte seriamente la calidad del aire y se justifique por razones sociales o agrícolas.
 
@@ -2110,15 +2110,15 @@ La incineración, mediante métodos controlados, de cualquier residuo considerad
 
 ##### SECCION III · Del Control de Emisiones Provenientes de Fuentes Móviles
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Los vehículos automotores cuyos niveles de emisión de contaminantes a la atmósfera rebasen los limites máximos permisibles establecidos en las normas oficiales mexicanas emitidas por la Federación, así como de las normas técnicas estatales que se emitan no deberán circular en el territorio de la entidad.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría emitirá las normas técnicas ecológicas que regularán la operación y funcionamiento de los centros de verificación de emisiones provenientes de vehículos automotores.
 
@@ -2134,17 +2134,17 @@ Los propietarios o poseedores de vehículos automotores destinados al transporte
 
 Los vehículos destinados al transporte público deberán ser sometidos a verificación, en el período y centro de verificación vehicular que les corresponda, conforme al programa que establezcan los municipios o, en su caso, el estado.
 
-*ADICIONADO, P.O. 4 DE FEBRERO DE 2011*
-
 ###### ARTICULO 119 Bis.
+
+*ADICIONADO, P.O. 4 DE FEBRERO DE 2011*
 
 Los propietarios y/o poseedores de vehículos automotores, cumplirán sus obligaciones de verificación vehicular previstas en este capítulo, ante la autoridad municipal que corresponda, conforme al domicilio registrado en el padrón vehicular.
 
 La autoridad municipal solamente podrá ejercer las atribuciones en materia de verificación vehicular, previstas en ese capítulo y otorgar las constancias de cumplimiento, respecto de las unidades automotrices con domicilio inscrito en su municipio, conforme el padrón vehicular respectivo.
 
-*ADICIONADO, P.O. 30 DE ENERO DE 2024*
-
 ###### Artículo 119 Ter.
+
+*ADICIONADO, P.O. 30 DE ENERO DE 2024*
 
 La construcción de un nuevo espacio, plaza comercial, hotel y edificios públicos, sea de carácter público o privado, deberán contar en las inmediaciones de sus instalaciones con cajones de estacionamiento que cuenten con al menos una electrolinera o estación de red eléctrica, que permitan la carga de autos eléctricos y de vehículos híbridos recargables. Dichas electrolineras deberán cumplir con los requisitos y lineamientos que disponga esta ley y las normas oficiales mexicanas.
 
@@ -2158,15 +2158,15 @@ En caso de incumplimiento a lo señalado en el párrafo anterior, la autoridad m
 
 Para la aplicación de las disposiciones del presente capítulo, se considerarán fuentes emisoras de competencia estatal y municipal las previstas en el artículo 101 de esta ley.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Quedan prohibidas las emisiones de ruido, vibraciones, energía térmica y lumínica y la generación de contaminación visual, en cuanto rebasen los límites máximos establecidos en las normas oficiales mexicanas que para ese efecto expida la Secretaria de Medio Ambiente Recursos Naturales, así como de las normas técnicas estatales que se emitan, considerando los valores de concentración máxima permisibles para el ser humano de contaminantes en el ambiente que determine la Secretaría de Salud. Las autoridades estatales o municipales, en los ámbitos de sus competencias, adoptarán las medidas para impedir que se transgredan dichos límites y, en su caso, aplicarán las sanciones correspondientes
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 122.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría supervisará y vigilará el adecuado cumplimiento de las normas oficiales mexicanas que en la materia objeto del presente capítulo, sean emitidas por la Federación, así como de las normas técnicas estatales que se emitan.
 
@@ -2208,9 +2208,9 @@ III.- Que el aprovechamiento del agua en actividades productivas, que impliquen 
 
 IV.- Que las aguas residuales, no domésticas, deberán recibir tratamiento previo a su descarga a los sistemas de alcantarillado. Todas las aguas residuales que se indican en el artículo 133 de esta ley, y que sobrepasen los límites de contaminantes establecidos en las normas oficiales mexicanas, así como de las normas técnicas estatales que se emitan, deberán recibir tratamiento previo a su descarga a los cuerpos de agua.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 128.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 En materia de prevención y control de la contaminación del agua corresponde a las dependencias y entidades de la Administración Pública Estatal y, a las autoridades municipales, por si mismas o a través de sus organismos públicos que administren el agua, de conformidad con la distribución de competencias establecidas en la presente ley, y demás leyes aplicables en la materia, las siguientes atribuciones:
 
@@ -2316,21 +2316,21 @@ Los organismos públicos que administren el servicio del agua observarán las co
 
 Así mismo, cumplirán con lo dispuesto en los reglamentos y normas oficiales mexicanas, así como de las normas técnicas estatales que se emitan correspondientes para el diseño, operación o administración de sus equipos sistemas de tratamiento de aguas residuales de origen urbano.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 138.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Para la construcción de obras e instalaciones de tratamiento o purificación de aguas residuales de procedencia industrial, se requerirá autorización de la Secretaría o de las autoridades municipales respectivas, por si mismas o por conducto de los organismos públicos que administren el agua.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 139.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Todas las descargas de aguas residuales deberán satisfacer los requisitos y condiciones señalados en los reglamentos de esta ley, en las normas oficiales mexicanas correspondientes, las normas técnicas estatales que se emitan y demás disposiciones aplicables, así como los que se señalen en las condiciones particulares de descarga que fijen los municipios respectivos o las dependencias y entidades de la Administración Pública Estatal, por si mismos o a través de los organismos públicos que administren el agua.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 140.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Las aguas residuales provenientes de alcantarillados urbanos podrán utilizarse para fines industriales o agropecuarios si se someten, en los casos que así proceda, al tratamiento que determinen las normas oficiales mexicanas emitidas por la Federación y de las normas técnicas estatales que se emitan.
 
@@ -2404,15 +2404,15 @@ IV.- Ejercer el control y emitir las autorizaciones correspondientes respecto de
 
 V.- Ejercer las demás atribuciones que les correspondan conforme a la presente ley.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 146.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La generación, manejo y disposición final de los residuos de lenta degradación deberá sujetarse a lo que se establezca en las normas oficiales mexicanas que al respecto expida la Federación, así como de las normas técnicas estatales que se emitan. Así mismo, el generador será responsable hasta su reúso y/o disposición final.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 147.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Toda descarga o depósito de residuos sólidos no peligrosos en los suelos de competencia local, se sujetará a lo establecido en la presente ley, sus disposiciones reglamentarias y las normas oficiales mexicanas que al efecto expida la Federación, así como de las normas técnicas estatales que se emitan.
 
@@ -2420,15 +2420,15 @@ Toda descarga o depósito de residuos sólidos no peligrosos en los suelos de co
 
 Para la localización, instalación y funcionamiento de sistemas de manejo de residuos sólidos no peligrosos, se tomará en cuenta el ordenamiento ecológico y los planes y programas de desarrollo urbano estatal y municipal.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 ###### ARTÍCULO 148 BIS.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 Las autoridades estatales y los municipios deberán promover en base a las leyes de la materia, la utilización de empaques y envases para todo tipo de productos, cuyos materiales permitan reducir la generación de residuos sólidos y la clasificación de los mismos de acuerdo a las disposiciones aplicables.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2020*
-
 ###### ARTÍCULO 149.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2020*
 
 Las autoridades municipales competentes adoptarán las medidas necesarias a fin de racionalizar la generación de residuos sólidos municipales e industriales no peligrosos e incorporarán técnicas y procedimientos para su clasificación, reúso y reciclaje, procurando para ello, de conformidad con la disponibilidad presupuestal, destinar un día a la semana para la recolección de aquellos residuos urbanos con características reciclables, de acuerdo a las disposiciones aplicables en la materia. En tratándose de materiales o residuos peligrosos, se sujetarán a lo dispuesto en la LGEEPA, sobre la materia.
 
@@ -2440,17 +2440,17 @@ I.- La implantación y mejoramiento de sistemas de recolección, tratamiento y d
 
 II.- La identificación de alternativas de reúso y disposición final de los referidos residuos, incluyendo la elaboración de inventarios de los mismos y de sus fuentes generadoras.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 ###### ARTICULO 150 BIS.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 En el Estado de Coahuila de Zaragoza, se restringe la facilitación y obsequio de bolsas y popotes plásticos, así como contenedores de poliestireno expandido para fines de envoltura, transportación, carga o traslado de alimentos y bebidas, en supermercados, tiendas de autoservicio, farmacias, tiendas de conveniencia, mercados, restaurantes y similares.
 
 Toda persona física o jurídica que infrinja lo establecido en el presente artículo será acreedor a las sanciones previstas en esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 ###### ARTICULO 150 TER.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 El Estado y municipios en coordinación con las cámaras empresariales, organizaciones de la sociedad civil y la sociedad en general, deberán instrumentar estrategias y campañas de promoción y concientización ciudadana sobre los beneficios del uso de productos reutilizables y reciclables, así como aquellos que por sus características y composición tengan una pronta degradación.
 
@@ -2468,9 +2468,9 @@ Los concesionarios encargados de la prestación de dichos servicios deberán obs
 
 NO ALTAMENTE RIESGOSAS
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 152.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Las actividades no altamente riesgosas, se determinarán conforme al sistema de exclusión, en referencia al listado que emita la Federación para establecer las actividades altamente riesgosas, así como atendiendo a las normas oficiales mexicanas y normas técnicas estatales que se emitan en materia de actividades de bajo riesgo.
 
@@ -2490,33 +2490,33 @@ V.- La infraestructura existente y necesaria para la atención de emergencias ec
 
 VI.- La infraestructura para la dotación de servicios básicos.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 154.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La realización de las actividades industriales comerciales o de los servicios considerados como no altamente riesgosas, que afecten el equilibrio de los ecosistemas o el ambiente dentro de la circunscripción territorial del estado, se llevarán a cabo con apego en lo dispuesto por esta ley, las disposiciones reglamentarias que de ella emanen y las normas oficiales mexicanas y normas técnicas estatales que se emitan que resulten aplicables en la materia.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
 ###### ARTICULO 155.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
 
 El estado y los municipios deberán, en los términos de las disposiciones aplicables y en el marco del principio de fidelidad municipal, coordinar sus acciones respecto de las actividades a que se refiere este capítulo.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 156.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Los municipios promoverán ante la Secretaría la atención de los asuntos relacionados con actividades consideradas como no altamente riesgosas.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 #### CAPÍTULO VII · DEL USO DEL PLÁSTICO EN ESTABLECIMIENTOS
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 MERCANTILES Y COMERCIALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 ###### ARTÍCULO 156 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2020) (ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 Para el resguardo y traslado de la mercancía adquirida en establecimientos mercantiles y comerciales, queda prohibida la entrega gratuita de bolsas de plástico.
 
@@ -2524,9 +2524,9 @@ Queda prohibida la entrega y/o uso de popotes de plástico a los consumidores en
 
 *DEROGADO, P.O. 24 DE JULIO DE 2020*
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 ###### ARTÍCULO 156 TER.
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 Además de las atribuciones establecidas en el artículo 10 de esta ley, la Secretaría tendrá a su cargo la implementación de un programa adecuado de sustitución y alternativas viables para reemplazar las bolsas de plástico y popotes por productos degradables o biodegradables, bajo los siguientes lineamientos:
 
@@ -2548,15 +2548,15 @@ IV. Promover el otorgamiento de incentivos y estímulos para aquellos que realic
 
 #### CAPITULO I · DE LA PARTICIPACION SOCIAL
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 157.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría y los municipios deberán promover la participación corresponsable de la sociedad en la planeación, ejecución, evaluación y vigilancia de la política ambiental y de los recursos naturales; en la aplicación de sus instrumentos, en actividades de información y vigilancia y, en general, en las acciones de conservación y desarrollo ecológico y protección al ambiente que lleven a cabo.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 158.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Para los efectos del artículo anterior el Ejecutivo del Estado por conducto de la Secretaría y en su caso, los municipios en sus respectivos ámbitos de competencia, podrán:
 
@@ -2588,9 +2588,9 @@ Cuando el Ejecutivo del Estado o los municipios deban resolver un asunto sobre e
 
 #### CAPITULO II · DEL DERECHO A LA INFORMACION AMBIENTAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 160.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría, desarrollará un Sistema Estatal de Información Ambiental y de Recursos Naturales que tendrá por objeto registrar, organizar, actualizar y difundir la información ambiental estatal.
 
@@ -2610,15 +2610,15 @@ Los municipios podrán desarrollar Sistemas Municipales de Información Ambienta
 
 Las disposiciones previstas por este capítulo para la Secretaría, serán aplicables para los municipios en el ámbito de su respectiva competencia.
 
-*ADICIONADO, P.O. 30 DE ENERO DE 2024*
-
 ###### ARTICULO 160 BIS.
+
+*ADICIONADO, P.O. 30 DE ENERO DE 2024*
 
 La Secretaría será la encargada de emitir alertas ambientales correspondientes a diversos asuntos como parte de los derechos ciudadanos a la información.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 161.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 Toda persona tendrá derecho a que la Secretaría o, en su caso, los municipios, pongan a su disposición la información ambiental que les soliciten, en los términos previstos por esta ley. En su caso, los gastos que se generen, correrán por cuenta del solicitante.
 
@@ -2628,9 +2628,9 @@ Para los efectos de lo dispuesto en el presente ordenamiento. se considera infor
 
 Toda petición de información ambiental deberá presentarse por escrito, especificando claramente la información que se solicita y los motivos de la petición. Los solicitantes deberán identificarse indicando su nombre o razón social y domicilio.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 162.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría y, en su caso, los municipios, negarán la entrega de información cuando:
 
@@ -2642,9 +2642,9 @@ III.- Se trate de información aportada por terceros cuando los mismos no estén
 
 IV.- Se trate de información sobre inventarios e insumos y tecnologías de proceso, incluyendo la descripción del mismo.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 163.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La Secretaría y, en su caso, los municipios, deberán responder por escrito a los solicitantes de información ambiental en un plazo no mayor a veinte días hábiles a partir de la recepción de la petición respectiva.
 
@@ -2682,9 +2682,9 @@ Las disposiciones de este título se aplicarán en la realización de actos de i
 
 #### CAPITULO II · DE LA INSPECCION Y VIGILANCIA
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 La Procuraduría de Protección al Ambiente del Estado de Coahuila, y las autoridades municipales realizaran los actos de inspección y vigilancia del cumplimiento de las disposiciones contenidas en el presente ordenamiento, así como de las que del mismo se deriven.
 
@@ -2718,21 +2718,21 @@ La persona con quien se entienda la diligencia estará obligada a permitir al pe
 
 La información proporcionada deberá mantenerse en absoluta reserva si así lo solicita expresamente el interesado, salvo en virtud de requerimiento judicial.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 ###### ARTICULO 171.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 La autoridad podrá solicitar el auxilio de la fuerza pública para efectuar la visita de inspección, cuando alguna o algunas personas obstaculicen o se opongan a la práctica de la diligencia, independientemente de las sanciones a que haya lugar.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 172.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Recibida el acta de inspección, si se desprende de la misma que no se detecta al momento de la visita de inspección irregularidad alguna, la Procuraduría deberá emitir el acuerdo respectivo, ordenándose se notifique éste al interesado personalmente o por correo certificado con acuse de recibo.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 173.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Si del acta de inspección se desprende que al momento de la visita de inspección se detectó alguna irregularidad, la Procuraduría requerirá al interesado, mediante notificación personal o por correo certificado con acuse de recibo, para que adopte las medidas correctivas necesarias para cumplir con las disposiciones jurídicas aplicables, así como con los permisos, licencias, autorizaciones o concesiones respectivas, fundando y motivando el requerimiento y señalando los plazos que correspondan para su cumplimiento y adopción
 
@@ -2742,15 +2742,15 @@ En la misma notificación se hará del conocimiento del interesado que dentro de
 
 Así mismo, se le apercibirá al interesado de las consecuencias del incumplimiento de las obligaciones a su cargo.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 174.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Una vez oído al presunto infractor, recibidas y desahogadas las pruebas que ofreciere, o, en el caso que manifieste que acepta los hechos u omisiones a su cargo asentados en el acta de inspección respectiva, y solicitare prórroga respecto de los plazos determinados por la Procuraduría para la adopción de las medidas correctivas, la autoridad citada podrá otorgar, por una sola vez, dicha prórroga, la cual no excederá de un año, siempre que a su juicio no se ponga en riesgo el equilibrio ecológico de los ecosistemas de competencia local, sus componentes, o la salud pública en la entidad, considerando para ello las circunstancias específicas del presunto infractor, sus condiciones económicas y el tipo de medida correctiva ordenada.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 175.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 En el caso de otorgamiento de prórroga para la adopción y cumplimiento de las medidas correctivas emitidas por la Procuraduría, la misma podrá, en cualquier tiempo, realizar visitas de verificación, a fin de conocer el avance de la implementación de las medidas correctivas a cargo del interesado
 
@@ -2758,21 +2758,21 @@ Si de dichas visitas de verificación se desprende el incumplimiento de las obli
 
 Una vez transcurrida la prórroga en los plazos señalados para dar cumplimiento a las medidas correctivas ordenadas el personal técnico adscrito a la Procuraduría practicará una visita de verificación del cumplimiento de tales medidas, en los términos previstos para la visita de inspección en el presente capitulo
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 176.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Una vez oído al interesado, recibidas y desahogadas las pruebas ofrecidas por el mismo, o habiendo transcurrido el plazo otorgado sin que haya hecho uso de ese derecho, se pondrá a su disposición las actuaciones, para que en un plazo de tres días hábiles, presente por escrito sus alegatos.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Una vez transcurrido el plazo otorgado para la presentación de los alegatos, la Procuraduría procederá a la emisión de la resolución administrativa que corresponda dentro de los treinta días hábiles siguientes, misma que se notificará al interesado personalmente o por correo certificado con acuse de recibo.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 178.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Las notificaciones de los actos administrativos dictados con motivo de la aplicación de esta Ley, se realizarán:
 
@@ -2790,9 +2790,9 @@ De toda notificación por rotulón se agregará, al expediente, un tanto de aque
 
 IV. Por instructivo, solamente en el caso señalado en el tercer párrafo del artículo 177 Bis 1 de la presente Ley.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 178 Bis.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Las notificaciones personales se harán en el domicilio del interesado o en el último domicilio que la persona a quien se deba notificar haya señalado en la población donde se encuentre la sede de la Procuraduría, o bien, personalmente en el recinto oficial de éstas, cuando comparezcan voluntariamente a recibirlas en los dos primeros casos, el notificador deberá cerciorarse que se trata del domicilio del interesado o del designado para esos efectos y deberá entregar el original del acto que se notifique y copia de la constancia de notificación respectiva, así como señalar la fecha y hora en que la notificación se efectúa, recabando el nombre y firma de la persona con quien se entienda la diligencia. Si ésta se niega, se hará constar en el acta de notificación, sin que ello afecte su validez.
 
@@ -2802,15 +2802,15 @@ Si la persona a quien haya de notificarse no atendiere el citatorio, la notifica
 
 De las diligencias en que conste la notificación, el notificador tomará razón por escrito.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 178 Bis 1.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Las notificaciones por edictos se realizarán haciendo publicaciones que contendrán un resumen de los actos por notificar. Dichas publicaciones deberán efectuarse por dos días consecutivos en el Periódico Oficial del Estado de Coahuila de Zaragoza y en uno de los periódicos de mayor circulación en el Estado.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 178 Bis 2.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Las notificaciones personales surtirán sus efectos el día en que hubieren sido realizadas. Los plazos empezarán a correr a partir del día hábil siguiente a aquel en que se haya surtido efectos la notificación.
 
@@ -2820,15 +2820,15 @@ En las notificaciones por edictos se tendrá como fecha de notificación la de l
 
 Las notificaciones por rotulón surtirán sus efectos al día hábil siguiente al de la fijación del mismo.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 178 Bis 3.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Toda notificación deberá efectuarse en un plazo máximo de quince días hábiles, contados a partir de la emisión de la resolución o acto que se notifique, y deberá contener el texto íntegro del acto, así como el fundamento legal en que se apoye con la indicación de si es o no definitivo en la vía administrativa, y en su caso, la expresión del recurso administrativo que contra la misma proceda, órgano ante el cual hubiera de presentarse y plazo para su interposición.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 179.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2014*
 
 En la resolución administrativa correspondiente, se señalarán o, en su caso, adicionarán las medidas que deberán llevarse a cabo para corregir las deficiencias o irregularidades observadas, el plazo otorgado al infractor para satisfacerlas, las sanciones a que se hubiere hecho acreedor conforme a las disposiciones aplicables y así mismo se ordenará se comisione al personal técnico adscrito a la Procuraduría, para realizar visitas de verificación, una vez vencidos los plazos señalados para cumplir y adoptar las medidas correctivas dictadas.
 
@@ -2842,23 +2842,23 @@ En los casos en que el infractor realice las medidas correctivas que subsanen la
 
 #### CAPITULO III · DE LAS MEDIDAS DE SEGURIDAD
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 180.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Cuando exista riesgo inminente de desequilibrio ecológico, o de daño o deterioro grave a los recursos naturales, casos de contaminación con repercusiones para los ecosistemas, sus componentes o para la salud pública, la Procuraduría o la autoridad que corresponda de los municipios, fundada y motivadamente, podrá ordenar alguna o algunas de las siguientes medidas de seguridad: la clausura temporal o definitiva, total o parcial, de las fuentes contaminantes de jurisdicción estatal o municipal, según corresponda.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 181.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Cuando la Procuraduría, o la autoridad que corresponda de los municipios, ordene alguna de las medidas de seguridad previstas en esta ley, indicará al interesado, cuando proceda, las acciones que debe llevar a cabo para subsanar las irregularidades que motivaron la imposición de dichas medidas, así como los plazos para su realización, a fin de que una vez cumplidas éstas, se ordene el retiro de la medida de seguridad impuesta.
 
 #### CAPITULO IV · DE LAS SANCIONES ADMINISTRATIVAS
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 182.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Las violaciones a los preceptos de esta ley, sus reglamentos y las disposiciones que de ella emanen, serán sancionadas administrativamente por la Procuraduría, en asuntos de su competencia, con una o más de las siguientes sanciones:
 
@@ -2884,9 +2884,9 @@ En el caso de reincidencia, el monto de la multa podrá ser hasta por dos veces 
 
 Se considera reincidente al infractor que incurra más de una vez en conductas que impliquen infracciones a un mismo precepto, en un período de dos años, contados a partir de la fecha en que se levante el acta en que se hizo constar la primera infracción, siempre que ésta no hubiese sido desvirtuada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 183.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Cuando la gravedad de la infracción lo amerite, la Procuraduría, solicitará a la autoridad que les hubiere otorgado, la suspensión, revocación o cancelación de la concesión, permiso, licencia y en general de toda autorización para la realización de actividades industriales, comerciales o de servicios, o para el aprovechamiento de recursos naturales que haya dado lugar a la infracción.
 
@@ -2930,9 +2930,9 @@ Los ingresos que se obtengan de las multas por infracciones a lo dispuesto en es
 
 Los municipios, en la esfera de sus respectivas competencias, regularán las sanciones administrativas por violaciones a los bandos y reglamentos que expidan para tal efecto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 188.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2014*
 
 En aquellos casos en que la Procuraduría, como resultado del ejercicio de sus atribuciones, tenga conocimiento de actos u omisiones que pudieran constituir delitos ambientales conforme a lo establecido en los ordenamientos aplicables en la materia, formulará ante el Ministerio Público del fuero común la denuncia correspondiente.
 
@@ -2944,9 +2944,9 @@ La Procuraduría proporcionará, en las materias de su competencia, los dictáme
 
 #### CAPITULO V · DEL RECURSO DE REVISION
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 189.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Los interesados afectados por los actos y resoluciones de las autoridades administrativas que pongan fin al procedimiento administrativo, a una instancia o resuelvan un expediente, podrán interponer el recurso de revisión, dentro de los quince días hábiles siguientes a la fecha de su notificación, ante las instancias competentes.
 
@@ -2968,9 +2968,9 @@ VI.- Las pruebas que se ofrezcan, que tengan relación inmediata y directa con l
 
 La resolución deberá dictarse en un plazo que no excederá de treinta días hábiles.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 189 BIS.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 La oposición a los actos de trámite en un procedimiento administrativo deberá alegarse por los interesados durante dicho procedimiento, para su consideración, en la resolución que ponga fin al mismo. La oposición a tales actos de trámite se podrá hacer valer en todo caso al impugnar la resolución definitiva.
 
@@ -3096,9 +3096,9 @@ En caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 #### CAPITULO VI · DE LA DENUNCIA POPULAR
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 204.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Toda persona, grupos sociales, organizaciones no gubernamentales, asociaciones y sociedades podrán denunciar ante la Procuraduría o ante otras autoridades federales y municipales según corresponda, todo hecho, acto u omisión que produzca o pueda producir desequilibrio ecológico o daños al ambiente o a los recursos naturales, o contravenga las disposiciones de la presente ley y demás ordenamientos que regulen materias relacionadas con la protección al ambiente y la preservación y restauración del equilibrio ecológico.
 
@@ -3126,9 +3126,9 @@ No se admitirán denuncias notoriamente improcedentes o infundadas, o aquéllas 
 
 Si el denunciante solicita a la Procuraduría o las autoridades municipales correspondientes guardar secreto respecto de su identidad, por razones de seguridad e interés particular, ésta llevará a cabo el seguimiento de la denuncia conforme a las atribuciones que la presente ley y demás disposiciones jurídicas aplicables le otorgan.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 206.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 La Procuraduría o las autoridades municipales correspondientes, una vez recibida la denuncia, acusarán recibo de su recepción, le asignarán un número de expediente y la registrarán.
 
@@ -3142,49 +3142,49 @@ Una vez registrada la denuncia, la Procuraduría o las autoridades municipales c
 
 Si la denuncia presentada fuera competencia de otra autoridad, la Procuraduría, o en su caso, las autoridades municipales correspondientes acusarán de recibo al denunciante pero no admitirán la instancia y la turnarán a la autoridad competente para su trámite y resolución, notificándole de tal hecho al denunciante, mediante acuerdo fundado y motivado.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 207.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Una vez admitida la instancia. la Procuraduría o las autoridades municipales correspondientes llevarán a cabo la identificación del denunciante, y harán del conocimiento la denuncia a la persona o personas, o a las autoridades a quienes se imputen los hechos denunciados o a quienes pueda afectar el resultado de la acción emprendida a fin de que presenten los documentos y prueba que a su derecho convenga, en un plazo máximo de quince días hábiles a partir de la notificación respectiva.
 
 La Procuraduría o las autoridades municipales correspondientes efectuaran las diligencias necesarias con el propósito de determinar la existencia de acto, hechos u omisiones constitutivos de la denuncia. Así mismo, en los casos previstos en esta ley, dichas autoridades podrán iniciar los procedimientos de Inspección y vigilancia que fueran procedentes en cuyo caso se observaran las disposiciones respectivas del presente Titulo
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 208.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 El denunciante podrá coadyuvar con la Procuraduría, o en su caso, con las autoridades municipales correspondientes, aportándole las pruebas, documentación e información que estime pertinentes. Dichas autoridades deberán manifestar las consideraciones adoptadas respecto de la información proporcionada por el denunciante, al momento de resolver la denuncia.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 La Procuraduría o las autoridades municipales correspondientes podrán solicitar a las instituciones académicas, centros de investigación y organismos del sector público, social y privado, la elaboración de estudios, dictámenes o peritajes sobre cuestiones planteadas en las denuncias que le sean presentadas.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 210.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Si del resultado de la investigación realizada por la Procuraduría o las autoridades municipales correspondientes, se desprende que se trata de actos, hechos u omisiones en que hubieren incurrido autoridades federales, estatales o municipales, la autoridad encargada de la investigación emitirá las recomendaciones necesarias para promover ante éstas la ejecución de las acciones procedentes
 
 Las recomendaciones que emita la Procuraduría o las autoridades municipales correspondientes serán públicas, autónomas y no vinculatorias.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 211.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Cuando una denuncia popular no implique violaciones a la normatividad ambiental, ni afecte cuestiones de orden público e interés social, la Procuraduría o las autoridades municipales correspondientes podrán sujetar la misma a un procedimiento de conciliación. En todo caso, se deberá escuchar a las partes involucradas.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 212.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 En caso de que no se comprueben que los actos, hechos u omisiones denunciados producen o pueden producir desequilibrio ecológico o daños al ambiente o a los recursos naturales o contravengan las disposiciones de esta ley, la Procuraduría o las autoridades municipales correspondientes lo harán del conocimiento del denunciante, a efecto de que éste emita las observaciones que juzgue convenientes.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 213.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 La formulación de la denuncia popular, así como los acuerdos, resoluciones y recomendaciones que emita la Procuraduría o las autoridades municipales correspondientes, no afectarán el ejercicio de otros derechos o medios de defensa que pudieren corresponder a los afectados conforme a las disposiciones jurídicas aplicables, no suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad. Esta circunstancia deberá señalarse a los interesados en el acuerdo de admisión de la instancia.
 

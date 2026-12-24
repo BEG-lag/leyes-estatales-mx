@@ -355,9 +355,9 @@ Para dar cumplimiento a esta disposición, las autoridades educativas del estado
 
 #### Capítulo III · De la Educación Inicial
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 25.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La educación inicial es un nivel educativo que tiene como propósito favorecer el desarrollo de las potencialidades cognoscitivas, psicomotoras, afectivas y sociales, así como formar y mejorar los hábitos de higiene, salud, alimentación y convivencia social de infantes a partir de los cuarenta y cinco días a tres años de edad y comprende la orientación psicopedagógica a los padres de familia o tutores para la educación de sus hijos o pupilos.
 
@@ -1361,9 +1361,9 @@ X. Proporcionar elementos para la elaboración de protocolos para la prevención
 
 La Secretaría, en el ámbito de su respectiva competencia, emitirá protocolos de actuación que sean necesarios para el cumplimiento del artículo 115 de esta Ley. Entre los protocolos que emita, deberán encontrarse aquellos para la prevención y atención de la violencia que se genere en el entorno escolar, familiar o comunitario contra cualquier integrante de la comunidad educativa, para su detección oportuna y para la atención de accidentes que se presenten en el plantel educativo. A su vez, determinarán los mecanismos para la mediación y resolución pacífica de controversias que se presenten entre los integrantes de la comunidad educativa.
 
-(Adición publicada mediante P.O. Núm 172 de fecha 23 de Junio de 2021)
-
 ###### Artículo 116 Bis.
+
+(Adición publicada mediante P.O. Núm 172 de fecha 23 de Junio de 2021)
 
 La autoridad educativa estatal promoverá la igualdad de oportunidades y la no discriminación, promoviendo contenidos no estereotipados de las mujeres y de los hombres en todo el proceso educativo, prohibiendo en las escuelas de educación básica y media superior, la realización de concursos, certámenes, elecciones y/o cualquier otra forma de competencia en la que se evalúe, de forma integral o parcial, y en base a estereotipos sexistas, la belleza o la apariencia física de niñas y/o adolescentes.
 
@@ -1953,9 +1953,9 @@ Las personas beneficiadas directamente por los servicios educativos de instituci
 
 La Secretaría, en coordinación con las instituciones de educación respectivas, promoverá lo necesario a efecto de establecer diversos mecanismos de acreditación del servicio social o sus equivalentes y que éste sea reconocido como parte de su experiencia en el desempeño de sus labores profesionales.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM 008 DE FECHA 10 DE ENERO DE 2025*
-
 ###### Artículo 158.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM 008 DE FECHA 10 DE ENERO DE 2025*
 
 La Secretaría, en coordinación con las autoridades competentes, establecerá mecanismos para que sean consideradas como prestación de servicio social, el servicio al pueblo mediante las tutorías y acompañamientos que realicen estudiantes a los educandos de preescolar, primaria, secundaria y media superior que lo requieran para lograr su máximo aprendizaje y desarrollo integral.
 

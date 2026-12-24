@@ -617,9 +617,9 @@ V. Un estudio actuarial de las pensiones de sus trabajadores, el cual como míni
 
 2\. La Ley de Ingresos y el Presupuestos de Egresos del Estado, deberán ser congruentes con los Criterios Generales de Política Económica y las estimaciones de las participaciones y transferencias federales etiquetadas que se incluyan no deberán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el Proyecto de Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente.
 
-*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
-
 ###### Artículo 37 BIS.
+
+*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
 
 Contenido complementario del proyecto de la Ley de Ingresos del Estado
 
@@ -633,9 +633,9 @@ III.- La situación de la deuda pública, incluyendo el saldo y la composición 
 
 IV.- El saldo y la composición de los compromisos de pago de asociaciones público privadas, proyectos de prestación de servicios, y proyectos de inversión productiva de largo plazo conforme a lo dispuesto en la Ley de Asociaciones Público Privadas del Estado de Colima.
 
-*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
-
 ###### Artículo 37 BIS 1.
+
+*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
 
 Contenido complementario del proyecto de Presupuesto de Egresos del Estado
 
@@ -699,9 +699,9 @@ XX. Una previsión financiera para atender a la población afectada y los daños
 
 XXI. En general, toda la información que se considere útil para proporcionar elementos de juicio para su aprobación.
 
-*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
-
 ###### Artículo 37 Bis 2.
+
+*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
 
 Clasificaciones en el proyecto de Presupuesto de Egresos del Estado
 
@@ -727,9 +727,9 @@ VI. Clasificación Programática.
 
 5\. Los clasificadores deberán desglosar los montos consolidados del Presupuesto de Egresos del Estado. También podrá hacerlo únicamente para el Poder Ejecutivo.
 
-*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
-
 ###### Artículo 37 Bis 3.
+
+*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
 
 Sección de erogaciones correspondientes al gasto en servicios personales en el proyecto de Presupuesto de Egresos
 
@@ -743,9 +743,9 @@ III. Las previsiones salariales y económicas para cubrir los incrementos salari
 
 2\. Asimismo, la Secretaría de Planeación y Finanzas deberá observar lo dispuesto en el artículo 10, fracción I, de la Ley de Disciplina Financiera.
 
-*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
-
 ###### Artículo 37 Bis 4.
+
+*ADICIONADO DECRETO 328, P.O. 15 OCTUBRE 2020*
 
 Integración de información de plazas, personal de base y confianza en el proyecto de Presupuesto de Egresos del Estado
 

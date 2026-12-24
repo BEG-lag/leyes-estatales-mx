@@ -21,9 +21,9 @@ congress_last_reform: '2017-10-26'
 
 La presente Ley es de orden público e interés general en el estado de Guanajuato y tiene como objeto garantizar el secreto profesional del periodista.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2017*
 
 El periodista es la persona física, así como los medios de comunicación y difusión públicos, comunitarios, privados, independientes, universitarios, experimentales o de cualquier otra índole cuyo trabajo consiste en recabar, generar, procesar, editar, comentar, opinar, difundir, publicar o proveer información, a través de cualquier medio de difusión y comunicación que puede ser impreso, radioeléctrico, digital o imagen.
 
@@ -33,9 +33,9 @@ El periodista es la persona física, así como los medios de comunicación y dif
 
 #### CAPÍTULO II · Secreto Profesional Periodístico
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 26 DE OCTUBRE DE 2017*
 
 El periodista tiene el derecho de mantener el secreto de identidad de las fuentes que le hayan facilitado la información. Este derecho no podrá ser limitado, salvo por decisión judicial, de manera excepcional y siempre que su limitación se justifique de acuerdo a los instrumentos internacionales de derechos humanos celebrados por el Ejecutivo federal y aprobados por el Senado de la República.
 
@@ -63,9 +63,9 @@ IV. Que el periodista no podrá ser sujeto a inspección de sus datos personales
 
 El secreto profesional establecido en la presente ley regirá como regla general, salvo lo dispuesto en otras leyes específicas aplicables en la materia. Las excepciones a la cláusula del secreto profesional podrán hacerse solamente por autoridad judicial competente, únicamente en los casos en que la ley empleada cumpla con los estándares internacionales de derechos humanos en la materia.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 5 bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
 
 Las personas que por razones de relación profesional con el periodista tengan acceso al conocimiento de la fuente de información, serán protegidas en igualdad de circunstancias, como si se tratara de éste.
 
@@ -81,17 +81,17 @@ Las personas que por razones de relación profesional con el periodista tengan a
 
 #### CAPÍTULO IV · Ética en el ejercicio de la Profesión Periodística
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2017*
 
 El periodista deberá conducirse con ética, apego a la verdad, objetividad y honestidad en todo acto y actitud vinculado con el desempeño de su profesión periodística.
 
 #### CAPÍTULO V · Sanciones
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2017*
 
 El Ministerio Público o la autoridad judicial no podrán, en ningún caso, citar a los periodistas como testigos, con el propósito de que revelen sus fuentes de información.
 

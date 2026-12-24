@@ -17,9 +17,9 @@ congress_last_reform: '2023-01-16'
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. 10 DE JULIO DE 2013*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 10 DE JULIO DE 2013*
 
 La presente Ley es de orden público e interés social, se aplicará en el territorio del Estado de Nuevo León y tiene por objeto la prevención, atención, combate y erradicación de la trata de personas, así como la adopción de medidas de protección, atención y asistencia necesarias para garantizar los derechos de las víctimas del delito de trata de personas, previsto y sancionado en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
 
@@ -151,23 +151,23 @@ XXIII. Publicidad: Todas las acciones, mecanismos y procedimientos deberán ser 
 
 El Gobierno del Estado deberá implementar mecanismos de difusión eficaces a fin de brindar información y orientación a las víctimas acerca de los derechos, garantías y recursos, así como acciones, mecanismos y procedimientos con los que cuenta, los cuales deberán ser dirigidos a las víctimas y publicitarse de forma clara y accesible.
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 2 BIS.
+
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Las dependencias y entidades del gobierno estatal y municipal dentro de sus respectivas atribuciones deberán considerar como prioritarios la atención, investigación, prevención y sanción de los delitos materia de esta Ley.
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 2 TER.
+
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 El consentimiento otorgado por la víctima, cualquiera que sea su edad y en cualquier modalidad de los delitos previstos en la Ley General no constituirá causa excluyente de responsabilidad penal.”
 
 *N. de E. El artículo entrecomillado fue declarado inválido en Sesión celebrada en fecha 12 de febrero de 2024, por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación, al resolver la Acción de Inconstitucionalidad 169/2022.*
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 En todo lo no previsto por esta Ley serán aplicables supletoriamente, en lo que a sus materias corresponda, las disposiciones “de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos,” del Código Penal para el Estado de Nuevo León, “el Código Nacional de Procedimientos Penales, la Ley Nacional de Extinción de Dominio y la Ley General de Víctimas,” así como la Ley de Victimas del Estado de Nuevo León, y demás leyes aplicables.
 
@@ -389,9 +389,9 @@ La capacitación y formación a que se hace referencia en la fracción IX de est
 
 Así mismo esta capacitación y formación incluirán los instrumentos internacionales en materia de derechos humanos y trata de personas, así como la legislación nacional, estatal e internacional referente a la atención y protección de los derechos de niñas, niños, adolescentes, mujeres, adultos mayores, indígenas, de quienes no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad de resistirlo.
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 15 BIS.
+
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 El Gobierno Estatal en coordinación con los Gobiernos Municipales en función de las facultades exclusivas y concurrentes previstas en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia de las Victimas de estos Delitos, así como en la presente Ley, adoptará y ejecutará las medidas necesarias para:
 
@@ -443,9 +443,9 @@ Estas medidas no podrán interpretarse como limitativas de las ya previstas en l
 
 Todas las Instituciones Estatales y Municipales, especialmente los Órganos de Procuración y Administración de Justicia, están obligados a proteger la privacidad y la identidad de las víctimas del delito de trata de personas, previendo la confidencialidad de las actuaciones, conforme a lo señalado en el artículo 20, inciso C) de la Constitución Política de los Estados Unidos Mexicanos y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 El Consejo promoverá las medidas destinadas a prever la recuperación física, psicológica, económica y social de las víctimas de la trata de personas, incluso cuando proceda en coordinación y con apoyo de organizaciones de la Sociedad Civil de probada calidad y eficiencia, Instituciones de Educación Superior, otras organizaciones pertinentes y demás sectores de la Sociedad Civil.
 
@@ -459,9 +459,9 @@ Las autoridades estatales y municipales en el ámbito de su competencia, prever�
 
 El Programa Estatal constituye el instrumento rector en materia de prevención del delito de trata de personas, así como de atención, protección y asistencia a las víctimas del mismo ilícito, el cual será revisado anualmente y estará basado en el Programa Estatal de Seguridad Pública.
 
-*ADICIONADO, P.O. 16 DE ENERO DE 2023*
-
 ###### Artículo 21 Bis.
+
+*ADICIONADO, P.O. 16 DE ENERO DE 2023*
 
 Como parte de las acciones para lograr los fines de esta Ley, el Consejo llevará a cabo todas las acciones necesarias para realizar campañas permanentes de información a través de medios masivos, auxiliares o complementarios, y alternativos, en donde se destaquen las consecuencias graves de este problema, los métodos utilizados por los responsables de trata de personas para captar o reclutar a las víctimas, los riesgos y daños a la salud que sufren las víctimas de trata de personas.
 
@@ -497,19 +497,19 @@ X. Diseñar ejes rectores de política pública sobre el tema de trata de person
 
 XI. Los demás que el Consejo considere necesarios.
 
-*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE NOVIEMBRE DE 2022*
-
 #### CAPITULO VI · ATENCIÓN, ASISTENCIA, PROTECCIÓN Y PREVENCIÓN EN ZONAS DE ALTA VULNERABILIDAD
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
+*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE NOVIEMBRE DE 2022*
 
 ###### Artículo 23.
 
-El Consejo dentro de su Programa Estatal, generara planes específicos en aquellas localidades aisladas y zonas urbanas, identificadas con alta vulnerabilidad, y en las que tengan mayor incidencia el delito de trata de personas.
-
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
+El Consejo dentro de su Programa Estatal, generara planes específicos en aquellas localidades aisladas y zonas urbanas, identificadas con alta vulnerabilidad, y en las que tengan mayor incidencia el delito de trata de personas.
+
 ###### Artículo 24.
+
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
 Para cumplir lo dispuesto en el artículo anterior, el Consejo establecerá los siguientes aspectos:
 

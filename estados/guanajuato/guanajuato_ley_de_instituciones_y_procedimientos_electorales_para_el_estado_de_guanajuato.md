@@ -109,9 +109,9 @@ XX. Proceso electoral judicial: El conjunto de actos ordenados por la Constituci
 
 XXI. Tribunal Estatal Electoral: El Tribunal Estatal Electoral de Guanajuato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 3 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Para los efectos de esta Ley se entiende por violencia política contra las mujeres en razón de género, la acción u omisión que, en el ámbito político o público, tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos político- electorales, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo o su función del poder público.
 
@@ -167,9 +167,9 @@ El Instituto Nacional y el Instituto Estatal, en el ámbito de su respectiva com
 
 Las autoridades estatales y municipales deberán prestar la colaboración para el adecuado desempeño de las funciones de las autoridades electorales establecidas por la Constitución Federal, la Constitución del Estado, la Ley General de Partidos Políticos, la Ley General y esta Ley.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 5.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La aplicación de esta Ley corresponde al Instituto Estatal, al Tribunal Estatal Electoral, y, en su caso, al Instituto Nacional y al Senado de la República.
 
@@ -181,9 +181,9 @@ La interpretación de esta Ley se realizará conforme a los criterios gramatical
 
 Las autoridades electorales deberán interpretar y aplicar las disposiciones de esta Ley conforme a los principios pro persona, de progresividad y no regresión, favoreciendo en todo tiempo la protección más amplia de los derechos político-electorales y la representación política efectiva.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 6.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La promoción de la participación ciudadana para el ejercicio del derecho al sufragio corresponde al Instituto Nacional, al Instituto Estatal, a los partidos políticos y a las candidaturas. El Instituto Nacional emitirá las reglas a las que se sujetarán las campañas de promoción del voto que realicen otras organizaciones.
 
@@ -195,9 +195,9 @@ Para el cumplimiento de estas obligaciones, el Instituto Electoral promoverá la
 
 ##### Sección Única
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 7.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Son derechos de la ciudadanía:
 
@@ -275,9 +275,9 @@ f) Por sentencia ejecutoria que imponga como pena esa suspensión, y
 
 g) Los demás que señalen los ordenamientos legales.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 Para el ejercicio de sus derechos político-electorales, los ciudadanos podrán optar entre organizarse libre y voluntariamente en partidos políticos o participar de manera independiente.
 
@@ -285,9 +285,9 @@ Para el ejercicio de sus derechos político-electorales, los ciudadanos podrán 
 
 ##### Sección Única
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Son requisitos para ser persona gobernadora del Estado, persona diputada al Congreso del Estado o integrante de un Ayuntamiento, además de los que señalan respectivamente la Constitución Federal y los artículos 45, 46, 68, 69, 110 y 111 de la Constitución del Estado, los siguientes:
 
@@ -299,9 +299,9 @@ II. No ser ni haber sido titular de la Secretaria General del Tribunal, de la Of
 
 *DEROGADO TERCER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 A ninguna persona podrá registrársele como candidato a distintos cargos de elección popular en el mismo proceso electoral. Tampoco podrá ser candidato para un cargo local de elección popular y simultáneamente para otro federal, de los estados o de la Ciudad de México. En este supuesto, si el registro para el cargo de la elección federal, de otro estado o de la Ciudad de México ya estuviere hecho, se procederá a la cancelación automática del registro estatal.
 
@@ -315,9 +315,9 @@ No podrá ser registrado como candidato a elección consecutiva por partido dist
 
 Tratándose de la postulación de candidatos independientes a elección consecutiva sólo podrá ser realizada si fue electo mediante tal vía de participación política.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 12 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Las candidaturas que postulen los partidos políticos, coaliciones o candidaturas independientes a presidencias municipales, también podrán ser postuladas a candidaturas a una regiduría por el principio de representación proporcional en las planillas para renovación de ayuntamientos, en cuyo caso deberá registrarse la fórmula completa como candidatura a una regiduría.
 
@@ -337,9 +337,9 @@ Judicial, y de los ayuntamientos del Estado
 
 ##### Sección Primera · De los sistemas electorales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
 
 El Poder Legislativo se deposita en el Congreso del Estado, el cual se integra con veintidós diputados electos según el principio de mayoría relativa, mediante el sistema de distritos electorales uninominales, y catorce electos según el principio de representación proporcional, mediante el sistema de listas votadas en una circunscripción plurinominal cuya demarcación territorial es el Estado.
 
@@ -371,9 +371,9 @@ La posición de diputado suplente, no se contabiliza para efectos del límite de
 
 El Poder Ejecutivo se deposita en una sola persona que se denomina Gobernador del Estado, electo cada seis años por mayoría relativa y voto directo en toda la entidad.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 16.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Cada municipio será gobernado por un Ayuntamiento integrado por representantes electos según el principio de mayoría relativa, y de representación proporcional en los términos del artículo 109 de la Constitución del Estado y de la Ley para el Gobierno y Administración de los Municipios del Estado de Guanajuato.
 
@@ -463,9 +463,9 @@ El Congreso del Estado convocará a quienes hayan obtenido el empate para que se
 
 Las vacantes de miembros del Congreso del Estado o de los ayuntamientos electos por el principio de representación proporcional, deberán ser cubiertas por sus suplentes y en su defecto, por aquellos candidatos del mismo partido que sigan en el orden de la lista correspondiente, después de habérsele asignado los que le hubieren correspondido.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2026*
 
 Se convocará a elecciones extraordinarias cuando se declare nula la elección de las personas juzgadoras, en los términos y plazos que marca la Constitución del Estado y esta Ley.
 
@@ -897,9 +897,9 @@ b) El Consejo General vigilará que éstos destinen el financiamiento exclusivam
 
 c) Las cantidades que en su caso se determinen para cada partido político, serán entregadas en ministraciones mensuales conforme al calendario presupuestal que se apruebe anualmente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
 
 Los partidos políticos nacionales o estatales que hubieren obtenido su registro con fecha posterior a la última elección, tendrán derecho a que se les otorgue financiamiento público conforme a las bases siguientes:
 
@@ -1319,9 +1319,9 @@ En el caso de ausencia definitiva del Consejero Presidente del Consejo General, 
 
 La Secretaría del Consejo General estará a cargo del Secretario Ejecutivo del Instituto Estatal quien asistirá a las sesiones. En caso de ausencia del Secretario Ejecutivo a la sesión, sus funciones serán realizadas por alguno de los integrantes de la Junta Estatal Ejecutiva que al efecto designe el Consejo General para esa sesión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 90.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Consejo General integrará comisiones permanentes de: Cultura Política y Electoral; Organización Electoral; Prerrogativas y Fortalecimiento de Partidos Políticos; Vinculación; Quejas y Denuncias; Desarrollo Institucional y Servicio Profesional Electoral; de Órganos Regionales, Distritales y Municipales, y Contra la Violencia Política Electoral a las Mujeres, funcionarán permanentemente y se integrarán exclusivamente por Consejeros Electorales designados por el Consejo General. Los Consejeros Electorales podrán participar hasta en cuatro de las comisiones antes mencionadas, por un periodo de tres años; la presidencia de tales comisiones será rotativa en forma anual entre sus integrantes.
 
@@ -1567,9 +1567,9 @@ XV. Ejercer las partidas presupuestales, esta facultad podrá ser delegada al Se
 
 XVI. Las demás que le confiera esta Ley.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 93 Bis.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 Son atribuciones de los consejeros electorales:
 
@@ -1929,9 +1929,9 @@ Las juntas ejecutivas regionales son los órganos desconcentrados delegacionales
 
 Las juntas ejecutivas regionales dependerán de la Junta Estatal Ejecutiva, a través de la Secretaria Ejecutiva y de las Direcciones Ejecutivas en el ámbito de sus respectivas competencias y atribuciones, bajo la supervisión de la Comisión de Órganos Regionales, Distritales y Municipales del Consejo General y del Consejero Presidente.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2017*
 
 Las juntas ejecutivas regionales son órganos desconcentrados permanentes del Instituto Estatal, que se integran por el titular, el secretario y el subcoordinador de educación cívica, de organización electoral y de participación ciudadana.
 
@@ -2047,29 +2047,29 @@ Los Consejos Distritales Electorales son los órganos encargados de la preparaci
 
 Los Consejos Distritales Electorales se integrarán con un Consejero Presidente, un Secretario, dos consejeros electorales propietarios y un supernumerario, y representantes de los partidos políticos con registro y de los candidatos independientes que participen en la elección.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las personas consejeras electorales de los consejos distritales serán nombradas por el Consejo General que deberá recabar las propuestas de los partidos políticos y grupos organizados de la sociedad civil. La persona que presida el Consejo General formará una lista de por lo menos ocho nombres, preferentemente de personas residentes de alguno de los municipios que conforman el distrito y con votación de la mayoría de sus miembros, designará a las personas consejeras electorales y a sus suplentes, atendiendo al principio de paridad de género.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 112.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Para integrar las ternas y listas a que se refieren los artículos 111 y 113 de esta Ley, se expedirá una convocatoria pública en la primera quincena del mes de julio del año que antecede al de la elección para que los partidos políticos y los grupos organizados de la sociedad civil presenten propuestas de candidatos, la cual incluirá el proceso de evaluación de aspirantes y atender las observaciones de la ciudadanía respecto de la idoneidad de los candidatos, en el plazo que señale la propia convocatoria.
 
 Los ciudadanos en forma independiente podrán manifestar su interés en integrar los órganos electorales en el mismo plazo.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2017*
 
 Con excepción de lo previsto en el segundo párrafo del artículo 106 de esta Ley, el presidente del Consejo Distrital será designado por el Consejo General a propuesta de su Presidente, quien deberá recabar información de los partidos políticos y grupos organizados de la sociedad civil. El Presidente del Consejo General formará una terna que someterá al pleno para que por mayoría de votos de sus miembros presentes haga la designación correspondiente.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2017*
 
 Con excepción de lo previsto en el segundo párrafo del artículo 106 de esta Ley, el secretario del Consejo Distrital Electoral será nombrado por el propio organismo a propuesta de su Presidente y deberá reunir los requisitos a que se refiere el artículo 83 de esta Ley, con excepción de los señalados en las fracciones III, IV y XI de ese artículo, y preferentemente deberá ser licenciado en derecho.
 
@@ -2085,9 +2085,9 @@ Los miembros de los consejos distritales tendrán voz y voto, con excepción del
 
 Es aplicable a los consejeros electorales de los consejos distritales lo previsto en el párrafo segundo del artículo 82 de esta Ley.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La persona titular de la presidencia y las consejerías electorales de los consejos distritales deberán reunir los requisitos que se exigen para desempeñar la consejería electoral ante el Consejo General, exceptuando la fracción XI del artículo 83 de esta Ley y recibirán dieta de asistencia durante el proceso electoral, a partir de la instalación del Consejo y hasta su desinstalación.
 
@@ -2171,9 +2171,9 @@ Cuando dos o más distritos tengan su cabecera en un mismo municipio, el Consejo
 
 Los consejos municipales se integran con un presidente, un secretario, dos consejeros electorales propietarios y un supernumerario, y representantes de los partidos políticos y candidatos independientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 125.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 La designación de las personas que ocuparán las presidencias, las secretarías y las consejerías de los consejos municipales electorales, se harán conforme al procedimiento previsto para la integración de los Consejos Distritales Electorales y atendiendo al principio de paridad de género; salvo en la formación de las listas que, para el caso de no completar su integración con las personas aspirantes residentes en el municipio y agotadas dos convocatorias, podrán ser conformadas con nombres de residentes de cualquier otro municipio del Estado.
 
@@ -2183,9 +2183,9 @@ Los miembros de los consejos municipales electorales tendrán voz y voto, con ex
 
 Es aplicable a los consejeros electorales de los consejos municipales lo previsto en el párrafo segundo del artículo 82 de esta Ley.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La persona titular de la presidencia y las consejerías electorales de los consejos municipales deberán reunir los requisitos señalados en el artículo 83 de esta Ley, con excepción de los requisitos previstos en las fracciones III, IV y XI de ese artículo y tendrán derecho a recibir dieta de asistencia durante el proceso electoral, a partir de la instalación del consejo y hasta su desinstalación.
 
@@ -2245,9 +2245,9 @@ El presidente del Consejo Municipal Electoral en el ámbito de su competencia, t
 
 El secretario del Consejo Municipal Electoral tendrá en el ámbito de su competencia, las mismas atribuciones que el secretario del Consejo Distrital.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 132.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Los consejos municipales, o en su caso, los distritales designarán un capacitador asistente electoral hasta por ocho casillas urbanas y uno hasta por cuatro casillas no urbanas, a más tardar cuarenta y cinco días previos al día de la jornada electoral, de entre los ciudadanos que hubieren atendido a la convocatoria expedida para tal efecto, y que reúnan los requisitos previstos en el artículo 83 de esta Ley, así como los que señale la convocatoria correspondiente.
 
@@ -2439,9 +2439,9 @@ III. Solicitar el auxilio de la fuerza pública para restablecer el orden y expu
 
 Los locales donde sesionen los órganos electorales deberán ser adecuados en amplitud y funcionalidad para garantizar su carácter público y el cumplimiento de sus atribuciones.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2017*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2017*
 
 Los consejos distritales y municipales, dentro de las veinticuatro horas siguientes a su instalación, a través de notificación electrónica, remitirán copia del acta respectiva al presidente del Consejo General. En idéntica forma procederán respecto las subsecuentes sesiones.
 
@@ -2499,9 +2499,9 @@ Las ausencias del Presidente serán suplidas, si no exceden de un mes, por el ma
 
 En caso de renuncia, se procederá a elegir a un nuevo Presidente, quien lo será hasta la conclusión del período para el que fue electo el sustituido. Este nuevo titular de la Presidencia del Tribunal Estatal Electoral, de ser el caso, podrá ser reelecto por una sola ocasión.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las personas magistradas del Tribunal Estatal Electoral percibirán una remuneración que deberá ajustarse a lo establecido en los artículos 127 y 134 de la Constitución Federal, la cual no podrá disminuirse durante el tiempo que dure su encargo.
 
@@ -2619,9 +2619,9 @@ VIII. Notificar al Congreso del Estado y a los ayuntamientos respectivos, de la 
 
 IX. Las demás funciones que le señale la Constitución del Estado y esta Ley.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. DE 29 DE MAYO DE 2020, PÁGINA 50.]*
-
 ###### Artículo 164.
+
+*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. DE 29 DE MAYO DE 2020, PÁGINA 50.]*
 
 Corresponde al Pleno del Tribunal Estatal Electoral:
 
@@ -2719,9 +2719,9 @@ XVI. Implementar el programa de capacitación obligatoria en igualdad de género
 
 XVII. Las demás que le confiere esta Ley.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 166.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Son atribuciones de las magistraturas las siguientes:
 
@@ -2871,9 +2871,9 @@ Los magistrados electorales sólo podrán ser privados de sus cargos en término
 
 ##### Sección Única
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 173.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El proceso electoral es el conjunto de actos ordenados por la Constitución Federal, la Ley General, la Constitución del Estado y esta Ley, realizados por los Poderes del Estado, las autoridades electorales, los partidos políticos, quienes aspiren a ser personas juzgadoras y la ciudadanía, que tienen por objeto la renovación periódica de las personas integrantes de los poderes Legislativo, Ejecutivo y Judicial, así como de los ayuntamientos del Estado.
 
@@ -3007,9 +3007,9 @@ Corresponde a los partidos políticos el derecho de solicitar el registro de can
 
 Los candidatos podrán ser propios o coaligados. Se entiende como propios los registrados por un solo partido político y por coaligados los registrados por dos o más partidos políticos mediando convenio de coalición.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 184.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
 
 Las candidaturas a diputados, síndicos y regidores, se registrarán por fórmulas de candidatos compuestas cada una por un propietario y un suplente, y serán consideradas, fórmulas y candidatos, separadamente, salvo para efectos de la votación.
 
@@ -3025,9 +3025,9 @@ En el caso de elección consecutiva, los diputados, síndicos y regidores podrá
 
 Tratándose de elección consecutiva los partidos políticos y coaliciones podrán registrar planillas de miembros de los ayuntamientos en orden distinto al que fueron electos, a efecto de garantizar la paridad de género.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 184 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En las planillas cuyo registro se solicite para integrar ayuntamientos de municipios en que la población indígena originaria registrada por el Instituto Nacional de Estadística y Geografía en el último Censo General de Población y Vivienda exceda el veinticinco por ciento y el municipio se encuentre en el Padrón de Pueblos y Comunidades Indígenas del Estado de Guanajuato, los partidos políticos, coaliciones y candidatos independientes incorporarán al menos una fórmula de candidaturas a regidurías integrada por personas indígenas en los primeros cuatro lugares de la lista. Lo anterior se tendrá por cumplido si en la planilla la candidatura al cargo de la presidencia municipal o en la fórmula de síndico son personas indígenas.
 
@@ -3063,23 +3063,23 @@ De la totalidad de las solicitudes de registro de planillas de candidatos a inte
 
 *DEROGADO SÉPTIMO PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 185 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En los distritos electorales locales o municipios en los que el partido político, o en caso de coaliciones la suma de los partidos políticos que la conforman, haya obtenido los porcentajes de votación más bajos o en los distritos y municipios en los que se haya perdido, en el proceso electoral inmediato anterior, los partidos políticos o coaliciones no podrán registrar exclusivamente a mujeres en estos. Esta disposición no es aplicable a los partidos políticos que contiendan por primera vez en un proceso electoral.
 
 Los partidos políticos, coaliciones y candidaturas independientes que presenten la solicitud de candidaturas para la elección de ayuntamientos, las planillas deberán cumplir con los criterios de paridad de género vertical y horizontal.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 185 Ter.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Instituto Electoral publicará, previo al inicio del proceso electoral, los porcentajes de votación de cada partido político por distrito y municipio, conforme a los resultados definitivos de la votación valida emitida, en el proceso electoral inmediato anterior, correspondiente a la suma de los resultados obtenidos en cada sección electoral que conforman cada distrito y municipio. En caso de que algún partido político, en la última elección, no haya participado en alguno de los distritos o municipios, su resultado para estos efectos será de cero en los distritos o municipios que así correspondan.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 185 Cuater.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La postulación de candidaturas a diputados por el principio de mayoría relativa deberá realizarse de conformidad con los estatutos y normas internas de cada partido político o en términos de lo previsto en el convenio de coalición, según sea el caso, privilegiando (sic) principio constitucional de paridad de género, por lo cual se deberá observar lo siguiente:
 
@@ -3091,9 +3091,9 @@ III. En cada uno de los bloques referidos en las fracciones que anteceden, los p
 
 IV. En caso de que el número total de postulaciones a candidatos a diputados sea impar, el partido político o coalición deberá como excepción al principio de paridad postular en la candidatura impar restante a una mujer.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 185 Quinquies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La postulación de candidaturas a presidentes municipales deberá realizarse de conformidad con los estatutos y normas internas de cada partido político o en términos de lo previsto en el convenio de coalición, según sea el caso, privilegiando el principio constitucional de paridad de género, por lo cual se deberá observar lo siguiente:
 
@@ -3105,15 +3105,15 @@ III. En caso de que algún partido político decida postular candidaturas a pres
 
 En el caso de que el número total de candidaturas en los municipios sea impar, el partido político o coalición deberá como excepción al principio de paridad postular en la candidatura impar restante a una mujer.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 185 Sexies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En caso de que los criterios comunicados por el partido político o coalición, no contenga la información citada en los artículos 185 Cuater y 185 Quinquies, la Secretaría Ejecutiva requerirá al partido político o coalición para que, en un plazo de tres días a partir de la notificación, subsane la omisión, si al momento del registro de candidaturas, el partido o coalición requerido no ha subsanado, el Consejo General aplicará de manera supletoria los ajustes de conformidad con las normas que rigen la paridad de género.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 186.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Hecho el cierre del registro de candidaturas, si un partido político o coalición no cumple con lo establecido en los artículos 184, 185, 185 Bis, 185 ter, 185 quater y 185 quinquies de esta Ley, el Consejo General le requerirá en primera instancia para que, en el plazo de cuarenta y ocho horas, contadas a partir de la notificación, rectifique la solicitud de registro de candidatura.
 
@@ -3153,9 +3153,9 @@ Los registros a que refieren las fracciones I y IV de este artículo podrán lle
 
 Los candidatos a diputados electos por el principio de representación proporcional, podrán hacer actos de campaña a favor de su partido siempre y cuando no realicen ningún tipo de gasto de campaña.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 189.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 El registro de personas candidatas a diputaciones y a integrantes de ayuntamientos, se sujetará además de lo establecido en los artículos 47 y 113 de la Constitución del Estado y 184 y 185 de esta Ley, a las reglas siguientes:
 
@@ -3177,9 +3177,9 @@ Las listas de candidatos por el principio de representación proporcional, podr�
 
 III. Las candidaturas para integrar ayuntamientos serán registradas por planillas completas que estarán formadas por las personas candidatas a la presidencia, sindicatura y regidurías, propietarias y suplentes, que correspondan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 190.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 La solicitud de registro de candidaturas deberá ser firmada de manera autógrafa por la representación del partido político con facultades para formular tal solicitud y contener los siguientes datos de las personas candidatas:
 
@@ -3259,9 +3259,9 @@ El Consejo General solicitará oportunamente la publicación en el Periódico Of
 
 En la misma forma, se publicarán y difundirán las cancelaciones de registros o sustituciones de candidatos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 194.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 Para la sustitución de personas candidatas, los partidos políticos lo solicitarán por escrito al Consejo General, respetando las reglas de paridad y observando las siguientes disposiciones:
 
@@ -3301,9 +3301,9 @@ Tanto la propaganda electoral como las actividades de campaña a que se refiere 
 
 PARA LOS EFECTOS DE LO DISPUESTO POR EL PÁRRAFO OCTAVO DEL ARTÍCULO 134 DE LA CONSTITUCIÓN FEDERAL, EL INFORME ANUAL DE LABORES O GESTIÓN DE LOS SERVIDORES PÚBLICOS, ASÍ COMO LOS MENSAJES QUE PARA DARLOS A CONOCER SE DIFUNDAN EN LOS MEDIOS DE COMUNICACIÓN SOCIAL, NO SERÁN CONSIDERADOS COMO PROPAGANDA, SIEMPRE QUE LA DIFUSIÓN SE LIMITE A UNA VEZ AL AÑO EN ESTACIONES Y CANALES CON COBERTURA REGIONAL CORRESPONDIENTE AL ÁMBITO GEOGRÁFICO DE RESPONSABILIDAD DEL SERVIDOR PÚBLICO Y NO EXCEDA DE LOS SIETE DÍAS ANTERIORES Y CINCO POSTERIORES A LA FECHA EN QUE SE RINDA EL INFORME. EN NINGÚN CASO LA DIFUSIÓN DE TALES INFORMES PODRÁ TENER FINES ELECTORALES, NI REALIZARSE DENTRO DEL PERIODO DE CAMPAÑA ELECTORAL.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 195 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Instituto Electoral durante el proceso electoral podrá suscribir convenios con el Comité Coordinador del Sistema Estatal Anticorrupción, los ayuntamientos y los poderes del Estado, a efecto de vigilar, a través de los órganos de control interno, que los servidores públicos que participen en las campañas electorales y actos de proselitismo, así como los integrantes del ayuntamiento y diputados del Congreso del Estado que sean registrados como precandidatos o candidatos, hagan un uso responsable, imparcial y equitativo de los recursos públicos de los que disponen o a su cargo.
 
@@ -3329,15 +3329,15 @@ La propaganda impresa que los candidatos utilicen durante la campaña electoral,
 
 La propaganda que en el curso de una campaña difundan por medios gráficos los partidos políticos, las coaliciones y los candidatos, no tendrán más límite, en los términos del artículo 7° de la Constitución Federal, que el respeto a la vida privada de candidatos, autoridades, terceros y a las instituciones y valores democráticos.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 199.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Los partidos políticos, las coaliciones y las candidaturas que realicen propaganda política o electoral deberán abstenerse de realizar expresiones que calumnien a las personas.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 200.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La propaganda que los partidos políticos, las coaliciones y las candidaturas realicen en la vía pública a través de medios impresos, video grabaciones y, en general cualquier otro medio, se sujetará a lo previsto en el artículo anterior, así como a las disposiciones en materia de protección del medio ambiente y de prevención de la contaminación por ruido.
 
@@ -3385,9 +3385,9 @@ La omisión en el retiro o fin de distribución de la propaganda, serán sancion
 
 Los órganos electorales, dentro del ámbito de su competencia, velarán por la observancia de estas disposiciones y adoptarán las medidas a que hubiere lugar, con el fin de asegurar a partidos políticos y candidatos el pleno ejercicio de sus derechos y el cumplimiento de sus obligaciones en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 203.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Las campañas electorales se iniciarán a partir del día siguiente de que se apruebe el registro de candidaturas para la elección respectiva. La duración de las campañas será hasta de noventa días para la elección de Gobernador del Estado, hasta cuarenta y cinco días cuando sólo se elijan diputados al Congreso del Estado y hasta sesenta días en el caso de ayuntamientos, las cuales deberán concluir tres días antes de celebrarse la jornada electoral.
 
@@ -3421,9 +3421,9 @@ IV. Los gastos de producción de los mensajes para radio y televisión comprende
 
 No se considerarán dentro de los topes de campaña los gastos que realicen los partidos políticos para su operación ordinaria y para el sostenimiento de sus órganos directivos y de sus organizaciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 206.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 El Consejo General, a más tardar el día veinte de febrero del año de la elección, determinará los topes de gastos de campaña para la gubernatura, diputaciones locales y ayuntamientos, mediante el siguiente procedimiento:
 
@@ -3453,9 +3453,9 @@ Una vez determinados los topes de gastos de campañas por el Consejo General, é
 
 Cualquier infracción a las disposiciones contenidas en el presente capítulo será sancionada en los términos del Título Séptimo de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 207 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Los actos de campaña de los diputados, presidente municipal, síndicos y regidores que sean postulados para una elección consecutiva se sujetarán a las siguientes reglas:
 
@@ -3665,9 +3665,9 @@ III. La destrucción deberá llevarse a cabo empleando métodos que protejan el 
 
 IV. La salvaguarda y cuidado de las boletas electorales son considerados como un asunto de seguridad nacional.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 222.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Para la emisión del voto se imprimirán las boletas electorales, conforme a los mecanismos de seguridad que apruebe el Instituto Nacional. Las boletas se contendrán en blocks o cuadernos para desprenderse de un talón foliado. También se contará con plantillas braille para personas con discapacidad visual.
 
@@ -3889,9 +3889,9 @@ En ningún caso podrá solicitarse al Tribunal Estatal Electoral que realice rec
 
 Realizado el cómputo a que se refieren los artículos anteriores, el consejo municipal electoral procederá a la asignación de regidores según el principio de representación proporcional.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 240.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 El consejo municipal electoral procederá según el principio de representación proporcional a efectuar la asignación de regidores respetando el principio de paridad de género en los términos establecidos en los artículos 108 y 109 de la Constitución del Estado, observando para el efecto el siguiente procedimiento:
 
@@ -4083,9 +4083,9 @@ El Consejo General sólo procederá al registro de constancias de mayoría de lo
 
 Concluida la asignación de diputados de representación proporcional, y una vez verificado que se ha cumplido con las formalidades de la elección y que los candidatos reúnan los requisitos de elegibilidad, el Consejo General expedirá las constancias de asignación a los partidos políticos, correspondientes a las listas registradas de candidatos propios o coaligados. Actos que, de no haberse interpuesto recurso ante el Tribunal Estatal Electoral, constituirán la calificación de la elección.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 263.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 La presidencia del Consejo General fijará en el exterior del local, al término de la sesión de cómputo y asignación de diputaciones de representación proporcional, el resultado obtenido para cada partido político de cada una de las elecciones.
 
@@ -4179,9 +4179,9 @@ a) El partido político que haya obtenido el mayor número de votos en la elecci
 
 b) El partido político que haya obtenido el mayor número de diputaciones de mayoría relativa ganadas con candidatos propios.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 272 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Adicionalmente en la asignación de diputaciones plurinominales la fórmula observará lo siguiente:
 
@@ -4205,9 +4205,9 @@ III. Las diputaciones se adjudicarán, de entre las fórmulas que integran la li
 
 IV. En caso de no poder adjudicar diputaciones a una determinada fórmula, la asignación corresponderá a la que le suceda del mismo inciso. En caso de que se hayan agotado las fórmulas a asignar de un inciso de la lista se podrá adjudicar la diputación a las fórmulas que resten, de acuerdo al orden de prelación que le haya correspondido.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 273 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Si al término de la asignación no queda integrada de manera paritaria y proporcional entre el porcentaje de votos por partido y diputaciones obtenidos en la Legislatura, el Consejo General hará las modificaciones en las asignaciones.
 
@@ -4339,9 +4339,9 @@ El Consejo General emitirá las reglas de operación respectivas, utilizando rac
 
 El derecho de los ciudadanos de solicitar su registro de manera independiente a los partidos políticos se sujetará a los requisitos, condiciones y términos establecidos en la Constitución del Estado y en la presente Ley.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### Artículo 291 Bis.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 El derecho de los diputados, presidentes municipales, síndicos y regidores electos por la vía de la candidatura independiente para ser postulados a una elección consecutiva se sujetarán además de las reglas previstas en esta Ley para los candidatos independientes, a las siguientes:
 
@@ -4691,9 +4691,9 @@ El acuerdo que se dicte, conforme a lo establecido en los incisos anteriores, se
 
 Si la solicitud no reúne el porcentaje requerido, para la elección de que se trate, se tendrá por no presentada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 315.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Ninguna persona podrá registrarse como candidato a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidato para un cargo de elección popular en el Estado y simultáneamente para otro de la Federación, entidades federativas o de la Ciudad de México. En este supuesto, si el registro para el cargo de la elección estatal ya estuviere hecho, se procederá a la cancelación automática del registro.
 
@@ -4741,9 +4741,9 @@ VII. Solicitar a los órganos electorales copia de la documentación electoral, 
 
 VIII. Las demás que les otorgue esta Ley, y demás ordenamientos aplicables.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 321.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Son obligaciones de personas candidatas independientes registradas:
 
@@ -5055,9 +5055,9 @@ XV. La entrega de cualquier tipo de material en el que se oferte o entregue alg�
 
 XVI. La comisión de cualquier otra falta de las previstas en esta Ley.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 347.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Constituyen infracciones de las personas aspirantes, precandidatas o candidaturas a cargos de elección popular a la presente Ley:
 
@@ -5125,9 +5125,9 @@ XV. La realización de cualquier acción u omisión que constituyan violencia po
 
 XVI. El incumplimiento de cualquiera de las disposiciones contenidas en esta Ley.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 349.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Constituyen infracciones de la ciudadanía, de las dirigencias y personas afiliadas a partidos políticos, o en su caso de cualquier persona física o moral, a la presente Ley:
 
@@ -5149,9 +5149,9 @@ IV. Participar como persona observadora electoral en el proceso de elección de 
 
 V. El incumplimiento de cualquiera de las disposiciones contenidas en esta Ley.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 350.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Constituyen infracciones de las autoridades o de las personas servidoras públicas, según sea el caso, de cualquiera de los poderes del Estado y de los municipios, órganos autónomos locales, y cualquier otro ente público a la presente Ley:
 
@@ -5199,9 +5199,9 @@ Las conductas a las que se refiere el presente artículo serán sancionadas de c
 
 Constituyen infracciones de los notarios públicos, a la presente Ley, el incumplimiento de las obligaciones de mantener abiertas sus oficinas el día de la elección y de atender las solicitudes que les hagan las autoridades electorales, los funcionarios de casilla, los ciudadanos y los representantes de partidos políticos y candidatos, para dar fe de hechos o certificar documentos concernientes a la elección.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 352.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Constituyen infracciones de las organizaciones de la ciudadanía que pretendan constituir partidos políticos estatales a la presente Ley:
 
@@ -5223,9 +5223,9 @@ I. Intervenir en la creación y registro de un partido político estatal o en ac
 
 II. El incumplimiento, en lo conducente, de cualquiera de las disposiciones contenidas en esta Ley.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 353 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2026*
 
 Constituyen infracciones de las personas aspirantes o candidatas a magistraturas o juezas las siguientes:
 
@@ -5657,9 +5657,9 @@ En el desahogo de los puntos del orden del día en que el Consejo General deba r
 
 #### Capítulo IV · Del Procedimiento Especial Sancionador
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2020*
-
 ##### Sección Primera
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2020*
 
 ###### Artículo 370.
 
@@ -5683,9 +5683,9 @@ El procedimiento especial sancionador será procedente, en todo momento, cuando 
 
 Cuando la conducta infractora esté relacionada con propaganda política o electoral en radio y televisión en el estado, el Consejo General presentará la denuncia ante el Instituto Nacional.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 371 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En los procedimientos relacionadas con violencia política contra las mujeres en razón de género, la Unidad Técnica Jurídica y de lo Contencioso Electoral, ordenará en forma sucesiva iniciar el procedimiento, así como resolver sobre las medidas cautelares y de protección que fueren necesarias. Cuando las medidas de protección sean competencia de otra autoridad, la Secretaría Ejecutiva dará vista de inmediato para que proceda a otorgarlas conforme a sus facultades y competencias.
 
@@ -5737,11 +5737,11 @@ VI. En su caso, las medidas cautelares que se soliciten.
 
 El órgano del Instituto Estatal que reciba o promueva la denuncia la remitirá inmediatamente a la Unidad Técnica Jurídica y de lo Contencioso Electoral de la Secretaría Ejecutiva del Instituto Estatal, para que ésta la examine junto con las pruebas aportadas.
 
+###### Artículo 372 Bis.
+
 *ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 *REFORMADO, P.O 29 DE MAYO DE 2026*
-
-###### Artículo 372 Bis.
 
 La Unidad Técnica Jurídica y de lo Contencioso Electoral de la Secretaría Ejecutiva del Instituto Estatal podrá realizar una investigación preliminar previa a la admisión o desechamiento de la denuncia, la cual deberá desahogarse dentro del plazo máximo de tres meses, el cual correrá a partir de la recepción de la denuncia, queja o del inicio oficioso.
 
@@ -5853,13 +5853,13 @@ I. Declarar la inexistencia de la violación objeto de la queja o denuncia y, en
 
 II. Imponer las sanciones que resulten procedentes en términos de lo dispuesto en esta Ley.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 29 DE MAYO DE 2020*
-
 ##### Sección Segunda
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 29 DE MAYO DE 2020*
 
 ###### Artículo 380 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Las medidas cautelares que podrán ser ordenadas por infracciones que constituyan violencia política contra las mujeres en razón de género, son las siguientes:
 
@@ -5873,9 +5873,9 @@ IV. Ordenar la suspensión del cargo partidista, de la persona agresora, y
 
 V. Cualquier otra requerida para la protección de la mujer víctima, o quien ella solicite.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 380 Ter.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En la resolución de los procedimientos sancionadores, por violencia política contra las mujeres por razón de género, la autoridad resolutora deberá considerar ordenar las medidas de reparación integral que correspondan considerando al menos las siguientes:
 
@@ -5893,9 +5893,9 @@ IV. Medidas de no repetición.
 
 ##### Sección Única
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 381.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Los medios de impugnación regulados por esta Ley, tienen por objeto garantizar que todos los actos o resoluciones dictadas por los órganos electorales del Instituto Estatal y en su caso, por el Pleno del Tribunal Estatal Electoral, se sujeten invariablemente a los principios constitucionales de legalidad, certeza, independencia, imparcialidad y objetividad, así como dar definitividad a los distintos actos y etapas de los procesos electorales; y proteger los derechos político-electorales de la ciudadanía del estado.
 
@@ -6037,9 +6037,9 @@ Del Juicio de la Ciudadanía
 
 ##### Sección Única · De la procedencia y reglas particulares
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 388.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El juicio materia del presente Capítulo, tiene por objeto la protección de los derechos político-electorales, cuando una persona ciudadana por sí o a través de sus representantes legales, haga valer presuntas violaciones, a los derechos de votar y ser votada; de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos; y de afiliarse libre e individualmente a los partidos políticos, siempre y cuando se hubieren reunido los requisitos constitucionales y legales para el ejercicio de esos derechos.
 
@@ -6059,9 +6059,9 @@ En el presente medio de impugnación se deberá suplir las deficiencias u omisio
 
 Además, será procedente contra actos y resoluciones vinculados a procedimientos de participación ciudadana, en los que la persona promovente aduzca supuestas violaciones a sus derechos político-electorales.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 389.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El juicio podrá ser promovido por personas ciudadanas con interés jurídico, en los casos siguientes:
 
@@ -6117,9 +6117,9 @@ XII. Cuando se pretenda la restitución de un derecho político electoral ante l
 
 XIII. En las controversias que deriven de los procesos de participación ciudadana expresamente previstos en la Ley de la materia, siempre y cuando se hagan valer presuntas violaciones a sus derechos político-electorales.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 390.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El juicio de la ciudadanía sólo será procedente cuando la parte promovente haya agotado todas las instancias previas y realizado las gestiones necesarias para estar en condiciones de ejercer el derecho político-electoral presuntamente violado, en la forma y en los plazos que las normas respectivas establezcan para tal efecto.
 
@@ -6139,9 +6139,9 @@ III. Que formal y materialmente resulten eficaces para restituir a la parte prom
 
 Cuando falte algún requisito de los señalados con anterioridad, acudir a las instancias internas será optativo, por lo que la persona afectada podrá acudir directamente a la autoridad jurisdiccional, siempre y cuando se corra el riesgo de que la violación alegada se torne irreparable, y en su caso, acredite haberse desistido previamente de las instancias internas que hubiera iniciado, y que aún no se hubieran resuelto, a fin de evitar resoluciones contradictorias.
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 391.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El juicio de la ciudadanía será resuelto en única instancia por el Pleno del Tribunal Estatal Electoral.
 
@@ -6193,9 +6193,9 @@ DEROGADO, P.O. 29 DE MAYO DE 2026.
 
 ##### Sección Única
 
-*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 396.
+
+*PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El recurso de revisión podrá ser promovido por los partidos políticos y, en su caso, por candidaturas independientes con interés jurídico, y tendrá como efecto la anulación, revocación, modificación o confirmación de la resolución impugnada y procede en los siguientes casos:
 
@@ -6265,9 +6265,9 @@ XXII. Contra las resoluciones del Consejo General relativas a la fiscalización 
 
 XXIII. Contra los demás actos o resoluciones del Consejo General que no tengan previsto otro medio de impugnación en términos de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 397.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 El recurso de revisión se interpondrá ante la ponencia en turno del Tribunal Estatal Electoral, por conducto de su oficialía de partes, dentro de los cinco días siguientes a la fecha de notificación del acto o resolución impugnados o del momento en que por cualquier medio el recurrente haya tenido conocimiento de estos. La demanda se radicará en un plazo máximo de cuatro días.
 
@@ -6439,9 +6439,9 @@ Durante los procesos electorales, los órganos del Instituto Estatal y el Tribun
 
 Las partes podrán facultar para oír notificaciones en su nombre, a la persona o personas autorizadas, proporcionando los datos correspondientes en el escrito en el que se otorgue dicha autorización, las que estarán facultadas para realizar todos los actos procesales conducentes a la defensa de los intereses del autorizante, inclusive hacer valer los recursos que sean procedentes.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 406.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las notificaciones se podrán hacer en forma personal, pudiendo realizarse en domicilio físico o por medios electrónicos; por estrados físicos y electrónicos; por oficio; por servicio postal o mensajería, lo que se determinará en el acto o resolución a notificar, según se requiera para la eficacia del acto o resolución a notificar. También podrán ser comunicadas las resoluciones por correo electrónico, distinto al buzón electrónico, mas no hará las veces de notificación.
 
@@ -6471,9 +6471,9 @@ Tratándose de notificaciones personales a través del buzón electrónico, se t
 
 Las notificaciones electrónicas se practicarán en días y horas hábiles, excepto durante los procesos electorales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 407.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2020*
 
 Las notificaciones personales se harán en el domicilio señalado para tal efecto o en el buzón electrónico designado para tal fin, incluso las que deban realizarse a los organismos electorales.
 
@@ -6513,9 +6513,9 @@ Para efectos de notificación, se entenderá que los partidos políticos y candi
 
 No requerirán de notificación personal y surtirán sus efectos al día siguiente al de su publicación, los actos o resoluciones que en los términos de esta Ley o por acuerdo del órgano competente, se hagan públicos a través del Periódico Oficial de Gobierno del Estado de Guanajuato y por lo menos en uno de los diarios y periódicos de mayor circulación local, o mediante la fijación de cédulas en los estrados del Consejo General o del Tribunal Estatal Electoral.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 409 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Para el trámite, sustanciación y resolución de los medios de impugnación, así como en la ejecución de las resoluciones, el Pleno o ponencia instructora del Tribunal Estatal Electoral, a través de exhorto, podrán solicitar el auxilio del Poder Judicial del Estado para que, a través de sus órganos jurisdiccionales correspondientes y competentes conforme a su territorio, realicen diligencias y perfeccionen o desahoguen pruebas fuera del lugar de residencia del Tribunal Estatal Electoral, siempre y cuando no sea obstáculo para el dictado de la resolución dentro de los plazos legales.
 
@@ -6735,21 +6735,21 @@ P.O. 29 DE MAYO DE 2020)
 
 Del Juicio de la Ciudadanía en Línea
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 29 DE MAYO DE 2020*
-
 ##### Sección Única
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 29 DE MAYO DE 2020*
 
 ###### Artículo 426 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El juicio en línea será optativo para quienes lo interpongan y se promoverá, substanciará y resolverá a través de los medios electrónicos del Tribunal Estatal Electoral. De ser necesario, se llevará un expediente físico conformado con las documentales que de tal manera se alleguen al juicio, las que deberán digitalizarse e integrar también el expediente electrónico.
 
 El Pleno del Tribunal Estatal Electoral emitirá las disposiciones normativas para la implementación del juicio en línea.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Ter.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Cuando el interesado ejerza su derecho a presentar el juicio en línea a través de los medios electrónicos del Tribunal Estatal Electoral, señalará expresamente el buzón electrónico a que se refiere el artículo 406 de esta Ley para efecto de recibir las notificaciones de los autos, acuerdos, resoluciones y demás actuaciones practicadas por el Tribunal estatal Electoral.
 
@@ -6759,67 +6759,67 @@ El Tribunal Estatal Electoral procurará que las partes comparezcan y tramiten e
 
 Para substanciación del juicio en línea no será necesario que las partes exhiban copias para correr traslado.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Cuater.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En el caso excepcional de que se deba emplazar sin utilizar los medios electrónicos del Tribunal Estatal Electoral, el secretario de ponencia imprimirá y certificará la demanda y sus anexos, que se notificarán de manera personal en su domicilio correspondiente.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Quinquies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En los medios electrónicos del Tribunal Estatal Electoral se integrará el expediente electrónico, mismo que incluirá todas las promociones, pruebas y otros anexos que presenten las partes; oficios, acuerdos y resoluciones tanto interlocutorias como definitivas, así como las demás actuaciones que deriven de la substanciación del juicio en línea, garantizando su seguridad, inalterabilidad, autenticidad, integridad y durabilidad, conforme a las disposiciones que expida el Pleno del Tribunal Estatal Electoral en cumplimiento a la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado y los Municipios de Guanajuato y el reglamento interior del Tribunal Estatal Electoral.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Sexies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Para hacer uso del juicio en línea a través de los medios electrónicos del Tribunal Estatal Electoral, deberán observarse las disposiciones que, para tal efecto, expida el Pleno del Tribunal Estatal Electoral.
 
 El perfil de usuario, clave de acceso, contraseña y la firma electrónica certificada para el personal jurisdiccional del Tribunal Estatal Electoral, se proporcionarán a través de los medios electrónicos, previa obtención del registro y autorización correspondiente.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Septies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 La firma electrónica certificada producirá los mismos efectos legales que la firma autógrafa y garantizará la integridad de los acuerdos y demás actuaciones que se generen por el Tribunal Estatal Electoral.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Octies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Solo las partes y las personas autorizadas por los interesados tendrán acceso al expediente electrónico para su consulta, previo registro de su clave de acceso y contraseña, en términos y modalidades que defina el Pleno del Tribunal Estatal Electoral.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Nonies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El personal jurisdiccional del Tribunal Estatal Electoral que cuente con perfil de usuario, clave de acceso, contraseña y firma electrónica certificada, será responsable de su uso, por lo que el acceso o recepción de las notificaciones, la consulta al expediente electrónico y el envío de la información mediante la utilización de cualquiera de dichos instrumentos, les serán atribuibles y no admitirán prueba en contrario, salvo que se demuestren fallas en los medios electrónicos.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Decies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En caso de que el Tribunal Estatal Electoral advierta que alguna persona modificó, alteró, destruyó o provocó la pérdida de información contenida en los medios electrónicos del Tribunal Estatal Electoral, se tomarán las medidas de protección necesarias, para evitar dicha conducta hasta que concluya el juicio en línea, el cual se continuará tramitando a través de un juicio en la vía tradicional. Si el responsable resultara ser alguna de las personas usuarias del sistema, se cancelará su perfil de usuario, clave, contraseña y firma electrónica certificada para ingresar a los medios electrónicos y no tendrá posibilidad de operarlos o de volver a promover juicios en línea.
 
 Sin perjuicio de lo anterior, y de las responsabilidades penales o administrativas que correspondan, se impondrá al responsable una multa de trescientas a quinientas veces la unidad de medida y actualización vigente al momento de cometer la infracción.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Undecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Una vez recibida cualquier promoción de las partes a través de los medios electrónicos, el Tribunal Estatal Electoral emitirá el recibo electrónico correspondiente, señalando fecha, hora de recibido, folio y una descripción de la promoción.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Duodecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Cualquier actuación en el juicio en línea se efectuará a través de los medios electrónicos del Tribunal Estatal Electoral, en términos de esta Ley. Dichas actuaciones serán validadas con las firmas electrónicas certificadas de los secretarios de ponencia y de actuaría que den fe, según corresponda.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Terdecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Los documentos que las partes ofrezcan como prueba, deberán exhibirlos de forma legible a través de los medios electrónicos del Tribunal Estatal Electoral y se deberá manifestar la naturaleza de los mismos, especificando si la reproducción digital corresponde a un original, a copia certificada o una copia simple.
 
@@ -6829,39 +6829,39 @@ Las pruebas documentales que ofrezcan y exhiban las partes tendrán el mismo val
 
 Las pruebas diversas a las documentales deberán anunciarse y ofrecerse en la demanda y ser presentadas en la misma fecha en la que se registre en el Tribunal Estatal Electoral la promoción correspondiente a su ofrecimiento físico, haciendo constar su recepción por vía electrónica. Los instrumentos en los que se haga constar la existencia de dichas pruebas se integrarán al expediente electrónico, previa digitalización de las constancias relativas y se procederá a la certificación de su cotejo con los originales físicos, así como a garantizar el resguardo de los originales y de los bienes materiales que en su caso hubieren sido objeto de prueba.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Cuaterdecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 En el escrito a través del cual el particular tercero interesado se apersone en juicio, deberá precisar si desea que el juicio se continúe substanciando en línea y señalar en tal caso, su buzón electrónico previamente avalado por el Tribunal Estatal Electoral.
 
 Si el particular tercero interesado expresamente se opone a la modalidad del juicio en línea, el Tribunal Estatal Electoral procederá a la digitalización de la promoción y los anexos que presente, los integrará al expediente electrónico, continuará con la substanciación del juicio en línea respecto del resto de las partes, y a su vez, ordenará la impresión y certificación de las constancias de las actuaciones y documentación electrónica que corresponda, para la conformación en la vía tradicional del expediente del particular tercero interesado.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Quindecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Las notificaciones que se practiquen dentro del juicio en línea se efectuarán conforme a las disposiciones de esta Ley. Las que deban notificarse en forma personal a las partes, se deberán realizar a través de los medios electrónicos del Tribunal Estatal Electoral, en los términos de los artículos 406 y 407 de la Ley.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Sexiesdecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Para los efectos del juicio en línea son hábiles las 24 horas de los días hábiles del Tribunal Estatal Electoral y en los términos previstos en el artículo 357 de esta Ley.
 
 Las promociones se considerarán, salvo prueba en contrario, presentadas el día y hora que conste en el recibo electrónico que emitan los medios electrónicos del Tribunal Estatal Electoral, en el lugar en donde el promovente tenga su domicilio y, por recibidas, en el lugar de la sede del Tribunal Estatal Electoral. Fuera del proceso electoral y tratándose de un día inhábil se tendrán por presentadas el día hábil siguiente.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Septedecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Para la presentación y trámite de los medios de impugnación que resulten procedentes y que estén previstos en la Ley General del Sistema de Medios de Impugnación en Materia Electoral, no serán aplicables las disposiciones del juicio en línea, debiendo tramitarse en los términos establecidos en el capítulo VIII de la Ley General referida.
 
 En aquellos casos en que así lo solicite la autoridad jurisdiccional federal en materia electoral, se podrá remitir la información a través de medios electrónicos.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### Artículo 426 Octodecies.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Cuando por caso fortuito, fuerza mayor o por fallas técnicas se interrumpa el funcionamiento de los medios electrónicos del Tribunal Estatal Electoral, haciendo imposible el cumplimiento de los plazos establecidos en la Ley, las partes deberán dar aviso en la misma promoción sujeta a término, quien pedirá un reporte al área tecnológica del Tribunal Estatal Electoral que opere los medios electrónicos sobre la existencia de la interrupción del servicio.
 
@@ -6871,9 +6871,9 @@ El reporte que determine que existió interrupción en los medios electrónicos,
 
 ##### Sección Primera · De las generalidades
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 427.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las nulidades establecidas en este Capítulo podrán afectar la votación emitida en una o varias casillas sólo para la elección de que se trate y, en consecuencia, los resultados del cómputo de la elección impugnada, la declaración de validez de la elección, así como el otorgamiento de la constancia de mayoría. Asimismo, podrán afectar los resultados del cómputo de las elecciones del proceso electoral judicial.
 
@@ -6969,19 +6969,19 @@ Dichas violaciones deberán acreditarse de manera objetiva y material. Se presum
 
 En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2026*
-
 ### TÍTULO NOVENO · DEL ÓRGANO GARANTE, LAS RESPONSABILIDADES ADMINISTRATIVAS Y PROCEDIMIENTOS ADMINISTRATIVOS Y LABORALES DE LAS PERSONAS SERVIDORAS PÚBLICAS DEL INSTITUTO ELECTORAL DEL ESTADO DE GUANAJUATO Y DEL TRIBUNAL ESTATAL ELECTORAL DE GUANAJUATO
 
 *REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2026*
 
 #### Capítulo I · Del Órgano Garante, las Responsabilidades Administrativas y el Procedimiento para su Determinación
 
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2026*
+
 ##### Sección Única
 
-*ARTÍCULO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 437.
+
+*ARTÍCULO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Para los efectos del presente Capítulo, serán considerados como personas servidoras públicas, todas las personas funcionarias o empleadas, y en general, toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en el Tribunal Estatal Electoral o en el Instituto Estatal que no formen parte del Servicio Profesional Electoral Nacional en términos de la Ley General y el Estatuto que sea expedido por el Instituto Nacional, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.
 
@@ -7015,9 +7015,9 @@ X. Las previstas, en lo conducente, en la Ley de Responsabilidades aplicable, y
 
 XI. Las demás que determine esta Ley o las leyes que resulten aplicables.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 439.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 El procedimiento para determinar las responsabilidades administrativas de los servidores públicos del Instituto Estatal y del Tribunal Estatal Electoral a que se refiere este Título se instaurará, sustanciará y resolverá de conformidad con la Ley de responsabilidades aplicable.
 
@@ -7053,9 +7053,9 @@ El procedimiento para determinar las responsabilidades administrativas de los se
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2016)
 
-*ARTÍCULO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 448.
+
+*ARTÍCULO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El Instituto Estatal contará con un órgano garante con autonomía técnica y de gestión que tendrá a su cargo la fiscalización de los ingresos y egresos del Instituto Estatal.
 
@@ -7063,9 +7063,9 @@ El Tribunal Estatal Electoral contará con un órgano garante con la misma natur
 
 Ambos órganos garantes contarán con la estructura orgánica, personal y recursos, que respectivamente, aprueben el Consejo General y el Pleno del Tribunal, según corresponda, a propuesta de cada titular, de conformidad con las reglas previstas en este Capítulo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 448 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 Quienes ejerzan la titularidad de los órganos garantes del Instituto Estatal y del Tribunal Estatal Electoral durarán en su cargo un periodo de cinco años sin posibilidad de reelección y sólo en el caso de la persona titular del órgano garante del Instituto Estatal, esta será designada por el voto de las dos terceras partes de la totalidad de quienes integren el Congreso del Estado.
 
@@ -7085,9 +7085,9 @@ En el supuesto del Instituto Estatal, este enviará al Congreso del Estado una t
 
 La consulta pública deberá ser emitida con sesenta días hábiles de anticipación al vencimiento del periodo en el cual se desempeñen las personas titulares de los órganos garantes, tratándose del Instituto Estatal la terna deberá ser remitida treinta días hábiles previos a su vencimiento.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 449.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Para ocupar la titularidad del órgano garante tanto del Instituto Electoral y del Tribunal Estatal Electoral se requiere:
 
@@ -7103,9 +7103,9 @@ V. Gozar de buena reputación y no haber sido condenado por delito intencional q
 
 VI. No ser o haber sido dirigente de partido político o asociación política a nivel nacional, estatal o municipal o candidato a puesto de elección popular, ni haber desempeñado cargo alguno de elección popular, ni ministro de ningún culto religioso, en los cinco años anteriores a su designación.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 450.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Quien ejerza la titularidad del órgano garante, durante el ejercicio de su cargo, no podrá:
 
@@ -7115,9 +7115,9 @@ I. Desempeñar otro empleo, cargo o comisión, excepto las actividades docentes;
 
 II. Hacer del conocimiento de terceros o difundir de cualquier forma, la información confidencial o reservada que tenga bajo su custodia, la que sólo deberá utilizarse para los fines de control interno.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 450 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2026*
 
 Son causas graves de remoción de la persona titular de los órganos garantes:
 
@@ -7135,17 +7135,17 @@ V. Incurrir en abandono del cargo por un periodo de 5 días.
 
 Ante la actualización de alguna de las causales previstas en el presente artículo, el Consejo General presentará la solicitud de remoción ante el Congreso del Estado. Para el caso del Tribunal Estatal Electoral, la Presidencia presentará la solicitud ante el Pleno para la remoción correspondiente.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 450 Ter.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 En caso de falta absoluta, renuncia o remoción de alguna persona titular de los órganos garantes, se procederá de conformidad con el artículo 448 Bis de esta Ley.
 
 En tanto se hace la designación correspondiente, el Consejo General o el Pleno del Tribunal, según corresponda, designará al encargado del despacho, quien no podrá permanecer en el encargo por más de tres meses.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 451.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 El órgano garante tanto del Instituto Electoral como del Tribunal Estatal Electoral serán responsables del control, evaluación y desarrollo administrativo de sus respectivos organismos, así como de la prevención de conductas constitutivas de responsabilidad administrativa y, en su caso, de la aplicación del derecho disciplinario; por lo cual, les competen las siguientes atribuciones:
 
@@ -7187,21 +7187,21 @@ XV. Ejercer las facultades de autoridad garante de control en materia de acceso 
 
 XVI. Las demás que establezcan otras disposiciones legales.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 452.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Las personas servidoras públicas adscritas a los órganos garantes y, en su caso, las personas profesionistas contratadas para la práctica de auditorías deberán guardar reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades, así como de sus actuaciones y observaciones.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 453.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2026*
 
 Los órganos, áreas ejecutivas y personas servidoras públicas del Instituto Estatal y del Tribunal Estatal Electoral estarán obligadas a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el órgano garante respectivo, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones que esta Ley o las leyes aplicables les confieren.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
-
 ###### Artículo 454.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2026*
 
 Si transcurrido el plazo establecido por el órgano garante respectivo, el órgano o área fiscalizada, sin causa justificada, no presenta el informe o documentos que se le soliciten, procederá a fincar las responsabilidades que correspondan conforme a derecho.
 
@@ -7337,9 +7337,9 @@ La ponencia someterá el proyecto de resolución al Pleno del Tribunal Estatal E
 
 En todo lo no previsto en el presente Capítulo, se aplicarán supletoriamente, en su orden, la Ley del Trabajo de los Servidores Públicos al Servicio del Estado y de los Municipios y la Ley de Responsabilidades Administrativas de los Servidores Públicos del Estado de Guanajuato y sus Municipios.
 
-*TÍTULO ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE MAYO DE 2026*
-
 ### TÍTULO DÉCIMO · DE LA INTEGRACIÓN DEL PODER JUDICIAL DEL ESTADO DE GUANAJUATO
+
+*TÍTULO ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE MAYO DE 2026*
 
 #### Capítulo I · De la Participación de la Ciudadanía en la Renovación del Poder Judicial
 

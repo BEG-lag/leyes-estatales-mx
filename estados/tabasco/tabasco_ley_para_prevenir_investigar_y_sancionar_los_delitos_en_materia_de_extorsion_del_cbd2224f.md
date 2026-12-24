@@ -89,9 +89,9 @@ Todas las autoridades del Estado, en el ámbito de sus competencias, están obli
 
 Los delitos vinculados al Delito de extorsión serán aquellos previstos en los artículos 19, 20, 21, 22, 23 y 24 de la Ley General.
 
-*Derogado P.O. 8764 “L” 2-Sep-2026*
-
 ###### Artículo 6.
+
+*Derogado P.O. 8764 “L” 2-Sep-2026*
 
 Se deroga.
 
@@ -161,21 +161,21 @@ Investigación
 
 Una vez que se tenga conocimiento de la probable comisión del Delito de extorsión, las autoridades competentes, conforme a lo dispuesto en el Código Nacional, deberán llevar a cabo las acciones previstas en la Ley General.
 
-*Derogado P.O. 8764 “L” 2-Sep-2026*
-
 ###### Artículo 13.
 
-Se deroga.
-
 *Derogado P.O. 8764 “L” 2-Sep-2026*
+
+Se deroga.
 
 ###### Artículo 14.
 
-Se deroga.
-
 *Derogado P.O. 8764 “L” 2-Sep-2026*
 
+Se deroga.
+
 ###### Artículo 15.
+
+*Derogado P.O. 8764 “L” 2-Sep-2026*
 
 Se deroga.
 

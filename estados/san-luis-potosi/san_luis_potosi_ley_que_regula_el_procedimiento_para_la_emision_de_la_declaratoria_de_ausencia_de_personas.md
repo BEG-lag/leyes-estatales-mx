@@ -287,9 +287,9 @@ El órgano jurisdiccional deberá garantizar que la venta judicial se lleve a ca
 
 Cuando la solicitud de Declaración Especial de Ausencia sea sobre una persona que tenga la calidad de ejidatario o comunero, el órgano jurisdiccional lo deberá de tomar en cuenta en su resolución, a fin de que sus derechos ejidales o comuneros sean ejercidos por sus familiares, en términos de la normativa agraria aplicable en el Estado.
 
-*REFORMADO P.O. 23 DE ENEROE DE 2020*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. 23 DE ENEROE DE 2020*
 
 Si la persona desaparecida de la cual se emitió una Declaración Especial de Ausencia fuera localizada con vida, o se prueba que sigue con vida, en caso de existir pruebas que acrediten fehacientemente que la persona hizo creer su desaparición deliberada para evadir responsabilidades, sin perjuicio de las acciones legales conducentes, recobrará sus bienes en el estado en el que se hallen y no podrá reclamar de éstos, frutos ni rentas y, en su caso, también recobrará los derechos y obligaciones que tenía al momento de su desaparición.
 

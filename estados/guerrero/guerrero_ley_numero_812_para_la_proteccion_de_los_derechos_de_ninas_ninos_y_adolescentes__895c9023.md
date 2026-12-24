@@ -596,9 +596,9 @@ El Gobierno del Estado y de los Municipios, en el ámbito de sus respectivas com
 
 Niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, tanto físico como mental, material, espiritual, ético, cultural y social.
 
-*REFORMADO, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024*
 
 Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, la obligación primordial de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo, una crianza positiva, con un enfoque de derechos humanos. Las autoridades del Estado y de los Municipios, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas.
 
@@ -1168,9 +1168,9 @@ Para garantizar de forma prioritaria la asistencia social y protección consular
 
 En ningún caso una situación migratoria irregular de niña, niño o adolescente, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
 
-*ADICIONADO CAPITULO VIGÉSIMO CON SUS REPECTIVOS ARTÍCULOS, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024) DECRETO 684*
-
 #### Capítulo vigésimo · Del derecho a la alimentación nutritiva
+
+*ADICIONADO CAPITULO VIGÉSIMO CON SUS REPECTIVOS ARTÍCULOS, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024) DECRETO 684*
 
 ###### Artículo 99 Bis.
 
@@ -1372,9 +1372,9 @@ X. Dar puntual seguimiento a las recomendaciones emitidas por las autoridades co
 
 XI. Las demás obligaciones establecidas en la presente Ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024)DECRETO 685*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024)DECRETO 685*
 
 La Procuraduría de Protección del Estado en coordinación con la Procuraduría Federal, serán las autoridades competentes para autorizar, registrar, certificar y supervisar los centros de asistencia social destinados a brindar los servicios descritos en el presente capítulo, para lo cual conformarán el Registro Estatal y Nacional de los Centros de Asistencia Social.
 

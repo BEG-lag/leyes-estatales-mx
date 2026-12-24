@@ -19,9 +19,9 @@ congress_last_reform: '1964-01-04'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 1.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 La presente Ley es de orden público, y tiene por objeto regular los principios, organización y funciones de los Notarios en el Estado de Colima.
 
@@ -41,9 +41,9 @@ II. En la autenticación de los hechos, la exactitud de los que el notario perci
 
 El ejercicio de la función notarial impone al Notario el respeto cabal al orden jurídico y a los derechos humanos.
 
-(ADIC. DEC. 223, P.O. 48, SUPL. 1, 25 NOVIEMBRE 2010)
-
 ###### ARTÍCULO 2 BIS.
+
+(ADIC. DEC. 223, P.O. 48, SUPL. 1, 25 NOVIEMBRE 2010)
 
 El notario público podrá utilizar los medios electrónicos, ópticos, magnéticos o cualquier otra tecnología, para el ejercicio de su función, en los casos previstos en esta ley, supuesto en el cual se sujetará a lo establecido en la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Colima.
 
@@ -63,9 +63,9 @@ El notario, a la vez que funcionario público, es profesional del derecho que il
 
 Aunque es funcionario por ejercer una función pública en los términos de esta Ley, el Notario no forma parte de la administración pública, ni está comprendido dentro de la organización administrativa ni burocrática del Estado de Colima.
 
-*REFORMADO P.O. 9 DE JULIO DE 1994*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. 9 DE JULIO DE 1994*
 
 Bastará la petición de parte interesada, para que el notario esté obligado a ejercer su función.
 
@@ -97,9 +97,9 @@ II. Si alguna circunstancia fortuita o transitoria le impide atender con la impa
 
 III. Si los interesados no le anticipan los gastos y honorarios, excepción hecha de un testamento urgente, el cual será autorizado por el notario, sin anticipo de gastos y honorarios.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 7.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Al Notario le competen las actividades siguientes, en ejercicio de su función pública:
 
@@ -135,17 +135,17 @@ VIII. Recibir y tramitar informaciones testimoniales.
 
 A petición de los servidores públicos, de los interesados o de los abogados autorizados para ello, podrá cotejar o certificar copias o fotografías de constancias que existan en expedientes judiciales o administrativos, y dar fe de hechos o situaciones relacionados con esos expedientes.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 8.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario tendrá su residencia y su oficina en la población designada en su nombramiento, sólo podrá actuar dentro de la demarcación que le sea asignada pero está facultado para autenticar actos referentes a cualquier otro lugar. En el caso de instrumentos públicos otorgados ante él, mediante los cuales se constituya, modifique o extinga algún derecho real sobre bienes inmuebles localizados en su demarcación, el Notario bajo su más estricta responsabilidad, podrá dar lectura y recabar las firmas de los interesados en lugar distinto a su demarcación.
 
 Se prohíbe al Notario establecer u operar más de una oficina notarial.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 9.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Los Notarios no serán remunerados por el Gobierno del Estado. Además de los gastos que se eroguen, ellos tendrán derecho a cobrar los honorarios que se originen, en cada caso, conforme a lo estipulado en el arancel que expida el Gobernador del Estado.
 
@@ -159,9 +159,9 @@ Los interesados tendrán derecho a ser atendidos por el Notario, a recibir aseso
 
 La elección de Notario corresponde, a falta de pacto, al que paga los servicios notariales.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El notario está obligado a ajustar sus actos a las leyes, a actuar con imparcialidad y a respetar los derechos de las personas. Las autoridades prestarán a los notarios el auxilio que requieran en el ejercicio de su función y podrán requerirlos, y éstos estarán obligados a la prestación de los servicios públicos notariales, cuando se trate de atender asuntos de interés social. A este efecto, las citadas autoridades fijarán las condiciones a las que deberá sujetarse la prestación de dichos servicios.
 
@@ -181,9 +181,9 @@ Cuando así lo acuerde el Ejecutivo, la Secretaría requerirá a los Notarios pa
 
 *Párrafo Derogado.*
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 11.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Los Notarios en el ejercicio de su profesión reciben las confidencias de sus clientes. En consecuencia ellos y sus colaboradores deben guardar reserva sobre lo pasado ante ellos y están sujetos a las disposiciones del Código Penal sobre secreto profesional, salvo los informes que obligatoriamente establezcan las leyes respectivas y los actos que deben inscribirse en el Instituto para el Registro del Territorio, de los cuales podrán enterarse las personas que no hubiesen intervenido en ellos, siempre que a juicio del Notario tengan algún interés legítimo en el asunto.
 
@@ -195,9 +195,9 @@ En el ejercicio de su función pública, el Notario no tendrá más responsabili
 
 #### CAPITULO SEGUNDO · DEL PROTOCOLO
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El protocolo está constituido por:
 
@@ -211,9 +211,9 @@ III. El apéndice y el índice de instrumentos.
 
 Los documentos que integran el protocolo podrán ser digitalizados por el Notario, para incorporarse a un archivo electrónico. La certificación de cualquier documento del archivo electrónico tendrá el mismo valor probatorio que las leyes aplicables conceden a sus originales, si tienen el respaldo suficiente con los documentos y requisitos que señala este capítulo.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 12 BIS.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario podrá contar con un protocolo electrónico, el cual se integra con:
 
@@ -229,17 +229,17 @@ Las copias de los documentos autorizados en el protocolo electrónico deberán e
 
 Serán aplicables al protocolo electrónico las disposiciones relativas al protocolo en cuanto no las contravengan.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Los instrumentos, libros y apéndice deberán numerarse progresivamente. Las hojas se numerarán y utilizarán en forma progresiva por ambas caras, y tendrán las medidas y demás características que determine el Colegio de Notarios. Los instrumentos se ordenarán en forma sucesiva y cronológica, y se encuadernarán en libros.
 
 El notario no podrá autorizar acto alguno sin que lo haga constar en las hojas que forman el protocolo, con las salvedades a que se refiere el artículo 50 de esta Ley.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El notario adquirirá a su costa las hojas necesarias para asentarlos instrumentos, y antes de usarlas las entregará al Secretario General de Gobierno para su autorización.
 
@@ -247,15 +247,15 @@ El notario adquirirá a su costa las hojas necesarias para asentarlos instrument
 
 Así mismo, adquirirá a su costa, los medios electrónicos, ópticos o magnéticos necesarios para incorporar sus archivos a una base de datos e implementar el uso de su firma electrónica certificada.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Al iniciar la formación de un libro, el notario hará constar el lugar y la fecha en que se inicie, el número que le corresponda, nombre y apellidos del notario, número de la notaría, el sello notarial y su firma. La hoja en la que se asiente esta razón no irá numerada y se encuadernará antes del primer folio del libro.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Los instrumentos se enumerarán progresivamente, incluyendo los que no pasen.
 
@@ -269,27 +269,27 @@ En caso de utilizar el mismo número dos o más veces o la expresión bis despu�
 
 En caso de utilizar el mismo número dos o más veces, el Notario deberá asentar la razón al margen y, en lo conducente, proceder en términos del artículo 44 de la Ley.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Siempre que haya cambio de notario, el que va a actuar asentará, a continuación del último instrumento extendido por el anterior y en una hoja adicional, su nombre, sus apellidos, su firma y su sello de autorizar. Esto se observará en todos los casos, inclusive cuando el titular reanude el ejercicio de sus funciones.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Los instrumentos se asentarán utilizando procedimientos de escritura o impresión que sean firmes, indelebles y legibles. La parte utilizable de la hoja se aprovechará al máximo posible, y las líneas se imprimirán a igual distancia unas de otras. No se dejarán espacios en blanco.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Cada instrumento se iniciará al principio de una hoja. Si después de las firmas y la autorización del instrumento queda espacio, éste se utilizará para asentar las notas complementarias correspondientes. Si no hay espacio, estas notas se podrán asentar en la hoja siguiente a la de la autorización o se pondrá razón de que continuarán en hoja sin numerar, que se agregará el apéndice. La autorización siempre se asentará en hoja numerada.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Las hojas y los libros estarán siempre en la notaría, salvo cuando el notario deba recabar firmas o cuando lo permita esta Ley. En cuyo caso lo hará el notario personalmente.
 
@@ -301,15 +301,15 @@ Si alguna autoridad con facultades legales ordena mediante resolución fundada y
 
 En el caso de que el apéndice o instrumento conste en archivo electrónico, las inspecciones podrán efectuarse en la base de datos que se lleve para tal efecto, en los términos del capítulo tercero del título tercero de esta Ley.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 21.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Dentro de los cuarenta y cinco días hábiles siguientes al de la integración o conclusión de una decena de libros, el Notario asentará en hoja adicional, que agregará al final del último libro, una razón de cierre que autorizará al calce con su firma y sello, en los términos prevenidos en el artículo subsecuente.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 22.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 A partir de la fecha en que se asiente la razón de cierre, el Notario dispondrá de un plazo de cuatro meses para encuadernar la decena de libros y enviará aviso en formato escrito o electrónico que contenga esa razón a la Secretaría General de Gobierno para su certificación; esta razón notarial deberá contener lo siguiente:
 
@@ -337,9 +337,9 @@ k) Valor de la operación; y
 
 l) Números de folios o fojas.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El apéndice se formará con todos los documentos relacionados con los instrumentos que integren un libro.
 
@@ -349,9 +349,9 @@ Los documentos del apéndice se enumerarán o señalarán con letras y se ordena
 
 Tratándose del apéndice electrónico, los documentos digitalizados que lo integren se resguardarán en la base de datos de la notaría. En este caso, no se forman legajos con los documentos digitalizados del apéndice, ni se procederá a encuadernar éstos, pero deberán quedar debidamente relacionados con los instrumentos notariales a los que se refieran.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El notario llevará un índice de instrumentos en el que asentará, diariamente y por orden numérico, los nombres y apellidos o denominación de los otorgantes, número y fecha del instrumento, números de las hojas y del libro, naturaleza del acto o hecho y los datos administrativos que quiera asentar.
 
@@ -363,9 +363,9 @@ El notario podrá optar por llevar el índice de instrumentos en forma electrón
 
 SE DEROGA. (DECRETO 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
-*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
-
 ###### ARTICULO 26.
+
+*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
 
 Tan pronto como tenga conocimiento de que un instrumento o libro se ha deteriorado, extraviado o destruido, así como algún archivo electrónico se encuentre dañado, el Ejecutivo del Estado dictará cuantas providencias juzgue necesarias para que se reconstruya o reponga.
 
@@ -377,9 +377,9 @@ Estos actos se llevarán a cabo con apoyo en documentos o copias que aporten los
 
 Cuando la reposición o reconstrucción sea imposible, el Ejecutivo dictará el acuerdo respectivo, dejando a salvo los derechos de los otorgantes para comprobar la existencia de tales documentos.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 27.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 EI sello del Notario representa o simboliza la potestad que el Notario tiene de dar fe y autenticar instrumentos a nombre del Estado de Colima.
 
@@ -389,9 +389,9 @@ El sello se imprimirá en el ángulo superior izquierdo del anverso de cada hoja
 
 Si el Notario opta por la firma electrónica certificada, ésta tendrá los mismos efectos que la firma manuscrita, acompañada del Sello Notarial.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 28.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Si se pierde o altera el sello, el Notario dará aviso a la Secretaría General de Gobierno, además de realizar la denuncia correspondiente ante el Ministerio Público. Cumplido lo anterior, el Notario tramitará la autorización de otro, el cual se diferenciará del anterior.
 
@@ -401,9 +401,9 @@ Si se pierde o altera el sello, el Notario dará aviso a la Secretaría General 
 
 #### CAPITULO TERCERO · DE LAS ESCRITURAS
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 30.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Escritura es el instrumento que el Notario asienta en el protocolo para hacer constar un acto jurídico, y que tiene la firma y el sello del Notario, y que los otorgantes firman como prueba de su conformidad o consentimiento.
 
@@ -415,17 +415,17 @@ Se tendrá como parte de la escritura el documento en que se consigne el contrat
 
 Deberán celebrase por escritura pública todos los actos y contratos de disposición o gravamen de bienes inmuebles, y en general aquellos para los cuales la ley exige esa solemnidad.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 31.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Las escrituras se asentarán empleándose tinta indeleble, con letra clara, sin abreviaturas, salvo el caso de inserción de documentos y sin guarismos, a no ser que la misma cantidad aparezca asentada en letras. Los blancos o huecos si los hubiere, se cubrirán con líneas de tinta fuertemente grabadas, precisamente antes de que se firme la escritura. Al final de ella se salvarán las palabras testadas y entrerrenglonadas; las testaduras se harán con una línea horizontal que las deje legibles; haciendo constar que no valen; las entrerrenglonadas se harán constar que sí valen. El espacio en blanco que pueda quedar antes de las firmas en las escrituras, deberá ser llenado con líneas de tinta. Se prohíben las enmendaduras y raspaduras.
 
 El Notario podrá realizar, redactar, asentar e imprimir sus escrituras usando medios electrónicos o de cualquier otra tecnología, siempre que su impresión final, proporcione textos indelebles. En este supuesto deberá conservar bajo su resguardo y responsabilidad, mediante el uso de los mismos medios, dichos asientos y archivos debidamente resguardados o respaldados en forma electrónica para su ulterior consulta.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 32.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario redactará las escrituras en lengua nacional y observando las reglas siguientes:
 
@@ -531,9 +531,9 @@ El Notario valorará la capacidad de los otorgantes atendiendo sólo al estado e
 
 Se presumen la capacidad y la buena fe de los otorgantes de un instrumento notarial, así como la autenticidad de los documentos que ellos exhiben ante el Notario, siempre y cuando no exista algún registro en donde se pueda verificar dicha autenticidad.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 34.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 En caso de que no conozca a los otorgantes, el Notario hará constar su identidad y capacidad, si le presentan documentos oficiales que los acrediten o por la declaración de dos testigos que el Notario conozca o que se identifiquen con esos documentos, expresándolo así en la escritura. Los testigos deberán ser mayores de dieciocho años.
 
@@ -545,9 +545,9 @@ El Notario no incurrirá en responsabilidad alguna, si identifica a uno o más o
 
 Si no hubiere testigos de conocimiento o éstos carecieren de los requisitos legales para testificar, no se otorgará la escritura si no es en caso grave y urgente, expresando el notario la razón de ello, si se le presentare algún documento no oficial que acredite la identidad del otorgante, lo referirá también. La escritura se confirmará, comprobada que sea plenamente la identidad de los comparecientes.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 36.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Si alguno de los otorgantes fuere sordo, leerá la escritura en presencia del Notario. Si declara que no sabe o no puede leer, designará una persona que la lea y le dé a conocer su contenido, por medio de signos inequívocos.
 
@@ -565,9 +565,9 @@ La parte que no supiere lengua nacional, se acompañará de un intérprete elegi
 
 Si las partes quisieren hacer alguna adición o variación antes de firmar el notario, éste la asentará sin dejar espacio en blanco, mediante la declaración de que se leyó y explicó aquella, la cual será suscrita por los intervinientes.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Firmada la escritura por todos los otorgantes, y por los testigo se intérpretes en su caso, inmediatamente después, será autorizada por el notario con la razón "Ante mí", su firma y su sello, asentando además la hora y fecha en que se firme.
 
@@ -585,9 +585,9 @@ En todo caso, el Notario no entregará testimonio de la escritura sino hasta que
 
 Si quienes deban suscribir una escritura no se presentan a firmarla dentro del término de un mes, contado de fecha a fecha inclusive, a partir del día en que se extendió en el protocolo, la misma escritura quedará sin efecto y el notario pondrá al pie de ella y firmará una razón de "No pasó".
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 41.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Si la escritura fuere firmada dentro del mes a que se refiere el artículo cuarenta, pero no se acredita al Notario el pago de impuestos y derechos o no le entreguen el importe de ellos y de los honorarios causados, dentro del plazo que señalan las leyes fiscales, el Notario hará constar esta omisión al pie o al margen de ese instrumento público, con lo cual se liberará de cualquier responsabilidad fiscal y civil, y además no realizará trámite alguno relacionado con esa escritura. En este caso, se asentará también la nota siguiente: no pasó, pendiente de trámite u otra equivalente.
 
@@ -603,9 +603,9 @@ Cada escritura llevará al margen, además de su número progresivo, la clasific
 
 Se prohíbe a los notarios consignar revocaciones, rescisiones o modificaciones al contenido de una escritura por simple razón al margen de ella. En estos casos debe extenderse nueva escritura y anotar después la antigua, salvo disposición expresa de la ley, en sentido contrario.
 
-(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 44 BIS.
+
+(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Siempre que se otorgue un poder ante Notario Público por persona física o moral que no estén sujetas a otro registro, el fedatario deberá formular de forma electrónica dentro de los tres días hábiles siguientes, un aviso de su otorgamiento o de su revocación, según sea el caso, al Sistema del Registro Nacional de Avisos de Poderes Notariales.
 
@@ -647,15 +647,15 @@ r) Facultades conferidas al apoderado (General, general limitado, especial, irre
 
 s) Vigencia del poder en su caso.
 
-(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 44 TER.
+
+(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cuando ante un Juez o Notario presenten un poder para actos de dominio sobre bienes inmuebles, otorgado por persona física o moral, y que dicho poder no esté sujeto a otro registro, deberá solicitar en forma escrita o electrónica el informe relativo de la existencia o inexistencia, y en su caso, de la vigencia de algún poder, mediante la solicitud de revisión a la Secretaria General de Gobierno y ésta a su vez solicitará vía Internet el reporte de revisión al Registro Nacional de Avisos de Poderes Notariales.
 
-(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 44 QUATER.
+
+(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cuando ante un Notario Público se revoque un poder otorgado por persona física o moral que no esté sujeta a otro registro, el fedatario en forma electrónica dará aviso al Registro Nacional de Avisos de Poderes Notariales, en el que proporcione los siguientes datos:
 
@@ -701,9 +701,9 @@ El Notario no expedirá testimonio o copia certificada de un instrumento notaria
 
 La obligación que tiene el notario de redactar por escrito las cláusulas de los testamentos públicos abiertos, no implica que deba escribirlas el notario por sí mismo.
 
-*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
 
 Siempre que se otorgue un testamento ante Notario Público, éste dará dentro de los diez días hábiles siguientes a su otorgamiento, aviso por escrito o vía electrónica a la Secretaría General de Gobierno conteniendo los siguientes datos:
 
@@ -745,9 +745,9 @@ q) Número de Notaría; y
 
 r) Demarcación o municipio.
 
-*ADICIONADO DECRETO 185, 21 DE NOVIEMBRE 2007*
-
 ###### Artículo 47 bis.
+
+*ADICIONADO DECRETO 185, 21 DE NOVIEMBRE 2007*
 
 La Secretaría General de Gobierno contará con una base de datos electrónica destinada a asentar las inscripciones relativas con los datos que se mencionan para tal efecto en el aviso, la que una vez realizada, será remitida vía Internet al Registro Nacional de Avisos del Testamento con todos los datos necesarios según sea el caso para el registro en la base nacional correspondiente.
 
@@ -781,9 +781,9 @@ El Notario podrá intervenir, apegándose a lo ordenado en las leyes, en toda cl
 
 Cuando se solicite al Notario que dé fe de varios hechos relacionados entre sí, pero que tengan lugar en diversos sitios y días seguidos, él podrá asentarlos en una sola acta, tan pronto como concluya su intervención.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 49.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Las actas se asentarán en el protocolo.- Los preceptos del capítulo relativo a las escrituras serán aplicables a las actas en cuanto sean compatibles con la naturaleza de ellas, incluyendo la realización, redacción, asentamiento e impresión, usando medios electrónicos o de cualquier otra tecnología, siempre que su impresión final, proporcione textos indelebles. En este último caso, deberá conservar bajo su resguardo y responsabilidad, mediante el uso de los mismos medios, dichos asientos y archivos debidamente resguardados o respaldados en forma electrónica para su ulterior consulta.
 
@@ -807,9 +807,9 @@ VI. La fuerza pública prestará a los notarios el auxilio que requieran para ll
 
 Al desahogar la diligencia, el Notario podrá certificar las fotografías, impresiones y películas, grabaciones, planos, declaraciones, peritajes y cualquier documento que derivado de la propia diligencia, sirva para acreditar los hechos y circunstancias en que se desarrolló, así como la certeza y alcance de su contenido y en general, cualquier ejecución de cualquier otro acto tendiente a demostrar el objeto de la actuación notarial.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 No se asentarán en el protocolo:
 
@@ -833,9 +833,9 @@ VI. El cotejo de que la copia escrita, fotográfica, fotostática, digital, elec
 
 VIl. La certificación relativa a declaraciones de personas sobre hechos que les consten, sean propios o de terceros.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 En los casos de las fracciones I, IV y V del artículo 50, el notario levantará acta en el propio documento o en hoja que se le adhiera. Estas actas deberán ser numeradas progresivamente y contener, además del cotejo o certificación respectivo, los nombres y apellidos de los solicitantes o de los otorgantes del documento privado, y de los testigos, si los exige la ley. Los interesados firmarán tales actas o, en su defecto, imprimirán su huella dactilar. El notario certificará la identidad y capacidad de ellos e imprimirá su firma y su sello, en por lo menos dos ejemplares del documento. Uno de estos quedará en poder del notario.
 
@@ -845,9 +845,9 @@ Con los ejemplares que vaya acumulando, el notario formará el libro de certific
 
 El Notario tiene prohibido realizar certificaciones relacionadas con contratos privados de enajenación o de hipoteca de inmuebles o de actos jurídicos que deban constar en escritura pública, la certificación que haga será nula.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Son aplicables al libro de certificaciones, en lo conducente, los artículos 15, 21, 22 y 23 de esta Ley.
 
@@ -859,17 +859,17 @@ Son aplicables al libro de certificaciones, en lo conducente, los artículos 15,
 
 Las notificaciones que la Ley permita hacer por medio del notario, o que no estén expresamente reservadas a otros funcionarios, podrá hacerlas el notario por medio de instructivo que contenga la relación suscinta del objeto de la notificación, siempre que a la primera busca no se encuentre a la persona que debe ser notificada; pero cerciorándose previamente de que dicha persona tiene su domicilio en la casa donde se le busca y haciéndose constar en el acta el nombre que dé la persona que recibe el instructivo.
 
-*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
 
 En las actas de protocolización hará constar el notario que el documento o las diligencias judiciales, cuya naturaleza indicará, los deberá agregar al apéndice físico o electrónico, en el legajo marcado con el número del acta y bajo la letra que le corresponda. No se podrá protocolizar el documento cuyo contenido sea contrario a las leyes o a la moral. La protocolización deberá hacerse agregando el o los documentos al apéndice para después insertar su texto en los testimonios que se expidan.
 
 #### CAPITULO QUINTO · DE LOS TESTIMONIOS
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 56.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Testimonio es el documento en el que se transcribe íntegramente una escritura o acta notarial o la imagen de la misma, con los documentos anexos que obren en el apéndice, en soporte papel o en soporte electrónico, con excepción de los que ya se hayan insertos en el instrumento. Tratándose de documentos en idioma extranjero que obren en el apéndice, podrán ser o no transcritos en el testimonio y podrá certificarse copia de éstos que concuerden con los originales protocolizados.
 
@@ -895,9 +895,9 @@ Se salvarán las testaduras y entrerrenglonaduras de la manera prescrita para la
 
 El testimonio que se incorpore a la base de datos o se expida por los medios electrónicos será autorizado con la firma electrónica certificada del notario.
 
-*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO DECRETO 223, P.O. 48, SUPL. 1, 25 DE NOVIEMBRE DE 2010*
 
 Las hojas del testimonio tendrán las medidas y demás características que determine el Colegio de Notarios y éste las dará a conocer a la Secretaría General de Gobierno.
 
@@ -1025,9 +1025,9 @@ La dirección del notario queda a cargo del Ejecutivo del Estado.
 
 Los notarios actualmente en ejercicio, así como los que fueren nombrados conforme a la presente ley, sólo podrán ser suspendidos o cesados, en los términos previstos por la misma.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 La notaría pública estará abierta por lo menos siete horas de cada día hábil y se identificará con el número que le corresponda. En lugar visible, sea en la puerta de entrada o en los muros adyacentes, habrá un rótulo con el nombre y apellidos del notario y con el número de la notaría.
 
@@ -1043,17 +1043,17 @@ Para los efectos previstos en esta Ley, son días inhábiles todos los sábados 
 
 En los plazos no se contarán los días inhábiles, salvo disposición en contrario. Cuando el último día sea feriado, el plazo se extenderá hasta el primer día hábil siguiente.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 En cada demarcación notarial habrá un notario por cada treinta mil habitantes.
 
 #### CAPITULO SEGUNDO · DE LAS NOTARIAS Y DEMARCACIONES NOTARIALES
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 77.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 En el Estado de Colima habrá tres demarcaciones notariales:
 
@@ -1067,9 +1067,9 @@ III. La de Tecomán, que corresponderá a los municipios de Armería, Ixtlahuac�
 
 El Ejecutivo creará el número de notarías que se requiera en cada demarcación notarial aplicando lo dispuesto por el artículo setenta y seis.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 79.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 La notaría será atendida por el Notario titular o por el adscrito, sea como suplente o como sustituto. Todo Notario está obligado a desempeñar su función en forma personal.
 
@@ -1079,9 +1079,9 @@ Pueden autorizarse permutas de notarías dentro de cada demarcación notarial si
 
 #### CAPITULO TERCERO · DE LOS NOTARIOS
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 81.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 La notaría será servida por el Notario titular, quien podrá tener un solo adscrito, o bien, por quien deba sustituirlo en su caso.
 
@@ -1147,9 +1147,9 @@ X. No ser ministro de culto.
 
 XI. Existir alguna notaría de nueva creación o vacante, y triunfar en el examen de oposición, o estar en alguno de los casos regulados en el último párrafo del artículo 110 o en el artículo 124 BIS de esta Ley.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 83.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Los requisitos que fijan las fracciones I y II del ARTICULO 82 que antecede, se comprobarán por los medios que establece el Código Civil para justificar el estado civil de las personas; los de la fracción III por el título correspondiente debidamente registrado y por constancias expedidas por jueces locales o por el Consejo de Notarios; el de la fracción IV, con certificado de dos médicos con título oficial; el de la fracción V, por información testimonial de dos testigos idóneos y de representación social, mayores de treinta y cinco años y radicados en el Estado al menos diez años antes de rendir su testimonio, recibida con audiencia del Ministerio Público y del delegado del Consejo de Notarios quien a su vez puede rendir pruebas en contrario; el de la fracción VI con certificado expedido por la presidencia municipal correspondiente; el de la fracción VIl, con la patente respectiva; los de las fracciones VIII, IX y X no requieren prueba, pero su afirmación admite prueba en contrario; el de la fracción XI con copia de los documentos oficiales respectivos.
 
@@ -1185,9 +1185,9 @@ VI.- Podrá solicitar a la Secretaría de Administración, la asignación de su 
 
 VII.- Podrá contar con los medios e instrumentos electrónicos necesarios para la administración de su información electrónica y la utilización de la firma electrónica certificada.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 86.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 En vez de la fianza de que trata la fracción I del artículo anterior, es potestativo para el Notario constituir hipoteca o depósito por la cantidad que señala esta Ley, salvo lo dispuesto en la parte final de la fracción I del Artículo 85.
 
@@ -1199,9 +1199,9 @@ El notario en cualquier tiempo, puede substituir una garantía por otra, según 
 
 La fianza se otorgará ante la Secretaría General de Gobierno por compañía de fianzas autorizada. La hipoteca y el depósito, en sus respectivos casos, se constituirán conforme a las leyes comunes. El bien hipotecado se valuará por cualquiera institución de crédito autorizada por el Gobierno para practicar avalúos comerciales para efectos fiscales, a fin de estimar lo adecuado de la garantía.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 89.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Se registrará el nombramiento de Notario titular en la Secretaría General de Gobierno del Estado, en el Instituto para el Registro del Territorio correspondiente y en la Secretaría del Consejo de Notarios.
 
@@ -1239,21 +1239,21 @@ Los requisitos anteriores se comprobarán en los términos establecidos por el a
 
 Las diligencias de información a que se refiere el artículo 92, se practicarán en los términos previstos por el artículo ochenta y tres y en cuanto sean conducentes.
 
-*REFORMADO MEDIANTE DECRETO No. 647, 29 SEPTIEMBRE 2009*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO MEDIANTE DECRETO No. 647, 29 SEPTIEMBRE 2009*
 
 El que pretenda examen de aspirante de notario, deberá presentar solicitud al Gobernador del Estado, quien la turnará al Secretario General de Gobierno, el cual opinará si se encuentran satisfechos los requisitos que establecen los artículos anteriores.
 
-*REFORMADO MEDIANTE DECRETO No. 647, 29 SEPTIEMBRE 2009*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO MEDIANTE DECRETO No. 647, 29 SEPTIEMBRE 2009*
 
 Realizado el estudio por el Ejecutivo del Estado la documentación presentada por el solicitante y aprobada se turnará al Director General de Gobierno del Estado, quien señalará la hora, el día y el lugar donde tendrá verificación el examen.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 96.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 EI examen se efectuará en el lugar señalado por el Director General de Gobierno y el jurado estará integrado por cinco miembros, que serán el Gobernador del Estado, quien fungirá como Presidente; el Secretario General de Gobierno; el Director General de Gobierno; que desempeñará las funciones de Secretario; el Presidente del Colegio de Notarios y un Delegado Especial designado por el propio Colegio de Notarios.
 
@@ -1263,59 +1263,59 @@ En ausencia del Gobernador, el jurado lo presidirá el Secretario General de Gob
 
 Además fungirán como suplentes, para el caso de que alguno de los integrantes del jurado estuviera impedido, el Director de Asuntos Jurídicos y Consultoría de la Secretaría General de Gobierno y el Subdirector Jurídico de la Secretaría General de Gobierno.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 97.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El examen consistirá en una prueba práctica que será la redacción de un instrumento, cuyo tema se sorteará de 20 propuestos, sellados y colocados en sobres cerrados por el Director General de Gobierno, cada uno de los miembros del jurado podrá hacer al sustentante una pregunta o interpelación relacionada precisamente con el caso jurídico notarial a que se refiere el tema.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 98.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Director General de Gobierno, cuidará de tener seleccionado por lo menos 20 temas para sortear el que haya de ser presentado al aspirante, los temas que carezcan de actualidad o de interés serán eliminados y no podrán presentarse dentro de los que sirvan para nuevos exámenes.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 99.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Recibido del Gobierno del Estado el acuerdo para algún examen, el presidente convocará al jurado y citará al candidato para que en su presencia se sortee el tema.
 
 En caso de que alguno de los integrantes tuviera un impedimento para actuar como jurado, será suplido por alguno de los mencionados en el Artículo 96.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 100.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 No podrán formar parte del jurado, con excepción del Gobernador, los demás integrantes del jurado, cuando tengan la titularidad de la notaría en la cual el sustente haya hecho su práctica. Asimismo estarán impedidos todos los integrantes para fungir como jurado cuando exista parentesco por consanguinidad o afín con el sustentante, o relación íntima de amistad con el mismo. Los miembros del jurado en los que concurra alguno de los impedimentos señalados, deberán excusarse de intervenir en el examen.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 101.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El día, hora y lugar señalado, reunido el jurado y el sustentante para la celebración del examen, el Secretario del jurado pondrá a disposición del aspirante los 20 sobres cerrados, sellados y rubricados por los miembros del jurado, que contienen los temas seleccionados, de los cuales éste deberá escoger uno de ellos, procediendo el Secretario a abrirlo y dar a conocer el tema al jurado y al interesado, quien dispondrá de 5 horas ininterrumpidas para desarrollarlo y bajo la vigilancia de aquel, sin auxilio de personas extrañas, pudiendo proveerse de los códigos y libros que sean necesarios para la ejecución del tema.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 102.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Una vez que el sustentante haya terminado su examen del tema desarrollado o transcurrido el tiempo concedido para el mismo, el jurado nuevamente se instalará y el aspirante procederá a darle lectura y los miembros del jurado podrán interrogarlo versando las preguntas precisamente sobre el tema que le haya correspondido.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 103.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Al hacerse la calificación del instrumento redactado se tomará en cuenta no solo la parte jurídica, si no también la redacción gramatical en lo que se refiere a claridad y precisión del lenguaje, así como la competencia que demuestre el examinado al responder a las preguntas hechas por los miembros del jurado.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 104.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El jurado en privado resolverá sobre la aprobación o reprobación del sustentante por mayoría de votos en el sentido de aprobarlo, que será suficiente para extender la patente de aspirante. Si la mayoría del jurado vota por la reprobación del aspirante, no se podrá conceder nuevo examen a éste, sino después de transcurrido un año de la celebración del primer acto.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 105.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Secretario del jurado levantará el acta relativa al examen, que deberá ser firmada por todos los integrantes del jurado, la cual pasará a formar parte de la integración del expediente formado con motivo de la solicitud del aspirante de notario.
 
@@ -1337,9 +1337,9 @@ Si después de extendida la patente de aspirante al ejercicio del notariado resu
 
 #### CAPITULO QUINTO · DEL NOMBRAMIENTO DE LOS NOTARIOS
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 110.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cuando se acuerde la creación de alguna nueva notaría, en los términos del artículo 78 o cuando quede vacante una de las existentes, la Secretaría General de Gobierno publicará un anuncio por una sola ocasión en el Periódico Oficial del Estado y dos ocasiones en uno de los periódicos de mayor circulación estatal, con un intervalo de diez en diez días, así como en la página de Internet del Gobierno del Estado, convocando a los aspirantes que pretenden obtener por oposición el nombramiento de Notario. Se entenderá que una notaría ha quedado vacante cuando no exista Notario adscrito que sustituya al titular, o el adscrito no reúna las condiciones y requisitos para desempeñar la titularidad de la misma.
 
@@ -1349,15 +1349,15 @@ Dentro de los cinco días naturales, contados a partir de la publicación de la 
 
 Cuando sólo se recibiese una solicitud o al examen sólo se presentase uno de los solicitantes, el jurado examinará al sustentante y, de resultar aprobado, tendrá derecho a que el Gobernador del Estado le extienda el nombramiento de Notario titular.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 111.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Director General de Gobierno, señalará el día, la hora y lugar para la celebración de los exámenes de oposición, el cual lo dará a conocer a los aspirantes cuando menos con cuarenta y ocho horas de anticipación por oficio y medio legal que estime pertinente que compruebe que el aspirante tuvo conocimiento, en la dirección que al efecto hubiere designado en su solicitud.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 112.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El jurado se compondrá de cinco miembros que serán el Gobernador del Estado o el representante que designe, que será el Presidente; el Secretario General de Gobierno; el Director General de Gobierno, que desempeñará las funciones de Secretario; el Presidente del Colegio de Notarios y un Delegado Especial designado por el propio Colegio de Notarios.
 
@@ -1371,17 +1371,17 @@ Además fungirán como suplentes, para el caso de que alguno de los integrantes 
 
 El examen de oposición consistirá en dos ejercicios; uno práctico y el otro teórico, para el primero, el Director General de Gobierno deberá tener en sobres cerrados y enumerados 20 temas para la redacción de instrumentos notariales y para el ejercicio teórico los miembros del jurado replicarán a cada sustentante sobre los puntos de derecho que entrañan alguna dificultad y que sean de aplicación en el ejercicio de las funciones del notariado.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 114.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El día, la hora y el lugar señalado para el examen de oposición se reunirán el jurado y los aspirantes para el ejercicio práctico y ante la presencia de ellos, el Secretario pondrá a su disposición los sobres cerrados, enumerados, sellados y rubricados por dicho jurado, que contienen los veinte temas para el examen de referencia y los escogidos por los aspirantes, el Secretario procederá a abrirlos y darlos a conocer tanto al jurado como al interesado, quienes dispondrán de cinco horas in-interrumpidas para el desarrollo del tema que les haya correspondido sin auxilio de persona alguna, bajo la vigilancia del Secretario.
 
 Terminado el examen por el aspirante o transcurridas las cinco horas concedidas, el Secretario procederá en presencia del jurado a recoger los trabajos realizados, guardándolos en sobres que serán firmados por él, por cada interesado y por el jurado.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 115.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Para el ejercicio teórico se verificará el día, la hora y el lugar que señale el Director General de Gobierno y se procederá al examen de los aspirantes por el orden de presentación, el que por cualquier motivo no acudiese perderá su turno y será el último, si tampoco se presentare, se tendrá por desistido; pero si justificare debidamente hallarse enfermo que a juicio del jurado le impidiese presentarse u otro motivo estimable, podrá concedérsele un breve plazo improrrogable.
 
@@ -1389,21 +1389,21 @@ Para el ejercicio teórico se verificará el día, la hora y el lugar que señal
 
 Una vez concluido el examen teórico, el secretario del jurado dará lectura al trabajo práctico del sustentante. En seguida el jurado, a puerta cerrada, procederá por mayoría de votos a decidir la aprobación o reprobación del sustentante mediante notas del uno al diez que calificará cada sinodal y de acuerdo con su opinión sobre la prueba práctica y con notas del uno al diez que aplicará cada sinodal en vista del resultado de su réplica teórica, lo que dará a conocer desde luego al interesado. La calificación mínima para ser aprobado en los exámenes teórico y práctico será de siete.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 117.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Si la mayoría del jurado vota la reprobación del sustentante no se podrá conceder nuevo examen a éste, si no después de transcurrido un año desde la celebración del primer examen.
 
-*DEROGADO DECRETO No. 647, 29 SEPTIEMBRE 2009*
-
 ###### ARTÍCULO 118.
+
+*DEROGADO DECRETO No. 647, 29 SEPTIEMBRE 2009*
 
 Derogado
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 119.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cumplidos los requisitos a que se refieren los artículos anteriores, el Gobernador del Estado extenderá el nombramiento de Notario titular, al triunfador de la oposición. El nombramiento se registrará en la Secretaría de Gobierno, en el Instituto para el Registro del Territorio respectivo y en el Consejo de Notarios.
 
@@ -1411,21 +1411,21 @@ Cumplidos los requisitos a que se refieren los artículos anteriores, el Goberna
 
 El monto de la garantía que constituye el notario, cuando se haga efectiva, se aplicará de preferencia al pago de la responsabilidad civil contraída por el notario, y en segundo lugar, al pago de las multas que se hubieren impuestos a los mismos. Otro tanto debe hacerse respecto de la hipoteca o depósito, cuando éstas seguridades substituyan a la fianza.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 #### CAPÍTULO SEXTO · DE LOS ADSCRITOS, DE LA SUSTITUCIÓN Y
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 DE LA SEPARACIÓN DE LOS NOTARIOS
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Por cada notario en ejercicio habrá un adscrito, que deberá reunir los requisitos establecidos en el artículo 92 de esta Ley.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 122.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario titular tiene derecho para proponer al Ejecutivo del Estado el nombramiento de un aspirante para que ejerza como Notario adscrito de dicho titular, exclusivamente para suplirlo o sustituirlo. Salvo que se celebre convenio de asociación entre el titular y el adscrito, supuesto en el cual este último actuará indistintamente en el protocolo del titular.
 
@@ -1433,21 +1433,21 @@ El Gobernador expedirá el nombramiento al propuesto, si llena los requisitos de
 
 Si no tuviera adscrito, el Ejecutivo del Estado nombrará adscrito en forma provisional a uno de los que tengan patente de aspirante al ejercicio del notariado y no sea adscrito de otro Notario. Este nombramiento quedará sin efecto, tan pronto como el Ejecutivo expida nombramiento al adscrito que el titular designe.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 123.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario adscrito cuando actúe, tendrá igual capacidad funcional que la del titular; en consecuencia, los instrumentos que autorice tendrán el mismo valor probatorio que los autorizados por el titular. Utilizará el sello de autorizar y las hojas del titular, aun en el caso de que actúe como sustituto.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 124.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 La garantía constituida por el Notario titular cubrirá la de su Notario adscrito. En igual forma el seguro a que se refiere esta ley, deberá cubrir tanto la actividad que realice el Notario, como su adscrito y el personal a su cargo.
 
-(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 124 BIS.
+
+(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cuando el Notario titular pida licencia para separarse definitivamente de su notaría en los términos de la presente Ley, fallezca o presente incapacidad que determine su imposibilidad de continuar su función, con el objeto de que la notaria no deje de prestar sus servicios haya o no celebrado convenio de asociación, el adscrito lo sustituirá en forma inmediata y provisional notificando a la Secretaría General de Gobierno de ello. A partir de que el Notario sustituto entra en funciones tiene hasta dos años para solicitar a la Secretaría la evaluación de su desempeño como Notario sustituto a fin de que le sea otorgada la titularidad de la notaría, la cual podrá obtener si cubre los requisitos siguientes:
 
@@ -1469,15 +1469,15 @@ El requisito señalado en la fracción IV se acreditará con el documento que de
 
 De no ser favorable la evaluación para que el Notario sustituto adquiera la titularidad de la notaria, ésta quedará vacante y posteriormente dentro de los próximos veinte días hábiles se convocará a examen en los términos prevenidos en el artículo 110 de la presente ley; en tanto se nombra al Notario titular el ejecutivo designará a un Notario sustituto.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 125.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Los Notarios podrán separarse del ejercicio de sus funciones o ausentarse del lugar de su residencia, hasta sesenta días hábiles sucesivos o alternados en un año, previo aviso escrito a la Secretaría General de Gobierno.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 126.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El notario tiene derecho a obtener licencia del Ejecutivo, para estar separado de su cargo hasta por el término de un año. No podrá solicitar nueva licencia sino después de un año de ejercicio personal de su función notarial, salvo causa justificada.
 
@@ -1487,9 +1487,9 @@ El notario tiene derecho a obtener licencia del Ejecutivo, para estar separado d
 
 El Notario o Notaria tiene derecho a que el Ejecutivo le otorgue licencia renunciable por todo el tiempo que dure su incapacidad temporal, EN EL DESEMPEÑO DE UN CARGO PÚBLICO, de elección popular, o para que participe en cualquier proceso electoral como candidato o candidata, desde la fecha en que se haya registrado ante cualquier organismo electoral y hasta el día de la elección correspondiente.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 127.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario será suplido por el adscrito en los casos de las ausencias y licencias mencionados en los artículos que preceden, independientemente de lo dispuesto por el artículo 124 BIS, si no tuviere adscrito, lo suplirá otro Notario de su demarcación, previa aprobación del Ejecutivo del Estado.
 
@@ -1499,9 +1499,9 @@ En los demás casos a que se refiere el artículo 133 de esta Ley, el Ejecutivo 
 
 En cualquiera de los supuestos previstos en los dos párrafos anteriores, el Notario sustituto seguirá prestando servicios notariales y autorizando los instrumentos y documentos notariales con el sello y en las hojas del Notario sustituido.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 128.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Son causas de suspensión de un Notario en el ejercicio de sus funciones:
 
@@ -1527,21 +1527,21 @@ VI. La que sea impuesta como sanción por autoridad competente;
 
 La Secretaría General de Gobierno impondrá la sanción prevista en este artículo estableciendo el plazo de suspensión y las condiciones para su terminación.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 129.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Tan luego como el Ejecutivo del Estado tenga conocimiento de que un Notario adolece de alguno de los impedimentos a que se refiere la fracción III del artículo anterior, procederá a designar dos médicos oficiales para que dictaminen acerca de la naturaleza del padecimiento, si éste lo imposibilita para actuar y la duración del mismo, si esto es posible.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 130.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El juez que instruya un proceso en contra de cualquier Notario dará cuenta inmediata al Ejecutivo del Estado, en caso de que el Notario sea declarado formalmente preso.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 #### CAPÍTULO SEPTIMO · DE LA TERMINACIÓN DEL CARGO DE NOTARIO
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 ###### ARTÍCULO 131.
 
@@ -1569,21 +1569,21 @@ VI. Si dentro de cada año natural en que ejerciere, intervinieren en menos de t
 
 VII. Hechos supervenientes de los que impiden su ingreso a la función, o que los impedimentos indicados en la fracción III del artículo 128 duren más de dos años.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 134.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 La declaración de que el Notario queda separado definitivamente de su cargo, la hará el Ejecutivo del Estado previa comprobación de alguna o algunas de las causas señaladas en el artículo ciento treinta y tres; oyendo previamente al interesado y al Consejo de Notarios, salvo que se tratare de renuncia o muerte y siguiendo el procedimiento señalado en el artículo setenta y dos.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 135.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Notario puede renunciar su cargo ante el Ejecutivo del Estado, pero como abogado, quedará impedido para intervenir, con cualquier carácter, en los litigios que se relacionen con las escrituras o actas notariales que hubiere autorizado.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 136.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Siempre que se promueva judicialmente la interdicción de algún Notario, el juez respectivo comunicará el hecho por escrito, al Ejecutivo del Estado y al Consejo de Notarios del Estado.
 
@@ -1591,9 +1591,9 @@ Siempre que se promueva judicialmente la interdicción de algún Notario, el jue
 
 Los encargados de las oficinas del Registro Civil ante quien se consignare el fallecimiento de un notario, lo comunicarán inmediatamente al Gobierno y al Consejo de Notarios del Estado.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 138.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cuando un Notario dejare de prestar sus servicios por cualquiera causa, la Secretaría General de Gobierno del Estado lo publicará por una vez en el Periódico Oficial del Estado y en la página de Internet del Gobierno del Estado, publicando también el Notario que lo sustituirá provisionalmente.
 
@@ -1617,65 +1617,65 @@ V. Que se oiga al Consejo de Notarios, y
 
 VI.- Que transcurran tres meses después de la publicación en el Periódico Oficial, y en la página de Internet del Gobierno del Estado; sin que se hubiere presentado opositor.
 
-*CAPÍTULO REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
-
 #### CAPITULO OCTAVO · DE LOS DELITOS ESPECIALES
+
+*CAPÍTULO REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
 
 (EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN DECLARÓ LA INVALIDEZ DEL ARTÍCULO 140, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE MAYO DE 2024, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO 458, MEDIANTE RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 127/2024. P.O. 03 ENERO 2026)
 
-*REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
 
 Invalidado
 
-*REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
 
 Al que ante Notario o Notaria declare falsamente u oculte la verdad al firmar un instrumento notarial, se le impondrá de seis meses a dos años de prisión, y multa por un importe equivalente de cincuenta a cien unidades de medida y actualización.
 
-*REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
-
 ###### ARTÍCULO 142.
+
+*REFORMADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
 
 Al que sin ser Notario o Notaria se ostente como tal o que, siéndolo, se encuentre con suspensión o licencia concedida por la persona titular del Poder Ejecutivo del Estado, o al Notario o Notaria de otra entidad que ejerza función notarial en el Estado de Colima, se le impondrán de dos a siete años de prisión y multa por un importe equivalente de cien a doscientas unidades de medida y actualización.
 
-*DEROGADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
-
 ###### ARTÍCULO 143.
 
-Derogado
-
 *DEROGADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
+
+Derogado
 
 ###### ARTÍCULO 144.
 
-Derogado
-
 *DEROGADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
+
+Derogado
 
 ###### ARTÍCULO 145.
 
-Derogado
-
 *DEROGADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
+
+Derogado
 
 ###### ARTÍCULO 146.
 
-Derogado
-
 *DEROGADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
 
+Derogado
+
 ###### ARTÍCULO 147.
+
+*DEROGADO DECRETO 458, P.O. 41, SUPL. 5, 11 DE MAYO DE 2024*
 
 Derogado
 
 #### CAPITULO NOVENO · DE LA CLAUSURA DE PROTOCOLOS
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 148.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Cuando por cualquier circunstancia haya lugar a clausurar un protocolo, esta diligencia se efectuará siempre con la intervención de un representante del Ejecutivo del Estado y otro del Consejo del Colegio de Notarios. El interventor del Estado será designado de entre los inspectores visitadores de notarías. Los interventores al cerrar los libros del protocolo, procederán a poner razón en cada libro, de la causa que motiva el acto y agregarán todas las circunstancias que estimen convenientes, suscribiendo dicha razón con sus firmas.
 
@@ -1701,17 +1701,17 @@ El notario que se encuentre en cualesquiera de las condiciones a que se refieren
 
 #### CAPITULO PRIMERO · DEL COLEGIO Y DEL CONSEJO DE NOTARIOS DEL ESTADO
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 152.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Colegio de Notarios del Estado de Colima queda creado en la forma que establece la Ley Reglamentaria de los Artículos Cuarto y Quinto constitucionales y su Reglamento. El Colegio de Notarios por el solo hecho de su creación tiene personalidad jurídica propia, contando con las funciones que se derivan en la presente ley.
 
 Todos los Notarios del Estado incluyendo a los Notarios Adscritos pertenecerán al Colegio quedando sujetos a las disposiciones de esta ley, a los acuerdos generales que aquel tome en beneficio del notariado, estando obligados a cumplir el arancel previsto en el artículo nueve de la presente ley, a cubrir las cuotas ordinarias o extraordinarias acordadas por el Colegio, para lo cual el Tesorero del Consejo del propio Colegio tendrá facultades de expedir los recibos o comprobantes respectivos, mismos que deberá entregar a cada uno de sus miembros. Si no cubrieren dos cuotas consecutivas, el Ejecutivo, a solicitud del Consejo, los sancionará de acuerdo con lo prevenido en el artículo setenta y uno.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 153.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Al Colegio de Notarios le corresponden las siguientes atribuciones:
 
@@ -1765,17 +1765,17 @@ XI.- Celebrar convenios con otros Colegios de Notarios o con organismos afines, 
 
 XII.- Cualquier otra establecida en esta y otras leyes.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El Colegio de Notarios será representado y dirigido por un Consejo de Notarios, que estará compuesto por un Presidente, un Vice-Presidente, un Secretario, un Subsecretario, un Tesorero, un Subtesorero y dos Vocales, salvo el Presidente, el Secretario y el Tesorero, el resto de los integrantes del Consejo contará con sus respectivos Suplentes, la ausencia del Presidente será cubierta por el Vicepresidente, la del Secretario por el Subsecretario y la del Tesorero por el Subtesorero. El Consejo de Notarios será el representante legal del Colegio.
 
 Los miembros del Consejo durarán en funciones dos años y podrán ser reelectos una sola vez.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 155.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El Consejo será electo por mayoría mediante voto individual, escrito y público que cada notario emita en la asamblea. Esta asamblea se celebrará el primer sábado de diciembre de cada dos años y será válida si asiste como mínimo el cincuenta por ciento de integrantes del Colegio de Notarios del Estado.
 
@@ -1783,9 +1783,9 @@ El Consejo será electo por mayoría mediante voto individual, escrito y públic
 
 La convocatoria para la asamblea será hecha por la mayoría del Consejo o por no menos del treinta por ciento de miembros del Colegio de Notarios del Estado, contendrá la orden del día y será firmada por quienes la hagan.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 156.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Si no hubiere el quórum requerido en la asamblea a que se refiere el artículo anterior, se celebrará una segunda asamblea dentro de las cuarenta y ocho horas siguientes, sin necesidad de nueva convocatoria, y en ella se tomarán los acuerdos conducentes con los Notarios asistentes.
 
@@ -1837,9 +1837,9 @@ El presidente del Consejo proveerá la ejecución de los acuerdos del Gobernador
 
 El Presidente será substituido en caso de falta o impedimento por el Vicepresidente.
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 161.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 El Secretario dará cuenta al Presidente de los asuntos y comunicará sus acuerdos; redactará las actas de las sesiones del Colegio y del Consejo; llevará la correspondencia y los libros del registro y tendrá a su cargo el archivo y la biblioteca. En caso de falta o impedimento será substituido por el Subsecretario.
 
@@ -1853,9 +1853,9 @@ El Consejo de Notarios formulará el reglamento de sus funciones.
 
 #### CAPITULO SEGUNDO · DEL ARCHIVO GENERAL DE NOTARIAS
 
-(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 ###### ARTÍCULO 163.
+
+(REF. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Habrá en el Estado un Archivo General de Notarías en la Capital, que se organizará como sección dependiente de la Secretaría General de Gobierno y su funcionamiento se regirá por las disposiciones del Reglamento que al efecto expida el Ejecutivo del Estado, a quien se faculta para ello.
 
@@ -1879,15 +1879,15 @@ III. Si la visita tiene por objeto un instrumento determinado, se examinarán lo
 
 En el acta, hará constar el visitador las irregularidades que observe; consignará en general los puntos en que la ley no haya sido fielmente cumplida y los datos y fundamentos que el notario exponga en defensa. Este tendrá derecho a un duplicado del acta firmada por el visitador y por él mismo.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 166.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 Las visitas se practicarán en las oficinas de las notarías, en días y horas hábiles. El notario deberá ser notificado por el visitador, con cinco días hábiles de anticipación. Si la visita es para verificar el cumplimiento de lo ordenado en el artículo 24 de esta Ley o para comprobar los actos u omisiones a que alude el artículo 72 de esta misma Ley, no se requerirá notificación anticipada y se hará de inmediato, sin dejar citatorio.
 
-*REFORMADO, P.O. 09 DE JULIO DE 1994*
-
 ###### ARTICULO 167.
+
+*REFORMADO, P.O. 09 DE JULIO DE 1994*
 
 El notario está obligado a dar las facilidades que requiera el visitador, para practicar la inspección que le sea ordenada. En caso de que se impida o entorpezca la inspección, el visitador lo hará del conocimiento del Ejecutivo del Estado, quien procederá a imponer cualquiera de las sanciones establecidas en el artículo 71 de esta Ley.
 
@@ -1895,19 +1895,19 @@ El notario está obligado a dar las facilidades que requiera el visitador, para 
 
 El Consejo de Notarios del Estado, podrá también cuando lo estime conveniente, nombrar a cualquiera de sus miembros o del Colegio, para la práctica de visitas a algún notario o a varios, observándose en ellas lo dispuesto en los artículos procedentes, debiendo dar cuenta del resultado de la visita o visitas al Gobierno del Estado, por conducto del mismo Consejo.
 
-(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
-
 #### CAPÍTULO CUARTO · DE LA COMISIÓN DE HONOR Y JUSTICIA
 
 (ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 ###### ARTÍCULO 169.
 
-La Comisión de Honor y Justicia se integrará por el Gobernador del Estado o el representante que designe, el Secretario General de Gobierno, el Director General de Gobierno, y dos integrantes del Colegio de Notarios, que a solicitud del Consejo, apruebe la asamblea y tendrá el carácter de permanente.
-
 (ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
+La Comisión de Honor y Justicia se integrará por el Gobernador del Estado o el representante que designe, el Secretario General de Gobierno, el Director General de Gobierno, y dos integrantes del Colegio de Notarios, que a solicitud del Consejo, apruebe la asamblea y tendrá el carácter de permanente.
+
 ###### ARTÍCULO 170.
+
+(ADIC. DEC. 402, P.O. 50, SUPL. 2, 01 NOVIEMBRE 2014)
 
 Son atribuciones de la Comisión de Honor y Justicia:
 

@@ -49,9 +49,9 @@ X.- Programas.- Contenido de bases y criterios que deberán observar las depende
 
 XI.- Organos de Vigilancia.- Las dependencias y entidades de la administración pública, que coadyuven en su ejercicio con el objeto de la Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Las inversiones públicas que se sujetarán a esta Ley, serán aquellas que por su importancia estratégica, e impacto económico y social en la región o Municipio, requieran de una estricta planeación y programación, y el monto de su ejecución sea superior a cien mil veces el valor diario de la Unidad de Medida y Actualización calculada en términos de la ley reglamentaria del artículo 26, Apartado B, párrafo sexto, de la Constitución Política de los Estados Unidos Mexicanos. Las inversiones públicas se sujetarán en su caso, al ejercicio del Presupuesto Anual de Egresos del Estado o de la Hacienda Municipal, así como a las disposiciones que en esta Ley se establecen.
 

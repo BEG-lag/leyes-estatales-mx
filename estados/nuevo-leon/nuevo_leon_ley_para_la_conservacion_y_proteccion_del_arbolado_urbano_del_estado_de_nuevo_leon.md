@@ -249,9 +249,9 @@ Será responsabilidad de quien realice los trabajos de poda y derribo del arbola
 
 Los materiales y deshechos producto de la poda o derribo del arbolado urbano se utilizarán preferentemente para la elaboración de mulch, siempre y cuando se encuentren libres de plagas o enfermedades.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2019*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2019*
 
 Toda poda o derribo del arbolado o plantas arbustivas, deberá hacerse mediante acción mecánica o física, quedando prohibido el uso de fuego o de elementos químicos, así como encender fogatas en la zona donde tenga verificativo la poda o derribo.
 

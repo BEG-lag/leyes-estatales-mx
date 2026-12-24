@@ -17,11 +17,11 @@ congress_last_reform: '2025-12-01'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
+###### Artículo 1.
+
 *REFORMADO P.O. 8692 “D” 24-DIC-2025*
 
 *REFORMADO P.O. 8309 23-ABRIL-2022*
-
-###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público e interés social de observancia general en todo el territorio del estado de Tabasco. Su aplicación compete al Poder Ejecutivo del Estado por conducto de la Secretaría de Administración y Finanzas.
 
@@ -107,13 +107,13 @@ G) Obras de arte; y
 
 H) Otras especialidades específicas.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 #### CAPÍTULO II · ATRIBUCIONES DE LA SECRETARÍA
 
-*REFORMADO EN SU TOTALIDAD P.O. 8309 23-ABRIL-2022*
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 ###### Artículo 7.
+
+*REFORMADO EN SU TOTALIDAD P.O. 8309 23-ABRIL-2022*
 
 A la Secretaría le corresponden las atribuciones siguientes:
 
@@ -147,41 +147,41 @@ XIII. Convocar, cuando así lo considere necesario, a las personas que estén in
 
 XIV. Las demás que determinen las disposiciones legales y administrativas aplicables.
 
-*DEROGADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 8.
 
-Se deroga.
-
 *DEROGADO P.O. 8309 23-ABRIL-2022*
+
+Se deroga.
 
 ###### Artículo 9.
 
-Se deroga.
-
 *DEROGADO P.O. 8309 23-ABRIL-2022*
+
+Se deroga.
 
 ###### Artículo 10.
 
-Se deroga.
-
 *DEROGADO P.O. 8309 23-ABRIL-2022*
+
+Se deroga.
 
 ###### Artículo 11.
 
+*DEROGADO P.O. 8309 23-ABRIL-2022*
+
 Se deroga.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 #### CAPÍTULO III · DEL REGISTRO
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 ###### Artículo 12.
 
 Se establece el Registro, como un instrumento de orden público e interés general, para llevar el registro, control y vigilancia de la actividad valuatoria en la entidad.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 13.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Para ejercer la actividad valuatoria en el Estado de Tabasco, los interesados, deberán inscribirse en el Registro ante la Secretaría, debiendo anexar a ésta los documentos que acrediten el cumplimiento de los siguientes requisitos:
 
@@ -203,9 +203,9 @@ La experiencia a que se refiere el inciso c) del presente artículo se acreditar
 
 Los valuadores no registrados, para realizar la actividad valuatoria profesional y aquellos que no cumplan los requisitos a que se refiere la presente Ley, sólo podrán ejercer la actividad bajo el patrocinio de un valuador profesional que le asigne dicho colegio, exceptuando las personas que cuenten con la autorización para ejercer la actividad de corredor público, en los términos de la Ley Federal de Correduría Pública, quienes podrán ejercer la actividad valuatoria en los términos que señala la Ley antes referida.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 14.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 El Registro deberá ser refrendado cada dos años, conforme el procedimiento que determine el Reglamento de esta Ley. Para ello, el Valuador deberá presentar solicitud por escrito ante la Secretaría, acompañada de los documentos que acrediten:
 
@@ -215,9 +215,9 @@ I. Estar en el ejercicio de Valuador y cumplir con las disposiciones del artícu
 
 II. Su actualización profesional, avalada por alguno de los colegios de valuadores, en caso de pertenecer a alguno de ellos, o en su caso, por una institución de educación superior, afín a las actividades de la materia y que esté reconocida por la Secretaría.
 
-*ADICIONADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO P.O. 8309 23-ABRIL-2022*
 
 Para la operación del Registro, la Secretaría se auxiliará de un Consejo Consultivo, el cual tendrá por objeto coadyuvar en el desarrollo y ejecución del mismo en los términos que establezca el Reglamento de la presente Ley.
 
@@ -243,9 +243,9 @@ Todos los integrantes del Consejo Consultivo contarán con voz y voto, sus acuer
 
 Los cargos de integrantes del Consejo serán honoríficos, por lo que no percibirán compensación o emolumento alguno.
 
-*ADICIONADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 14 ter.
+
+*ADICIONADO P.O. 8309 23-ABRIL-2022*
 
 Las atribuciones del Consejo Consultivo serán las siguientes:
 
@@ -259,9 +259,9 @@ IV.- Las demás que establezca el Reglamento de la Ley.
 
 #### CAPITULO IV · DEL PROCEDIMIENTO DE REGISTRO DE VALUADORES
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 15.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 La Secretaría recibirá la solicitud acompañada de los documentos a que se refiere el artículo 14 de esta Ley según sea el caso, misma que examinará en un término de cinco días hábiles, si el solicitante cumple con los requisitos señalados por esta Ley; en caso de que algún requisito quede sin satisfacer, en igual término, se le hará saber al interesado, otorgándole un plazo de quince días hábiles para cubrirlo, contados a partir de la notificación; de no satisfacerlo en el plazo señalado, será desechada su solicitud.
 
@@ -269,17 +269,17 @@ La Secretaría recibirá la solicitud acompañada de los documentos a que se ref
 
 La Secretaría instrumentará un sistema comprobatorio de registro y resolución de las solicitudes que se le presenten.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 16.
 
+*REFORMADO P.O. 8309 23-ABRIL-2022*
+
 Una vez que el solicitante cumpla los requisitos previstos en esta Ley, la Secretaría examinará la solicitud y documentos y resolverá lo conducente en un término de veinte días hábiles contados a partir de la recepción de la misma. En caso de concederse la inscripción se asentará en el Registro y se extenderá al interesado la constancia respectiva en un plazo que no exceda de cinco días hábiles.
+
+###### Artículo 17.
 
 *REFORMADO P.O. 8692 “D” 24-DIC-2025*
 
 *REFORMADO P.O. 8309 23-ABRIL-2022*
-
-###### Artículo 17.
 
 La constancia de inscripción a que se refiere el artículo anterior deberá contener las firmas de autorización de la persona titular de la Secretaría, de la Subsecretaría de Ingresos de la Secretaría, además de la del propio interesado, requisitos sin los cuales carecerá de validez.
 
@@ -289,9 +289,9 @@ Dicha constancia autoriza al valuador para el ejercicio de esta actividad. El va
 
 En caso de negarse el registro, se deberá notificar por escrito la resolución al solicitante, fundando y motivando debidamente las causas de la misma a fin de que el solicitante esté en posibilidad de recurrirla, conforme a lo establecido por el presente ordenamiento en su capítulo respectivo.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 19.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 En el mes de febrero de cada año, la Secretaría publicará en el Periódico Oficial del Estado y en uno de los diarios de mayor circulación en el Estado, el Directorio de Valuadores inscritos en el Registro, expresando sus nombres, direcciones, especialidades y datos. Para ello los Valuadores deberán actualizar sus datos en dicho Registro, en los términos y plazos que se establezcan en el Reglamento de la presente Ley, así mismo deberán mantenerse publicados de manera permanente en la página web correspondiente.
 
@@ -343,9 +343,9 @@ q) Sello debidamente autorizado, y
 
 k) Reporte fotográfico.
 
-*REFORMADO P.O. 8692 “D” 24-DIC-2025*
-
 ###### Artículo 22.
+
+*REFORMADO P.O. 8692 “D” 24-DIC-2025*
 
 El Valuador deberá emitir de manera personal el avalúo que se le haya solicitado, no pudiendo delegar esa función, debiendo además definir o clarificar en forma técnica el asunto o asuntos sobre los que se solicita su intervención.
 
@@ -401,23 +401,23 @@ I. Los actos relativos a Bienes Nacionales; y
 
 II. Los casos donde la normatividad determine en forma expresa, otro procedimiento para establecer el valor de los bienes.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 29.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Los Valuadores autorizados o habilitados por autoridad federal competente y de otras entidades federativas, podrán desempeñarse en el Estado, sin más trámites o autorizaciones adicionales a las previstas en sus respectivas leyes, para lo cual deberán exhibir la autorización o habilitación ante la Secretaría, previo a la realización de los trabajos o inscribirse en el Registro, a efecto de que le sean reconocidos sus avalúos por las autoridades del Estado y de los municipios.
 
 Esta disposición será aplicable para los extranjeros que transitoria o indefinidamente deseen ejercer la actividad en el Estado.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 30.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Los Valuadores conforme a esta Ley, quedarán sujetos a la vigilancia de la Secretaría, a la cual deberán proporcionar la información y documentación que les sea requerida en ejercicio de dichas facultades.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 31.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 En el caso de que no existan en el Estado Valuadores en alguna materia o conocimiento específico, se podrá autorizar para tal efecto en algún caso concreto, a otros que provengan de cualquiera de las entidades federativas, previa satisfacción ante la Secretaría de los siguientes requisitos:
 
@@ -433,9 +433,9 @@ III. Cédula profesional o en su caso acreditarse como Valuador en la materia re
 
 Todo acto u omisión que contravenga lo dispuesto en esta Ley, y su Reglamento será sancionado por la Secretaría, previo derecho de audiencia al Valuador, señalado como presunto infractor.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 33.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Cuando se determine el incumplimiento de cualquiera de las disposiciones contenidas en la presente Ley, en su Reglamento, o de otros ordenamientos legales y administrativos aplicables a la actividad valuatoria, la Secretaría, podrá aplicar al Valuador, las sanciones establecidas en el presente capítulo, de acuerdo a la gravedad de la conducta incurrida.
 
@@ -473,9 +473,9 @@ III. Violaciones graves o reiteradas a las normas técnicas, vigentes a la fecha
 
 #### CAPÍTULO VII · DEL PROCEDIMIENTO PARA LA IMPOSICIÓN DE SANCIONES
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 37.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Cuando la Secretaría tenga conocimiento que el Valuador haya incurrido en alguna infracción prevista en el Capítulo anterior, procederá a integrar el expediente correspondiente, y notificará en forma personal mediante oficio al presunto infractor, en el domicilio que obre registrado, o en su caso por correo certificado con acuse de recibo, para que, en un plazo de diez días hábiles, contados a partir del día siguiente al de la notificación, haga valer sus derechos por escrito.
 
@@ -485,29 +485,29 @@ Cuando el inicio del procedimiento se origine por denuncia, se correrá traslado
 
 En el escrito de comparecencia, el presunto infractor deberá señalar domicilio para oír y recibir citas y notificaciones, alegar lo que a su derecho convenga, y ofrezca las pruebas que considere necesarias. En dicha comparecencia podrá acudir asistido de abogado defensor o persona de su confianza que lo asesore.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 39.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 En caso de que el Valuador no haga valer sus derechos dentro del plazo establecido en el artículo 37 de este ordenamiento legal, la Secretaría procederá a dictar la resolución que corresponda, en un término de quince días hábiles.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 40.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Una vez examinado y valorado los elementos que obren en el expediente, y ajustándose al término previsto en el artículo anterior, la Secretaría dictará la resolución que corresponda, misma que deberá ser clara, precisa y congruente con las constancias que obren en el expediente, y con los hechos que en su caso se hubieren planteado.
 
 #### CAPÍTULO VIII · DEL RECURSO DE REVOCACIÓN
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 41.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Contra las resoluciones o actos que emita la Secretaría y que afecten a los interesados, éstos podrán hacer valer según se trate, el recurso de revocación.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 42.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 El recurso de revocación, se interpondrá ante la Secretaría dentro de los quince días hábiles siguientes a la fecha en que se le haya notificado o haya tenido conocimiento de la resolución o acto que se impugne, debiendo acompañar en su caso, los documentos en que funde su inconformidad y ofrecer las pruebas que considere pertinentes.
 
@@ -521,9 +521,9 @@ Si el recurso se admite, la Secretaría calificará las pruebas que el recurrent
 
 Contra el acuerdo que deseche pruebas por considerarlas improcedentes, no existirá recurso alguno.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 44.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 El término para la celebración de la audiencia de desahogo de pruebas y alegatos, deberá fijarse dentro de los 30 días hábiles siguientes a la fecha de la calificación de las pruebas; desahogadas las mismas o si no las hubiere, la Secretaría resolverá el recurso dentro de un término igual, debiendo notificar su resolución por escrito al recurrente, en el domicilio que éste hubiere señalado para tal efecto, dentro de los cinco días hábiles siguientes a la fecha de su resolución.
 
@@ -545,9 +545,9 @@ VI. Los agravios que se le causan; y
 
 VII. El señalamiento de las pruebas que ofrezca, que tengan relación inmediata y directa con la resolución o acto impugnado.
 
-*REFORMADO P.O. 8309 23-ABRIL-2022*
-
 ###### Artículo 46.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Si faltare alguno de los requisitos previstos en las fracciones I a VI del artículo anterior, la Secretaría requerirá al recurrente, dentro de los cinco días hábiles siguientes a la presentación del recurso, para que lo haga en el término improrrogable de tres días hábiles, apercibiéndolo que, para el caso de no hacerlo, se tendrá por no interpuesto dicho recurso.
 

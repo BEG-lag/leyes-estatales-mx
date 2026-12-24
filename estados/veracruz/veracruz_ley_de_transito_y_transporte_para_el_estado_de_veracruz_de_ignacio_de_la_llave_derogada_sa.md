@@ -19,9 +19,9 @@ congress_last_reform: '2021-03-22'
 
 #### Capítulo I · Objeto de la Ley
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
 
 La presente Ley es de orden público, observancia general e interés social, y tiene por objeto regular el tránsito por las vías públicas y áreas o zonas privadas con acceso al público, comprendidas dentro del Estado que no sean de competencia federal, el transporte de personas y bienes, el estacionamiento de vehículos y los servicios auxiliares del transporte y el tránsito.
 
@@ -203,9 +203,9 @@ V. El Director de Transporte; y
 
 VI. Los servidores públicos dependientes de las Direcciones de Tránsito o de Transporte, que con fundamento en la Ley ordenan la ejecución, ejecutan o emiten actos administrativos susceptibles de exigirse mediante el uso de la fuerza pública;
 
-*REFORMADO, PRIMER PÁRRADO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 11.
+
+*REFORMADO, PRIMER PÁRRADO; G.O. 26 DE AGOSTO DE 2013*
 
 El Secretario de Seguridad Pública, además de las facultades que le confiere la Ley Orgánica del Poder Ejecutivo del Estado, tendrá las siguientes:
 
@@ -253,9 +253,9 @@ XIII. Tramitar, por conducto de la Dirección de Tránsito, los recursos adminis
 
 XIV. Las demás que establezcan esta Ley y la legislación aplicable
 
-*DEROGADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 11 Bis.
+
+*DEROGADO, G.O. 26 DE AGOSTO DE 2013*
 
 Se deroga.
 
@@ -277,15 +277,15 @@ IV. Recaudar los conceptos tributarios en materia de tránsito y transporte a qu
 
 V. Las demás que establezcan esta Ley y su Reglamento.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 Las Direcciones de Tránsito y la de Transporte, en su respectivos ámbitos de competencia, tendrán a su cargo, la aplicación y cumplimiento de esta Ley, su Reglamento y demás ordenamientos aplicables.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 Son facultades del Director de Transporte, las siguientes:
 
@@ -347,9 +347,9 @@ XXI. Expedir y, en su caso, revocar o suspender las licencias de conducir en cua
 
 XXII. Las demás que le confieran esta Ley y legislación aplicable.
 
-*ADICIONADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Son facultades del Director de Tránsito las siguientes:
 
@@ -389,9 +389,9 @@ XVII. Representar legalmente, por sí o mediante apoderado legal, a la Direcció
 
 XVIII. Las demás que le confieran esta Ley, su Reglamento y otros ordenamientos.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 15.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 El personal de las Direcciones de Tránsito y de la de Transporte que desempeñe trabajo, funciones o actividades de las materias que regula esta Ley y su Reglamento, se regirá por lo señalado en las disposiciones siguientes:
 
@@ -421,9 +421,9 @@ d) Faltas; y
 
 e) Sanciones.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 El personal operativo de la Dirección de Tránsito y de la de Transporte, conforme a su ámbito de competencia, está facultado para conocer de las infracciones que cometan a esta Ley y su Reglamento, los conductores de vehículos, concesionarios o cualquier otra persona, así como, en su caso, elaborar las actas en las que conste la infracción, para imponer la sanción correspondiente.
 
@@ -431,9 +431,9 @@ Asimismo, deberá conservar el orden, preservar la tranquilidad pública y cuida
 
 #### Capítulo IV · Autoridades Municipales
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 Conforme a lo dispuesto por la Constitución Federal y la del Estado, así como las leyes que de ambas deriven, los Ayuntamientos tendrán a su cargo el servicio público de Tránsito, pero podrán convenir con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de éste servicio, o bien lo presten o ejerzan coordinadamente por el Estado y el propio Ayuntamiento.
 
@@ -451,49 +451,49 @@ Cuando los municipios presten directamente el servicio público de tránsito deb
 
 #### Capítulo V · Organismos Auxiliares
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 Son auxiliares en materia de tránsito y transporte las corporaciones de seguridad pública del Estado, la Secretaría de Salud del Estado, el Consejo y los Patronatos de Educación Vial.
 
-*DEROGADA SU DENOMINACIÓN; G.O. 30 DE DICIEMBRE DE 2011*
-
 #### Capítulo VI · Se deroga
 
-*DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
+*DEROGADA SU DENOMINACIÓN; G.O. 30 DE DICIEMBRE DE 2011*
 
 ###### Artículo 20.
 
-Se deroga
-
 *DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
+
+Se deroga
 
 ###### Artículo 21.
 
-Se deroga
-
 *DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
+
+Se deroga
 
 ###### Artículo 22.
 
-Se deroga
-
 *DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
+
+Se deroga
 
 ###### Artículo 23.
 
-Se deroga
-
 *DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
+
+Se deroga
 
 ###### Artículo 24.
 
-Se deroga
-
 *DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
 
+Se deroga
+
 ###### Artículo 25.
+
+*DEROGADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Se deroga.
 
@@ -509,9 +509,9 @@ El Consejo podrá intervenir en los conflictos de carácter individual o colecti
 
 El objeto de este Consejo será beneficiar a los usuarios del servicio de transporte público, como órgano de vinculación administrativa entre el Gobierno del Estado y los transportistas.
 
-*REFORMADO, PRIMER PÁRRAFO: G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 28.
+
+*REFORMADO, PRIMER PÁRRAFO: G.O. 30 DE DICIEMBRE DE 2011*
 
 El Consejo se integrará por representantes por cada una de las modalidades y submodalidades del transporte previstas en esta ley.
 
@@ -535,9 +535,9 @@ Las autoridades de tránsito fomentarán, de manera permanente, la preparación 
 
 En los términos que disponga la normatividad aplicable, las autoridades de Tránsito y Transporte se coordinarán con la Secretaría de Educación del Estado y con las dependencias gubernamentales federales, estatales y municipales, así como con instituciones del sector privado o social, para implementar programas de educación vial que se incluyan también en la educación básica.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 31.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 Las autoridades de tránsito y las de transporte promoverán la creación de patronatos que impulsen la educación vial permanente, así como la colaboración de padres de familia y estudiantes para la conformación de escuadrones viales, que coadyuvarán en la difusión y aplicación de las reglas de prevención de accidentes de tránsito y en el conocimiento de la presente Ley, su Reglamento y demás disposiciones legales aplicables, a fin de que los conductores y peatones conozcan y ejerzan sus obligaciones y derechos.
 
@@ -755,9 +755,9 @@ Los gastos generados por concepto de arrastre y corralón, derivados por el env�
 
 #### Capítulo V · Prevención de la Contaminación
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 47.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE JULIO DE 2014*
 
 Los vehículos contarán con los dispositivos esenciales para prevenir y controlar la emisión de ruidos y gases que ocasionen contaminación ambiental conforme a las leyes federales y estatales de la materia, las disposiciones reglamentarias y normas oficiales y programas de verificación vehicular que de ellas deriven, debiendo acudir a los verificentros o centro de verificación autorizados para verificar las emisiones de su vehículo, de acuerdo con los calendarios establecidos para este propósito y portar en el vehículo el engomado que así lo acredite.
 
@@ -765,31 +765,31 @@ Los vehículos contarán con los dispositivos esenciales para prevenir y control
 
 La Dirección de Tránsito y la de Transporte coadyuvarán en la vigilancia de esta disposición con las autoridades competentes.
 
-*REFORMADO; G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 48.
+
+*REFORMADO; G.O. 16 DE JULIO DE 2014*
 
 Las autoridades de tránsito y transporte ordenarán el retiro de la circulación de los vehículos que no porten la constancia de haber acreditado la verificación vehicular y de los que emitan humo negro o azul o ruido en exceso.
 
 Las unidades que circulen contraviniendo la presente disposición serán retiradas de circulación y depositadas en los corralones del Estado o Municipio, y corresponderá a la Secretaría de Medio Ambiente del Estado implementar los procedimientos correspondientes, en términos de la leyes, reglamentos, normas y programas, a fin de que cumplan la verificación vehicular respectiva, y sólo de esa manera se autorice la circulación de las mismas, previo pago de multa, arrastre y días de corralón.
 
-*REFORMADO; G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 49.
+
+*REFORMADO; G.O. 16 DE JULIO DE 2014*
 
 Los propietarios o conductores de los vehículos que no cuenten con la constancia que refiere el artículo anterior o que sus vehículos emitan humo negro o azul, o ruido en exceso se harán acreedores a las sanciones previstas en esta Ley, su Reglamento y el Programa de Verificación Vehicular vigente que emita el Estado.
 
-*REFORMADO; G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 50.
+
+*REFORMADO; G.O. 16 DE JULIO DE 2014*
 
 Las autoridades estatales en materia ambiental se coordinarán con las autoridades de tránsito y transporte, a fin de llevar a cabo operativos para la detección de vehículos que, aun portando el engomado de verificación vehicular, rebasen los límites máximos permitidos por las Normas Oficiales Mexicanas.
 
 Las autoridades de tránsito y transporte no permitirán la circulación de vehículos que rebasen los límites permisibles de contaminación, hasta en tanto no los habiliten y sean aprobados en su funcionamiento por los verificentros o centros de verificación autorizados por las autoridades estatales en materia ambiental, aplicando las sanciones a que se hubieren hecho acreedores, en términos de las disposiciones correspondientes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 51.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte exigirá que todos los vehículos destinados al servicio de transporte público porten el engomado de verificación vehicular, como requisito para acreditar la revista anual del transporte público.
 
@@ -803,9 +803,9 @@ La Dirección de Tránsito y la de Transporte, para el cumplimiento de las funci
 
 #### Capítulo VI · Licencias y Permisos para Conducir
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 52.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 Para la conducción de cualquier vehículo de motor, se requiere obtener y portar la licencia o permiso que para tal fin expida la Dirección de Transporte, de acuerdo con las modalidades, requisitos y vigencia que señalen esta Ley y su Reglamento.
 
@@ -875,9 +875,9 @@ X. Los demás que señale el Reglamento.
 
 Para el otorgamiento de licencias a personas residentes en municipios que presten directamente el servicio de tránsito, los solicitantes acreditarán no tener infracciones pendientes de pago, mediante la constancia que expida dicha autoridad.
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2018*
-
 ###### Artículo 56.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2018*
 
 Para poder obtener, por primera vez, la licencia de conducir en la categoría de chofer tipo "A", el interesado deberá, además de reunir los requisitos señalados en el artículo anterior, haber cumplido veintiún años de edad, aprobar los exámenes toxicológicos que aplique la Dirección de Transporte conjuntamente con la Secretaría de Salud del Estado. También, para mantener la vigencia de esa licencia, deberá actualizar su capacitación, aprobando cada tres años el curso que en materia vial imparta la Dirección de Transporte.
 
@@ -911,9 +911,9 @@ Cuando el titular de una licencia, por prescripción médica, deba usar lentes, 
 
 Los propietarios de vehículos automotores que permitan que éstos sean conducidos por quienes carezcan de licencia serán solidariamente responsables de las infracciones que con los mismos se cometan.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 61.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte suspenderá una licencia para conducir a su titular, hasta por seis meses, en los siguientes casos:
 
@@ -937,9 +937,9 @@ VIII. Por conducir un vehículo automotor, distinto a la categoría para la que 
 
 IX. Por resolución judicial.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 62.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte cancelará la vigencia de una licencia para conducir, en los siguientes casos:
 
@@ -989,9 +989,9 @@ II. Por expirar el plazo por el que fue otorgada.
 
 La renovación o reposición de una licencia procederá en los casos y previo cumplimiento de los requisitos que establezcan la presente Ley y su Reglamento.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 66.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte podrá expedir permisos para conducir vehículos de motor, que tendrán una vigencia temporal, de conformidad con las disposiciones del Reglamento de esta Ley.
 
@@ -1123,9 +1123,9 @@ Para la realización de eventos deportivos y desplazamientos de caravanas de veh
 
 El transporte de sustancias o materiales peligrosos en la vía pública se realizará en los términos de la legislación federal de la materia.
 
-*REFORMADO, G.O. 26 DE SEPTIEMBRE DE 2008*
-
 ###### Artículo 79.
+
+*REFORMADO, G.O. 26 DE SEPTIEMBRE DE 2008*
 
 Todo vehículo que circule en la vía pública deberá estar emplacado, en términos de los dispuesto en el artículo 67 de esta Ley, en buen estado mecánico y no tener cristales polarizados, obscurecidos o aditamentos que obstruyan la visibilidad al interior del vehículo, salvo cuando éstos vengan instalados de fábrica, de acuerdo con las normas expedidas por la autoridad federal correspondiente, o cuando así se requiera por razones médicas, debidamente acreditadas y cualquiera de estas circunstancias se indique en la tarjeta de circulación, y contar co los sistemas y accesorios, requisitos de peso, y dimensiones que señalen esta Ley, su Reglamento y demás normatividad aplicable.
 
@@ -1161,9 +1161,9 @@ Los vehículos registrados en otro país podrán circular libremente en la vía 
 
 Los vehículos destinados a la prestación del servicio de transporte público circularán por las rutas autorizadas en la concesión y los taxis lo harán en su jurisdicción, siempre que se acredite la vigencia de dicha concesión, mediante el uso de las placas, la tarjeta de circulación y los engomados respectivos, pudiendo hacerlo en otras vías públicas por causas justificadas.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 86.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte, respecto de vehículos que presten el servicio de transporte público de pasajeros, en todas sus modalidades, determinará el cupo máximo de personas que puedan ser transportadas y las condiciones en que deba hacerse el viaje.
 
@@ -1173,9 +1173,9 @@ Los vehículos sólo podrán ser retirados de la circulación en la vía públic
 
 #### Capítulo IX · Parada y Estacionamiento
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 88.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Las paradas del transporte público serán fijadas en forma coordinada por la Dirección de Transporte y la de Tránsito, escuchando la opinión, en su caso, de las autoridades municipales, cuando éstas tengan a su cargo el servicio de tránsito.
 
@@ -1195,9 +1195,9 @@ Para el ascenso o descenso de pasajeros, los conductores de vehículos destinado
 
 #### Capítulo X · Estacionamiento de Vehículos en Inmuebles Particulares
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 91.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Para la prestación del servicio al público de estacionamiento de vehículos en inmuebles particulares, se requiere autorización de la Dirección de Tránsito, conforme a lo dispuesto en esta Ley y su Reglamento.
 
@@ -1243,9 +1243,9 @@ Las autoridades de tránsito y transporte supervisarán los estacionamientos y s
 
 #### Capítulo XI · Accidentes de Tránsito
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 96.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Cuando en un accidente de tránsito en la vía pública tomare conocimiento de los hechos cualquier autoridad, deberá comunicarlo, de inmediato, a la Dirección de Tránsito y a la de Transporte.
 
@@ -1261,9 +1261,9 @@ Si en un accidente de tránsito resultaren personas con lesiones de las prevista
 
 En los casos en que no se actualice la hipótesis anterior, la certificación del estado de embriaguez del conductor y de las lesiones de menor grado será realizada por el médico de apoyo de la Dirección de Tránsito.
 
-*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
-
 ###### Artículo 98.
+
+*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
 
 Los conductores que intervinieren en un accidente de tránsito permanecerán en el lugar de los hechos y se abstendrán de mover o retirar el vehículo de su posición final, hasta que tome conocimiento del accidente la autoridad de tránsito correspondiente.
 
@@ -1273,15 +1273,15 @@ Si con motivo del accidente resultaren daños, cualquiera que sea su monto y el 
 
 En todos los casos, la autoridad de tránsito procurará que los interesados lleguen a un acuerdo, orientándolos sobre la responsabilidad en que hubieren incurrido y el valor aproximado de los daños o características de las lesiones. Si lo solicitan, se les concederá un plazo hasta de setenta y dos horas para que resuelvan.
 
-*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
-
 ###### Artículo 99.
+
+*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
 
 La autoridad de tránsito pondrá a disposición del Agente del Ministerio Público competente a la persona que al conducir un vehículo automotor, en estado de ebriedad o bajo el influjo de estupefacientes u otras sustancias tóxicas, hubiere causado daños a terceros por ese motivo o provocado alguna de las lesiones previstas en las fracciones IV, V y VI del artículo 137 del Código Penal, o la muerte.
 
-*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
-
 ###### Artículo 100.
+
+*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
 
 En caso de que, en un accidente de tránsito a que se refiere el artículo anterior, se causaren lesiones de las previstas en las fracciones I, II y III del artículo 137 del Código Penal y el valor de los daños se estimare superior a quinientos días de salario, se formulará un acta convenio que contenga:
 
@@ -1303,9 +1303,9 @@ VIII. Firma y sello de la autoridad que intervenga.
 
 Formulada el acta de infracción, las partes podrán retirarse con sus vehículos y se entregará, a cada una, copia del acta convenio como garantía para el cumplimiento del mismo.
 
-*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
-
 ###### Artículo 101.
+
+*REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
 
 Si quien hubiere aceptado la responsabilidad del pago de la reparación del daño en un acta convenio no cumple en los términos de ésta, y el afectado pretende lograr el pago de dicha reparación, la autoridad de tránsito proporcionará a éste todos los elementos a su alcance para que, por sus medios y en unión de su aseguradora, acudan ante la instancia civil que corresponda para los efectos de demandar la responsabilidad civil que deriva del hecho de tránsito en que participaron.
 
@@ -1319,9 +1319,9 @@ Las autoridades de tránsito llevarán un control estadístico, debidamente porm
 
 #### Capítulo XII · Escuelas de Enseñanza para Conducir Vehículos
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 104.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte autorizará el establecimiento de escuelas de enseñanza para conducir vehículos, previo cumplimiento de las disposiciones relativas señaladas en el Reglamento.
 
@@ -1355,17 +1355,17 @@ La autorización a que se refiere el artículo 104 de esta Ley tendrá vigencia 
 
 A las escuelas de enseñanza para conducir vehículos que acumulen tres sanciones pecuniarias se les podrá suspender la autorización hasta por tres meses y, en caso de reincidencia, la suspensión será definitiva.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 108.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte supervisará las escuelas de enseñanza para conducir vehículos, a fin de verificar que cumplan con las disposiciones previstas en esta Ley y su Reglamento, de igual manera, aplicará las sanciones a que se hagan acreedores quienes infrinjan sus disposiciones.
 
 #### Capítulo XIII · Registro y Control
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 109.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte, en coordinación con la Secretaría de Finanzas y Planeación del Estado, llevarán un registro en el que se integrará información sobre:
 
@@ -1379,9 +1379,9 @@ IV. Autorizaciones; y
 
 V. Los demás registros que sean necesarios a juicio de ambas autoridades.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 110.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La información sobre los registros a que se refiere el artículo anterior sólo será proporcionada por la Dirección de Transporte, en términos de la Ley de la materia.
 
@@ -1407,9 +1407,9 @@ En materia de transporte corresponde exclusivamente a las autoridades estatales 
 
 Se considera servicio de transporte particular el que se presta sin ánimo de lucro en vehículos no destinados al servicio público, para el traslado de personas, animales o cosas. Se exceptúa de lo dispuesto en el párrafo anterior el traslado de carga que, por su naturaleza, requiera autorización especial.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 113.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 El servicio de transporte particular que requiere autorización de la Dirección de Transporte es:
 
@@ -1431,17 +1431,17 @@ c) El transporte que agricultores, mineros, comerciantes, industriales, construc
 
 No se considerará servicio de carga el que, de manera eventual, realice el propietario de un automóvil respecto de sus enseres.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 114.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Los permisos para la realización del servicio de transporte particular de personas, animales o cosas se otorgarán por la Dirección de Transporte.
 
 La vigencia de las autorizaciones, así como los requisitos para su otorgamiento, se regularán en el Reglamento.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 115.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte podrá suspender, en cualquier momento, la autorización para el servicio de transporte particular de personas, animales o cosas, cuando se haga mal uso de ella o deje desatisfacerse alguno de los requisitos exigidos para su expedición, de conformidad con lo dispuesto en esta Ley y su Reglamento.
 
@@ -1503,9 +1503,9 @@ Las características y requisitos para prestar el servicio de transporte públic
 
 La Dirección de Transporte podrá modificar las rutas en las que se preste el servicio de transporte público de pasajeros concesionado, de acuerdo con los estudios que realice sobre las necesidades de los usuarios. Las extensiones de ruta formarán parte de las concesiones otorgadas.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 22 DE MARZO DE 2021*
-
 ###### Artículo 120.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 22 DE MARZO DE 2021*
 
 Los vehículos que se utilicen para prestar el servicio de transporte público reunirán las características, condiciones técnicas, mecánicas, electromecánicas, de seguridad e higiene necesarias, así como deberán portar los engomados respectivos, uniformidad de color por municipio y demás requisitos que, para tal efecto, fijen esta Ley y su Reglamento.
 
@@ -1557,9 +1557,9 @@ Con la salvedad que señala el artículo 130 de esta Ley, se prohíbe prestar el
 
 Queda prohibido prestar el servicio de transporte público en una modalidad distinta a aquella para la cual se expidió la concesión; la infracción a esta norma es causa de revocación definitiva de la concesión.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 123.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Las concesiones para la prestación del servicio de transporte público se otorgarán mediante acto público a personas físicas de nacionalidad mexicana y a personas morales constituidas por éstas, de acuerdo a las leyes mexicanas, siempre que lo soliciten al titular de la Dirección de Transporte y cumplan con los requisitos y condiciones que señalen esta Ley y su Reglamento.
 
@@ -1569,23 +1569,23 @@ Las concesiones de transporte público se otorgarán por tiempo indefinido.
 
 En el caso de las concesiones para prestar el servicio de transporte público de pasajeros en su modalidad de rural mixto carga-pasaje, la vigencia de la concesión estará sujeta a la persistencia de la necesidad que originó su otorgamiento.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 125.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Para el otorgamiento de concesiones para prestar el servicio de transporte público de pasajeros en su modalidad de rural mixto carga-pasaje y previa la formulación del estudio socioeconómico y técnico que realice la Dirección de Transporte, el titular de la concesión cuya vigencia haya expirado, tendrá preferencia a que se le otorgue otra en la modalidad que corresponda, para la misma localidad y municipio.
 
-*REFORMADO, G.O. 30 DE MARZO DE 2017*
-
 ###### Artículo 126.
+
+*REFORMADO, G.O. 30 DE MARZO DE 2017*
 
 Las personas físicas podrán obtener hasta cinco concesiones en la modalidad de pasajeros. En las demás modalidades podrán obtener hasta tres concesiones.
 
 En los términos que establece el artículo 123 de esta Ley, las personas morales podrán obtener las concesiones ya existentes para la modalidad de pasajeros y de carga especializada, sin que ello implique el otorgamiento de nuevas concesiones.
 
-*REFORMADO, G.O. 30 DE MARZO DE 2017*
-
 ###### Artículo 127.
+
+*REFORMADO, G.O. 30 DE MARZO DE 2017*
 
 Las concesiones que se otorguen para prestar el servicio de transporte público, en la modalidad de pasajeros, submodalidad de taxi, se equipararán al patrimonio familiar, y por lo mismo son inalienables e inembargables.
 
@@ -1607,9 +1607,9 @@ Las concesiones a que se refiere esta Ley únicamente podrán ser otorgadas en g
 
 No se considerará usufructo o arrendamiento la contratación de operarios.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 129.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 En los casos en que, de manera inmediata, deba satisfacerse una demanda extraordinaria de transporte público, el Secretario de Seguridad Pública podrá extender permisos temporales, que no excederán de treinta días, en cuyo supuesto los vehículos cumplirán con los requisitos establecidos en esta Ley.
 
@@ -1619,9 +1619,9 @@ Dichos permisos dejarán de surtir sus efectos cuando cese la demanda extraordin
 
 Los permisos a que se refiere este artículo no otorgan más derechos que los por ellos amparados y no podrán ser transferidos a terceros. Cuando se incurra en alguno de los supuestos de suspensión o revocación de concesiones contenidos en la presente Ley, los permisos se cancelarán de manera definitiva.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 130.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 Cuando de manera extraordinaria un concesionario de transporte público de pasajero en la modalidad de urbano, suburbano o foráneo, preste un servicio especial fuera de su ruta, deberá remitir aviso a la Dirección de Transporte o a la autoridad de transporte más cercana, el acuse de dicho aviso tendrá los efectos del permiso para prestar el servicio, el reglamento de esta Ley establecerá los plazos y condiciones correspondientes.
 
@@ -1673,9 +1673,9 @@ XIV. Las demás que establezca esta Ley y las disposiciones aplicables en la mat
 
 #### Capítulo VI · Suspensión, Terminación y Revocación de las Concesiones
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 132.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte podrá suspender de uno a tres meses los derechos derivados de una concesión, cuando:
 
@@ -1731,9 +1731,9 @@ XV. El vehículo dedicado a la prestación del servicio de transporte público, 
 
 No procederá la suspensión cuando el concesionario pruebe que previamente adoptó las medidas idóneas para impedir la causa que la origina. Cuando el responsable sea el conductor del vehículo, se le suspenderá la licencia para conducir hasta por el término que se indica en el artículo 61 de esta Ley, independientemente de las sanciones que le puedan ser aplicadas en los términos de esta Ley y su Reglamento.
 
-*REFORMADO; G.O. 31 DE MAYO DE 2011*
-
 ###### Artículo 133.
+
+*REFORMADO; G.O. 31 DE MAYO DE 2011*
 
 Las concesiones terminan por:
 
@@ -1827,9 +1827,9 @@ El Gobierno del Estado, por conducto de la Secretaría, tendrá en todo tiempo e
 
 Para cumplir con lo previsto en el párrafo anterior, se estará al procedimiento que señale el Reglamento.
 
-*ADICIONADO, CAPÍTULO VI BIS; G.O. 02 DE ABRIL DE 2010*
-
 #### CAPÍTULO VI BIS · Requisa
+
+*ADICIONADO, CAPÍTULO VI BIS; G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 137 Bis.
 
@@ -1841,9 +1841,9 @@ II. Cuando prevalezca el deterioro de la calidad, seguridad, oportunidad, perman
 
 Al efecto, el Gobierno podrá utilizar el personal que estuviere encargado de la operación de las unidades de transporte público requisadas, con pleno respeto a sus derechos laborales. La requisa se mantendrá mientras subsistan las condiciones que la motivaron.
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 137 Ter.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 El Gobierno del Estado podrá indemnizar a los concesionarios afectados hasta en un cincuenta por ciento de los daños que la requisa les hubiere causado. La indemnización se cubrirá con base en el avalúo que practique la Dirección de Transporte, dentro de un plazo máximo de noventa días contado a partir del siguiente a aquel en que hubiere sido dejada sin efecto la medida. Si los concesionarios no estuvieren de acuerdo sobre el monto de la indemnización, se nombrarán peritos por ambas partes para efectos de determinar el monto de la misma.
 
@@ -1853,9 +1853,9 @@ El Gobierno del Estado podrá indemnizar a los concesionarios afectados hasta en
 
 Tarifa es el precio que el usuario paga por los servicios de transporte público que se le prestan.
 
-*REFORMADO, PRIMER PÁRRAFO; 26 DE AGOSTO DE 2013*
-
 ###### Artículo 139.
+
+*REFORMADO, PRIMER PÁRRAFO; 26 DE AGOSTO DE 2013*
 
 El Gobierno del Estado, por conducto de la Secretaría de Seguridad Pública, fijará, revisará y, en su caso, modificará las tarifas, conforme a las cuales se prestará el servicio de transporte público de pasajeros, conforme al estudio técnico a que se refiere el artículo 142 de la presente Ley.
 
@@ -1885,9 +1885,9 @@ El Consejo Técnico Estatal del Transporte integrará, al final de cada ejercici
 
 Las tarifas se aplicarán uniformemente a todas las personas que hagan uso de los vehículos que presten el servicio de transporte público.
 
-*REFORMADO, PRIMER PÁRRAFO; 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 144.
+
+*REFORMADO, PRIMER PÁRRAFO; 30 DE DICIEMBRE DE 2011*
 
 Los usuarios del servicio de transporte público de pasajeros podrán solicitar ante la Dirección de Transporte que se establezcan descuentos especiales a adultos mayores, personas con capacidades diferentes y estudiantes, para rutas o zonas determinadas. La Dirección de Transporte realizará el análisis y estudio económico y contable para juzgar su procedencia y monto.
 
@@ -1923,23 +1923,23 @@ Sólo los vehículos en modalidades de taxi, escolar y para personal de empresas
 
 Para la construcción o habilitación de terminales, deberán cumplirse las disposiciones relativas a desarrollo urbano y protección al ambiente que correspondan y se procurarán las condiciones de accesibilidad para personas con capacidades diferentes, de la tercera edad y mujeres en período de gestación
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 151.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte en coordinación con la Dirección de Tránsito determinarán los lugares destinados a las paradas de ascenso y descenso en la vía pública, procurando que cuenten con cobertizo, la señalización correspondiente y la accesibilidad para personas con capacidades diferentes, de la tercera edad y mujeres en período de gestación.
 
 #### Capítulo IX · Registro de Transporte Público
 
-*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 152.
+
+*REFORMADO; G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte tendrá a su cargo el Registro de Transporte Público, a fin de controlar y ordenar éste servicio mediante la inscripción de los actos relacionados con la prestación del mismo; el otorgamiento, transmisión, suspensión, terminación y revocación de concesiones y permisos; así como los demás datos relativos a los concesionarios, representantes legales y mandatarios de personas morales autorizadas o concesionarias del servicio de transporte público; a los vehículos destinados al servicio y, en su caso, a los operarios.
 
-*REFORMADO, PRIMER PÁRRAFO; 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 153.
+
+*REFORMADO, PRIMER PÁRRAFO; 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte ordenará el funcionamiento del Registro, para lo cual deberá:
 
@@ -1965,9 +1965,9 @@ IX. Actualizar a través de revisiones periódicas los datos contenidos en el Re
 
 La Dirección de Transporte podrá utilizar la tecnología que considere pertinente para el mejor funcionamiento del Registro.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
-
 ###### Artículo 154.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
 La Dirección de Transporte podrá establecer en las coordinaciones y delegaciones de Transporte, o en los municipios en que así se estime conveniente, mesas para la recepción de la documentación que haya de inscribirse o para realizar revisiones periódicas.
 
@@ -2093,9 +2093,9 @@ La Dirección de Transporte podrá suspender los efectos de la licencia hasta po
 
 Las autoridades municipales que presten el servicio público de tránsito, cuando con motivo de sus funciones recojan licencias de conducir, informarán mensualmente a la Dirección de Transporte sobre las licencias retenidas y, en caso de que éstas no hayan sido recogidas por su titular, le serán remitidas para los efectos legales conducentes.
 
-*REFORMADO, G.O. 26 DE SEPTIEMBRE DE 2008*
-
 ###### Artículo 166.
+
+*REFORMADO, G.O. 26 DE SEPTIEMBRE DE 2008*
 
 Las autoridades de tránsito retirarán el vehículo que se encuentre estacionado en lugar prohibido o en doble o triple fila, los que no reúnan los requisitos legales, incumplan lo dispuesto en el artículo 79 de esta Ley o que representen peligro o daño a las vías públicas o sus usuarios.
 

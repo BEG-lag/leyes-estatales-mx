@@ -119,15 +119,15 @@ XVI. Visitas de verificación: El acto de autoridad sanitaria competente, median
 
 #### Capítulo Primero · De las Competencias y Atribuciones
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 La aplicación de esta Ley y sus reglamentos estará a cargo de la Secretaría a través de la COEPRIS, la que deberá coordinar sus acciones con las dependencias y entidades que integran la Administración Pública, Federal, Estatal y Municipal en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 El Titular del Poder Ejecutivo del Estado a través de las instancias administrativas correspondientes en sus respectivos ámbitos de competencia, se encargarán de velar por el cumplimiento de la presente Ley y ejercerán las funciones de vigilancia de conformidad con la presente Ley y su Reglamento.
 
@@ -265,9 +265,9 @@ La información a que se refiere este artículo deberá integrarse a los sistema
 
 #### Capítulo Primero · Prohibiciones
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2018*
 
 Queda prohibido a cualquier persona consumir o tener encendido cualquier producto del tabaco o cualquiera que simule la acción de fumar en los espacios cien por ciento libres de humo de tabaco.
 
@@ -309,9 +309,9 @@ En dichos lugares se fijará en el interior y en el exterior los letreros, logot
 
 En los establecimientos con licencia de tipo comercial o recreación con acceso al público, podrán existir zonas exclusivas para fumar previo cumplimiento a los requisitos establecidos en el Reglamento de la Ley.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 Los propietarios, administradores o responsables de los espacios cien por ciento libres de humo de tabaco, estarán obligados a hacer respetar lo dispuesto en la presente Ley en sus respectivas áreas de responsabilidad.
 
@@ -325,9 +325,9 @@ En todas las construcciones se colocarán en un lugar visible letreros que indiq
 
 La Autoridad Sanitaria y las dependencias señaladas en la presente Ley ejercerán las funciones de inspección y vigilancia en el ámbito de sus competencias.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 Cualquier ciudadano responsable de cualquier establecimiento cien por ciento libre de humo de tabaco que detecte que una o varias personas están actuando de manera contraria a lo establecido por esta Ley, deberá dar aviso a la brevedad posible a las autoridades competentes, a efecto de que se ordene su cumplimiento y se actúe conforme lo establece el Reglamento de esta Ley.
 
@@ -357,15 +357,15 @@ La verificación sanitaria y el levantamiento de actas circunstanciadas, son fac
 
 La autoridad sanitaria que reciba la denuncia ciudadana salvaguardará la identidad e integridad de la persona que la realizó.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 La vigilancia de la aplicación del presente ordenamiento y su Reglamento, se llevará a cabo en los términos previstos en el Título Quinto, Capítulo Único de la Ley de Salud del Estado de Michoacán de Ocampo.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 Cuando los establecimientos no cumplan con las disposiciones establecidas en esta Ley y su Reglamento o representen un riesgo importante para la salud, los verificadores deberán aplicar alguna de las medidas de seguridad previstas en la Ley de Salud del Estado de Michoacán de Ocampo y sujetarse al procedimiento previsto por la misma Ley.
 
@@ -475,9 +475,9 @@ Se sancionará con arresto hasta por 36 horas de acuerdo con lo estipulado en el
 
 Los verificadores sanitarios estarán sujetos a la Ley Estatal de Responsabilidades de los Servidores Públicos del Estado de Michoacán de Ocampo.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2018*
 
 En todo lo relativo a los procedimientos para la aplicación de las sanciones, procederá el recurso de revisión, el cual se interpondrá bajo el procedimiento que señala la Ley de Salud del Estado de Michoacán de Ocampo.
 

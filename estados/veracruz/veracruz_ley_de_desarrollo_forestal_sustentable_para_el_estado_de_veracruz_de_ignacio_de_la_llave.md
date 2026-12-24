@@ -27,9 +27,9 @@ Esta Ley es de interés social, orden público y observancia general en el Estad
 
 El objeto de la presente Ley es regular y fomentar las acciones de conservación, protección, restauración, producción, ordenación, cultivo, manejo y aprovechamiento que se realicen sobre los ecosistemas forestales, los servicios ambientales que estos ofrecen, las cuencas hidrológico forestales y los recursos forestales maderables, independientemente del sitio en que se ubiquen estos últimos, para propiciar el desarrollo forestal sustentable de la Entidad; así como determinar las atribuciones que corresponden al Ejecutivo Estatal y a las Autoridades de los Municipios responsables de su aplicación.
 
-*REFORMADO, G.O. 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO, G.O. 11 DE NOVIEMBRE DE 2016*
 
 En lo no previsto en esta Ley se aplicarán de manera supletoria las disposiciones de la Ley General de Desarrollo Forestal Sustentable, la Ley Estatal de Protección al Ambiente y el Código de Procedimientos Administrativos para el Estado de Veracruz.
 
@@ -569,9 +569,9 @@ VI. Las demás acciones que en materia de desarrollo forestal se requiera su con
 
 #### CAPÍTULO II · Autorizaciones en Materia Forestal
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 34.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE NOVIEMBRE DE 2016*
 
 La Secretaría, en los términos de los convenios y acuerdos de coordinación suscritos con la Secretaría de Medio Ambiente y Recursos Naturales podrá otorgar autorizaciones para:
 
@@ -727,9 +727,9 @@ La Secretaría y la CONAFOR, escuchando la opinión de los Consejos Forestales y
 
 Las acciones de dichos programas y los instrumentos económicos a que se refiere el párrafo anterior, serán incorporados en los Programas para el Desarrollo Rural, incluyendo las previsiones presupuestarias de corto y mediano plazo, necesarias para su instrumentación, dando preferencia a los propios dueños y poseedores de los recursos forestales para su ejecución.
 
-*REFORMADO, G.O. 8 DE AGOSTO DE 2019*
-
 ###### Artículo 54.
+
+*REFORMADO, G.O. 8 DE AGOSTO DE 2019*
 
 Cuando se presenten procesos de degradación, desertificación o graves desequilibrios ecológicos en terrenos forestales o preferentemente forestales, la Secretaría, con el apoyo de CONAFOR, formulará y ejecutará, en coordinación con los propietarios, programas de restauración ecológica, en caso de terrenos o predios dedicados a las actividades agropecuarias, la Secretaría se apoyará con la Secretaría de Desarrollo Agropecuario, Rural y Pesca del Estado, con el propósito de que se lleven a cabo las acciones necesarias para la recuperación y restablecimiento de las condiciones que propicien la evolución y continuidad de los procesos naturales que en ellos se desarrollaban, incluyendo el mantenimiento del régimen hidrológico y la prevención de la erosión y la restauración de los suelos forestales y agropecuarios degradados.
 
@@ -873,15 +873,15 @@ VIII. Los pagos por concepto de sanciones administrativas y compensaciones deriv
 
 La existencia del Fondo no limita la creación de diversos instrumentos privados o sociales que tengan una relación directa con el desarrollo forestal.
 
-*REFORMADO, G.O. 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 70.
+
+*REFORMADO, G.O. 11 DE NOVIEMBRE DE 2016*
 
 Para la operación del Fondo Forestal Estatal, la Secretaría creó el Fideicomiso denominado Fondo Ambiental Veracruzano, como instrumento financiero, el cual considera la creación de un subfiso en materia forestal para dar operatividad al Fondo Forestal Estatal, en términos de lo que establece la Ley Orgánica del Poder Ejecutivo del Estado de Veracruz, instrumento en el que se depositarán los recursos provenientes de las aportaciones enumeradas en el artículo anterior.
 
-*REFORMADO, G.O. 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 71.
+
+*REFORMADO, G.O. 11 DE NOVIEMBRE DE 2016*
 
 Los recursos que el Fondo Forestal Estatal obtenga por el cobro de bienes y servicios ambientales se depositarán directamente a la cuenta que corresponda al subfiso en materia forestal del Fondo Ambiental Veracruzano.
 
@@ -947,9 +947,9 @@ III. Fomentar y apoyar la formación, capacitación y actualización de los pres
 
 #### CAPÍTULO I · Prevención y Vigilancia Forestal
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 77.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE NOVIEMBRE DE 2016*
 
 La prevención y vigilancia forestales, la atención de las denuncias, instauración de procedimientos administrativos, las visitas y operativos de inspecciones en terrenos diversos a lo forestal, determinación de medidas de seguridad, calificación y sanción de infracciones o en su caso denuncia de delitos que afecten ecosistemas diversos a los forestales, estará a cargo de la Procuraduría.
 
@@ -973,9 +973,9 @@ Todo individuo que tenga conocimiento de la comisión de actos u omisiones comet
 
 Con base en los acuerdos y convenios establecidos entre la Federación y el Estado, éste podrá a través de la Secretaría, conforme a lo establecido en la Ley General de Desarrollo Forestal Sustentable, su Reglamento, así como en las Normas Oficiales Mexicanas, realizar operativos de inspección y determinar la aplicación de las medidas de prevención necesarias para el efectivo cumplimiento de las disposiciones legales.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 81.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE NOVIEMBRE DE 2016*
 
 La Procuraduría, por conducto del personal autorizado, realizará las visitas de inspección y los operativos en terrenos diversos a lo forestal competencia del Estado, con el objeto de verificar el cumplimiento de lo dispuesto en esta Ley, su Reglamento, las Normas Oficiales Mexicanas aplicables y las demás disposiciones que de ellos se deriven.
 

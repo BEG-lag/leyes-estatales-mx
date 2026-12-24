@@ -47,9 +47,9 @@ Se establece el Registro Estatal de Peritos como un medio de control de orden p�
 
 Los poderes Legislativo y Judicial y las dependencias del Ejecutivo del Estado, de los Municipios y sus organismos descentralizados, así como los organismos constitucionales autónomos, sólo admitirán los avalúos y dictámenes periciales que hayan sido expedidos por peritos inscritos en el Registro a que se refiere el artículo anterior, así como los avalúos catastrales y los emitidos por corredores públicos de conformidad con lo previsto en sus leyes o reglamentos respectivos.
 
-*REFORMADO, P.O. 09 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO, P.O. 09 DE DICIEMBRE DE 2014*
 
 Para efectos de la presente Ley, los peritos se clasifican en:
 
@@ -213,9 +213,9 @@ La constancia facultará al perito para que dictamine únicamente sobre la mater
 
 #### CAPÍTULO II · De la Comisión del Registro Estatal de Peritos
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 Para efectos de la administración del Registro habrá una Comisión integrada por:
 
@@ -295,9 +295,9 @@ Los miembros de la Comisión están obligados a concurrir a todas las sesiones a
 
 #### CAPITULO III · Del Registro de Peritos
 
-*REFORMADO, P.O. 09 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 09 DE DICIEMBRE DE 2014*
 
 Para ejercer la actividad pericial en el Estado, los interesados deberán inscribirse en el Registro, presentando por escrito la solicitud correspondiente ante la Secretaría General de Gobierno, debiendo anexar a ésta, los documentos que acrediten el cumplimiento de los siguientes requisitos:
 
@@ -381,9 +381,9 @@ II. Cédula profesional idónea en la materia del dictamen o en su caso, acredit
 
 Tratándose de asuntos graves o urgentes la Comisión o el Secretario, podrán expedir una autorización especial en forma inmediata, misma que el perito deberá acompañar al dictamen respectivo.
 
-*REFORMADO, P.O. 09 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 09 DE DICIEMBRE DE 2014*
 
 La Secretaría recibirá la solicitud acompañada de los documentos a que se refiere el artículo 12 de esta Ley, turnándola, de inmediato, a la Comisión, para que resuelva si el interesado cumple con los requisitos para obtener la constancia. En caso de no ser cubierto alguno o algunos de los requisitos, se hará saber al interesado, otorgándole un plazo de quince días hábiles para cubrirlos, mismo que se contará a partir del día siguiente al de la notificación; de no hacerlo así en el plazo señalado, se desechará la solicitud.
 

@@ -27,15 +27,15 @@ La presente Ley es de orden público, interés social y de observancia general e
 
 El Estado y los municipios, deberán atender conforme a sus atribuciones, las acciones y actividades objeto de la presente Ley, promoviendo para ello la participación de la sociedad en su conjunto, así como de los pueblos, comunidades indígenas y afromexicanas, mismas que deberán sumarse para que las políticas de desarrollo social y del humanismo se realicen en forma coordinada y eficaz.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 2.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La aplicación de la presente Ley le corresponde a la Secretaría del Humanismo, a las Dependencias y Entidades de la Administración Pública Estatal y a los Municipios del Estado de Chiapas, en el ámbito de sus respectivas competencias.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 3.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La interpretación de la presente Ley se realizará conforme a los criterios gramatical, sistemático y funcional; a falta de estos, conforme a los principios generales del derecho, atendiendo a su finalidad y los principios rectores del desarrollo social y del humanismo.
 
@@ -93,9 +93,9 @@ XIII. Establecer mecanismos de evaluación de las políticas, programas y proyec
 
 XIV. Combatir con eficiencia la pobreza, la marginación y la exclusión social.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 6.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -135,9 +135,9 @@ XIV. Zonas de Atención Prioritaria: A las áreas o regiones socioeconómicas en
 
 Se reconocen y consideran como derechos para el desarrollo social, la educación, la salud, la alimentación nutritiva y de calidad, la vivienda, el disfrute de un medio ambiente sano, el trabajo y la seguridad social, y los relativos a la no discriminación en los términos de la Constitución Política del Estado Libre y Soberano de Chiapas, y demás disposiciones legales aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 8.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 Toda persona residente en el territorio del Estado, tiene acceso a los derechos para el desarrollo social y por lo tanto susceptible de ser considerado beneficiario de las políticas estatales de desarrollo social y del humanismo establecidas en la presente Ley.
 
@@ -295,13 +295,13 @@ IV. Expedir y modificar la declaratoria, así como los lineamientos necesarios d
 
 V. Las demás disposiciones que establezca la presente Ley y otros ordenamientos legales aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 #### Capítulo III · De la Secretaría del Humanismo
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 ###### Artículo 22.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La Secretaría, en materia de desarrollo social y humanismo, tendrá las siguientes atribuciones:
 
@@ -349,9 +349,9 @@ VI. Incluir anualmente en el Proyecto de Presupuesto de Egresos del Municipio, l
 
 VII. Impulsar prioritariamente la prestación de servicios públicos en las comunidades más necesitadas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ### Título Cuarto · Política Estatal de Desarrollo Social y del Humanismo
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 #### Capítulo I · De los Objetivos
 
@@ -379,9 +379,9 @@ VIII. Asegurar las acciones que permitan lograr los objetivos y metas de desarro
 
 IX. Fortalecer la integralidad de las familias, para promover mediante acciones y programas el desarrollo humano de sus miembros en busca de un mayor bienestar.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 25.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La Política Estatal de Desarrollo Social y del Humanismo debe incluir, cuando menos, las siguientes vertientes:
 
@@ -399,9 +399,9 @@ VI. Promoción de la participación ciudadana organizada en el desarrollo social
 
 #### Capítulo II · De la Planeación y Programación
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 26.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La planeación en la Política Estatal de Desarrollo Social y del Humanismo, se llevará a cabo a través del proceso por el cual se fijarán los objetivos, estrategias, metas, indicadores y evaluaciones, para su adecuado funcionamiento.
 
@@ -463,9 +463,9 @@ IV. Tomará en cuenta la mezcla de recursos provenientes de las dependencias y e
 
 #### Capítulo IV · De las Zonas de Atención Prioritaria
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 30.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 Se consideran Zonas de Atención Prioritaria, las áreas o regiones socioeconómicas en la Entidad de carácter rural o urbano, de pueblos, comunidades indígenas y afromexicanas y aquellos que sean reconocidos constitucionalmente como parte de la población pluricultural del Estado, cuya población registra índices de pobreza y marginación, indicativos de la existencia de marcadas insuficiencias y rezagos en el ejercicio de los derechos sociales establecidos en la presente Ley, y que se encuentran en condiciones de vida por debajo de los niveles mínimos de bienestar.
 
@@ -581,25 +581,25 @@ VI. Las demás inherentes al cumplimiento de su objeto social en los términos d
 
 La Secretaría, implementará los mecanismos de coordinación necesarios con los tres órdenes de Gobierno, para la actualización constante del Registro Social.
 
-(SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
-
 #### Capítulo VI · De las Asambleas del Pueblo
 
 (SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
 
 ###### Artículo 41 bis.
 
-Las Asambleas del Pueblo, son figuras organizativas ciudadanas que adoptan cada espacio territorial, con la finalidad de analizar, discutir y decidir las demandas solicitadas por la ciudadanía de manera plural, democrática, participativa y solidaria, mismas que se regirán conforme a los lineamientos de la presente ley.
-
 (SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
+
+Las Asambleas del Pueblo, son figuras organizativas ciudadanas que adoptan cada espacio territorial, con la finalidad de analizar, discutir y decidir las demandas solicitadas por la ciudadanía de manera plural, democrática, participativa y solidaria, mismas que se regirán conforme a los lineamientos de la presente ley.
 
 ###### Artículo 41 ter.
 
-Las Asambleas del Pueblo, organizarán a la ciudadanía en áreas urbanas, rurales, como cabeceras municipales, barrios, colonias, fraccionamientos, unidades habitacionales, entre otras.
-
 (SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
 
+Las Asambleas del Pueblo, organizarán a la ciudadanía en áreas urbanas, rurales, como cabeceras municipales, barrios, colonias, fraccionamientos, unidades habitacionales, entre otras.
+
 ###### Artículo 41 quater.
+
+(SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
 
 Las Asambleas del Pueblo tendrán las siguientes atribuciones:
 
@@ -617,9 +617,9 @@ VI. Promover la igualdad de género en la política pública a través de las As
 
 VII. Las demás que sean señaladas por la normatividad expedida en la materia.
 
-(SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
-
 ###### Artículo 41 quinquies.
+
+(SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
 
 Sin perjuicio de otras formas de participación ciudadana, reconocidas en la Constitución Política del Estado Libre y Soberano de Chiapas, los tratados Internacionales en los que el Estado Mexicano sea parte y demás legislación aplicable, la Secretaría a través del órgano que al efecto determine, en coordinación con los Ayuntamientos, promoverán e impulsarán la participación social a través de las Asambleas del Pueblo; debiendo integrarse a éstas por la mayoría de los ciudadanos, con la finalidad de lograr el desarrollo del Municipio y mejorar las condiciones de vida de los habitantes de las respectivas circunscripciones. (SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
 
@@ -627,9 +627,9 @@ Sin perjuicio de otras formas de participación ciudadana, reconocidas en la Con
 
 La Secretaría será la encargada de presupuestar y ejecutar las obras de infraestructura social básica que se den como resultado de las Asambleas del Pueblo.
 
-(SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
-
 ###### Artículo 41 septies.
+
+(SE ADICIONA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025)
 
 En caso de presentarse alguna controversia sobre el funcionamiento de las Asambleas del Pueblo, la Secretaría, en coordinación con el Ayuntamiento, resolverán lo conducente y formalizarán el Acta a través de Sesión de Cabildo.
 
@@ -667,9 +667,9 @@ VII. Vigilar y asegurar que los recursos asignados al desarrollo social sean eje
 
 #### Capítulo II · De las Instancias del Sistema Estatal
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 44.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 Las instancias del Sistema Estatal, vinculadas a la orientación, planeación, programación, ejecución, evaluación y reorientación en materia de Desarrollo Social y del Humanismo, son:
 
@@ -701,13 +701,13 @@ V. Llevar a cabo un sistema de estadísticas anuales, por Zonas de Atención Pri
 
 VI. Las demás disposiciones que le confiera la presente Ley y otros ordenamientos legales aplicables en la materia.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 #### Capítulo III · De la Comisión Interinstitucional de Desarrollo Social y del Humanismo
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 ###### Artículo 46.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La Comisión Interinstitucional, es un órgano permanente de consulta, asesoría y de opinión del Sistema Estatal, y será el instrumento de coordinación de las acciones de la persona titular del Poder Ejecutivo del Estado a través de la Secretaría, para garantizar la integralidad en el diseño y ejecución de la Política Estatal de Desarrollo Social y del Humanismo.
 
@@ -739,9 +739,9 @@ VIII. Recomendar medidas para que la Política Estatal de Desarrollo Social y de
 
 IX. Las demás disposiciones que le señale la presente Ley, y otros ordenamientos legales aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 49.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 La Comisión Interinstitucional, estará integrada por:
 
@@ -805,15 +805,15 @@ El reglamento de la presente Ley, dispondrá lo relativo a la periodicidad de su
 
 La Comisión Interinstitucional podrá invitar a expertos en las materias de que trata la presente Ley, para participar en estudios y actividades específicas que aporten conocimientos especializados.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ### Título Sexto · Evaluación de la Política Estatal de Desarrollo Social y del Humanismo
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 #### Capítulo Único · De la Evaluación
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 53.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 \- La evaluación sobre los fondos, programas, proyectos y acciones de la política estatal de desarrollo social y del humanismo, estará encaminada a conocer la operación y resultados de los programas y proyectos de desarrollo social, con la finalidad de identificar problemas en la implementación de programas y, en su caso, reorientar y reforzar la política estatal de desarrollo social y del humanismo.
 
@@ -873,9 +873,9 @@ El seguimiento a las recomendaciones de los resultados de la evaluación de los 
 
 #### Capítulo I · De la Denuncia Ciudadana
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
-
 ###### Artículo 60.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 Los Beneficiarios, las Organizaciones, las instituciones o cualquier persona, podrán presentar denuncias ante la Secretaría Anticorrupción y Buen Gobierno u órgano de control interno que corresponda de los Municipios, sobre hechos, actos u omisiones, que produzcan o puedan producir daños al ejercicio de los derechos establecidos en la presente Ley y demás disposiciones legales en materia de desarrollo social.
 

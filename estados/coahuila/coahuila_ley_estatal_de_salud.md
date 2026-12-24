@@ -226,9 +226,9 @@ XX. Las demás materias que determine esta Ley y disposiciones legales aplicable
 
 #### CAPITULO I · DISPOSICIONES COMUNES
 
-*REFORMADA, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 5o.
+
+*REFORMADA, P.O. 24 DE AGOSTO DE 2010*
 
 El Sistema Estatal de Salud está constituido por las dependencias y entidades públicas y sociales y las personas físicas o morales de los sectores social y privado que presten servicios de salud en el Estado, así como por los mecanismos de coordinación de acciones a fin de dar cumplimiento al derecho a la protección de la salud en el territorio del Estado de Coahuila, procurando su participación dentro del Sistema Nacional de Salud.
 
@@ -478,15 +478,15 @@ Los ayuntamientos del Estado en el ámbito de su competencia podrán celebrar en
 
 El Gobierno del Estado podrá celebrar con el Ejecutivo Federal, acuerdos de coordinación a fin de que asuma temporalmente la prestación de servicios de salud en el Estado, en los términos que en los acuerdos se convengan.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 La Secretaría de Salud ejercerá las atribuciones que le corresponden en las materias a que se refieren los apartados A y B del artículo 4 de esta Ley y aquellas que deriven de la Ley General de Salud u otras disposiciones legales, a través del organismo público Servicios de Salud de Coahuila.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 El organismo público Servicios de Salud de Coahuila tendrá a su cargo la prestación de los servicios de salud, así como la aplicación de la legislación sanitaria federal y estatal en términos de los acuerdos de coordinación que al efecto suscriban el Gobierno del Estado y la Federación.
 
@@ -498,9 +498,9 @@ El organismo público Servicios de Salud de Coahuila tendrá a su cargo la prest
 
 Para los efectos de esta Ley se entenderá por servicio de salud, todas aquellas acciones que se realicen con el fin de proteger, promover, y restaurar la salud de la persona y de la colectividad.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Los servicios de salud se clasifican en dos tipos:
 
@@ -508,15 +508,15 @@ I. De atención médica, y
 
 II. De salud pública.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2017) (REFORMADO, P.O. 24 DE OCTUBRE DE 2008*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2017) (REFORMADO, P.O. 24 DE OCTUBRE DE 2008*
 
 Conforme a las prioridades del Sistema Estatal de Salud, se garantizará la extensión cuantitativa y cualitativa de los servicios de salud, preferentemente a los grupos vulnerables, a las mujeres embarazadas y sus hijos en gestación y en infancia temprana y a los beneficiarios a que se refieren las Reglas de Operación del Programa Integral de Atención a Familiares de Personas Desaparecidas y demás disposiciones aplicables, de acuerdo a los programas de atención integral en salud que se establezcan o implementen para tal efecto.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Para la organización y administración de los servicios de salud, se definirán los criterios de distribución de universos de usuarios, de regionalización y, de redes de atención de los servicios, así como universalización de cobertura y de colaboración interinstitucional. Con propósitos de apoyo recíproco, las instituciones de salud podrán llevar a cabo acciones de subrogación de servicios.
 
@@ -552,9 +552,9 @@ X. La prevención y atención de las adicciones, particularmente el tabaquismo, 
 
 XI. Las demás que establezca esta Ley o disposiciones legales aplicables.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 El Gobierno del Estado, de conformidad con las disposiciones aplicables, vigilará que las instituciones que presten servicios de salud en la entidad, apliquen el cuadro básico de insumos para el primer nivel de atención médica y el catálogo de insumos para el segundo y tercer nivel. El Gobierno del Estado convendrá con el Gobierno Federal los términos en que las dependencias y entidades del Estado que presten servicios de salud, podrán participar en la elaboración del mencionado cuadro básico.
 
@@ -630,23 +630,23 @@ Dichos servicios, en los términos de esta Ley y sin perjuicio de lo que preveng
 
 Los servicios de salud que presten las entidades públicas estatales y empresas privadas a sus empleados y a los beneficiarios de los mismos, con recursos propios o mediante la contratación de seguros individuales o colectivos, se regirán por las convenciones entre prestadores y usuarios, sin perjuicio de lo que establezcan las disposiciones de esta Ley y demás normas aplicables a las instituciones de salud respectivas.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 38 bis.
+
+*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
 
 Son servicios de salud de carácter social los que presten, directamente o mediante la contratación de seguros individuales o colectivos, los grupos y organizaciones sociales a sus miembros y a los beneficiarios de los mismos.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 38 bis 1.
+
+*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
 
 Son servicios de salud privados los que presten personas físicas o morales en las condiciones que convengan con los usuarios y sujetas a los ordenamientos legales, civiles y mercantiles. Estos servicios pueden ser contratados directamente por los usuarios o a través de sistemas de seguros, individuales y colectivos.
 
 Los establecimientos particulares para el internamiento de enfermos, prestarán sus servicios en forma gratuita a personas de escasos recursos, en la proporción y términos que señalen los reglamentos respectivos.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 38 bis 2.
+
+*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
 
 Las instituciones públicas y privadas, así como las personas que presten servicios de salud o realicen actividades afines, deberán respetar el derecho a la privacidad y confidencialidad de los datos e información de pacientes.
 
@@ -730,15 +730,15 @@ VII. Información a las autoridades competentes de las irregularidades o deficie
 
 VIII. Las demás que coadyuven a la protección de la salud.
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 La Secretaría de Salud del Estado, y demás instituciones de salud estatales, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de enfermedades y accidentes, y de prevención de la discapacidad y de rehabilitación de personas con discapacidad, así como en los cuidados paliativos.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020) (REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020) (REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
 
 Para los efectos del artículo anterior, en los centros de población, se constituirán comités de salud que serán presididos preferentemente por personas que ejerzan la profesión de médico, cuanto más si acreditan una experiencia mínima de 5 años, e integrados por núcleos de población urbana, rural o indígena los cuales tendrán como objetivo la participación en el mejoramiento y vigilancia de los servicios de salud de sus localidades y promover mejores condiciones ambientales que favorezcan la salud de la población, así como la organización de la comunidad para obtener su colaboración en la construcción de obras e infraestructura básica y social y mantenimiento de unidades.
 
@@ -804,9 +804,9 @@ VIII. La atención a niñas, niños y adolescentes en su vigilancia durante el c
 
 El derecho a la protección de la salud de los niños y las niñas en su primera infancia es una prioridad estatal, por lo tanto, los padres, madres, tutores o quienes ejerzan la patria potestad o guardia y custodia de los mismos, deberán acudir de manera obligatoria a las instituciones de salud pública o privada para que los menores de edad reciban todas sus vacunas contra enfermedades transmisibles, prevenibles por ese medio de inmunización, que estime necesarias la Secretaría de Salud.
 
-*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
-
 ###### Artículo 56 bis.
+
+*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 Cuando ocurra una muerte fetal o perinatal, el personal de salud deberá brindar la información y apoyo adecuado para garantizar el derecho de la madre a decidir sobre los tiempos y procedimientos a realizar para la inducción del parto o cesárea, los aspectos clínicos de la mujer, los relacionados con el bebé fallecido, así como lo relativo al proceso de inhibición de la lactancia.
 
@@ -816,9 +816,9 @@ Ninguna mujer en duelo por muerte fetal o neonatal podrá ser objeto de maltrato
 
 Las instituciones de salud deberán capacitar al personal para que adopten conductas de empatía y respeto por el duelo de cada madre que haya sufrido la muerte fetal o neonatal, así como de las personas que la acompañen.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 56 Bis 1.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 Las instituciones de salud públicas deberán contar con protocolos específicos para la atención integral al duelo gestacional y perinatal, que garanticen un trato digno, empático y respetuoso y libre de discriminación hacia las personas gestantes, madres, padres y familiares, de conformidad con los principios de derechos humanos, salud mental, igualdad de género y protección a la dignidad humana.
 
@@ -838,9 +838,9 @@ IV. Recibir al menos diez días hábiles de permiso laboral por duelo, tanto par
 
 El acceso a estos derechos será gratuito y no podrá condicionarse bajo ningún supuesto, salvo por las restricciones sanitarias o de seguridad que determine la autoridad médica.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 56 Bis 2.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 Las instituciones de salud pública estatal deberán contar con un espacio físico especialmente destinado al acompañamiento en la pérdida de una hija o hijo recién nacido, denominado Sala de Despedida. Estos espacios deberán ser diseñados bajo criterios de privacidad, contención, respeto, dignidad y acompañamiento emocional.
 
@@ -852,9 +852,9 @@ II. La realización de actos de despedida en un espacio adecuado y digno, atendi
 
 III. El acompañamiento por parte de personal capacitado en duelo gestacional y perinatal.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 56 Bis 3.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 En todos los casos de pérdida gestacional o neonatal, las instituciones de salud públicas del estado deberán proporcionar a la madre una atención, psicológica y emocional, que incluya como mínimo:
 
@@ -870,9 +870,9 @@ V. Garantizar el acceso a grupos de apoyo emocional especializados, dentro del s
 
 VI. Recabar en todo momento el consentimiento informado de la madre, evitando cualquier acto de re victimización y garantizando la dignidad de su experiencia corporal y emocional;
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 56 Bis 4.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 Las madres y padres que sufran una pérdida gestacional, perinatal o neonatal tendrán derecho a un periodo de permiso laboral por duelo, con goce de sueldo, tratándose de aquellos trabajadores al servicio del Estado, en los términos siguientes:
 
@@ -932,17 +932,17 @@ IV. Acciones relacionadas con educación básica, alfabetización de adultos, ac
 
 V. Las demás que coadyuven a la salud materno-infantil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2020*
 
 En materia de higiene escolar, corresponde al Gobierno del Estado la facultad de establecer las normas técnicas para proteger la salud del educando y de la comunidad escolar de los centros educativos dependientes del Estado; las autoridades educativas y sanitarias estatales se coordinarán para la aplicación de las mismas, así mismo, para promover programas de activación física e impulsar acciones que fomenten la alimentación nutritiva, suficiente y de calidad.
 
 La prestación de servicios de salud a los escolares se efectuará de conformidad con las bases de coordinación que se establezca entre las autoridades sanitarias estatales y educativas competentes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 21 DE OCTUBRE DE 2022*
-
 #### CAPITULO VI · SALUD SEXUAL Y REPRODUCTIVA Y PLANIFICACIÓN FAMILIAR
+
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE OCTUBRE DE 2022*
 
 ###### Artículo 62.
 
@@ -952,9 +952,9 @@ Los servicios que se presten en la materia constituyen un medio para el ejercici
 
 Quienes practiquen esterilización sin la voluntad del paciente o ejerzan presión para que éste la admita serán sancionados conforme a las disposiciones de esta Ley, independientemente de la responsabilidad penal en que incurran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2022*
 
 Los servicios de planificación familiar y de salud sexual y reproductiva comprenden:
 
@@ -986,15 +986,15 @@ El Gobierno del Estado, coadyuvará con la Secretaría de Salud, en las acciones
 
 La Secretaría de Salud definirá las bases para evaluar las prácticas de métodos anticonceptivos por lo que toca a su prevalencia y sus efectos sobre la salud, con base en las políticas establecidas por el Consejo Nacional de Población para la prestación de servicios de planificación familiar y de educación sexual.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 65 Bis.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
 
 Las autoridades sanitarias instrumentarán lo necesario para promover los derechos relativos a la higiene menstrual de las niñas, adolescentes y mujeres en situación de vulnerabilidad.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 65 Ter.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
 
 Las autoridades educativas promoverán los derechos relativos a la higiene menstrual de las niñas, adolescentes y mujeres en los centros de educación primaria, secundaria y media superior, incluidos el acceso a:
 
@@ -1006,9 +1006,9 @@ III. Las instalaciones seguras, privadas y adecuadas que permitan a las mujeres 
 
 #### CAPITULO VII · SALUD MENTAL
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024*
 
 La prevención y atención de la salud mental, en función del interés superior de las niñas, niños y adolescentes, tiene carácter prioritario, así como para todas las personas que así lo necesiten. Las instituciones de salud públicas y privadas adoptarán todas las medidas necesarias para brindar la atención a la salud mental para quien lo requiera.
 
@@ -1042,9 +1042,9 @@ I. La atención de personas con padecimientos mentales, la depresión y demencia
 
 II. La organización, operación y supervisión de instituciones dedicadas al estudio, tratamiento y rehabilitación de enfermos mentales, y personas consumidoras de sustancias psicoactivas con adicciones, deberá contar con protocolos que garanticen los derechos humanos de sus pacientes.
 
-*ADICIONADO, P.O. 29 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 68 BIS.
+
+*ADICIONADO, P.O. 29 DE NOVIEMBRE DE 2013*
 
 Las instituciones que tengan a su cargo la reclusión de enfermos mentales deberán llevar un registro de las visitas que le hagan los familiares al enfermo, en caso de no recibir visita el enfermo en un periodo máximo de 30 días, la institución deberá dar aviso al Ministerio Público sobre el abandono del paciente.
 
@@ -1060,9 +1060,9 @@ Los padres, tutores o quienes ejerzan la patria potestad de menores, los respons
 
 A tal efecto, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de enfermos mentales.
 
-*FE DE ERRATAS, P.O. 8 DE OCTUBRE DE 2010) (ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
-
 #### CAPITULO VIII · DE LA PROTECCIÓN SOCIAL EN SALUD
+
+*FE DE ERRATAS, P.O. 8 DE OCTUBRE DE 2010) (ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
 
 ###### Artículo 70 bis.
 
@@ -1074,9 +1074,9 @@ La protección social en salud en términos de la Ley General de Salud, es un me
 
 La Ley General de Salud y los acuerdos de coordinación que al efecto suscriba el Estado con la Federación, establecerán la competencia del Gobierno del Estado en la ejecución de las acciones de protección social en salud, así como los conceptos de gasto, el destino de los recursos, los indicadores de seguimiento a la operación y los términos de la evaluación integral del Sistema.
 
-*ADICIONADO, P.O. 3 DE ENERO DE 2023*
-
 #### CAPÍTULO IX · PREVENCIÓN Y CONTROL DE LAS ENFERMEDADES BUCODENTALES
+
+*ADICIONADO, P.O. 3 DE ENERO DE 2023*
 
 ###### Artículo 70 Bis 2.
 
@@ -1092,13 +1092,13 @@ IV.- La coordinación con la Secretaría de Educación del Estado a efecto de fo
 
 V.- Las demás acciones que directa o indirectamente contribuyan al fomento de la salud dental de la población.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 #### CAPITULO X · ATENCIÓN A LA SALUD DE LAS MUJERES
 
 *ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 ###### Artículo 70 Bis 3.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 Sin menoscabo de los servicios proporcionados mediante la atención materno-infantil, la planificación familiar y de salud sexual y reproductiva, la atención a la salud de las mujeres comprende principalmente acciones de promoción, prevención, detección, tratamiento, rehabilitación y control en materia de:
 
@@ -1120,9 +1120,9 @@ VIII. Las demás que determine la Secretaría.
 
 Para garantizar el derecho a la salud de las mujeres, la Secretaría dispondrá las medidas para que en todo proceso de atención a su salud se garanticen sus derechos a la privacidad, el consentimiento informado y la no discriminación.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 70 Bis 4.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 La Secretaría, en coordinación con las instituciones del sector salud, fomentará y desarrollará programas con acciones de promoción, prevención, detección, tratamiento y rehabilitación para atender de manera integral la salud de las mujeres, de acuerdo a las normas oficiales establecidas.
 
@@ -1134,9 +1134,9 @@ En la medida de sus posibilidades, promoverá la organización de un Comité Int
 
 #### CAPITULO I · PROFESIONALES, TECNICOS Y AUXILIARES
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 71.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
 En el Estado el ejercicio de las profesiones, de las actividades técnicas y auxiliares, y de las especialidades para la salud, estará sujeto a:
 
@@ -1148,9 +1148,9 @@ III. Los convenios que al efecto se suscriban entre el Gobierno del Estado y la 
 
 IV. Las disposiciones de esta Ley y demás normas jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2019) (REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2014*
-
 ###### Artículo 72.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE ENERO DE 2019) (REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2014*
 
 Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere contar con lo siguiente:
 
@@ -1172,9 +1172,9 @@ Para el ejercicio de las actividades profesionales en el campo de la medicina es
 
 Las autoridades educativas del Estado proporcionarán a las autoridades sanitarias estatales la relación de títulos, diplomas y certificados del área de la salud que hayan registrado y la de cédulas profesionales expedidas, así como la información complementaria sobre la materia que sea necesaria. En el caso en que exista convenio entre el Gobierno del Estado y el Ejecutivo Federal en materia de registro profesional y expedición de cédulas profesionales, el Gobierno del Estado cuidará que se proporcione la información a que se refiere el párrafo anterior.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2019) (REFORMADO, P.O. 3 DE MARZO DE 2015*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2019) (REFORMADO, P.O. 3 DE MARZO DE 2015*
 
 Quienes ejerzan las actividades profesionales, técnicas y auxiliares, y las especialidades a que se refiere este capítulo, deberán poner a la vista del público un anuncio que indique la institución que les expidió el título profesional, de especialidad, la cédula profesional, de especialidad, los documentos que acrediten la certificación vigente del ejercicio profesional, y demás documentos que acrediten el legal ejercicio de su profesión, siempre y cuando la profesión y/o especialidad así lo requiera. Iguales menciones deberán considerarse en los documentos, receta médica y papelería que utilicen en el ejercicio de tales actividades y en la publicidad que realicen a su respecto.
 
@@ -1200,9 +1200,9 @@ La prestación del servicio social de los pasantes de las profesiones para la sa
 
 Para los efectos del párrafo anterior el Gobierno del Estado, en coordinación con las instituciones educativas y de salud, definirán los mecanismos para que los pasantes de las profesiones para la salud participen en la organización y operación de los comités de salud a que alude el Artículo 33 de esta Ley.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 El Gobierno del Estado, a través de la Secretaría de Salud y con la participación de las instituciones de educación superior, elaborará programas de carácter social para profesionales de la salud, en beneficio de la colectividad, de conformidad con las disposiciones legales aplicables para el ejercicio profesional.
 
@@ -1256,9 +1256,9 @@ Los aspectos docentes del internado de pregrado y de las residencias de especial
 
 La operación de los programas correspondientes en los establecimientos de salud, se llevará a cabo de acuerdo a los lineamientos establecidos por cada una de las Instituciones de Salud y lo que determinen las autoridades sanitarias competentes.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 #### CAPÍTULO IV · DEL EJERCICIO ESPECIALIZADO DE LA CIRUGÍA
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 ###### Artículo 84 bis.
 
@@ -1336,9 +1336,9 @@ VI. El profesional responsable suspenderá la investigación en cualquier moment
 
 VII. Las demás que establezca esta Ley y la correspondiente reglamentación.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 87 bis.
+
+*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
 
 La Secretaría de Salud podrá autorizar con fines preventivos, terapéuticos, rehabilitatorios o de investigación, el empleo en seres humanos de medicamentos o materiales respecto de los cuales aún no se tenga evidencia científica suficiente de su eficacia terapéutica o se pretenda la modificación de las indicaciones terapéuticas de productos ya conocidos.
 
@@ -1358,9 +1358,9 @@ V. Carta de aceptación de la institución donde se efectúe la investigación y
 
 Quien realice investigación en seres humanos en contravención a lo dispuesto en esta Ley y demás disposiciones aplicables se hará acreedor de las sanciones correspondientes.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 En cualquier tratamiento de una persona enferma, el médico podrá utilizar nuevos recursos terapéuticos o de diagnóstico, cuando exista posibilidad fundada de salvar la vida, restablecer la salud o disminuir el sufrimiento del paciente, siempre que cuente con el consentimiento por escrito de éste, de su representante legal en su caso, o del familiar más cercano en vínculo, y sin perjuicio de cumplir con los demás requisitos que determine esta Ley y otras disposiciones aplicables.
 
@@ -1384,9 +1384,9 @@ III. Recursos físicos, humanos y financieros disponibles para la protección de
 
 Los establecimientos que presten servicios de salud, los profesionales, técnicos y auxiliares de la salud del Estado, llevarán a cabo estadísticas que en materia de salud les señalen las autoridades sanitarias locales y proporcionarán a éstas y a las autoridades federales competentes, la información correspondiente, sin perjuicio de las obligaciones de suministrar la información que señalen otras disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 20 DE MARZO DE 2020*
-
 ###### Artículo 91 Bis.
+
+*ADICIONADO, P.O. 20 DE MARZO DE 2020*
 
 La Secretaría de Salud del Estado llevará un Registro Estatal de Cáncer, que deberá contar con la siguiente información:
 
@@ -1460,23 +1460,23 @@ c) Dar continuidad a programas tendientes a establecer los medios para ofertar s
 
 V. La educación para la cultura de la donación altruista de órganos y trasfusión de sangre.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 La Secretaría de Salud del Estado, en coordinación con las autoridades federales, estatales y municipales que correspondan, formularán, propondrán y desarrollarán programas de educación para la salud, los cuales podrán ser difundidos en los medios masivos de comunicación en el ámbito del Estado, procurando optimizar los recursos y alcanzar una cobertura total de la población.
 
 #### CAPITULO III · NUTRICION
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 El Gobierno del Estado, a través de la Secretaría de Salud, formulará y desarrollará programas de nutrición estatales, promoviendo la participación en los mismos de la Secretaría de Educación y Cultura del Estado y demás dependencias estatales cuyas actividades se relacionen con la nutrición y la disponibilidad de alimentos, así como de los sectores social y privado.
 
-*REFORMADO, P.O.15 DE DICIEMBRE DE 2015*
-
 ###### Artículo 96 bis.
+
+*REFORMADO, P.O.15 DE DICIEMBRE DE 2015*
 
 La Secretaría de Salud diseñará programas para promover el consumo de alimentos de alta calidad nutricional en las instituciones de educación preescolar, primaria y secundaria dependientes de la Administración Pública del Estado e incorporadas a las mismas.
 
@@ -1486,17 +1486,17 @@ Además en coordinación con la Secretaría de Desarrollo Económico, Competitiv
 
 Lo anterior, estipulando la autoridad competente como requisito para la procedencia de los permisos pertinentes a dichos establecimientos, la oferta de los alimentos y bebidas antes mencionados dentro del menú ofrecido al público.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 En los programas a que se refieren los artículos anteriores, se incorporarán acciones que promuevan el consumo de alimentos de producción regional, y procurará, al efecto, la participación de las organizaciones campesinas, ganaderas, cooperativas y otras organizaciones sociales cuyas actividades se relacionen con la producción de alimentos.
 
 #### CAPITULO IV · EFECTOS DEL AMBIENTE EN LA SALUD
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2014*
 
 Las autoridades sanitarias del Estado establecerán las normas, tomarán las medidas y realizarán las actividades a que se refiere esta Ley tendientes a la protección de la salud humana ante los riesgos y daños derivados de las condiciones del ambiente, especialmente aquellos originados por el cambio climático.
 
@@ -1546,15 +1546,15 @@ La Secretaría de Salud del Estado, en coordinación con las autoridades federal
 
 #### CAPITULO V · SALUD OCUPACIONAL
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 El trabajo o las actividades comerciales, industriales, profesionales o de otra índole, se ajustarán, por lo que a la protección de la salud se refiere, a las normas que al efecto dicten las autoridades sanitarias, de conformidad con esta Ley y demás disposiciones legales sobre salud ocupacional.
 
-*REFORMADO, P.O.22 DE DICIEMBRE DE 2017*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O.22 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado, en coordinación con las dependencias y entidades federal competentes, desarrollará y difundirá la investigación multidisciplinaria que permita prevenir y controlar las enfermedades y accidentes ocupacionales, así como estudios para adecuar los instrumentos y equipo de trabajo a las características del ser humano.
 
@@ -1578,9 +1578,9 @@ IV. Coordinar acciones con la Secretaría de Salud del Gobierno Federal, para lo
 
 #### CAPITULO II · ENFERMEDADES TRANSMISIBLES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 107.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
 El Gobierno del Estado, a través de la Secretaría de Salud y en coordinación con las autoridades sanitarias federales elaborarán programas o campañas temporales o permanentes, para el control o erradicación de aquellas enfermedades transmisibles que constituyan un problema real o potencial para la protección de la salud general a la población.
 
@@ -1646,9 +1646,9 @@ Tratándose de mujeres embarazadas con diagnóstico positivo de VIH y sífilis, 
 
 Están obligados a dar aviso, en los términos del Artículo 108 de esta Ley, los jefes o encargados de laboratorios, los directores de unidades médicas, escuelas, fábricas, talleres, asilos, los jefes de oficinas, establecimientos comerciales o de cualquier otra índole, y en general, toda persona que por circunstancias ordinarias o accidentales tenga conocimiento de alguno de los casos de enfermedades a que se refiere esta Ley.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Las medidas que se requieran para la prevención y el control de las enfermedades que enumera el Artículo 107 de esta Ley, son de observancia general; el ejercicio de esta acción comprenderá una o más de las siguientes medidas, según el caso de que se trate:
 
@@ -1674,9 +1674,9 @@ VIII. Las demás que determine esta Ley, sus reglamentos y la Secretaría de Sal
 
 Las autoridades no sanitarias cooperarán en el ejercicio de la acción para combatir las enfermedades transmisibles, estableciendo las medidas que estimen necesarias, sin contravenir las disposiciones de la Ley General de Salud, esta Ley, las que expida el Consejo de Salubridad General y las normas oficiales mexicanas que dicte la Secretaría de Salud del Gobierno Federal.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 112 Bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2013*
 
 Para disminuir el riesgo reproductivo y prevenir las enfermedades a que se refieren las fracciones VIII y XIII del Artículo 107, los establecimientos de salud, terminales de pasajeros, establecimientos para el hospedaje, centros de reunión y espectáculos, establecimientos abiertos al público, establecimientos que expendan o suministren al público bebidas alcohólicas e instituciones de educación media y superior, en lugar visible al público en el interior de sus instalaciones, deberán ofrecer preservativos ya sea para su expendio o entrega.
 
@@ -1698,9 +1698,9 @@ Tratándose de mujeres embarazadas con diagnóstico positivo de VIH y sífilis, 
 
 Los trabajadores de la salud, del Gobierno de esta Entidad Federativa y de los municipios, así como los de otras instituciones autorizadas por las autoridades sanitarias del Estado, por necesidades técnicas de los programas específicos de prevención y control de enfermedades y por situaciones que pongan en peligro la salud de la población podrán acceder al interior de todo tipo de local o casa habitación para el cumplimiento de actividades encomendadas a su responsabilidad, para cuyo fin deberán estar debidamente acreditadas por alguna de las autoridades sanitarias competentes, en los términos de las disposiciones aplicables.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 115.
+
+*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2020*
 
 Quedan facultadas las autoridades sanitarias competentes para utilizar como elementos auxiliares en la lucha contra las epidemias, pandemias y endemias, todos los recursos médicos y de asistencia social de los sectores público, social y privado existentes en las regiones afectadas y en las colindantes, de acuerdo con las disposiciones de esta Ley y los reglamentos aplicables.
 
@@ -1712,9 +1712,9 @@ Las autoridades sanitarias del Estado señalarán el tipo de enfermos o portador
 
 El aislamiento de las personas que padezcan enfermedades transmisibles se llevará a cabo en sitios adecuados a juicio de las autoridades sanitarias.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2020*
 
 Las autoridades sanitarias del Estado podrán ordenar, por causas de epidemia, pandemia o endemia, la clausura temporal de los locales o centros de reunión de cualquier índole.
 
@@ -1804,8 +1804,6 @@ Para la mayor eficacia de las acciones a las que se refiere este artículo, se c
 
 Dicho Consejo se coordinará con el Consejo Nacional para la Prevención de Accidentes, dentro del marco de los Sistemas Nacional y Estatal de Salud.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ### TITULO OCTAVO BIS · De los Cuidados Paliativos a Enfermos en Situación Terminal
 
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
@@ -1815,6 +1813,8 @@ Dicho Consejo se coordinará con el Consejo Nacional para la Prevención de Acci
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 ###### Artículo 125 Bis.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 El presente título tiene por objeto:
 
@@ -1830,9 +1830,9 @@ V. Determinar los medios ordinarios y extraordinarios en los tratamientos; y
 
 VI. Establecer los límites entre la defensa de la vida del enfermo en situación terminal y la obstinación terapéutica.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 1.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Para los efectos de este Título, se entenderá por:
 
@@ -1864,19 +1864,19 @@ XIII. Futilidad Terapéutica: Procedimiento médico que no merece la pena instau
 
 XIV. Limitación de esfuerzo terapéutico: Consiste en no aplicar medidas extraordinarias o desproporcionadas para la finalidad terapéutica que se plantea en un paciente con mal pronóstico vital y/o mala calidad de vida, ya que se considera que no lo beneficiarán y no son curativas. Existen dos posibilidades: no iniciar determinadas medidas (withholding) o retirar un tratamiento previamente instaurado (withdrawing).
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 2.
 
-Corresponde al Sistema Estatal de Salud garantizar el pleno, libre e informado ejercicio de los derechos que señalan esta Ley y demás ordenamientos aplicables, a los enfermos en situación terminal.
-
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
+
+Corresponde al Sistema Estatal de Salud garantizar el pleno, libre e informado ejercicio de los derechos que señalan esta Ley y demás ordenamientos aplicables, a los enfermos en situación terminal.
 
 #### CAPÍTULO II · De los Derechos de los Enfermos en Situación Terminal
 
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 ###### Artículo 125 Bis 3.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Los pacientes enfermos en situación terminal tienen los siguientes derechos:
 
@@ -1916,9 +1916,9 @@ XII. Optar por recibir los cuidados paliativos en un domicilio particular, y;
 
 XIII. Los demás que las leyes señalen.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 4.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 El paciente en situación terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
 
@@ -1926,43 +1926,43 @@ El paciente en situación terminal que esté recibiendo los cuidados paliativos,
 
 El paciente en situación terminal, mayor de edad y en pleno uso de sus facultades mentales, tiene derecho a la suspensión voluntaria del tratamiento curativo y como consecuencia al inicio de tratamiento estrictamente paliativo en la forma y términos previstos en la presente Ley.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 5.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Si el enfermo en situación terminal es menor de edad, o se encuentra incapacitado para expresar su voluntad, las decisiones derivadas de los derechos señalados en este título, serán asumidos por los padres o el tutor y a falta de estos por su representante legal, persona de su confianza mayor de edad o juez de conformidad con las disposiciones aplicables.
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024) (ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 6.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024) (ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Los cuidados paliativos se proporcionarán desde el momento en que se diagnostica el estado terminal de la enfermedad por el médico especialista.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 7.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Los familiares del enfermo en situación terminal tienen la obligación de respetar la decisión que de manera voluntaria tome el enfermo en los términos de este título.
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024) (ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 8.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024) (ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 En casos de urgencia médica, y que exista incapacidad del enfermo en situación terminal para expresar su consentimiento, y en ausencia de familiares, representante legal, tutor o persona de confianza, la decisión de aplicar un procedimiento médico quirúrgico o tratamiento necesario, será tomada por el médico especialista.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 9.
 
-Todos los documentos a que se refiere este título se regirán de acuerdo a lo que se establezca en Ley Protectora de la Dignidad del Enfermo Terminal, para el Estado de Coahuila y demás disposiciones aplicables.
-
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
+
+Todos los documentos a que se refiere este título se regirán de acuerdo a lo que se establezca en Ley Protectora de la Dignidad del Enfermo Terminal, para el Estado de Coahuila y demás disposiciones aplicables.
 
 #### CAPÍTULO III · De las Facultades y Obligaciones de las Instituciones de Salud
 
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 ###### Artículo 125 Bis 10.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Las Instituciones del Sistema Estatal de Salud:
 
@@ -1980,19 +1980,19 @@ V. Fomentarán la creación de áreas especializadas que presten atención a los
 
 VI. Garantizarán la capacitación y actualización permanente de los recursos humanos para la salud, en materia de cuidados paliativos, tanatología y atención a enfermos en situación terminal.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 #### CAPÍTULO IV · De los Derechos, Facultades y Obligaciones de los Médicos y Personal Sanitario
 
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 ###### Artículo 125 Bis 11.
 
-Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados humana y técnicamente, por instituciones autorizadas para ello.
-
 *ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
+Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados humana y técnicamente, por instituciones autorizadas para ello.
+
 ###### Artículo 125 Bis 12.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Los médicos especialistas en las instituciones, encargadas de detectar enfermedades terminales, tendrán las siguientes obligaciones:
 
@@ -2018,9 +2018,9 @@ X. Solicitar una segunda opinión a otro médico especialista, cuando su diagnó
 
 XI. Las demás que le señalen ésta y otras leyes aplicables en la materia.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 13.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Los médicos tratantes podrán suministrar fármacos paliativos a un enfermo en situación terminal, aún cuando con ello se pierda estado de alerta o se acorte la vida del paciente, siempre y cuando se suministren dichos fármacos paliativos con el objeto de aliviar el dolor del paciente.
 
@@ -2028,33 +2028,33 @@ Podrán hacer uso, de ser necesario de acuerdo con lo estipulado en la Ley de la
 
 En ningún caso se suministrarán tales fármacos con la finalidad de acortar o terminar la vida del paciente, en tal caso se estará sujeto a las disposiciones penales aplicables.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 14.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Los médicos tratantes, en ningún caso y por ningún motivo implementaran medios extraordinarios al enfermo en situación terminal, sin su consentimiento.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 15.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Para garantizar una vida de calidad y el respeto a la dignidad del enfermo en situación terminal, el personal médico no deberá aplicar tratamientos o medidas consideradas como obstinación terapéutica ni medios extraordinarios.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 16.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 El personal médico que deje de proporcionar los cuidados básicos a los enfermos en situación terminal, será sancionado conforme lo establecido por las leyes aplicables.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 17.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 El personal médico que, por decisión propia, deje de proporcionar cualquier tratamiento o cuidado sin el consentimiento del enfermo en situación terminal, o en caso que esté impedido para expresar su voluntad, el de su familia o persona de confianza, será sancionado conforme lo establecido por las leyes aplicables.
 
-*ADICIONADO, P.O.12 DE ABRIL DE 2019*
-
 ###### Artículo 125 Bis 18.
+
+*ADICIONADO, P.O.12 DE ABRIL DE 2019*
 
 Queda prohibida, la práctica de la eutanasia, entendida como homicidio por piedad, así como el suicidio asistido. En tal caso se estará a lo que señalan las disposiciones penales aplicables.
 
@@ -2082,9 +2082,9 @@ PREVENCIÓN EN MATERIA DE DISCAPACIDAD Y REHABILITACIÓN DE PERSONAS CON DISCAPA
 
 (DEROGADA, P.O. 15 DE FEBRERO DE 2005)
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Los integrantes del Sistema Estatal de Salud deberán dar atención preferente e inmediata menores, mujeres embarazadas, personas con discapacidad y personas adultas mayores sometidas a cualquier forma de maltrato que ponga en peligro su salud física y mental. Asimismo, darán esa atención a quienes hayan sido sujetos pasivos de la comisión de delitos que atenten contra la integridad física o mental o el normal desarrollo psico-somático de las personas.
 
@@ -2138,9 +2138,9 @@ El Gobierno del Estado y los municipios promoverán la creación de establecimie
 
 Las autoridades sanitarias y educativas del Estado, en el ámbito de sus respectivas competencias, colaborarán para proporcionar atención rehabilitatoria, cuando así se requiera.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 La Secretaría de Salud del Estado, en coordinación con otras instituciones públicas, promoverá que en los lugares en que se presten servicios al público, se dispongan facilidades para las personas con discapacidad.
 
@@ -2152,9 +2152,9 @@ La Secretaría de Salud del Estado, en coordinación con otras instituciones pú
 
 Para los efectos de esta Ley, se entiende por invalidez la limitación en la capacidad de una persona para realizar por sí misma actividades necesarias para el desempeño físico, mental, social, ocupacional y económico como consecuencia de una insuficiencia somática, psicológica o social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 146.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 La atención en materia de prevención de la discapacidad y rehabilitación de personas con discapacidad comprende.
 
@@ -2178,13 +2178,11 @@ VI. Promoción para adecuar facilidades urbanísticas y arquitectónicas a las n
 
 VII. La promoción de la educación y la capacitación para el trabajo, así como la promoción del empleo de las personas en proceso de rehabilitación.
 
-*REFORMADO, P.O. 15 DE FEBRERO DE 2005*
-
 ###### Artículo 147.
 
-Los servicios de rehabilitación que proporcionen los establecimientos del Sector Salud del Estado, estarán vinculados sistemáticamente a los de rehabilitación y asistencia social que preste el Sistema para el Desarrollo Integral de la Familia en el Estado de Coahuila.
+*REFORMADO, P.O. 15 DE FEBRERO DE 2005*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
+Los servicios de rehabilitación que proporcionen los establecimientos del Sector Salud del Estado, estarán vinculados sistemáticamente a los de rehabilitación y asistencia social que preste el Sistema para el Desarrollo Integral de la Familia en el Estado de Coahuila.
 
 ### TITULO DÉCIMO · DE LAS ADICCIONES
 
@@ -2192,9 +2190,11 @@ Los servicios de rehabilitación que proporcionen los establecimientos del Secto
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
 
 ###### Artículo 148.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
 
 La prevención, atención, control y combate contra las adicciones, particularmente del alcoholismo, tabaquismo y farmacodependencia, tiene carácter prioritario. El Gobierno garantizará, a través de la Secretaría, servicios integrales de salud para la atención de las adicciones.
 
@@ -2214,9 +2214,9 @@ IV. Narcóticos, y
 
 V. Cualquier otra sustancia psicoactiva.
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
 
 Para los efectos de este Título, se entiende por:
 
@@ -2248,9 +2248,9 @@ XII. Tabla: La relación de narcóticos y la orientación de dosis máximas de c
 
 XIII. Tratamiento: El conjunto de acciones que tienen por objeto conseguir la abstinencia o, en su caso, la reducción del consumo de las sustancias psicoactivas, reducir los riesgos y daños que implican el uso o abuso de dichas sustancias, abatir los padecimientos asociados al consumo, e incrementar el grado de bienestar físico, mental y social, tanto del que usa, abusa o depende de sustancias psicoactivas, como de su familia.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 149 bis.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 El Programa contra las Adicciones es de orden público e interés social y tiene por objeto:
 
@@ -2270,13 +2270,13 @@ VI. Promover y difundir acciones que ayuden a la sensibilización, prevención, 
 
 VII. Proteger la salud y el bienestar de la población frente al uso, consumo o adicción de sustancias psicoactivas, previniendo los riesgos que esta genera.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
-
 #### CAPÍTULO II · PROGRAMA CONTRA EL ABUSO DE LAS BEBIDAS ALCOHÓLICAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE NOVIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
 
 ###### Artículo 150.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE NOVIEMBRE DE 2013*
 
 El Gobierno del Estado se coordinará con las autoridades sanitarias federales y con los Municipios, para la ejecución del Programa contra el Alcoholismo y el Abuso de Bebidas Alcohólicas que comprenderá, entre otras las siguientes acciones:
 
@@ -2302,9 +2302,9 @@ VI. El fomento de la protección de la salud, considerando la educación, promoc
 
 En ningún caso y de ninguna forma se podrá expender o suministrar bebidas alcohólicas a menores de edad. Las dependencias y entidades competentes del Estado y los municipios deberán vigilar, en el ámbito de sus respectivas competencias el cumplimiento de lo dispuesto en este párrafo y, en su caso, aplicar las sanciones correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 151.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE NOVIEMBRE DE 2013*
 
 Para obtener la información que oriente las acciones contra el alcoholismo y el abuso de bebidas alcohólicas, las autoridades sanitarias del Estado, en coordinación con los Municipios y otras entidades públicas, realizarán actividades de investigación en los siguientes aspectos:
 
@@ -2320,13 +2320,13 @@ IV. Efectos del abuso de bebidas alcohólicas en los ámbitos familiar, social, 
 
 El Ejecutivo del Estado y los Municipios, deberán incluir en su informe anual, las acciones específicas en materia de combate al alcoholismo y el abuso en el consumo de bebidas alcohólicas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
-
 #### CAPÍTULO III · PROGRAMA CONTRA EL TABAQUISMO
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
 
 ###### Artículo 152.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
 
 El Gobierno del Estado, de conformidad con los acuerdos que al efecto se celebren en el marco del Sistema Nacional de Salud, se coordinará con las autoridades sanitarias federales y municipales para la ejecución del Programa contra el Tabaquismo que comprenderá, entre otras, las siguientes acciones:
 
@@ -2352,13 +2352,13 @@ II. La educación a la familia para prevenir el consumo de tabaco por parte de n
 
 III. Las demás previstas en esta Ley, la Ley para la Protección de los No Fumadores en el Estado de Coahuila de Zaragoza y demás disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
-
 #### CAPÍTULO IV · PROGRAMA CONTRA LA FARMACODEPENDENCIA
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
 
 ###### Artículo 154.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
 
 El Gobierno del Estado, en coordinación con la Secretaría de Salud Federal, ejecutará el programa nacional para la prevención y tratamiento de la farmacodependencia de conformidad con los acuerdos que al efecto se celebren, mismo que será obligatorio para los prestadores de los servicios de salud del Sistema Nacional y Estatal de Salud, así como en todos los establecimientos de los sectores público, privado y social que realicen actividades preventivas, de tratamiento y de control de las adicciones y la farmacodependencia. Deberá contener las siguientes actividades:
 
@@ -2376,9 +2376,9 @@ VI. De enseñanza y capacitación, y
 
 VII. De investigación científica.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 De conformidad con el programa nacional para la prevención y tratamiento de la farmacodependencia, corresponde al Gobierno del Estado:
 
@@ -2388,9 +2388,9 @@ Las campañas de información y sensibilización que reciba la población de con
 
 II. Proporcionar información y brindar la atención médica y los tratamientos que se requieran a las personas que consuman narcóticos.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 1.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 El Gobierno del Estado y los municipios, para prevenir y evitar el consumo de narcóticos o cualquier otra sustancia psicoactiva estimulante o depresora, se ajustarán a lo siguiente:
 
@@ -2412,9 +2412,9 @@ Los establecimientos que expendan substancias inhalables con efectos psicotrópi
 
 A los establecimientos que vendan o utilicen substancias inhalantes con efectos psicotrópicos que no se ajusten al control que dispongan el Gobierno Estatal y los municipios, así como a los responsables de los mismos, se les aplicarán las sanciones administrativas que correspondan en los términos de esta Ley.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 2.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 En materia de prevención, la Secretaría desarrollará un modelo de intervención temprana que considere acciones de prevención y promoción de una vida saludable, hasta el tratamiento ambulatorio de calidad de la farmacodependencia, y contemple:
 
@@ -2428,9 +2428,9 @@ IV. Realizar las demás acciones de prevención necesarias con base en la percep
 
 La información recibida por la autoridad sanitaria correspondiente a los farmacodependientes o consumidores con propósitos de orientación médica o de prevención, no deberá hacerse pública pero podrá usarse, sin señalar identidades, para fines estadísticos.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 3.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 Para el tratamiento de los farmacodependientes, la Secretaría deberá crear centros especializados en tratamiento, atención, y rehabilitación, fundamentados en el respeto a la integridad y a la libre decisión del farmacodependiente.
 
@@ -2444,9 +2444,9 @@ II. Celebrar convenios de colaboración con instituciones nacionales e internaci
 
 Aquellos establecimientos que brinden atención residencial deberán contar con el aviso de funcionamiento respectivo, así como el registro como institución especializada ante el Conadic.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 4.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 La Secretaría, en coordinación con la Secretaría de Salud de la Federación, realizará procesos de investigación en materia de farmacodependencia para:
 
@@ -2466,9 +2466,9 @@ En toda investigación en que el ser humano sea sujeto de estudio, deberá preva
 
 En el diseño y desarrollo de este tipo de investigaciones se debe obtener el consentimiento informado y por escrito de la persona en quien se realizará la investigación o, en su caso, del familiar más cercano en vínculo, o de su representante legal, una vez que se les informen los objetivos de la experimentación y las posibles consecuencias positivas o negativas para su salud, así como todos aquellos elementos para decidir su participación.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 5.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 En materia de rehabilitación de la farmacodependencia, la Secretaría deberá:
 
@@ -2480,17 +2480,17 @@ III. Reconocer a las comunidades terapéuticas, para la rehabilitación de farma
 
 IV. Reconocer la importancia de los diversos grupos de ayuda mutua, integrados por personas adictas en recuperación, que ofrecen servicios gratuitos en apoyo a los farmacodependientes en recuperación, con base en experiencias vivenciales compartidas entre los miembros del grupo, para lograr la abstinencia en el uso de narcóticos.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019) (ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 6.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019) (ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 La Secretaría de Seguridad Pública y la Fiscalía General del Estado, así como las autoridades municipales competentes participarán en la prevención y combate a las actividades de posesión, comercio o suministro de estupefacientes y psicotrópicos cuando dichas actividades se realicen en lugares públicos, y actuarán conforme a las atribuciones que les otorgan las disposiciones aplicables.
 
 La Secretaría de Salud del Estado, en coordinación con las autoridades estatales de Seguridad Pública, Procuración de Justicia y Educación y Cultura realizarán programas y campañas permanentes para prevenir el consumo de substancias con efectos psicotrópicos.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 154 bis 7.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 Cuando se trate de un farmacodependiente o consumidor sujeto a proceso penal y el centro o institución reciba reporte del no ejercicio de la acción penal, en términos del artículo 478 de la Ley General de Salud y el correlativo artículo 405 del Código Penal de Coahuila, las autoridades de salud deberán citarlo a efecto de proporcionarle orientación y conminarlo a tomar parte en los programas contra la farmacodependencia o en aquellos preventivos de la misma.
 
@@ -2498,25 +2498,25 @@ El artículo 154 bis 7, fue declarado inválido en la porción normativa que dic
 
 Al tercer reporte del Ministerio Público el tratamiento del farmacodependiente será obligatorio.
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 155.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
 
 Los profesionales de la salud, al prescribir medicamentos que contengan sustancias que puedan producir dependencia, se atendrán a lo previsto en los Capítulos V y VI del Título Décimo Segundo de la Ley General de Salud, en lo relativo a prescripción de estupefacientes y sustancias psicotrópicas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
-
 #### CAPÍTULO V · DEL CONSEJO ESTATAL CONTRA LAS ADICCIONES
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2012*
 
 ###### Artículo 155 bis.
 
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2012*
+
 El Consejo Estatal contra las Adiciones tendrá por objeto promover y apoyar las acciones de los sectores público, social y privado tendientes a la prevención y combate de los problemas de salud pública causados por las adicciones reguladas por el presente Título, así como proponer, implementar y vigilar el cumplimiento de los programas a que se refieren los artículos 150, 152 y 154 de esta Ley, de conformidad con los acuerdos de coordinación que al efecto se suscriban con las autoridades federales.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 155 bis 1.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 Este Consejo Estatal contra las Adiciones está integrado por el Gobernador del Estado, en su calidad de Presidente Honorario; por el Secretario de Salud, en su carácter de Presidente Ejecutivo, así como por los titulares de las dependencias y entidades de la Administración Pública del Estado cuyas atribuciones tengan relación con el objeto del mismo.
 
@@ -2524,9 +2524,9 @@ Podrán ser invitados a asistir a las sesiones del Consejo, miembros de organiza
 
 La organización y funcionamiento del Consejo se regirán por las disposiciones que expida el Ejecutivo del Estado.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 155 bis 2.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 Corresponde al Consejo Estatal contra las Adiciones las siguientes atribuciones:
 
@@ -2550,9 +2550,9 @@ IX. Realizar estudios en materia de adicciones para conocer la prevalencia y obt
 
 X. Las demás que le otorgue esta Ley y otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
-
 ###### Artículo 155 bis 3.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2012*
 
 En la esfera de su competencia, corresponde a los municipios:
 
@@ -2572,9 +2572,9 @@ VI. Las demás previstas para el cumplimiento de esta Ley.
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 3 DE MARZO DE 2015*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 3 DE MARZO DE 2015*
 
 La Secretaría de Salud del Estado ejercerá la vigilancia, control y promoverá el fomento sanitario de los establecimientos que expendan o suministren al público alimentos y bebidas de cualquier tipo, de conformidad con las normas oficiales mexicanas que al efecto emita la Secretaría de Salud del Gobierno Federal y las disposiciones de la Ley Estatal de Salud y la Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza.
 
@@ -2604,21 +2604,21 @@ IV. Adoptar las medidas de control sanitario, que en su caso, les señale la aut
 
 Se considerará responsable exclusivo del suministro de alimentos que por alguna circunstancia se encuentren en estado de descomposición y que por esta razón causen un daño a la salud, a la persona o institución que hubiere efectuado su distribución.
 
-*ADICIONADO, P.O. 20 DE MARZO DE 2020*
-
 ###### Artículo 156 BIS.
+
+*ADICIONADO, P.O. 20 DE MARZO DE 2020*
 
 Todo establecimiento fijo donde sean vendidos alimentos preparados, deberá ofrecer gratuitamente vasos de agua natural purificada, por lo que sólo podrán vender el agua purificada si el cliente la pide embotellada.
 
-*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 157.
+
+*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2013*
 
 Para determinar el horario de funcionamiento de los establecimientos en que se expendan o consuman bebidas alcohólicas en la entidad, se aplicará lo establecido en la Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2013*
 
 Para determinar la ubicación de los establecimientos en que se vendan o consuman bebidas alcohólicas, se aplicará lo establecido en la Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza.
 
@@ -2630,9 +2630,9 @@ Los propietarios, encargados o responsables de los establecimientos en que se ex
 
 #### CAPITULO I · DISPOSICIONES COMUNES
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Compete a la Secretaría de Salud y a los Municipios, en el ámbito de sus respectivas competencias, en los términos de esta Ley, de las demás disposiciones legales aplicables y de los convenios que se celebren en la materia, la vigilancia y el control sanitario de las materias y establecimientos a que se refiere el apartado "B" del Artículo 4o. de esta Ley.
 
@@ -2652,9 +2652,9 @@ II. Los establecimientos y servicios a que se refiere el Artículo 4o. apartado 
 
 La Secretaría de Salud del Estado, emitirá las normas técnicas a que quedará sujeto el control sanitario de las materias de salubridad local.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 163.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los establecimientos y servicios relacionados con las actividades profesionales, técnicas y auxiliares que señala la presente ley deberán:
 
@@ -2716,9 +2716,9 @@ Para los efectos de esta Ley, se entiende por construcción toda edificación o 
 
 En los aspectos sanitarios, las construcciones, reconstrucciones, modificaciones y adaptaciones deberán cumplir con esta Ley, las demás disposiciones legales aplicables, las normas técnicas y las normas oficiales mexicanas correspondientes.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 172.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Para iniciar y realizar la construcción, reconstrucción, modificación o acondicionamiento total o parcial de un edificio o local, se deberá dar el aviso a que se refiere el Artículo 164 de esta Ley, anexando el proyecto para su certificación, una vez que cumpla con las disposiciones reglamentarias aplicables en cuanto a iluminación, ventilación, instalaciones sanitarias y contra accidentes.
 
@@ -2834,9 +2834,9 @@ Para toda actividad relacionada con este capítulo, se estará a lo dispuesto po
 
 #### CAPITULO VI · RASTROS
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 191.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Para los efectos de esta Ley, se entiende por rastro el establecimiento municipal destinado al sacrificio de animales cuya carne sea consumo humano.
 
@@ -2846,9 +2846,9 @@ El funcionamiento, aseo y conservación de los rastros municipales, quedará a c
 
 Queda prohibido el funcionamiento de rastros y el sacrificio en condiciones inhumanas que no cumplan con los requisitos sanitarios establecidos en esta Ley y demás disposiciones legales aplicables.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 193.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Los animales deberán ser ingresados vivos en los rastros municipales debiendo ser examinados en pie y en canal por la autoridad sanitaria competente, quien establecerá si la carne puede destinarse para consumo humano.
 
@@ -2856,9 +2856,9 @@ Los animales que mueran en los rastros antes de ser sacrificados, serán conside
 
 La distribución y comercialización de carne proveniente de animales muertos por causas distintas al sacrificio, será sancionada en los términos de la presente ley y la carne quedará a disposición de la autoridad sanitaria competente, quien determinará el destino final.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 194.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Queda prohibido el sacrificio y destace de animales fuera de los rastros, así como de aquellos animales que hayan muerto por causas distintas al sacrificio para destinar su carne al consumo humano.
 
@@ -2944,9 +2944,9 @@ V. Establecimientos Similares: Todos aquellos dedicados a la cría, reproducció
 
 Los establecimientos a que se refiere este capítulo, no podrán estar ubicados en el centro de los lugares poblados o en lugares contiguos a ellos, en un radio que delimitará la autoridad sanitaria municipal, conforme a las disposiciones legales en vigor. Los establecimientos de esta naturaleza que actualmente se localicen en dichos lugares, deberán salir de las poblaciones en el plazo que señalen los Ayuntamientos.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 210.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Las condiciones y requisitos sanitarios que deban reunir los establecimientos a que se refiere el Artículo 208 de esta Ley, serán fijados en las disposiciones reglamentarias y las normas técnicas correspondientes.
 
@@ -2956,15 +2956,15 @@ Las condiciones y requisitos sanitarios que deban reunir los establecimientos a 
 
 Para los efectos de esta Ley se entiende por prostitución la actividad que realizan las personas utilizando sus funciones sexuales como medio de vida.
 
-*REFORMADO, P.O. 21 DE JULIO DE 1998*
-
 ###### Artículo 212.
+
+*REFORMADO, P.O. 21 DE JULIO DE 1998*
 
 Toda persona que se dedique a la prostitución, deberá conocer y utilizar medidas preventivas para evitar el contagio y la transmisión de enfermedades a través del contacto sexual. Asimismo, se sujetarán a exámenes médicos y de laboratorio periódicos, con inclusión del VIH. Al igual que a los demás requisitos que se establezcan en las disposiciones reglamentarias aplicables.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2016) (REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 213.
+
+*REFORMADO, P.O. 9 DE AGOSTO DE 2016) (REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Queda prohibido el ejercicio de la prostitución a personas menores de edad y de personas con discapacidad intelectual.
 
@@ -2980,9 +2980,9 @@ El ejercicio de esta actividad estará sujeto a lo que dispone esta Ley y otras 
 
 Queda prohibido el acceso de menores de edad al interior de los establecimientos o zonas en donde se autorice el ejercicio de la prostitución.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 217.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
 La autoridad municipal, determinará los lugares en donde se permitirá el ejercicio de la prostitución, para lo cual solicitará la opinión de la Secretaría de Salud del Estado, de conformidad con las disposiciones aplicables.
 
@@ -2992,9 +2992,9 @@ Para la determinación del criterio de cercanía, se medirá una distancia de tr
 
 #### CAPITULO X · RECLUSORIOS O CENTROS DE READAPTACION SOCIAL
 
-*REFORMAD0, P.O. 27 DE MARZO DE 2020*
-
 ###### Artículo 218.
+
+*REFORMAD0, P.O. 27 DE MARZO DE 2020*
 
 Para los efectos de esta Ley, se entiende por reclusorio o Centro Penitenciarios, el local destinado a la internación de quienes se encuentran restringidos de su libertad por un proceso o una resolución judicial o administrativa.
 
@@ -3002,21 +3002,21 @@ Para los efectos de esta Ley, se entiende por reclusorio o Centro Penitenciarios
 
 Los reclusorios estarán sujetos al control sanitario del Gobierno del Estado, de conformidad con las disposiciones que se señalan en esta Ley y demás disposiciones generales aplicables.
 
-*REFORMAD0, P.O. 27 DE MARZO DE 2020*
-
 ###### Artículo 220.
+
+*REFORMAD0, P.O. 27 DE MARZO DE 2020*
 
 Los reclusorios y Centros Penitenciarios deberán contar además de lo previsto por las disposiciones legales aplicables y las normas técnicas correspondientes con un departamento de baños de regadera, y con un consultorio médico, que cuente con el equipo necesario para la atención de aquellos casos de enfermedad de los internos en que no sea requerido el traslado de éstos a un hospital.
 
-*REFORMAD0, P.O. 27 DE MARZO DE 2020*
-
 ###### Artículo 221.
+
+*REFORMAD0, P.O. 27 DE MARZO DE 2020*
 
 Tratándose de enfermedades de emergencia, graves o cuando así lo requiera el tratamiento a juicio del personal médico de la Institución, previa autorización del director de la misma, el interno podrá ser trasladado a la unidad hospitalaria que él mismo determine; en cuyo caso se deberá hacer del conocimiento de las autoridades competentes. Las personas encargadas de los servicios médicos de los reclusorios y Centros Penitenciarios, deberán a partir de que tengan conocimiento de alguna enfermedad transmisible adoptar las medidas de seguridad sanitaria que procedan, para evitar la propagación de la misma, así como observar lo dispuesto por el Artículo 108 de esta Ley.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 221 Bis.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
 
 Las autoridades de los centros de internación promoverán a las mujeres internadas en los mismos, el goce de todos los derechos relativos a su higiene menstrual, incluidos el acceso a:
 
@@ -3026,9 +3026,9 @@ II. Los insumos y materiales adecuados, aceptables, y asequibles que sean necesa
 
 III. Las instalaciones seguras, privadas y adecuadas que permitan a las mujeres usar, cambiar y desechar los materiales menstruales.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 12 DE MAYO DE 2020*
-
 #### CAPITULO XI · BAÑOS Y ALBERCAS PUBLICOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE MAYO DE 2020*
 
 ###### Artículo 222.
 
@@ -3068,9 +3068,9 @@ El funcionamiento de los establecimientos a que se refiere el Artículo 225 de e
 
 SALONES DE BELLEZA, ESTETICAS Y OTROS SIMILARES
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 228.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Para los efectos de esta Ley, se entiende por peluquería, salones de belleza y estéticas, los establecimientos dedicados a rasurar, teñir, peinar, cortar, rizar o realizar cualquier actividad similar con el cabello de las personas, al arreglo estético de uñas, de manos y pies o a la aplicación de tratamientos de belleza en general al público y como centros de masaje, aquellos lugares donde se den masajes de relajación, excepto, aquellos dedicados a tratamientos de ortopedia, traumatología y quiroprácticos.
 
@@ -3108,9 +3108,9 @@ Para los efectos de esta Ley, se entiende por establecimientos para el hospedaje
 
 La Secretaría de Salud del Estado, realizará la verificación sanitaria a los establecimientos para el hospedaje, que conforme a esta Ley y otras disposiciones legales aplicables le corresponda.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 234.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Para la construcción, acondicionamiento y/o funcionamiento de un inmueble que se pretenda destinar como establecimiento para el hospedaje, se deberá cumplir con lo establecido en esta Ley y demás disposiciones aplicables.
 
@@ -3168,9 +3168,9 @@ Los propietarios de los animales a que se refiere el artículo anterior estarán
 
 Las autoridades sanitarias, mantendrán campañas permanentes de orientación a la población, enfocadas a la vacunación y control de animales domésticos, susceptibles de contraer la rabia.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
-
 #### CAPÍTULO XIX · GUARDERÍAS, ASILOS Y CASAS HOGAR
+
+*ADICIONADO, P.O. 24 DE AGOSTO DE 2010*
 
 ###### Artículo 242 bis.
 
@@ -3186,9 +3186,9 @@ III. Casa Hogar: Establecimiento destinado a proporcionar asistencia a menores o
 
 El funcionamiento y personal de los establecimientos señalados en el presente capítulo, deberán apegarse a lo establecido en esta Ley, a las normas técnicas correspondientes y otras disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 21 DE ENERO DE 2020*
-
 #### CAPÍTULO XX · DE LOS ESTABLECIMIENTOS DEDICADOS A LA COLOCACIÓN DE TATUAJES, MICROPIGMENTACIONES Y
+
+*ADICIONADO, P.O. 21 DE ENERO DE 2020*
 
 PERFORACIONES EN PERSONAS
 
@@ -3230,17 +3230,17 @@ Las autorizaciones sanitarias serán otorgadas por tiempo indeterminado, con las
 
 La autoridad sanitaria competente expedirá las autorizaciones respectivas cuando el solicitante hubiere satisfecho los requisitos que señalen las normas aplicables y cubierto en su caso, los derechos que establezca la legislación fiscal aplicable.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 245 bis.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para el inicio, continuación o conclusión de los trámites o procedimientos establecidos en esta ley, los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la dependencia, entidad u organismo descentralizado o desconcentrado de la Administración Pública Estatal o Municipal ante la que se realicen los trámites o procedimientos correspondientes, siempre y cuando señalen los datos de identificación del escrito en el que se citaron o con el que se acompañaron y el nuevo trámite o procedimiento lo realicen ante la propia dependencia, entidad u organismo descentralizado o desconcentrado, aún y cuando se hayan entregado ante otra unidad administrativa de la misma dependencia, entidad u organismo, excepto cuando un procedimiento se tenga que dar vista a terceros.
 
 Los interesados deberán señalar los datos de identificación de las autorizaciones, y, en general de cualquier documento expedido por la dependencia, entidad u organismo de la Administración Pública Estatal o Municipal ante la que se realicen los trámites o procedimientos, sin que sea necesario hacer entrega del documento original o copia de los mismos.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 245 bis 1.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 En los trámites y procedimientos establecidos en la presente ley, la dependencia estatal o municipal, entidad u organismo descentralizado o desconcentrado competente, deberá resolver lo conducente en un plazo no mayor a treinta días hábiles, salvo que en otra disposición legal o administrativa de carácter general se establezca otro plazo para algún supuesto en particular.
 
@@ -3248,9 +3248,9 @@ Transcurrido el plazo aplicable, sin que se haya dictado resolución por la auto
 
 A petición del interesado, se deberá expedir constancia de tal circunstancia dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante quien deba resolver.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 245 bis 2.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Las autorizaciones establecidas en la presente ley, otorgadas por la autoridad sanitaria competente, se entenderán refrendadas, renovadas o revalidadas con la presentación del pago de los derechos correspondientes.
 
@@ -3334,9 +3334,9 @@ La resolución administrativa o de revocación en su caso, surtirá efecto, de c
 
 Para los efectos de esta Ley, se entiende por certificado la constancia expedida en los términos que establezcan las autoridades sanitarias competentes, para la comprobación o información de determinados hechos.
 
-*REFORMADO, P.O. 05 DE JULIO DE 2019*
-
 ###### ARTÍCULO 257.
+
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
 Para fines sanitarios se extenderán los siguientes certificados:
 
@@ -3352,23 +3352,23 @@ V. De muerte fetal, y
 
 VI. Las demás previstas en la Ley General de Salud.
 
-*ADICIONADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 258.
+
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 El certificado médico prenupcial será requerido por las autoridades del Registro Civil a quienes pretendan contraer matrimonio, con las excepciones que establezcan las disposiciones generales aplicables.
 
-*ADICIONADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 258 bis.
+
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 El certificado de nacimiento se expedirá para cada nacido vivo, una vez comprobado el hecho. Para tales efectos, se entenderá por nacido vivo, al producto de la concepción expulsado o extraído de forma completa del cuerpo de su madre, independientemente de la duración del embarazo, que después de dicha separación respire o dé cualquier otra señal de vida como frecuencia cardiaca, pulsaciones de cordón umbilical o movimientos efectivos de los músculos de contracción voluntaria, tanto si se ha cortado o no el cordón umbilical y esté o no desprendida la placenta.
 
 El certificado de nacimiento será expedido por profesionales de la medicina o personas autorizadas para ello por la autoridad sanitaria competente.
 
-*ADICIONADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 258 bis 1.
+
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 El certificado de nacimiento será requerido por las autoridades del Registro Civil a quienes pretendan declarar el nacimiento de una persona, con las excepciones que establezcan las disposiciones generales aplicables.
 
@@ -3380,15 +3380,15 @@ Los certificados de defunción y de muerte fetal serán expedidos, una vez compr
 
 Los certificados de defunción y muerte fetal no podrán ser retenidos por hospitales, clínicas o centros de salud públicos o privados, ni por particulares a cambio de asegurar el pago por la prestación de un servicio. Quienes incumplan con lo establecido en este artículo, serán sancionados conforme al artículo 289 y demás disposiciones aplicables de esta ley.
 
-*ADICIONADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 259 Bis.
+
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 El certificado de discapacidad será expedido conforme a la legislación vigente y acorde con los tratados internacionales de los que México sea parte, por profesionales de la medicina o persona autorizada por la autoridad sanitaria. El certificado de discapacidad deberá incluir la Clave Única de Registro de Población del beneficiario.
 
-*ADICIONADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 259 Bis 1.
+
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 El responsable de emitir el certificado de discapacidad deberá notificarlo al Sistema Nacional de Información en Salud para los fines del Registro Nacional de Población con Discapacidad y del artículo 104 de la Ley General de Salud.
 
@@ -3522,9 +3522,9 @@ En el caso de los productos recogidos en procedimientos de muestreo o verificaci
 
 Se consideran medidas de seguridad, las disposiciones que dicte la Secretaría de Salud del Estado y los Ayuntamientos en el ámbito de su competencia, de conformidad con los preceptos de esta Ley y demás disposiciones aplicables, para proteger la salud de la población. Las medidas de seguridad se aplicarán sin perjuicio de las sanciones que, en su caso, correspondieren.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 274.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Son competentes para ordenar o ejecutar medidas de seguridad, la Secretaría de Salud y los municipios en el ámbito de su competencia. La participación de los municipios estará determinada por esta Ley, por los convenios que celebren con el Gobierno del Estado y por lo que dispongan otros ordenamientos legales.
 
@@ -3596,9 +3596,9 @@ III. Si existiere peligro de invasión de dichos padecimientos en el Estado, y
 
 IV. Cuándo así se requiera de acuerdo con las disposiciones locales, generales o internacionales aplicables.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 280.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Las autoridades sanitarias competentes podrán ordenar o proceder a la vacunación de animales que puedan constituirse en transmisores de enfermedades a las personas o que pongan en riesgo su salud, en coordinación, en su caso, con las dependencias encargadas de la sanidad animal.
 
@@ -3674,31 +3674,31 @@ IV. La calidad de reincidente del infractor, y
 
 V. El beneficio obtenido por el infractor como resultado de la infracción.
 
-*REFORMADO, P.O. 20 DE MARZO DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 289.
+
+*REFORMADO, P.O. 20 DE MARZO DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
 Se sancionará con multa equivalente hasta mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 48, 49, 74, 89, 109, 110, 111, 123, 156 BIS, 164, 165, 169, 171, 172, 173, 174, 178, 181, 187, 193, 194, 195, 197, 209, 241, 259 y 260.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 290.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Se sancionará con multa de mil hasta cuatro mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación a las disposiciones contenidas en los artículos 101, 113, 119, 177, 180, 184, 203, 207, 223, 226, 238, 267 y 282 de esta Ley.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 291.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Se sancionará con multa equivalente de cuatro mil hasta diez mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación a las disposiciones contenidas en los artículos 62, 87, 88 y 102, de esta Ley.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 292.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa equivalente hasta por diez mil veces el salario mínimo general diario vigente, en la zona económica de que se trate, atendiendo a las reglas de calificación que se establecen en el artículo 288 de esta Ley.
 
@@ -3738,9 +3738,9 @@ Sólo procederá esta sanción, si previamente se dictó cualquiera otra de las 
 
 Impuesto el arresto, se comunicará la resolución a la autoridad correspondiente para que la ejecute.
 
-*ADICIONADA, P.O. 24 DE AGOSTO DE 2010*
-
 ##### SECCIÓN ÚNICA · DELITOS
+
+*ADICIONADA, P.O. 24 DE AGOSTO DE 2010*
 
 ###### Artículo 297 bis.
 
@@ -3808,9 +3808,9 @@ X. Jerarquía, y
 
 XI. Buena fe.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 300.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 La Secretaría de Salud del Estado y los municipios, con base en los resultados de la visita de verificación a que se refiere el artículo 264 de esta Ley podrán dictar las medidas para corregir las irregularidades que se hubieren encontrado en los establecimientos a que se refiere la fracción XVIII del artículo 4º. apartado "A", así como los establecimientos y servicios a que se refiere el apartado "B" del mismo artículo de esta Ley, notificándolas al interesado y dándole un plazo adecuado para su realización.
 
@@ -3890,9 +3890,9 @@ En el caso de que el recurso fuere admitido, la unidad respectiva, sin resolver 
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 24 DE AGOSTO DE 2010*
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
-
 ###### Artículo 316.
+
+*REFORMADO, P.O. 24 DE AGOSTO DE 2010*
 
 El Titular de la autoridad sanitaria que haya emitido el acto o resolución con motivo de la aplicación de esta Ley que den fin a una instancia o resuelvan un expediente, resolverá los recursos que se interpongan de conformidad con esta Ley, y al efecto, podrán confirmar, modificar o revocar el acto o resolución que se haya combatido.
 

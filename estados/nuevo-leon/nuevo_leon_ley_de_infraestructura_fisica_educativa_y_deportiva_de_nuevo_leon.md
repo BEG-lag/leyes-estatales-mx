@@ -137,9 +137,9 @@ El Sistema de Información de la INFEYD será coordinado por el Instituto, en lo
 
 #### CAPÍTULO V · DEL INSTITUTO CONSTRUCTOR DE INFRAESTRUCTURA FÍSICA EDUCATIVA Y DEPORTIVA DE NUEVO LEÓN
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
 
 Se crea el Instituto Constructor de Infraestructura Física Educativa y Deportiva de Nuevo León, como un organismo público descentralizado de la Administración Pública Estatal, con personalidad jurídica, patrimonio propio y autonomía técnica y de gestión para el cumplimiento de sus objetivos y el ejercicio de sus facultades, sectorizado a la Secretaría de Infraestructura.
 
@@ -357,9 +357,9 @@ El Director General del Instituto quien fungirá como Secretario Técnico y el C
 
 Cuando así se requiera por el asunto a tratar, será opcional para la Junta invitar a través del Secretario Técnico o de quien sea designado por el Presidente para ello, a representantes de otras dependencias u organismos públicos o privados, federales, estatales o municipales, quienes sólo tendrán derecho a voz y por tanto, no formarán parte de la Junta.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2018*
 
 La Junta sesionará de manera ordinaria dos veces cada año, y en forma extraordinaria cuando así se requiera, previa convocatoria del Presidente, en forma escrita, por conducto del Secretario Técnico, cuando menos con siete días hábiles de anticipación a la fecha de su celebración.
 

@@ -369,9 +369,9 @@ Al hacer las anotaciones respectivas, el Director y los Oficiales se darán avis
 
 #### CAPÍTULO VI · DE LOS ACTOS DEL ESTADO CIVIL CELEBRADOS POR MEXICANOS EN EL EXTRANJERO
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2017*
 
 Para el registro de los actos del estado civil, celebrados por mexicanos en el extranjero, habrá un formato especial denominado "Inscripción de Actos celebrados por mexicanos en el Extranjero" en el cual se transcribirá íntegramente el contenido de los documentos o constancias que exhiban los interesados. Con ellas se formará un libro especial que contendrá indistintamente todas las actas que con este motivo se hayan inscrito.
 
@@ -489,9 +489,9 @@ En todo momento se podrá requerir al interesado la presentación de documentos 
 
 La resolución que resuelva la solicitud de aclaración se notificará al Oficial, quien deberá hacer las anotaciones al margen de la respectiva acta, sea que se conceda o se niegue lo solicitado.
 
-*REFORMADA SU DENOMINACION, P.O. 25 DE SEPTIEMBRE DE 2009*
-
 #### CAPÍTULO X · DEL REGISTRO EXTEMPORÁNEO DE NACIMIENTOS Y DE LA SOLICITUD DE INSCRIPCIÓN DE LA PATERNIDAD DE HIJOS NACIDOS FUERA DE MATRIMONIO
+
+*REFORMADA SU DENOMINACION, P.O. 25 DE SEPTIEMBRE DE 2009*
 
 ###### Artículo 51.
 
@@ -523,9 +523,9 @@ Presentada la solicitud y los demás requisitos establecidos, se citará dentro 
 
 En lo no previsto en este capítulo, se aplicará de manera supletoria el Código Civil y en su defecto el Código de Procedimientos Civiles, ambos del Estado de Nuevo León.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 53 Bis.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2009*
 
 Cuando el hijo de mujer soltera no sea reconocido voluntariamente por el padre, podrá acudir ésta ante el Oficial del Registro Civil, con el objeto de que su hijo tenga la certeza de conocer quién es su padre biológico; percibir de sus ascendientes la satisfacción de sus necesidades y la obtención de una vida digna que permita su desarrollo; ejercer su derecho a la identidad y solicitar la Inscripción de nacimiento del menor.
 

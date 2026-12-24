@@ -23,9 +23,9 @@ pending_reforms:
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Naturaleza Jurídica
 
@@ -281,17 +281,17 @@ XXXIV.- Iniciar de manera inmediata la investigación y búsqueda de la mujer o 
 
 XXXV. Las demás funciones que le atribuyan otras disposiciones legales, aplicables a diversas materias del derecho.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Derechos de las víctimas u ofendidos
 
 El Ministerio Público deberá garantizar los derechos contenidos en el artículo 20 de la Constitución Política de los Estados Unidos Mexicanos Apartado C; el Título Segundo de la Ley General de Víctimas, artículo 77 fracción XII de la Ley General del Sistema y en el Código Nacional. También deberá proporcionar la protección especializada a las víctimas, a la que se refieren la Ley General para Prevenir y Sancionar los Delitos en materia de Secuestro; Ley General para Prevenir, Sancionar y Erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos; la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, así como la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado Libre y Soberano de Guerrero; la Ley para Prevenir y Erradicar la Trata de Personas y para la Protección, Atención y Asistencia de las Víctimas, Ofendidos y Testigos de estos Delitos en el Estado de Guerrero, y Ley de Víctimas del Estado Libre y Soberano de Guerrero.
 
-*REFORMADO EL PRIMERO PÁRRAFO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO EL PRIMERO PÁRRAFO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Derechos de los detenidos extranjeros, integrantes de pueblos o comunidades indígenas, afromexicanas y personas con discapacidad.
 
@@ -559,9 +559,9 @@ XVIII. Una Agencia del Ministerio Público adscrita a la Comisión de los Derech
 
 XIX Las demás que establezca el Reglamento y otras disposiciones aplicables;
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Nombramientos y remociones Los Fiscales Especializados y el titular del Órgano Interno de Control, serán nombrados conforme a lo previsto por los artículos 61 fracción XLIV y 142, numeral 10 de la Constitución de Guerrero. Los vicefiscales serán nombrados y removidos por el Fiscal General, así como los demás servidores públicos de la institución.
 
@@ -587,9 +587,9 @@ Fiscalía especial de delitos electorales La Fiscalía de Delitos Electorales ti
 
 Su personal deberá cumplir con los requisitos especiales señalados en la citada legislación, recibirá la capacitación especializada y deberá garantizar a las víctimas, sus derechos y los términos de la legislación respectiva.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Fiscalía Especializada en Combate a la Corrupción
 
@@ -601,17 +601,17 @@ Los Agentes del Ministerio Público y de la Policía Investigadora Ministerial q
 
 La Coordinación General de los Servicios Periciales de la Fiscalía General, auxiliará a la Fiscalía Especializada en Combate a la Corrupción en la emisión de los dictámenes periciales e informes que le soliciten, debiendo dar trámite y desahogo al peritaje solicitado en el término que al efecto establezca el Ministerio Público y que resulte acorde con la complejidad del peritaje a realizar.
 
-*ADICIONADO P.O. No. 101, DE FECHA VIERNES 16 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 30 Bis.
+
+*ADICIONADO P.O. No. 101, DE FECHA VIERNES 16 DE DICIEMBRE DE 2016*
 
 Fiscalía Especializada en materia de Desaparición Forzada y Búsqueda de Personas Desaparecidas.
 
 Tiene por objeto la investigación de las conductas previstas en la Ley de la materia, y contará con Ministerios Públicos y policías especializados, así como los recursos humanos, financieros y materiales que requieran para su efectiva operación. Esta fiscalía se integrará con peritos y técnicos especializados para el ejercicio de su función.
 
-*ADICIONADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 30 BIS 1.
+
+*ADICIONADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Anteproyecto de Presupuesto
 
@@ -623,11 +623,11 @@ El titular de la Fiscalía Especializada en Combate a la Corrupción, presentar�
 
 El titular de la Fiscalía, y su personal de confianza, los agentes del Ministerio Público y de la Policía Investigadora Ministerial y los Peritos, estarán sujetos a la Ley de Responsabilidades Administrativas para el Estado de Guerrero y al régimen especial de la materia previsto en esta Ley; su actuación será fiscalizada por la Auditoría Superior del Estado, la Visitaduría General y el Órgano Interno de Control, conforme a sus respectivas competencias.
 
+###### ARTÍCULO 30 BIS 2.
+
 *FE DE ERRATAS EN ESTE ARTÍCULO DEL DECRETO NÚMERO 471, P.O. 05 ALCANCE I, DE FECHA MARTES 16 DE ENERO DE 2018, INSERTADO ARTÍCULO COMPLETO).*
 
 *ADICIONADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
-###### ARTÍCULO 30 BIS 2.
 
 Atribuciones de la Fiscalía Especializada en Combate a la Corrupción
 
@@ -703,9 +703,9 @@ XXIX. Coordinar y supervisar la actuación de la Policía Investigadora Minister
 
 XXX. Las demás que le confieran otras disposiciones aplicables.
 
-*ADICIONADO P.O. EDICIÓN No. 45, DE FECHA MARTES 06 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 30 Bis 3.
+
+*ADICIONADO P.O. EDICIÓN No. 45, DE FECHA MARTES 06 DE JUNIO DE 2023*
 
 La Fiscalía Especializada para la Investigación del Delito de Feminicidio, Homicidio Doloso Cometido en Agravio de Mujeres y demás Personas con Orientación o Preferencia Sexual por Identidad o Expresión de Género, tendrá las siguientes atribuciones:
 
@@ -1239,9 +1239,9 @@ Cuando la víctima u ofendido o sus asesores jurídicos no comparezcan a la audi
 
 La autoridad jurisdiccional podrá dejar sin efecto la decisión del ministerio público y ordenarle reabrir la investigación o continuar con la persecución penal, sólo cuando considere que no se está en presencia de los supuestos que la ley establece para disponer alguna de las decisiones mencionadas.
 
-*ADICIONADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 46 BIS.
+
+*ADICIONADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Órgano Interno de Control Al frente del Órgano Interno de Control habrá un titular denominado Contralor Interno, quién será designado por las dos terceras partes de los integrantes del Congreso del Estado, conforme a lo establecido en el artículo 61 fracción XLIV de la Constitución de Guerrero.
 

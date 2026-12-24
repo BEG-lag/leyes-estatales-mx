@@ -23,9 +23,9 @@ Las disposiciones de esta ley son de interés social, y tienen por objeto establ
 
 De manera enunciativa y no limitativa, esta ley reconoce el pleno ejercicio de todos los derechos humanos y las libertades fundamentales de las personas con discapacidad sin discriminación alguna y, mandata el establecimiento de las políticas públicas necesarias para su ejercicio.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 La aplicación de esta Ley le corresponde a la persona titular del Poder Ejecutivo del Estado, a través de la Secretaría, específicamente, y de las dependencias y entidades de la Administración Pública Estatal, en lo general, así como a los gobiernos municipales, en el ámbito de sus respectivas competencias.
 
@@ -175,9 +175,9 @@ Las instituciones que conforman el Sistema de Salud del Estado de Tlaxcala, prop
 
 Los servicios de salud que se presten a las personas con discapacidad tendrán la misma calidad que los que se presten a las demás personas sobre la base de un consentimiento libre e informado.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Las instituciones de salud estatal en coordinación con la Secretaría diseñarán y ejecutarán acciones preventivas y de orientación en materia de discapacidad.
 
@@ -267,9 +267,9 @@ Esa formación incluirá la toma de conciencia sobre la discapacidad y el uso de
 
 En las bibliotecas y en los servicios de información de la Administración Pública Estatal, se incluirán equipos con tecnología adaptada, escritura e impresión en el sistema de escritura Braille y en audio, con espacios adecuados que permitan su uso a las personas con discapacidad.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 A fin de luchar contra los estereotipos, los prejuicios y las prácticas nocivas respecto a las personas con discapacidad, incluidos los que se basan en el género o la edad, en todos los ámbitos de la vida, la Secretaría promoverá y fomentará la cultura de la dignidad y respeto de las personas con discapacidad, a través de acciones y campañas de sensibilización y concientización.
 
@@ -375,9 +375,9 @@ Las autoridades competentes en materia de obra pública se abstendrán de autori
 
 Para efectos de los anteriores artículos, el Ejecutivo Estatal y los ayuntamientos, en sus respectivos ámbitos de competencia, emitirán los reglamentos urbanísticos y arquitectónicos con las normas básicas a que se ajustarán los proyectos, tanto públicos como privados, así como las consecuentes sanciones a que se harán acreedores en caso de incumplimiento.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 La Secretaría promoverá la adecuación de las instalaciones del Gobierno del Estado y de los ayuntamientos, destinadas a brindar servicios de salud, educación, administración y procuración de justicia, actividades deportivas, culturales, recreativas o sociales, las que deberán contar con las condiciones de accesibilidad y señalización necesarias a fin de facilitar el tránsito, desplazamiento y uso de estos espacios por las personas con discapacidad.
 
@@ -405,15 +405,15 @@ IV. Celebrar convenios para el otorgamiento de descuentos a las personas con dis
 
 Los estacionamientos de uso público deberán contemplar espacios exclusivos para vehículos que transporten o sean conducidos por personas con discapacidad físico-motora, ubicados inmediatamente a las entradas de las edificaciones o ascensores, en las cantidades que las normas al respecto establezcan.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Las autoridades en materia de transporte en coordinación con la Secretaría, establecerán programas permanentes de orientación y capacitación a los transportistas y choferes del servicio público y privado, con objeto de brindar una atención adecuada a los usuarios con algún tipo de discapacidad.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 La Secretaría implementará de manera conjunta con las autoridades competentes, el diseño o instrumentación permanente de programas y campañas de educación vial y cortesía urbana, encaminados a motivar los hábitos de respeto hacia las personas con discapacidad en su tránsito por la vía pública y en lugares de acceso al público, de conformidad con la legislación aplicable, vigilando que se emplee la terminología adecuada para referirse a las personas con discapacidad, evitando el uso de un lenguaje que pueda interpretarse como ofensivo.
 
@@ -429,9 +429,9 @@ Las personas con discapacidad tienen derecho a una vivienda digna, por ello se p
 
 La Secretaría apoyará a las personas con discapacidad que lo requieran y soliciten en sus gestiones ante los organismos públicos federales competentes, para la obtención de créditos o subsidios para la adquisición, construcción o remodelación de vivienda.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 La Secretaría y las demás dependencias y entidades de la Administración Pública Estatal, así como los gobiernos municipales, en sus respectivos ámbitos, vigilarán el cumplimiento de las disposiciones en materia de accesibilidad, desarrollo urbano y vivienda.
 
@@ -459,9 +459,9 @@ La (sic) autoridades involucradas adoptarán las medidas pertinentes para que la
 
 Las personas con discapacidad tendrán derecho, en igualdad de condiciones con las demás, al reconocimiento y el apoyo de su identidad cultural y lingüística específica, incluida la lengua de señas y la cultura de los sordos; las autoridades competentes vigilarán el cumplimiento de este derecho.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
 
 A fin de que las personas con discapacidad puedan participar en igualdad de condiciones con las demás, en actividades recreativas, de esparcimiento y deportivas, la Secretaría y las demás dependencias y entidades de la Administración Pública Estatal, así como los gobiernos municipales, adoptarán las medidas pertinentes para:
 
@@ -475,15 +475,15 @@ IV. Asegurar que los niños y las niñas con discapacidad tengan igual acceso co
 
 V. Asegurar que las personas con discapacidad tengan acceso a los servicios de quienes participan en la organización de actividades recreativas, turísticas, de esparcimientos y deportivas.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Las instancias competentes, en coordinación con la Secretaría, llevarán a cabo acciones para la inclusión e integración de las personas con discapacidad a la práctica deportiva, así como para otorgarles las facilidades administrativas, las ayudas técnicas, y apoyos humanos y financieros, para su participación a nivel local, nacional e internacional.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 La Secretaría promoverá el otorgamiento de incentivos, becas y demás apoyos necesarios para fomentar la capacidad creadora, artística, laboral, científica, deportiva, humana o de cualquier otra índole de las personas con discapacidad, así como la formación de grupos de lectura, teatro, música, pintura y demás actividades culturales recreativas y artísticas.
 
@@ -501,9 +501,9 @@ Las autoridades competentes deberán garantizar la libre expresión de la volunt
 
 #### Capítulo III · Del Desarrollo y la Asistencia Social
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
 
 Para asegurar la plena y efectiva inclusión social de las personas con discapacidad en el Estado, la Secretaría en coordinación con las autoridades competentes deberá:
 
@@ -531,21 +531,21 @@ Para efectos de garantizar la seguridad y la protección de las personas con dis
 
 #### Capítulo IV · Del Registro para la Atención a las Personas con Discapacidad
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Para los efectos de planeación, programación, ejecución, seguimiento y control de políticas públicas, la Secretaría deberá mantener un Registro Estatal de Personas con Discapacidad.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Las instituciones que conforman el Sistema de Salud del Estado de Tlaxcala, están obligados a reportar a la Secretaría el nacimiento de niños con algún tipo de discapacidad.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Las organizaciones sociales, deportivas, recreativas o de cualquier índole sin fines de lucro, constituidas por personas con discapacidad y por sus familiares y las personas jurídicas con o sin fines de lucro creadas para organizar y desarrollar actividades deportivas, culturales y recreativas, o brindar asistencias, atención, servicio, educación, formación y capacitación a personas con discapacidad, deben registrarse en la Secretaría, a efecto de insertarse en las políticas públicas. El reglamento de esta Ley establecerá las condiciones y modalidades de registro.
 
@@ -563,19 +563,19 @@ La certificación es un requisito ineludible para el goce de los beneficios y as
 
 La calificación y evaluación de la discapacidad responderá a criterios técnicos unificados y tendrá validez técnica ante cualquier organismo público. Asimismo, esta valoración no tendrá validez en juicio o asuntos de orden laboral, por accidentes de trabajo.
 
-*REFORMADA DENOMINACIÓN, P.O. 29 DE ABRIL DE 2024*
-
 #### Capítulo VI · De las atribuciones de la Secretaría para garantizar la inclusión y el desarrollo integral de las personas con discapacidad
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
+*REFORMADA DENOMINACIÓN, P.O. 29 DE ABRIL DE 2024*
 
 ###### Artículo 61.
 
-La Secretaría será la instancia encargada de planear, programar, coordinar y ejecutar acciones específicas que garanticen la inclusión y el desarrollo integral de las personas con discapacidad, para procurar el ejercicio pleno de sus derechos.
-
 *REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
+La Secretaría será la instancia encargada de planear, programar, coordinar y ejecutar acciones específicas que garanticen la inclusión y el desarrollo integral de las personas con discapacidad, para procurar el ejercicio pleno de sus derechos.
+
 ###### Artículo 62.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Son facultades y obligaciones de la Secretaría, las siguientes:
 

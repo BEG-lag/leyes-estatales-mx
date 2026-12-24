@@ -23,15 +23,15 @@ I.- Que a pesar de haberla ofrecido en venta al público a los precios oficiales
 
 II.- Que los artículos que almacene son para usos propios y en cantidad que no exceda a sus necesidades normales durante un mes.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 1947*
-
 ###### Artículo 2º.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 1947*
 
 El Departamento de Economía y Estadística del Gobierno del Estado queda facultado para solicitar, cuando lo juzgue conveniente y directamente o por conducto de las Autoridades Municipales respectivas, de los productores, almacenistas y comerciantes en general, informes sobre las cantidades de artículos de consumo necesario a que se refiere el artículo anterior, que tengan en su poder para su venta al público, quedando aquellos obligados a proporcionar tales informes dentro del término de diez días. La falta del informe solicitado será sancionada con multa de cincuenta a quinientos pesos”.
 
-*REFORMADO, G.O. 9 DE MARZO DE 1968*
-
 ###### Artículo 3º.
+
+*REFORMADO, G.O. 9 DE MARZO DE 1968*
 
 Se aplicará sanción de tres meses a dos años de prisión y multa de cincuenta a mil pesos, al que venda mercancías de las señaladas en los artículos anteriores, a precios que produzca para el vendedor un lucro inmoderado. La misma pena se impondrá a los que desobedezcan las disposiciones de la Autoridad, tendientes a controlar la venta de los artículos alimenticios a los precios oficiales.
 

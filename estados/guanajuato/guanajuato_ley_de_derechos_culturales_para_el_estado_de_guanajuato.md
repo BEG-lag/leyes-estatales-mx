@@ -159,9 +159,9 @@ IX. Utilizar las tecnologías de la información y las comunicaciones para el ej
 
 X. Los demás que en la materia se establezcan en la Constitución federal, en la Constitución local, en los tratados internacionales celebrados por el Estado Mexicano y ratificados por el Senado y en otras leyes.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 8.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Para garantizar el ejercicio de los derechos culturales, la Secretaría y los municipios, en el ámbito de su competencia, deberán establecer acciones que fomenten y promuevan los siguientes aspectos:
 
@@ -187,21 +187,21 @@ X. El acceso universal a la cultura aprovechando los recursos de las tecnología
 
 XI. La inclusión de personas y grupos en situación de discapacidad, en condiciones de vulnerabilidad o violencia en cualquiera de sus manifestaciones.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría y los municipios, en el ámbito de su competencia, promoverán el ejercicio de los derechos culturales de las personas con discapacidad con base en los principios de igualdad y no discriminación.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría y los municipios, en el ámbito de su competencia, desarrollarán acciones para investigar, conservar, proteger, fomentar, formar, enriquecer y difundir el patrimonio cultural tangible e intangible, favoreciendo la dignificación y respeto de las manifestaciones de las culturas originarias, mediante su investigación, difusión, estudio y conocimiento.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 11.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría regulará el resguardo del patrimonio cultural tangible e intangible e incentivará la participación de las organizaciones de la sociedad civil y pueblos originarios.
 
@@ -243,13 +243,13 @@ III. La Secretaría; y
 
 IV. Los organismos, instituciones o instancias municipales encargados de la ejecución de los programas y acciones culturales a desarrollar en el municipio.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 #### Capítulo II · Atribuciones de la Persona titular del Poder Ejecutivo del Estado
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 ###### Artículo 16.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Corresponde a la persona titular del Poder Ejecutivo del Estado:
 
@@ -355,13 +355,13 @@ X. Promover la conservación y, en su caso, la construcción de teatros, auditor
 
 XI. Informar a la sociedad del programa municipal, destacando sus objetivos y estrategias para la difusión, promoción, fomento e investigación de la cultura, así como las evaluaciones a través de los medios de comunicación disponibles que garanticen su difusión.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 #### Capítulo IV · CONSEJO
 
-*SECCIÓN DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2024*
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 ##### Sección Primera · derogada
+
+*SECCIÓN DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 ###### Artículo 20.
 
@@ -385,9 +385,9 @@ DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2024
 
 ##### Sección Segunda · Consejo
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 25.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El Consejo es el órgano de vinculación, consulta y auxiliar de la Secretaría, el cargo de sus integrantes será de naturaleza honorífica, por lo que no recibirán retribución, emolumento o compensación alguna por el desempeño de sus funciones y estará integrado por:
 
@@ -481,9 +481,9 @@ IV. El quórum legal se reunirá con la asistencia de la mitad más uno de sus i
 
 V. Las decisiones se tomarán por mayoría de votos. En caso de empate, el Presidente del Consejo tendrá voto dirimente, razonando la decisión que en su caso emita.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 29.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Para presidir el Consejo se requiere:
 
@@ -491,9 +491,9 @@ I. Ser ciudadano mexicano en ejercicio de sus derechos y no formar parte de la a
 
 II. Tener experiencia socialmente reconocida en la promoción, difusión o fomento de actividades artísticas o culturales.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 30.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Quien presida el Consejo tendrá las siguientes atribuciones:
 
@@ -509,9 +509,9 @@ IV. Proponer al Consejo a las personas físicas y morales, merecedoras de recono
 
 V. Establecer las medidas para guardar el orden en las sesiones.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 31.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría Técnica del Consejo, corresponde a la persona titular de la Secretaría, quien tendrá y ejercerá las atribuciones siguientes:
 
@@ -531,9 +531,9 @@ VI. Certificar los acuerdos, resoluciones y demás documentación que emita el C
 
 VII. Las demás que le confiera el reglamento interior de la Secretaría.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El control y vigilancia de la Secretaría estará a cargo de un órgano interno de control, el cual será el responsable de controlar, vigilar, fiscalizar y evaluar el uso de los recursos materiales y financieros de la Secretaría, a fin de determinar su uso correcto y será competente para aplicar la normatividad en materia de responsabilidades administrativas.
 
@@ -553,9 +553,9 @@ Las autoridades competentes promoverán la incorporación de contenidos cultural
 
 Se fomentará la realización de acciones de cultura en toda la entidad, a fin de cumplir la cobertura de la educación cultural a todos sus habitantes y proporcionará el fortalecimiento de la misma, a través de los medios a su alcance.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo del Estado y los municipios, fomentarán investigaciones y promoverán programas para el desarrollo de procedimientos que permitan preservar, promover y difundir la cultura en sus distintas manifestaciones. Para ello, se podrán celebrar convenios con instituciones del sector social y privado, investigadores y especialistas de la materia.
 
@@ -593,9 +593,9 @@ Cuando la cultura indígena o local, comprenda, por su ubicación, más de un mu
 
 El Estado y los municipios, destinarán un lugar adecuado para la exhibición, y en su caso, venta de productos artesanales, que produzcan los grupos indígenas y locales.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría promoverá la difusión de esta Ley en las lenguas vivas de los pueblos originarios del Estado.
 
@@ -603,9 +603,9 @@ La Secretaría promoverá la difusión de esta Ley en las lenguas vivas de los p
 
 #### Capítulo I · Fondo Estatal para la Cultura y las Artes
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El Fondo Estatal es el mecanismo financiero de la Secretaría para apoyar a la comunidad de creadores y artistas para realizar proyectos creativos e innovadores en las distintas disciplinas artísticas; estimular su proceso de formación; el rescate, promoción, difusión, preservación, desarrollo, investigación y gestión de la cultura, y demás obras y acciones que permitan cumplir ampliamente el objeto de la Ley.
 
@@ -633,9 +633,9 @@ III. Donaciones, herencias, legados y aportaciones realizadas por personas físi
 
 #### Capítulo II · Reconocimientos y Estímulos para la Cultura y las Artes
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría expedirá las bases para el funcionamiento y ejercicio del Fondo Estatal, en las que se establecerán las condiciones para otorgar en favor de personas físicas o morales, reconocimientos, becas y estímulos en general, por su contribución al rescate, promoción, difusión, preservación, desarrollo, investigación y gestión de la cultura.
 
@@ -655,9 +655,9 @@ Las condiciones referidas en el artículo anterior deberán ser publicadas en el
 
 El Gobierno Estatal, a través de los medios de comunicación con que cuente, apoyará la difusión cultural, mediante la producción, distribución, transmisión y emisión de programas de expresión e información cultural.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría, promoverá la coordinación con los diversos medios de comunicación electrónica y escrita, con el propósito de fomentar que sus programas y espacios de divulgación, contribuyan a elevar el nivel cultural de la población, bajo los principios y objetivos establecidos en la presente Ley.
 
@@ -665,29 +665,29 @@ La Secretaría, promoverá la coordinación con los diversos medios de comunicac
 
 #### Capítulo I · Participación social
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría y los municipios conformarán la participación corresponsable de la sociedad civil en la planeación y evaluación de la política pública en materia cultural.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría celebrará los convenios de colaboración para la ejecución de la política pública en la materia e impulsará una cultura cívica que fortalezca la participación de la sociedad civil en los mecanismos que se creen para tal efecto.
 
 #### Capítulo II · Participación del sector privado
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría en coordinación con las dependencias y entidades de la administración pública estatal y los municipios promoverá y concertará con el sector privado los convenios para la investigación, conservación, promoción, protección y desarrollo del patrimonio cultural.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría celebrará los convenios de colaboración entre los municipios y el sector privado, para promover campañas de sensibilización, difusión y fomento sobre la importancia de la participación de los diferentes sectores de la población en la conservación de los bienes inmateriales y materiales que constituyan el patrimonio cultural, conforme a los mecanismos de participación que se creen para tal efecto.
 

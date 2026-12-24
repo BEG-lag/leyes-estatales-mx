@@ -31,17 +31,17 @@ II. Establecer las bases generales de coordinación entre las autoridades Federa
 
 III. Fijar las condiciones generales para la profesionalización y servicio de carrera del personal e instituciones preventivas de seguridad pública del Estado y de los Municipios.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2021*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2021*
 
 De conformidad a la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León y la Ley General del Sistema Nacional de Seguridad Pública, se crea el Sistema Integral de Seguridad Pública para el Estado de Nuevo León, el cual forma parte del Sistema Nacional de Seguridad Pública, con el objeto de armonizar los distintos ámbitos de intervención que realizan las instituciones de seguridad pública del Estado y de los Municipios, en el marco de sus respectivas atribuciones y competencias, con el propósito de cumplir con el objeto de la Ley y fines de la seguridad pública.
 
 En los términos del Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, las instituciones de seguridad pública serán de carácter civil, disciplinado y profesional y sus elementos deberán desempeñarse con respeto a los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -189,9 +189,9 @@ IV. Las demás instancias auxiliares.
 
 d) Atención especializada a mujeres víctimas de violencia o delito.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2017*
 
 Son instituciones auxiliares de las Instituciones Policiales, en materia de seguridad pública:
 
@@ -345,9 +345,9 @@ XI. Los programas municipales; y
 
 XII. Los determinados por el Consejo de Coordinación.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2026*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2026*
 
 El Instituto pondrá a consideración del Consejo de Coordinación y de los Consejos Municipales e Intermunicipales el Programa Estatal para su respectiva validación; y será sometido a la aprobación del Ejecutivo del Estado y posteriormente publicado en el Periódico Oficial. Este Programa se revisará y evaluará anualmente y deberá considerarse en la asignación presupuestaria correspondiente.
 
@@ -387,9 +387,9 @@ Las autoridades de Seguridad Pública del Estado y de los Municipios llevarán a
 
 El Instituto contará con un órgano interno que tendrá como propósito evaluar el funcionamiento de las instituciones de seguridad pública del Estado, de los Municipios y de la Universidad.
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2016*
 
 La evaluación Institucional, también podrá realizarse por organismos ajenos al servicio público, sean del sector privado, social o académico, del ámbito nacional o internacional, que acrediten previa y fehacientemente contar con los conocimientos e instrumentos necesarios para garantizar el uso de las metodologías y técnicas de aplicación apropiadas a los fines que se pretenden alcanzar.
 
@@ -477,9 +477,9 @@ La coordinación se hará en los términos del Artículo 21, décimo párrafo, d
 
 Cuando las acciones conjuntas sean para perseguir delitos, se cumplirán sin excepción los requisitos previstos en los ordenamientos constitucionales y legales, así como en los convenios aplicables.
 
-*ADICIONADO, P.O. 21 DE JUNIO DE 2017*
-
 ###### Artículo 32 Bis.
+
+*ADICIONADO, P.O. 21 DE JUNIO DE 2017*
 
 La Secretaría de Seguridad Pública del Estado y los municipios en conjunto con la federación llevarán un padrón de aficionados violentos o que hayan participado en riñas dentro de los espectáculos deportivos, mismos que se incorporarán a la base de datos del Sistema Nacional de Seguridad, cuya confidencialidad se realizará de conformidad a la Ley de la materia.
 
@@ -497,9 +497,9 @@ El organizador o los organizadores del evento serán responsables del tratamient
 
 Los datos personales, imágenes y las videograbaciones únicamente se conservarán en cuanto sea preciso para la investigación de los incidentes que hubieran podido producirse como consecuencia de la celebración del espectáculo deportivo.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2018*
-
 ###### Artículo 32 bis 1.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2018*
 
 Además de lo establecido en el artículo anterior, el municipio procurará otorgar las medidas de vigilancia y seguridad necesarias de los grupos de personas que recorren en vehículos o camiones a los estadios o lugares en donde se celebren competencias deportivas, así como establecer estrategias para que estos recorridos no entorpezcan la vialidad.
 
@@ -509,17 +509,17 @@ La Seguridad Pública tendrá la obligación de brindar las facilidades necesari
 
 Los elementos de las corporaciones de Seguridad Pública deberán en todo momento observar un trato respetuoso con todas las personas, debiendo abstenerse de todo acto arbitrario y de limitar ilegalmente las acciones o manifestaciones en vías o espacios públicos, que, en ejercicio de sus derechos constitucionales, con carácter pacífico y respetando el derecho al libre tránsito de los demás, realice la población.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 32 Bis 2.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Dentro de los eventos a que se refiere el artículo anterior deberá haber una coordinación institucional entre las autoridades competentes del Estado, y del municipio donde se efectúe dicho evento.
 
 Para prevenir y atender cualquier acción que se suscite a las afueras o alrededores del evento se podrán utilizar los medios tecnológicos de la información y comunicación que tiene a su disposición la Secretaría de Seguridad Pública Estatal y Municipal que corresponda para monitorear cualquier hecho de violencia que se suscite y poder identificar los factores que lo ocasionaron.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 32 Bis 3.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Las autoridades correspondientes, contarán con protocolos de acción, reacción y contingencia, articulado entre los cuerpos de auxilio, los cuerpos de seguridad pública del Estado y los Municipios en cuestión, y los cuerpos de seguridad privada que estén al interior y exterior del inmueble donde se lleve cabo el evento para la debida atención y cuidado de los asistentes.
 
@@ -637,9 +637,9 @@ VII. Administrar y sistematizar los instrumentos de información del Registro Es
 
 VIII. Las demás que le instruya el Consejo de Coordinación o su Presidente.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2025*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 30 DE ABRIL DE 2025*
 
 El Consejo de Coordinación tendrá las siguientes atribuciones:
 
@@ -803,9 +803,9 @@ Cuando para la realización de acciones conjuntas se comprendan materias que reb
 
 #### CAPÍTULO CUARTO · DE LA COORDINACIÓN CON LAS INSTANCIAS AUXILIARES
 
-*REFORMADO, P.O. 01 DE ABRIL DE 2016*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 01 DE ABRIL DE 2016*
 
 Las empresas e instituciones que presten servicios de video vigilancia y seguridad privada, deberán coordinarse con la Secretaría y con las autoridades municipales competentes, en los términos que prevén este ordenamiento y la correspondiente Ley de la materia.
 
@@ -821,9 +821,9 @@ Las demás organizaciones del sector público que no se encuentren establecidas 
 
 DE LOS SERVIDORES PÚBLICOS
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las autoridades competentes del Estado dictarán las medidas conducentes para brindar los elementos necesarios para la protección que en su caso resulte necesaria a los siguientes servidores públicos estatales:
 
@@ -843,9 +843,9 @@ VI. Todo aquel que realice actividades relacionadas con la seguridad pública, p
 
 Para los efectos de las disposiciones contenidas en este Capítulo, se entiende por elementos necesarios a la designación que se haga, en el número que sea indispensable, de elementos policiales del Estado y de los Municipios, para brindar la seguridad y protección del servidor público y a la correspondiente asignación del armamento, municiones, equipo táctico y de comunicación, vehículos, bienes, instrumentos u objetos que faciliten dicha medida, lo anterior en los términos del presupuesto respectivo, bajo los principios de optimización de recursos, humanos, materiales y financieros y de conformidad con el Reglamento que para tal efecto emita el Titular del Poder Ejecutivo del Estado o el Ayuntamiento que corresponda.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 El Presidente del Tribunal Superior de Justicia del Estado podrá solicitar las medidas de protección a que se refiere esta Ley, para la asignación de la protección necesaria para los Magistrados y Jueces que conozcan asuntos en materia penal, incluidos los de narcomenudeo, brindándoles los elementos necesarios cuando se presenten circunstancias de riesgo por motivos de su función que amenacen su tranquilidad, o bien, cuando en el ejercicio de sus atribuciones tomen conocimiento de asuntos que por su naturaleza y particularidades específicas son o puedan ser víctimas de represión o de amenazas que afecten el correcto desempeño de sus atribuciones y la libertad para la toma de decisiones.
 
@@ -853,9 +853,9 @@ La solicitud de protección deberá ser por escrito para que las autoridades com
 
 La protección se otorgará durante el tiempo en el cual persistan las circunstancias de riesgo o durante el tiempo en que conozcan de los casos a que se refiere el párrafo primero de este artículo, sin exceder en todos los casos de dos años.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las autoridades de Seguridad Pública de los Municipios dictarán las medidas y providencias para brindar los elementos necesarios para la protección de:
 
@@ -867,9 +867,9 @@ III. Todo aquel servidor público municipal que en razón de su empleo, cargo o 
 
 Lo anterior con cargo al erario municipal, para lo cual deberán efectuarse las previsiones correspondientes en el presupuesto anual del municipio respectivo, bajo los principios de optimización de recursos, humanos, materiales y financieros y de conformidad las disposiciones reglamentarias que para tal efecto emita el Ayuntamiento que corresponda.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 De acuerdo a la naturaleza del riesgo, de la amenaza recibida o bien por las funciones que desempeña, también tendrán derecho a recibir las medidas de protección y seguridad el cónyuge del servidor público y los familiares en línea recta descendente hasta el primer grado, durante el mismo período de tiempo en que la reciba el servidor público.
 
@@ -901,29 +901,29 @@ DE LA INFORMACIÓN ESTATAL DE SEGURIDAD PÚBLICA
 
 ##### SECCIÓN PRIMERA · DE LAS DISPOSICIONES GENERALES
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 57 Bis.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 La información estatal de seguridad pública tiene por objeto conocer, georeferenciar y comprender el fenómeno delictivo y sus consecuencias, para lograr un combate más eficaz, a través de los estudios, informes, registros, cifras, datos e indicadores que se generan por las diversas autoridades de las Instituciones de Seguridad Pública y demás instancias auxiliares, relacionadas con el objeto y fines de este ordenamiento.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 57 Bis 1.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 Reglamentariamente se señalarán los lineamientos relativos a los instrumentos, criterios y procedimientos que permitan el acopio y procesamiento de datos con el propósito de obtener estadísticamente la incidencia criminológica, su volumen, extensión e impacto social y su ubicación geográfica, para comprender la problemática de seguridad pública en el Estado.
 
 Así mismo, le corresponde a las autoridades municipales regular e instrumentar los procesos para sistematizar la información de seguridad pública, en el marco de sus atribuciones y competencias y con apego a las disposiciones contenidas en este ordenamiento.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 57 Bis 2.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 La estadística delictiva describe el desenvolvimiento del delito y de las infracciones administrativas durante un período de tiempo determinado. La estadística delictiva geográfica tiene por objeto visualizar de manera automatizada, en mapas digitales e interactivos, los datos, cifras e indicadores que permitan describir el comportamiento delictivo y de infracciones administrativas en un período de tiempo determinado, incluyendo su referencia espacial, temporal y su evolución.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 57 Bis 3.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 La estadística delictiva geográfica tiene como propósito:
 
@@ -947,15 +947,15 @@ IX. Generar indicadores que faciliten la planeación estratégica y la toma de d
 
 X. Graficar la información que se genera con la realización de estudios o encuestas de victimización.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 57 Bis 4.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 El Instituto realizará y promoverá estudios de investigación criminológica con el propósito de facilitar la comprensión del fenómeno delictivo, de las conductas antisociales y de las infracciones administrativas. Así mismo, establecerá los lineamientos para la aplicación de encuestas de victimización y de técnicas específicas para la cuantificación de delitos no denunciados ni reportados a las Instituciones Policiales.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2026*
-
 ###### Artículo 57 Bis 5.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2026*
 
 El Instituto realizará de manera proactiva estudios de investigación criminológica y psicológica con el propósito de facilitar acciones afirmativas en prevención de violencia y delitos en contra de las mujeres.
 
@@ -1049,35 +1049,35 @@ P.O. 28 DE OCTUBRE DE 2010)
 
 DEL SISTEMA ÚNICO DE INFORMACIÓN CRIMINAL
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 El Estado y los Municipios, serán responsables de integrar y actualizar el Sistema Único de Información Criminal, con la información que generen las Instituciones de Procuración de Justicia e Instituciones Policiales, que coadyuve a salvaguardar la integridad y derechos de las personas, así como preservar las libertades, el orden y la paz públicos, mediante la prevención, persecución y sanción de las infracciones y delitos, así como la reinserción social del delincuente y del adolescente.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 1.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 Dentro del Sistema Único de Información Criminal se integrará una base estatal de datos de consulta obligatoria en las actividades de las Instituciones de Seguridad Pública, sobre personas remitidas, indiciadas, procesadas o sentenciadas, donde se incluyan su perfil criminológico, medios de identificación, recursos y modos de operación.
 
 Esta base estatal de datos se actualizará permanentemente y se conformará con la información que aporten las Instituciones de Seguridad Pública, relativa a las investigaciones, procedimientos penales, órdenes de detención y aprehensión, procesos penales, sentencias o ejecución de penas.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 2.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones de Procuración de Justicia podrán reservarse la información que ponga en riesgo alguna investigación, conforme a las disposiciones aplicables, pero la proporcionarán al Sistema Único de Información Criminal inmediatamente después que deje de existir tal condición.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 3.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 El Sistema Estatal de Información Penitenciaria es la base de datos que, dentro del Sistema Único de Información Criminal, contiene, administra y controla los registros de la población penitenciaria del Estado.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 4.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 La base de datos deberá contar, al menos, con el reporte de la ficha de identificación personal de cada interno a través de métodos biométricos, antropométricos y dactilares, debiendo agregarse los estudios técnicos interdisciplinarios, datos de los procesos penales y demás información necesaria para la integración de dicho sistema.
 
@@ -1087,15 +1087,15 @@ P.O. 28 DE OCTUBRE DE 2010)
 
 DEL REGISTRO ADMINISTRATIVO DE DETENCIONES
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 5.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 Los agentes policiales que realicen detenciones, deberán dar aviso administrativo de inmediato a la Secretaría de la detención, a través del Informe Policial Homologado.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 6.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 El registro administrativo de la detención deberá contener, al menos, los datos siguientes:
 
@@ -1111,9 +1111,9 @@ V. Nombre de quien o quienes hayan intervenido en la detención. En su caso, ran
 
 VI. Lugar a donde será trasladado el detenido.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 7.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones Policiales deberán actualizar la información relativa al registro, tan pronto reciba a su disposición al detenido, recabando lo siguiente:
 
@@ -1133,9 +1133,9 @@ VII. Identificación antropométrica; y
 
 VIII. Otros medios que permitan la identificación del individuo.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 8.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 La información capturada en el Registro Administrativo de Detenciones será obligatoria, confidencial y reservada. A la información contenida en el registro sólo podrán tener acceso:
 
@@ -1149,9 +1149,9 @@ Al servidor público que quebrante la reserva del Registro o proporcione informa
 
 Las mismas sanciones se aplicarán al servidor público que incumpla con el procedimiento del registro e identificación.
 
-*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 61 Bis 9.
+
+*ADICIONADO P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones de Seguridad Pública serán responsables de la administración, guarda y custodia de los datos que integran este registro; su violación se sancionará de acuerdo con las disposiciones previstas en el Código Penal para el Estado de Nuevo León.
 
@@ -1237,9 +1237,9 @@ Las órdenes de aprehensión o arresto administrativo se notificarán cuando no 
 
 La Secretaría, inscribirá y mantendrá actualizado en el Registro los datos relativos a los integrantes de las autoridades de Seguridad Pública del Estado y de los Municipios, en los términos de esta Ley y el Reglamento y verificará que la misma se integre en el Registro Nacional del Personal de Seguridad Pública, previsto en la Ley Federal de la materia.
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2016*
 
 Para los efectos de la fracción II del Artículo 65 la Secretaría verificará que la Universidad cuente con los registros actualizados del personal de Seguridad Pública del Estado y de los Municipios, mediante la expedición de Certificado con efectos de Patente Policial.
 
@@ -1425,9 +1425,9 @@ La prevención social del delito tiene como propósito reducir los factores crim
 
 La prevención comunitaria del delito tiene por objeto promover la participación de la comunidad, en acciones tendientes a mejorar las condiciones de seguridad de su entorno y al desarrollo de prácticas que fomenten una cultura de prevención, autoprotección, de la denuncia ciudadana y de la solución de los conflictos a través del diálogo y la negociación.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La prevención del delito realizada por las Instituciones Policiales tiene por objeto promover, mediante un diagnóstico de la problemática delictiva en el territorio del Estado y de los Municipios, incentivos que procuren modificar el ambiente físico para dificultar las diferentes manifestaciones de los delitos y de las infracciones administrativas así como reducir su incidencia.
 
@@ -1457,9 +1457,9 @@ Los programas tenderán a lograr un efecto multiplicador fomentando la participa
 
 Las autoridades de Seguridad Pública del Estado, de los Municipios y sus instancias auxiliares promoverán la protección de las personas y de sus bienes en todos sus aspectos y deberán incluir acciones a favor de personas con capacidades diferentes, menores de edad y las que se encaminen a salvaguardar los derechos de personas que en razón de su sexo, preferencia sexual, edad, condición social, religiosa o étnica sean objeto de discriminación o rechazo.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2026*
-
 ###### Artículo 93 Bis.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2026*
 
 Las autoridades de seguridad pública del Estado y de los Municipios promoverán en sus programas de prevención del delito, acciones coordinadas con la Secretaría de Educación para que los planteles escolares cuenten con sistemas de video vigilancia que podrán estar vinculados al Centro de Coordinación Integral, Control, Comando, Comunicaciones y Cómputo del Estado y los de los municipios.
 
@@ -1487,9 +1487,9 @@ III. Los Comités de Participación Comunitaria; y
 
 IV. Cualesquier organismo o institución del sector público, privado, social, empresarial o académico que se relacione con el objeto de este Título.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2026*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2026*
 
 La participación ciudadana para la seguridad pública tiene por objeto promover, fomentar, difundir, discutir, analizar y evaluar aspectos vinculados con la prevención del delito, la cultura de la legalidad, de la denuncia ciudadana, la protección o autoprotección del delito, el civismo práctico y en general, cualquier actividad que se relacione con la materia de esta Ley, buscando sensibilizar a la ciudadanía sobre la importancia de colaborar, ya sea de manera individual u organizada, con las autoridades para el cumplimiento del objeto y fines que en la misma se establecen.
 
@@ -1737,9 +1737,9 @@ DE LAS INSTITUCIONES POLICIALES
 
 #### CAPÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 120.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 El presente Título tiene por objeto establecer las bases para la organización y funcionamiento de las corporaciones de la Policía Estatal y de la Policía y Tránsito Municipales.
 
@@ -1747,15 +1747,15 @@ Se regirán, además, por este título, los elementos de vigilancia y custodia d
 
 La organización y funcionamiento de los Agentes de Policía Ministerial se regirán de acuerdo a sus propias normas.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 121.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 En los términos del Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, el servicio que proporcionen las corporaciones de la Policía Estatal y de la Policía y Tránsito Municipales, así como la actuación los elementos de vigilancia y custodia de los establecimientos penitenciarios, centros de detención preventiva y del Centro de Internamiento para Adolecentes Infractores se regirán por los principios de legalidad, objetividad, eficiencia, profesionalismo y honradez, respetando invariablemente los derechos humanos.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 122.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Son autoridades de las Instituciones Policiales reguladas por este Título:
 
@@ -1785,9 +1785,9 @@ Al Titular del Poder Ejecutivo del Estado le compete proteger la seguridad de la
 
 Las autoridades competentes del Estado podrán solicitar a los concesionarios de telefonía móvil la difusión de los boletines o alertas que emitan para la búsqueda y localización de las personas desaparecidas o no localizadas, con base en los convenios de colaboración que para tal efecto se celebren.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 En congruencia con los ámbitos de intervención y de la consecución de los fines que en materia de seguridad pública establece esta Ley, las Instituciones Policiales reguladas en este Título tendrán cuando menos las siguientes funciones:
 
@@ -1801,21 +1801,21 @@ La función de investigación sobre la comisión de los delitos corresponde al M
 
 La función de la investigación para disuasión y prevención de los delitos y demás infracciones administrativas corresponde a la Policía Estatal y municipales.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2010*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2010*
 
 La Policía Municipal estará bajo el mando del Presidente Municipal, en los términos que prevé el Artículo 115 fracción VII de la Constitución Política de los Estados Unidos Mexicanos; sin embargo, deberá acatar las órdenes que, de acuerdo con lo establecido en la Ley Reglamentaria de la fracción XVIII del Artículo 85 de la Constitución Política del Estado Libre y Soberano de Nuevo León, le transmita el Titular del Ejecutivo Estatal en casos de fuerza mayor o alteración grave del orden público.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 125.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El Ejecutivo del Estado podrá celebrar convenios con los Municipios del Estado, previa aprobación de los Ayuntamientos correspondientes, para que a solicitud de éstos de manera directa las autoridades de Seguridad Pública del Estado se hagan cargo de manera temporal de la prestación del servicio público de policía, o bien se preste coordinadamente entre ambos niveles de gobierno, conforme a las prescripciones que prevé esta Ley y en los términos del convenio respectivo.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2026*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2026*
 
 Las Instituciones Policiales deberán desempeñar sus actividades en condiciones que hagan visible y notoria su identidad y presencia, portando el uniforme respectivo, las insignias, la identificación, y en su caso, la cámara corporal correspondiente. Los vehículos deberán estar plenamente identificados con los emblemas oficiales y los números de identificación de unidad.
 
@@ -1827,13 +1827,13 @@ Sólo los elementos de las Instituciones Policiales Estatales que ejerzan técni
 
 Los funcionarios o servidores públicos que contraviniendo esta disposición, ejerzan funciones que no les correspondan, serán sancionados conforme al Código Penal vigente en el Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE ENERO DE 2013*
-
 #### CAPÍTULO SEGUNDO · DE LAS INSTITUCIONES POLICIALES DEL ESTADO
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE ENERO DE 2013*
 
 ###### Artículo 127.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 A las Instituciones Policiales del Estado les corresponde el uso legitimo de la fuerza pública, en todo el territorio del Estado, para la conservación del orden, la paz, la tranquilidad pública, la prevención de conductas delictivas e infracciones administrativas, así como ejercer acciones de intervención, control, reacción y custodia, frente a hechos que afecten o puedan afectar la seguridad pública, particularmente tratándose de delitos de alta reincidencia, de alto impacto social o que la ley penal califica de graves.
 
@@ -1877,9 +1877,9 @@ c) Inteligencia: consistente en que la policía, como resultado de la investigac
 
 d) Tecnológica: que consiste en que la policía, para el desempeño de sus funciones se vincula de manera estrecha con el Centro de Coordinación Integral, de Control, Comando, Comunicaciones y Cómputo del Estado, mismo que desempeña la utilización e implementación de las tecnologías de la información y comunicación, abasteciendo a las Instituciones Policiales de la información y medios tecnológicos requeridos para el desarrollo de sus funciones, facilitando la mejora continua en la prestación de los servicios.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las Instituciones Policiales del Estado, ejercerán entre otras las siguientes atribuciones:
 
@@ -1905,9 +1905,9 @@ IX. Promover, con el ejemplo, una cultura de la legalidad, de la denuncia ciudad
 
 X. Las demás que establezcan las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La investigación para la prevención de los delitos es el conjunto sistematizado de acciones y procedimientos encaminados a la planeación, obtención, procesamiento y aprovechamiento de la información, con el propósito exclusivo de evitar la comisión de delitos, con base en los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos.
 
@@ -1919,9 +1919,9 @@ Las labores de investigación para la prevención, invariablemente, deberán aju
 
 DE LAS INSTITUCIONES POLICIALES DE LOS MUNICIPIOS
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las Instituciones Policiales de los Municipios adoptarán, en su ámbito territorial, un esquema de organización y funcionamiento para la consecución del orden, la paz y tranquilidad públicos; previniendo los delitos y las infracciones administrativas de acuerdo a la normatividad aplicable. Para ello, desplegarán acciones de proximidad, comunicación y participación directa con los ciudadanos.
 
@@ -1929,9 +1929,9 @@ Las Instituciones Policiales de los Municipios adoptarán, en su ámbito territo
 
 Para lograr los fines descritos en este artículo, las Instituciones Policiales de los Municipios podrán auxiliarse con las figuras previstas en la fracción V del Artículo 7 del presente ordenamiento.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 131.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La Policía de los Municipios, tendrá las atribuciones siguientes:
 
@@ -1981,9 +1981,9 @@ XVIII. Implementar protocolos de actuación para la atención de crisis psicoló
 
 XIX. Las demás que señale esta Ley.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Para el cumplimiento de las disposiciones contenidas en esta Ley, en los términos del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos, la Policía Municipal en el ámbito de sus atribuciones, deberá sujetarse a los siguientes principios de organización y funcionamiento:
 
@@ -2023,27 +2023,27 @@ a) Fomentar entre la comunidad el respeto irrestricto a los Derechos Humanos; y
 
 b) Promover una cultura de la legalidad, de la denuncia ciudadana y de la prevención o autoprotección del delito.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La Universidad deberá incorporar en los programas de formación, capacitación, actualización, promoción, desarrollo, especialización y alto mando, para los integrantes de las Instituciones Policiales, los principios de organización y funcionamiento previstos en el Artículo 132 de esta Ley.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Le corresponde a los Ayuntamientos de los Municipios expedir la reglamentación que contenga las disposiciones jerárquicas, de estructura normativa, operativas, administrativas, principios de organización y funcionamiento, de organización territorial, mandos administrativos y operativos, patrullaje, vigilancia, dirección y disciplina del régimen interno de la Policía Municipal, con sujeción a las disposiciones contenidas en esta Ley.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 135.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones Policiales de los Municipios de Monterrey, Guadalupe, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina, Apodaca, General Escobedo, Santiago, Juárez, Cadereyta Jiménez y García, Nuevo León, y la Secretaría; se coordinarán en un esquema intermunicipal denominado como Policía Metropolitana o por sus siglas METROPOL, con el objeto de diseñar en conjunto las estrategias operativas para prevenir y controlar conductas delictivas o infracciones administrativas que afectan la paz, el orden y la tranquilidad pública de sus habitantes, coordinándose con las autoridades del sistema de Seguridad Pública del Estado o de la Federación, según corresponda, para ejercer funciones de intervención, control o de reacción frente a delitos de alto impacto social o que la legislación penal califica de graves.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2021*
-
 ###### Artículo 135 BIS.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2021*
 
 Las Policías de los Municipios de Monterrey, Guadalupe, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina, Apodaca, General Escobedo, Santiago, Juárez, Cadereyta Jiménez y García, se coordinarán con las instituciones de procuración de justicia a través de la Policía Metropolitana de lnvestigación o por sus siglas PMl, con el objeto de establecer los principios y las reglas en la investigación de los delitos.
 
@@ -2057,9 +2057,9 @@ Serán las autoridades municipales quienes determinen, mediante convenio y con a
 
 En dicho convenio se deberá prever la determinación de reglas operativas para la identificación, clasificación y formas de intervención en situaciones de alerta o contingencias y los términos y condiciones en que habrá de coordinarse con las autoridades de seguridad pública del Estado.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 137.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las demás Instituciones Policiales de los Municipios podrán constituirse en instancias de Coordinación Intermunicipal Regional, con sujeción a las disposiciones contenidas en este ordenamiento.
 
@@ -2069,23 +2069,23 @@ Las demás Instituciones Policiales de los Municipios podrán constituirse en in
 
 DE LAS FUNCIONES COMPLEMENTARIAS
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Son atribuciones básicas de las Instituciones Policiales Estatales y Municipales las descritas en los artículos 128 y 131 de esta ley, respectivamente.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las Instituciones Policiales Estatales y Municipales podrán prestar, sin menoscabo de sus atribuciones básicas descritas en el artículo anterior, las funciones complementarias que se describen en este capítulo.
 
 La prestación de las funciones complementarias deberá seguir en todo caso las bases y condiciones que se establecen para cada una de ellas.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La vigilancia específica en barrios, colonias, fraccionamientos, comunidades o sectores urbanos delimitados, se otorgará previa formación de un comité ciudadano integrado por residentes del sector y cumpliendo los requisitos que al efecto se establezcan.
 
@@ -2093,35 +2093,35 @@ La vigilancia específica en barrios, colonias, fraccionamientos, comunidades o 
 
 La Guardia Municipal o Guardia Auxiliar a que se refiere la fracción V del artículo 7 de este ordenamiento, estará facultada para realizar las funciones de vigilancia a que se refiere el párrafo anterior. El Reglamento de Guardias Municipales, o de Guardias Auxiliares, establecerá las condiciones en las cuales éstas podrán funcionar sin la previa formación de un Comité Ciudadano.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 141.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La vigilancia en sitios y edificios públicos que por su naturaleza requieran de resguardo y protección, se concederá previo análisis de riesgo de las instalaciones a resguardar y con absoluto respeto a los ámbitos de competencia de cada Institución Policial.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La vigilancia de espectáculos públicos o de eventos cuya concurrencia masiva de personas requieran de protección, resguardo y aseguramiento, se otorgará en proporción a la naturaleza de las instalaciones y riesgos potenciales.
 
 Si en el desempeño de esta función concurren instituciones policiales municipales o estatales, el mando y dirección de las acciones implementadas corresponderá a la Policía Estatal.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La protección y escolta de servidores públicos, ex servidores públicos y demás personas que gocen de este beneficio, dentro de su respectivo ámbito de competencia, se observará lo dispuesto en el Capítulo Quinto del Título Tercero de la presente Ley y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La vigilancia de lugares privados, que por la importancia o interés público que representan debido a la actividad que desempeñan requieran de protección, se otorgará en proporción a la naturaleza de las instalaciones y riesgos potenciales.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 145.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 La prestación de los servicios complementarios establecidos en los artículos 140, 142 y 144 de esta Ley, podrán ser solicitados conforme a las siguientes bases:
 
@@ -2141,9 +2141,9 @@ El Reglamento de Guardias Municipales, o de Guardias Auxiliares, establecerá la
 
 #### CAPÍTULO QUINTO · DE LOS GRUPOS OPERATIVOS ESPECIALES
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Para los efectos de esta Ley, se entiende por Grupos Tácticos o Unidades Especiales de Intervención o de Reacción al conjunto de elementos de policía que mediante una previa capacitación especializada, se integran para desarrollar tareas específicas relacionadas con la seguridad pública y que por su naturaleza requiere de una formación y preparación operativa, técnica y física de alto nivel, cumpliendo para ello los más rigurosos y estrictos mecanismos de supervisión y de control de confianza.
 
@@ -2151,9 +2151,9 @@ Para los efectos de esta Ley, se entiende por Grupos Tácticos o Unidades Especi
 
 La Secretaría contará con Grupos Tácticos o Unidades Especiales de Intervención o de Reacción que prestarán el servicio público de seguridad en las zonas urbanas y rurales del Estado en los términos de lo previsto en esta Ley. Se organizarán conforme al Reglamento que expida el Titular del Poder Ejecutivo, en el que se indicarán, entre otros aspectos, la estructura administrativa y operativa, los requisitos de ingreso y permanencia, clasificación de mandos y comandos, sus funciones específicas y las condiciones mínimas de capacitación, adiestramiento y actualización, los esquemas de control y vigilancia sobre el personal operativo y las exigencias para su acreditación y certificación.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las Policías de los Municipios podrán contar con Grupos Tácticos o Unidades Especiales de Intervención o de Reacción, sólo cuando obtengan la acreditación y certificación por parte de la Secretaría, con sujeción a los siguientes requisitos:
 
@@ -2223,9 +2223,9 @@ DEROGADO, P.O. 28 DE OCTUBRE DE 2010.
 
 ##### SECCIÓN SEGUNDA · DE LAS OBLIGACIONES
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2016*
-
 ###### Artículo 155.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2016*
 
 Son obligaciones de los integrantes de las instituciones policiales las siguientes:
 
@@ -2395,9 +2395,9 @@ XLI.- Denunciar ante la Contraloría y Transparencia Gubernamental del Gobierno 
 
 XLII.- Las demás que les asignen esta Ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 155 Bis.
+
+*ADICIONADO, P.O. 15 DE ABRIL DE 2016*
 
 Son obligaciones de los Titulares de las Instituciones Policiales de los Municipios, y en su caso, de los Secretarios del Ayuntamiento las siguientes:
 
@@ -2427,9 +2427,9 @@ En el caso de las fracciones XIII y XIV del Artículo anterior, le corresponde a
 
 DEL INFORME POLICIAL HOMOLOGADO
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 156 Bis.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones Policiales, deberán llenar un Informe Policial Homologado que contendrá, cuando menos, los siguientes datos:
 
@@ -2469,9 +2469,9 @@ g) Lugar en el que fue puesto a disposición.
 
 El informe debe ser completo, los hechos deben describirse con continuidad, cronológicamente y resaltando lo importante; no deberá contener afirmaciones sin el soporte de datos o hechos reales, por lo que deberá evitar información de oídas, conjeturas o conclusiones ajenas a la investigación.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 156 Bis 1.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Los agentes policiales que realicen detenciones, deberán dar aviso administrativo de inmediato a la Secretaría de la detención, a través del Informe Policial Homologado.
 
@@ -2481,9 +2481,9 @@ Los agentes policiales que realicen detenciones, deberán dar aviso administrati
 
 DE LOS DERECHOS
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 157.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Son derechos de los Integrantes de las Instituciones Policiales del Estado y de los Municipios las siguientes:
 
@@ -2525,9 +2525,9 @@ XIV. Los demás que les confieran las Leyes y reglamentos de la materia.
 
 DE LAS CONDUCTAS PROHIBIDAS
 
-*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 01 DE NOVIEMBRE DE 2023*
 
 Son conductas prohibidas y sujetas a la imposición de sanciones las siguientes:
 
@@ -2613,17 +2613,17 @@ XXXIII. Llevar consigo durante el pase de lista, o al momento de su llegada a la
 
 XXXIV. Omitir el aviso inmediato a la autoridad municipal correspondiente de la existencia de lotes baldíos que sean propicios para la comisión de actividades ilícitas y que hayan sido detectados por la vigilancia de calles y vías públicas o por denuncia ciudadana.
 
-*ADICIONADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 158 Bis.
+
+*ADICIONADO, P.O. 15 DE ABRIL DE 2016*
 
 Son conductas prohibidas de los Titulares de las Instituciones Policiales de los Municipios, y en su caso, de los Secretarios del Ayuntamiento las siguientes:
 
 I. Asignar o permitir la asignación de funciones de policía a persona que no cuente con Certificado con efectos de Patente Policial, expedido por la Universidad de Ciencias de la Seguridad.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 159.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Se sancionará con pena privativa de libertad de tres a nueve años, multa de doscientas a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización. destitución e inhabilitación de tres a quince años para desempeñar cualquier cargo público, al Policía en cualquiera de las modalidades previstas en esta Ley; agente de tránsito, custodio o elemento de seguridad de los centros penitenciarios, preventivos o de reinserción social que porte o utilice durante el servicio o comisión, uno o varios teléfonos móviles, radiotransmisores, radiofrecuencias o cualquier aparato de comunicación que no sea de aquellos que se le hubieren proporcionado por la dependencia o corporación correspondiente para el ejercicio del cargo.
 
@@ -2631,13 +2631,13 @@ Al haberse dictado auto de formal prisión o de vinculación al proceso por la c
 
 Quedan excluidas de este delito las autoridades señaladas en el Artículo 122 de esta Ley.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2013*
-
 #### CAPITULO SÉPTIMO · DEL USO DE LA FUERZA POLICIAL
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
+*ADICIONADO, P.O. 19 DE ENERO DE 2013*
 
 ###### Artículo 160.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Se entiende por uso de la fuerza policial la aplicación de métodos, técnicas y tácticas, con base en los distintos niveles de fuerza y en ejercicio de las funciones policiales, las acciones tendientes a:
 
@@ -2659,15 +2659,15 @@ VIII. Prevenir la comisión de conductas ilícitas, y
 
 IX. Actuar en legítima defensa.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 161.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Corresponde al Ejecutivo ordenar el uso de la fuerza pública municipal, en aquellos casos que determine la existencia de hechos o acontecimientos presentes o futuros inminentes de fuerza mayor o alteración grave del orden público, de conformidad con lo dispuesto en la Ley de Emergencia Policial, Reglamentaria de la fracción XVIII del artículo 58 de la Constitución Política del Estado Libre y Soberano de Nuevo León.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 El uso de la fuerza por los Policías debe ser de forma gradual, siguiendo los siguientes niveles:
 
@@ -2689,9 +2689,9 @@ VII. Utilización de armas de fuego o de fuerza letal: Es el empleo de las armas
 
 Los anteriores niveles en el empleo de de la fuerza y las armas, deben observarse siempre, salvo que de acuerdo a las circunstancias, de seguir el orden de ellos se ponga en peligro grave la integridad física o la vida del policía, de la persona que se pretende controlar o de alguna otra tercera persona.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 163.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 El policía, al emplear la fuerza o las armas, valorará las siguientes circunstancias:
 
@@ -2705,9 +2705,9 @@ IV. Que sea estrictamente necesario para el desempeño de las tareas de segurida
 
 V. Que realice un empleo diferenciado de la fuerza y las armas.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Cuando estén en riesgo los derechos y garantías de personas e instituciones, la paz pública y la seguridad ciudadana, las Instituciones Policiales podrán hacer uso de la fuerza, siempre que se rijan y observen los siguientes principios:
 
@@ -2733,23 +2733,23 @@ No se deberá actuar con todo el potencial de una unidad si las personas contra 
 
 El uso de la fuerza está en directa relación con los medios que emplean las personas que participan en la agresión, su número y grado de hostilidad.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 165.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las instituciones policiales deberán establecer los protocolos y directrices que regulen específicamente la aplicación de los criterios establecidos para el uso de la fuerza.
 
 En consecuencia, todos los integrantes de las Instituciones Policiales recibirán la capacitación y adiestramiento necesarios para el empleo de la fuerza en el desempeño de sus funciones con base en dichos protocolos y directrices
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 166.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Los policías no deberán, por ningún motivo, abusar del uso de la fuerza física en función de sus capacidades técnicas e intensidad de las operaciones, una vez llevada a cabo la neutralización física de los sujetos a controlar, ni los someterán a tratos crueles, inhumanos, degradantes o torturas.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 167.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Siempre que el policía utilice la fuerza y las armas en cumplimiento de sus funciones, deberá presentar un informe pormenorizado a su superior jerárquico inmediato.
 
@@ -2759,31 +2759,31 @@ En caso de que los integrantes de la Instituciones Policiales no adopten todas l
 
 Los policías podrán, como último medio de aplicación de la fuerza, utilizar distintas armas de fuego, de conformidad con lo dispuesto por la Ley Federal de Armas de Fuego y Explosivos.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 168.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Ningún Policía podrá ser sancionado por negarse a ejecutar una orden notoriamente inconstitucional o ilegal, o que pudiera constituir un delito. Toda orden con estas características deberá ser reportada al superior jerárquico inmediato de quien la emita.
 
 Los motivos por los cuales se da la intervención de las instituciones policiales, por lo que se refiere al tipo del delito o de orden a cumplir, no justifican por sí mismo el uso de las armas letales o fuerza letal, inclusive si los hechos de que se trate hayan sido violentos.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 169.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 A los integrantes de la Instituciones Policiales, previa aprobación de los exámenes de evaluación y control de confianza, se les proveerá del equipo autoprotector y medios de transporte pertinentes, armas incapacitantes no letales y letales acorde a las funciones que desempeñen,
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 170.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Para el uso de las armas y el equipo referido en el artículo anterior, los integrantes de las Instituciones Policiales recibirán capacitación y adiestramiento de manera permanente con especial atención a la ética policial y respeto a los derechos humanos.
 
 En materia de capacitación además conocerán los medios que puedan sustituir el empleo de la fuerza y de armas de fuego, tales como la solución pacífica de los conflictos, el estudio del comportamiento de las multitudes y las técnicas de persuasión, negociación y mediación.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 171.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Cuando el empleo de las armas de fuego sea inevitable, los integrantes de las Instituciones Policiales encargadas de hacer cumplir la ley reducirán al mínimo las lesiones, asimismo respetarán y protegerán la vida humana, para ello:
 
@@ -2791,9 +2791,9 @@ I. Procederán de modo que se presten lo antes posible asistencia y servicios m�
 
 II. Notificarán lo sucedido, tan pronto como sea posible, a los familiares de las personas heridas.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2023*
-
 ###### Artículo 171 Bis.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2023*
 
 El Estado deberá implementar acciones necesarias dentro de las Instituciones Policiales y dependencias encargadas de la Seguridad Publica, para garantizar que sus integrantes, reciban de manera inmediata por parte de personal especializado, atención y apoyo psicológico o de cualquier disciplina o especialidad que se requiera, para garantizar el pleno respeto a su dignidad como seres humanos, cuando a consecuencia del desempeño de sus funciones, esté en riesgo su vida o su integridad física y psicológica; de igual forma, los municipios podrán adoptar medidas para el cumplimiento de lo dispuesto por el presente artículo.
 
@@ -2875,9 +2875,9 @@ Toda persona privada de la libertad tendrá el derecho a gozar del sistema educa
 
 El tratamiento individual, progresivo y técnico para la reinserción social es un derecho humano. Por lo cual, a nadie podrá obligársele a ejercer actividades de carácter laboral. Esta disposición no comprende las determinaciones emitidas por la autoridad judicial, incluyendo los casos de trabajo a favor de la comunidad impuesto como sanción penal, en los términos de la legislación correspondiente.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 182.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Se castigará con pena privativa de la libertad de 2 a 7 años y multa de 25 a 800 veces el valor diario de la Unidades de Medida y Actualización al servidor público que permita, tolere o propicie la participación de uno o varios reos en cualquier clase de comercio entre internos o con el personal, dentro de las instalaciones del centro penitenciario donde el responsable preste sus servicios u obtenga con ello un beneficio de cualquier índole.
 
@@ -2977,15 +2977,15 @@ DEL DESARROLLO POLICIAL
 
 #### CAPÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 197.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El Desarrollo Policial es un conjunto integral de reglas y procesos debidamente estructurados y enlazados entre sí que comprenden la Carrera Policial, los esquemas de profesionalización, la certificación y el régimen disciplinario de los Integrantes de las Instituciones Policiales y tiene por objeto garantizar el desarrollo institucional, la estabilidad, la seguridad y la igualdad de oportunidades de los mismos; elevar la profesionalización, fomentar la vocación de servicio y el sentido de pertenencia, así como garantizar el cumplimiento de los principios constitucionales de legalidad, objetividad, eficiencia, honradez, y respeto a los derechos humanos.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 197 Bis.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2013*
 
 A efecto de instrumentar y evaluar las reglas y procesos en materia de desarrollo policial, descritas en el artículo anterior, se crea con carácter funcional, consultivo, de opinión y honorífico, el Consejo Consultivo de Desarrollo Policial, el cual estará integrado de la siguiente manera:
 
@@ -3015,21 +3015,21 @@ El Reglamento respectivo definirá la formalidad y periodicidad de las sesiones 
 
 DEL SERVICIO DE CARRERA POLICIAL
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La Carrera Policial es el sistema de carácter obligatorio y permanente, conforme al cual se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, formación, certificación, permanencia, evaluación, promoción y reconocimiento; así como la separación o baja del servicio de los integrantes de las Instituciones Policiales.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El servicio policial de carrera es el mecanismo institucional para garantizar la igualdad de oportunidades en el acceso a la administración pública con base en el mérito y con el fin de impulsar el desarrollo de la función pública para beneficio de la sociedad, constituyéndose en un instrumento de profesionalización de la seguridad pública.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 1.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Los fines de la Carrera Policial son:
 
@@ -3043,9 +3043,9 @@ IV. Instrumentar e impulsar la capacitación y profesionalización permanente de
 
 V. Los demás que establezcan las disposiciones que deriven de esta Ley.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 2.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La Carrera Policial comprende el grado policial, la antigüedad, las insignias, condecoraciones, estímulos y reconocimientos obtenidos, el resultado de los procesos de promoción, así como el registro de las correcciones disciplinarias y sanciones que, en su caso, haya acumulado el integrante. Se regirá por las normas mínimas siguientes:
 
@@ -3091,9 +3091,9 @@ Dentro del Servicio de Carrera de la Policía sólo se podrá ingresar, permanec
 
 DEL PERFIL DE INGRESO
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 198 Bis 4.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2016*
 
 El ingreso es el procedimiento de integración de los candidatos a la estructura institucional y tendrá verificativo con el Certificado con efectos de Patente Policial que obtenga al terminar la etapa de formación inicial o capacitación en la Universidad, el período de prácticas correspondiente y acrediten el cumplimiento de los requisitos previstos en la presente Ley.
 
@@ -3101,9 +3101,9 @@ El ingreso es el procedimiento de integración de los candidatos a la estructura
 
 Tratándose de aspirantes a ingresar a las instituciones policiales que hayan pertenecido a la Secretaría de la Defensa Nacional o de la Secretaría de Marina y no hayan sido separados del cargo, destituidos o desertado, se les podrá expedir el Certificado con efectos de patente, para lo cual se les tendrá acreditada la formación inicial equivalente, pero cursarán el período de prácticas correspondiente, acrediten el cumplimiento de los requisitos previstos en la presente Ley y aprobarán la pruebas de control de confianza requeridas para el cargo.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 5.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Para ser policía en cualquiera de las modalidades previstas por esta Ley, agente de tránsito, custodio o elemento de seguridad de los centros penitenciarios, preventivos, de reinserción social y en los de internamiento y de adaptación social de adolescentes se deberá contar con el perfil de ingreso y cumplir con los siguientes requisitos:
 
@@ -3139,27 +3139,27 @@ XIII. Presentar y aprobar el proceso de evaluación de control de confianza; y
 
 XIV. Los demás requisitos que establezcan las Leyes, Reglamentos y otras disposiciones legalmente aplicables.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 6.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Para el ingreso de los interesados a las Instituciones, los responsables de las unidades administrativas competentes tendrán la obligación de consultar previamente el Registro Estatal del Personal de Seguridad Pública, previsto en la presente Ley, y el Registro Nacional del Personal de Seguridad Pública, previsto en la Ley Federal respectiva, cuya información se tomará en cuenta para adoptar la determinación que corresponda.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 7.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Tratándose del personal de seguridad privada se estará a lo dispuesto en este ordenamiento, a la Ley correspondiente y en los Reglamentos respectivos.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 8.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La permanencia es el resultado del cumplimiento constante de los requisitos establecidos en la presente Ley para continuar en el servicio activo de las Instituciones Policiales.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 9.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Son requisitos de permanencia en las Instituciones Policiales:
 
@@ -3201,29 +3201,29 @@ XIV. Las demás que establezcan las disposiciones legales aplicables.
 
 DEL RÉGIMEN LABORAL
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 10.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Los servidores públicos que integran las Instituciones Policiales que no pertenezcan a la Carrera Policial, se considerarán trabajadores de confianza. Los efectos de su nombramiento se podrán dar por terminados en cualquier momento, de conformidad con las disposiciones aplicables, y en caso de que no acrediten las evaluaciones de control de confianza.
 
 Los servidores públicos que pertenezcan a la Carrera Policial, podrán gozar de los beneficios adicionales que para tal efecto se establezcan.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 11.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Los nombramientos, derechos y obligaciones de carácter laboral de los integrantes de la policía del Estado y de los Municipios, se sujetarán a las disposiciones de la Constitución Política de los Estados Unidos Mexicanos en el Artículo 123 Apartado B fracción XIII segundo párrafo, de esta Ley, de su Reglamento y en lo no previsto, a lo indicado en la Ley del Servicio Civil del Estado de Nuevo León.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 12.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las prestaciones relacionadas con la seguridad social de los integrantes de la policía se sujetará a las prescripciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Nuevo León; en el caso de la policía de los Municipios se observará, en su caso, lo dispuesto en la fracción II del Artículo 3 de dicha Ley.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 198 Bis 13.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 Adicionalmente a las prestaciones que señale la Ley aplicable, el Ejecutivo del Estado, previo el cumplimiento de los requisitos que señale el Reglamento de esta Ley, podrá otorgar una compensación adicional a los integrantes de las Instituciones de Seguridad Pública del Estado, que resulten lesionados o incapacitados para continuar prestando sus funciones habituales; en cuyo caso, de ser posible, se les destinará a realizar labores administrativas.
 
@@ -3247,27 +3247,27 @@ DE LOS ASCENSOS
 
 DISPOSICIONES GENERALES
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 14.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Se entiende por ascenso para los efectos de esta Ley, a la promoción del elemento policial al grado inmediato superior de acuerdo con el escalafón que se determine conforme a la Reglamentación correspondiente.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 15.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El Ejecutivo del Estado, por conducto de la Dependencia competente tramitará los ascensos del personal de la Policía Estatal y la dependencia correspondiente de los municipios considerando los expedientes u hojas de servicios de los actuales miembros, respetando los derechos adquiridos.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 16.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El ascenso o la promoción al grado inmediato superior, sólo se considerará dentro de la misma especialidad o servicio, excepto en los casos en los que no haya interesados para cubrir la vacante. Únicamente se concederá el ascenso cuando haya plaza disponible. Los beneficios provenientes de un ascenso sólo pueden ser renunciados por aquellos a quienes corresponda el derecho de ascender. La renuncia al ascenso no implica la pérdida del empleo, cargo o comisión que desempeñe.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 17.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Por ningún motivo se concederán ascensos a los individuos que se encuentren:
 
@@ -3283,9 +3283,9 @@ V. Desempeñando un cargo de elección popular; y
 
 VI. En cualquier otro supuesto previsto en otras Leyes.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 18.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Los ascensos se concederán, teniendo en cuenta las circunstancias siguientes:
 
@@ -3305,15 +3305,15 @@ VII. A través de los cursos de ascenso correspondiente.
 
 Cuando haya igualdad en las dos primeras, la antigüedad será las que se tomen en cuenta.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 19.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La antigüedad para los elementos se contará desde la fecha en que hayan causado alta en cualquiera de las dependencias, en forma ininterrumpida.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 20.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 No se computará como tiempo de servicio:
 
@@ -3329,9 +3329,9 @@ III. El de las suspensiones, en los casos en que éstas sean obstáculos para la
 
 DE LA ORGANIZACIÓN JERÁRQUICA DE LAS INSTITUCIONES POLICIALES
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 21.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El Estado y los municipios establecerán la organización jerárquica de las Instituciones Policiales, considerando al menos las categorías siguientes:
 
@@ -3343,9 +3343,9 @@ III. Oficiales; y
 
 IV. Escala Básica.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 22.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las categorías previstas en el artículo anterior considerarán, al menos, las siguientes jerarquías:
 
@@ -3383,9 +3383,9 @@ c) Policía Tercero; y
 
 d) Policía.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 23.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones Policiales se organizarán bajo un esquema de jerarquización terciaria, cuya célula básica se compondrá invariablemente por tres elementos.
 
@@ -3395,9 +3395,9 @@ Las instituciones estatales, deberán satisfacer, como mínimo, el mando corresp
 
 Los titulares de las categorías jerárquicas estarán facultados para ejercer la autoridad y mando policial en los diversos cargos o comisiones.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 24.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El orden de las categorías jerárquicas y grados tope del personal de la Instituciones Policiales con relación a las áreas operativas y de servicios será:
 
@@ -3413,15 +3413,15 @@ DE LAS CONDECORACIONES, ESTÍMULOS ECONÓMICOS Y
 
 RECOMPENSAS
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 25.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las condecoraciones, estímulos económicos y recompensas a que se hagan acreedores los integrantes de las Instituciones policiales se establecerán bajo los supuestos y requisitos que señale la Reglamentación correspondiente, tomando en consideración preferentemente los méritos, resultados de los programas de capacitación y actualización continua y especializada, la evaluación del desempeño, la capacidad y las acciones relevantes reconocidas por el Consejo Ciudadano y por la propia comunidad a través de los Comités de Participación Comunitaria.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 26.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La Secretaría tratándose de elementos estatales y las dependencias municipales verificará que las condecoraciones, estímulos económicos y recompensas que se les otorgue a los elementos policiales se inscriban en el Registro Estatal del Personal de Seguridad Pública a que se refiere esta Ley.
 
@@ -3431,17 +3431,17 @@ La Secretaría tratándose de elementos estatales y las dependencias municipales
 
 DE LOS PROCESOS DE CERTIFICACIÓN
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2017*
-
 ###### Artículo 198 Bis 27.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2017*
 
 La certificación es el proceso mediante el cual los integrantes de las Instituciones Policiales, incluidos sus titulares, mandos medios y superiores, se someten a las evaluaciones permanentes, periódicas y obligatorias establecidas por los Centros de Control de Confianza Estatal y Municipales, según corresponda, para comprobar el cumplimiento de los perfiles de personalidad, éticos, socioeconómicos y médicos, en los procedimientos de ingreso, promoción y permanencia.
 
 Las Instituciones Policiales contratarán únicamente al personal que cuente con el certificado expedido en los términos del párrafo anterior.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 28.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La certificación tiene por objeto:
 
@@ -3461,9 +3461,9 @@ V. Notoria buena conducta, no haber sido condenado por sentencia ejecutoriada po
 
 VI. Cumplimiento de los deberes establecidos en esta Ley.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2017*
-
 ###### Artículo 198 Bis 29.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2017*
 
 La certificación comprenderá las evaluaciones que determinen los Centros de Control de Confianza, con sujeción a los lineamientos aplicables.
 
@@ -3489,9 +3489,9 @@ El Consejo de Coordinación podrá proponer a los Centros de Control de Confianz
 
 DE LA TERMINACIÓN DEL NOMBRAMIENTO
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 30.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La terminación de los efectos del nombramiento de los integrantes de las Instituciones Policiales será:
 
@@ -3519,9 +3519,9 @@ Si la autoridad jurisdiccional resolviere que la separación, baja, remoción, c
 
 En todo caso, la indemnización consistirá en tres meses de sueldo base. Las demás prestaciones comprenderán el sueldo base, así como los beneficios, recompensas, estipendios, asignaciones, gratificaciones, premios, retribuciones, subvenciones, haberes, dietas, compensaciones o cualquier otro concepto que percibía el interesado por la prestación de sus servicios, los cuales se computarán desde la fecha de su separación, baja, cese o remoción, hasta por un periodo máximo de doce meses.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 31.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La determinación de la remoción del personal de las Instituciones Policiales se hará conforme a las disposiciones legalmente aplicables de acuerdo al siguiente procedimiento:
 
@@ -3549,9 +3549,9 @@ Para efectos de lo dispuesto en el presente Artículo, será de aplicación supl
 
 DE LA PROFESIONALIZACIÓN
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 198 Bis 32.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 La Profesionalización es el proceso permanente y progresivo de formación que se integra por las etapas de formación inicial, actualización, promoción, especialización y alto mando, para desarrollar al máximo las competencias, capacidades y habilidades de los integrantes de las Instituciones Policiales.
 
@@ -3559,9 +3559,9 @@ La Profesionalización es el proceso permanente y progresivo de formación que s
 
 DEROGADO, P.O. 19 DE ENERO DE 2013.
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2016*
-
 ###### Artículo 198 Bis 34.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2016*
 
 Los Municipios podrán desarrollar programas de actualización, capacitación, profesionalización y desarrollo para sus policías, cumpliendo previamente los requisitos de acreditación y validación de la Universidad, quien deberá cerciorarse que los mismos cumplan con las consideraciones previstas en esta Ley y de los planes y programas previamente autorizados; además, verificar que los instructores cuenten con aptitud académica, honradez y experiencia profesional, acreditando el proceso con el Certificado con efectos de Patente Policial.
 
@@ -3631,27 +3631,27 @@ DEROGADO, P.O. 19 DE ENERO DE 2013.
 
 DEROGADO, P.O. 19 DE ENERO DE 2013.
 
-*ADICIONADO, ANTES SECCIÓN SEXTA, P.O. 19 DE ENERO DE 2013*
-
 #### CAPÍTULO DÉCIMO · DE LA COMISIÓN DE CARRERA POLICIAL
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
+*ADICIONADO, ANTES SECCIÓN SEXTA, P.O. 19 DE ENERO DE 2013*
 
 ###### Artículo 215.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Se crea la Comisión de Carrera Policial, como un órgano autónomo de la Secretaría de Seguridad Pública, con el objeto de implementar y supervisar los procesos que integra la carrera policial.
 
 La Comisión de Carrera Policial se integrará por un presidente y cuatro vocales nombrados por el Titular del Ejecutivo del Estado.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 216.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Con el propósito de implantar el servicio policial de carrera, en cada municipio, en los términos de su reglamentación respectiva deberán crearse comisiones de carrera policial. La Comisión de Carrera Policial del Estado podrá brindar apoyo a las comisiones que se establezcan en los municipios.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 217.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Las comisiones de carrera policial que se establezcan tendrán, cuando menos, las siguientes atribuciones:
 
@@ -3685,9 +3685,9 @@ DEL RÉGIMEN DISCIPLINARIO
 
 ##### SECCIÓN PRIMERA · DE LAS DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El régimen disciplinario regula la actuación de los integrantes de las Instituciones Policiales y comprende el cabal cumplimiento de los principios establecidos por la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Nuevo León.
 
@@ -3697,21 +3697,21 @@ La disciplina comprende el aprecio de sí mismo, la pulcritud, los buenos modale
 
 La disciplina demanda respeto y consideración mutua entre quien ostente un mando y sus subordinados.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 218 Bis.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Las Instituciones Policiales exigirán de sus integrantes el más estricto cumplimiento del deber, a efecto de salvaguardar la integridad y los derechos de las personas, prevenir la comisión de delitos, y preservar las libertades, el orden y la paz públicos.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 218 Bis 1.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El régimen disciplinario se ajustará a los principios constitucionales, la presente Ley y los ordenamientos legales aplicables y comprenderá las obligaciones, los deberes, las correcciones disciplinarias, las sanciones y los procedimientos para su aplicación.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### Artículo 218 Bis 2.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2010*
 
 Los integrantes de las Instituciones Policiales, observarán las obligaciones previstas en el artículo 155 de esta Ley y se abstendrán de realizar las conductas a que se refiere el artículo 158 de esta Ley, con independencia de su adscripción orgánica.
 
@@ -3769,9 +3769,9 @@ Cualquier controversia interna que se relacione con el funcionamiento de las ins
 
 DEROGADO, P.O. 28 DE OCTUBRE DE 2010.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 223.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2012*
 
 Con independencia de la responsabilidad penal a que hubiere a lugar, serán motivo de la aplicación del apercibimiento como correctivo disciplinario las conductas descritas en las fracciones I, VI, XIV ó XXXIV del Artículo 158, pero si esta conducta es reiterada en un lapso de treinta días naturales se aplicará la amonestación o incluso, el cambio de adscripción si con ella se afecta notoriamente la buena marcha y disciplina del grupo operativo al que este asignado. Si se acumulan tres o más amonestaciones en el lapso de un año será motivo de arresto.
 
@@ -3805,9 +3805,9 @@ Le corresponde a la Secretaría verificar que las sanciones descritas en los Art
 
 #### CAPÍTULO TERCERO · DE LA COMISION DE HONOR Y JUSTICIA
 
-*REFORMADO, P.O. 19 DE ENERO DE 2013*
-
 ###### Artículo 226.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2013*
 
 Para el conocimiento, trámite y resolución de las quejas o denuncias que se interpongan en relación con la actuación de los servidores públicos de la Secretaría de Seguridad Pública del Estado, se crea la Comisión de Honor y Justicia, a cargo de dicha dependencia, integrada por cinco miembros designados por el Titular del Poder Ejecutivo del Estado y un representante de organizaciones de la sociedad civil organizada, vinculado con temas afines a la seguridad pública, el cual fungirá como invitado especial, con derecho a voz y no a voto.
 

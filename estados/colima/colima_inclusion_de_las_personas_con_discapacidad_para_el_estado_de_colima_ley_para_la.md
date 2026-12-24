@@ -27,9 +27,9 @@ La presente Ley es de orden público e interés social, sus disposiciones son de
 
 Su observancia corresponde a los Poderes Ejecutivo, Legislativo y Judicial, a los municipios, a las dependencias y entidades paraestatales y paramunicipales y órganos desconcentrados Órganos Autónomos, en el ámbito de sus respectivas competencias, así como a las personas físicas y morales de los sectores social y privado que presten servicios a las personas con discapacidad.
 
-*REFORMADO PRIMER PÁRRAFO P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 2°.
+
+*REFORMADO PRIMER PÁRRAFO P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Para los efectos de la presente Ley se entiende por:
 
@@ -245,9 +245,9 @@ V. Intelectual; y
 
 VI. La combinación de cualquiera de los anteriores.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 4°.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El titular del Poder Ejecutivo a través de las Secretarías: General de Gobierno, de Desarrollo Social, de Fomento Económico, de Planeación y Finanzas, de Educación, de Salud y Bienestar Social y de Cultura en coordinación con el INCODIS, el DIF Estatal y los DIF Municipales, los Gobiernos Municipales y los órganos desconcentrados y paraestatales, en el ámbito de sus respectivas competencias, en la aplicación de las disposiciones contenidas en la presente Ley, expedirán las normas reglamentarias y tomarán las medidas administrativas necesarias.
 
@@ -283,9 +283,9 @@ Ningún ordenamiento legal en el Estado podrá incluir restricciones para la edu
 
 Corresponderá al titular del Poder Ejecutivo a través del INCODIS y de la Secretaría de Educación, a los ayuntamientos, a los sistemas DIF, Estatal y Municipales, a las instituciones públicas y privadas en el ámbito de su competencia dar a conocer y difundir la presente Ley.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 8° Bis.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Los principios que deberán observar las políticas públicas, son:
 
@@ -331,9 +331,9 @@ XIV. La eliminación de las barreras actitudinales.
 
 La protección de los derechos de las personas con discapacidad, tiene como finalidad asegurarles un desarrollo pleno, lo que implica la oportunidad de integrarse física, mental, emocional, social y moralmente en condiciones de igualdad.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2022*
-
 ###### Artículo 9° Bis.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2022*
 
 Las personas con discapacidad gozarán de todos los derechos que establece el orden jurídico mexicano, sin distinción de origen étnico, nacional, género, edad, o un trastorno de talla, condición social, económica o de salud, religión, opiniones, estado civil, preferencias sexuales, embarazo, identidad política, lengua, situación migratoria o cualquier otro motivo u otra característica propia de la condición humana o que atente contra su dignidad.
 
@@ -415,17 +415,17 @@ XX. Los demás que señalen las leyes.
 
 Será obligación de las instituciones de procuración de justicia, seguridad pública, custodia y tratamiento, garantizar el trato humanitario y especializado, según las necesidades particulares de las personas con discapacidad que se encuentren en los supuestos de detención, arresto o prisión; así como facilitar a dichas personas los intérpretes o consultores que requieran, mediante la utilización de estenografía proyectada, video llamadas, medios alternativos, en su caso, que en todo momento sea de fácil comprensión.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
-
 ###### Artículo 10° Bis.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
 
 El Poder Legislativo garantizará la inclusión en su plantilla laboral, de personas con discapacidad como trabajadores de confianza.
 
 #### Capítulo III · Del Instituto Colimense para la Discapacidad
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El INCODIS, será responsable de promover la integración social de las personas con discapacidad y su inclusión al desarrollo, con el propósito de garantizar el pleno respeto y ejercicio a sus derechos humanos, políticos y sociales, la igualdad de oportunidades y la equidad en el acceso a todo tipo de servicios.
 
@@ -435,15 +435,15 @@ Corresponde al titular del Ejecutivo Estatal a través del INCODIS, la aplicaci�
 
 El INCODIS procurará que las medidas que se adopten de acatamiento de las disposiciones contenidas en este ordenamiento sean uniformes en toda la entidad y armonicen con las disposiciones emanadas de ésta.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Planeación y Finanzas en coordinación con el INCODIS serán los responsables de proponer a las instituciones públicas, sociales y privadas de la Entidad, acciones, política, planes y programas específicos de concertación, planeación y promoción, que garanticen las condiciones favorables para el desarrollo de las personas con discapacidad.
 
-*ADICIONADO, P.O. 8 DE JUNIO DE 2013*
-
 ###### Artículo 13 Bis.
+
+*ADICIONADO, P.O. 8 DE JUNIO DE 2013*
 
 La Unidad Estatal de Protección Civil en coordinación con el INCODIS planearán acciones adecuadas para garantizar la seguridad y, en su caso, la protección prioritaria de las personas con discapacidad durante situaciones de riesgo y emergencia que pongan en peligro su integridad física.
 
@@ -451,9 +451,9 @@ La Unidad Estatal de Protección Civil en coordinación con el INCODIS planeará
 
 El INCODIS y la Unidad Estatal de Protección Civil deberán elaborar y actualizar periódicamente, una guía para la atención y protección de las personas con discapacidad en casos de emergencia o siniestro. Dicha guía deberá ser adoptada en todos los inmuebles de las dependencias públicas estatales y municipales, así como estar disponible para consulta de la población en general.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Son atribuciones del INCODIS en materia de inclusión social de las personas con discapacidad las siguientes:
 
@@ -509,9 +509,9 @@ XVIII. Promover la participación de las personas con discapacidad en condicione
 
 XIX. Las demás atribuciones contenidas en el Decreto que crea el INCODIS, su Reglamento Interior, así como las que sean necesarias para el cumplimiento de sus funciones en términos de esta ley.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2022*
-
 ###### Artículo 14 Bis.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2022*
 
 El INCODIS contará con un Consejo Consultivo Estará conformado por miembros de organizaciones de y para personas con discapacidad, especialistas, académicos, empresarios, personas de notable trayectoria en la defensa de los derechos de las personas con discapacidad, la persona titular del Instituto, quien fungirá como Presidente de este Consejo y el o la Presidente de la Comisión de Bienestar e Inclusión Social del Congreso del Estado. Las maneras en cómo se integrarán al Consejo estarán previstas en el Reglamento de esta Ley.
 
@@ -525,9 +525,9 @@ Las normas relativas a la integración, organización y funcionamiento del Conse
 
 #### Capítulo I · De los Programas de Atención
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El Titular del Poder Ejecutivo a través de sus dependencias, y los Ayuntamientos, en el ámbito de sus respectivas competencias, elaborarán y ejecutarán, en coordinación con el INCODIS, el sector salud, las instituciones públicas y privadas de asistencia social y demás autoridades competentes, un plan estatal para la inclusión de personas con discapacidad, siendo prioritarios los siguientes rubros:
 
@@ -573,15 +573,15 @@ XIII. Todas aquellas acciones que en su momento se consideren necesarias para la
 
 #### Capítulo II · De los servicios de salud y rehabilitación
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Corresponderá a la Secretaría de Salud y Bienestar Social y al DIF Estatal a través de sus centros de atención otorgar la valoración y diagnóstico, misma que tendrá por objeto determinar las condiciones de salud físicas, psicológicas, familiares y sociales en que se encuentre la persona para proceder a la rehabilitación, también elaborará un registro estatal de personas con discapacidad, en base a la clasificación nacional de discapacidades, el cual remitirá trimestralmente al INCODIS quien otorgará un certificado de reconocimiento y clasificación de discapacidad. Asimismo, desde el momento que se detecte la discapacidad en una persona, deberá tener un historial clínico para otorgarle un seguimiento adecuado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE JULIO DE 2022*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE JULIO DE 2022*
 
 La valoración deberá realizarse por especialistas acreditados, certificados debidamente o capacitados para tal fin, preferentemente en este orden:
 
@@ -595,15 +595,15 @@ III. Valoración del ambiente familiar, social y laboral especificando en cada r
 
 IV. Socioeconómica, detallando el grado de apoyo que requiera para su rehabilitación parcial o total.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 A la Secretaría de Salud y Bienestar Social y al DIF Estatal les corresponde brindar servicios especializados de rehabilitación, cada uno en el ámbito de sus competencias, la cual debe ser intensiva y multifactorial con el propósito de favorecer la pronta recuperación de las funciones perdidas y la potencialización de las funciones residuales, favoreciendo el auto validismo del paciente.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Los servicios de rehabilitación que brinde la Secretaría de Salud y Bienestar Social deben orientarse en:
 
@@ -621,9 +621,9 @@ V. Rehabilitación Comunicacional.
 
 Para facilitar los procesos de rehabilitación, la secretaría de salud establecerá un banco-taller de prótesis, órtesis y otras ayudas técnicas, facilitando su obtención de acuerdo a los estudios socioeconómicos del paciente, el cual determinará los porcentajes de apoyo.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Salud y Bienestar Social tiene obligación de crear Clínicas de Rehabilitación en los diez Municipios del Estado, así como un Centro Estatal de Rehabilitación, las cuales dispondrán de equipos médicos multidisciplinarios especializados.
 
@@ -631,17 +631,17 @@ La Secretaría de Salud y Bienestar Social tiene obligación de crear Clínicas 
 
 Los programas gubernamentales que incluyan atención psicológica deben contar con interpretes certificados para favorecer los procesos terapéuticos dirigidos a personas hipo acústicas.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El Gobierno del Estado, a través de sus diferentes dependencias, favorecerá la instrumentación de programas de orientación, prevención de procesos discapacitantes, y detección temprana, con el propósito de disminuir los índices de discapacidad por accidente, congénitos, enfermedades crónicas degenerativas o embarazo de alto riesgo, así como la orientación y tratamiento psicológico a las personas con discapacidad y/o a sus familiares.
 
 #### Capítulo III · De la Educación Regular y Especial
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaria de Educación garantizará que en los establecimientos que impartan educación básica, normal, media superior y superior que formen parte del sistema educativo estatal, deberán integrar e incluir a sus aulas a personas con discapacidad sin discriminación alguna, igualmente implementara programas educativos para las personas que por su tipo y grado de discapacidad no puedan integrarse a los sistemas educativos regulares.
 
@@ -653,29 +653,29 @@ Una vez determinado y valorado el grado de discapacidad por las instituciones p�
 
 En las instituciones públicas o privadas del sistema educativo estatal deberán establecerse y respetarse los espacios físicos para la atención especializada de las personas con discapacidad.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Educación, proporcionará a las escuelas regulares, a través de (sic) Unidad de Servicios de Apoyo a la Educación Regular, los medios necesarios para que el personal, principalmente el académico, brinden apoyo a los alumnos con discapacidad en el manejo de silla de ruedas, orientación y movilidad, uso del ábaco, lector escritura en sistema Braille, lenguaje manual y, en general, todos los recursos que la tecnología moderna ofrece al proceso de integración educativa, de ser posible, desde preescolar.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Educación, a fin de crear las condiciones necesarias para una completa integración y desarrollo de las personas con discapacidad auditiva, promoverá la enseñanza de la Lengua de Señas Mexicanas en la educación pública y privada.
 
 Para los efectos del párrafo anterior, la Secretaría de Educación procurará paulatinamente emplear a maestros capacitados debidamente en el uso de Lengua de Señas Mexicanas, para lo cual la Secretaría de Educación Pública, deberá de manera gradual establecer programa de capacitación de Lengua de Señas Mexicanas para la planta docente existente en el Estado de Colima, priorizando a los que cuenten con alumnos sordos inscritos en el ciclo escolar correspondiente.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 27 Ter.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Educación difundirá el reconocimiento de la Lengua de Señas Mexicanas como lengua oficial, mediante capacitación e investigación a fin de que sea empleada en el Sistema Educativo Estatal.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Con base en lo dispuesto en la Ley de Educación del Estado y la presente Ley, la educación especial se impartirá a quien de acuerdo con su diagnóstico y valoración le resulte imposible la inclusión al sistema educativo regular.
 
@@ -717,15 +717,15 @@ La Secretaría de Educación deberá implementar la formación y capacitación p
 
 #### Capítulo IV · Capacitación y Promoción de Empleo
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2022*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2022*
 
 La finalidad primordial de implementar programas de capacitación, adiestramiento y promoción a la inserción laboral para personas con discapacidad, será la de su inclusión en el sistema ordinario de trabajo o en su caso, su incorporación al sistema productivo estatal mediante una forma de trabajo adecuado y remunerado, y para tal efecto se formularán políticas públicas, mecanismos y programas para la incorporación de trabajo protegido para personas con discapacidad.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2022*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2022*
 
 El INCODIS en coordinación con la Subsecretaría del Trabajo y el Centro de Rehabilitación, proporcionará a quien así lo solicite, una evaluación de aptitudes y actitudes en el trabajo, con el objeto de encontrar el campo de empleo más propicio para cada persona.
 
@@ -749,9 +749,9 @@ La formación para el trabajo siempre deberá procurar la adquisición de conoci
 
 El Gobierno Estatal y los Ayuntamientos, en el ámbito de sus respectivas competencias, establecerán programas de promoción de empleo y autoempleo para personas con discapacidad, creando bolsas de trabajo en las que se concentre la información básica de los aspirantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El Gobierno Estatal a través del INCODIS promoverá ante las instancias correspondientes la inclusión laboral de las personas con discapacidad en circunstancias de equidad, así mismo vigilará y recomendará que las condiciones en que se desempeñe la persona con discapacidad no sean discriminatorias.
 
@@ -767,9 +767,9 @@ Se promoverá a través del INCODIS incentivos o estímulos fiscales para person
 
 Los programas de promoción deportiva, cultural y recreativa para las personas con discapacidad, tienen la finalidad de contribuir a mejorar el nivel de desarrollo personal, así como su integración a la sociedad en la que se desenvuelven y se basarán en la atención especializada y multidisciplinaria a través de la (sic) ciencias aplicadas para el deporte.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Todas las instalaciones públicas deportivas, centros, culturales y recreativos de la entidad deben estar libres de barreras arquitectónicas, incorporación de condiciones satisfactorias de accesibilidad universal, señalética en sistema braille e imágenes ilustrativas de sencilla comprensión, para garantizar el acceso fácil e independiente.
 
@@ -809,15 +809,15 @@ El INCODIS en coordinación con el Instituto Colimense del Deporte, vigilarán e
 
 #### Capítulo I · De las condiciones urbanísticas
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Las personas con discapacidad tienen el derecho de contar con adaptaciones y espacios que les permitan su transportación y libre desplazamiento. Para hacer efectivo este derecho el Gobierno Estatal y los Ayuntamientos, en el ámbito de sus respectivas competencias, incluirán en los programas de desarrollo urbano, las normas técnicas de diseño y construcción que se requieran de acuerdo a las necesidades de las personas con discapacidad, de conformidad con las disposiciones legales aplicables en la materia, debiéndose contemplar las directrices a que deban someterse los proyectos de construcción o modificaciones respectivas. Así mismo se promoverán campañas de difusión y medidas en materia de educación vial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Para dar cumplimiento al artículo que antecede, la Secretaría de Infraestructura y Desarrollo Urbano del Gobierno Estatal y la Dirección de Obras Públicas de cada Ayuntamiento o su similar, dictará las normas básicas a que deban sujetarse los proyectos de construcción públicos y privados de:
 
@@ -833,9 +833,9 @@ Los proyectos de construcción de conjuntos habitacionales que constituyan un co
 
 #### Capítulo II · De las barreras arquitectónicas
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Las barreras arquitectónicas que en la vía pública y en lugares con acceso al público deberán, en su caso, ser adecuadas de acuerdo al diseño universal con facilidades para personas con discapacidad que no impidan, dificulten o, entorpezcan el acceso de los servicios e instalaciones como:
 
@@ -859,9 +859,9 @@ IX. Templos e inmuebles religiosos; y
 
 X. Cualquier inmueble de acceso público.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La arquitectura en lugares con acceso público debe ser adecuada conforme a las especificaciones de accesibilidad de diseño universal y contar con las facilidades para que las personas con discapacidad puedan desplazarse. Cuando éstas no presenten dichas condiciones, deberán ser reconstruidas con esa finalidad.
 
@@ -885,9 +885,9 @@ En las zonas urbanas de nueva creación o desarrollo, deberá evitarse la coloca
 
 En las áreas ya urbanizadas, donde se ubican coladeras de cualquier índole, sobre las aceras, deberán fijarse señalamientos necesarios para que las personas que utilicen silla de ruedas, muletas, bastones, aparatos ortopédicos o sean débiles visuales, eviten tropiezo alguno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Postes, señalamientos, semáforos, cabinas telefónicas o cualquier tipo de objeto que obstruya y dificulte el libre tránsito de las personas con discapacidad deberán instalarse a una distancia mínima de 90 cm a fin de garantizar el derecho de los ciudadanos con discapacidad para desplazarse. Los tensores que en las vías públicas se instalan, como apoyo de los postes de los servicios públicos, deberán contar con un protector de plástico flexible con un diámetro mínimo de setenta y cinco milímetros, el cual se recubrirán (sic) con pintura de color vivo a fin de que los transeúntes, principalmente las personas de baja visión, los identifiquen con facilidad para evitar tropezarse.
 
@@ -905,9 +905,9 @@ Así mismo, estará dotada, por ambos lados, de un bordo o guarnición longitudi
 
 Bajo ninguna circunstancia, la rampa de servicios de carga y descarga de un edificio podrá destinarse a la función precisada en el artículo anterior.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Las escaleras exteriores de los edificios deberán contar con una pendiente suave, así como un acabado antiderrapante y estar dotadas de pasamanos dobles o barandales a efecto de facilitar el acceso a personas con prótesis o que presenten cualquier tipo de discapacidad.
 
@@ -941,9 +941,9 @@ En caso de que no resulte posible dar cumplimiento a lo anterior, los edificios 
 
 #### Capítulo III · De las preferencias para el libre desplazamiento y uso de los servicios
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La prestación de los servicios para las personas con discapacidad, tiene por objeto garantizar el uso y disfrute de todo tipo de servicios facilitando el desarrollo personal y su inclusión social.
 
@@ -987,9 +987,9 @@ Dichos espacios estarán diseñados de acuerdo a los requerimientos específicos
 
 Estos espacios no podrán ser utilizados para otro fin que no sea personas con discapacidad motriz, pudiendo existir otro tipo de cajones especiales, debidamente especificados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 68.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Las personas con discapacidad motriz, dificultad o riesgo de desplazamiento tendrán derecho exclusivo a ocupar los espacios de estacionamiento destinados para ellos, siempre que el vehículo se identifique de la siguiente forma:
 
@@ -1033,9 +1033,9 @@ Para los derechos a portar tarjetón de estacionamiento exclusivo a mujeres emba
 
 El tarjetón tendrá una vigencia de un año, salvo discapacidad temporal, y será gratuito.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2018*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2018*
 
 Con la finalidad de hacer realidad los derechos que otorga la presente Ley a las personas con discapacidad, dificultad o riesgo de desplazamiento que tengan necesidad de ascender o descender de los vehículos automotores en los cuales se transportan a sus actividades consuetudinarias, la Dirección General de Transporte del Gobierno del Estado de Colima en coordinación con las diversas Direcciones de Seguridad Pública, Vialidad y Transporte de los Ayuntamientos que conforman el Estado de Colima, promoverán, dispondrán y aplicarán todas las medidas necesarias para que a este grupo vulnerable se le respeten los derechos que esta u otras leyes les otorguen, realizando acciones para que las autoridades administrativas antes señaladas puedan aplicar sanciones en zonas restringidas como son los estacionamientos de tiendas departamentales o estacionamientos de dependencias oficiales, entre otros.
 
@@ -1083,9 +1083,9 @@ Los señalamientos se colocarán en muros o lugares físicos no abatibles, a una
 
 Los restaurantes, comedores de autoservicio, cafeterías y bibliotecas públicas, y demás lugares similares, sin que ello implique instalaciones especiales que puedan denotar segregación, marginación o discriminación de las personas con discapacidad, deberán contar, por lo menos, con cuatro mesas de forma rectangular a una altura de setenta y cinco centímetros libres del piso a la parte inferior de la mesa, sin travesaño, con la finalidad de brindar comodidad a usuarios en silla de ruedas.
 
-*REFORMADO, P.O. 21 DE JULIO DE 2007*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2007*
 
 Los hoteles y establecimientos que se dediquen al hospedaje, deberán contar con lugares de acceso común sin barreras arquitectónicas de fácil y cómodo acceso para personas con discapacidad, dificultad o riesgo de desplazamiento, áreas como son recepción, albercas, bares y todas las áreas de descanso y esparcimiento. Además en el caso de hoteles que excedan de 30 habitaciones deberán contar cuando menos con 3 habitaciones adaptadas para este grupo vulnerable, habitaciones que deberán tener el espacio necesario para la movilidad de estas personas en el interior de las mismas, siendo indispensable que las habitaciones de referencia cuenten con servicio de baños adaptados para este grupo de personas, que les permitan un descanso cómodo y agradable.
 
@@ -1125,21 +1125,21 @@ III. Las personas con discapacidad tienen derecho a hacer uso de los asientos y 
 
 IV. Los invidentes que necesiten perros guías, podrán acceder a lugares públicos y todo tipo de transporte.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Los sistemas de transporte público urbano, suburbano y foráneo estatal, otorgarán un descuento del cincuenta por ciento en el pago del servicio de transporte a favor de las personas con discapacidad, previa identificación de la credencial nacional del DIF, otorgada por el Centro de Rehabilitación y Educación Especial.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El servicio público de transporte urbano, suburbano y foráneo estatal, debe equipar el total de sus unidades con mecanismos y equipos especializados que faciliten el acceso a usuarios con discapacidad. Cada vez que las unidades sean reemplazadas por diferentes causas, éstas deberán contar con las adaptaciones necesarias para atención de personas con discapacidad.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 Todas las unidades del servicio estatal de transporte deben reservar, por lo menos, la cantidad de asientos que establece la fracción XXIV del artículo 86 de la Ley de Movilidad Sustentable para el Estado, a efecto de ser utilizado por personas con discapacidad, debiendo estar situados cerca de la puerta de ascenso, ser de un color distinto a los demás y, tener un emblema o leyenda para su identificación.
 
@@ -1161,9 +1161,9 @@ Los concesionarios del servicio de taxis que nieguen el servicio a una persona c
 
 A los conductores de taxis, camiones urbanos o suburbanos que nieguen el servicio, cobren una cantidad mayor a la tarifa oficial o lo presten de forma deficiente, se les cancelará el gafete que los autoriza a conducir vehículos de transporte público.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Movilidad, deberá establecer programas permanentes de orientación y capacitación a los transportistas y conductores de vehículos del servicio público de transporte, con el objeto de brindar una atención adecuada a las personas con discapacidad.
 
@@ -1215,9 +1215,9 @@ La Dirección General de Transporte del Estado de Colima, en coordinación con l
 
 Las autoridades señaladas podrán conocer y resolver acerca de las infracciones a petición de parte o de oficio. Aquella persona que considere transgredidos los derechos que le otorga la presente Ley, podrá presentar denuncia por escrito ante las autoridades competentes.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
 
 El INCODIS y el DIF Estatal podrán recibir las denuncias presentadas por las personas con discapacidad que se vean afectadas en sus derechos, y remitirlas a la autoridad competente.
 
@@ -1245,9 +1245,9 @@ VII. Actos u omisiones de servidores públicos que contravengan en las disposici
 
 VIII. En general cualquier violación o incumplimiento a las obligaciones señaladas en este ordenamiento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2018*
-
 ###### Artículo 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2018*
 
 Para efectos de la presente Ley, las autoridades a que se refiere el artículo 90, serán competentes para aplicar las sanciones en sus respectivas áreas; y a petición de parte afectada o de oficio, independientemente de lo preceptuado por las disposiciones legales aplicables de la materia de que se trate, y en cumplimiento de las disposiciones contenidas en este ordenamiento, aplicarán, conjunta o individualmente, las siguientes sanciones:
 

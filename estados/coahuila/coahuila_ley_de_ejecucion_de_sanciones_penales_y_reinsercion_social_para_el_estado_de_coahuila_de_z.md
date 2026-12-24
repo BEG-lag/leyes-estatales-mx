@@ -32,17 +32,17 @@ Esta ley tiene por objeto regular la ejecución de las penas y de las medidas de
 
 La Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza, así como los tratados y convenios internacionales ratificados por nuestro país, constituyen el fundamento para la interpretación de esta ley.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Jurisdiccionalidad garantista de la ejecución penal
 
 El juez de ejecución penal garantizará a través de un permanente control jurisdiccional la estricta observancia de los derechos humanos y garantías que conceden la Constitución de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza, las leyes ordinarias, los tratados internacionales de los que el Estado Mexicano sea parte y el Derecho Internacional de los Derechos Humanos de toda persona que se encuentre privada de su libertad.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Supletoriedad de la ley
 
@@ -116,9 +116,9 @@ Estos principios también se observarán en lo procedente con relación a los de
 
 ### TÍTULO SEGUNDO · De la modificación y ejecución de sanciones penales
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Trámite para su procedimiento
 
@@ -246,9 +246,9 @@ XX. Atender los reclamos y quejas que formulen los internos sobre sanciones disc
 
 XXI. Las demás atribuciones que esta Ley y otros ordenamientos le confieran.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Procedimiento de ejecución de penas y medidas de seguridad
 
@@ -280,9 +280,9 @@ Necesidad de audiencia para beneficios y su revocación
 
 Todas las peticiones o planteamientos de las partes relativos a la concesión, sustitución, suspensión, modificación o revocación de cualquier beneficio concedido a los sentenciados por una autoridad judicial y en aquellos casos en que deba resolverse sobre tratamiento preliberacional, libertad preparatoria, remisión parcial de la pena, libertad definitiva y todas aquellas peticiones que por su naturaleza o importancia requieran debate o producción de prueba, deberán necesariamente resolverse en audiencia oral por el juez de ejecución.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Principios de la audiencia
 
@@ -302,9 +302,9 @@ En las audiencias del procedimiento de ejecución es imprescindible la presencia
 
 La presencia de la víctima u ofendido no será requisito de validez para la celebración de la audiencia, cuando por cualquier circunstancia no pudiera comparecer, o no sea su deseo hacerlo y que quede constancia de ello.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Prueba
 
@@ -958,9 +958,9 @@ El sistema penitenciario del Estado lo constituye el conjunto de principios, nor
 
 #### CAPÍTULO SEGUNDO · De las autoridades penitenciarias
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Órganos de ejecución
 
@@ -1146,9 +1146,9 @@ La Dirección de Ejecución de Penas dispondrá de un Departamento de Ejecución
 
 Para los efectos y el cumplimiento del presente artículo, la Dirección de Ejecución de Penas se auxiliará de los ayuntamientos a través de las direcciones de policías preventivas municipales, la que deberá proporcionar la información necesaria sobre aquellas personas que se encuentren gozando de algún beneficio y hayan incurrido en alguna falta administrativa conforme al reglamento municipal respectivo.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Del Registro de Internos en el Estado
 
@@ -1282,9 +1282,9 @@ Centros penitenciarios para mujeres
 
 Las mujeres serán internadas en instituciones destinadas especialmente para ellas, o en su defecto, en secciones especiales de los establecimientos, pero siempre separadas de los hombres.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 100 Bis.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
 
 De los derechos relativos a la higiene menstrual.
 
@@ -1728,9 +1728,9 @@ Las disposiciones relativas a la organización y régimen interno de los centros
 
 El régimen interno tiene como objeto garantizar la aplicación y observancia obligatoria de las normas de conducta por parte de los internos y de la población en general, tendiente a mantener el orden, el control y la disciplina en los centros, procurando una convivencia armónica y respetuosa.
 
-*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O.25 DE NOVIEMBRE DE 2014*
 
 Del registro de imputados y sentenciados
 

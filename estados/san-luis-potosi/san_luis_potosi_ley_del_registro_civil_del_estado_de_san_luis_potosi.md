@@ -23,9 +23,9 @@ congress_last_reform: '2026-06-04'
 
 La presente Ley es de orden público e interés social, y tiene por objeto regular la organización, funcionamiento y actos del Registro Civil en el Estado de San Luis Potosí.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 2º.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 El Registro Civil es una institución por medio de la cual el Estado inscribe y da publicidad a los actos y hechos constitutivos, modificativos y extintivos del estado civil de las personas físicas, mediante las actas en que se consignan el nacimiento, el reconocimiento de hijos, el matrimonio, la defunción; así como de la inscripción de las sentencias ejecutorias que ordenen la rectificación de los asientos, que declaren la ausencia, la presunción de muerte o perdida o la limitación de la capacidad para administrar bienes, la tutela, la nulidad de matrimonio, el divorcio, la adopción, la nulidad de reconocimiento de hijas o hijos, las dictadas en informaciones testimoniales para acreditar hechos relativos al nacimiento de las y los mexicanos, de las actas de los extranjeros residentes en el territorio del Estado así como de los actos del estado civil de las y los mexicanos efectuados en el extranjero y los demás que así lo exijan las disposiciones legales aplicables.
 
@@ -37,9 +37,9 @@ El Registro Civil mediante la inscripción de los actos y hechos constitutivos, 
 
 En todo lo no previsto por la presente Ley se aplicarán supletoriamente, los códigos, Civil; Familiar; y de Procedimientos Civiles para el Estado.
 
-*REFORMADO P.O. 10 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO P.O. 10 DE JUNIO DE 2021*
 
 Para efectos de la presente Ley, se entenderá por:
 
@@ -95,9 +95,9 @@ Sin perjuicio de lo dispuesto por el artículo 6º el Oficial titular y personal
 
 Los derechos que se recauden por los servicios que otorguen las oficialías, serán ingresados al erario municipal conforme se encuentra establecido en la ley de ingresos municipales correspondiente.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 10º.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 En cada una de las cabeceras de los municipios habrá, cuando menos una Oficialía, las que ejercerán sus funciones en la jurisdicción que les correspondan y serán las responsables de conservar y resguardar el archivo original de las actas del Registro Civil y sus apéndices.
 
@@ -109,15 +109,15 @@ Es facultad del Ejecutivo del Estado, determinar la creación, desaparición y u
 
 El acuerdo de creación o desaparición de una Oficialía, en los términos del artículo precedente, se publicará en el Periódico Oficial del Estado, con los datos relativos a la sede y su jurisdicción, debidamente motivado y sustentado.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Cuando en un municipio haya dos o más oficialías, a cada una se les asignará, clave- número, y domicilio que las identifique.
 
-*REFORMADO P.O. 21 DE MARZO DE 2019*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. 21 DE MARZO DE 2019*
 
 Los hechos y actos registrales que se efectúen respecto del estado civil de las personas ante el Registro Civil, causarán los derechos que establezcan la Ley de Hacienda del Estado; y las leyes de ingresos municipales que correspondan. Queda prohibido cobrar cualquier tipo de emolumento o pago que no esté previsto expresamente.
 
@@ -163,13 +163,13 @@ X. Unidad de Actas Foráneas, y
 
 XI. Unidad Administrativa.
 
+###### ARTÍCULO 18.
+
 *REFORMADO P.O. 09 DE ENERO DE 2014*
 
 *REFORMADO P.O. 17 DE MARZO DE 2020*
 
 *REFORMADO P.O. 10 DE JUNIO DE 2021*
-
-###### ARTÍCULO 18.
 
 La Dirección es el órgano al que le corresponderá organizar, dirigir y coadyuvar al funcionamiento de las oficialías del Registro Civil, y los módulos del registro civil que se instalen en los hospitales; así como la administración de sus áreas o unidades administrativas; suministrará oportunamente los formatos para inscribir los actos del estado civil, y tendrá como sede la Capital del Estado.
 
@@ -203,9 +203,9 @@ VI.-No ser ministro de algún culto religioso, y
 
 VII.-No estar inhabilitado por procedimiento administrativo para ejercer cargo alguno.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
 El Director será designado por el Secretario General de Gobierno; y gozará de fe pública para declarar los hechos y actos del estado civil.
 
@@ -255,9 +255,9 @@ XIII. Las demás facultades que le confieran esta Ley y las demás disposiciones
 
 #### CAPÍTULO II · DE LAS OFICIALIAS DEL REGISTRO CIVIL
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
 La titularidad de las oficialías del Registro Civil estará a cargo de los servidores públicos denominados oficiales del Registro Civil, quienes tendrán fe pública en el desempeño de sus funciones.
 
@@ -305,9 +305,9 @@ VII. No ser Ministro de ningún culto religioso en servicio activo, y
 
 VIII. No estar en servicio activo dentro del ejército o algún cuerpo de seguridad pública;
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
 Los oficiales del Registro Civil, estrictamente para efectos de la fe pública, serán habilitados por el Ejecutivo del Estado, a propuesta del presidente del municipio respectivo.
 
@@ -315,9 +315,9 @@ Los oficiales del Registro Civil, estrictamente para efectos de la fe pública, 
 
 Los oficiales y empleados del Registro Civil, serán responsables de los daños y perjuicios, que ocasionen en la comisión de delitos y faltas administrativas en que incurran, por acción u omisión en el cumplimiento de sus funciones y atribuciones los que se sancionaran de acuerdo a lo que señale esta Ley, y demás disposiciones aplicables.
 
-*REFORMADO P.O. 31 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. 31 DE DICIEMBRE DE 2013*
 
 Los oficiales del registro Civil, o quienes ejerzan sus funciones en su caso tendrán las facultades y obligaciones siguientes:
 
@@ -513,11 +513,11 @@ Serán objeto de inscripción en el Registro Civil, el nacimiento, el reconocimi
 
 Las actas correspondientes al Archivo General, y a la Oficialía, se integrarán en libros, de acuerdo a su contenido, enumerándolas progresivamente.
 
+###### ARTÍCULO 37.
+
 *REFORMADA P.O. 17 DE MARZO DE 2020*
 
 *REFORMADO P.O. 10 DE JUNIO DE 2021*
-
-###### ARTÍCULO 37.
 
 Las y los oficiales del Registro Civil, y la Dirección llevarán seis libros anuales, pudiendo levantar cuantos tomos sean necesarios que se integrarán por un máximo de 150 actas cada uno en los formatos autorizados por la Dirección del Registro Civil, que se denominarán “Registro Civil” y que contendrán:
 
@@ -555,21 +555,21 @@ El Director del Registro Civil, o el Oficial del mismo, dará aviso inmediatamen
 
 Los libros originales quedarán en el archivo de la oficialía bajo la custodia y responsabilidad del Oficial y los duplicados serán concentrados en el archivo de la Dirección.
 
-*ADICIONADO P.O. 17 DE MARZO DE 2020*
-
 ###### ARTÍCULO 40 BIS.
+
+*ADICIONADO P.O. 17 DE MARZO DE 2020*
 
 La Dirección del Registro Civil podrá llevar los Libros del Registro Civil de manera electrónica.
 
-*ADICIONADO P.O. 17 DE MARZO DE 2020*
-
 ###### ARTÍCULO 40 TER.
+
+*ADICIONADO P.O. 17 DE MARZO DE 2020*
 
 Las anotaciones que se realicen en los Libros del Registro Civil se realizarán, preferentemente, a través del sistema electrónico que implemente la Dirección del Registro Civil, salvo los casos en los que se disponga deba realizarse de forma manuscrita
 
-*ADICIONADO P.O. 17 DE MARZO DE 2020*
-
 ###### ARTÍCULO 40. QUÁTER.
+
+*ADICIONADO P.O. 17 DE MARZO DE 2020*
 
 La formalidad de las anotaciones a que se refiere el artículo anterior, será establecida por la Dirección del Registro Civil.
 
@@ -585,9 +585,9 @@ Las actas del estado civil de las personas solo se podrán asentar en los format
 
 Los formatos del Registro Civil tendrán las características y medidas de seguridad que determine el Ejecutivo del Estado, a través de la Secretaria General de Gobierno.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Los formatos autorizados referidos en los artículos que anteceden se llenarán preferentemente en forma mecanográfica, o por medios electrónicos que ofrezcan la certeza jurídica de los actos ahí asentados.
 
@@ -621,9 +621,9 @@ Cuando por algún motivo de impedimento u otra causa, no pueda autorizarse un ac
 
 (DEROGADO P.O. 09 DE ENERO DE 2014);
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Se podrán inscribir los actos o hechos del estado civil de mexicanos celebrados en el extranjero, siempre y cuando los mismos se ajusten a las disposiciones legales aplicables, o que su inscripción sea ordenada por la autoridad judicial correspondiente.
 
@@ -643,15 +643,15 @@ Cada Oficialía tendrá su propio apéndice del archivo, que estará integrado p
 
 La falsificación de las actas y la inserción en ellas de circunstancias o declaraciones prohibidas por la ley, causarán la destitución del Oficial, sin perjuicio de las sanciones de carácter penal a que se hubiese hecho acreedor.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Cada una de las actas que integrarán los libros del Registro Civil, serán autorizadas por el Oficial o, en su caso, el presidente municipal, quien firmará y sellará en el lugar correspondiente.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Efectuado el registro, éste no podrá ser modificado sino por rectificación administrativa en la forma que prevé esta Ley, y en su caso, por resolución de autoridad competente.
 
@@ -659,9 +659,9 @@ Efectuado el registro, éste no podrá ser modificado sino por rectificación ad
 
 Solo serán válidas las inscripciones y anotaciones de las actas del estado civil, cuando contengan los sellos de la dirección, departamento de archivo u oficialía y firma de sus titulares, según el caso.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 En las actas que se correlacionen con una sentencia judicial que haya causado ejecutoria se inscribirá marginalmente la consecuencia jurídica, así como los acuerdos dictados por los titulares de la dirección u oficialía, en su caso.
 
@@ -693,9 +693,9 @@ Las certificaciones expedidas por el Registro Civil serán siempre vigentes, en 
 
 Las declaraciones de nacimiento se harán presentando al recién nacido, ante el Oficial, en su oficina, o en el domicilio donde se encuentre el menor.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2019*
 
 Tienen obligación de declarar el nacimiento, la madre y el padre, o cualquiera de ellos, a falta de éstos, los abuelos paternos y, en su defecto, los maternos.
 
@@ -731,17 +731,17 @@ IV. Identificación oficial de los presentantes, cuando sea posible, y
 
 V. Comprobante del domicilio declarado por él o los presentantes del menor a registrar, cuando sea posible.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 66.
 
+*REFORMADO P.O. 09 DE ENERO DE 2014*
+
 En las poblaciones en que no haya Oficial, el recién nacido será presentado ante el oficial más cercano.
+
+###### ARTÍCULO 67.
 
 *REFORMADO P.O. 21 DE MARZO DE 2019*
 
 *REFORMADO P.O. 13 DE SEPTIEMBRE DE 2021*
-
-###### ARTÍCULO 67.
 
 La primera copia certificada del acta de nacimiento será gratuita, y se extenderá con asistencia de dos testigos que puedan ser designados por las partes interesadas. Contendrá el día, la hora y el lugar del nacimiento, el sexo del presentado, el nombre y apellido que se le ponga, sin que por motivo alguno puedan omitirse, respetando el orden de los apellidos que de común acuerdo determinen ambos progenitores, asentando la razón de si se ha presentado vivo o muerto. Se tomará al margen del acta la impresión digital del presentado.
 
@@ -755,11 +755,11 @@ Sí éste se presenta como hija o hijo de madre y padre desconocidos, el Oficial
 
 Cuando el nacido se presente como hijo de matrimonio, se asentarán los nombres, domicilio y nacionalidad de la madre y el padre; los nombres y domicilios de las abuelas y abuelos; y los de la persona que hubiere hecho la presentación.
 
+###### ARTÍCULO 69.
+
 *REFORMADO P.O. 26 DE NOVIEMBRE DE 2019*
 
 *REFORMADO P.O. 10 DE JUNIO DE 2021*
-
-###### ARTÍCULO 69.
 
 La madre y el padre no tienen el derecho de dejar de reconocer a su hijo o hija. Tienen la obligación de que su nombre figure en el acta de nacimiento de su hijo o hija. Si al hacer la presentación se proporciona el nombre de la madre se pondrá éste, si no se proporciona se hará constar esta circunstancia, pero la investigación de la maternidad podrá hacerse ante los tribunales de acuerdo con las disposiciones del Código Familiar para el Estado. Cuando figure el nombre de la madre y del padre, se hará constar en el acta de nacimiento, las generales de ambos.
 
@@ -773,9 +773,9 @@ Si el padre o la madre no pudieren concurrir, ni tuvieren apoderado, pero solici
 
 Si el nacimiento aconteciere durante un viaje por tierra, podrá registrarse en el lugar en que ocurra, o en el domicilio de los progenitores, según las reglas antes establecidas; en el primer caso se remitirá copia del acta al Oficial, del domicilio de los progenitores, si éstos lo pidieren; y en el segundo, se dispondrá para hacer el registro el término de ciento ochenta días que señala el artículo 63 de esta Ley, con un día más por cada veinte kilómetros de distancia o fracción que exceda de la mitad.
 
-*REFORMADO P.O. 26 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO P.O. 26 DE NOVIEMBRE DE 2019*
 
 Si el hijo fuere adulterino deberá asentarse el nombre del padre y de la madre, casados o solteros, si lo pidieren, a no ser que éstos hayan desconocido a la hija o hijo y exista sentencia ejecutoria que declare que no es hijo suyo.
 
@@ -789,9 +789,9 @@ Cuando el hijo nazca de una mujer casada que viva con su marido, en ningún caso
 
 La madre y el padre de un hijo producto de una relación incestuosa podrán reconocerlo y hacer que consten sus nombres en el acta, pero no se expresará en la misma que el hijo es incestuoso.
 
-*REFORMADO P.O. 10 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO P.O. 10 DE JUNIO DE 2021*
 
 Toda persona que encontrare una o un recién nacido, o en cuya casa o propiedad fuere expuesto alguno, deberá presentarlo a la Procuraduría de Protección de Niñas, Niños y Adolescentes, con los vestidos, papeles o cualesquiera otros objetos encontrados con la o el menor, y declarará el día y lugar donde lo hubiere hallado, así como las demás circunstancias que en el caso hayan concurrido.
 
@@ -803,9 +803,9 @@ En las actas que refieran estos casos se expresarán con especificación, la eda
 
 Si con el niño expósito se hubieren encontrado papeles, alhajas u otros objetos que puedan conducir a la identificación de aquélla o aquél, se depositarán en el archivo del Registro Civil, mencionándolos en el acta y dando formal recibo de ellos al que recoja al niño.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Se prohíbe al Oficial, y a los testigos que conforme al artículo 67 de esta Ley deben asistir al acto, hacer inquisiciones sobre la paternidad.
 
@@ -819,15 +819,15 @@ Si al dar el aviso de un nacimiento se comunicare también la muerte del recién
 
 Cuando se trate de un parto múltiple se levantará un acta por cada uno de los nacidos, haciendo constar las particularidades que los distingan, siguiendo el orden progresivo del nacimiento, según el certificado de nacimiento que expida la Secretaria de Salud o la constancia de parto que otorgue el médico cirujano o partera, debidamente registrada, así como la información que proporcionen las personas que hayan asistido al parto.
 
-*ADICIONADO P.O. 17 DE MARZO DE 2020*
-
 ###### ARTÍCULO 79 BIS.
+
+*ADICIONADO P.O. 17 DE MARZO DE 2020*
 
 En el registro de nacimientos, la verificación del documento de identidad emitido en el extranjero, podrá realizarse a través de los medios electrónicos que establezca el Registro Nacional de Población.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 79 TER.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Será sancionado en los términos que establezca con la Ley de Responsabilidades, al Oficial que, sin causa justificada, niegue el registro de nacimiento de una o un menor, aún y cuando se hayan cumplido todos los requisitos que establece la Ley.
 
@@ -845,11 +845,11 @@ El Oficial que levante un acta de reconocimiento realizado por medio de testimon
 
 El Oficial que reciba copia certificada de una resolución judicial ejecutoriada en el que se establezca que deje sin efecto el reconocimiento, anotará en el acta respectiva la fecha en que fue tramitado, los puntos resolutivos, así como el juez o tribunal que la hubiere dictado.
 
+###### ARTÍCULO 83.
+
 *REFORMADO P.O. 09 DE ENERO DE 2013*
 
 *REFORMADO P.O. 01 DE MARZO DE 2023*
-
-###### ARTÍCULO 83.
 
 Si el reconocimiento de la hija o hijo se hiciere después de haber sido registrado su nacimiento, se formará acta separada, en la que además de los requisitos a que se refieren los artículos, 80, y 81, se hará constar la declaración de quien reconoce y, el consentimiento de la persona reconocida, si es mayor de edad. Si es menor de edad, el consentimiento lo dará quien ejerza la patria potestad o la custodia y, en oposición de éstos, se acudirá a la instancia judicial correspondiente.
 
@@ -875,9 +875,9 @@ Si el reconocimiento se hiciere en oficina distinta de aquélla en que se levant
 
 #### CAPÍTULO IV · De las Actas de Adopción.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 El acta de adopción contendrá los nombres, apellidos, edad y domicilio del adoptante y del adoptado, el nombre y demás generales de las personas cuyo consentimiento hubiere sido necesario para la adopción, y los nombres, apellidos y domicilios de las personas que intervengan como testigos. En el acta se insertará los puntos resolutivos de la sentencia judicial que haya autorizado la adopción. Además, se cancelará el acta de nacimiento del adoptado, si es que existe, y en su lugar se levantará acta de nacimiento que contendrá los datos del adoptado, de la madre o padre adoptivos, y los ascendientes de éstos, así como de los testigos de ese acto.
 
@@ -885,9 +885,9 @@ El acta de adopción contendrá los nombres, apellidos, edad y domicilio del ado
 
 La falta de registro de la adopción no quita a ésta sus efectos legales.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Extendida el acta de la adopción se archivará la copia de las diligencias relativas, poniéndole el mismo número del acta de adopción.
 
@@ -945,9 +945,9 @@ El Oficial a quien se presente una solicitud de matrimonio, que llene los requis
 
 *DEROGADO P.O. 09 DE ENERO DE 2014);*
 
-*REFORMADA P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 96.
+
+*REFORMADA P.O. 09 DE ENERO DE 2014*
 
 El matrimonio se celebrará dentro de los quince días siguientes en el lugar, día y hora que señale el Oficial; pero si por causa imputable a los pretendientes no se celebrare el matrimonio dentro de los seis meses a partir de la fecha del acta de presentación, las gestiones relativas quedarán sin efecto, debiendo repetirse íntegramente.
 
@@ -957,9 +957,9 @@ En el lugar, día y hora designados para la celebración del matrimonio, deberá
 
 A continuación el Oficial leerá en voz alta la solicitud de matrimonio, los documentos que con ella se hayan presentado, y las diligencias practicadas e, interrogará, a los testigos acerca de si les consta que los pretendientes son las mismas personas a que se refiere la solicitud. En caso afirmativo, preguntará a cada uno de los pretendientes si es su voluntad unirse en matrimonio y, si están conformes, los declarará unidos en nombre de la ley y la sociedad.
 
-*REFORMADA P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 98.
+
+*REFORMADA P.O. 09 DE ENERO DE 2014*
 
 El acta de matrimonio contendrá:
 
@@ -1007,9 +1007,9 @@ Asimismo, el Oficial anotará en el acta de matrimonio la legitimación del hijo
 
 Los pretendientes que declaren deliberadamente un hecho falso, los testigos que dolosamente afirmen la exactitud de las declaraciones de aquéllos o su identidad, y los médicos que se conduzcan falsamente al expedir el certificado a que se refiere la fracción IV del artículo 94 de esta Ley, serán sancionados en los términos que establezca el Código Penal para el Estado. Lo mismo se hará con las personas que falsamente se hicieren pasar por la madre o el padre o tutores de los pretendientes. El matrimonio celebrado bajo alguna de estas circunstancias surtirá efectos legales entre los contrayentes.
 
-*REFORMADA P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 101.
+
+*REFORMADA P.O. 09 DE ENERO DE 2014*
 
 Si antes de celebrar el matrimonio, el Oficial tuviere conocimiento de que los pretendientes tienen impedimento para contraerlo, anotará al reverso del acta la justificación del impedimento.
 
@@ -1063,9 +1063,9 @@ Celebrado el matrimonio, el Oficial remitirá copia del acta al titular de la Of
 
 #### CAPÍTULO VI · DE LAS ACTAS DE DIVORCIO.
 
-*REFORMADO P.O. 31 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO P.O. 31 DE DICIEMBRE DE 2013*
 
 De la sentencia ejecutoria que decrete un divorcio judicial, se remitirá copia certificada a la Dirección para que realice la anotación marginal correspondiente en el acta de matrimonio, y al oficial donde se celebró el matrimonio, para que se asiente el acta correspondiente.
 
@@ -1077,13 +1077,13 @@ De la sentencia ejecutoria que decrete un divorcio judicial, se remitirá copia 
 
 *DEROGADO P.O. 31 DE DICIEMBRE DE 2017*
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 31 DE DICIEMBRE DE 2017*
-
 #### CAPITULO VI BIS · DEL PROCEDIMIENTO DEL DIVORCIO VOLUNTARIO POR LA VIA ADMINISTRATIVA
 
-*ADICIONADO P.O. 31 DE DICIEMBRE DE 2017*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 31 DE DICIEMBRE DE 2017*
 
 ###### ARTICULO 110 BIS.
+
+*ADICIONADO P.O. 31 DE DICIEMBRE DE 2017*
 
 En el caso del divorcio voluntario por la vía administrativa, se presentará solicitud por escrito, ante los oficiales que sean autorizados por la Dirección, y en los formatos que para el efecto determine el Reglamento de esta Ley. La solicitud será firmada por ambos cónyuges, en donde protestarán que cumplen con los requisitos que prevé el artículo 102 del Código Familiar para el Estado, y el Reglamento de esta Ley.
 
@@ -1093,19 +1093,19 @@ En la citación a que se refiere el plazo anterior, los solicitantes presentará
 
 Cumplidas todas las formalidades, el Oficial del Registro Civil dictará el acuerdo administrativo correspondiente, asentándolo en el acta de divorcio, de la cual remitirá copia a la Dirección para que realice las anotaciones marginales que correspondan de acuerdo con lo dispuesto por esta Ley, y su Reglamento.
 
+###### ARTÍCULO 111.
+
 *REFORMADO P.O. 13 DE DICIEMBRE DE 2024*
 
 *REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
 *ADICIONADO P.O. 31 DE DICIEMBRE DE 2013*
 
-###### ARTÍCULO 111.
-
 En el acta de divorcio se expresará el nombre, apellidos, edad, domicilio, nacionalidad de los divorciados, lugar y fecha en que se celebró su matrimonio, la Clave Única del Registro Nacional de Población si la tuvieren, y los datos de ubicación de las actas de nacimiento de los divorciados. Tratándose de divorcio incausado, o voluntario en la vía judicial, la parte resolutiva de la sentencia judicial ejecutoria que lo decretó, fecha de la misma y la autoridad que la dictó; en los casos de divorcio administrativo, el acuerdo pronunciado, la fecha, y la autoridad del Registro Civil que emitió tal acuerdo.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
 Extendida el acta por el Oficial, remitirá copia de la misma al del lugar en que se encuentre registrado el nacimiento de los divorciados, a efecto de que haga la anotación marginal respectiva. La copia de la sentencia enunciada o, en su caso, de la resolución administrativa, se archivará con el mismo número del acta de divorcio en el apéndice correspondiente.
 
@@ -1179,9 +1179,9 @@ Cuando el Oficial sospeche que la muerte fue violenta, dará parte al Ministerio
 
 (DEROGADO P.O. 09 DE ENERO DE 2014);
 
-*REFORMADA P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 121.
+
+*REFORMADA P.O. 09 DE ENERO DE 2014*
 
 Si no aparece el cadáver, pero existe la presunción de que alguna persona ha sucumbido en el lugar del desastre, previa resolución judicial, se levantará el acta con los datos que aporte la misma resolución.
 
@@ -1221,15 +1221,15 @@ En el caso de muertes fetales solamente se requerirá del certificado médico y 
 
 Si por algún motivo fuese negado el permiso, los interesados lo comunicarán al Oficial, quién anotará esta circunstancia en el acta y expedirá la orden de inhumación o cremación en su caso.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 130.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 El Oficial del Registro Civil que reciba un acta de defunción levantada en otra Entidad Federativa, la transcribirá en el libro correspondiente y expedirá la orden de inhumación o cremación.
 
-*ADICIONADO P.O. 17 DE MARZO DE 2018*
-
 ###### ARTICULO 130 BIS.
+
+*ADICIONADO P.O. 17 DE MARZO DE 2018*
 
 Los oficiales del Registro Civil reportarán al Banco Estatal de Información sobre la Violencia contra las Mujeres, a que se refiere la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de San Luis Potosí, los casos en que se asiente en el acta de defunción el feminicidio como causa probable de la muerte violenta.
 
@@ -1251,9 +1251,9 @@ Los oficiales que no cumplan con estas prevenciones, o no realicen las anotacion
 
 Las actas a que se refiere el artículo 131 de esta Ley, contendrán el nombre, apellidos, edad, estado civil y nacionalidad de la persona de quien se trate; así como los puntos resolutivos de la sentencia, la fecha en que se dictó y aquélla en que causó estado, así como el tribunal que la pronunció.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 134.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Extendida el acta de tutela, se anotará en el acta de nacimiento del incapaz, observándose para el caso de que no exista en la misma Oficialía lo previsto en el artículo 87 de esta Ley.
 
@@ -1261,17 +1261,17 @@ Extendida el acta de tutela, se anotará en el acta de nacimiento del incapaz, o
 
 El Oficial a quien se comunique que una tutela registrada en los libros a su cargo, ha quedad extinguida, anotará en el acta de tutela el hecho de su cancelación y la razón o causa por la cual se extingue
 
-*REFORMADA SU DENOMINACION P.O. 19 DE JULIO DE 2023*
-
 ### TÍTULO QUINTO · DE LAS RECTIFICACIONES ADMINISTRATIVAS
 
+*REFORMADA SU DENOMINACION P.O. 19 DE JULIO DE 2023*
+
 #### CAPÍTULO ÚNICO
+
+###### ARTÍCULO 136.
 
 *REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
 *REFORMADO P.O. 19 DE JULIO DE 2023*
-
-###### ARTÍCULO 136.
 
 Las actas del Registro Civil, dentro de los quince días hábiles siguientes a su inscripción, podrán ser aclaradas y enmendadas ante la o el propio Oficial que las expidió, sin costo alguno, siempre y cuando se trate de errores u omisiones mecanográficos u ortográficos, y de otro tipo, que sean manifiestos, entendiéndose por éstos, los que se desprendan fehacientemente de la sola lectura de la inscripción correspondiente y, en su caso, de los demás actos del Registro Civil relacionados. Concluido el plazo a que se refiere este artículo, la rectificación deberá hacerse ante la Dirección del Registro Civil o en la vía judicial, según corresponda.
 
@@ -1281,15 +1281,15 @@ En todos los casos en los que la enmienda sea mayor a la corrección de un error
 
 La infracción de lo antes previsto se sancionará conforme a lo que establece la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí, sin perjuicio de la responsabilidad civil y penal en que se incurra.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 La rectificación podrá ser administrativa o judicial, la primera se refiere al procedimiento que se realiza ante la Dirección del Registro Civil; la segunda, se tramita ante la autoridad judicial, cuando implique crear o modificar la filiación de una persona.
 
-*ADICIONADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 137 BIS.
+
+*ADICIONADO P.O. 19 DE JULIO DE 2023*
 
 La rectificación es administrativa cuando enmienda, aclara, complementa, modifica, una inscripción en cualquiera de los datos que la integren, los que de manera enunciativa y no limitativa son:
 
@@ -1299,57 +1299,57 @@ II. Datos de la identidad de las personas inscritas como nombre, apellidos, sexo
 
 III. Datos relativos al hecho o acto del estado civil de que se trate.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Las rectificaciones administrativas, previstas en el artículo anterior, deberán de seguir los procedimientos establecidos por la Dirección mediante resoluciones de carácter general.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 139.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Efectuado el procedimiento administrativo de rectificación, no se deberá realizar una nueva inscripción, ni expedir una nueva acta, procediendo a rectificar el registro de que se trate, efectuándose la anotación marginal de la resolución en el acta para constancia de la existencia del acto, y para que surta efectos contra terceros como prueba plena.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Emitida, en su caso, la resolución de rectificación administrativa, se remitirá copia de la misma a la Oficialía para que haga la anotación marginal que corresponda.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Podrán solicitar la rectificación administrativa, la persona interesada a quien se refiere o afecte el acto de que se trate, ya sea por sí o por conducto de quien ejerza la patria potestad o la tutela.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 142.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Las solicitudes de rectificación administrativa, deberán presentarse en la forma y con los requisitos que al efecto determinen los acuerdos o lineamientos de carácter general que expida para ese fin la Dirección.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 143.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Una vez cumplidos los requisitos y requerimientos de la Dirección, la resolución de las solicitudes de rectificación administrativa, deberán emitirse en un plazo que no exceda de quince días hábiles.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Contra la resolución a una solicitud de rectificación administrativa, no procederá recurso legal alguno ante la Dirección.
 
-*ADICIONADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 144 BIS.
+
+*ADICIONADO P.O. 19 DE JULIO DE 2023*
 
 La rectificación es judicial cuando enmienda un error, aclara, modifica o anula una inscripción o, complementa información faltante y necesaria para un registro, en cualquiera de los datos que la integren.
 
-*ADICIONADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 144 TER.
+
+*ADICIONADO P.O. 19 DE JULIO DE 2023*
 
 La infracción de lo previsto en el presente título, se sancionará conforme a lo que establece la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí, sin perjuicio de la responsabilidad civil y penal en que se incurra.
 
@@ -1389,9 +1389,9 @@ Fuera de los casos anteriores, sólo se inscribirán los registros, previa sente
 
 No se asentará el registro extemporáneo de nacimiento sin la comparecencia del que se pretende registrar.
 
-*REFORMADA P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 149.
+
+*REFORMADA P.O. 09 DE ENERO DE 2014*
 
 Las actas correspondientes a los registros extemporáneos de nacimiento contendrán los datos previstos por la ley, formándose el expediente con los documentos relacionados.
 
@@ -1413,15 +1413,15 @@ El término ordinario para el registro de defunción deberá ser de veinticuatro
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADA P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 153.
+
+*REFORMADA P.O. 09 DE ENERO DE 2014*
 
 Para el registro de los actos del estado civil celebrados por mexicanos en el extranjero, se deberá transcribir íntegramente el contenido de los documentos o constancias que exhiban los interesados, con ellos se formará en el libro correspondiente, asignándole el orden progresivo del acta.
 
-*REFORMADO P.O. 10 DE JUNIO DE 2021*
-
 ###### ARTICULO 154.
+
+*REFORMADO P.O. 10 DE JUNIO DE 2021*
 
 Los documentos que las personas interesadas deberán exhibir ante la o el Oficial son:
 
@@ -1437,9 +1437,9 @@ II. Si las constancias estuvieren redactadas en idioma diferente al español, se
 
 III. Tratándose de persona extranjera que haya realizado algún acto jurídico con persona mexicana, deberá presentar las constancias que la ley respectiva de la materia imponga.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Con respecto a las resoluciones judiciales dictadas en el extranjero, sobre actos o hechos modificativos, constitutivos y extintivos del estado civil de las personas, éstas se tramitarán vía exhorto ante la autoridad judicial correspondiente.
 
@@ -1459,9 +1459,9 @@ La Dirección podrá ordenar las supervisiones que considere necesarias a las of
 
 Las inspecciones que realice la Dirección, tendrán como finalidad, la revisión de los actos y los documentos que obre en las oficialías, cuidando en todo momento que éstas cumplan con lo establecido en la presente Ley. Debiendo vigilar únicamente lo relativo a la actividad registral de los oficiales.
 
-*REFORMADO P.O. 09 DE ENERO DE 2014*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO P.O. 09 DE ENERO DE 2014*
 
 Las inspecciones deberán ser realizadas en presencia del Oficial, el inicio y los resultados se anotarán en un acta circunstanciada, que deberá firmarse por quienes hayan intervenido. En caso de que en la Oficialía del Registro Civil no se encuentren irregularidades, la Dirección otorgará un oficio en donde constará lo anterior.
 

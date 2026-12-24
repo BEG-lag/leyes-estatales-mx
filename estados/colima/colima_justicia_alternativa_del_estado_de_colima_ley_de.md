@@ -96,9 +96,9 @@ XII.- Ley de los Trabajadores, Ley de los Trabajadores al Servicio del Gobierno,
 
 Los medios alternativos de solución de conflictos previstos en este ordenamiento, pretenden fomentar la convivencia armónica e inducir a una cultura de paz social, solucionando los conflictos de naturaleza jurídica que surjan en la sociedad, a través del diálogo, mediante procedimientos basados en la oralidad, la economía procesal y la confidencialidad por lo que son principio rectores de esta Ley la no obligatoriedad, la imparcialidad, la buena fe y la equidad entre las partes,.
 
-(ADIC. DEC. 311, P.O. 26, SUPL. 1, 31 MAYO 2014)
-
 ###### Artículo 4o Bis.
+
+(ADIC. DEC. 311, P.O. 26, SUPL. 1, 31 MAYO 2014)
 
 Con el objeto de promover acciones que posibiliten prevenir la generación de conflictos entre los distintos sectores de la sociedad, y fomentar la autocomposición de las partes como forma de solución de los mismos, la autoridad encargada de su aplicación, promocionará y fomentará la participación de la cultura de la paz, y la sana convivencia social.
 
@@ -132,9 +132,9 @@ Toda persona que enfrente un conflicto de naturaleza jurídica tiene derecho a r
 
 El trámite de los procedimientos alternativos previstos en esta Ley, no interrumpe la prescripción de las acciones relativas a los asuntos sometidos, directamente por los particulares, a la mediación o conciliación.
 
-*REFORMADO DECRETO 347, 20 DE MARZO DEL 2009*
-
 ###### Artículo 10.
+
+*REFORMADO DECRETO 347, 20 DE MARZO DEL 2009*
 
 En los juicios del orden civil, familiar y mercantil, con las salvedades contempladas en el artículo 7º de esta Ley, el Juez en el auto de radicación deberá informar a las partes, la posibilidad que tienen de someter el conflicto a la mediación o conciliación con la finalidad de solucionarlo, indicando los beneficios que se obtienen con este tipo de medios de solución de conflictos; así como el domicilio del Centro de Justicia Alternativa que corresponda, para que las partes estén en posibilidad de acudir si así lo estiman conveniente.
 
@@ -150,17 +150,17 @@ El contenido de las conversaciones, acuerdos y convenios realizadas o suscritos 
 
 El especialista que conduzca un procedimiento alternativo de solución de conflictos, en los términos del presente ordenamiento, no podrá revelar a una de las partes la información relativa a la controversia que la otra le haya proporcionado en razón de su encargo, sin autorización de esta última.
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 13.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Los especialistas que conduzcan un procedimiento alternativo de solución de conflictos en los términos de esta Ley, no podrán actuar como testigos, apoderados legales, abogados defensores o asesores en los procedimientos jurisdiccionales relacionados con dichos asuntos, en los casos en que no hayan sido resueltos en la vía alternativa o de que se incumplan los convenios respectivos, cualquier dato o circunstancia que perjudique a las partes y que haya conocido por su intervención en dicho medio alternativo.
 
 #### CAPÍTULO II · Del Centro Estatal y de los Centros Regionales de Justicia Alternativa
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 14.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Se crea el Centro Estatal de Justicia Alternativa de Colima, como un órgano auxiliar del Poder Judicial, con autonomía técnica para conocer y solucionar, a través de los procedimientos no jurisdiccionales previstos en este ordenamiento las controversias jurídicas en materia civil, familia y mercantil que le planteen los particulares o le remita el órgano jurisdiccional, en los términos de esta Ley.
 
@@ -546,9 +546,9 @@ Los menores de edad y las personas en estado de interdicción comparecerán por 
 
 Las solicitudes de mediación o conciliación podrán presentarse por comparecencia o por escrito de una o ambas de las partes, ante el Director del Centro Estatal o del Centro Regional de que se trate.
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 45.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Cuando la petición se formule oralmente, se levantará acta, identificando al o los comparecientes, haciendo constar sus nombres, apellidos, el carácter con el cual comparecen y el domicilio que señalen para recibir notificaciones; el nombre, apellidos, domicilio de la otra parte involucrada en el conflicto, una relación de los documentos que exhiban y los datos o antecedentes que sirvan para identificar la situación que origina la controversia.
 
@@ -566,9 +566,9 @@ Una vez radicado el expediente, se turnará al Director General del Centro Estat
 
 Si el Director decreta el rechazo del asunto, por no corresponder a la competencia de los tribunales del Estado o por no ser susceptible de resolverse a través de la mediación o conciliación; se notificará esta resolución al solicitante del servicio, exhortándolo a la solución del conflicto.
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 47.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Admitido el asunto, el Director procederá a designar a uno de los especialistas del Centro Estatal o del Centro Regional correspondiente, para que se ocupe del caso, ordenando que se invite al compareciente y a la otra parte involucrada en el conflicto a una sesión, en la que dicho especialista les explicará a las partes la naturaleza y fines de los procedimientos alternativos, así como las bondades de solucionar el conflicto por vía de la mediación o conciliación.
 
@@ -580,9 +580,9 @@ Si el peticionario del servicio no comparece el día y hora que se fije o retira
 
 Se entiende que hay negativa a someterse a los procedimientos de la justicia alternativa, cuando la parte contraria al peticionario del servicio, no atiende dos citatorios consecutivos para la sesión señalada en el primer párrafo de este artículo.
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 48.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 En los casos que proceda, el especialista se encargará de realizar las sesiones necesarias para que las partes puedan construir un acuerdo que ponga fin al conflicto, siguiendo los criterios, métodos y técnicas aprobados por el Centro Estatal.
 
@@ -602,9 +602,9 @@ Las partes pueden asistir por sí solas a las sesiones de mediación o conciliac
 
 En el supuesto de que las partes hubieren elegido el procedimiento de mediación y no se hubiese logrado por este método la solución de la controversia, el especialista podrá sugerir a las partes que recurran al procedimiento de conciliación y, si éstas están de acuerdo, procurará resolver el conflicto por esta vía y, si tampoco la conciliación pone fin a la disputa, podrá sugerirles, cuando lo juzgue procedente, que acudan al arbitraje, informándoles sobre la naturaleza, características y alcances legales de ese medio de solución.
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 52.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Los especialistas podrán solicitar, en cualquier momento, el auxilio de un asesor en Psicología para que atienda el caso, cuando el conflicto emotivo impida llegar a un acuerdo, o para que sirva de especialista adjunto a fin de facilitar la comunicación de las partes.
 
@@ -640,9 +640,9 @@ Si las partes llegaran a un acuerdo y el especialista advirtiere que lo acordado
 
 Las actuaciones que se practiquen en los procedimientos alternativos de solución de conflictos previstos en esta Ley, incluyendo los testimonios o confesiones hechas por las partes, no tendrán valor probatorio, ni incidirán en los juicios que se sigan ante los tribunales por las mismas causas.
 
-*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 58.
+
+*REFORMADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Los convenios, acuerdos y transacciones contendrán:
 
@@ -692,9 +692,9 @@ Cuando la controversia haya sido remitida por la autoridad judicial, se le infor
 
 El cumplimiento de las transacciones puede ser exigible en la vía de apremio, en virtud de la calidad de cosa juzgada que les concede el Código Civil para el Estado. El juez sólo podrá negarse a ejecutarlas cuando no se ajusten a derecho.
 
-*PARRAFO DEROGADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
-
 ###### Artículo 62.
+
+*PARRAFO DEROGADO DECRETO 526, P.O. 31, 16 DE JUNIO DE 2012*
 
 Procede el recurso de apelación en contra de la resolución en la cual un órgano jurisdiccional se niegue a aprobar un convenio o acuerdo celebrado ante el Centro o el Centro Regional respectivo.
 

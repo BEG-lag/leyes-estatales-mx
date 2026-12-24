@@ -317,15 +317,15 @@ DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026)
 
 #### CAPITULO VII · Consejo Consultivo Agroecológico Estatal
 
-*ADICIONADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
 
 El Consejo Consultivo Agroecológico Estatal es un órgano consultivo de asesoría, evaluación, orientación y seguimiento en materia de política agroecológica para el desarrollo sustentable, pudiendo emitir opiniones y observaciones que considere pertinentes en esta materia.
 
-*ADICIONADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
-
 ###### Artículo 28 Bis 1.
+
+*ADICIONADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
 
 La Secretaría integrará el Consejo Consultivo Agroecológico Estatal, que fungirá como un órgano de consulta en el que participarán las personas titulares de las siguientes dependencias y representantes de la sociedad civil.
 
@@ -373,9 +373,9 @@ Las funciones de los integrantes del Consejo Consultivo tendrán carácter honor
 
 El Consejo Consultivo sesionará de manera ordinaria al menos una vez cada seis meses y de forma extraordinaria las veces que se requiera.
 
-*ADICIONADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
-
 ###### Artículo 28 Bis 2.
+
+*ADICIONADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
 
 Las personas representantes de la sociedad civil y del sector productor, todas ellas en materia ambiental, de desarrollo sustentable y agroecología, enlistados en las fracciones XI y XII del artículo inmediato anterior, serán nombradas conforme al siguiente procedimiento:
 
@@ -399,9 +399,9 @@ f) Las audiencias serán públicas en las que se invitará a participar a person
 
 #### CAPÍTULO I · Identificación Agroecológica
 
-*REFORMADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
-
 ###### Artículo 29.
+
+*REFORMADO, DECRETO 382, P.O. NÚM. 125, 05 DICIEMBRE 2026*
 
 Considerando que el consumo responsable es parte necesaria y fundamental para el desarrollo de sistemas agroalimentarios sustentables, la Secretaría y el Instituto generarán los mecanismos necesarios para la correcta identificación de las productoras y los productores agroecológicos y de las empresas con tecnologías agroecológicas. Para tal efecto se otorgará un distintivo o reconocimiento a quien implemente un sistema de producción agroecológica basado en el uso responsable que evite productos de organismos genéticamente modificados o derivados de éstos, que favorezca una alimentación segura y saludable, en los términos del Capítulo II, del Título Primero de esta Ley.
 

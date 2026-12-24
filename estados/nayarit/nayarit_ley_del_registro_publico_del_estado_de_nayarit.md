@@ -23,9 +23,9 @@ audit_date: '2026-12-19'
 
 Esta Ley es de orden e interés público y tiene por objeto establecer las disposiciones legales que regulan el proceso registral del Registro Público del Estado de Nayarit.
 
-*REFORMADO, P.O. 3 DE MAYO DE 2024*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 3 DE MAYO DE 2024*
 
 El Registro Público, es la instancia a través de la cual el Poder Ejecutivo del Estado, cumple la función de dar publicidad a la situación jurídica de bienes y derechos, así como los actos jurídicos que conforme a la Ley deban registrarse para surtir efectos contra terceros. Cabe señalar que, para su operatividad, el Registro Público contará con una estructura orgánica dotada de presupuesto, estructura administrativa, operativa y funcional que contribuya al cumplimiento de sus fines.
 
@@ -41,9 +41,9 @@ Todos los trámites a que se refiere esta Ley estarán disponibles para su consu
 
 Derogado
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 2 Bis.
+
+*ADICIONADO, P.O. 1 DE JULIO DE 2024*
 
 El Registro Público tendrá el deber de velar por el cumplimiento de las normas aplicables sobre protección de datos personales y transparencia y acceso a la información pública.
 
@@ -645,15 +645,15 @@ c) Registro Federal de Contribuyentes.
 
 III. Por cualquier otro dato que se determine en el Reglamento o por la Directora o Director.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 50 BIS.
+
+*ADICIONADO, P.O. 1 DE JULIO DE 2024*
 
 Las búsquedas en el Registro Público se realizarán conforme a los datos que señala el artículo anterior, para ello, se establecerá un sistema de consultas por índices en los términos establecidos en el Reglamento.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 50 TER.
+
+*ADICIONADO, P.O. 1 DE JULIO DE 2024*
 
 La inexactitud o insuficiencia de datos para realizar la búsqueda, será responsabilidad del usuario.
 
@@ -733,9 +733,9 @@ Los efectos y período de permanencia de las alertas preventivas, serán los est
 
 La apertura de Folios Electrónicos se llevará a cabo conforme al procedimiento de migración o, en su caso, conforme a los procedimientos y requisitos establecidos en esta Ley y su Reglamento.
 
-*ADICIONADO, P.O. 3 DE MAYO DE 2024*
-
 ###### Artículo 60 BIS.
+
+*ADICIONADO, P.O. 3 DE MAYO DE 2024*
 
 El propietario, acreedor hipotecario, deudor hipotecario, la persona que tenga la propiedad o garantía fiduciarias, previo pago de derechos en los términos de la Ley de Ingresos del Estado Libre y Soberano de Nayarit para el ejercicio fiscal que corresponda, podrá conocer en tiempo real a través del servicio de alerta registral, de las solicitudes de inscripción o certificación que se ingresen en el Registro Público y que incidan en el inmueble sobre el cual se contrató el servicio.
 

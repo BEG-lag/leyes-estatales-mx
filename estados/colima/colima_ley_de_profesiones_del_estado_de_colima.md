@@ -907,9 +907,9 @@ CCCXLII. Licenciatura en Turismo Comunitario; y
 
 CCCXLIII. Licenciatura en Ingeniería en Agroecología
 
-(REF. DEC. 331, P.O. 29, SUPL. 1, 21 JUNIO 2014)
-
 ###### ARTÍCULO 16.
+
+(REF. DEC. 331, P.O. 29, SUPL. 1, 21 JUNIO 2014)
 
 El titular del Poder Ejecutivo podrá, cuando lo considere necesario, actualizar el listado de las Profesiones y Ramas Profesionales contenidas en el artículo anterior, mediante Iniciativa de Ley que presente ante el Congreso del Estado.
 
@@ -1199,17 +1199,17 @@ El objetivo del servicio social se cumplirá con el desempeño en las ciencias, 
 
 ##### SECCIÓN I · Del Servicio Social de los Estudiantes
 
-*REFORMADO PRIMER PÁRRAFO DECRETO 449, P.O. 23, 24 MARZO 2018*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO PRIMER PÁRRAFO DECRETO 449, P.O. 23, 24 MARZO 2018*
 
 El Servicio Social de los Estudiantes es obligatorio; será realizado como requisito previo para obtener el Título Profesional y siempre deberá relacionarse con el perfil académico del estudiante, por lo cual será considerado experiencia laboral, más no se acreditará como una relación laboral.
 
 El Servicio Social de los Estudiantes se prestará en instituciones públicas.
 
-*ADICIONADO DECRETO 162, P.O. 07 DICIEMBRE 2019*
-
 ###### ARTÍCULO 47 BIS.
+
+*ADICIONADO DECRETO 162, P.O. 07 DICIEMBRE 2019*
 
 Quedarán exentos de la obligación del servicio social, las y los estudiantes:
 
@@ -1239,9 +1239,9 @@ El cumplimento del Servicio Social de los Estudiantes de las instituciones de ed
 
 La duración del Servicio Social de los Estudiantes de las instituciones de educación superior no podrá ser menor de cuatrocientas ochenta horas efectivas, no se computará el tiempo cuando por enfermedad u otra causa grave, se interrumpa la prestación del mismo.
 
-*ADICIONADO DECRETO 449, P.O. 23, 24 MARZO 2017*
-
 ###### ARTÍCULO 51 Bis.
+
+*ADICIONADO DECRETO 449, P.O. 23, 24 MARZO 2017*
 
 Las instituciones públicas donde se haya prestado el Servicio Social de los Estudiantes de las instituciones de educación superior, deberán extender al concluir el mismo una constancia de terminación que describa las habilidades y capacidades adquiridas por el practicante durante dicho periodo.
 
@@ -1297,15 +1297,15 @@ Las actividades desempeñadas en las oficinas de los poderes del Estado o en los
 
 La Secretaría, a través de la Dirección, conforme al plan de Servicio Social Profesional, convocará a los profesionistas no colegiados que ejerzan en el Estado para participar en su ejecución.
 
-*ADICIONADO DECRETO 78, P.O. 16 ABRIL 2022*
-
 ###### Artículo 60 BIS.
+
+*ADICIONADO DECRETO 78, P.O. 16 ABRIL 2022*
 
 Para los efectos de esta Ley, por Prácticas Profesionales se entiende la actividad de carácter temporal y formativo que realicen las y los estudiantes fuera de la Institución Educativa con el fin de desarrollar, perfeccionar y consolidar las competencias adquiridas en el aula.
 
-*ADICIONADO DECRETO 78, P.O. 16 ABRIL 2022*
-
 ###### Artículo 60 BIS 1.
+
+*ADICIONADO DECRETO 78, P.O. 16 ABRIL 2022*
 
 Las empresas o instituciones del sector público o privado que participen en la formación de aptitudes, capacidades y experiencia de calidad de las y los estudiantes a través de las prácticas profesionales a que se refiere el Artículo 60 Bis de esta Ley, deberán considerarlas como experiencia laboral más no como una relación laboral, debiendo extender la constancia de terminación al concluir el periodo de práctica, que además describa las habilidades y capacidades adquiridas por el practicante durante dicho periodo.
 

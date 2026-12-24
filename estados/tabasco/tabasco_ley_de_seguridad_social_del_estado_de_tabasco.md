@@ -385,9 +385,9 @@ Si en cualquier tiempo los recursos del ISSET no fuesen suficientes para cumplir
 
 #### CAPÍTULO CUARTO · DE LAS CUOTAS Y APORTACIONES
 
-*Reformada en su totalidad P.O. 8092 Spto. D 25-Marzo-2020*
-
 ###### Artículo 34.
+
+*Reformada en su totalidad P.O. 8092 Spto. D 25-Marzo-2020*
 
 Los asegurados comprendidos en las fracciones IV y V del artículo 2 de la LSSET, tienen la obligación de contribuir a los fondos del ISSET de sus sueldos bases mensuales, los porcentajes siguientes:
 
@@ -409,9 +409,9 @@ VI. 1 por ciento para el fondo general de administración.
 
 Porcentajes que sumados ascienden al 16 por ciento de sus sueldos bases mensuales. El monto que resulte de obtener este porcentaje se enterará al ISSET.
 
-*Reformada en su totalidad P.O. 8092 Spto. D 25-Marzo-2020*
-
 ###### Artículo 35.
+
+*Reformada en su totalidad P.O. 8092 Spto. D 25-Marzo-2020*
 
 Los Entes Públicos tienen la obligación de aportar el 26 por ciento sobre el sueldo base mensual y el sobresueldo por riesgo de trabajo, conforme a los porcentajes siguientes:
 
@@ -579,9 +579,9 @@ Para la hospitalización se requiere el consentimiento expreso del paciente o de
 
 El ISSET dentro de sus facultades diseñará, implementará y desarrollará su modelo y programas de salud, conforme a lo establecido en el Plan Estatal de Desarrollo en materia de Salud.
 
-*REFORMADA P.O. 8092 SPTO. D 25-MARZO-2020*
-
 ###### Artículo 55.
+
+*REFORMADA P.O. 8092 SPTO. D 25-MARZO-2020*
 
 El asegurado que cause baja en el servicio activo, pero que haya prestado sus servicios ininterrumpidos inmediatamente antes de la separación, durante un mínimo de seis meses, conservará durante los cuatro meses siguientes a la misma, el derecho a recibir las prestaciones médicas. Del mismo derecho disfrutarán, en lo que proceda, sus beneficiarios.
 
@@ -689,9 +689,9 @@ IV. Se deroga.
 
 ##### SECCIÓN CUARTA · SEGURO DE MATERNIDAD
 
-*REFORMADA P.O. 8092 SPTO. D 25-MARZO-2020*
-
 ###### Artículo 64.
+
+*REFORMADA P.O. 8092 SPTO. D 25-MARZO-2020*
 
 La asegurada, cónyuge o concubina del asegurado o pensionado, tendrán derecho a asistencia obstétrica.
 
@@ -699,13 +699,13 @@ La asegurada, cónyuge o concubina del asegurado o pensionado, tendrán derecho 
 
 A la asegurada a la cual se le certifique estado de embarazo, al señalarse la fecha probable del parto, el ISSET le concederá licencia por gravidez de tres meses, con goce de sueldo íntegro, mismo que será cubierto por el Ente Público al cual preste sus servicios. La licencia empezará a contar un mes antes de la fecha probable del parto.
 
-*Adicionada P.O. 8010 Spto. D 12-Junio-2019*
-
 ##### SECCIÓN QUINTA · DE LA PROTECCIÓN DE LOS BENEFICIARIOS DE LOS TRABAJADORES DESAPARECIDOS
 
 *Adicionada P.O. 8010 Spto. D 12-Junio-2019*
 
 ###### Artículo 65 Bis.
+
+*Adicionada P.O. 8010 Spto. D 12-Junio-2019*
 
 Cuando la trabajadora o el trabajador tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, en términos de la legislación especial en la materia, los beneficiarios conservarán el derecho a recibir la asistencia médica, de maternidad y de salud curativa que sea necesaria.
 
@@ -753,9 +753,9 @@ Los pensionados tendrán derecho al pago de una gratificación anual, cuyo monto
 
 El ISSET en cualquier momento podrá ordenar la verificación de los documentos y de los hechos que se hayan aportado y/o manifestado, y servido de base para conceder la pensión. Cuando se sospeche de falsedad, con audiencia del pensionado o beneficiario, se procederá a la revisión y, de comprobarse aquélla, de inmediato se notificará la suspensión provisional del pago y se denunciarán los hechos a las autoridades competentes para los efectos que procedan.
 
-*Derogada P.O. 8723 Spto. M 11-Abril-2026*
-
 ###### Artículo 76.
+
+*Derogada P.O. 8723 Spto. M 11-Abril-2026*
 
 Se deroga.
 
@@ -791,9 +791,9 @@ El derecho a la pensión del asegurado, se extingue con la muerte de éste y se 
 
 Para los efectos a los que se refiere este Capítulo, es derecho de todo asegurado contar con una cuenta individual operada por el ISSET. La cuenta individual se integrará por las respectivas aportaciones hechas por el asegurado de acuerdo con el artículo 34, fracción III, inciso a) de la LSSET.
 
-*ADICIONADA P.O. 8010 SPTO. D 12-JUNIO-2019*
-
 ###### Artículo 84 Bis.
+
+*ADICIONADA P.O. 8010 SPTO. D 12-JUNIO-2019*
 
 Cuando la trabajadora o el trabajador tenga la calidad de persona desaparecida y cuente con declaración especial de ausencia en términos de la legislación especial en la materia, los recursos de su cuenta individual serán puestos a disposición de sus beneficiarios, en los términos en que se establezcan en la resolución que se haya emitido para ese fin.
 
@@ -1031,9 +1031,9 @@ No habiendo beneficiarios del asegurado o pensionado, o persona que se hubiese h
 
 ##### SECCIÓN CUARTA · ACTIVIDADES CULTURALES, RECREATIVAS, DEPORTIVAS Y ASISTENCIALES
 
-*Reformada P.O. 8092 Spto. D 25-Marzo-2020*
-
 ###### Artículo 106.
+
+*Reformada P.O. 8092 Spto. D 25-Marzo-2020*
 
 El ISSET podrá promover y realizar actividades culturales, recreativas y deportivas, así como brindar servicios asistenciales que propicien el mejoramiento del nivel de vida de sus derechohabientes.
 
@@ -1217,9 +1217,9 @@ Los derechos que a favor del ISSET señale la LSSET, a cargo de los Entes Públi
 
 Los servidores públicos del ISSET son responsables del cumplimiento de las obligaciones impuestas en la LSSET. En caso de incumplimiento se sujetarán a los términos de la Ley de Responsabilidades de los Servidores Públicos.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 135.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 El responsable del Ente Público que no entere los descuentos que procedan a favor de ISSET en términos de la LSSET, será acreedor a una sanción económica de 100 a 150 veces el valor diario de la Unidad de Medida y Actualización, independientemente de la responsabilidad laboral, civil, administrativa o penal en que incurra. Lo anterior sin perjuicio de regularizar la situación en los términos que correspondan.
 

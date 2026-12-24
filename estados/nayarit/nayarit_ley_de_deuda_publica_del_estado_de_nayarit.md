@@ -292,9 +292,9 @@ IV. Previo a la contratación de cualquier financiamiento u obligación, entrega
 
 V. Las demás que establezcan esta Ley y otras disposiciones legales aplicables.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2022*
 
 La fiscalización sobre el cumplimiento de lo dispuesto en esta Ley, corresponderá a la Auditoría Superior del Estado, conforme a lo dispuesto en el artículo 121 de la Constitución Política del Estado Libre y Soberano de Nayarit y en el artículo 79 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -434,9 +434,9 @@ Las Obligaciones a corto plazo a que se refiere el presente Capítulo no podrán
 
 #### CAPÍTULO QUINTO · DE LAS GARANTÍAS Y AVALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
 
 El Ejecutivo del Estado podrá garantizar, otorgar su aval o fungir como deudor solidario o subsidiario de los financiamientos u obligaciones que contraten las Universidades Públicas, los Municipios y las entidades paraestatales de carácter estatal, sólo si se cumplen con los requisitos siguientes:
 
@@ -452,9 +452,9 @@ V. Se encuentre al corriente en el cumplimiento de las obligaciones de inscripci
 
 VI. Los demás que se establezcan al respecto.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2022*
 
 Cuando las Universidades Públicas, los Municipios y las entidades paraestatales de carácter estatal requieran que el Ejecutivo del Estado funja como aval, deudor solidario o subsidiario u otorgue garantía de pago a su favor, deberán formular la solicitud a través de la Secretaría de Administración, la cual deberá acompañarse de los documentos que acrediten el cumplimiento de los requisitos previstos en el artículo 27 de esta Ley.
 
@@ -464,9 +464,9 @@ Para solicitar el aval o la garantía del Ejecutivo del Estado, como deudor soli
 
 Todas las autorizaciones que en materia de Deuda Pública concedan los Ayuntamientos, deberán otorgarse con la votación que se señala en la Ley Municipal para el Estado de Nayarit, con las condiciones y requisitos que se establecen para el Congreso del Estado, en los artículos 13, 14 y 16 de esta Ley.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 29 Bis.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2022*
 
 Las Universidades Públicas no podrán contratar Financiamientos y demás Obligaciones sin previa autorización de su autoridad competente que se formalizará en el acta correspondiente.
 
@@ -476,15 +476,15 @@ Para ello, deberán solicitar la autorización al Congreso del Estado, y deberá
 
 Las entidades paraestatales de carácter estatal que pretendan solicitar el aval o la garantía del Ejecutivo del Estado como deudor solidario o subsidiario, deberán contar con la autorización previa de las dos terceras partes de los miembros presentes de su órgano de gobierno, que se formalizará en el acta correspondiente.
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 11 DE ABRIL DE 2022*
 
 Cuando el Ejecutivo del Estado funja como aval, deudor solidario o subsidiario de las Universidades Públicas, los Municipios y entidades paraestatales de carácter estatal u otorgue garantías de los financiamientos u obligaciones a su cargo, estos tendrán la responsabilidad de llevar un registro y control interno de su deuda, así también deberán rendir la información financiera que le solicite la Secretaría de Administración, con la periodicidad que esta les indique o cuando menos trimestralmente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE ABRIL DE 2022*
 
 Cuando el Ejecutivo del Estado funja como aval, deudor solidario o subsidiario u otorgue garantía a las Universidades Públicas, a los Municipios y las entidades paraestatales de carácter estatal, estos deberán inscribir los financiamientos y obligaciones en el Registro Estatal de Deuda Pública, dentro de los 10 días posteriores al de su contratación.
 

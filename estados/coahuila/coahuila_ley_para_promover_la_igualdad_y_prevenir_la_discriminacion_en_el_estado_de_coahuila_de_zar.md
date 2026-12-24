@@ -98,9 +98,9 @@ XX. Titular del Ejecutivo: El Gobernador Constitucional del Estado de Coahuila. 
 
 XXI. Trato diferenciado: La forma de considerar a las personas con discapacidad o movilidad limitada, personas adultas mayores, mujeres en periodo de gestación y en general toda persona que se encuentren en un estado de vulnerabilidad temporal o permanente, mediante una atención preferente y adecuada.
 
-*ADICIONADO, P.O. 08 DE JULIO DE 2016*
-
 ###### ARTÍCULO 3 Bis.
+
+*ADICIONADO, P.O. 08 DE JULIO DE 2016*
 
 Se consideran tipos de discriminación las siguientes:
 
@@ -224,9 +224,9 @@ El Titular del Ejecutivo podrá crear una comisión intersecretarial que fungir�
 
 El derecho a la no discriminación es un derecho fundamental en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado, esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 06 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 06 DE OCTUBRE DE 2017*
 
 Las entidades públicas, en el ámbito de sus competencias, promoverán y establecerán los instrumentos legales y materiales necesarios para garantizar el derecho fundamental a la no discriminación, a la igualdad de oportunidades y de trato.
 
@@ -246,9 +246,9 @@ II. Inmediatez: Tiene por objeto que, mediante procedimientos breves, sencillos 
 
 #### CAPÍTULO TERCERO · DE LAS MEDIDAS PARA PREVENIR LA DISCRIMINACIÓN
 
-*REFORMADO, P.O. 17 DE ENERO DE 2017*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2017*
 
 Queda prohibida toda práctica discriminatoria que tenga por objeto impedir o anular el reconocimiento o ejercicio de los derechos y la igualdad real de oportunidades.
 
@@ -412,15 +412,15 @@ LXIII. En general cualquier conducta discriminatoria, en los términos de la fra
 
 El titular del ejecutivo a través de las entidades públicas diseñarán e instrumentarán políticas, acciones afirmativas, compensatorias o cualquier otra medida de trato diferenciado que resulte justificada a fin de garantizar la igualdad real de oportunidades, así como prevenir las formas de discriminación a que se refiere la fracción VI del artículo 3° de esta ley.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 14 BIS.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2017*
 
 Las entidades del sector público y privado, están obligadas a habilitar cajas y ventanillas receptoras de atención preferente, para las mujeres en periodo de gestación, personas adultas mayores, personas con discapacidad o movilidad limitada, y en general para toda persona que se encuentren en un estado de vulnerabilidad temporal o permanente, así como también deben mostrar en un lugar fácil de observar letreros con el texto o imagen que señale la atención preferente. De la misma forma deberán reservar cajones de estacionamiento y marcarlos como reservados para el acceso de personas de trato diferenciado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento del objeto de esta ley, la Secretaría de Educación llevara a cabo las siguientes acciones:
 
@@ -458,9 +458,9 @@ XIV. Promover en las instituciones que así le competa, el desarrollo del currí
 
 XV. Las demás que señalen esta ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento del objeto de esta ley, la Secretaría de Economía y Turismo llevará a cabo las siguientes acciones:
 
@@ -474,9 +474,9 @@ IV. Promover la instalación de centros de desarrollo infantil y guarderías en 
 
 V. Las demás que señalen esta ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento del objeto de esta ley, la Secretaría de Medio Ambiente y Desarrollo Urbano llevara a cabo las siguientes acciones:
 
@@ -498,9 +498,9 @@ VI. Promover la participación de los grupos étnicos e indígenas y comunidades
 
 VII. Las demás que señale esta ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento del objeto de esta ley, la Secretaría de Infraestructura y Transporte llevará a cabo las siguientes acciones:
 
@@ -558,9 +558,9 @@ III. Gestionar el apoyo fiscal a las empresas que contraten a personas con disca
 
 IV. Las demás que señalen esta ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento del objeto de esta ley, la Secretaría de Inclusión y Desarrollo Social llevará a cabo las siguientes acciones:
 
@@ -628,9 +628,9 @@ IX. (DEROGADA,, P.O. 26 DE DICIEMBRE DE 2017); y
 
 X. Las demás que señalen esta ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el cumplimiento del objeto de esta ley, la Secretaría de Seguridad Pública llevará a cabo las siguientes acciones:
 
@@ -764,9 +764,9 @@ Este reconocimiento se otorgará a solicitud de los interesados y certificará l
 
 #### CAPÍTULO SEXTO · DE LO PROCEDIMIENTO DE QUEJA
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 La Dirección admitirá, conocerá y resolverá los procedimientos de queja que se presenten con motivo de conductas, omisiones o prácticas discriminatorias y/o contrarias a lo preceptuado por esta ley, o que se presuman como tales, realizadas por autoridad estatal o municipal, así como por particulares ya sean personas físicas o morales e impondrá en su caso las sanciones y medidas administrativas que esta ley previene.
 
@@ -774,9 +774,9 @@ El procedimiento de queja que se tramite ante la Dirección, será breve y senci
 
 Todas las actuaciones practicadas por personal de la Dirección con motivo de la integración de los expedientes de queja deberán constar en actas circunstanciadas.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 Los servidores públicos, las autoridades estatales y municipales a que se refiere el artículo 3 de esta ley, así como los particulares, sean personas físicas o morales están obligados tanto a auxiliar al personal de la Dirección en el desempeño de sus funciones, como a rendir los informes que les soliciten en los términos establecidos por la misma ley.
 
@@ -806,9 +806,9 @@ La Dirección, dentro del ámbito de su competencia, iniciará sus actuaciones a
 
 En todo lo no previsto en esta ley respecto a los procedimientos que la misma establece, se estará, en lo conducente, a lo dispuesto en el Código Procesal Civil de Coahuila.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 Las quejas que se presenten con motivo de un acto, omisión o práctica que contraríe los preceptos de la presente ley, podrán presentarse por escrito con la firma o huella digital y datos generales de la peticionaria, así como la narración de los hechos que las motiven.
 
@@ -846,9 +846,9 @@ Una vez admitida la queja, la Dirección la notificará dentro de los siguientes
 
 En el informe, la autoridad o particular hará constar los antecedentes del asunto, los fundamentos y motivaciones de los actos u omisiones que se le imputan, la existencia de los mismos, en su caso, así como los elementos de información que considere necesarios.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 La omisión de informar dentro del plazo señalado, o dar respuesta parcial, dará lugar a tener por ciertos los hechos mencionados en la queja, salvo prueba en contrario. La Dirección podrá, si lo estima necesario, realizar las investigaciones procedentes en el ámbito de su competencia, ejerciendo las acciones pertinentes.
 
@@ -856,9 +856,9 @@ La omisión de informar dentro del plazo señalado, o dar respuesta parcial, dar
 
 La Dirección estará impedida para conocer de la reclamación, cuando el presunto agraviado acuda, asimismo, en queja ante la Comisión de Derechos Humanos del Estado de Coahuila o ante la Comisión Nacional de Derechos Humanos, según corresponda.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 Recibido el informe que rinda la autoridad o particular, la Dirección propondrá a las partes someterse a un procedimiento de conciliación.
 
@@ -870,9 +870,9 @@ La conciliación es la etapa del procedimiento de queja por medio de la cual la 
 
 Al efecto el personal de la Dirección que desahogue la etapa de conciliación ponderará que las pretensiones y acuerdos que se alcancen sean proporcionales y congruentes con la competencia de la Dirección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2014*
 
 Siempre que las partes en conflicto manifiesten su conformidad, se procurará la celebración de una primera sesión en que se informe a las mismas la naturaleza y fines de la conciliación para posteriormente iniciar con el proceso.
 
@@ -890,15 +890,15 @@ Para el supuesto de que las partes residan fuera del domicilio de la Dirección,
 
 En caso de que el quejoso no comparezca a la audiencia de conciliación y justifique la causa de su inasistencia dentro del plazo de tres días hábiles posteriores a la fecha de la misma, se señalará por única ocasión nueva fecha para su celebración. En el supuesto de no justificar su inasistencia, se le tendrá por desistido de su queja, archivándose el expediente como asunto concluido.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 El conciliador expondrá a las partes un resumen de la queja y los elementos de juicio que se hayan integrado, y los exhortará a resolver sus diferencias, a cuyo efecto propondrá opciones de solución.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2014*
 
 La audiencia de conciliación podrá ser suspendida por el conciliador o por ambas partes de común acuerdo hasta por una ocasión, debiéndose reanudar, en su caso, dentro de los cinco días hábiles siguientes.
 
@@ -914,9 +914,9 @@ El convenio suscrito por las partes y aprobado por la Dirección causará ejecut
 
 En caso de que las partes no lleguen a acuerdo alguno, la Dirección hará de su conocimiento que investigará los hechos motivo de la queja, en los términos de esta ley, e impondrá, en su caso, las medidas administrativas para prevenir y eliminar la discriminación previstas en la misma; asimismo, la Dirección promoverá el fincamiento de las responsabilidades que resulten de la aplicación de otros ordenamientos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2014*
 
 En caso de no prosperar la conciliación, la Dirección iniciará las investigaciones del caso, para lo cual tendrá las siguientes facultades:
 

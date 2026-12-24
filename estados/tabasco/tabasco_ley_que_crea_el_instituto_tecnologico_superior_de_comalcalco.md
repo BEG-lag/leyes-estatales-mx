@@ -83,9 +83,9 @@ XIV.- Organizar y desarrollar programas permanentes de servicio social para los 
 
 #### CAPITULO SEGUNDO · DE LA ORGANIZACIÓN
 
-*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
 
 El Instituto Tecnológico Superior de Comalcalco contará con la siguiente estructura orgánica:
 
@@ -179,15 +179,15 @@ La Junta Directiva celebrará sesiones ordinarias cada tres meses y extraordinar
 
 Para el cumplimiento de las facultades establecidas en las fracciones II y III del artículo 8º, la Junta Directiva contará con el apoyo de un Consejo Técnico Consultivo integrado por especialistas de alto reconocimiento académico y profesional con funciones de asesoría. El número de miembros, la organización y las formas de trabajo estarán establecidas en las normas reglamentarias. El personal académico de la Institución podrá participar en este Consejo.
 
-*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
-
 ###### ARTÍCULO 11º.
+
+*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
 
 El Director General del Instituto será nombrado por el Gobernador del Estado, durará en su cargo 4 años, pudiendo ser confirmado para un segundo periodo. Sólo podrá ser destituido por causa justificada que discrecionalmente apreciará la Junta Directiva.
 
-*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
-
 ###### ARTÍCULO 12º.
+
+*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
 
 Para ser Director General del Instituto se requiere:
 
@@ -201,9 +201,9 @@ IV.- No ser miembro de la Junta Directiva mientras dure su gestión, y
 
 V.- Tener experiencia académica y profesional.
 
-*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
-
 ###### ARTÍCULO 13º.
+
+*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
 
 Son facultades del Director General:
 
@@ -253,9 +253,9 @@ XVII.- Las demás que le señalen otras disposiciones.
 
 #### CAPITULO TERCERO · DEL PATRIMONIO
 
-*REFORMADA P.O. 7888 11-ABRIL-2018*
-
 ###### ARTÍCULO 14º.
+
+*REFORMADA P.O. 7888 11-ABRIL-2018*
 
 El patrimonio del Instituto Tecnológico Superior de Comalcalco, estará constituido por:
 
@@ -269,9 +269,9 @@ IV.- Los bienes muebles e inmuebles que adquiera por cualquier título legal, pa
 
 V.- Las utilidades, intereses, dividendos y en general los bienes, derechos y demás ingresos que adquiera por cualquier título legal.
 
-*REFORMADA P.O. 7888 11-ABRIL-2018*
-
 ###### ARTÍCULO 15º.
+
+*REFORMADA P.O. 7888 11-ABRIL-2018*
 
 Los ingresos del Instituto Tecnológico Superior de Comalcalco y los bienes de su propiedad no estarán sujetos a contribuciones estatales. Tampoco serán gravados los actos y contratos en los que intervenga en cumplimiento a sus atribuciones.
 
@@ -345,11 +345,11 @@ Las relaciones laborales entre el Instituto y su personal académico, técnico d
 
 Todos los servidores públicos de base y de confianza gozaran de la seguridad social que otorga el Instituto de Seguridad Social del Estado de Tabasco (ISSET), en los términos y condiciones de la Ley de Seguridad Social del Estado de Tabasco.
 
+###### ARTÍCULO 21º.
+
 *REFORMADA P.O. 7888 11-ABRIL-2018*
 
 *REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
-
-###### ARTÍCULO 21º.
 
 Serán considerados servidores públicos de confianza: el Director del Instituto, los directores de área, los subdirectores, jefes de división, jefes de departamento, el asesor jurídico, coordinadores, jefes de sección, investigadores, secretarias particulares y, en general, el personal que desempeñe tareas de inspección, supervisión, fiscalización o vigilancia, manejo de fondos y los que consigne con este carácter la Ley de los Trabajadores al Servicio del Estado de Tabasco y el Catalogo Institucional de Puestos. Los trabajadores que sean necesarios para la ejecución de proyectos específicos cuyo objeto, duración y alcances estén delimitados al cumplimiento de un objetivo particular, serán contratados por obra determinada y su relación laboral concluirá al finalizar el mismo; fijándose su remuneración de acuerdo al tabulador que para cada caso se establezca en atención a la especialidad requerida.
 
@@ -359,9 +359,9 @@ Serán considerados servidores públicos de confianza: el Director del Instituto
 
 Serán alumnos del Instituto Tecnológico Superior de Comalcalco quienes habiendo cumplido con los procedimientos y requisitos de selección e ingreso, sean admitidos para cursar cualquiera de las carreras que se impartan y tendrán los derechos y obligaciones que la presente Ley y las disposiciones reglamentarias que se expidan, lo determinen.
 
-*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
-
 ###### ARTÍCULO 23º.
+
+*REFORMADA P.O. 7197 SPTO. I 27-AGOSTO-2011*
 
 Las agrupaciones de alumnos se organizaran libremente de conformidad al Reglamento General de la Asociación de Alumnos, y se mantendrán independientes de grupos o partidos políticos, asociaciones religiosas y sindicales.
 

@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO ÚNICO · De la Naturaleza y Objeto
 
-*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2022*
 
 Se crea el Organismo Público Descentralizado de la Administración Pública del Estado de Nuevo León, denominado Colegio Militarizado “General Mariano Escobedo” del Estado de Nuevo León, dotado de personalidad jurídica y patrimonio propio, con domicilio en el Municipio de Monterrey, Nuevo León, sin perjuicio del establecimiento de planteles en los demás municipios del Estado.
 
@@ -50,9 +50,9 @@ IV. Director: El Director General del Colegio Militarizado “General Mariano Es
 
 V. Reglamento Interior: El Reglamento Interior del Colegio Militarizado “General Mariano Escobedo” del Estado de Nuevo León.
 
-*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 04 DE NOVIEMBRE DE 2022*
 
 El Colegio Militarizado “General Mariano Escobedo” del Estado de Nuevo León, tendrá por objeto impartir e impulsar la educación media superior correspondiente al bachillerato tecnológico, así como a nivel superior en la modalidad educativa escolarizada con las finalidades siguientes:
 

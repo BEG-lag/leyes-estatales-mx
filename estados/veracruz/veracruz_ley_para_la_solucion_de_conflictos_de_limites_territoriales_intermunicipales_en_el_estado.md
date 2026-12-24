@@ -53,9 +53,9 @@ XI. Municipio: Cada uno de los que conforman el Estado; y
 
 XII. Partes: Los municipios involucrados en los procedimientos de solución de conflictos de límites territoriales.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 11 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 3.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Los conflictos en materia de límites territoriales entre dos o más municipios podrán solucionarse mediante los procedimientos siguientes:
 

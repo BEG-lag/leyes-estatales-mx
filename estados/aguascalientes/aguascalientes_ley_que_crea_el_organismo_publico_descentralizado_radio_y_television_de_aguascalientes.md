@@ -33,9 +33,9 @@ Para este fin deberá reflejar objetivamente los acontecimientos que informen. C
 
 Servirá además, como vehículo de expresión de las inquietudes y opiniones de los radioescuchas y del público televidente.
 
-*REFORMADO PRIMER PARRAFO, P.O. 23 DE JUNIO DE 1996*
-
 ###### ARTICULO 4o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 23 DE JUNIO DE 1996*
 
 Son funciones del organismo las siguientes:
 
@@ -131,9 +131,9 @@ I.- La Junta Directiva.
 
 II.- El Director General.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2005*
-
 ###### Artículo 7º.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2005*
 
 La Junta Directiva estará integrada por: Un Presidente que será el Gobernador del Estado. Por 6 Vocales que serán: el Secretario de Desarrollo Social del Estado, el Secretario de Finanzas, el Secretario de Gestión e Innovación, el Director del Instituto de Educación de Aguascalientes, el Director del Instituto Cultural de Aguascalientes, un representante del Poder Legislativo, un Secretario de Actas que será el Director General y por un Comisario que será la persona que designe el Contralor General del Gobierno del Estado.
 
@@ -243,9 +243,9 @@ XX.- Las demás que se establezcan en el Estatuto Orgánico.
 
 Para el Mejor Cumplimiento del Objeto del Organismo
 
-*REFORMADO, P.O. 23 DE JUNIO DE 1996*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 1996*
 
 Para el mejor cumplimiento del objeto del organismo se integrará un Consejo Consultivo como órgano asesor de la Junta Directiva y de la Dirección General, y estará formado por un Presidente que será electo por los miembros del mismo organismo, cumpliendo los requisitos que establece el Artículo 14 de la Ley de Control de Entidades Paraestatales del Estado de Aguascalientes, un Secretario que será el Director General y los siguientes vocales que serán nombrados por la Junta Directiva: el Secretario de Desarrollo Social del Estado, el Director del Instituto de Educación del Estado, el Director del Instituto Cultural de Aguascalientes, el Director del Instituto de Salud del Estado, un representante del Congreso del Estado, un representante de cada uno de los Partidos Políticos Nacionales registrados, los once Presidentes Municipales del Estado, dos representantes del Sector Agrario, dos del Sector Obrero, dos del Sector Popular, dos del Sector Privado, el Rector de la Universidad Autónoma de Aguascalientes, el Rector de la Universidad Tecnológica, y los demás miembros que, en virtud de la representatividad que tengan en la comunidad Aguascalentense, considere la Junta Directiva nombrar a propuesta del Presidente. Por cada consejero propietario habrá un suplente.
 

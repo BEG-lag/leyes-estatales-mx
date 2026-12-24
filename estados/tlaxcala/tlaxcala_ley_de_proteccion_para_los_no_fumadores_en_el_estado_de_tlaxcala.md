@@ -17,9 +17,9 @@ congress_last_reform: '2008-04-23'
 
 #### CAPITULO I · DE LOS SUJETOS Y OBJETOS
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 1.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 Las disposiciones de la presente Ley, son de orden público e interés general y tienen por objeto proteger la salud de las personas no fumadoras de los efectos de la inhalación involuntaria de humo de tabaco, en los locales cerrados y establecimientos a que se refieren los artículos 4 y 6 de este ordenamiento, así como en vehículos del servicio público, en el Estado de Tlaxcala.
 
@@ -35,9 +35,9 @@ IV.- Establecimiento público: es todo lugar cerrado al que tienen acceso las pe
 
 V.- Secciones: lugares delimitados para fumadores y no fumadores.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 2.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 La aplicación y vigilancia del cumplimento de esta Ley, corresponde al Ejecutivo Estatal, a través de la Secretaría de Salud del Estado, el OPD denominado Salud de Tlaxcala y la Comisión Estatal para la Protección Contra Riesgos Sanitarios de Tlaxcala, mediante sus delegaciones y unidades administrativas, correspondientes en su respectivo ámbito de competencia, las cuales deberán:
 
@@ -65,9 +65,9 @@ V.- Los docentes y directivos de las instituciones educativas y planteles escola
 
 #### CAPITULO II · DE LAS SECCIONES RESERVADAS EN LOCALES CERRADOS Y ESTABLECIMIENTOS
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 4.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 En los locales cerrados y establecimientos, en los que se expendan al público alimentos o bebidas para su consumo en el lugar; los propietarios, encargados o responsables del establecimiento de que se trate, deberán delimitar en los mismos, y de acuerdo a la demanda de los usuarios, espacios reservados para no fumadores con señalamientos que tengan la leyenda "No fumar", estos espacios deberán estar aislados de la sección de fumadores o contar con los estudios y/o equipos que avalen y garanticen que el humo producido por la práctica de fumar tabaco, no se filtre en las secciones reservadas para los no fumadores. Las secciones de fumadores deberán contar con ventilación adecuada hacia el exterior.
 
@@ -75,9 +75,9 @@ Asimismo, si los propietarios de los establecimientos comerciales determinan no 
 
 En los establecimientos dedicados al hospedaje, se destinará para las personas fumadoras un porcentaje del total de los espacios comunes, que será equivalente a las exigencias del mercado, dicho porcentaje no podrá ser mayor del 20%. En cuanto a las habitaciones se destinará un porcentaje para personas fumadoras, el cual no será mayor del 40% de su totalidad.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 5.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 Los propietarios o responsables de los locales cerrados y establecimientos de que se trate, dispondrán la forma en que ellos mismos o sus empleados vigilarán, que fuera de los espacios señalados a que se refiere el artículo anterior, no haya personas fumando; en caso de haberlas, deberá exhortarlas a dejar de fumar o a cambiarse a la sección indicada. En caso de negativa, podrán negarse a prestar sus servicios al infractor; si el infractor persiste en su conducta, deberá dar aviso a la Dirección de Vialidad y Seguridad Pública del lugar, para efecto de que se lleve al infractor ante la presencia del Juez Municipal competente, quien impondrá la multa correspondiente, previendo lo establecido en el último párrafo del artículo 20 de esta Ley; o en su caso un arresto administrativo de hasta veinticuatro horas; en el primer caso el pago de la multa deberá realizarse al Juez Municipal, quien expedirá el recibo correspondiente debiendo levantar acta circunstanciada e informar dentro de las 72 horas siguientes tanto al responsable o propietario del establecimiento denunciante, como a la Secretaría, a quien deberá enterar el monto por la infracción impuesta.
 
@@ -195,9 +195,9 @@ Transcurrido el plazo a que se refiere la Fracción VII del Artículo anterior, 
 
 #### CAPITULO VI · DE LAS SANCIONES
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 La contravención a las disposiciones de la presente Ley, dará lugar a la imposición de una sanción económica o arresto administrativo; en caso de reincidencia la sanción podrá duplicarse.
 
@@ -207,21 +207,21 @@ El pago de la sanción económica, se deberá realizar en la Secretaría, de acu
 
 Para la fijación de la sanción económica, se tomará en cuenta la gravedad de la infracción concreta, las condiciones económicas de la persona física o moral a la que se sanciona y demás circunstancias que sirvan para su aplicación.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 Se sancionará con multa de tres a seis días de salario mínimo vigente en el Estado, a las personas que fumen en los lugares que prohíbe la presente Ley.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 Se sancionará con multa de cincuenta a cien días de salario mínimo vigente en el Estado, a los propietarios o responsables de los locales o establecimientos de carácter público o privado, en el caso de que no se contemple lo estipulado por el artículo 4 de esta Ley.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 Se sancionará con multa de cuarenta a ochenta días de salario mínimo vigente en el Estado, a los propietarios o responsables del transporte público de pasajeros, en el caso de que incumplan lo establecido en el artículo 7 de esta Ley.
 
@@ -265,9 +265,9 @@ El recurso de inconformidad tiene por objetivo que la Secretaría de Salud revoq
 
 La inconformidad deberá presentarse por escrito ante la Secretaría de Salud en el Estado, dentro de los diez días hábiles siguientes a partir de la notificación del acto que se recurre y se suspenderán los efectos de la resolución cuando éstos no se hayan consumado, siempre que no se altere el orden público, o el interés social.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2008*
 
 En el escrito de inconformidad, se expresarán: nombre del recurrente, domicilio, los agravios que considere le cause, la resolución que motive el recurso y la autoridad que haya dictado el acto reclamado. En el mismo escrito deberán ofrecerse las pruebas y alegatos, especificando los puntos sobre los que deban versar, mismos que en ningún caso serán extraños al asunto principal.
 
@@ -279,19 +279,19 @@ Admitido el recurso interpuesto, la Secretaría de Salud en el Estado, señalar�
 
 La Secretaría de Salud en el Estado, dictará y notificará la resolución que corresponda, debidamente fundada y motivada, en un plazo de tres días hábiles, mismas que deberán notificar al interesado personalmente y en los términos que establece el Código de Procedimientos Civiles vigente en el Estado. Si transcurrido el plazo no se ha notificado la resolución que corresponda, se entenderá que el recurso ha sido resuelto en sentido favorable al recurrente.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 23 DE ABRIL DE 2008*
-
 #### CAPITULO IX · DEL PROGRAMA CONTRA EL TABAQUISMO
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2008*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 23 DE ABRIL DE 2008*
 
 ###### ARTICULO 30.
 
-Las acciones para la ejecución del programa contra el tabaquismo, estarán a cargo de la Secretaría y se ajustarán en lo dispuesto en este Capítulo, sin perjuicio de lo que establezcan las demás disposiciones aplicables.
-
 *ADICIONADO, P.O. 23 DE ABRIL DE 2008*
 
+Las acciones para la ejecución del programa contra el tabaquismo, estarán a cargo de la Secretaría y se ajustarán en lo dispuesto en este Capítulo, sin perjuicio de lo que establezcan las demás disposiciones aplicables.
+
 ###### ARTICULO 31.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2008*
 
 La prevención del tabaquismo es de carácter prioritario, desde la concepción del individuo hasta la muerte, comprenderá las siguientes acciones:
 
@@ -311,9 +311,9 @@ VII.- El fortalecimiento de la vigilancia sobre el cumplimiento de la regulació
 
 VIII. El establecimiento de políticas tendientes a disminuir el acceso al tabaco.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 32.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2008*
 
 El tratamiento del tabaquismo comprenderá las acciones tendientes a:
 
@@ -327,9 +327,9 @@ IV.- Atender y rehabilitar a quienes fuman o tengan alguna enfermedad atribuible
 
 V.- Incrementar el grado de bienestar físico, mental y social tanto del consumidor de tabaco como de su familia y compañeros de trabajo.
 
-*ADICIONADO, P.O. 23 DE ABRIL DE 2008*
-
 ###### ARTICULO 33.
+
+*ADICIONADO, P.O. 23 DE ABRIL DE 2008*
 
 La investigación sobre el tabaquismo considerará:
 

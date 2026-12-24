@@ -33,9 +33,9 @@ La interpretación del orden jurídico deberá realizarse conforme a los derecho
 
 En la interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos, se deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus militantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 Las autoridades estatales y municipales, así como las ciudadanas y ciudadanos, partidos políticos, coaliciones, candidatas y candidatos, organizaciones y agrupaciones políticas o de ciudadanos, y toda persona física o moral, están obligadas a prestar su apoyo y colaboración a las autoridades y organismos electorales cuando así lo soliciten con motivo del trámite, sustanciación y resolución de los medios de impugnación previstos en esta ley, o la imposición de sanciones administrativas.
 
@@ -75,15 +75,15 @@ El Tribunal Electoral es autónomo, de carácter permanente, con personalidad ju
 
 Al Tribunal Electoral le corresponde garantizar los actos y resoluciones electorales, así como resolver los procedimientos especiales sancionadores en los términos establecidos por la Constitución federal, la local y esta ley; actuará con autonomía e independencia en sus decisiones y serán definitivas en el ámbito de su competencia.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 El Tribunal Electoral al resolver los asuntos de su competencia, garantizará que los actos y resoluciones electorales que pronuncie, se sujeten invariablemente a los principios rectores de certeza, legalidad, independencia, imparcialidad, objetividad, probidad, y máxima publicidad en los términos de la legislación de la materia, así como brindar una tutela judicial con perspectiva de género.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 El Tribunal Electoral funcionará en Pleno y tendrá su sede en la capital del Estado. Sus sesiones serán públicas. Las sesiones del Pleno serán válidas con la asistencia de la mayoría de sus integrantes, entre los que deberá estar su Presidenta o Presidente.
 
@@ -149,9 +149,9 @@ VI. Determinar y, en su caso, aplicar las sanciones administrativas previstas en
 
 VII. Las demás que le establezca el presente ordenamiento y otras disposiciones legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 En ningún caso las magistradas y los magistrados podrán abstenerse de votar, salvo cuando tengan alguno de los impedimentos legales a los que se refiere la Ley General de Instituciones y Procedimientos Electorales.
 
@@ -163,13 +163,13 @@ Cuando la vacante sea definitiva, se hará una nueva designación de magistrada 
 
 La retribución que reciban los magistrados durante el tiempo en que ejerzan su cargo, será la prevista en el presupuesto de egresos del Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO II · DE LA PRESIDENTA O EL PRESIDENTE DEL TRIBUNAL ESTATAL ELECTORAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
 
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 Son atribuciones de la Presidenta o Presidente del Tribunal Electoral las siguientes:
 
@@ -201,13 +201,13 @@ IX. Requerir de las autoridades estatales y municipales los documentos que obran
 
 X. Las demás que sean necesarias para el correcto funcionamiento del Tribunal.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO III · DE LA SECRETARIA O SECRETARIO GENERAL DE ACUERDOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
 
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 Son atribuciones de la Secretaria o Secretario General de Acuerdos, las siguientes:
 
@@ -251,9 +251,9 @@ XI. Atender las encomiendas del Pleno, y en su caso de la Presidenta o del Presi
 
 XII. Llevar a cabo la certificación y autentificación de los documentos que obran en el Tribunal Estatal Electoral.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 La Secretaria o el Secretario General de Acuerdos deberá reunir los siguientes requisitos:
 
@@ -279,21 +279,21 @@ VI. Acreditar conocimientos en materia de derecho electoral.
 
 La retribución que perciba la Secretaria o el Secretario General de Acuerdos durante su encargo será la prevista en el presupuesto de egresos del Estado.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 La Secretaria o el Secretario General de Acuerdos y el personal de apoyo jurídico, se conducirán con imparcialidad y velarán por la aplicación irrestricta de los principios de constitucionalidad y legalidad en todas las diligencias y actuaciones en que intervengan durante el desempeño de sus funciones.
 
 ### TÍTULO TERCERO · DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO ÚNICO · DE LA O EL TITULAR DEL ÓRGANO INTERNO DE CONTROL Y SUS ATRIBUCIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
 
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 El Tribunal contará con un Órgano Interno de Control que tendrá a su cargo las facultades de control y la inspección del cumplimiento de las normas de funcionamiento administrativo que rijan a las servidoras y los servidores públicos y empleados del propio Tribunal.
 
@@ -403,15 +403,15 @@ III. Sustraer, destruir, ocultar o utilizar indebidamente la documentación e in
 
 IV. Conducirse con parcialidad en los procedimientos de supervisión e imposición de sanciones a que se refiere esta ley.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Las servidoras o servidores públicos adscritos al órgano Interno de Control y, en su caso, las y los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus atribuciones, así como de sus actuaciones y observaciones.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Las áreas, servidoras y servidores públicos del Tribunal estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones legales.
 
@@ -809,9 +809,9 @@ I. El Presidente del Tribunal tomará las medidas necesarias para su cumplimient
 
 II. En el caso del recurso de revisión, el Instituto deberá aplicar la sanción correspondiente en los términos de la Ley Electoral.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 La secretaria o el secretario del Instituto, la presidenta o el presidente del Tribunal o el magistrado o magistrada instructor que corresponda, en los asuntos de su competencia podrán requerir a las autoridades federales, estatales y municipales, así como a los partidos políticos, coaliciones, candidatos, agrupaciones, organizaciones políticas y particulares, cualquier elemento o documentación que obrando en su poder, pueda servir para la sustanciación y resolución del medio de impugnación respectivo.
 
@@ -965,9 +965,9 @@ La acumulación podrá decretarse durante la sustanciación o para la resolució
 
 La Secretaria o Secretario de Acuerdos constatará si el medio de impugnación guarda relación con uno previo, en cuyo caso, de inmediato lo hará del conocimiento de la Presidenta o Presidente de la Sala para que lo turne a la magistrada o magistrado instructor que haya recibido el medio de impugnación más antiguo, a fin de que determine sobre la acumulación y, en su caso, sustancie los expedientes y formule el proyecto de sentencia para que los asuntos se resuelvan de manera conjunta.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Cuando la magistrada o el magistrado instructor estime fundadamente que no es conveniente resolver en forma conjunta los expedientes acumulados, se dictará el acuerdo de escisión, concluyéndose la sustanciación por cuerda separada.
 
@@ -987,9 +987,9 @@ IV. Auxilio de la fuerza pública, y
 
 V. Arresto hasta por treinta y seis horas.
 
-*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 55 Bis.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Para los efectos del artículo 55 de esta Ley, se entenderá por:
 
@@ -1003,9 +1003,9 @@ d) Auxilio de la Fuerza Pública: Consistente en la excitativa escrita, formulad
 
 e) Arresto hasta por treinta y seis horas: Consistente en la privación de la libertad ejecutada por la autoridad competente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 Los medios de apremio y las correcciones disciplinarias a que se refiere el artículo 55 podrán ser aplicadas a las partes, a su representación y en general a cualquier persona que provoque o no guarde el respeto y la consideración debidos o se conduzcan con falta de probidad o decoro, el encargado de ejecutar será el Órgano del Instituto que conozca del medio de impugnación, y la Presidenta o el Presidente del Tribunal, según corresponda, ordenará que se levante el acta correspondiente y que se haga del conocimiento a la autoridad competente para que proceda conforme a derecho de manera indistinta y sin sujetarse al orden de prelación señalado, tomándose en cuenta para su determinación las circunstancias particulares del caso, las personales del responsable y la gravedad de la infracción.
 
@@ -1061,17 +1061,17 @@ El recurso de revisión será procedente, cuando reuniendo los requisitos que se
 
 #### CAPÍTULO II · SUSTANCIACIÓN Y RESOLUCIÓN
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Recibido un recurso de revisión por el Instituto, la Presidenta o el Presidente de éste lo turnará de inmediato a la Secretaria o el Secretario para que certifique si cumple con los requisitos establecidos en el artículo 27 de esta ley o, en su caso, si debe desecharse por actualizarse alguna causal de improcedencia.
 
 Si se ha cumplido con todos los requisitos y no existieran causas de improcedencia, la Secretaria o el Secretario formulará el proyecto de resolución que corresponda, mismo que será sometido al Consejo Local en la primera sesión que celebre después de su recepción, siempre y cuando se hubiese recibido con la suficiente antelación para su sustanciación.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Cuando la o el promovente incumpla los requisitos señalados en las fracciones IV y V del artículo 27 y no sea posible deducirlos de los elementos que obran en el expediente, la Secretaria o el Secretario lo hará de inmediato del conocimiento de la Presidenta o el Presidente, quien podrá formular requerimiento con el apercibimiento de tener por no presentado el medio de impugnación, si no se cumple con el mismo dentro del término de veinticuatro horas contadas a partir del momento en que se le notifique el auto correspondiente.
 
@@ -1253,9 +1253,9 @@ Tratándose de la impugnación de los mecanismos de participación ciudadana, el
 
 Para la sustanciación y resolución de los juicios de inconformidad que se interpongan, los órganos electorales correspondientes remitirán el escrito de demanda al Tribunal Electoral junto con los expedientes que integren los escritos de protesta recibidos por éstos y los presentados ante las mesas directivas de casilla, las hojas de incidentes y todo documento relacionado con ésta, bajo su más estricta responsabilidad, según corresponda.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Recibida la demanda de juicio de inconformidad y sus anexos en el Tribunal Electoral, la Presidenta o el Presidente de la misma lo turnará a la magistrada o magistrado instructor que corresponda, para que proceda a dictar auto de admisión en el que provea además sobre las pruebas que se ofrezcan o, en su caso, proyecto de resolución de desechamiento cuando así proceda, para someterla a la consideración del Pleno.
 
@@ -1307,9 +1307,9 @@ La impugnación de los acuerdos de procedencia o improcedencia del plebiscito o 
 
 Tratándose de la impugnación de los resultados de la votación respecto del plebiscito o del referéndum realizado, el juicio se deberá resolver dentro de un término de 25 días siguientes al día en que se haya recibido en el Tribunal Electoral la demanda y sus anexos correspondientes.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Las sentencias que recaigan a los juicios de inconformidad presentados en contra de los resultados de las elecciones de gobernadora o gobernador, diputadas o diputados e integrantes de los ayuntamientos, así como en contra de los resultados de los procesos de consulta, plebiscito, referéndum e iniciativa popular que no sean impugnados en tiempo y forma, serán definitivas e inatacables.
 
@@ -1461,17 +1461,17 @@ Declarada nula una elección, el Tribunal Electoral notificará este hecho al Co
 
 #### CAPÍTULO I · PROCEDENCIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 98.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 El juicio para la protección de los derechos político electorales del ciudadano nayarita sólo procederá cuando la ciudadana o el ciudadano haga valer presuntas violaciones a su derecho de votar y ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos, o cuando impugne los actos y resoluciones que indebidamente afecten su derecho para integrar las autoridades electorales y de participación ciudadana en el Estado.
 
 En el caso de la impugnación de la negativa de registro como partido, asociación o agrupación política de ciudadanos, la demanda deberá presentarse por conducto de quien ostente la representación legítima.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 99.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 El juicio sólo podrá ser promovido por la ciudadana o el ciudadano cuando:
 
@@ -1535,9 +1535,9 @@ I. Confirmar el acto o resolución impugnada, o
 
 II. Revocar o modificar el acto o resolución impugnada y restituir al promovente en el uso y goce del derecho político-electoral que le haya sido violado.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Las sentencias recaídas en los juicios para la protección de los derechos político electorales del ciudadano o ciudadana nayarita serán notificadas:
 

@@ -25,9 +25,9 @@ La presente Ley es de orden público, interés social y de observancia general e
 
 Mediante esta Ley se establecen los principios y las funciones de las instituciones, lineamientos y procedimientos necesarios para que las adopciones se realicen bajo el interés superior del niño, niña o adolescente, y su aplicación corresponde a los órganos que integran la Administración Pública del Estado.
 
-*REFORMADO, G.O. 3 DE JULIO DE 2020*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, G.O. 3 DE JULIO DE 2020*
 
 En lo no previsto por esta Ley, se aplicarán las disposiciones de los Códigos Civil y de Procedimientos Civiles para el Estado de Veracruz de Ignacio de la Llave, así como las disposiciones contenidas en las Leyes General y Estatal de los Derechos de Niñas, Niños y Adolescentes.
 
@@ -141,9 +141,9 @@ VIII. La adopción por discriminación, entendida como aquella donde se consider
 
 IX. Estigmatizar o discriminar a las mujeres por su toma de decisiones.
 
-*ADICIONADO, G.O. 3 DE JULIO DE 2020*
-
 ###### Artículo 5 Bis.
+
+*ADICIONADO, G.O. 3 DE JULIO DE 2020*
 
 En todas las adopciones se garantizará el derecho de secrecía, salvo mandato judicial.
 
@@ -385,9 +385,9 @@ Contra las resoluciones del Consejo podrán interponerse los recursos que corres
 
 #### CAPÍTULO PRIMERO · DE LAS ADOPCIONES
 
-*REFORMADO, G.O. 3 DE JULIO DE 2020*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, G.O. 3 DE JULIO DE 2020*
 
 El procedimiento administrativo de adopción será iniciado y tendrá su seguimiento ante la Procuraduría de conformidad con esta Ley y su Reglamento. El procedimiento judicial de adopción comenzará una vez que se haya obtenido por parte de los solicitantes el correspondiente Certificado de idoneidad, y deberá tramitarse ante el Juzgado en materia familiar competente en el Distrito Judicial de la Procuraduría, de conformidad con esta Ley y los Códigos Civil y de Procedimientos Civiles para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -407,9 +407,9 @@ Al declararse a un niño, niña o adolescente como expósito o en estado de aban
 
 El juzgado de lo familiar dispondrá de noventa días hábiles improrrogables para emitir la sentencia interlocutoria que resuelva sobre la patria potestad de niñas, niños o adolescentes abandonados o expósitos. Dicho término será contado a partir del día siguiente al de la presentación de la demanda, de acuerdo a lo previsto por el artículo 720 del Código de Procedimientos Civiles para el Estado de Veracruz.
 
-*ADICIONADO, G.O. 3 DE JULIO DE 2020*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO, G.O. 3 DE JULIO DE 2020*
 
 Se contará con un Registro Estatal de Niñas, Niños y Adolescentes Expósitos y Abandonados, mismo que será de carácter permanente y de interés público. Se regirá bajo los siguientes parámetros:
 
@@ -457,9 +457,9 @@ Concluido el periodo de adaptabilidad y en caso de ser favorable el dictamen emi
 
 El Consejo, una vez autorizada la adopción por parte del Juez, en caso de encontrar alguna irregularidad o violación a los derechos del adoptado, hará del conocimiento tal situación a la autoridad competente.
 
-*ADICIONADO, G.O. 3 DE JULIO DE 2020*
-
 ###### ARTÍCULO 32 BIS.
+
+*ADICIONADO, G.O. 3 DE JULIO DE 2020*
 
 Cuando por cualquier causa y antes de concretar la adopción, mediante la expedición del acta de nacimiento correspondiente, el adoptante se niegue a recibir al adoptado como hija o hijo, perderá todo derecho para continuar con el trámite de adopción, asentándose tal circunstancia en la base de datos a que hace referencia esta ley.
 
@@ -489,9 +489,9 @@ Las niñas, niños y adolescentes que, en términos de los artículos 34 y 35 de
 
 Transcurrido el término señalado en el artículo anterior sin que se revoque la entrega voluntaria, se asignará al niño o niña a una familia sustituta y se dará inicio al proceso de adopción.
 
-*ADICIONADO, G.O. 3 DE JULIO DE 2020*
-
 ###### ARTÍCULO 37 BIS.
+
+*ADICIONADO, G.O. 3 DE JULIO DE 2020*
 
 Una vez que cause ejecutoria la resolución judicial autorizando la adopción, quedará consumada en términos de lo establecido en el Código Civil para el Estado, que en todo caso será plena e irrevocable.
 

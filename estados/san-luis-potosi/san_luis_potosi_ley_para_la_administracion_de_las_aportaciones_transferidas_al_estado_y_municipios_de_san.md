@@ -61,9 +61,9 @@ El Ejecutivo del Estado y los ayuntamientos ejercerán las atribuciones contenid
 
 #### CAPITULO II · De las Aportaciones Federales
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 El Ejecutivo del Estado recibirá de la Federación, las aportaciones federales que le corresponden a la Entidad, en los plazos establecidos en la Ley de Coordinación Fiscal Federal.
 
@@ -109,13 +109,13 @@ IX. Fondo para el Fortalecimiento del Estado
 
 En el caso de los municipios, los ayuntamientos, en sus respectivas Leyes de Ingresos y Presupuestos de Egresos, reflejarán los Fondos para la Infraestructura Social Municipal y para el Fortalecimiento de los Municipios.
 
+###### ARTÍCULO 7o.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 30 DE JULIO DE 2011*
 
 *REFORMADO, P.O. 28 DE JULIO DE 2018*
-
-###### ARTÍCULO 7o.
 
 Los Fondos Estatales, para la Nómina Educativa y Gasto Operativo, y para la Educación Tecnológica y de Adultos, serán administrados por la Secretaría de Educación de Gobierno del Estado; el Fondo Estatal para los Servicios de Salud será administrado por los Servicios de Salud en el Estado; el Fondo Estatal de Aportaciones Múltiples será administrado por el Sistema Estatal para el Desarrollo Integral de la Familia, y por la Secretaría de Educación de Gobierno del Estado, en coordinación con el Instituto Estatal de Infraestructura Física Educativa, de conformidad con el recurso que señale cada año el Presupuesto de Egresos del Estado; el Fondo Estatal para la Seguridad Pública será administrado por el Consejo Estatal de Seguridad Pública; y el Fondo para el Fortalecimiento del Estado será administrado por la Secretaría de Finanzas de Gobierno del Estado.
 
@@ -139,9 +139,9 @@ Los recursos de estos Fondos podrán ser depositados en cuentas productivas. Los
 
 Los proyectos financiados con los Fondos que establece el artículo 6o. de esta Ley, podrán complementarse para la ejecución de obras y/o acciones con recursos provenientes de otras fuentes financieras.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
 En el ejercicio de los recursos de los Fondos Estatales y Municipales, el Estado y los ayuntamientos podrán destinar hasta el tres por ciento de los recursos que les correspondan de cada fondo, para ser aplicados como gastos indirectos para la verificación y seguimiento de las obras y acciones que se realicen, así como para la realización de estudios y la evaluación de proyectos que cumplan con los fines específicos determinados para cada Fondo.
 
@@ -149,25 +149,25 @@ En el ejercicio de los recursos de los Fondos Estatales y Municipales, el Estado
 
 Las obras, acciones sociales básicas e inversiones a que se destinen los recursos de los Fondos que señala el artículo 6o. de esta Ley, deberán ser compatibles con la preservación y protección del medio ambiente e impulsar el desarrollo sustentable.
 
-*REFORMADA SU DENOMINACION, P.O. 28 DE JULIO DE 2018*
-
 #### CAPITULO II · Del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
+*REFORMADA SU DENOMINACION, P.O. 28 DE JULIO DE 2018*
 
 ###### ARTICULO 12.
 
-El Ejecutivo del Estado promoverá los programas orientados a mejorar la calidad, y la cobertura de la educación básica y normal en la Entidad, en cumplimiento a los compromisos establecidos en el Acuerdo Nacional para la Educación Básica y Normal, así como en la Ley General de Educación, en la Ley de Educación del Estado y en las demás disposiciones aplicables.
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
-*REFORMADO, P.O. 28 DE JULIO DE 2018*
+El Ejecutivo del Estado promoverá los programas orientados a mejorar la calidad, y la cobertura de la educación básica y normal en la Entidad, en cumplimiento a los compromisos establecidos en el Acuerdo Nacional para la Educación Básica y Normal, así como en la Ley General de Educación, en la Ley de Educación del Estado y en las demás disposiciones aplicables.
 
 ###### ARTÍCULO 13.
 
-Para cumplir lo dispuesto en el artículo anterior, el Ejecutivo del Estado destinará los recursos del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, a programas y acciones que permitan la cobertura de los gastos de operación, y los gastos de servicios personales del sector educativo del Estado.
-
 *REFORMADO, P.O. 28 DE JULIO DE 2018*
 
+Para cumplir lo dispuesto en el artículo anterior, el Ejecutivo del Estado destinará los recursos del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, a programas y acciones que permitan la cobertura de los gastos de operación, y los gastos de servicios personales del sector educativo del Estado.
+
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2018*
 
 El Ejecutivo del Estado, a través de la Secretaría de Educación, programará y ejercerá las partidas presupuestales derivadas del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, de acuerdo a las necesidades que en materia de educación sean prioritarias, y conforme a los lineamientos de los órganos de planeación y educación del Estado.
 
@@ -175,17 +175,17 @@ El Ejecutivo del Estado, a través de la Secretaría de Educación, programará 
 
 Las autoridades estatales responsables del ejercicio presupuestal, así como las educativas, en forma coordinada y de manera periódica, se reunirán con las autoridades federales del ramo, para informar sobre el ejercicio del gasto del sector educativo y para analizar fórmulas que permitan la optimización de los recursos para los programas de educación pública en el Estado.
 
-*REFORMADO, P.O. 28 DE JULIO DE 2018*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2018*
 
 Para la administración del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, la Secretaría de Educación del Gobierno del Estado ejercerá las atribuciones que le confieren la Ley Orgánica de la Administración Pública Estatal, la Ley de Educación del Estado y las demás disposiciones aplicables.
 
 #### CAPITULO III · Del Fondo Estatal para los Servicios de Salud
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 El Ejecutivo del Estado promoverá y establecerá los programas orientados a mejorar la calidad y la cobertura de los servicios de salud en la Entidad, especialmente en las zonas marginadas. Asimismo, buscará mejorar la eficiencia en la prestación de los servicios médicos que se lleven a cabo en clínicas y hospitales, con el fin de lograr un mejor aprovechamiento de los recursos públicos, de conformidad con lo establecido en el Sistema Nacional de Salud y en la Ley General de Salud, así como en la Ley Estatal de Salud y en las demás disposiciones aplicables.
 
@@ -209,17 +209,17 @@ Para la administración del Fondo Estatal para los Servicios de Salud, la Direcc
 
 #### CAPITULO IV · Del Fondo Estatal de Aportaciones Múltiples
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 22.
 
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
+
 El Ejecutivo del Estado destinará los recursos del Fondo Estatal de Aportaciones Múltiples, a los programas de asistencia social en apoyo a la población en desamparo; así como el fortalecimiento de la infraestructura educativa pública básica y superior, en su modalidad universitaria.
+
+###### ARTÍCULO 23.
 
 *REFORMADO, P.O. 28 DE JULIO DE 2018*
 
 *REFORMADO, P.O. 27 DE FEBRERO DE 2023*
-
-###### ARTÍCULO 23.
 
 El Ejecutivo del Estado, a través del Sistema Estatal para el Desarrollo Integral de la Familia, instrumentará con recursos del Fondo Estatal de Aportaciones Múltiples acciones para el fortalecimiento de la asistencia social en el Estado, a través de desayunos escolares, apoyos alimentarios y programas de asistencia social, dirigidos a la población en condiciones de pobreza extrema y marginación, particularmente mujeres, niñas, niños y adolescentes, personas con discapacidad y personas adultas mayores, en el marco de la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí.
 
@@ -227,23 +227,23 @@ El Ejecutivo del Estado, a través del Sistema Estatal para el Desarrollo Integr
 
 Por otra parte, la Secretaría de Educación de Gobierno del Estado, en coordinación con el Instituto Estatal de Infraestructura Física Educativa, instrumentará con recursos de este Fondo, las acciones necesarias para destinarlos a la construcción, equipamiento y rehabilitación de infraestructura física de los niveles de educación básica y superior en su modalidad universitaria. Los recursos transferidos a instituciones de educación superior, en su modalidad universitaria, se aplicarán conforme las leyes estatales que correspondan.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 De conformidad con el Sistema Nacional de Asistencia Social, y atendiendo a las prioridades establecidas en el Plan Estatal de Desarrollo, el Ejecutivo del Estado ejercerá, por conducto del Sistema Estatal para el Desarrollo Integral de la Familia, los recursos del Fondo Estatal de Aportaciones Múltiples, destinados a promover y establecer los programas encaminados a mejorar la calidad y la cobertura de los servicios de la asistencia social, así como a instrumentar las acciones necesarias, que garanticen la concurrencia y la colaboración institucional con las autoridades municipales y las organizaciones de asistencia social de la Entidad.
 
-*REFORMADO, P.O. 30 DE JULIO DE 2011*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 30 DE JULIO DE 2011*
 
 El Ejecutivo del Estado por conducto de la Secretaría de Educación de Gobierno del Estado, en coordinación con el Instituto Estatal de Infraestructura Física Educativa, programará y ejercerá los recursos del Fondo Estatal de Aportaciones Múltiples que se destinen a implementar acciones orientadas a la construcción y al equipamiento de la infraestructura física educativa de carácter público de los niveles básico y superior, y buscar el complemento de los recursos que la Federación y los ayuntamientos orienten a este mismo propósito.
 
 #### CAPITULO V · Del Fondo Estatal para la Educación Tecnológica y de Adultos
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 El Ejecutivo del Estado promoverá programas orientados a mejorar la calidad y la cobertura de la educación tecnológica y de adultos, en cumplimiento a los convenios de coordinación suscritos con el Ejecutivo Federal para dicho efecto.
 
@@ -265,9 +265,9 @@ Para la administración del Fondo Estatal para la Educación Tecnológica y de A
 
 #### CAPITULO VI · Del Fondo Estatal para la Seguridad Pública
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 El Ejecutivo del Estado promoverá y establecerá programas orientados a mejorar la calidad y la cobertura de los servicios de seguridad pública en la Entidad, en el marco de la Ley que Establece las Bases de Coordinación del Sistema Nacional de Seguridad Pública, así como de conformidad con los acuerdos, resoluciones y convenios que al respecto emita o suscriba el Consejo Nacional de Seguridad Pública.
 
@@ -307,19 +307,19 @@ VI. Al otorgamiento de percepciones extraordinarias para los agentes del Ministe
 
 VII. Al seguimiento y evaluación de los programas señalados.
 
+###### ARTÍCULO 33.
+
 *REFORMADO, P.O. 30 DE JULIO DE 2011*
 
 *REFORMADO, P.O. 28 DE JULIO DE 2018*
-
-###### ARTÍCULO 33.
 
 El Ejecutivo del Estado, a través del Consejo Estatal de Seguridad Pública, programará y ejercerá las partidas presupuestales derivadas del Fondo Estatal para la Seguridad Pública, de acuerdo a las necesidades que en materia de seguridad pública sean prioritarias, de conformidad con lo señalado en la presente Ley, en la Ley Estatal de Seguridad Pública, y de acuerdo a los lineamientos que emita el Consejo Estatal de Seguridad Pública.
 
+###### ARTÍCULO 34.
+
 *REFORMADO, P.O. 30 DE JULIO DE 2011*
 
 *REFORMADO, P.O. 28 DE JULIO DE 2018*
-
-###### ARTÍCULO 34.
 
 El Ejecutivo del Estado, por conducto del Consejo Estatal de Seguridad Pública, proporcionará al Ejecutivo Federal, a través de la Secretaría de Gobernación, la información financiera, operativa y estadística que le sea requerida, relativa a la administración del Fondo Estatal para la Seguridad Pública.
 
@@ -329,51 +329,51 @@ El Ejecutivo del Estado, por conducto del Consejo Estatal de Seguridad Pública,
 
 Del Fondo para la Infraestructura Social del Estado
 
+###### ARTÍCULO 35.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 30 DE JULIO DE 2011*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
-###### ARTÍCULO 35.
-
 Los recursos del Fondo para la Infraestructura Social del Estado, se deberán orientar preferentemente a obras y acciones que beneficien a la población de los municipios y localidades que presenten mayores niveles de rezago social y pobreza extrema en la Entidad, conforme al catálogo de acciones y los criterios establecidos en los Lineamientos generales de operación del FAIS vigentes, y al Informe anual de la situación de pobreza y rezago social de las entidades y municipios que emita la Secretaría de Desarrollo Social.
-
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 ###### ARTICULO 36.
 
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
+
 El Programa de Inversiones será elaborado por el Ejecutivo del Estado, a través de la Secretaría de Desarrollo Social y Regional, a más tardar el treinta de abril, incorporando dicha información al Sistema de Información del Desarrollo Social y Regional. El Programa de Inversiones será autorizado por la Secretaría de Finanzas de Gobierno del Estado, de acuerdo a los lineamientos que ésta determine.
+
+###### ARTÍCULO 37.
 
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 37.
 
 Los recursos del Fondo para la Infraestructura Social del Estado serán ministrados por la Secretaría de Finanzas, de conformidad a la autorización que para este efecto emita, y al calendario de enteros que la Federación haga en favor del Estado.
 
 De conformidad con el Programa de Inversiones, se podrán afectar en fideicomiso recursos de este Fondo, observando lo dispuesto en el artículo 35 de esta Ley.
 
+###### ARTÍCULO 38.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 38.
 
 En caso de que el Fondo para la Infraestructura Social del Estado recibiera recursos adicionales a los establecidos en el Presupuesto de Egresos Estatal, éstos quedarán sujetos en cuanto a su administración y ejecución, a lo establecido en la presente Ley.
 
+###### ARTÍCULO 39.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
-###### ARTÍCULO 39.
-
 La Secretaría de Desarrollo Social y Regional celebrará convenios con las dependencias federales, estatales y los ayuntamientos, para la ejecución de las obras o acciones a realizar con los recursos del Fondo para la Infraestructura Social del Estado. Estas obras se podrán realizar bajo el esquema de empleo temporal.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 Para que la Secretaría de Desarrollo Social y Regional pueda liberar los recursos de la obra o acción, en los porcentajes previstos en el segundo párrafo de este artículo, la entidad ejecutora deberá presentar a ésta, el expediente técnico validado por la dependencia normativa.
 
@@ -387,11 +387,11 @@ Es responsabilidad de la entidad ejecutora desde el momento en que recibe los re
 
 En el ejercicio y comprobación de los recursos del Fondo para la Infraestructura Social del Estado, se observará lo dispuesto en la Ley de Presupuesto, Contabilidad y Gasto Público del Estado.
 
+###### ARTÍCULO 41.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 41.
 
 Las entidades ejecutoras de los recursos del Fondo para la Infraestructura Social del Estado, tendrán bajo su responsabilidad, la integración y resguardo de la documentación comprobatoria, y deberán presentarla a la Contraloría General del Estado cuando ésta lo requiera.
 
@@ -399,11 +399,11 @@ Asimismo, deberán informar mensualmente a la Secretaría de Desarrollo Social y
 
 Cuando la ejecución de las obras esté a cargo de los ayuntamientos, éstos serán responsables de su terminación y operación. En caso de que el ejecutor sea una dependencia estatal, el responsable será el titular de la misma.
 
+###### ARTÍCULO 42.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 42.
 
 Los rendimientos financieros derivados de la inversión de los recursos que manejen las entidades ejecutoras del Fondo para la Infraestructura Social del Estado, serán devueltos a la Secretaría de Desarrollo Social y Regional, bajo los procedimientos y tiempos que la misma determine, para que por su conducto se reintegren a la Secretaría de Finanzas.
 
@@ -411,11 +411,13 @@ Asimismo, los rendimientos financieros que genere el Fondo para la Infraestructu
 
 En ambos casos, una vez efectuada la reintegración de los rendimientos financieros a la Secretaría de Finanzas de Gobierno del Estado, ésta procederá a adicionarlos al presupuesto asignado a la Secretaría de Desarrollo Social y Regional, para que ésta a su vez pueda destinarlos en proyectos prioritarios definidos con el Ejecutivo del Estado, de conformidad con el artículo 35 de esta Ley.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTÍCULO 43.
 
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
+
 (DEROGADO P.O. 18 DE ABRIL DE 2015)
+
+###### ARTÍCULO 44.
 
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
@@ -423,17 +425,15 @@ En ambos casos, una vez efectuada la reintegración de los rendimientos financie
 
 *REFORMADO, P.O. 03 DE JULIO DE 2018*
 
-###### ARTÍCULO 44.
-
 El cierre de ejercicio correspondiente al Fondo para la Infraestructura Social del Estado, deberá presentarse por la entidad ejecutora ante la Secretaría de Desarrollo Social y Regional, a más tardar el último día hábil del mes de febrero del siguiente ejercicio fiscal, a efecto de su integración a la cuenta pública que presentará el Ejecutivo del Estado ante el Congreso del Estado.
 
 Para la entrega - recepción de las obras, sea a las dependencias u organismos que las operen o administren, o bien, a los propios beneficiarios, la entidad ejecutora levantará el acta correspondiente, con la participación que a la Contraloría General del Estado le corresponda.
 
 #### CAPITULO VIII · Del Fondo para la Infraestructura Social Municipal
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
 Con cargo al Fondo para la Infraestructura Social Municipal, corresponde a los ayuntamientos financiar obras, acciones sociales básicas e inversiones que beneficien directamente a la población en pobreza extrema, y a localidades con alto o muy alto nivel de rezago social, conforme al Informe anual de la situación de pobreza y rezago social de las entidades, municipios, y a los Lineamientos Generales para la operación del FAIS vigentes y que emita la Secretaría de Desarrollo Social.
 
@@ -467,9 +467,9 @@ Los municipios que no cuenten con página oficial de internet, convendrán con e
 
 VIII. Proporcionar a la Contraloría General del Estado, o al órgano de control y supervisión interna del gobierno municipal en donde esté constituido, toda la información y documentación que le requiera.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 Los Ayuntamientos elaboraran un programa de obras y acciones para cada ejercicio fiscal, de acuerdo con las propuestas planteadas por las comunidades al Consejo, el cual será la base de priorización del ejercicio de los recursos de este Fondo. Este programa deberá ser validado por el Consejo y entregado a la Secretaría de Desarrollo Social y Regional, incorporándose al Sistema de Información del Desarrollo Social y Regional, a más tardar el treinta de marzo.
 
@@ -487,9 +487,9 @@ Los recursos de este Programa de Desarrollo Institucional Municipal, podrán uti
 
 *Adicionalmente los municipios podrán destinar hasta el tres por ciento de los recursos que les correspondan de este Fondo, para ser aplicados como gastos indirectos para la verificación y seguimiento de las obras y acciones que se realicen, así como para la realización de estudios y la evaluación de proyectos que cumplan con los fines específicos del Fondo.*
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
 El ayuntamiento deberá validar con la dependencia normativa correspondiente, los expedientes técnicos, en los siguientes rubros:
 
@@ -507,13 +507,13 @@ La validación de los expedientes técnicos a que se hace referencia en el prese
 
 #### CAPITULO IX · Del Fondo para el Fortalecimiento de los Municipios
 
+###### ARTÍCULO 50.
+
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2008*
 
 *REFORMADO, P.O. 07 DE OCTUBRE DE 2014*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 50.
 
 Las aportaciones federales que con cargo al Fondo para el Fortalecimiento de los Municipios reciban los municipios, a través del Estado, se destinarán a la satisfacción de sus requerimientos, dando prioridad al cumplimiento de sus obligaciones financieras, al pago de derechos y aprovechamientos por concepto de agua, descargas de aguas residuales, a la modernización de los sistemas de recaudación locales, mantenimiento de infraestructura, y a la atención de las necesidades directamente vinculadas con la seguridad pública de sus habitantes.
 
@@ -527,17 +527,17 @@ VI. Fondo para la Infraestructura Social del Estado;
 
 Coordinación Fiscal Federal.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 52.
 
+*REFORMADO, P.O. 18 DE ABRIL DE 2015*
+
 Los ayuntamientos deberán observar los lineamientos del artículo 47 fracciones, I, II, y III, de esta Ley, respecto de las aportaciones que reciban con cargo al Fondo para el Fortalecimiento de los Municipios.
+
+###### ARTÍCULO 53.
 
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 53.
 
 Los ayuntamientos elaborarán un programa de obras y acciones de este Fondo, de acuerdo con las propuestas planteadas por las comunidades al Consejo, mismo que estará sujeto a los mecanismos de priorización, validación, entrega e incorporación, previstos en los párrafos, primero, y quinto, del artículo 48 de esta Ley.
 
@@ -553,19 +553,19 @@ La validación de los expedientes técnicos a que se hace referencia en el prese
 
 En materia de seguridad pública los ayuntamientos formularán los proyectos de las acciones que emprendan con cargo a este Fondo, de conformidad con las políticas y estrategias de los Sistemas Nacional y Estatal de Seguridad Pública.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 12 DE JUNIO DE 2007*
-
 #### CAPITULO X · “Del Fondo para el Fortalecimiento del Estado”
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2007*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 12 DE JUNIO DE 2007*
 
 ###### ARTICULO 55 BIS.
 
-Los montos de este fondo se enterarán mensualmente por la Secretaría de Hacienda y Crédito Público, a los estados y al Distrito Federal, de manera ágil y directa, de acuerdo con el porcentaje que le corresponda a cada entidad federativa, conforme a la distribución de dicho Fondo en el Presupuesto de Egresos de la Federación, del ejercicio fiscal inmediato anterior.
-
 *ADICIONADO, P.O. 12 DE JUNIO DE 2007*
 
+Los montos de este fondo se enterarán mensualmente por la Secretaría de Hacienda y Crédito Público, a los estados y al Distrito Federal, de manera ágil y directa, de acuerdo con el porcentaje que le corresponda a cada entidad federativa, conforme a la distribución de dicho Fondo en el Presupuesto de Egresos de la Federación, del ejercicio fiscal inmediato anterior.
+
 ###### ARTICULO 55 TER.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2007*
 
 Los recursos del Fondo para el Fortalecimiento del Estado se destinarán:
 
@@ -595,9 +595,9 @@ Los recursos del Fondo para el Fortalecimiento del Estado, tienen por objeto for
 
 #### CAPITULO I · Generalidades
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 El Ejecutivo del Estado publicará en el Periódico Oficial del Estado, a mas tardar el treinta y uno de enero del ejercicio fiscal aplicable, la distribución de los techos financieros asignados a cada municipio, respecto de los Fondos para la Infraestructura Social Municipal y para el Fortalecimiento de los Municipios, de conformidad con lo establecido en los artículos 46 y 51, respectivamente, de esta Ley.
 
@@ -617,11 +617,11 @@ Los ayuntamientos deberán tener bajo su responsabilidad la integración y resgu
 
 Asimismo, a efecto de ampliar la cobertura de vigilancia y control de los recursos, los ayuntamientos entregarán a la Contraloría General del Estado o al Organo de Control y Supervisión Interno del Gobierno Municipal donde esté constituido, el dos al millar del monto total de cada Fondo, conforme las ministraciones que reciban de acuerdo al artículo 57 de la presente Ley.
 
+###### ARTÍCULO 60.
+
 *REFORMADO, P.O. 23 DE JULIO DE 2011*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
-###### ARTÍCULO 60.
 
 Para el programa de obras y acciones los ayuntamientos y los consejos podrán contemplar en el presupuesto, un porcentaje de los recursos para programas emergentes y contingencias; este porcentaje deberá ser acorde con lo que establezcan los Lineamientos Generales de Operación del FAIS vigentes.
 
@@ -657,11 +657,11 @@ Asimismo, se impulsará la participación social de manera intensiva y permanent
 
 #### CAPITULO III · De los Consejos de Desarrollo Social Municipal
 
+###### ARTICULO 66.
+
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2010*
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2016*
-
-###### ARTICULO 66.
 
 En cada uno de los ayuntamientos se constituirá un Consejo de Desarrollo Social Municipal, el cual deberá estar en funciones desde su instalación y hasta que no sea constituido el siguiente, en los términos que establezca la Ley Orgánica del Municipio Libre del Estado de san Luis Potosí.
 
@@ -689,23 +689,23 @@ VI. Un Equipo de Asesores Técnicos, conformado preferentemente por el Secretari
 
 Los Asesores Técnicos sólo tendrán participación con voz pero no con voto. Los demás miembros del Consejo participarán con voz y voto. En caso de empate el Presidente tendrá voto de calidad. La participación de los miembros del Consejo será de carácter honorífico.
 
+###### ARTÍCULO 67.
+
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2010*
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2016*
 
 *REFORMADO P.O. 14 DE OCTUBRE DE 2025*
 
-###### ARTÍCULO 67.
-
 El Consejo electo se constituirá formalmente en asamblea con mayoría simple, durante el sexto mes de ejercicio de funciones del nuevo ayuntamiento, lo cual se hará constar en un acta; debiendo presentar su Reglamento Interno para su aprobación en la primera asamblea que celebre.
+
+###### ARTÍCULO 68.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2003*
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2016*
 
 *REFORMADO, P.O. 02 DE DICIEMBRE DE 2021*
-
-###### ARTÍCULO 68.
 
 Los presidentes municipales, por acuerdo de cabildo, emitirán convocatoria para la elección de los integrantes del Consejo de Desarrollo Social Municipal, mediante asambleas que para ese efecto se celebren. La convocatoria deberá expedirse cuando menos un mes antes de la constitución formal del Consejo, la que deberá celebrarse durante el sexto mes de ejercicio de los ayuntamientos.
 
@@ -721,9 +721,9 @@ La Secretaría de Desarrollo Social y Regional en el ámbito de su competencia, 
 
 El Titular del Ejecutivo del Estado o los funcionarios estatales que designe, podrán acudir como invitados a las asambleas ordinarias y extraordinarias de los Consejos, para evaluar y dar seguimiento a las obras y acciones en cada Municipio.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 71.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 El Ejecutivo del Estado a través de la Secretaría de Desarrollo Social y Regional coadyuvará con los ayuntamientos a la realización de estrategias y esquemas para impulsar la participación social.
 
@@ -757,9 +757,9 @@ XI. Promover la elaboración de diagnósticos comunitarios que permitan identifi
 
 XII. Impulsar la corresponsabilidad y participación directa de las comunidades, mediante la aportación de mano de obra, recursos o materiales de la región.
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE ABRIL DE 2015*
-
 #### CAPITULO IV · Del Programa de Desarrollo Institucional Municipal
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 18 DE ABRIL DE 2015*
 
 ###### ARTICULO 73.
 
@@ -775,11 +775,11 @@ XII. Impulsar la corresponsabilidad y participación directa de las comunidades,
 
 #### CAPITULO V · Del Intercambio de Información
 
+###### ARTÍCULO 76.
+
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2008*
 
 *REFORMADO, P.O. 13 DE MARZO DE 2024*
-
-###### ARTÍCULO 76.
 
 La Secretaría de Desarrollo Social y Regional a través del Sistema de Información del Desarrollo Social y Regional, establecerá un mecanismo de comunicación con los ayuntamientos, las dependencias federales y estatales, el Congreso del Estado, el Instituto de Fiscalización Superior del Estado de San Luis Potosí, y la sociedad, permitiendo:
 
@@ -789,9 +789,9 @@ I. Conocer el ejercicio de los recursos del Fondo para la Infraestructura Social
 
 II. Reunir información sobre los diversos programas que las dependencias federales y estatales realizan en la Entidad, en sus municipios y en sus localidades, y llevar seguimiento de su cobertura de atención para evitar duplicidades en el gasto; ordenar y organizar mejor sus acciones para conducir sus impactos, complementarlos, integrarlos con la acción de otras instancias y orientar el desarrollo comunitario de un Municipio, de una microregión y del Estado.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
 Los ayuntamientos deberán proveer a la Secretaría de Desarrollo Social y Regional, a través del Sistema de Información del Desarrollo Social y Regional, la información conforme se señala en los artículos, 47 fracciones, I, III, IV y VI, 48, 52, y 53, de esta Ley.
 
@@ -861,19 +861,19 @@ Las infracciones a las disposiciones de esta Ley y a su normatividad se sanciona
 
 Las autoridades estatales y municipales que incurran en responsabilidades administrativas, civiles o penales como consecuencia de la desviación de los recursos a que se refiere esta Ley, serán sancionadas en términos de la legislación aplicable.
 
-*REFORMADO, P.O. 12 DE JUNIO DE 2007*
-
 ###### ARTICULO 87.
 
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
+
 Los recursos y sus accesorios que reciban el Estado y/o Municipio, provenientes de recursos normados por esta Ley, no serán embargables, no podrán bajo ninguna circunstancia gravarse, ser afectados en garantía o destinarse a mecanismos de fuentes de pago, salvo lo dispuesto en el artículo 87 BIS de esta Ley; y en ningún caso, podrán destinarse a fines distintos a los que expresamente están determinados conforme a esta Ley.
+
+###### ARTÍCULO 87 BIS.
 
 *ADICIONADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2015*
 
 *REFORMADO, P.O. 31 DE JULIO DE 2023*
-
-###### ARTÍCULO 87 BIS.
 
 Los recursos y sus accesorios que reciban el Estado y/o municipios, provenientes del Fondo para la Infraestructura Social del Estado; del Fondo para la Infraestructura Social Municipal; y del Fondo para el Fortalecimiento del Estado, podrán afectarse para garantizar obligaciones en caso de incumplimiento, o servir como fuente de pago de dichas obligaciones que contraigan con la Federación, las instituciones de crédito que operen en territorio nacional, o con personas físicas o morales de nacionalidad mexicana, siempre que cuenten con la autorización del Congreso del Estado; y se inscribirán a petición del Estado o los municipios, según corresponda, ante la Secretaría de Hacienda y Crédito Público, en el Registro Público Único de Obligaciones y Empréstitos de Entidades Federativas y Municipios; así como en la Secretaría de Finanzas, en la Dirección de Financiamiento, Deuda y Crédito Público en el Registro Estatal de Obligaciones y Empréstitos del Estado y Municipios.
 
@@ -889,11 +889,11 @@ Para atender las obligaciones que el Estado o los municipios contraigan al ampar
 
 El Estado y los municipios efectuarán los pagos de las obligaciones contraídas en los términos de este artículo, con cargo a las aportaciones que les corresponden de los Fondos a que el mismo se refiere, a través de mecanismos de garantía o de fuente de pago, sin perjuicio de los instrumentos y sistemas de registro establecidos, en su caso, en la Ley de Deuda Pública del Estado y Municipios de San Luis Potosí.
 
+###### ARTÍCULO 88.
+
 *REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 *REFORMADO, P.O. 13 DE MARZO DE 2024*
-
-###### ARTÍCULO 88.
 
 El estado y los municipios, que en el ejercicio de sus atribuciones de control y supervisión, conozcan que los recursos de los fondos no han sido aplicados a los fines que por cada Fondo se señale en esta Ley, deberán hacerlo del conocimiento en forma inmediata a la Secretaría de la Función Pública, así como el Instituto de Fiscalización Superior del Estado de San Luis Potosí para proceder en los términos del artículo 49 de la Ley de Coordinación Fiscal Federal.
 

@@ -19,9 +19,9 @@ congress_last_reform: '2026-11-05'
 
 #### Capítulo Primero · Disposiciones Comunes
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2020*
 
 La presente Ley es de orden público e interés general, y rige el otorgamiento de la Medalla Veracruz, la Medalla Adolfo Ruiz Cortines, el Premio Veracruz, la Medalla General Ignacio de la Llave, las Medallas Carlos A. Carrillo y Enrique C. Rébsamen, el Premio Estatal a la Mujer, la Medalla Heberto Castillo Martínez y la Medalla al Mérito por la Defensa y Mejora del Medio Ambiente, que los Poderes Ejecutivo y Legislativo del Estado conceden a las personas físicas o morales distinguidas por su conducta y acciones en los términos que la misma establece.
 
@@ -99,9 +99,9 @@ VIII. Al Desarrollo Económico; y
 
 IX. Al Deporte.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 03 DE ENERO DE 2007*
-
 ##### Sección Primera · De las Categorías
+
+*REFORMADA SU DENOMINACIÓN, G.O. 03 DE ENERO DE 2007*
 
 ###### Artículo 9.
 
@@ -115,15 +115,15 @@ Exceptuado la categoría del artículo anterior, todas las demás se otorgarán 
 
 La Medalla Veracruz al Mérito Ciudadano se otorgará a las personas cuya obra, méritos, conducta o trayectoria sea relevante o notable y reporte, preferentemente, un beneficio para la entidad veracruzana.
 
-*REFORMADO, G.O. 2 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 12.
+
+*REFORMADO, G.O. 2 DE NOVIEMBRE DE 2004*
 
 La Medalla Veracruz a los Servidores Públicos se otorgará a los servidores públicos de base o de confianza, cuyas acciones sean de beneficio para la Administración Pública.
 
-*DEROGADO, G.O. 20 DE JUNIO DE 2019*
-
 ###### Artículo 13.
+
+*DEROGADO, G.O. 20 DE JUNIO DE 2019*
 
 Se deroga.
 
@@ -131,9 +131,9 @@ Se deroga.
 
 La Medalla Veracruz a las Artes y Humanidades, se otorgará a las personas cuyas producciones o trabajos docentes, de investigación, divulgación o de aplicación, hayan contribuido al progreso artístico y humanístico.
 
-*REFORMADO, G.O. 03 DE ENERO DE 2007*
-
 ###### Artículo 15.
+
+*REFORMADO, G.O. 03 DE ENERO DE 2007*
 
 La Medalla Veracruz a la Juventud será entregada a los jóvenes menores de 29 años. En materia del presente es aplicable lo dispuesto en la Sección Segunda de este Capítulo.
 
@@ -149,9 +149,9 @@ La Medalla Veracruz al Desarrollo Económico se otorgará a las personas que en 
 
 La Medalla Veracruz al Deporte se otorgará a las personas cuya dedicación al deporte en cualquiera de sus ramas pueda considerarse ejemplo estimulante para crear y desarrollar motivos de superación personal.
 
-*ADICIONADA, 03 DE ENERO DE 2007*
-
 ##### Sección Segunda · De la Medalla Veracruz a la Juventud
+
+*ADICIONADA, 03 DE ENERO DE 2007*
 
 ###### Artículo 18 Bis.
 
@@ -197,9 +197,9 @@ Artículo 18 Quinter. Exclusivamente para el otorgamiento de la Medalla Veracruz
 
 #### Capítulo Tercero · De la Medalla Adolfo Ruíz Cortines
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2018*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2018*
 
 Esta medalla la concederá el Congreso del Estado anualmente, a los veracruzanos que se distingan por sus acciones en la participación ciudadana de la sociedad y aquellas instituciones públicas o sociales que con sus acciones hayan contribuido a mejorar las condiciones de vida de los veracruzanos.
 
@@ -239,9 +239,9 @@ El Premio Veracruz 2025 es el reconocimiento público que otorga el Poder Ejecut
 
 Este premio se otorgará anualmente y consistirá en un Diploma, un estímulo económico y en su caso, el apoyo adicional que se determine de conformidad con los lineamientos y bases que al efecto se expidan.
 
-*ADICIONADO, G.O. 2 DE NOVIEMBRE DE 2004*
-
 #### Capítulo Quinto · De la Medalla General Ignacio de la Llave
+
+*ADICIONADO, G.O. 2 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 23 Bis.
 
@@ -267,9 +267,9 @@ II. Al Mérito Deportivo: A aquellos deportistas que se distingan por su destaca
 
 La Medalla al Mérito Deportivo se entregará el mismo año en el que se haya dado la participación deportiva de alto reconocimiento para el Estado de Veracruz de Ignacio de la Llave.
 
-*ADICIONADO, CAPÍTULO SEXTO; G.O. 5 DE NOVIEMBRE DE 2010*
-
 #### Capítulo Sexto · De las Medallas “Carlos A. Carrillo” y “Enrique C. Rébsamen”
+
+*ADICIONADO, CAPÍTULO SEXTO; G.O. 5 DE NOVIEMBRE DE 2010*
 
 ###### Artículo 23 Quater.
 
@@ -303,31 +303,29 @@ III. El estímulo económico en efectivo que acuerde previamente el Ejecutivo de
 
 Para el cómputo de la antigüedad en el servicio, sólo se tomará en cuenta el tiempo efectivo que hayan laborado y los días de descanso, por lo que se descontarán las inasistencias injustificadas, los períodos en los que hayan gozado de permisos de cualquier naturaleza y las comisiones desempeñadas fuera de la Administración Pública Estatal o Municipal.
 
-*ADICIONADO, CAPÍTULO SÉPTIMO; 28 DE ABRIL DE 2015*
-
 #### Capítulo Séptimo · Del Premio Estatal a la Mujer
 
-*REFORMADO, G.O. 17 DE FEBRERO DE 2017*
+*ADICIONADO, CAPÍTULO SÉPTIMO; 28 DE ABRIL DE 2015*
 
 ###### Artículo 23 octies.
 
+*REFORMADO, G.O. 17 DE FEBRERO DE 2017*
+
 El premio estatal a la Mujer Veracruzana es un reconocimiento que se otorgará a las veracruzanas que se hayan destacado por su trayectoria de vida, obra, méritos académicos, científicos, artísticos, literarios o de otra índole, o que desde cualquier ámbito de acción hayan contribuido al cumplimiento en el ejercicio de los derechos de las mujeres y la igualdad de género en el estado de Veracruz
 
-*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 23 nonies.
+
+*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
 
 El Pleno del Congreso conformará cada año, en el Primer Periodo de Sesiones Ordinarias, la Comisión Especial del Premio Estatal a la Mujer, la que emitirá la convocatoria para recibir las propuestas correspondientes.
 
 La Comisión Especial formulará un dictamen con el nombre de la mujer que se considere merecedora al premio estatal, mismo que será sometido al Pleno para su votación.
 
-*REFORMADO, G.O. 17 DE FEBRERO DE 2017*
-
 ###### Artículo 23 decies.
 
-El Premio Estatal a la Mujer consistirá en una medalla que se entregará en el mes de marzo, en sesión solemne del Pleno, en el marco de la conmemoración del Día Internacional de la Mujer.
+*REFORMADO, G.O. 17 DE FEBRERO DE 2017*
 
-*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
+El Premio Estatal a la Mujer consistirá en una medalla que se entregará en el mes de marzo, en sesión solemne del Pleno, en el marco de la conmemoración del Día Internacional de la Mujer.
 
 #### Capítulo Octavo · De la Medalla Heberto Castillo Martínez
 
@@ -335,11 +333,13 @@ El Premio Estatal a la Mujer consistirá en una medalla que se entregará en el 
 
 ###### Artículo 23 Undecies.
 
-Esta medalla la concederá el Congreso del Estado anualmente al ciudadano o ciudadana veracruzano que se distinga por su aportación a la investigación, divulgación o aplicación de la ciencia y que haya contribuido al desarrollo del Estado o del país.
-
 *ADICIONADO, G.O. 20 DE JUNIO DE 2019*
 
+Esta medalla la concederá el Congreso del Estado anualmente al ciudadano o ciudadana veracruzano que se distinga por su aportación a la investigación, divulgación o aplicación de la ciencia y que haya contribuido al desarrollo del Estado o del país.
+
 ###### Artículo 23 Duodecies.
+
+*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
 
 El otorgamiento de la Medalla Heberto Castillo Martínez se sujetará al procedimiento siguiente:
 
@@ -351,15 +351,15 @@ III. Las propuestas que contenga la terna se acompañarán de una semblanza y ex
 
 IV. El dictamen de la Comisión se someterá a la consideración del Pleno, el cual decidirá a quién se otorgará la Medalla por el voto de la mayoría de sus integrantes.
 
-*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
-
 ###### Artículo 23 Terdecies.
+
+*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
 
 La Medalla Heberto Castillo Martínez y un diploma alusivo al acto serán entregados cada año en sesión solemne del Congreso del Estado, celebrada el día 23 de agosto, con la presencia del Titular del Poder Ejecutivo y del Presidente del Tribunal Superior de Justicia del Estado.
 
-*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
-
 ###### Artículo 23 Quaterdecies.
+
+*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
 
 La Medalla Heberto Castillo Martínez tendrá las características siguientes:
 
@@ -367,19 +367,19 @@ I. En el anverso, al centro el Escudo del Estado de Veracruz de Ignacio de la Ll
 
 II. En el reverso, al centro el busto del Ingeniero Heberto Castillo Martínez, en relieve escultórico con la leyenda, en el exergo superior, Medalla “Heberto Castillo Martínez”.
 
-*ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
-
 #### Capítulo Noveno · De la Medalla al Mérito por la Defensa y Mejora del Medio Ambiente
 
 *ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
 ###### Artículo 23 Quindecies.
 
-Esta medalla la concederá el Congreso del Estado anualmente, será entregada a Persona Física, Persona Moral o Municipio, que se distinga y haya contribuido por sus acciones y méritos en la defensa y mejora del medio ambiente.
-
 *ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
+Esta medalla la concederá el Congreso del Estado anualmente, será entregada a Persona Física, Persona Moral o Municipio, que se distinga y haya contribuido por sus acciones y méritos en la defensa y mejora del medio ambiente.
+
 ###### Artículo 23 Sexdecies.
+
+*ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
 Para el otorgamiento de la Medalla al Mérito por la Defensa y Mejora del Medio Ambiente, se seguirá el procedimiento siguiente:
 
@@ -393,17 +393,17 @@ IV. El dictamen de la Comisión se someterá a la consideración del Pleno del C
 
 Para efectos de complementariedad, los conceptos previstos en este artículo, se tendrán referidos a lo dispuesto en el artículo 1 de la presente Ley.
 
-*ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
-
 ###### Artículo 23 Septendecies.
+
+*ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
 La Medalla al Mérito por la Defensa y Mejora del Medio Ambiente será entregada cada año en sesión solemne del Congreso del Estado a celebrarse el 5 de junio, con la presencia del Titular del Ejecutivo del Estado y del Presidente del Tribunal Superior de Justicia del Estado.
 
 Asimismo, se entregará al merecedor de la Medalla un Diploma en el que se expresen las razones por las cuales se confiere esta distinción.
 
-*ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
-
 ###### Artículo 23 Octadecies.
+
+*ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
 La Medalla al Mérito por la Defensa y Mejora del Medio Ambiente deberá ser fabricada con materiales reciclados y tendrá las características siguientes:
 

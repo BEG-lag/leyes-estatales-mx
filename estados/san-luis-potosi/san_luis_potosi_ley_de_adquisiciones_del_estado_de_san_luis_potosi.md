@@ -101,9 +101,9 @@ En la contratación de adquisiciones y arrendamiento de bienes, se cuidará en t
 
 En todo contrato de servicio se pactará, además, el suministro oportuno de las piezas, repuestos, refacciones y, en general, de los elementos necesarios para mantener en operación permanente los bienes adquiridos o arrendados.
 
-*REFORMADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 03 DE JULIO DE 2018*
 
 Las instituciones deberán establecer comités de adquisiciones, arrendamientos y servicios, como órganos colegiados, de carácter técnico, de coordinación y asesoría, cuyo propósito fundamental es promover que las actividades y operaciones que realicen las dependencias y entidades del Poder Ejecutivo en materia de adquisiciones, se realicen en condiciones de legalidad, transparencia, imparcialidad, eficacia, eficiencia, de manera que prevalezca el interés del Estado en términos de economía, calidad y oportunidad.
 
@@ -113,9 +113,9 @@ Los procedimientos de invitación restringida y adjudicación directa, serán de
 
 Las decisiones del Comité serán colegiadas por mayoría de sus integrantes y sus acuerdos serán inobjetables e inapelables, debiendo cumplir en sus términos siempre y cuando sean lícitos y se ajusten a la presente Ley.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 5° Bis.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 El Comité deberá integrarse, con la participación de los titulares de las diversas áreas involucradas de cada institución, podrán participar previa invitación los sectores representativos de la industria y comercio de la Entidad, asesores e invitados especiales, dichos comités tendrán la siguiente estructura interna:
 
@@ -141,23 +141,23 @@ c). Los asesores e invitados especiales.
 
 La participación del Órgano de Control tendrá como propósito constatar la celebración de los actos o eventos, por lo que no deberá de entenderse bajo ninguna circunstancia que significa la validación del mismo, quedando a salvo sus facultades de revisión y verificación, antes, durante o con posterioridad a la realización de dicho acto o evento.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 5° Ter.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 El Comité se regirá por el Manual de integración, Operación y Funcionamiento, propuesto por el Presidente Ejecutivo y aprobado por el propio Comité, el cual establecerá, el quórum legal para sesionar, las funciones y atribuciones de los integrantes y las demás normas necesarias para regular su organización interna.
 
 Los integrantes del Comité deberán conocer la legislación de la materia en todo lo concerniente a su desempeño ante ese órgano colegiado, así como asistir puntualmente a las sesiones o eventos convocados.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 5° Quáter.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 Los integrantes del Comité podrán nombrar por escrito o bajo su responsabilidad a suplentes ante el mismo, seleccionando preferentemente a personas que por la naturaleza de sus funciones en la institución, conozcan los trámites administrativos y procedimientos que marca esta Ley, y cuenten con los conocimientos, el criterio y las facultades necesarias para la toma de decisiones.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 5° Quinque.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 El Comité tendrá las atribuciones siguientes:
 
@@ -205,9 +205,9 @@ Las instituciones llevarán un estricto control de los bienes que adquieran, man
 
 Asimismo, tomarán todas las providencias necesarias para el aseguramiento, protección, custodia y buen uso de sus bienes, debiendo cuidar que se encuentren en condiciones óptimas de uso, para lo cual les darán el mantenimiento apropiado para su conservación, y asumirán responsabilidad a la vez, en vigilar que los mismos se destinen al cumplimiento de los fines y programas establecidos.
 
-*REFORMADO, P.O. 08 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 08 DE ABRIL DE 2024*
 
 Las autoridades y demás entes públicos estatales y municipales, deberán verificar que los bienes o servicios que en su contratación se adjudiquen a los proveedores o licitantes, al entregarse y recibirse, cumplan con las Normas Oficiales Mexicanas vigentes, que resulten aplicables.
 
@@ -249,9 +249,9 @@ Los órganos de gobierno de las entidades paraestatales del Poder Ejecutivo y de
 
 Los titulares de las mencionadas entidades, bajo su más estricta responsabilidad, aplicarán las sanciones que correspondan, previo acuerdo del órgano máximo de autoridad.
 
-*REFORMADO, P.O. 17 DE MARZO DE 2018*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2018*
 
 En los casos no previstos por esta Ley serán aplicables, en cuanto procedan, las disposiciones del Código Civil del Estado; la Ley Federal de Competencia Económica en materia de monopolios y concentraciones; y cuando se trate de ejecución de multas y reintegros, se entenderá aplicable la legislación fiscal, así como normas legales y acuerdos correspondientes sobre la materia.
 
@@ -271,9 +271,9 @@ I. Los objetivos y prioridades contenidos en el Plan Estatal de Desarrollo, el P
 
 II.- Los objetivos, metas y previsiones de aplicación de los recursos financieros establecidos en los presupuestos de egresos de cada una de las instituciones.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2017*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2017*
 
 Las instituciones formularán sus programas anuales de adquisiciones, arrendamientos y servicios, así como los que abarquen más de un ejercicio presupuestal, y sus respectivos presupuestos, considerando los siguientes aspectos:
 
@@ -297,9 +297,9 @@ VII.- Las demás previsiones que deban tomarse en cuenta, según la naturaleza y
 
 (F. DE E., P.O. 19 DE FEBRERO DE 1997)
 
-*REFORMADO, P.O. 17 DE MARZO DE 2018*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2018*
 
 El gasto de las adquisiciones, arrendamientos y servicios se sujetará, en su caso, a las disposiciones específicas de los presupuestos de egresos de las instituciones y, en cuanto a la institución respectiva corresponda, a lo previsto en la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí, su reglamento y demás disposiciones aplicables.
 
@@ -329,11 +329,11 @@ En todo caso, la institución está facultada para corroborar la autenticidad de
 
 Para aquellos proveedores cuyo domicilio social y fiscal se encuentre dentro del Estado de San Luis Potosí, la institución asignará una clave que identifique al mismo como proveedor local.
 
+###### ARTÍCULO 18.
+
 *REFORMADO, P.O. 25 DE OCTUBRE DE 2016*
 
 *REFORMADO EN P.O. DEL 30 DE ABRIL DE 2026*
-
-###### ARTÍCULO 18.
 
 En las adquisiciones, arrendamientos y servicios que se contraten, las instituciones públicas, garantizando siempre las mejores condiciones técnicas y económicas, quedan obligadas a preferir en igualdad de circunstancias, a los proveedores locales incluidas las MIPYMES, con el propósito de alentar, proteger y fortalecer la industria, el comercio y, por ende, el desarrollo del Estado.
 
@@ -377,9 +377,9 @@ III. Adjudicación directa.
 
 (F. DE E., P.O. 19 DE FEBRERO DE 1997)
 
-*REFORMADO, P.O. 13 DE MAYO DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2017*
 
 Los montos para las adquisiciones, arrendamientos y servicios, serán establecidos anualmente por el Congreso del Estado, mismos que serán aprobados dentro del mes de diciembre del año inmediato anterior, y se difundirán a través del Periódico Oficial del Estado.
 
@@ -395,9 +395,9 @@ El plazo para la celebración del acto de presentación y apertura de proposicio
 
 En licitaciones nacionales, el plazo para la presentación y apertura de proposiciones será, cuando menos, de quince días naturales contados a partir de la fecha de publicación de la convocatoria.
 
-*REFORMADO, P.O. DE ENERO DE 2013*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. DE ENERO DE 2013*
 
 Los titulares de las instituciones podrán, bajo su responsabilidad, ordenar al área administrativa la adjudicación directa de adquisiciones, arrendamientos o servicios, en aquéllos casos en que de cuya resolución inmediata y expedita dependa la preservación del orden social, la continuidad en la prestación de los servicios públicos, la economía, la salubridad, la seguridad pública, el ecosistema de una región, así como en los casos de siniestros o desastres producidos por fenómenos naturales que requieran atención emergente.
 
@@ -423,9 +423,9 @@ VII. Se trate de adquisiciones de bienes perecederos, granos y productos aliment
 
 VIII. Se trate de adquisiciones, arrendamientos o servicios cuya contratación se realice con campesinos o grupos urbanos marginados.
 
-*ADICIONADO, P.O. 26 DE JULIO DE 2018*
-
 ###### ARTÍCULO 26 Bis.
+
+*ADICIONADO, P.O. 26 DE JULIO DE 2018*
 
 La selección del procedimiento de adjudicación directa deberá fundarse y motivarse según las circunstancias de cada caso, en criterios de, economía, eficacia, eficiencia, imparcialidad, honradez y transparencia que resulten procedentes para obtener las mejores condiciones para el Estado, municipio o institución, según corresponda.
 
@@ -549,11 +549,11 @@ Será facultad del comité emitir el dictamen sobre la adjudicación de las adqu
 
 Invariablemente, el dictamen o fallo beneficiará al licitante que haya cumplido con los requisitos de la convocante; presente las mejores condiciones en cuanto a precio, calidad, tiempo de entrega y además, garantice a satisfacción, el cumplimiento de las obligaciones respectivas.
 
+###### ARTÍCULO 36.
+
 *REFORMADO, P.O. DE AGOSTO DE 2012*
 
 *REFORMADO, P.O. 25 DE OCTUBRE DE 2016*
-
-###### ARTÍCULO 36.
 
 En los casos en que resultare que dos o más proposiciones cumplen en igualdad de circunstancias con todos los requisitos, el pedido o contrato se ofrecerá adjudicar de manera preferente a un proveedor local, para el caso que se trate de una licitación pública nacional o internacional, o bien de invitación restringida, en la que participen proveedores nacionales o internacionales. Si todos fueren proveedores locales o, si ninguno lo fuera, el pedido o contrato se ofrecerá adjudicar a los licitantes en partes proporcionales; de no aceptarlo éstos, el Comité lo podrá adjudicar a quien éste determine.
 

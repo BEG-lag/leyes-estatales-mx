@@ -30,9 +30,9 @@ La aplicación de la presente Ley corresponde al Ejecutivo del Estado a través 
 
 El Gobierno del Estado, establecerá programas que prioricen la atención de las personas que migran de sus localidades de origen a otros municipios del Estado o a otros estados de la República Mexicana o fuera de ella, así como las que se encuentren radicadas en el extranjero, fomentando las relaciones interinstitucionales con los gobiernos, organismos e instituciones internacionales, regionales y ciudades del interior de la República o de otros países.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -114,9 +114,9 @@ MARTES 11 DE NOVIEMBRE DE 2025)
 
 #### CAPÍTULO II · Derechos de las Personas Migrantes
 
-*REFORMADO, P. O. EDICIÓN No.90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 5.
+
+*REFORMADO, P. O. EDICIÓN No.90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 El Estado reconocerá, promoverá y garantizará a las personas migrantes y sus familias, el ejercicio pleno de sus derechos sin discriminación alguna, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado Libre y Soberano de Guerrero, los instrumentos internacionales en la materia del que Estado Mexicano sea parte y demás disposiciones jurídicas aplicables.
 
@@ -126,9 +126,9 @@ Para niñas, niños y adolescentes migrantes se garantizará el interés superio
 
 El Estado garantizará que sus políticas, acciones y asignación presupuestaria prioricen la atención de personas migrantes en situación de vulnerabilidad o desventaja, tales como personas repatriadas, expulsadas, niñas, niños, adolescentes, mujeres, personas con discapacidad y personas adultas mayores, así como sus familias, conforme a los principios de igualdad, no discriminación e inclusión.
 
-*REFORMADO, P. O. EDICIÓN No.91 ALCANCE I, MARTES 14 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 6.
+
+*REFORMADO, P. O. EDICIÓN No.91 ALCANCE I, MARTES 14 DE NOVIEMBRE DE 2023*
 
 Sin detrimento de lo establecido en otras disposiciones jurídicas, la persona migrante tiene derecho a:
 
@@ -182,9 +182,9 @@ XV. Recibir políticas públicas para no ser sujeto a ningún tipo de discrimina
 
 XVI. Acceder a trámites y servicios públicos mediante procedimientos administrativos simplificados, accesibles, gratuitos en lo posible y no discriminatorios, particularmente tratándose de documentos oficiales, servicios de salud, educación, justicia, programas sociales y apoyos institucionales.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 7.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 El estado de Guerrero garantizará a la persona migrante el derecho de acceso a la procuración e impartición de justicia, respetando en todo momento el debido proceso, el interés superior de la persona de menos de dieciocho años de edad, así como a presentar quejas en materia de derechos humanos, de conformidad con las disposiciones contenidas en la Constitución Política de los Estados Unidos Mexicanos y demás leyes aplicables.
 
@@ -192,9 +192,9 @@ Cuando la persona migrante, no hable o no entienda el idioma español, se le nom
 
 Cuando la persona migrante presente discapacidad auditiva y sepa leer y escribir, se le interrogará por escrito o por medio de una persona. En caso contrario, se designará como intérprete a una persona que pueda entenderlo.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 8.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 La Secretaría deberá levantar un censo para establecer el Programa de atención a las personas jornaleras agrícolas migrantes, que contemple su situación migratoria laboral, información sobre el lugar donde desempeñará su labor de jornalera o jornalero, para su seguimiento, atención y protección de sus derechos humanos
 
@@ -222,9 +222,9 @@ MARTES 11 DE NOVIEMBRE DE 2025)
 
 #### CAPITULO ÚNICO · Políticas Públicas para Migrantes
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 10.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 En la generación de las políticas públicas a cargo de la Administración Pública Estatal y Municipal, conforme a sus respectivos ámbitos de competencia, se deberá:
 
@@ -268,9 +268,9 @@ XII. Las demás que contribuyan al mejoramiento de las condiciones de vida, de l
 
 La Secretaría, para el desempeño de sus atribuciones y cumplimiento de la presente ley, deberá contar con los recursos humanos, materiales y financieros necesarios que se establezcan en el presupuesto autorizado.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 La Secretaría, además de las atribuciones y obligaciones que le otorgan la Ley Orgánica de la Administración Pública del Estado en vigor, tendrá las siguientes:
 
@@ -318,23 +318,23 @@ La Secretaría podrá auxiliar, acompañar y representar a los Guerrerenses en l
 
 Si las condiciones laborales se establecen mediante contrato redactado en indico diferente al español, la Secretaría deberá proporcionar a la persona migrante la traducción correspondiente e informará y explicará los alcances y efectos legales de su contratación.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 15.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 Independientemente de las acciones que realice el Gobierno Federal, la Secretaría deberá firmar convenios de colaboración con otras entidades federativas receptoras de personas migrantes guerrerenses, e implementar acciones de acompañamiento cuando se presenten traslados masivos de personas trabajadoras guerrerenses, principalmente personas jornaleras agrícolas, para laborar en otra entidad federativa o país extranjero, en donde se preste asesoría jurídica y se garantice el respeto a sus derechos humanos, laborales, de salud, de vivienda y la educación para las personas menores de edad.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 16.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 Los programas y recursos destinados a la atención de personas migrantes serán considerados de interés público, no podrán sufrir disminuciones ni transferirse para otros conceptos en el ejercicio fiscal correspondiente
 
 #### CAPÍTULO SEGUNDO · Consejo Consultivo de Atención a Migrantes
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 El Consejo Consultivo de Atención a Migrantes del Estado de Guerrero, es un órgano colegiado de participación y consulta, encargado de opinar, proponer y asesorar a la Secretaría en la planeación y elaboración de las políticas públicas, a través de la colaboración intersecretarial y los diversos órganos de la administración pública estatal, para garantizar el derecho a la movilidad humana, principalmente de las personas migrantes y sus familias guerrerenses, estará integrado por:
 
@@ -376,9 +376,9 @@ Cada persona integrante del Consejo Consultivo podrá designar a su suplente qui
 
 La presidencia podrá invitar a las sesiones del Consejo Consultivo a representantes de la Secretaría de Relaciones Exteriores y del Instituto Nacional de Migración del Gobierno Federal, así como de instituciones públicas o privadas internacionales, federales, estatales o municipales, que guarden relación con el objeto del Consejo Consultivo, quienes participarán solamente con derecho a voz. En todo caso, se deberá invitar a representantes (sic)
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 Las personas integrantes del Consejo Consultivo desempeñarán sus funciones de forma honorífica y por su cargo no percibirán retribución, emolumentos o compensación económica alguna.
 
@@ -400,9 +400,9 @@ V. Aprobar su ordenamiento interior, y
 
 VI. Las demás que le señale la presente Ley y su Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
 
 El Consejo Consultivo celebrará al menos dos sesiones ordinarias al año, pudiendo llevar a cabo las sesiones extraordinarias que sean necesarias. De cada sesión se levantará un acta con los puntos acordados por sus integrantes. Para que las sesiones del Consejo Consultivo cuenten con validez, deberán estar presentes la mayoría de sus integrantes, siempre que entre ellos se encuentre la presidencia de la misma o la persona que legalmente le sustituya.
 
@@ -416,9 +416,9 @@ NOVIEMBRE DE 2025)
 
 #### CAPÍTULO I · Repatriación y Deportación de Migrantes Guerrerenses
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 La Secretaría coadyuvará con las autoridades federales competentes y con los municipios, para la repatriación de las personas migrantes guerrerenses.
 
@@ -432,9 +432,9 @@ La Secretaría pedirá la intervención oficial de la Secretaría de Relaciones 
 
 #### CAPÍTULO SEGUNDO · Asistencia Social al Migrante
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 La Secretaría en coordinación con las autoridades del Estado de Guerrero, brindará apoyo a los guerrerenses localizados temporal o definitivamente en el extranjero que requieran apoyo para:
 
@@ -514,9 +514,9 @@ Cuando ocurra un desastre natural o urbano, un atentado terrorista o accidentes 
 
 #### CAPÍTULO CUARTO · Asistencia Administrativa
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 31.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 La Secretaría, proporcionará orientación y apoyo a las personas migrantes guerrerenses y sus familiares que requieran ayuda para el trámite de documentos oficiales, los cuales podrán ser realizados por un familiar directo o su cónyuge.
 
@@ -532,9 +532,9 @@ Las dependencias estatales y municipales, en el ámbito de sus competencias, deb
 
 Para tal efecto, las autoridades deberán privilegiar el uso de registros administrativos, interoperabilidad de bases de datos y coordinación interinstitucional, evitando solicitar de manera reiterada documentos que ya obren en poder de otras autoridades, salvo en los casos en que la ley lo exija expresamente.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 32.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 El gobierno del estado coadyuvará con los municipios y el Gobierno Federal y los municipios, en la realización de programas temporales o permanentes de atención y orientación a migrantes guerrerenses, en aeropuertos, centrales de autobuses y carreteras
 
@@ -582,9 +582,9 @@ ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025)
 
 #### CAPÍTULO PRIMERO · Medios de Protección para Migrantes
 
-*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
 
 Toda persona podrá denunciar presuntas conductas discriminatorias y violatorias de los derechos de las personas migrantes, para lo cual deberá documentar y fundamentar sus quejas o denuncias respecto a las conductas presuntamente delictivas, ya sea directamente o por medio de su representante, aun tratándose de menores de edad.
 
@@ -598,9 +598,9 @@ Las organizaciones de la sociedad civil, representantes de migrantes, podrán pr
 
 #### CAPÍTULO SEGUNDO · Información Estadística
 
-*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 38.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
 
 La información estadística, estará a cargo de la Secretaría, será pública y tendrá por objeto recopilar la información de las personas migrantes con respecto a su nombre, procedencia, domicilio en su lugar de origen y en general, de todos aquellos datos que pudieran facilitar su ubicación o la de sus familiares con el objeto de facilitar su reencuentro.
 
@@ -610,9 +610,9 @@ En la operación de la recopilación de datos personales deberá observarse en t
 
 Cualquier autoridad estatal y municipal que otorgue a cualquier migrante algún beneficio de los establecidos en esta ley, deberá consultarle si desea realizar el llenado de los formatos adecuados para ser incorporado en la información estadística.
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 40.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 La Secretaría deberá establecer mecanismos de coordinación y colaboración e implementar las acciones necesarias con las autoridades e instancias federales y Municipales, a fin de contar con la información estadística actualizada de las personas migrantes.
 
@@ -622,9 +622,9 @@ La información estadística será la base para la planeación y presupuestació
 
 #### CAPÍTULO TERCERO · Sanciones
 
-*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 42.
+
+*REFORMADO, P. O. EDICIÓN No. 90 ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025*
 
 En el estado de Guerrero todo particular, servidora o servidor público que incurra en discriminación mediante acto u omisión de cualquier tipo, contra las personas migrantes de nacionalidad mexicana y extranjera, y sus familiares, quedará sujeto a lo establecido por las leyes civiles en el caso de particulares, y de responsabilidad de los servidores públicos en términos de lo establecido en la Ley de Responsabilidades Administrativas para el Estado de Guerrero, sin perjuicio de la responsabilidad penal y de las contenidas en otras disposiciones legales aplicables.
 

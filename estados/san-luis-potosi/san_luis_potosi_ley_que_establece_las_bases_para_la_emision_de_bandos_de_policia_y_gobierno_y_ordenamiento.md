@@ -249,13 +249,13 @@ III. Ser publicados en la Gaceta Municipal en caso de que el municipio cuente co
 
 Las circulares internas, instructivos, manuales, formatos y cualesquier otro acto de similar naturaleza, no pueden constituirse en actos legislativos autónomos, ni desvirtuar, modificar o alterar el contenido de un ordenamiento municipal. Tampoco pueden imponer cargas u obligaciones a los particulares.
 
-*ADICIONADO CON LOS ARTICULOS QUE .LO INTEGRAN, P.O. 02 DE JULIO DE 2016*
-
 #### CAPÍTULO VI · De los Manuales de Organización
 
-*ADICIONADO, P.O. 02 DE JULIO DE 2016*
+*ADICIONADO CON LOS ARTICULOS QUE .LO INTEGRAN, P.O. 02 DE JULIO DE 2016*
 
 ###### ARTÍCULO 18.
+
+*ADICIONADO, P.O. 02 DE JULIO DE 2016*
 
 Los ayuntamientos expedirán los manuales de organización; y de procedimientos, relativos al funcionamiento de cada dependencia administrativa, en un plazo no mayor a ciento ochenta días contados a partir de la toma de protesta de sus miembros; y, posteriormente, deberán actualizarlos en el mes de enero de cada año.
 
@@ -283,9 +283,9 @@ X. Descripción y perfil de los puestos, y
 
 XI. Glosario de términos.
 
-*ADICIONADO, P.O. 02 DE JULIO DE 2016*
-
 ###### ARTÍCULO 19.
+
+*ADICIONADO, P.O. 02 DE JULIO DE 2016*
 
 Para los efectos del artículo anterior se entiende por:
 
@@ -313,19 +313,19 @@ X. Objetivo del Manual: el propósito de establecer de manera formal una cultura
 
 XI. Organigrama: representación gráfica de la estructura orgánica.
 
-*ADICIONADO CON LOS ARTICULOS QUE .LO INTEGRAN, P.O. 02 DE JULIO DE 2016*
-
 #### CAPÍTULO VII · De los Manuales de Procedimientos
 
-*ADICIONADO, P.O. 02 DE JULIO DE 2016*
+*ADICIONADO CON LOS ARTICULOS QUE .LO INTEGRAN, P.O. 02 DE JULIO DE 2016*
 
 ###### ARTÍCULO 20.
 
-Manual de procedimientos, o de operación, es el instrumento que establece los mecanismos esenciales para el desempeño organizacional de las unidades administrativas del gobierno municipal por el cual se definen las actividades necesarias que deben desarrollar cada una de las áreas y dependencias municipales, su intervención en las diferentes etapas del proceso, sus responsabilidades y formas de participación. Es una guía de trabajo, que se complementa con diagramas, o cuadros.
-
 *ADICIONADO, P.O. 02 DE JULIO DE 2016*
 
+Manual de procedimientos, o de operación, es el instrumento que establece los mecanismos esenciales para el desempeño organizacional de las unidades administrativas del gobierno municipal por el cual se definen las actividades necesarias que deben desarrollar cada una de las áreas y dependencias municipales, su intervención en las diferentes etapas del proceso, sus responsabilidades y formas de participación. Es una guía de trabajo, que se complementa con diagramas, o cuadros.
+
 ###### ARTÍCULO 21.
+
+*ADICIONADO, P.O. 02 DE JULIO DE 2016*
 
 Los manuales de procedimientos, o de operación de los ayuntamientos deberán contener como mínimo:
 

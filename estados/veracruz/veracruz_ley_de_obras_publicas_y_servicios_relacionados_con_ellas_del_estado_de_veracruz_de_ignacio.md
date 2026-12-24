@@ -153,9 +153,9 @@ El gasto y el registro de las obras públicas y los servicios relacionados con e
 
 Los contratos y convenios que celebren los Entes Públicos, y los actos administrativos que los mismos emitan en la materia objeto de este ordenamiento serán de derecho público, y toda controversia que se suscite en relación a ellos podrá ser impugnada en los términos del Código de Procedimientos Administrativos para el Estado.
 
-*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 8.
+
+*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
 
 Corresponde a la Secretaría de Infraestructura y Obras Públicas interpretar, para efectos administrativos, la presente Ley y demás disposiciones emanadas de la misma, con la opinión que, en su caso, le corresponda a la Secretaría de Finanzas y Planeación en el ámbito de su competencia. Las disposiciones de carácter general se publicarán en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
@@ -245,9 +245,9 @@ En lo no previsto por esta Ley serán aplicables, supletoriamente el Código de 
 
 Cuando por las condiciones especiales de las obras públicas se requiera la intervención de dos o más Entes Públicos o de un Ente Público con una dependencia o entidad federal, quedará a cargo de cada uno la responsabilidad sobre la ejecución de la parte de la obra que les corresponda. Para ello, se deberá celebrar el convenio de coordinación respectivo.
 
-*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
 
 Los Entes Públicos que realicen obras públicas y servicios relacionados con ellas, sea por contrato o por administración directa, así como los contratistas con quienes aquellos contraten, observarán las disposiciones que, en materia de asentamientos humanos, desarrollo urbano, accesibilidad para personas con discapacidad, medio ambiente, construcción y demás que resulten aplicables, que rijan en el ámbito federal, estatal y municipal.
 

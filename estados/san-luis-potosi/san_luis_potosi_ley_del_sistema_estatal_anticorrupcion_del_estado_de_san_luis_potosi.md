@@ -99,9 +99,9 @@ XIV. Sistema Nacional: el Sistema Nacional Anticorrupción, y
 
 XV. Sistema Nacional de Fiscalización: El Sistema Nacional de Fiscalización es el conjunto de mecanismos interinstitucionales de coordinación entre los órganos responsables de las tareas de auditoría gubernamental en los distintos órdenes de gobierno, con el objetivo de maximizar la cobertura y el impacto de la fiscalización en todo el país, con base en una visión estratégica, la aplicación de estándares profesionales similares, la creación de capacidades y el intercambio efectivo de información, sin incurrir en duplicidades u omisiones; a que hace referencia la Ley General.
 
-*REFORMADO, P.O.20 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADO, P.O.20 DE DICIEMBRE DE 2023*
 
 Son sujetos de la presente Ley, los entes públicos a que se refiere el artículo 7º de este Ordenamiento.
 
@@ -377,11 +377,11 @@ La audiencia de designación deberá llevarse a cabo dentro de los cinco días h
 
 En caso de que se generen vacantes imprevistas, el proceso de selección del nuevo integrante no podrá exceder el límite de noventa días hábiles y el ciudadano que resulte electo desempeñará el encargo por el tiempo restante de la vacante a ocupar.
 
+###### ARTÍCULO 20.
+
 *REFORMADO, P.O.15 DE MAYO DE 2018*
 
 *REFORMADO, P.O.20 DE AGOSTO DE 2020*
-
-###### ARTÍCULO 20.
 
 En la misma forma que los integrantes numerarios, serán nombrados los integrantes supernumerarios, pudiendo elegirse también dentro de la lista de los propuestos como numerarios; en su caso, en la conformación del Comité de Participación Ciudadana se observará la equidad de género. Los integrantes supernumerarios tendrán las funciones que les asigne la ley y sustituirán, en el orden en que hayan sido nombrados por la Comisión de Selección, a aquéllos integrantes numerarios en sus ausencias temporales; en las definitivas; o por la renuncia expresa de alguno de los integrantes las cuales serán presentadas ante quien presida el comité, en este último caso, los integrantes supernumerarios permanecerán en el desempeño del cargo hasta que tome posesión el integrante numerario nombrado para cubrir la vacante.
 
@@ -483,9 +483,9 @@ III. Preparar el orden de los temas a tratar, y
 
 IV. Garantizar el seguimiento de los acuerdos adoptados por el Comité.
 
-*REFORMADA, P.O.23 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 25.
+
+*REFORMADA, P.O.23 DE OCTUBRE DE 2019*
 
 El Comité de Participación Ciudadana podrá solicitar al Comité Coordinador la emisión de exhortos públicos cuando algún hecho de corrupción sobre el que se haya emitido recomendación, requiera de aclaración pública en relación con su cumplimiento, o bien en relación con resoluciones, requerimientos de información, o cumplimento de convenios. Los exhortos tendrán por objeto requerir a las autoridades competentes información sobre la atención al asunto de que se trate.
 
@@ -667,13 +667,13 @@ XIII. Proponer, al Comité de Participación Ciudadana, la estructura organizaci
 
 XIV. Celebrar los convenios que le proponga el Comité Coordinador.
 
-*DEROGADO CON LOS CAPITULOS QUE LO INTEGRAN P.O. 27 DE NOVIEMBRE DE 2023*
-
 ### TÍTULO TERCERO · DEL SISTEMA ESTATAL DE FISCALIZACIÓN
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 27 DE NOVIEMBRE DE 2023*
+*DEROGADO CON LOS CAPITULOS QUE LO INTEGRAN P.O. 27 DE NOVIEMBRE DE 2023*
 
 #### Capítulo I · De su integración
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 27 DE NOVIEMBRE DE 2023*
 
 ###### ARTÍCULO 38.
 
@@ -687,9 +687,9 @@ XIV. Celebrar los convenios que le proponga el Comité Coordinador.
 
 (DEROGADO, P.O. 27 DE NOVIEMBRE DE 2023)
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 27 DE NOVIEMBRE DE 2023*
-
 #### Capítulo II · De su Funcionamiento
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 27 DE NOVIEMBRE DE 2023*
 
 ###### ARTÍCULO 41.
 
@@ -753,9 +753,9 @@ V. Sistema Estatal de Denuncias Públicas de Faltas Administrativas y Hechos de 
 
 VI. Sistema Estatal de Información Pública de Contrataciones.
 
-*REFORMADO, P.O.20 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O.20 DE DICIEMBRE DE 2023*
 
 Los integrantes del Sistema Estatal promoverán la publicación de la información contenida en la plataforma en formato de datos abiertos, conforme a la Ley General de Transparencia y Acceso a la Información Pública, la Ley General de Protección de Datos en Posesión de Sujetos Obligados, la Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí y demás normatividad aplicable. El Sistema Estatal establecerá las medidas necesarias para garantizar la estabilidad y seguridad de la plataforma, promoviendo la homologación de procesos y la simplicidad del uso de los sistemas electrónicos por parte de los usuarios.
 
@@ -775,9 +775,9 @@ Las sanciones impuestas por faltas administrativas graves serán del conocimient
 
 Los registros de las sanciones relativas a responsabilidades administrativas no graves, quedarán registradas para efectos de eventual reincidencia, pero no serán públicas.
 
-*REFORMADO, P.O.27 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O.27 DE NOVIEMBRE DE 2023*
 
 El Sistema de Información y Comunicación del Sistema Estatal será la herramienta digital que permita centralizar la información de todos los órganos integrantes de los mismos, incluidos los órdenes estatal y municipal, los cuales deberán vincularse con el sistema nacional correspondiente.
 

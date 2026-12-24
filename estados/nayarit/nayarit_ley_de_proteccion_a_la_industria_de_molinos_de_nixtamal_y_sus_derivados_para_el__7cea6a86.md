@@ -25,9 +25,9 @@ Se entenderá por fábrica de tortillas, su elaboración por medio de maquinaria
 
 Las licencias no constituyen un derecho absoluto, pues siempre se entenderán otorgadas bajo el concepto de quedar sometido el establecimiento, persona u objeto de la licencia, a las disposiciones de esta Ley, y las demás que demande el interés general, mediante la substanciación del procedimiento que corresponda.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 3o.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 La Presidencia Municipal respectiva, otorgará licencia para la apertura de un establecimiento de los referidos en el Artículo primero si se llenan los siguientes requisitos: presentar solicitud por escrito que contenga nombre y domicilio del solicitante; ubicación del negocio; copia de la solicitud de ingreso a la Delegación en el Estado de la Cámara Nacional de la Industria de producción de masa, que deberá refrendarse en el mes de enero de cada año; y constancia de los Servicios Coordinados de Salubridad y Asistencia en el Estado, para comprobar que el local en que se instalará alguno de los establecimientos señalados en el Artículo primero, reúne las condiciones higiénicas requeridas.- La Presidencia Municipal clausurará cualquier negocio de los antes señalados, si deja de cumplirse con alguno de los requisitos que fija este precepto.
 
@@ -35,21 +35,21 @@ La Presidencia Municipal respectiva, otorgará licencia para la apertura de un e
 
 En cuanto se reciba una solicitud de apertura, se nombrará un Inspector para comprobar que el establecimiento destinado al molino para nixtamal, expendio de masa o tortillas, tiene acceso directo a la vía pública y no hay comunicación interior con otro local que esté destinado a negocio distinto o para habitación u otros fines cualesquiera.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 5o.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 En los mercados queda prohibido el establecimiento de molinos para nixtamal, fábricas de tortillas y tortillerías, permitiéndose solamente los expendios de masa y tortillas.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 6o.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 En caso de que el propietario o representante de un negocio ya establecido desee efectuar el cambio a otro local, deberá previamente recabar la autorización de la Presidencia Municipal, donde presentará la constancia de los Servicios Coordinados de Salubridad y Asistencia, sobre el nuevo local.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 7o.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 Se autorizará en las poblaciones de la Entidad un molino para nixtamal por cada dos mil habitantes, a una distancia uno de otro no menor de doscientos metros; una fábrica de tortillas con o sin molino para nixtamal por cada cinco mil habitantes a una distancia no menor de doscientos cincuenta metros cada una; una tortillería por cada quinientos habitantes a una distancia de las fábricas de tortillas de doscientos metros; y un expendio de masa o de tortillas por cada mil habitantes, cuando menos a doscientos metros de la fábrica de tortillas. Para determinar el número de habitantes se tomará como base el último Censo General de Población y los aumentos estimativos que considere la Dirección correspondiente de la Secretaría de Industria y Comercio.
 
@@ -119,15 +119,15 @@ El Consejo de Protección a la Industria de Molinos para Nixtamal y sus Derivado
 
 Para que las opiniones del Consejo de Protección a la Industria de Molinos para Nixtamal y sus Derivados sean tomadas en consideración, deberán ser suscritas por la mayoría de sus miembros.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 Se cancelará la licencia de los negocios a que se refiere esta Ley, cuando sin causa justificada suspendan su servicio para más de veinte días. Si la suspensión obedece a causas de fuerza mayor, a juicio de la Presidencia Municipal, se prorrogará la misma por el tiempo que subsistan dichas causas, haciéndose del conocimiento del consejo de protección a la Industria de Molinos para Nixtamal y sus Derivados.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 Los propietarios o encargados de los negocios que rige esta Ley, comunicarán por escrito a la Presidencia Municipal respectiva, con diez días de anticipación, la clausura de sus establecimientos, con copia para el Consejo de Protección a la Industria de Molinos para Nixtamal y sus Derivados.
 
@@ -135,9 +135,9 @@ Los propietarios o encargados de los negocios que rige esta Ley, comunicarán po
 
 Los precios de la maquila, masa y tortillas, serán fijados precisamente en un lugar adecuado y visible al público.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 Los establecimientos anteriores se sujetarán al siguiente horario: los Molinos para Nixtamal en la Capital y Cabeceras Mpales. del Estado, de las 4 a las 8 horas y de las 9:30 a las 13 horas; y las Fábricas de Tortillas y Tortillerías de las 6 a las 10 horas y de las 11 a las 15 horas. En las demás poblaciones el horario será fijado por la Presidencia Municipal tomando en cuenta las necesidades del lugar.
 
@@ -147,9 +147,9 @@ El Ayuntamiento respectivo podrá variar este horario tomando en consideración 
 
 El día inmediato anterior al 21 de Marzo, 1o. de Mayo, 16 de Septiembre, 20 de Noviembre y 25 de Diciembre, que son considerados días de descanso obligatorio por la Ley Federal del Trabajo, los molinos para nixtamal, expendios de masa y tortillerías laborarán y prestarán servicio al público de las 4 a las 16 horas.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 Los negocios a que se refiere esta Ley, que funcionen sin autorización de la Autoridad Mpal. o en contravención de cualquiera de los requisitos previstos en este Ordenamiento, serán clausurados sin perjuicio de exigir al infractor la responsabilidad en que haya incurrido.
 
@@ -157,9 +157,9 @@ Los negocios a que se refiere esta Ley, que funcionen sin autorización de la Au
 
 Todas las transacciones que se verifiquen por maquila, venta de masa y tortillerías, deberán sujetarse al sistema oficial de pesas y medidas.
 
-*REFORMADO, P.O. 19 DE JULIO DE 1961*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 19 DE JULIO DE 1961*
 
 Los propietarios o encargados de estos establecimientos, fijarán en lugar visible de los mismos, la constancia de los servicios Coordinados de Salubridad y Asistencia en el Estado y la licencia otorgada por la Presidencia Municipal.
 

@@ -124,9 +124,9 @@ Límites de endeudamiento de la deuda pública.- El Congreso del Estado, atendie
 
 El límite anterior, será fijado considerando la capacidad de pago de cada Municipio o Entidad Pública, con base a sus ingresos propios, así como a las participaciones que en ingresos federales o cualquier otro ingreso les correspondan.
 
-*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 Rendición de cuentas de la deuda pública.- El Gobernador del Estado, los Presidentes Municipales y los demás servidores públicos, con facultades para negociar o contratar Deuda Pública Estatal o Municipal, están obligados a informar de su ejercicio, al rendir la Cuenta Pública anual o cuando expresamente, el Congreso del Estado o cualquier órgano facultado se los requiera, en términos de la Constitución Política del Estado Libre y Soberano de Guerrero, de la Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Guerrero y de la Ley Orgánica del Poder Legislativo del Estado de Guerrero número 231 y demás legislación estatal aplicable.
 
@@ -404,9 +404,9 @@ III. Dar asesoría a los Municipios y sus Entidades Paramunicipales, que así lo
 
 Empréstitos a cargo de Municipios.- La contratación de empréstitos a cargo de los Municipios, deberá ser autorizada por sus respectivos integrantes del H. Ayuntamiento y previo Dictamen del Comité Técnico de Financiamiento, de acuerdo a lo señalado en la Fracción I, del artículo anterior. Dicho Dictamen, será requisito necesario para gestionar la autorización de los mismos ante el Congreso del Estado.
 
-*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 22.
+
+*REFORMADO P.O. No. 90, DE FECHA VIERNES 10 DE NOVIEMBRE DE 2017*
 
 Montos y conceptos de endeudamiento.- Los montos y conceptos de endeudamiento serán la base para la contratación de los créditos necesarios para el financiamiento de las Entidades Públicas, a que hace referencia el Artículo 2 de esta Ley, serán autorizados por el Congreso del Estado, anualmente, en la Ley de Ingresos del Estado y en las Leyes de Ingresos de los Municipios, en su caso. El endeudamiento neto de la Entidades Públicas incluidas en dichos Presupuestos invariablemente estará correspondido con la calendarización y demás previsiones acordadas periódicamente con la dependencia competente en materia de gasto y financiamiento.
 
@@ -414,9 +414,9 @@ Montos y conceptos de endeudamiento.- Los montos y conceptos de endeudamiento se
 
 Capacidad de pago.- Los financiamientos cuya autorización soliciten las Entidades Públicas, deberán ser en todo caso, acordes con la capacidad de pago de las mismas.
 
-*REFORMADO, P.O. No.59, DE FECHA VIERNES 24 DE JULIO DE 2009*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. No.59, DE FECHA VIERNES 24 DE JULIO DE 2009*
 
 Programas de Financiamiento.- En los casos en que, la magnitud de los proyectos de inversión pública productiva y/o el diseño de los esquemas de financiamiento lo ameriten, el Congreso del Estado podrá autorizar la implementación de programas de financiamiento, que impliquen la obtención de créditos o empréstitos en uno o en varios ejercicios presupuestales. En tal caso, los ingresos y erogaciones que deriven de los financiamientos que se celebren durante ejercicios fiscales posteriores al del programa de financiamiento que contenga su autorización, deberán ser incluidos en las leyes de ingresos y presupuestos de egresos correspondientes a dichos ejercicios.
 
@@ -442,9 +442,9 @@ Financiamientos que excedan del período del Poder Ejecutivo y de los Ayuntamien
 
 Análisis del financiamiento.- Las Entidades Públicas que se propongan contraer deuda pública, deberán analizar las diferentes opciones de financiamiento disponibles en el mercado financiero, para los conceptos a que se destinarán los empréstitos o créditos y optar por la que ofrezca las condiciones jurídicas, técnicas y financieras, más favorables al interés público.
 
-*REFORMADO, P.O.No.52, DE FECHA VIERNES 30 DE JUNIO DE 2006*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O.No.52, DE FECHA VIERNES 30 DE JUNIO DE 2006*
 
 Operaciones financieras de cobertura.- Las Entidades Públicas podrán celebrar operaciones financieras de cobertura, que tiendan a evitar o reducir riesgos económico- financieros derivados de créditos o empréstitos obtenidos con base en esta Ley. En los casos en que el plazo de las operaciones financieras de cobertura exceda de doce años su contratación, requerirá de la previa autorización del Congreso del Estado, de conformidad con lo establecido en esta Ley.
 
@@ -496,9 +496,9 @@ Afectación en pago de participaciones federales.- El Estado o los Municipios, e
 
 Las participaciones federales que correspondan al Estado o a los Municipios de Guerrero son inembargables; no pueden afectarse a fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones contraídas por el Estado de Guerrero o sus Municipios, con autorización del Congreso del Estado e inscritas en los registros de deuda pública cuando correspondan.
 
-*ADICIONADO, P.O.No.52, DE FECHA VIERNES 30 DE JUNIO DE 2006*
-
 ###### ARTÍCULO 40 Bis.
+
+*ADICIONADO, P.O.No.52, DE FECHA VIERNES 30 DE JUNIO DE 2006*
 
 Obligaciones financieras. El Estado o los Municipios podrán utilizar como fuente de pago de su deuda pública, los ingresos o derechos que reciban por concepto de Ramos, Programas, Ingresos o Aportaciones Federales y que conforme a la legislación aplicable, estén destinados al pago de sus obligaciones financieras.
 
@@ -506,9 +506,9 @@ Obligaciones financieras. El Estado o los Municipios podrán utilizar como fuent
 
 Afectación en garantía de participaciones federales.- El Estado, los Municipios, así como las Entidades Públicas, a quienes se les aplique la presente Ley, en la contratación de los empréstitos o créditos o en la emisión de valores, podrán utilizar como garantía de los mismos, un porcentaje de los derechos o ingresos de las participaciones que en ingresos federales les correspondan, de conformidad con la autorización de los citados empréstitos o créditos y su mecanismo de pago o garantías respectivas.
 
-*REFORMADO, P.O.No.52, DE FECHA VIERNES 30 DE JUNIO DE 2006*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O.No.52, DE FECHA VIERNES 30 DE JUNIO DE 2006*
 
 Ingresos propios como fuente de pago o garantía.- El Estado, los Municipios y las Entidades de la Administración Pública Paraestatal y Paramunicipal, también podrán utilizar como fuente de pago directa o alterna, así como otorgar en garantía de los financiamientos que reciban, los derechos o ingresos propios que reciban por concepto de contribuciones, derechos, productos o aprovechamientos, o aquellos que por cualquier rubro perciban, así como los derechos de cobro de los ingresos antes referidos o, en su caso, los bienes del dominio privado que les correspondan.
 
@@ -528,9 +528,9 @@ Las Entidades de la Administración Pública Paramunicipal que soliciten la gara
 
 Fideicomiso de administración y pago o de garantía.- El Estado y los Municipios, así como sus Entidades Públicas, en la contratación de sus financiamientos o en la emisión de valores, podrán celebrar fideicomisos de administración y pago o de garantía, afectando como patrimonio del fideicomiso un porcentaje necesario y suficiente de los derechos e ingresos de las participaciones que en ingresos federales les correspondan, sus ingresos propios o cualquier bien de dominio privado u otro ingreso que por cualquier concepto les correspondan. Los fideicomisos, a que se hace mención en el presente artículo, no serán considerados en ningún caso, parte de la Administración Pública Paraestatal y Paramunicipal.
 
-*REFORMADO, P.O. No.59, DE FECHA VIERNES 24 DE JULIO DE 2009*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. No.59, DE FECHA VIERNES 24 DE JULIO DE 2009*
 
 Requisitos para afectar las participaciones y/o aportaciones federales.- Las participaciones y/o aportaciones federales de conformidad con la legislación aplicable, podrán ser afectadas, en porcentajes, para el pago o garantía de las obligaciones, que contraigan el Estado y/o los Municipios con autorización del Congreso del Estado e inscritas a petición de dichas Entidades, en el Registro Único de Obligaciones y Empréstitos que lleva la Secretaría de Hacienda y Crédito Público y en el Registro de Obligaciones y Empréstitos del Estado de Guerrero, a favor de la Federación o de Instituciones de Crédito que operen en el territorio nacional o a favor de personas físicas o morales de nacionalidad mexicana.
 
@@ -546,9 +546,9 @@ Las afectaciones y pago de obligaciones con cargo a las Aportaciones Federales s
 
 Otorgamiento de garantías y avales.- Una vez que los Municipios o las Entidades de la Administración Pública Paraestatal y Paramunicipal que requieran la garantía o aval del Estado cuenten con las autorizaciones de sus órganos de gobierno, de los Ayuntamientos y de la Secretaría de Finanzas y Administración, según corresponda, solicitarán la autorización del Congreso del Estado, para la celebración de los financiamientos y el otorgamiento de las garantías o avales respectivos, apegándose a los procedimientos establecidos.
 
-*REFORMADO, P.O. No.59, DE FECHA VIERNES 24 DE JULIO DE 2009*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. No.59, DE FECHA VIERNES 24 DE JULIO DE 2009*
 
 Pago de financiamientos.
 

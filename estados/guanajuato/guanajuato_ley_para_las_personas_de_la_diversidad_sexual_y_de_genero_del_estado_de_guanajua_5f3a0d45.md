@@ -199,9 +199,9 @@ b) Los organismos municipales.
 
 Competencia de la persona titular del Poder Ejecutivo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 6.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Compete a la persona titular del Poder Ejecutivo del Estado:
 
@@ -217,9 +217,9 @@ IV. Las demás que le otorgue esta Ley y demás ordenamientos jurídicos aplicab
 
 Atribuciones de la Secretaría de Derechos Humanos
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 7.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Derechos Humanos tendrá las siguientes atribuciones:
 
@@ -245,9 +245,9 @@ IX. Las demás que le otorgue esta Ley y demás ordenamientos jurídicos aplicab
 
 Atribuciones de la Secretaría del Nuevo Comienzo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 8.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría del Nuevo Comienzo tendrá las siguientes atribuciones:
 
@@ -323,9 +323,9 @@ IV. Las demás que le otorgue esta Ley y demás ordenamientos jurídicos aplicab
 
 Atribuciones de la Secretaría de Cultura
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 12.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Cultura tendrá las siguientes atribuciones:
 
@@ -385,9 +385,9 @@ III. Las demás que le otorgue esta Ley y demás ordenamientos jurídicos aplica
 
 Atribuciones de la Secretaría de las Mujeres
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 16.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de las Mujeres tendrá las siguientes atribuciones:
 
@@ -511,9 +511,9 @@ IV. Los mecanismos de coordinación y concertación.
 
 Unidad responsable
 
-*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 25.
+
+*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Derechos Humanos contará con una unidad responsable de la ejecución, promoción e impulso de las acciones en materia de diversidad sexual y de género del Gobierno del Estado.
 
@@ -525,17 +525,17 @@ El titular de la unidad contará con el nivel de director general, y será una p
 
 Desarrollo humano integral
 
-*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 27.
+
+*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Derechos Humanos a través de la unidad, procurará el desarrollo humano integral de las personas de la diversidad sexual y de género, entendiéndose por este el proceso tendiente a brindar a este sector de la población las oportunidades necesarias para alcanzar niveles de bienestar y alta calidad de vida, orientado a reducir las desigualdades extremas y las inequidades de género, que aseguren sus necesidades básicas y desarrollen su capacidad en un entorno social incluyente.
 
 Respeto a los derechos humanos
 
-*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 28.
+
+*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Derechos Humanos será responsable de garantizar el respeto, la protección y el acceso pleno a los derechos humanos y a la no discriminación a través de alianzas estratégicas con organizaciones de la sociedad civil y organismos públicos y privados, a fin de construir una sociedad digna y equitativa en igualdad de derechos y oportunidades.
 

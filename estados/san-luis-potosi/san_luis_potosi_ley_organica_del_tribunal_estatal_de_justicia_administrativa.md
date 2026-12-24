@@ -613,9 +613,9 @@ VII. Faltar gravemente en el ejercicio de su cargo a la observancia de los princ
 
 VIII. La remoción de los magistrados por cualquiera de las causas graves que establece este artículo solo podrá llevarse a cabo por el Congreso del Estado.
 
-*REFORMADO P.O. 11 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO P.O. 11 DE SEPTIEMBRE DE 2023*
 
 Para ser Magistrada o Magistrado se requiere:
 

@@ -19,9 +19,9 @@ congress_last_reform: '2016-06-06'
 
 La presente Ley tiene por objeto la prevención y sanción de la tortura y se aplicará en todo el territorio del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2016*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 22 DE FEBRERO DE 2016*
 
 Los órganos relacionados con la procuración de justicia y la seguridad pública llevarán a cabo programas permanentes y establecerán procedimientos para:
 
@@ -35,11 +35,11 @@ IV.- La profesionalización de los servidores públicos que participan en la cus
 
 V.- Difundir mediante carteles, folletos, diseños electrónicos y cualquier otro medio de publicidad, los derechos humanos del detenido, así como los procedimientos de prevención, denuncia y sanciones en caso de tortura.
 
+###### ARTICULO 3o.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTICULO 3o.
 
 Comete el delito de Tortura el servidor público que, con motivo de sus atribuciones, por sí o a través de otro, inflija a una persona dolores o sufrimientos graves, sean físicos o psíquicos con el fin de obtener del torturado o de un tercero, información o una confesión o declaraciones, o castigarla por un acto que haya cometido o se sospeche ha cometido, o coaccionarla para que realice o deje de realizar una conducta determinada, o para intimidar o coaccionar a esa persona o a otras; o de causárselos por cualquier razón basada en cualquier tipo de discriminación.
 
@@ -47,29 +47,29 @@ Al responsable de Tortura se le aplicarán de 5 a 12 años de prisión y de 200 
 
 Estas mismas penas se impondrán a cualquier persona que por inducción o instigación de un servidor público, o con su consentimiento o autorización, cause a un ser humano, dolores o sufrimientos graves, sean físicos o psíquicos, con el fin de obtener del torturado o de un tercero, información, una confesión o declaraciones, o castigarla por un acto que haya cometido o se sospeche ha cometido, o coaccionarla para que realice o deje de realizar una conducta determinada, o para intimidar o coaccionar a esa persona o a otras; o de causárselos por cualquier razón basada en cualquier tipo de discriminación.
 
+###### ARTICULO 4o.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTICULO 4o.
 
 Se equiparará a la Tortura cuando un servidor público o cualquier persona que por inducción de aquél, o con su consentimiento o autorización, apliquen sobre una persona métodos tendientes a anular su personalidad o a disminuir su capacidad física o mental, aunque no causen dolores o sufrimientos graves, físicos o psíquicos.
 
 Al responsable de Tortura equiparada se le aplicarán de 5 a 12 años de prisión y de 200 a 500 días multa, al pago total de la reparación de los daños y perjuicios ocasionados, y destitución e inhabilitación definitiva para el desempeño de cualquier cargo, empleo o comisión públicos.
 
+###### ARTICULO 5o.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTICULO 5o.
 
 No se considerará como Tortura las molestias o penalidades que sean consecuencia únicamente de sanciones legales, que sean inherentes o incidentes a éstas, o derivadas de un acto legítimo de autoridad, siempre que no incluyan la realización de los actos o la aplicación de los métodos a que se refiere esta Ley.
 
+###### ARTICULO 6o.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTICULO 6o.
 
 No se considerarán como causas excluyentes de responsabilidad de la Tortura el que se invoquen o existan situaciones excepcionales como inestabilidad política interna, necesidad o urgencia en las investigaciones, una orden de un superior jerárquico u otra autoridad, o cualquiera otra circunstancia.
 
@@ -77,11 +77,11 @@ La Tortura en ningún caso se justificará ni por la peligrosidad de la persona 
 
 El ejercicio de la acción penal y la potestad de ejecutar las sanciones no prescribirán si el hecho encuadra la figura típica de Tortura.
 
+###### ARTICULO 7o.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTICULO 7o.
 
 En el momento en que lo solicite cualquier detenido o reo deberá ser reconocido por perito médico legista; y en caso de falta de éste, o si lo requiere además, por un facultativo de su elección. El que haga el reconocimiento queda obligado a expedir de inmediato el dictamen correspondiente y en caso de apreciar que se han realizado conductas de las comprendidas en esta ley, deberá comunicarlo a la autoridad competente.
 
@@ -95,11 +95,11 @@ Ninguna confesión o información que haya sido obtenida mediante tortura podrá
 
 No tendrá valor probatorio alguno la confesión rendida ante una autoridad policíaca; ni la rendida ante el Ministerio Público o autoridad judicial, sin la presencia del defensor o persona de confianza del inculpado y, en su caso, del traductor.
 
+###### ARTICULO 10.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
-
-###### ARTICULO 10.
 
 El responsable o responsables del delito de Tortura estarán obligados a cubrir los gastos de asesoría legal, médicos, funerarios, de rehabilitación o de cualquier índole, en que hayan incurrido la víctima o los ofendidos, como consecuencia del delito. Asimismo, estarán obligados a reparar el daño y a indemnizar por los perjuicios causados a la víctima o a los ofendidos, en los siguientes casos:
 
@@ -123,17 +123,17 @@ Para fijar los montos correspondientes, el juez tomará en cuenta la magnitud de
 
 En términos de la Ley General de Víctimas, el Estado y los municipios estarán obligados a la reparación integral del daño, derivado de hechos delictivos en materia de tortura.
 
+###### ARTICULO 11.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
-###### ARTICULO 11.
-
 Siempre que haya motivos fundados para creer que se ha cometido un acto de Tortura, las autoridades competentes del Estado procederán de oficio y con celeridad a realizar la investigación y, de existir denuncia o acusación y datos que acrediten los elementos del hecho punible, ejercitarán la acción penal correspondiente.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2016*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2016*
 
 En todo lo no previsto por esta Ley, serán aplicables las disposiciones del Código Penal para el Estado de Aguascalientes y del Código Nacional de Procedimientos Penales.
 

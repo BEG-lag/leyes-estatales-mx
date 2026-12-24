@@ -153,9 +153,9 @@ XXVII. Violencia Escolar: Forma de violencia por acción u omisión con la inten
 
 #### CAPÍTULO II · Violencia Escolar
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE MAYO DE 2022*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE MAYO DE 2022*
 
 La violencia escolar puede ser generada individual o colectivamente cuando se cometen acciones negativas o actos agresivos, sin ser éstos respuesta a una acción predeterminada, contra uno o varios estudiantes, docentes o personal administrativo, conforme a los siguientes tipos:
 
@@ -189,9 +189,9 @@ V. El uso de medios electrónicos de comunicación.
 
 El Instituto será la autoridad responsable en la aplicación de acciones, lineamientos y ejecución de medidas que previene la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2015*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2015*
 
 Con la finalidad de realizar acciones que permitan dar cumplimiento al objeto de la presente Ley, el Instituto trabajará coordinadamente con:
 
@@ -257,9 +257,9 @@ C. Impedir eficazmente que persista la conducta violenta; y
 
 D. Apoyar y orientar a las personas menores de edad a su madre, padre o tutores, para garantizar la rehabilitación de la persona afectada. En cada una de esas etapas deben diseñarse estrategias de acción accesibles para docentes, directivos y padres de familia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2015*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2015*
 
 La coordinación del Instituto con las instancias señaladas en el Artículo 7° o cualquier otra, será para difundir y promover la convivencia escolar libre de violencia y el respeto de los derechos humanos, así como ejecutar acciones que permitan dar cumplimiento al objeto de la presente Ley, mediante la realización de:
 
@@ -279,9 +279,9 @@ V. Cualquier otra forma que permita sensibilizar a los que intervienen en los pr
 
 Cuando las actividades mencionadas en el Artículo anterior se realicen para favorecer a menores que no dominan el idioma español, se les deberá proporcionar todos los medios posibles para hacer entendible la acción emprendida en su favor para una adecuada atención.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 El ISSEA trabajará en coordinación con el Instituto estableciendo programas para detectar los casos o las actitudes generadoras de violencia escolar y para atender a los padres, madres, tutores o quienes ejerzan la patria potestad, así como a las niñas, niños o adolescentes que presenten conductas de violencia, depresión, tendencias de auto privación de la vida o porten objetos que puedan causar alteración en la salud de algún estudiante, docente o personal administrativo del plantel, con la finalidad de recibir el tratamiento y la atención necesaria para atender los detonantes de violencia.
 
@@ -575,9 +575,9 @@ Las instituciones educativas y de salud, ofrecerán asesoría en tratamientos ps
 
 Las instituciones educativas designarán a un responsable que dé seguimiento a los incidentes de violencia escolar suscitados dentro de la institución correspondiente, con la finalidad de que se fortalezcan las tareas de prevención y la solución de los mismos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2015*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2015*
 
 El responsable referido en los Artículos 27 y 30 de la presente Ley, tendrá las siguientes obligaciones:
 
@@ -633,15 +633,15 @@ IV. Establecer medidas para lograr condiciones libres de violencia escolar; y
 
 V. Imponer las medidas correspondientes atendiendo a la legislación y siendo respetuosos de los derechos humanos.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Las autoridades responsables, los padres y madres de familia, tutores y quienes ejerzan la patria potestad, así como todos los trabajadores de la educación, procurarán implementar las medidas necesarias para establecer condiciones libres de violencia escolar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 Cuando se presenten casos de violencia escolar las autoridades procurarán conciliar a los involucrados con el fin de restablecer las condiciones libres de violencia escolar. Esta conciliación será privada, y podrá hacerse en presencia de los padres, las madres, tutores, quienes ejerzan la patria potestad y trabajadores de la educación involucrados.
 
@@ -661,9 +661,9 @@ En los casos de violencia escolar donde parte de la solución del conflicto cons
 
 La imposición de medidas terapéuticas de carácter psicológico, pedagógico, sanitario o de otro tipo tendrá siempre que ser aplicadas con el apoyo y consentimiento formal de quien las recibe, o en caso de ser menores de edad, de sus padres, tutores o quien ejerza la patria potestad.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2019*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2019*
 
 Las autoridades educativas podrán implementar medidas que involucren la intervención de autoridades médicas o psicológicas, y de ser necesario autoridades competentes en materia de seguridad y salubridad.
 
@@ -671,9 +671,9 @@ Las autoridades educativas podrán implementar medidas que involucren la interve
 
 Cuando se presenten casos de reincidencia, o bien, que las condiciones que generaron las circunstancias de violencia escolar no sean modificadas, las autoridades escolares podrán pedir la intervención del Consejo a fin de que éste determine medidas adecuadas, tomando en cuenta la participación de la madre, el padre, tutor o quienes ejerzan la patria potestad sobre los generadores.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Cuando se trate de trabajadores de la educación al servicio del Estado que contravengan las disposiciones de la presente Ley, se aplicará lo dispuesto en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 

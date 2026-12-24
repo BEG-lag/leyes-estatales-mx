@@ -23,9 +23,9 @@ numbering_gaps:
 
 La presente ley es de orden público y de interés social, teniendo como objetivo primordial regular la organización, fomento y desarrollo de la actividad turística en el estado, con la intervención y coordinación que corresponda a las instituciones públicas estatales, municipales y federales, las organizaciones sociales del ramo y los particulares.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTICULO 2°.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 La aplicación e interpretación de esta ley corresponde al Ejecutivo del Estado por conducto de la dependencia del ramo y a los ayuntamientos.
 
@@ -83,9 +83,9 @@ XVIII. La capacitación de personas dedicadas a la prestación de servicios tur�
 
 XIX. Fomentar el turismo rural.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 Para los efectos de esta Ley, se considera como:
 
@@ -129,9 +129,9 @@ XI. Zonas de Desarrollo Turístico Sustentable: Aquellas fracciones del territor
 
 XII. Zonas de Alto Impacto Turístico: Áreas específicas que destacan por su potencial turístico significativo en el Estado de Nayarit.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTÍCULO 4º A.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 Se consideran servicios turísticos los prestados por:
 
@@ -161,9 +161,9 @@ VIII. Las personas o empresas que presten servicios turísticos en cualquiera de
 
 IX. Las personas o empresas que presten el servicio de alojamiento o albergue temporal en la modalidad de renta de casas, departamentos o demás modalidades, en forma total o parcial, destinado al uso habitacional, en los que se ofrezca alojamiento en habitación de manera temporal y flexible ofrecido a través de plataformas digitales.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTÍCULO 4º B.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 Se consideran servicios turísticos los prestados en:
 
@@ -317,9 +317,9 @@ ARTUCULO (SIC) 9 °.- Todo prestador de servicios turísticos y quien contrate c
 
 En la presentación de los servicios turísticos, queda estrictamente prohibido cualquier tipo de discriminación. La trasgresión a ésta disposición será sancionada por la ley.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 Los prestadores de servicios turísticos tendrán los siguientes derechos:
 
@@ -345,9 +345,9 @@ X. Conocer oportunamente los proyectos de desarrollo turístico que lleve a cabo
 
 XI. Las demás contenidas en esta Ley y en otras disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 11 A.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
 
 Son obligaciones de los prestadores de servicios turísticos:
 
@@ -457,17 +457,17 @@ XXII. En el caso de los Guías Turísticos para desempeñar el ejercicio de su a
 
 XXIII. Las demás que establezcan esta Ley y otras disposiciones legales y reglamentarias aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE OCTUBRE DE 2023*
-
 #### CAPÍTULO II · De los Consejos Consultivos y de la conferencia
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE OCTUBRE DE 2023*
 
 ##### Sección Primera · Consejo Consultivo Estatal de Turismo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2023*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTICULO 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2023*
 
 El Consejo es un órgano de consulta de la Secretaría, que tendrá por objeto proponer la formulación de las estrategias y acciones de coordinación de las dependencias y entidades de la administración pública estatal, con el fin de lograr un desarrollo integral y sustentable de las actividades turísticas en el estado, utilizando entre otros mecanismos foros de consulta y memorias publicadas.
 
@@ -477,19 +477,19 @@ El Consejo será presidido por el Titular del Ejecutivo del Estado, y estará in
 
 Podrán ser invitados al Consejo con derecho a voz, los representantes de instituciones públicas federales, locales o municipales, privadas, sociales, asociaciones y sociedades jurídicamente reconocidas relacionadas al turismo, así como al sector académico, entre otras que puedan hacer aportaciones a los temas que se traten.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 El Reglamento de esta Ley contendrá las disposiciones correspondientes al funcionamiento del Consejo e instrumentará mecanismos eficaces para lograr que las instituciones y los diversos sectores de la sociedad tengan la posibilidad de presentar propuestas y proyectos en la materia.
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
-
 ##### Sección Segunda · Consejo Consultivo Municipal de Turismo
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 Los ayuntamientos, en el ámbito de su competencia, podrán integrar su propio Consejo Municipal, como un organismo auxiliar, para cumplir las funciones relacionadas con la actividad turística municipal.
 
@@ -497,19 +497,19 @@ El Consejo será presidido por el Presidente Municipal y estará integrado por l
 
 Podrán ser invitados al Consejo Municipal con derecho a voz, representantes de instituciones públicas federales, locales o municipales, privadas, sociales, asociaciones y sociedades jurídicamente reconocidas relacionadas al Turismo, así como al sector académico, entre otras que puedan hacer aportaciones a los temas que se traten.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 El Ayuntamiento deberá emitir las disposiciones reglamentarias correspondientes al funcionamiento del Consejo Municipal e instrumentar mecanismos eficaces para lograr que las instituciones y los diversos sectores de la sociedad del Municipio tengan la posibilidad de presentar propuestas y proyectos en la materia.
 
-*ADICIONADA, P.O. 20 DE OCTUBRE DE 2023*
-
 ##### Sección Tercera · De la Conferencia Estatal de Directores de Turismo de Nayarit
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
+*ADICIONADA, P.O. 20 DE OCTUBRE DE 2023*
 
 ###### ARTÍCULO 15 A.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
 
 La Conferencia, es un órgano colegiado de la Secretaría, que tiene por objeto dirigir las políticas, estrategias, programas y regulaciones establecidas con el fin de determinar las actividades y acciones de conservación, protección, aprovechamiento, investigación, producción de bienes y servicios, restauración, capacitación, recreación y demás actividades relacionadas con el desarrollo turístico integral en los municipios de nuestro Estado.
 
@@ -517,9 +517,9 @@ La Conferencia, será presidida por el titular de la Secretaría y estará integ
 
 Por indicaciones de la persona titular de la presidencia de la Conferencia, podrán ser invitados al órgano colegiado, con derecho a voz pero no voto, los representantes de instituciones públicas federales, locales o municipales, privadas, sociales, asociaciones y sociedades jurídicamente reconocidas relacionadas al turismo, así al sector académico, entre otras que puedan hacer aportaciones a los temas que se traten.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 15 B.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
 
 Serán obligaciones de los integrantes de la Conferencia:
 
@@ -537,23 +537,23 @@ V. Gestionar la asignación de presupuesto en materia turística, para llevar a 
 
 VI. Las demás que establezcan esta Ley y otras disposiciones legales y reglamentarias aplicables.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 15 C.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
 
 La reglamentación interna de la Conferencia, contendrá las disposiciones correspondientes a sus atribuciones y funcionamiento, alcances, con el objeto de propiciar el desarrollo integral de los municipios y sus comunidades.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE MARZO DE 2012*
-
 #### CAPÍTULO III · De la Planeación Turística, Cadenas Productivas y del Ordenamiento Turístico del Territorio
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE MARZO DE 2012*
 
 ##### Sección Primera · Planeación Turística
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE DICIEMBRE DE 2016*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTICULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE DICIEMBRE DE 2016*
 
 La planeación turística sustentable es la ordenación racional y sistemática de las acciones de promoción, fomento y desarrollo de las actividades turísticas cuyo objeto es consolidar al Estado en la materia turística, así como fortalecer la economía estatal, a través de procesos fundados en criterios de beneficio social, sustentabilidad, competitividad y desarrollo equilibrado.
 
@@ -567,19 +567,19 @@ II. Garantizar la conservación, preservación y funcionalidad del patrimonio na
 
 III. Garantizar el acceso y trato equitativo de toda persona a las diferentes modalidades del turismo, en especial a aquellas que sufran algún tipo de discapacidad, a los indígenas y personas de la tercera edad, evitando cualquier trato discriminatorio.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 La planeación turística será acorde a lo establecido en el Plan Estatal de Desarrollo y tenderá a fomentar el desarrollo turístico sustentable.
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
-
 ##### Sección Segunda · Plan Rector Sectorial en materia de Turismo
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTÍCULO 17 A.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 El Plan Rector Sectorial en materia de Turismo será de largo plazo y contendrá, cuando menos:
 
@@ -591,13 +591,13 @@ III. Las etapas de evaluación y demás elementos que se establezcan en el Regla
 
 En la elaboración del Plan Rector Sectorial en materia de Turismo participarán los Prestadores de Servicios Turísticos, las cámaras empresariales legalmente constituidas que funcionen en el Estado, universidades, y demás instituciones públicas y privadas relacionadas a la materia turística que convoque la Secretaría.
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
-
 ##### Sección Tercera · Programa Sectorial Turístico
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTÍCULO 17 B.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 El Programa Sectorial Turístico, en concordancia con los contenidos del Plan Nacional de Desarrollo, el Programa Sectorial de Turismo Nacional, el Plan Rector Sectorial en materia de turismo y el Plan Estatal de Desarrollo, debe contener al menos:
 
@@ -645,9 +645,9 @@ El Programa Sectorial promoverá el financiamiento y crecimiento de la infraestr
 
 La Secretaría procurará que en la región que se pretenda desarrollar turísticamente, se realicen obras que satisfagan las necesidades fundamentales de los prestadores de servicios y de los turistas, para tal efecto se coordinará con las autoridades correspondientes.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTÍCULO 17 C.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 El Programa Sectorial Turístico deberá ser aprobado por la Secretaría y publicado en el Periódico Oficial.
 
@@ -659,13 +659,13 @@ Los ayuntamientos podrán elaborar su Programa Sectorial Turístico Municipal, e
 
 En todos los casos, los municipios deberán procurar la armonización con el Programa Sectorial Estatal.
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
-
 ##### Sección Cuarta · Cadenas Productivas
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTÍCULO 17 D.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 La Secretaría y los Ayuntamientos, en el ámbito de sus respectivas competencias, promoverán entre la iniciativa privada y el sector social, la creación y fomento de cadenas productivas y redes de valor en torno a los desarrollos turísticos nuevos y existentes, con el fin de detonar la economía del Estado y de los municipios y con ello, buscar el desarrollo regional sustentable.
 
@@ -673,19 +673,19 @@ La Secretaría y los Ayuntamientos, en el ámbito de sus respectivas competencia
 
 Los instrumentos para promover el desarrollo regional sustentable realizarán estudios socioeconómicos, ambientales y de mercado turístico, tomando en cuenta la información disponible en el Registro Nacional de Turismo, el Atlas Turístico de México y el Atlas de Vulnerabilidad Hídrica en México ante el Cambio Climático.
 
-*ADICIONADA, P.O. 24 DE MARZO DE 2012*
-
 ##### Sección Quinta · Programa de Ordenamiento Turístico del Territorio
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
+*ADICIONADA, P.O. 24 DE MARZO DE 2012*
 
 ###### ARTÍCULO 17 E.
 
-La Secretaría después de analizar conjuntamente con los Ayuntamientos del Estado el ordenamiento de su territorio, propondrá al titular del Poder Ejecutivo del Estado el Programa de Ordenamiento Turístico Territorial para su aprobación, tomando en consideración los Programas de Ordenamiento General y Regional en la materia y ordenará su publicación en el Periódico Oficial.
-
 *ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
+La Secretaría después de analizar conjuntamente con los Ayuntamientos del Estado el ordenamiento de su territorio, propondrá al titular del Poder Ejecutivo del Estado el Programa de Ordenamiento Turístico Territorial para su aprobación, tomando en consideración los Programas de Ordenamiento General y Regional en la materia y ordenará su publicación en el Periódico Oficial.
+
 ###### ARTÍCULO 17 F.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 El Programa de Ordenamiento Turístico deberá actualizarse dentro de los primeros treinta días de cada año y será congruente con los programas estatales y municipales de ordenamiento ambiental, desarrollo urbano y uso de suelo.
 
@@ -693,15 +693,15 @@ El Programa de Ordenamiento preverá las disposiciones necesarias para la coordi
 
 La Secretaría promoverá la participación de organizaciones sociales y empresariales, instituciones académicas, de investigación y demás personas interesadas en la materia, para la elaboración, ejecución, vigilancia y evaluación del Programa de Ordenamiento.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 17 G.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
 
 La Conferencia podrá emitir sugerencias y observaciones a la Secretaría para la formulación del Programa de Ordenamiento.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTÍCULO 17 H.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 El Programa de Ordenamiento Turístico del Territorio tendrá por objeto:
 
@@ -715,9 +715,9 @@ IV. Proponer los criterios para la determinación de los planes o programas de d
 
 El Programa de Ordenamiento Turístico Territorial será evaluado anualmente por la Secretaría, la cual instrumentará los mecanismos necesarios que permitan determinar el impacto y avances en la implementación.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 #### CAPÍTULO IV · Promoción, Fomento y Desarrollo Turístico
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 ###### ARTÍCULO 17 I.
 
@@ -729,15 +729,15 @@ En el caso de la promoción internacional, esta se llevará a cabo en coordinaci
 
 La Secretaría se encargará de expedir los lineamientos técnicos para el diseño y producción de las campañas turísticas publicitarias en la entidad.
 
-*REFORMADA, P.O. 15 DE JULIO DE 2025*
-
 ###### ARTÍCULO 17 J Bis.
+
+*REFORMADA, P.O. 15 DE JULIO DE 2025*
 
 La marca turística “Visit Nayarit” y sus derivados, configuran el elemento gráfico que identifica a la entidad como destino turístico en el ámbito local, nacional e internacional.
 
-*REFORMADA, P.O. 15 DE JULIO DE 2025*
-
 ###### ARTÍCULO 17 K.
+
+*REFORMADA, P.O. 15 DE JULIO DE 2025*
 
 La Secretaría promoverá el uso de la marca turística “Visit Nayarit” así como de otras marcas y regiones turísticas de Nayarit en todos los materiales gráficos, visuales y electrónicos que se utilicen con fines de promoción y difusión turísticas.
 
@@ -847,23 +847,23 @@ XVI. Impulsar la actividad turística sustentable en las zonas rurales del Estad
 
 XVII. En general, todas aquellas que permitan la realización de su objeto.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 19 A.
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 La Secretaría fomentará la actividad turística a través de programas y proyectos que tendrán por objeto el otorgamiento de financiamiento, estímulos e incentivos a los prestadores de servicios turísticos, con la finalidad de impulsar la inversión en infraestructura turística.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 19 B.
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 La Secretaría apoyará a los prestadores de servicios turísticos, ante las instancias respectivas, para que obtengan financiamiento para construir, mejorar o remodelar la infraestructura turística.
 
 Asimismo, la Secretaría coadyuvará en la gestión ante las autoridades correspondientes, para el otorgamiento de facilidades, incentivos y estímulos tendientes al desarrollo de la actividad turística.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 19 C.
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 La Secretaría será la encargada de impulsar la elaboración del Índice de Competitividad Turística del Estado, apoyándose en su caso en las instituciones educativas de la entidad, a efecto de medir la efectividad y competitividad, identificar fortalezas y áreas de oportunidad, permitiendo crear, ofrecer y sostener actividades, productos y servicios turísticos con valor añadido, capaces de generar desarrollo económico y social.
 
@@ -883,15 +883,15 @@ La Secretaría, en coordinación con los Ayuntamientos, promoverán y fomentará
 
 La Secretaría en coordinación con la Secretaría de Educación del Estado, impulsarán programas y acciones específicas que difundan la importancia de respetar y conservar el patrimonio natural, histórico, artístico, arqueológico y cultural, así como mostrar un espíritu de servicio y hospitalidad hacia el turista nacional y extranjero.
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 En la Comisión de Fomento al Turismo habrá un Centro de Coordinación Turística que tendrá por objeto gestionar e impulsar programas que garanticen la formación, capacitación, adiestramiento y actualización de los técnicos y profesionales de la actividad turística, el fomento del desarrollo de la cultura turística local, de alta calidad y competitividad, así como promover investigaciones y estudios del sector. Dicho Centro se integrará con una directiva compuesta por un coordinador que será un representante del sector privado, un secretario y cinco vocales, dándose intervención a representantes de las instituciones de educación superior del estado.
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 Para cumplir con su objetivo, el Centro de Coordinación Turística realizará las siguientes funciones:
 
@@ -907,15 +907,15 @@ V. Impulsar programas que fomenten el desarrollo de la cultura turística local 
 
 #### CAPÍTULO VI · De las Ramas del Turismo
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2016*
 
 Para los efectos de esta Ley, el turismo en general se subdivide en diversas vertientes o ramas como son: el turismo accesible, de aventura, cultural, ecológico, rural, social, de salud y gran turismo.
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 La conceptualización genérica de los tipos de turismo, es la siguiente:
 
@@ -1003,13 +1003,13 @@ Las entidades y organismos descentralizados de la administración pública munic
 
 XI. Gran Turismo.- Es una categoría que se da en la clasificación hotelera siendo este el que se otorga con los estándares de la más alta calidad en el servicio y es reconocido en el ámbito nacional e internacional.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, 14 DE JULIO DE 2022*
-
 #### CAPÍTULO VI BIS · Del Turismo Rural
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, 14 DE JULIO DE 2022*
 
 ###### ARTÍCULO 24 A.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría podrá determinar las zonas y núcleos de población rural con potencial turístico, para impulsarlas y promoverlas como destinos turísticos del Estado.
 
@@ -1017,55 +1017,55 @@ La Secretaría se coordinará con las autoridades municipales correspondientes, 
 
 El procedimiento para llevar a cabo dicha determinación se regulará en el Reglamento de la Ley.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 B.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría en coordinación con otras dependencias y entidades de la administración pública estatal y municipal, impulsará acciones con los sectores social y privado para el fomento del turismo rural, a fin de promover la generación de ingresos adicionales a la economía rural, así como la conservación de los ambientes en los que habitan; asimismo, promoverá entre sus trabajadores el turismo rural.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 C.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría en coordinación con las Secretarías de Economía y de Desarrollo Rural, promoverán mecanismos que permitan la elaboración, comercialización y promoción de los productos de las zonas turísticas rurales.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 D.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 Los prestadores de servicios turísticos deberán implementar acciones que permitan la sustentabilidad de los recursos naturales que se explotan a través del turismo rural.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 E.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría en conjunto con las dependencias y entidades de la administración pública estatal y los prestadores de servicios turísticos, promoverán la participación de los habitantes de las zonas donde se practique el turismo rural, con el fin de involucrarlos en el desarrollo, planificación, manejo y aprovechamiento sostenible de los recursos naturales de su entorno.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 F.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría en colaboración con otras instancias, deberá procurar que los beneficios socioeconómicos obtenidos de la práctica del turismo rural, se distribuyan entre la población del núcleo de población donde se desarrolle.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 G.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría impulsará la capacitación de los prestadores de servicios turísticos que se estén desempeñando en áreas que sean necesarias, para brindar los servicios turísticos amigables con el medio ambiente.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2022*
-
 ###### ARTÍCULO 24 H.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2022*
 
 La Secretaría promoverá el desarrollo de infraestructura y equipamiento de las zonas rurales declaradas con potencial turístico, que contribuyan al fomento y desarrollo de la actividad turística; lo anterior estará sujeto a la disponibilidad de los recursos aprobados en el Presupuesto de Egresos del Gobierno del Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE OCTUBRE DE 2023*
-
 #### CAPÍTULO VII · Facultades y Obligaciones de los Ayuntamientos en Materia Turística
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE OCTUBRE DE 2023*
 
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2023*
 
 Los Ayuntamientos, por conducto de los titulares de las direcciones municipales de turismo o sus áreas correspondientes, en el ámbito de sus respectivas competencias, tendrán en materia de turismo las siguientes facultades:
 
@@ -1125,9 +1125,9 @@ XXIII. Coordinar con los Ayuntamientos la realización de verificaciones por con
 
 XXXIV. Las demás previstas en esta Ley y demás disposiciones reglamentarias.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 25 A.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
 
 Los Ayuntamientos, por conducto de los titulares de las direcciones municipales de turismo o sus áreas correspondientes, tendrán en materia de turismo las siguientes obligaciones:
 
@@ -1285,25 +1285,25 @@ III. Cuando dichos trámites deban cumplirse en varias unidades administrativas 
 
 Registro Estatal de Turismo y Cédula Estatal de Calidad e Imagen Turística
 
-*REFORMADO, P.O. 15 DE JULIO DE 2025*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2025*
 
 El Registro Estatal de Turismo, es el catálogo público de prestadores de servicios turísticos en Nayarit, el cual constituye el mecanismo de carácter estatal, mismo que tiene por objeto conocer mejor el mercado turístico y establecer comunicación con las empresas cuando se requiera.
 
 La Cédula Estatal de Calidad e Imagen Turística, es el documento oficial expedido por la Secretaría que tiene por objeto brindar y mejorar el cumplimiento de los estándares de calidad y de seguridad en los productos y servicios turísticos prestados en el Estado de Nayarit.
 
-*REFORMADO, P.O. 15 DE JULIO DE 2025*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2025*
 
 Los prestadores de servicios turísticos en Nayarit, deberán inscribirse en el Registro Estatal de Turismo y cumplir con los requisitos para la obtención de la Cédula Estatal de Calidad e Imagen Turística en los términos que prevea el reglamento respectivo.
 
 *DEROGADO, P.O. 20 DE OCTUBRE DE 2023*
 
-*ADICIONADO, [Capítulo IX Bis con los artículos 36 A al 36 M] P.O. 15 DE JULIO DE 2025*
-
 #### CAPÍTULO IX BIS · Zonas de Alto Impacto Turístico
+
+*ADICIONADO, [Capítulo IX Bis con los artículos 36 A al 36 M] P.O. 15 DE JULIO DE 2025*
 
 ###### ARTÍCULO 36 A.
 
@@ -1411,9 +1411,9 @@ IV. Respetar la autenticidad sociocultural de la Zona de Alto Impacto.
 
 Los establecimientos de prestadores de servicios deberán contar con una planeación, organización, señalización y gestión de movilidad de personas y bienes, para una óptima circulación dentro de la Zona de Alto Impacto.
 
-*ADICIONADO, [Capítulo IX TER con los artículos 36 N al 36 Q] P.O. 15 DE JULIO DE 2025*
-
 #### CAPÍTULO IX TER · Del Otorgamiento de Certificados, Distintivos e Insignias Estatales a Prestadores de Servicios Turísticos
+
+*ADICIONADO, [Capítulo IX TER con los artículos 36 N al 36 Q] P.O. 15 DE JULIO DE 2025*
 
 ###### ARTÍCULO 36 N.
 
@@ -1441,9 +1441,9 @@ V. Dar a conocer, entre los Prestadores de Servicios Turísticos, los certificad
 
 La Secretaría evaluará y promoverá que los Prestadores de Servicios Turísticos y Destinos Turísticos se inscriban en las convocatorias para el Otorgamiento de Certificados, Distintivos e Insignias Estatales, logrando una mayor calidad en los servicios al turista.
 
-*ADICIONADO, [CAPÍTULO QUATER con el artículo 36 R] P.O. 15 DE JULIO DE 2025*
-
 #### CAPÍTULO IX QUATER · Del Consejo Consultivo Estatal para el Desarrollo de Pueblos Mágicos de Nayarit
+
+*ADICIONADO, [CAPÍTULO QUATER con el artículo 36 R] P.O. 15 DE JULIO DE 2025*
 
 ###### ARTÍCULO 36 R.
 
@@ -1451,9 +1451,9 @@ El Consejo Consultivo Estatal para el Desarrollo de Pueblos Mágicos de Nayarit 
 
 #### CAPÍTULO X · Protección al Turista
 
-*REFORMADO, P.O. 24 DE MARZO DE 2012*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 24 DE MARZO DE 2012*
 
 Los turistas tendrán los siguientes derechos:
 
@@ -1469,9 +1469,9 @@ V. Presentar quejas y denuncias sobre la prestación de servicios turísticos an
 
 VI. Hacer uso de las demás prerrogativas que establezcan esta Ley y otras disposiciones legales y reglamentarias aplicables.
 
-*ADICIONADO, P.O. 24 DE MARZO DE 2012*
-
 ###### ARTÍCULO 37 A.
+
+*ADICIONADO, P.O. 24 DE MARZO DE 2012*
 
 Los turistas que se encuentren en el territorio del Estado, tendrán las obligaciones siguientes:
 
@@ -1515,9 +1515,9 @@ La denuncia podrá presentarse también por conducto de las Representaciones de 
 
 #### CAPÍTULO XI · De la Verificación
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
 
 La Secretaría estará facultada para realizar visitas de verificación a los prestadores de servicios turísticos con el objeto de constatar el debido cumplimiento de sus obligaciones establecidas en esta Ley, su Reglamento y, demás normas estatales que resulten aplicables, así como coordinarse con las autoridades fiscales a efecto de que los prestadores de servicios turísticos informen sobre el efectivo cumplimiento al pago del Impuesto al Hospedaje.
 
@@ -1541,9 +1541,9 @@ Las visitas de verificación se realizarán de conformidad a lo previsto en los 
 
 La Secretaría y la Procuraduría Federal de Protección al Consumidor evitarán duplicaciones en sus programas de verificación para lo cual establecerán las bases de coordinación correspondientes.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
 
 Las visitas de verificación que efectúe la Secretaría a través de los verificadores turísticos, los cuales deberán acreditarse con identificación vigente y la orden por escrito de verificación respectiva fundada y motivada, la que deberá ser expedida por la autoridad competente y en la que deberán precisarse la fecha, lugar o zona, comunidad, domicilio y ubicación precisa de los Prestadores de Servicios Turísticos que habrán de verificarse, el objeto de la visita, aspectos a verificar, nombre y firma de la autoridad competente que emite la orden, y el nombre del Verificador Turístico.
 
@@ -1595,9 +1595,9 @@ Los procedimientos y actos administrativos que dicten o ejecuten las autoridades
 
 Contra los actos y resoluciones administrativas que dicten o ejecuten las autoridades estatales y municipales, en aplicación del presente ordenamiento y el reglamento que de él emane, los particulares afectados tendrán la opción de interponer el recurso administrativo de inconformidad ante la propia autoridad o el juicio ante el Tribunal de Justicia Administrativa, conforme a las disposiciones de la Ley de Justicia y Procedimientos Administrativos para el Estado de Nayarit.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 49.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
 
 El Ejecutivo del Estado y los Ayuntamientos en lo que corresponda, podrá imponer las siguientes sanciones:
 
@@ -1621,9 +1621,9 @@ V. Reposición del servicio turístico, y
 
 VI. Imposibilidad de participar en incentivos, estímulos, premios y reconocimientos que otorga la Secretaría.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 49 A.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2023*
 
 Se sancionará a los Prestadores de Servicios Turísticos que contravengan las disposiciones contenidas en el artículo 11 A, de la presente Ley, en los términos siguientes:
 
@@ -1643,9 +1643,9 @@ V. Además de las sanciones previstas en las fracciones II, III y IV del present
 
 Las sanciones establecidas en el presente artículo, se aplicarán, sin perjuicio de otras sanciones que correspondan por violaciones a las leyes y ordenamientos federales, estatales y municipales.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2023*
 
 Las autoridades estatales y municipales y, en general, cualquier servidor público o particular que no cumpla con las obligaciones que esta Ley les impone, serán sancionados de acuerdo con la Ley General de Responsabilidades Administrativas, sin menoscabo de las acciones penales, civiles o cualquier otra que se derive de su incumplimiento.
 

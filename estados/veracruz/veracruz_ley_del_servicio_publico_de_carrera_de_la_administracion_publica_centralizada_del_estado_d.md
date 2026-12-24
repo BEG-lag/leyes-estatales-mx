@@ -83,9 +83,9 @@ VI. Los homólogos de los puestos a que hacen referencia las fracciones anterior
 
 Cuando se creen categorías o cargos no comprendidos en el artículo anterior, su clasificación y calidad de puestos de confianza se determinará expresamente por la disposición normativa que formalice su creación.
 
-*REFORMADO, G.O. 14 DE JULIO DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, G.O. 14 DE JULIO DE 2016*
 
 Para el caso de las personas que ocupen puestos de confianza en la Secretaría de Seguridad Pública, Secretaría de Salud y Secretaría de Educación, sus respectivos comités dictaminadores determinarán los puestos de confianza que deban pertenecer al Servicio Público de Carrera, en atención a la naturaleza específica de las funciones de cada puesto y a las disposiciones que rigen la organización y funcionamiento de dichas dependencias. Las resoluciones que en esta materia acuerden dichos comités deberán someterse, por conducto de la Secretaría, a la aprobación de la Comisión.
 

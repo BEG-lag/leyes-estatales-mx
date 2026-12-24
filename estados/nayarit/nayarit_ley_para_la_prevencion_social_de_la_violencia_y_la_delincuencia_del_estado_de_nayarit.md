@@ -17,15 +17,15 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 La presente ley es de orden público e interés social y tiene por objeto regular la articulación de programas, proyectos y acciones en materia de prevención social de la violencia y la delincuencia en el ámbito de competencia del Estado, de conformidad con las bases de coordinación establecidas en la Ley General para la Prevención Social de la Violencia y la Delincuencia.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 Para efectos de esta ley, se entenderá por:
 
@@ -123,17 +123,17 @@ II. La inclusión de la prevención de la violencia, la delincuencia y de las ad
 
 III. El fortalecimiento de las capacidades institucionales que aseguren la sostenibilidad de los programas preventivos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE NOVIEMBRE DE 2015*
-
 #### Capítulo II · De las instancias de Coordinación
 
-*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE NOVIEMBRE DE 2015*
 
 ##### Sección Primera · Del Consejo Estatal de Seguridad Pública
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
+*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
 
 ###### Artículo 10.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El Consejo Estatal será la máxima instancia para la coordinación y definición de la política de prevención social de la violencia y la delincuencia.
 
@@ -141,9 +141,9 @@ El Consejo Estatal contará con el Secretariado Ejecutivo para coordinar e imple
 
 Para dar seguimiento al cumplimiento de las disposiciones aplicables, el Secretariado Ejecutivo se coordinará con la Comisión de Prevención del Delito.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 Las atribuciones del Consejo Estatal en materia de prevención social de la violencia y la delincuencia son:
 
@@ -159,13 +159,13 @@ V.- Promover la generación de indicadores y métricas estandarizados para los i
 
 VI.- Las demás que establezcan otras disposiciones legales y las que sean necesarias para el funcionamiento del Sistema Estatal de Seguridad Pública en las materias propias de esta Ley.
 
-*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ##### Sección Segunda · Del Secretariado Ejecutivo
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
+*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
 
 ###### Artículo 12.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El Secretariado Ejecutivo, en materia de prevención social de la violencia y la delincuencia, tendrá las siguientes atribuciones:
 
@@ -179,15 +179,15 @@ IV.- Difundir la información estadística en materia de incidencia delictiva, y
 
 V.- Todas aquellas atribuciones conferidas en la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones aplicables.
 
-*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ##### Sección Tercera · Del Centro Estatal de Prevención del Delito y
+
+*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
 
 Participación Ciudadana
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El Centro Estatal tendrá, además de las que le confiere la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones aplicables en materia de prevención social de la violencia y la delincuencia, las siguientes atribuciones:
 
@@ -255,15 +255,15 @@ XXV.- Dar respuesta a las temáticas planteadas por la participación ciudadana 
 
 XXVI.- Las demás que establezcan otras disposiciones legales aplicables.
 
-*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ##### Sección Cuarta · De la Comisión Especial de Prevención del Delito y
+
+*ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2015*
 
 Participación Ciudadana
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 La Comisión de Prevención del Delito tendrá, además de las que le confiere la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones aplicables, las siguientes atribuciones:
 
@@ -279,9 +279,9 @@ IV.- Proponer al Consejo Estatal los estándares y las metodologías de evaluaci
 
 #### Capítulo III · De la Coordinación de Programas Institucionales
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 La planeación, programación, implementación y evaluación de las políticas públicas, programas y acciones se realizará en los diversos ámbitos de competencia, por conducto de las instituciones de seguridad pública y demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al cumplimiento de esta ley, debiendo observar como mínimo los siguientes principios:
 
@@ -341,29 +341,29 @@ VIII. El monitoreo y evaluación continuos.
 
 Los municipios del Estado, en el ámbito de sus respectivas atribuciones, deberán incluir a la prevención social de la violencia y la delincuencia en sus planes y programas.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 Para la ejecución del Programa Estatal, el Centro Estatal preparará un programa de trabajo anual que contenga objetivos específicos, prioridades temáticas y una lista de acciones y de medidas complementarias.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El Centro Estatal evaluará las acciones realizadas para ejecutar el programa anual y los resultados del año anterior. El resultado de la evaluación se remitirá, por conducto del Secretario Ejecutivo, al Consejo Estatal, quien lo hará público en los términos que establezcan las disposiciones aplicables.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 Para la evaluación de las acciones referidas en los programas, se convocará a los organismos públicos de derechos humanos, instituciones académicas y organizaciones de la sociedad civil.
 
 Los resultados de las evaluaciones determinarán la continuidad de los programas.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 En las sesiones ordinarias del Consejo Estatal, el Secretario Ejecutivo rendirá un informe pormenorizado de los logros y avances de los programas institucionales y del programa anual de trabajo.
 
@@ -377,9 +377,9 @@ La participación ciudadana y comunitaria, organizada o no organizada, en materi
 
 La participación ciudadana y comunitaria tiene por objeto promover, fomentar, difundir, discutir, analizar y evaluar aspectos vinculados con la prevención de la violencia y la delincuencia, la cultura de la legalidad, la solución de conflictos a través del diálogo, la protección y autoprotección, la denuncia ciudadana y en general, cualquier actividad que se relacione con la seguridad pública, a fin de sensibilizar a la ciudadanía sobre la importancia de colaborar con las autoridades, de manera individual u organizada, para el cumplimiento del objeto de esta ley.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El Centro Estatal promoverá la participación ciudadana y comunitaria a través de su organización en redes vecinales, escolares, gremiales, profesionales o cualquier otra forma legal que permita garantizar la participación efectiva de la comunidad en la planificación, gestión, evaluación y supervisión de las políticas de prevención social de la violencia y la delincuencia.
 
@@ -387,9 +387,9 @@ El Centro Estatal promoverá la participación ciudadana y comunitaria a través
 
 Para el cumplimiento de sus objetivos y el desarrollo de sus actividades, las redes mencionadas en el artículo anterior podrán suscribir con las autoridades estatales y municipales, acuerdos comunitarios, con el propósito de generar compromisos de acción tendientes a mejorar las condiciones de seguridad de sus comunidades.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El Secretario Ejecutivo verificará la aplicación de los mecanismos eficaces diseñados por el Consejo Estatal para asegurar la participación de los ciudadanos y las comunidades en los procesos de formulación e implementación de estrategias locales y para orientar la ejecución de proyectos, recibiendo y turnando sus inquietudes, requerimientos y propuestas.
 
@@ -397,35 +397,35 @@ El Secretario Ejecutivo verificará la aplicación de los mecanismos eficaces di
 
 El Consejo Estatal deberá dar rápida y adecuada respuesta a las temáticas planteadas a través de la participación ciudadana y comunitaria.
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
-
 #### Capítulo VI · Del Financiamiento
 
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 ###### Artículo 30.
 
-Los programas, Estatal y municipales, en materia de prevención social de la violencia y la delincuencia, deberán cubrirse con cargo a sus respectivos presupuestos y sujetarse a las bases que establecen la presente ley, la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones legales aplicables.
-
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
+
+Los programas, Estatal y municipales, en materia de prevención social de la violencia y la delincuencia, deberán cubrirse con cargo a sus respectivos presupuestos y sujetarse a las bases que establecen la presente ley, la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones legales aplicables.
 
 ###### Artículo 31.
 
-El Estado y los Municipios preverán en sus respectivos presupuestos recursos para el diagnóstico, diseño, ejecución y evaluación de programas y acciones de prevención social de la violencia y la delincuencia derivados de la presente ley.
-
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
+
+El Estado y los Municipios preverán en sus respectivos presupuestos recursos para el diagnóstico, diseño, ejecución y evaluación de programas y acciones de prevención social de la violencia y la delincuencia derivados de la presente ley.
 
 ###### Artículo 32.
 
-El Centro Estatal propondrá, previa aprobación del Secretario Ejecutivo, el desarrollo de mecanismos de financiamiento para proyectos de la sociedad civil, del Estado o de los municipios que tengan incidencia directa en temas prioritarios de prevención social de la violencia y la delincuencia, con base en los lineamientos que emita para tales efectos el Consejo Estatal, asegurando la coordinación de acciones para evitar la duplicación en el ejercicio de los recursos.
-
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
+
+El Centro Estatal propondrá, previa aprobación del Secretario Ejecutivo, el desarrollo de mecanismos de financiamiento para proyectos de la sociedad civil, del Estado o de los municipios que tengan incidencia directa en temas prioritarios de prevención social de la violencia y la delincuencia, con base en los lineamientos que emita para tales efectos el Consejo Estatal, asegurando la coordinación de acciones para evitar la duplicación en el ejercicio de los recursos.
 
 #### Capítulo VII · De las Sanciones
 
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 ###### Artículo 33.
+
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2015*
 
 El incumplimiento en el ejercicio de las obligaciones que se derivan de la presente ley será sancionado de conformidad con la legislación en materia de responsabilidades administrativas de los servidores públicos.
 

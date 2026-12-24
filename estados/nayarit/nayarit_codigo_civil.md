@@ -615,9 +615,9 @@ Si al dar aviso de un nacimiento se comunicare también la muerte del recién na
 
 Cuando se trate de parto múltiple se levantará un acta por cada uno de los nacidos.
 
-*REFORMADA SU DENOMINACION, P.O. 1 DE SEPTIEMBRE DE 1990*
-
 #### CAPITULO III · DE LAS ACTAS DE RECONOCIMIENTO DE HIJOS
+
+*REFORMADA SU DENOMINACION, P.O. 1 DE SEPTIEMBRE DE 1990*
 
 ###### Artículo 77.
 
@@ -1177,9 +1177,9 @@ El apéndice formado se archivará por separado y se deberá digitalizar y conse
 
 #### CAPITULO XI · DEL RECONOCIMIENTO POR IDENTIDAD DE GÉNERO
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
-
 ###### Artículo 134 Bis.
+
+*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
 
 *ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
 
@@ -3023,9 +3023,9 @@ V. Cuando los padres del menor hubiesen manifestado judicialmente su expresa vol
 
 El adoptado tendrá derecho a conocer su realidad biológica y podrá acceder al expediente de adopción a partir de los dieciocho años de edad.
 
-*ADICIONADA, P.O. 26 DE JULIO DE 2006*
-
 ##### SECCIÓN TERCERA · ADOPCIÓN SIMPLE
+
+*ADICIONADA, P.O. 26 DE JULIO DE 2006*
 
 ###### Artículo 398.
 
@@ -3837,9 +3837,9 @@ Si el menor que se encuentra en el caso previsto por el artículo 491, adquiere 
 
 #### CAPÍTULO VI BIS · DE LA TUTELA AUTODESIGNADA
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2012*
-
 ###### Artículo 493 bis.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2012*
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2012*
 

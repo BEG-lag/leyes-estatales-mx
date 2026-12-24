@@ -19,15 +19,15 @@ congress_last_reform: '2000-06-28'
 
 La presente ley es de orden público en el estado de Veracruz-Llave y tiene por objeto garantizar la autonomía de la Universidad Veracruzana, para ejercer y cumplir con lo dispuesto por los párrafos cuarto y quinto del artículo 10 de la Constitución Política del estado y en la fracción VII del artículo 3° de la Constitución Federal.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2000*
-
 ###### Artículo 2°.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2000*
 
 La Universidad Veracruzana es una institución pública y autónoma de educación superior, que tiene la facultad de autogobernarse, expedir su reglamentación, nombrar a sus autoridades, determinar sus planes y programas y fijar los términos de ingreso, promoción y permanencia de su personal académico, conforme a los principios dispuestos por la Constitución Política del estado y que regula la legislación ordinaria.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2000*
-
 ###### Artículo 3°.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2000*
 
 La Universidad Veracruzana administrará libremente su patrimonio, que se integrará con los bienes muebles e inmuebles destinados al cumplimiento de sus fines, así como con las aportaciones estatales que señale anualmente el presupuesto de egresos, las federales, la transmisión de bienes y derechos de personas físicas o morales, nacionales o extranjeras, los recursos generados por los servicios que preste y por los demás que señale su Ley Orgánica.
 

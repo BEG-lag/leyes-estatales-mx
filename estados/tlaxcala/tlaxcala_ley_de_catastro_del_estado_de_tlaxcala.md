@@ -285,9 +285,9 @@ La aplicación de las disposiciones legales y reglamentarias en materia catastra
 
 Las operaciones catastrales tienen por finalidad efectuar la descripción y mensura de los predios, inscribirlos en los registros catastrales y valuarlos de acuerdo a lo establecido en esta Ley.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 La localización de predios y el levantamiento de planos comprenden las operaciones y trabajos necesarios para determinar sus características, tales como topografía, ubicación, uso y los datos jurídicos, socioeconómicos y estadísticos que requiere el catastro.
 
@@ -315,9 +315,9 @@ A más tardar el quince de julio del ejercicio fiscal correspondiente, las autor
 
 El Congreso deberá aprobar los planos y tablas a que se refiere el párrafo anterior, a más tardar el diez de octubre del año anterior al en que estarán vigentes, pudiendo asesorarse del Instituto para el estudio y análisis de los mismos.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2021*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 16 DE MARZO DE 2021*
 
 En caso de que, al terminar el ejercicio fiscal de su vigencia, no se expidieren nuevos planos y tablas de valores, los Municipios se sujetarán a lo establecido en el artículo 209 Bis del Código Financiero para el Estado de Tlaxcala y sus Municipios.
 
@@ -347,9 +347,9 @@ III. La fusión, división o fraccionamiento de terreno; y
 
 IV. Cualquier otro cambio que modifique los datos contenidos en el registro catastral del predio.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### ARTÍCULO 31 BIS.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 En el caso de predios ocultos, para darlos de alta en el catastro municipal, el contribuyente deberá presentar los siguientes documentos: constancia de deslinde del predio emitido por el Juez Municipal, el cual deberá contener las medidas, colindancias, superficie y firma del propietario y sus colindantes; constancia de posesión expedida por el Presidente de Comunidad o Juez Municipal, en funciones. A dicha constancia deberá anexarse el croquis de ubicación del predio; certificado de no inscripción expedido por la Dirección de Notarías y Registros Públicos de la Propiedad; requisitar y firmar la carta compromiso o responsiva.
 
@@ -1115,9 +1115,9 @@ V. El establecimiento de todas las acciones que deban llevarse a cabo en forma c
 
 VI. En caso de que un Municipio no cuente con la capacidad técnica y administrativa, en materia catastral, será el Gobierno del Estado, quien administrará la Hacienda Municipal en términos del convenio que se suscriba.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 La informática como materia de la presente Ley comprende la creación, desarrollo y mantenimiento, del banco de datos geográficos, estadísticos y catastrales del Estado de Tlaxcala; la elaboración y determinación de normas técnicas, metodológicas y criterios a que deben sujetarse la capacitación, procesamiento y publicación de información sistematizada electrónicamente y de la procedente de otras técnicas especializadas, en concordancia con los lineamientos y criterios que, para tales efectos, emita la Agencia Estatal de Gobernanza Digital.
 

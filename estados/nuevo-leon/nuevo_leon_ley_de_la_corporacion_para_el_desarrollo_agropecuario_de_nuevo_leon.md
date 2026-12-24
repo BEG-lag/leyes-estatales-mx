@@ -137,9 +137,9 @@ También podrá la Corporación establecer mecanismos financieros y fondos econ�
 
 #### CAPÍTULO III · DE LA ORGANIZACIÓN, ATRIBUCIONES Y FUNCIONAMIENTO DEL CONSEJO CIUDADANO AGROPECUARIO
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
 La Corporación contará con un órgano de participación ciudadana que se denominara Consejo Ciudadano Agropecuario, incluyente, plural y representativo del sector.
 
@@ -185,9 +185,9 @@ Por cada vocal consejero podrá designarse un suplente.
 
 El Titular del Poder Ejecutivo Estatal podrá invitar al Delegado de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación en el Estado, quien participará en el Consejo en su carácter de vocal; así mismo, podrá invitar a representantes de dependencias u organismos del Gobierno Federal relacionados con el sector agropecuario, quienes sólo tendrán derecho a voz.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
 Los vocales consejeros y suplentes a que se refieren los incisos a) a la h) y el inciso k) de la fracción IV del Artículo 11, serán nombrados de la siguiente manera:
 
@@ -443,9 +443,9 @@ Las facultades del Comisario se señalan sin perjuicio de las que le otorguen ot
 
 La Corporación queda sometida a las reglas de contabilidad, presupuesto y gasto público aplicables a la Administración Pública Estatal, de conformidad con lo establecido por la Ley de Administración Financiera para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales de la Corporación con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 

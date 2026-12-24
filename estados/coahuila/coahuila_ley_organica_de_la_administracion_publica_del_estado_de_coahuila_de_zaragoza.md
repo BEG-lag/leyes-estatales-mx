@@ -176,9 +176,9 @@ IX. Concurrir al Congreso cuando se discuta un proyecto de ley o decreto que el 
 
 X. Las que con ese carácter le confieran la Constitución Federal, la Constitución Política del Estado y las demás disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 Son unidades administrativas que corresponden al Despacho del Titular del Ejecutivo, la Jefatura de Gabinete y Proyectos Estratégicos, de la cual forma parte Pro Coahuila, la Jefatura de la Oficina del Ejecutivo, la Secretaría Particular, la Secretaría Privada, así como la Comisión para la Instrumentación del Nuevo Sistema de Justicia Penal, que auxilian al Ejecutivo y a la administración pública para el despacho de los asuntos que le correspondan. Esta ley y los reglamentos que de ella se desprendan, fijarán sus facultades y obligaciones.
 
@@ -658,9 +658,9 @@ XXVIII. Asumir el mando único de la policía preventiva de los municipios, en l
 
 XXIX. Las demás que le confieran expresamente esta ley, otras disposiciones aplicables y aquellas que le encomiende el Titular del Ejecutivo.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2018*
 
 A la Secretaría de Economía le corresponde el despacho de los siguientes asuntos:
 
@@ -1218,9 +1218,9 @@ XIX. Ejecutar los convenios y acuerdos que en materia del trabajo suscriba el Po
 
 XX. Las demás que le confieran expresamente esta ley, otras disposiciones aplicables y aquellas que le encomiende el Titular del Ejecutivo.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 33 BIS.
+
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2018*
 
 A la Secretaría de Vivienda y Ordenamiento Territorial, le corresponde el despacho de los siguientes asuntos:
 
@@ -1310,9 +1310,9 @@ XXIII. Realizar convenios de coordinación y colaboración, con el objeto de reg
 
 XXIV. Las demás que le confieran expresamente esta ley, otras disposiciones aplicables y aquellas que le encomiende el Titular del Ejecutivo.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2024) (ADICIONADO, P.O. 19 DE MARZO DE 2021*
-
 ###### ARTÍCULO 33 QUÁTER.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2024) (ADICIONADO, P.O. 19 DE MARZO DE 2021*
 
 A la Secretaría de Vinculación Ciudadana, Proyectos de Innovación Social e Inversión Público Productiva, le corresponde el despacho de los siguientes asuntos:
 
@@ -1426,9 +1426,9 @@ LI. Llevar a cabo el registro, análisis y evaluación de los bienes muebles e i
 
 LII. Las demás atribuciones que por la naturaleza de sus funciones sean competencia de la Secretaría.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 33 QUINQUIES.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 A la Secretaría de las Mujeres le corresponden los siguientes asuntos:
 
@@ -1502,9 +1502,9 @@ XXXIV. Realizar periódicamente investigaciones, diagnósticos y recopilación d
 
 XXXV. Las demás que establezcan otras disposiciones legales o reglamentarias aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 33 SEXIES.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 A la Secretaría de Desarrollo Regional de la Laguna le corresponden los siguientes asuntos:
 
@@ -1588,17 +1588,17 @@ La creación, funcionamiento, control y evaluación de las entidades que conform
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 06 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 06 DE DICIEMBRE DE 2019*
 
 El Poder Ejecutivo contará con el Centro de Conciliación a que se refiere el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos como un organismo público descentralizado.
 
 Se regirá por los principios de certeza, independencia, legalidad, imparcialidad, confiabilidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad.
 
-*REFORMADO, P.O. 06 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 06 DE DICIEMBRE DE 2019*
 
 El Centro de Conciliación debe ser un organismo especializado e imparcial, con plena autonomía técnica, operativa, presupuestaria, de decisión y de gestión, con funciones de instancia conciliatoria en conflictos o diferencias entre trabajadores y patrones, antes de acudir a los órganos jurisdiccionales en materia laboral a dirimir sus controversias.
 

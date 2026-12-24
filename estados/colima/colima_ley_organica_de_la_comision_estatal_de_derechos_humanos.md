@@ -409,9 +409,9 @@ Tendrá a su cargo el control, la vigilancia, fiscalización y evaluación de la
 
 El Órgano Interno de Control tendrá una persona titular que lo representará y contará con la estructura orgánica, personal y recursos necesarios para el cumplimiento de su objeto, de acuerdo a lo establecido por el Reglamento Interno.
 
-*REFORMADO DECRETO 314, P.O. 55, 06 JUNIO 2026*
-
 ###### Artículo 26.
+
+*REFORMADO DECRETO 314, P.O. 55, 06 JUNIO 2026*
 
 Para la designación de la persona titular del Órgano Interno de Control de la Comisión, la persona titular de la Presidencia de la Comisión Estatal de Derechos Humanos someterá a consideración del Congreso del Estado una propuesta que cumpla con los requisitos previstos en el presente artículo.
 

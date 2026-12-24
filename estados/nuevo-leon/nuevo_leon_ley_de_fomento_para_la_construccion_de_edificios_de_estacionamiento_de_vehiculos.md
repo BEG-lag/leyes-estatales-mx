@@ -69,9 +69,9 @@ b) Sobre la inscripción de escrituras constitutivas de empresas, así como sus 
 
 No procederán los beneficios previstos en el Artículo anterior, cuando el edificio de estacionamiento haya sido total o parcialmente construido como resultado de la obligación fijada por las Autoridades de Planificación al aprobar otras construcciones que requieran de estacionamiento.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1984*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1984*
 
 El plazo de siete años de exención a que se refiere el Artículo 3o. de esta Ley, se computará a partir de la fecha de la terminación del edificio de estacionamiento. La terminación de la obra se acreditará con la participación de la dependencia competente puesta al reverso de los planos autorizados previamente para iniciarla o mediante inspección que practique la Secretaría de Finanzas y Tesorería General del Estado.
 
@@ -87,9 +87,9 @@ La gestión deberá hacerse ante la Secretaría de Finanzas y Tesorería General
 
 En el caso de la franquicia prevista en el Artículo 3o. apartado A, punto 2, la gestión deberá hacerse a más tardar dentro de los 30 días hábiles siguientes a la terminación del edificio de estacionamiento.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 1983*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 Las exenciones que esta Ley prevee no son transferibles sin previa autorización de la Secretaría de Finanzas y Tesorería General del Estado.
 

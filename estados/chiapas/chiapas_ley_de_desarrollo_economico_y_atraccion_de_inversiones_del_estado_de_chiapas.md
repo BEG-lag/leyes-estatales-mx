@@ -167,9 +167,9 @@ El Ejecutivo del Estado por conducto de la Secretaría y los Ayuntamientos, acor
 
 El Consejo Consultivo para el Desarrollo Económico y Atracción de Inversiones en el Estado, es el órgano técnico y de consulta del Gobierno del Estado, para el otorgamiento de los incentivos y beneficios que otorga esta Ley al desarrollo económico y la inversión; de igual modo podrá participar o coadyuvar en la planeación e instrumentación de los objetivos y acciones a las que se refiere la presente Ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
-
 ###### Artículo 7º.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 El Consejo estará integrado de manera permanente por:
 
@@ -309,9 +309,9 @@ El Consejo será responsable de manejar con estricta confidencialidad la informa
 
 Además de lo dispuesto por las leyes fiscales federales y estatales vigentes, los tratados internacionales firmados por México, así como en el Plan Estatal de Desarrollo, las autoridades estatales competentes en los términos de esta Ley podrán otorgar incentivos a la inversión nacional y extranjera, para la instalación de una nueva empresa o para incrementar la capacidad de operación de una ya existente en la entidad con el fin de crear nuevas fuentes de empleo y de negocios.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
-
 ###### Artículo 16.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 La Secretaría tendrá una función directiva en el análisis, otorgamiento, diseño, modificación o remoción de los incentivos económicos contemplados en la presente Ley. En el análisis, estudio y dictaminación de dichos incentivos, la Secretaría podrá auxiliarse del Consejo, que brindará elementos técnicos y consultivos para la toma de decisiones. Ningún incentivo podrá otorgarse sin un proceso previo de análisis que será encabezado por la Secretaría, en el que deberá acreditarse a través de las autoridades competentes la sustentabilidad económica, la viabilidad fiscal y la responsabilidad ambiental de dichos incentivos de conformidad con el Reglamento de la presente Ley y la normatividad aplicable.
 
@@ -485,9 +485,9 @@ En la elaboración del Catálogo, la Secretaría tomará como base los datos del
 
 El Catálogo deberá ser entregado al Consejo para su difusión, así como para el seguimiento a las acciones derivadas del mismo. La Secretaría tendrá la facultad de elaborar directrices y recomendaciones para la inversión, el desarrollo y la generación de empleos con base en el Catálogo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
-
 ###### Artículo 32.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 Las Dependencias y Entidades de la Administración Pública Estatal vinculadas con la actividad económica, turística, de servicios e infraestructura, así como los Ayuntamientos Municipales, las universidades, centros de investigación e instituciones educativas estatales, tendrán la obligación de facilitar los datos, reportes e informes que sean generados por las mismas y que estén relacionadas con el desarrollo económico y la atracción de inversiones; así como los que le sean requeridos por los Sistemas de Información de la Secretaría y para la construcción del Catálogo Estatal de Vocaciones Productivas, el Diagnóstico Estatal y los diagnósticos regionales, a fin de que la información del Estado pueda integrarse de manera uniforme, oportuna, fidedigna y completa, privilegiando siempre el acceso a la información pública y la transparencia, en términos de la legislación vigente en la materia.
 
@@ -521,15 +521,15 @@ Para la atracción de inversiones estratégicas o prioritarias en el Estado, se 
 
 El Reglamento definirá aquellas inversiones consideradas como estratégicas o prioritarias y establecerá las bases y condiciones para el otorgamiento del apoyo al que hace referencia el artículo anterior. Para estos efectos el Consejo otorgará en cada caso la calificación de inversión estratégica o prioritaria.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
-
 ### TITULO CUARTO · DE LA SIMPLIFICACIÓN ADMINISTRATIVA Y BUENAS PRÁCTICAS REGULATORIAS
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
-
 ###### Artículo 39.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 Se entiende por Simplificación Administrativa y Buenas Prácticas Regulatorias al conjunto de acciones, políticas públicas, reglas, procedimientos y herramientas orientadas a facilitar y reducir trámites, requisitos y tiempos de resolución, eliminar cargas administrativas innecesarias, agilizar procesos y servicios, mejorando la interacción entre el Estado y la ciudadanía, con énfasis en el impulso al sector empresarial y la atracción de inversiones.
 
@@ -539,17 +539,17 @@ La Comisión Estatal de Simplificación Administrativa (COESA), es un órgano de
 
 La Comisión Estatal de Simplificación Administrativa (COESA), tiene como finalidad, entre otras, fortalecer la atracción de inversiones, impulsar el desarrollo económico y la eficiencia gubernamental mediante la implementación de la Ventanilla Integral Municipal (VIM) y otros mecanismos, proyectos, programas o herramientas que deriven de políticas públicas o disposiciones normativas aplicables en el ámbito estatal o federal.
 
-(SE ADICIONA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).
-
 ###### Artículo 40 Bis.
+
+(SE ADICIONA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).
 
 La Secretaría tendrá la facultad de establecer la Ventanilla Integral Municipal (VIM), en los municipios del Estado como punto único de atención y gestión de trámites y servicios para facilitar y agilizar la apertura, operación, consolidación y disolución de micro, pequeñas y medianas empresas, facilitando su funcionamiento y el acceso a financiamiento, apoyo y programas gubernamentales.
 
 Los Ayuntamientos Municipales, conforme a sus competencias y capacidades institucionales, brindarán a la Secretaría las facilidades operativas, administrativas, técnicas y presupuestales, así como la información, condiciones y respaldo necesario para la adecuada implementación y funcionamiento de la Ventanilla Integral Municipal (VIM), coadyuvando en el otorgamiento y seguimiento continuo de sus servicios. La operación y evaluación de la Ventanilla Integral Municipal (VIM) deberá sujetarse a los lineamientos técnicos que emita la Comisión Estatal de Simplificación Administrativa (COESA), procurando esquemas de interoperabilidad digital, enfoque ciudadano, inclusión productiva y sustentabilidad.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
-
 ###### Artículo 41.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 Para el cumplimiento de sus fines, la Comisión Estatal de Simplificación Administrativa (COESA), se regirá por lo dispuesto en la Ley en la materia, su Decreto de Creación, la legislación estatal y federal de simplificación administrativa, los lineamientos técnicos que emita en el ámbito de su competencia, y las demás disposiciones jurídicas aplicables.
 

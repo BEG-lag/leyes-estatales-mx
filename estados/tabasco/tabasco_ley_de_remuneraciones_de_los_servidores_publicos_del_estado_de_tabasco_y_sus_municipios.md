@@ -205,9 +205,9 @@ Los servidores públicos que violen lo dispuesto por esta Ley serán sancionados
 
 Las entidades públicas, presentarán la querella ante las autoridades competentes cuando se vea afectado en su patrimonio por daños a su hacienda pública, en el incumplimiento a las disposiciones contenidas en la presente ley, ello sin perjuicio de las facultades que las leyes le otorgan al Órgano Superior de Fiscalización del Estado, al ejercer sus facultades de revisión, auditoría o fiscalización.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 21.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 El servidor público que en razón de su cargo, empleo o comisión hubiere infringido las disposiciones de esta ley, cause daño patrimonial a las haciendas públicas del estado o de los municipios, será sancionado con tres meses a un año de prisión y multa de hasta cien veces el valor diario de la Unidad de Medida y Actualización siempre y cuando el monto del daño acumulado no rebase el equivalente a los cien días del referido importe.
 

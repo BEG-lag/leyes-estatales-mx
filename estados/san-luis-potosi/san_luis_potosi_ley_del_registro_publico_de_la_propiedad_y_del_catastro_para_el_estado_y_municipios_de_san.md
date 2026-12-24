@@ -263,9 +263,9 @@ Los actos ejecutados y los contratos que se hagan en otra Entidad federativa, s�
 
 En el caso del párrafo anterior y tratándose de actos celebrados en el extranjero, se requiere además que la firma del funcionario que autorizó el acto esté legalizada, conforme a las prescripciones de ley y, en su caso, deberá acompañarse al documento la traducción hecha por perito legalmente autorizado.
 
-*ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 18 BIS.
+
+*ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2015*
 
 Las inscripciones de los actos a que se refieren los artículos 12 y 13 de esta Ley, en lo que corresponda, y en relación con el artículo 9º QUÁTER de la Ley de Bienes del Estado y Municipios de San Luis Potosí, respecto de los bienes inmuebles y derechos propiedad del Estado y municipios, se llevará a cabo en un libro especial de la sección inmobiliaria del Registro.
 
@@ -823,9 +823,9 @@ La aprobación de los valores unitarios de suelo y de construcción se llevará 
 
 La aplicación de los valores unitarios de suelo y construcción aprobados por el Congreso del Estado, y publicados en el Periódico Oficial del Estado, es facultad de los ayuntamientos, a través de la Dirección de Catastro.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
 
 Para la determinación de los valores unitarios de suelo, los municipios deberán tomar en consideración la ubicación de los diversos sectores catastrales en las áreas urbanas, urbanizables y no urbanizables, a que se refiere la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de San Luis Potosí.
 
@@ -925,9 +925,9 @@ II. Comprobante de pago del impuesto predial expedido por la tesorería municipa
 
 III. En el caso de predios rústicos, un plano con la poligonal envolvente y su cuadro de construcción, el cual deberá presentarlo por duplicado, uno para el Instituto, y el segundo será archivado al apéndice del protocolo de los notarios.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
 
 Para identificar plenamente los inmuebles objeto de litigio, los jueces deberán solicitar a los litigantes cuando lo estimen necesario, las autorizaciones municipales correspondientes a que se refiere la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de San Luis Potosí y demás ordenamientos aplicables.
 
@@ -1135,9 +1135,9 @@ En caso de que hubiera diferencia de más o de menos en la extensión, superfici
 
 El procedimiento de aclaración se iniciará a petición de parte, o por acuerdo de la Dirección General del Instituto o de la Dirección de Catastro Municipal, en su caso, cuando se tenga conocimiento de la falta de concordancia entre la descripción catastral de los bienes inmuebles, y la realidad inmobiliaria y su origen no se deba al incumplimiento de la obligación de declarar o comunicar a que se refieren los artículos 75 y 82 de esta Ley.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
-
 ###### ARTÍCULO 130.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
 
 En los casos de que la iniciación del procedimiento aclaratorio sea de oficio, se comunicará a los interesados, conforme a lo dispuesto en el Código Procesal Administrativo para el Estado de San Luis Potosí, concediéndoles un plazo de quince días hábiles para que formulen las alegaciones que estimen convenientes.
 
@@ -1623,9 +1623,9 @@ Para efectos del párrafo anterior, deberá hacer llegar su previsión de manera
 
 En materia de acceso a la información pública serán aplicables al Instituto, las disposiciones que al respecto establezca la legislación especial de la materia,
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
 
 En materia de responsabilidades de los servidores públicos se estará a lo dispuesto en la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 
@@ -1691,9 +1691,9 @@ El monto de las multas a que se refieren las fracciones señaladas, se aplicará
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2019*
 
 Las personas afectadas por resoluciones dictadas por el Instituto, podrán interponer el recurso que establezca el Código Procesal Administrativo para el Estado de San Luis Potosí; o recurrirlas directamente ante el Tribunal Estatal de Justicia Administrativa; así mismo, en los casos en que proceda, podrán interponer el recurso de revocación establecido en el Código Fiscal del Estado.
 

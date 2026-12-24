@@ -174,9 +174,9 @@ En caso de duda prevalecerá la interpretación más favorable para el trabajado
 
 #### Capítulo Primero · Derechos de los Trabajadores
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Derechos de las personas trabajadoras. Son derechos de las personas trabajadoras de base:
 
@@ -804,9 +804,9 @@ II. Que se haya suprimido la plaza y se compruebe ante la Sala Laboral correspon
 
 III. Los demás previstos y contemplados en las leyes de la materia.
 
-*FE DE ERRATAS, P.O. 18 DE JULIO DE 2022*
-
 ###### Artículo 80.
+
+*FE DE ERRATAS, P.O. 18 DE JULIO DE 2022*
 
 Indemnización. Cuando se actualice alguno de los supuestos del artículo precedente el Ente Público deberá pagar al trabajador una indemnización equivalente a tres meses de salario base más veinte días por cada año de servicios en términos de esta ley, así como las prestaciones a que tenga derecho y los salarios vencidos desde la fecha del despido hasta por un periodo máximo de doce meses, independientemente del tiempo que dure el proceso, debiendo exhibir la totalidad de la cantidad líquida de referencia, en moneda nacional o mediante cheque certificado al momento de manifestar la negativa de reinstalar al actor.
 
@@ -996,9 +996,9 @@ Para los efectos de esta fracción, dichos titulares deberán formar la comisió
 
 II. Para cubrir las bases que correspondan a los niveles dos o superiores, previstas en el reglamento de escalafón, solo podrán participar los trabajadores de base de conformidad con las correspondientes disposiciones escalafonarias.
 
-*FE DE ERRATAS, P.O. 18 DE JULIO DE 2022*
-
 ###### Artículo 104.
+
+*FE DE ERRATAS, P.O. 18 DE JULIO DE 2022*
 
 Verificación de los requisitos. En los concursos, las comisiones verificarán las pruebas a que se sometan los concursantes y calificarán los factores establecidos en la convocatoria, tomando en consideración los documentos, constancias o hechos que los comprueben, de acuerdo con la valuación fijada en los reglamentos.
 
@@ -1410,9 +1410,9 @@ Disolución de los sindicatos. En caso de disolución del sindicato, su liquidac
 
 A falta de disposición expresa, sus bienes muebles e inmuebles y en general, el activo de dichos sindicatos pasará a formar parte del patrimonio de la Beneficencia Pública.
 
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2026*
-
 ###### Artículo 146 Bis.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2026*
 
 Injerencia Sindical. Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley de Responsabilidades Administrativas del Estado de Nayarit.
 
@@ -2678,9 +2678,9 @@ VII. Hará saber a las partes las consecuencias de las decisiones que se tomen d
 
 Partes. Son partes en el proceso laboral burocrático, la persona trabajadora y el Ente Público.
 
-*FE DE ERRATAS, P.O. 18 DE JULIO DE 2022*
-
 ###### Artículo 263.
+
+*FE DE ERRATAS, P.O. 18 DE JULIO DE 2022*
 
 Representación y personería. Los trabajadores podrán comparecer por sí o por representantes acreditados mediante carta poder firmada por dos testigos. Los Entes Públicos deberán ser representados en términos de su legislación orgánica o disposición reglamentaria, sin perjuicio de hacerse representar a través de apoderados o de designar delegados dentro del procedimiento.
 
@@ -2732,9 +2732,9 @@ De no contestar la demanda se le tendrá por formulada en sentido afirmativo y p
 
 Si el demandado no señala domicilio para recibir notificaciones en el lugar de residencia del Instituto las notificaciones que deban hacérsele se practicarán por estrados.
 
-*FE DE ERRATAS, 18 DE JULIO DE 2022*
-
 ###### Artículo 269.
+
+*FE DE ERRATAS, 18 DE JULIO DE 2022*
 
 Inasistencia de las partes a la audiencia. Si cualquiera de las partes no comparece a la audiencia de demanda y contestación y de admisión de pruebas se le tendrá por ratificado su escrito inicial y por ofrecidos los medios de convicción que en el mismo se hubieren aportado, así como por precluido su derecho a objetar las pruebas de la contraria.
 

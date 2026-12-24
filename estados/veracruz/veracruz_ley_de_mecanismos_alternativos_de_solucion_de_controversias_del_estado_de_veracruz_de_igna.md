@@ -533,9 +533,9 @@ VII. Las demás que se determinen en la normatividad local y federal aplicable, 
 
 La suspensión de la certificación será de tres meses a tres años. El Comité de Certificación motivará su duración atendiendo a la gravedad de la conducta y, en su caso, a la afectación causada a las partes.
 
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2026*
-
 ###### Artículo 51.
+
+*REFORMADO, G.O. 4 DE DICIEMBRE DE 2026*
 
 La certificación de la persona abogada colaborativa podrá suspenderse cuando, al intervenir en una negociación colaborativa, incurra en alguna de las conductas previstas en el artículo 50 de esta Ley. La duración de la suspensión se fijará conforme al último párrafo de ese artículo.
 

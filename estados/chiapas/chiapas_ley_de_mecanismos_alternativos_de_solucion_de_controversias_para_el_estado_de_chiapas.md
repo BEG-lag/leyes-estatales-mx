@@ -1075,13 +1075,13 @@ Ante dicha omisión, se procederá de conformidad con la Ley de Responsabilidade
 
 La información que conste en el Sistema de Convenios será tratada de conformidad con lo dispuesto en las disposiciones contenidas en la normativa en materia de transparencia y protección de datos personales.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 #### Capítulo VII · De la Mediación Comunitaria
 
 (ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 ###### Artículo 107 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 La Mediación Comunitaria a que se refiere el presente Capítulo, conocerá de las controversias o conflictos que surgen o pueden suscitarse en una comunidad que comparte valores, intereses o espacios que crean pertenencia reconociendo los usos, costumbres y tradiciones de las comunidades indígenas y afromexicanas que se distinguen por características y particularidades propias de cada municipio, con el objeto de construir una solución satisfactoria a la controversia o conflicto existente o prevenir una futura mediante clausula compromisoria.
 
@@ -1089,23 +1089,21 @@ Se determinará la procedencia de la aplicación de la Mediación Comunitaria si
 
 En los municipios donde tengan población indígena o afromexicana, conforme a los usos, costumbres y tradiciones del lugar, se podrán escuchar a las autoridades tradicionales en el procedimiento de Mediación Comunitaria. Las autoridades o instituciones deberán responder en la lengua materna de la persona indígena o afromexicana si así lo solicita.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Ter.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Las personas tienen derecho a solucionar sus controversias o conflictos a través de la Mediación Comunitaria, en los términos previstos en la presente Ley y demás disposiciones legales aplicables. Los convenios que se celebren con motivo de la Mediación Comunitaria producirán los efectos jurídicos previstos en el Código Nacional de Procedimientos Civiles y Familiares, así como en la legislación aplicable.
 
 Las personas integrantes de pueblos y comunidades indígenas y afromexicanas, que participen en la Mediación Comunitaria, tienen en todo tiempo, el derecho a ser asistidas y asesoradas por personas intérpretes, traductoras, defensoras y peritas especializadas en derecho indígena, pluralismo jurídico, perspectiva de género, y diversidad cultural y lingüística. De igual forma, tiene el derecho a utilizar su lengua materna en toda comunicación, trámites y diligencias.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Quater.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Corresponde al Poder Judicial la aplicación y el cumplimiento de la Mediación Comunitaria, a través de las juezas o jueces de los Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena y Juzgados Municipales, su integración, funcionamiento y competencia están previstos de conformidad a las disposiciones de la presente Ley y demás ordenamientos legales aplicables.
 
 Para efectos del presente Capítulo, la persona titular de la Dirección de Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena y Juzgados Municipales del Consejo de la Judicatura, será la facultada para llevar a cabo la coordinación, capacitación, supervisión, así como las demás acciones y atribuciones señaladas en la presente Ley, el Código de Organización y demás normatividad aplicable en la materia.
-
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 ##### Sección Primera · De las Personas Facilitadoras en Mediación Comunitaria
 
@@ -1113,15 +1111,17 @@ Para efectos del presente Capítulo, la persona titular de la Dirección de Juzg
 
 ###### Artículo 107 Quinquies.
 
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
+
 Para efectos de la presente Ley, las personas facilitadoras en Mediación Comunitaria serán las juezas y jueces de los Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena, y Juzgados Municipales, quienes serán nombradas por el Consejo de la Judicatura, y deberán estar sujetos a un programa de capacitación acorde a su competencia y certificados respectivamente, de conformidad a las disposiciones de la presente Ley, el Código de Organización y demás ordenamientos legales aplicables, quienes deberán conducir el procedimiento en estricto apego a los principios de la presente Ley.
 
 Las personas facilitadoras en Mediación Comunitaria que incurran en una falta a sus obligaciones previstas en el presente Capítulo serán sujetas al procedimiento sancionador establecido en la presente Ley, el Código de Organización del Poder Judicial del Estado de Chiapas, la Ley de Responsabilidades Administrativas del Estado de Chiapas y demás ordenamientos aplicables. Lo anterior sin perjuicio de las responsabilidades penales o civiles en que pudieran haber incurrido con su conducta y que se determinarán en la vía procedente.
 
 El procedimiento, organización, operación, evaluación y certificación de las personas facilitadoras en Mediación Comunitaria prevista en el presente Capítulo, se establecerá en los lineamientos y demás normatividad aplicable que al efecto se emitan.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Sexies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Las personas facilitadoras en Mediación Comunitaria, tendrán las obligaciones siguientes:
 
@@ -1143,9 +1143,9 @@ VIII. Las demás disposiciones que establezca la presente Ley, el Código de Org
 
 En casos de impedimento, las personas facilitadoras deberán excusarse de conducir el procedimiento de Mediación Comunitaria conformidad con lo previsto en esta Ley y las demás disposiciones aplicables.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Septies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Corresponde al personal adscrito a los Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena, y Juzgados Municipales las atribuciones siguientes:
 
@@ -1161,15 +1161,15 @@ V. Digitalizar los expedientes.
 
 VI. Las demás disposiciones que señale la presente Ley, el Código de Organización y otros ordenamientos aplicables.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Octies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Para garantizar la prontitud de la Mediación Comunitaria, las personas facilitadoras podrán formular invitaciones mediante el uso de tecnologías de la información y comunicación o sistemas en línea. De igual forma, utilizarán el uso de lengua materna en toda comunicación, trámites y diligencias si una de las partes son personas integrantes de pueblos y comunidades indígenas y/o afromexicanas.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ##### Sección Segunda · De la Tramitación de la Mediación Comunitaria
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 ###### Artículo 107 Nonies.
 
@@ -1177,9 +1177,9 @@ La petición de inicio del procedimiento de Mediación Comunitaria podrá plante
 
 La información que conste en la tramitación de Mediación Comunitaria será tratada de conformidad con lo dispuesto en las disposiciones contenidas en la normativa en materia de transparencia y protección de datos personales.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Decies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 La petición de inicio deberá contener cuando menos los siguientes datos:
 
@@ -1199,41 +1199,41 @@ VII. La relación de los documentos que exhiban.
 
 VIII. Las demás disposiciones que señale la presente Ley, y otros ordenamientos aplicables.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Undecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Cuando una o ambas partes comparezcan, la persona facilitadora del Juzgado respectivo deberá explicar y orientar en qué consiste el procedimiento de Mediación Comunitaria; hacerle de su conocimiento los derechos y deberes que la presente Ley establece. En este caso, se levantará la comparecencia con los datos previstos en el artículo anterior.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Duodecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Cuando la petición se formule por escrito, esta deberá ser recibida por el Juzgado respectivo y contener los datos a que se refiere el artículo 107 Decies, en caso contrario se notificará a la persona solicitante, para que la complemente e integre correctamente su petición.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Terdecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 La persona facilitadora del Juzgado respectivo analizará el planteamiento de la controversia, y de ser procedente, admitirá la petición, en el caso que se advierta que el asunto no es susceptible de ventilarse a través del procedimiento de Mediación Comunitaria; se notificará esta determinación a la persona solicitante con la asesoría o en su caso la orientación correspondiente, asignándole el número de asesoría.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Quaterdecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Admitido el asunto, la persona facilitadora del Juzgado respectivo asignará el número de solicitud a la petición, hará de conocimiento a la persona solicitante y procederá a invitar a la otra parte involucrada de la fecha y hora para celebrar la sesión de orientación, en la que explicará a las partes la naturaleza y fines de la Mediación Comunitaria.
 
 La sesión de orientación deberá llevarse a cabo en un tiempo que no exceda de los tres días hábiles contados a partir de que sea admitido el asunto; podrá ampliarse siempre y cuando exista razón justificada.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Quindecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 La invitación deberá ser elaborada y entregada por la persona habilitada para realizarla del Juzgado respectivo o por la autoridad de la localidad; por motivo de distancia podrá hacerla vía telefónica, electrónica, o por cualquier otro medio disponible.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Sexdecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 La invitación deberá expresar el motivo por el cual se requiere su participación, el lugar en que se realizará la sesión de orientación, el nombre del destinatario, la fecha y hora de celebración, el nombre de la persona peticionaria del servicio, el nombre de la persona facilitadora del Juzgado respectivo que conducirá la sesión, la posibilidad de ser acompañado por persona de su confianza, y que puede presentar la documentación que considere necesaria para el desahogo de la sesión.
 
@@ -1241,15 +1241,15 @@ Se entiende que hay negativa a participar en el procedimiento por la persona des
 
 Si a la persona peticionaria no comparece el día y hora que se fije, y no justifica su incomparecencia o retira su petición, se razonará y se archivará el expediente correspondiente. Dejando salvo sus derechos para hacerlo valer en la vía y forma que le convenga.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Septidecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 De persistir el interés de la persona peticionaria, cuando ésta hubiese faltado a la sesión de orientación sin causa justificada, deberá presentar una nueva petición para renovar el procedimiento de Mediación Comunitaria.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
-
 ###### Artículo 107 Octiesdecies.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
 Las personas pueden asistir por sí solas a las sesiones de Mediación Comunitaria, o hacerse acompañar por persona de su confianza para conocer y en su caso solucionar la controversia.
 

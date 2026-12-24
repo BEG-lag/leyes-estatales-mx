@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE ENERO DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE ENERO DE 2020*
 
 La presente ley es de orden público e interés general y de observancia obligatoria en todo el territorio del Estado y tiene por objeto establecer las bases que permitan brindar la debida protección y trato digno a los seres sintientes que se encuentren en el Estado de Coahuila de Zaragoza.
 
@@ -54,9 +54,9 @@ VII. Apoyar la creación y regular el funcionamiento de asociaciones protectoras
 
 Son objeto de tutela y protección de esta Ley todos los seres sintientes, domésticos, silvestres en cautiverio y ferales que se encuentren en el Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Para los efectos de esta Ley, las siguientes expresiones se entenderán en la forma y términos que se indican:
 
@@ -260,9 +260,9 @@ IV.- Recibir, turnar y en su caso atender y dar seguimiento a las quejas o denun
 
 V.- Las demás que las disposiciones legales le atribuyan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los Ayuntamientos tendrán las siguientes atribuciones y obligaciones:
 
@@ -344,9 +344,9 @@ Le corresponde a la Secretaría de Desarrollo Rural la implementación de campa�
 
 #### CAPÍTULO SEGUNDO · PROTECCIÓN Y TRATO DIGNO A LOS SERES SINTIENTES
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Toda persona tiene la obligación de cumplir con lo siguiente:
 
@@ -490,9 +490,9 @@ IV.- Proveer a los seres sintientes un área de estancia adecuada en superficie 
 
 V.- Proporcionar la higiene necesaria en el área de estancia de los seres sintientes.
 
-*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25 A.
+
+*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 En el caso de los criaderos de seres sintientes de compañía, también deberá cumplir con lo siguiente:
 
@@ -592,9 +592,9 @@ Por lo que corresponde a la transportación de seres sintientes de ganado para e
 
 (DEROGADO, P.O. 23 DE DICIEMBRE DE 2014)
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Todas las personas tutoras o responsables, de los seres sintientes destinados a espectáculos que se escapen y provoquen algún perjuicio, serán acreedores a las sanciones correspondientes, además de la reparación de los daños ocasionados por dicho ser sintiente.
 
@@ -606,9 +606,9 @@ Cualquier persona que posea seres sintientes contemplados como fauna exótica o 
 
 Toda persona que tenga conocimiento de la captura y venta ilegal de fauna exótica o silvestre, tendrá la obligación de denunciar los hechos a las Autoridades competentes.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los tutores de predios destinados para la caza y pesca, deberán contar con los permisos emitidos por las leyes federales y estatales.
 
@@ -620,9 +620,9 @@ La caza de seres sintientes solo se podrá llevar a cabo en los lugares destinad
 
 Tanto la caza como la pesca en lugares silvestres permitidos, deberá apegarse a los lineamientos de los calendarios cinegéticos y vedas así como a las disposiciones legales vigentes.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Las personas tutoras, encargadas o con la custodia de seres sintientes guía o para la práctica de zooterapia, deberán sujetarse a lo establecido en esta Ley.
 
@@ -634,9 +634,9 @@ Las personas con discapacidad o que por prescripción médica deban hacerse acom
 
 La práctica de la zooterapia deberá ser asistida por personas capacitadas y acreditadas para dicho fin.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 Los seres sintientes abandonados que se presten por sus características para realizar funciones de apoyo para personas con discapacidad y zooterapia, serán entrenados por expertos calificados en la materia y serán donados a personas de escasos recursos que requieran el servicio de estos seres sintientes. Este servicio podrá prestarse a través de las asociaciones protectoras de seres sintientes en coordinación con las autoridades correspondientes.
 
@@ -730,9 +730,9 @@ IV.- Los invitados, por parte de las asociaciones protectoras de seres sintiente
 
 Esta área certificará el estado físico de los seres sintientes y se apoyará de la autoridad en materia de salud, para dictar medidas preventivas y curativas en caso de riesgo de zoonosis o de epizootias, así como de las medidas de cuidado y control sobre especies seres sintientes utilizadas como seres sintientes de compañía y de la fauna en general.
 
-*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 65 A.
+
+*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los Ayuntamientos del Estado que cuenten o no cuenten con un Centro de Control Animal, Antirrábicos o análogos podrán convertirse en CARA, que, además de las funciones que les confieren esta ley y demás ordenamientos jurídicos aplicables, tendrán como objetivos generales y actividades principales, las siguientes:
 
@@ -768,9 +768,9 @@ XV.- Contar con un protocolo que garantice la salud física y emocional de los s
 
 XVI.- El resto que estipule en su reglamento correspondiente.
 
-*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 65 B.
+
+*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 El personal que preste sus servicios en los CARA, deberá ser calificado y capacitado, liderados siempre por un médico veterinario con cédula profesional vigente, y con estudios y conocimiento del bienestar ser sintiente, y que se encuentre inscrito en el área de Médicos Veterinarios del Sistema.
 
@@ -782,9 +782,9 @@ La autoridad encargada de contratar al personal que labore en el CARA, debe real
 
 Como un instrumento de apoyo a las actividades encaminadas por el Ayuntamiento, a fin de proteger a los seres sintientes de cualquier crueldad cometida en su contra y fomentar su trato digno, se establecerán los albergues temporales y permanentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
 
 El establecimiento de los albergues tiene como objeto:
 
@@ -824,9 +824,9 @@ V.- La promoción de una cultura de respeto, protección y trato digno para los 
 
 Se deberán otorgar recursos del Fondo, de acuerdo a su disponibilidad presupuestaria, a las asociaciones protectoras de seres sintientes que cuenten con el debido registro en el Estado o municipio, para el cumplimiento de su objeto.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 La administración del Fondo para la protección de los seres sintientes estará a cargo de la Secretaría.
 
@@ -876,9 +876,9 @@ Tendrán derecho de poseer, donar, aislar y recoger seres sintientes domésticos
 
 Los asilos o refugios de seres sintientes a su cargo, deberán de cumplir con las normas sanitarias y demás ordenamientos vigentes y los que dictamina la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 78.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Tendrán derecho a realizar visitas de inspección como observadores en:
 
@@ -910,19 +910,19 @@ X.- Hogares temporales.
 
 Gestionar mediante convenios con el Estado, asilos o refugios para especies de fauna doméstica, a fin de canalizar a los seres sintientes abandonados, perdidos, lastimados o enfermos en los términos de la presente Ley.
 
-*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 #### CAPITULO CUARTO BIS · DE LOS RESCATISTAS INDEPENDIENTES DE ANIMALES
 
 *ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 ###### Artículo 79-A.
 
-Los rescatistas independientes de seres sintientes son personas físicas que sin fines de lucro desarrollan diversas actividades a favor de la protección de los seres sintientes, los cuales deberán estar debidamente inscritos en el Padrón Municipal de Animales y su correlativo en el Estado.
-
 *ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
+Los rescatistas independientes de seres sintientes son personas físicas que sin fines de lucro desarrollan diversas actividades a favor de la protección de los seres sintientes, los cuales deberán estar debidamente inscritos en el Padrón Municipal de Animales y su correlativo en el Estado.
+
 ###### Artículo 79-B.
+
+*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Para el desempeño de sus actividades, los rescatistas independientes de seres sintientes podrán contar con albergues, los cuales deberán observar lo dispuesto en esta Ley y su reglamento, a excepción de lo establecido en la fracción IV del artículo 25, así como la fracción II del artículo 14, y los artículos 34 y 35 del reglamento de la misma, siempre y cuando se les brinde a los seres sintientes un trato digno y se mantengan en buenas condiciones higiénico-sanitarias, de acuerdo con las características propias de cada especie.
 
@@ -932,9 +932,9 @@ Para el desempeño de sus actividades, los rescatistas independientes de seres s
 
 Se crea la Comisión Estatal de Protección a los Animales, como organismo del Gobierno del Estado, mediante el cual se promueva la participación ciudadana en los procesos de implementación de políticas públicas enfocadas a la protección de los seres sintientes.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Son atribuciones de la Comisión Estatal de Protección a los Animales:
 
@@ -958,9 +958,9 @@ IX.- Establecer indicadores para la evaluación del cumplimiento de las disposic
 
 X.- Emitir su programa anual de trabajo para el cumplimiento de esta Ley y elaborar y publicar el informe correspondiente.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 La Comisión Estatal de Protección a los Animales estará integrada por:
 
@@ -986,17 +986,17 @@ La representación de los municipios será en forma rotativa, en ningún caso po
 
 Serán invitados permanentes a las sesiones de la Comisión, la Secretaría de Medio Ambiente y Recursos Naturales, la Procuraduría Federal de Protección al Ambiente y la Comisión Nacional de Áreas Naturales Protegidas, además de ello, podrá invitarse a las asociaciones protectoras de seres sintientes, rescatistas independientes de seres sintientes e instituciones públicas y privadas que tengan por objeto la protección a los seres sintientes.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 La Comisión será un órgano de consulta y asesoría del Ejecutivo del Estado, su funcionamiento y organización, así como las facultades y obligaciones de sus integrantes se regirán conforme al reglamento interior que para tal efecto sea expedido por la misma.
 
 La Comisión podrá establecer subcomisiones para el debido cumplimiento de sus atribuciones.
 
-*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 83-A.
+
+*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 La Comisión deberá constituir Comités Regionales que tendrán por objeto dar seguimiento al cumplimiento de los acuerdos tomados por los municipios en materia de protección y trato digno a los seres sintientes, así como al cumplimiento de la legislación en la materia y de su reglamentación por parte de las autoridades competentes, y las demás funciones que determine la propia Comisión.
 
@@ -1040,15 +1040,15 @@ Se considera como infractora toda persona, física o moral, o autoridad, que por
 
 Es responsable de las faltas previstas en esta ley cualquier persona, grupo, institución o asociación de carácter privado, público, comercial, social o gubernamental, que participe en la ejecución de las infracciones.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Las infracciones a lo dispuesto en esta Ley, se sancionarán por la autoridad correspondiente con multas de veinticinco a diez mil veces el valor diario de la Unidad de Medida y Actualización, independientemente de la responsabilidad penal o civil que corresponda conforme a la legislación estatal vigente.
 
-*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 89-A.
+
+*ADICIONADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los Ayuntamientos que incumplan con lo dispuesto en las fracciones II, VII, X y XI del artículo 14 de esta Ley, así como las demás obligaciones señaladas en la misma, serán sancionados de conformidad con lo previsto en la legislación en materia de responsabilidades de los servidores públicos, y las demás disposiciones aplicables.
 
@@ -1066,9 +1066,9 @@ Para imponer las sanciones, la autoridad considerará:
 
 \- Los antecedentes, circunstancias y situación socio-económica del infractor.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Todo reincidente, deberá pagar multa hasta por el doble de las cantidades señaladas en el artículo 89 de esta Ley.
 

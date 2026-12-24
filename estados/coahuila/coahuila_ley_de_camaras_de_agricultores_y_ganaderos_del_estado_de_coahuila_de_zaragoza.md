@@ -26,9 +26,9 @@ Solo podrán usar la denominación de Cámaras Agrícolas y Ganaderas del Estado
 
 La violación al presente artículo, será sancionada por el Departamento con multa de \$100.00 (CIEN PESOS) a \$500.00 (QUINIENTOS PESOS), que se impondrá a los dirigentes de las Instituciones que violen esta prohibición.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 1959*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 1959*
 
 En el Estado de Coahuila habrá seis Cámaras de Agricultores y Ganaderos, con residencia en las ciudades de Saltillo, Torreón, San Pedro de las Colonias, Monclova, Allende y Parras. La jurisdicción de estas Cámaras se regirá por lo dispuesto en el Artículo 9o. de la presente Ley.
 
@@ -106,9 +106,9 @@ Los agricultores o ganaderos que cesen total o parcialmente en sus actividades, 
 
 La infracción de este precepto, será sancionado con una multa igual a la fijada en el Artículo anterior.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 1959*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 1959*
 
 Las cámaras se denominarán "Cámaras de Agricultores y Ganaderos", tendrán las siguientes jurisdicciones: la de Saltillo: en los Municipios de Saltillo, Arteaga, Ramos Arizpe y General Cepeda; la de Torreón: en los Municipios de Torreón, Viesca, Matamoros y Francisco I. Madero; la de San Pedro de las Colonias: en el Municipio de este nombre; la de Monclova: en los Municipios de Monclova, Villa Frontera, Nadadores, San Buenaventura, Castaños, Lamadrid, Sacramento, Cuatro Ciénegas, Ocampo, Sierra Mojada, Abasolo, Candela y Escobedo; la de Allende: en los Municipios de Allende, Múzquiz, Sabinas, San Juan de Sabinas, Ciudad Acuña, Juárez, Progreso, Morelos, Zaragoza, Nava, Guerrero, Piedras Negras, Villa Unión, Jiménez e Hidalgo; y la de Parras, que comprende el propio Municipio de Parras.
 

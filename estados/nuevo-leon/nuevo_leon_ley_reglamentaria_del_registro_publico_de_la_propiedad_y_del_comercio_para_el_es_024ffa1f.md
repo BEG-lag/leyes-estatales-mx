@@ -54,15 +54,15 @@ X.- Vigilar el cumplimiento por parte de los Registradores, de las disposiciones
 
 XI.- Las demás que señale la Ley.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 1982*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 1982*
 
 Las Oficinas del Registro Público de los Distritos a que esta Ley se refiere, estarán a cargo de uno o varios Registradores Públicos de la Propiedad y del Comercio,según lo requieran las necesidades del servicio.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 1982*
-
 ###### Artículo 6o.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 1982*
 
 Los Registradores a que se refiere el artículo anterior, tendrán jurisdicción en todos los Municipios que integran su Distrito. Cuando sean dos o más los Registradores,se numerarán progresivamente y desempeñarán las actividades que a cada uno le asigne la Dirección General del Registro Público.
 
@@ -110,17 +110,17 @@ Se considera como empleados de confianza, al Director General y a los Registrado
 
 #### CAPITULO III · DE LAS FALTAS E IMPEDIMENTOS
 
-*REFORMADO, P.O. 23 DE JUNIO DE 1982*
-
 ###### Artículo 10o.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 1982*
 
 Las faltas o impedimentos del Director General del Registro y las del Registrador último en número del Primer Distrito, se suplirán por el Primer Registrador. Las de éste por el que le siga en número y así sucesivamente. Cuando todos los Registradores falten o estén impedidos, serán suplidos por el Director General. En los demás Distritos, cuando haya varios registradores, las faltas o impedimentos se suplirán en orden numérico. Cuando la falta o impedimento sea de todos, se suplirá por la persona que designe expresamente y por escrito la Dirección General del Registro Público. Este último se observará también cuando sólo exista un Registrador.
 
 #### CAPITULO IV · DE LOS LIBROS DEL REGISTRO
 
-*REFORMADA, P.O. 16 DE JUNIO DE 2010*
-
 ###### Artículo 11.
+
+*REFORMADA, P.O. 16 DE JUNIO DE 2010*
 
 Las Oficinas del Registro llevaran su archivo por secciones que serán las siguientes:
 
@@ -188,9 +188,9 @@ Los títulos o resoluciones por los cuales se adquiera, transmita, modifique, gr
 
 Cada Sección puede dividirse en dos o varias Sub-Secciones, a juicio de los Registradores, según las necesidades de trabajo de cada oficina.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2010*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2010*
 
 El archivo del Registro Público de la Propiedad se compone por documentos físicos que se organizan por libros; y por documentos generados mediante el uso de medios electrónicos, ópticos o cualquier otro medio tecnológico que permita que la información respectiva sea accesible para su ulterior consulta.
 
@@ -234,9 +234,9 @@ La prelación con razón de hora y fecha de presentación de un título se adqui
 
 #### CAPITULO VII · PROCEDIMlENTO PARA EFECTUAR LAS INSCRIPCIONES
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2009*
 
 Los interesados deberán presentar para su registro, los documentos por duplicado, y procedente el registro, se expedirá constancia de inscripción, consignándose fecha, hora, minuto y segundo en que el documento fue presentado, entregando ésta y el original al interesado, debiendo cumplir además, en su caso, con lo dispuesto por el artículo 2910 del Código Civil vigente en el Estado.
 
@@ -420,9 +420,9 @@ Procederá también la rectificación cuando en el documento inscrito en el Regi
 
 #### CAPITULO XVI · DE LA CANCELACION DE LAS INSCRIPCIONES
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 1983*
-
 ###### Artículo 54o.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 1983*
 
 La cancelación es la anotación que implica la extinción total ó parcial de las inscripciones, y puede hacerse:
 
@@ -562,9 +562,9 @@ Los derechos por la prestación del servicio público del Registro, se causarán
 
 El Registro Público de la Propiedad coordinará sus actividades con la Dirección General de Catastro y la Tesorería General del Estado, tanto para la debida formación de los censos de propiedad como para la oportuna recaudación de los impuestos.
 
-*REFORMADO P.O. 04 DE MAYO DE 2018*
-
 ###### Artículo 77o.
+
+*REFORMADO P.O. 04 DE MAYO DE 2018*
 
 Para los efectos del Registro, el Estado se dividirá en nueve Distritos, a saber: El primero, en Monterrey, y comprende los Municipios de: Monterrey, Abasolo, Apodaca, Ciénega de Flores, General Escobedo, General Zuazua, Hidalgo, Mina, Pesquería, Salinas Victoria, Santa Catarina, Santiago, San Nicolás de los Garza, San Pedro Garza García, El Carmen, García y Guadalupe; el segundo, en Cadereyta Jiménez, y comprende los Municipios de: Cadereyta Jiménez, Juárez y Los Ramones; el tercero, en Linares, y comprende los Municipios de: Linares y Hualahuises; el cuarto, en Doctor Arroyo, y comprende los Municipios de: Doctor Arroyo, Aramberri, General Zaragoza y Mier y Noriega; el quinto, en Cerralvo, y comprende los Municipios de: Cerralvo, Agualeguas, Doctor González, General Treviño, Higueras, Marín, Melchor Ocampo y Paras; el sexto, en Villaldama, y comprende los Municipios de: Villaldama, Anáhuac, Bustamante, Lampazos de Naranjo, Sabinas Hidalgo y Vallecillo; el séptimo, en Montemorelos, y comprende los Municipios de: Montemorelos, Allende, General Terán y Los Rayones; el octavo, en Galeana, y comprende los Municipios de: Galeana e Iturbide, y el noveno, en China, y comprende los Municipios de: China, Doctor Coss, General Bravo, Los Aldamas y Los Herreras.
 

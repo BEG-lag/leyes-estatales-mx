@@ -31,11 +31,11 @@ II. La organización y funcionamiento del Sistema Estatal para la prevención, a
 
 III. La coordinación entre el Estado y los municipios para prevenir, atender y erradicar la violencia.
 
+###### Artículo 2.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
-
-###### Artículo 2.
 
 Sujetos a protección
 
@@ -77,9 +77,9 @@ XIII. Violencia: Es todo acto u omisión con la intención de agredir a otra per
 
 Previsión de recursos en el Presupuesto de Egresos
 
-*REFORMADO, P.O. 25 DE JUINIO DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 25 DE JUINIO DE 2025*
 
 La persona titular del Poder Ejecutivo del Estado y los Ayuntamientos deberán incluir en su presupuesto de egresos de cada ejercicio los recursos necesarios para el cumplimiento de esta Ley.
 
@@ -123,17 +123,17 @@ IV. Comunitario.
 
 V. Digital.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
-
 #### Capítulo II · De la Violencia en el ámbito familiar
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
 
 *REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
 
 Violencia en el ámbito familiar
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Es toda violencia que se da entre personas con la que exista o haya existido una relación de parentesco, matrimonio, filiación, concubinato o con la que se tenga una relación interpersonal análoga o aun no teniendo alguna de las calidades anteriores habite de manera permanente en el mismo domicilio de la persona receptora de violencia familiar.
 
@@ -161,13 +161,13 @@ Violencia en el ámbito comunitario
 
 Es la violencia ejercida por personas que no tienen relación familiar, laboral o educativa con la persona receptora de violencia y se da en lo social.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 30 DE JUNIO DE 2020*
-
 #### Capítulo VI · De la Violencia en el ámbito digital
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2020*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 30 DE JUNIO DE 2020*
 
 ###### Artículo 10 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2020*
 
 Violencia en el ámbito digital
 
@@ -265,9 +265,9 @@ P.O. 26 DE NOVIEMBRE DE 2010)
 
 ### Título Cuarto · De la Violencia hacia la mujer
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE NOVIEMBRE DE 2010*
-
 #### Capítulo Único · De la Violencia hacia la mujer
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE NOVIEMBRE DE 2010*
 
 ###### Artículo 18.
 
@@ -461,9 +461,9 @@ XII. Las demás que establezcan esta Ley y las demás establecidas en otras disp
 
 Facultades Específicas
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Las personas integrantes del Consejo Estatal tendrán facultades específicas de acuerdo a su competencia, encaminadas a prevenir, atender y
 
@@ -479,9 +479,9 @@ De la persona Titular del Poder Ejecutivo
 
 Facultades del Titular del Poder Ejecutivo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 30.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Poder Ejecutivo tendrá las siguientes facultades:
 
@@ -505,9 +505,9 @@ De la persona Titular de la Secretaría de Gobierno
 
 Facultades de la persona Titular de la Secretaría de Gobierno
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 31.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría de Gobierno tendrá las siguientes facultades:
 
@@ -527,9 +527,9 @@ De la persona Titular de la Secretaría del Nuevo Comienzo
 
 Facultades de la persona Titular de la Secretaria del Nuevo Comienzo
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 32.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría del Nuevo Comienzo tendrá las siguientes facultades:
 
@@ -553,9 +553,9 @@ De la persona Titular de la Secretaría de Seguridad y Paz
 
 Facultades de la persona Titular de la Secretaría de Seguridad y Paz
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 33.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría de Seguridad y Paz tendrá las siguientes facultades:
 
@@ -575,9 +575,9 @@ De la persona Titular de la Fiscalía General del Estado de Guanajuato
 
 Facultades de la persona Titular de la (sic) Fiscal General
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 34.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Fiscalía General del Estado de Guanajuato tendrá las siguientes facultades:
 
@@ -601,9 +601,9 @@ De la persona Titular de la Secretaría de Educación
 
 Facultades de la persona Titular de la Secretaria de Educación
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 35.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría de Educación tendrá las siguientes facultades:
 
@@ -627,9 +627,9 @@ De la persona Titular de la Secretaría de Salud
 
 Facultades de la persona Titular de la Secretaria de Salud
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 36.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría de Salud tendrá las siguientes facultades:
 
@@ -649,9 +649,9 @@ De la persona Titular de la Secretaría de la Honestidad
 
 Facultades de la persona Titular de la Secretaría de la Honestidad
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 37.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría de la Honestidad tendrá las siguientes facultades:
 
@@ -659,9 +659,9 @@ I. Implementar programas que promuevan y fortalezcan el derecho de servidores p�
 
 II. Implementar un procedimiento especializado de tratamiento cuando el servidor público sufra acoso u hostigamiento sexual en sus actividades laborales.
 
-*DEROGADA CON EL ARTICULO QUE LO INTEGRA, P.O. 26 DE NOVIEMBRE DE 2010*
-
 ##### Sección Undécima · Del Titular del Instituto de la Mujer Guanajuatense
+
+*DEROGADA CON EL ARTICULO QUE LO INTEGRA, P.O. 26 DE NOVIEMBRE DE 2010*
 
 ###### Artículo 38.
 
@@ -677,9 +677,9 @@ De la persona Titular del Instituto para el Desarrollo y Atención a las Juventu
 
 Facultades de la persona Titular del Instituto para el Desarrollo y Atención a las Juventudes del Estado de Guanajuato
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 39.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Instituto para el Desarrollo y Atención a las Juventudes del Estado de Guanajuato tendrá las siguientes facultades:
 
@@ -705,9 +705,9 @@ de la Familia del Estado de Guanajuato
 
 Facultades de la persona Titular del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 40.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato tendrá las siguientes facultades:
 
@@ -733,9 +733,9 @@ De la persona Titular de la Secretaría de las Mujeres
 
 Facultades de la persona Titular de la Secretaría de las Mujeres
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 40 Bis.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría de las Mujeres, tendrá las mismas facultades que la persona Titular del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, en el ámbito de su respectiva competencia.
 
@@ -749,9 +749,9 @@ De la persona Titular del Consejo Estatal de la Familia
 
 Facultades de la persona Titular del Consejo Estatal de la Familia
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 41.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Consejo Estatal de la Familia tendrá las siguientes facultades:
 
@@ -801,9 +801,9 @@ El Consejo Estatal celebrará sesiones ordinarias de manera cuatrimestral y extr
 
 Derecho a voz y voto y suplencias
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 44.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Todas las personas integrantes del Consejo Estatal tendrán derecho a voz y voto, a excepción de la persona integrante señalado en la fracción VIII del artículo 26 de la Ley. En caso de empate la persona titular de la presidencia tendrá voto dirimente.
 
@@ -815,9 +815,9 @@ Todas las personas integrantes del Consejo Estatal deberán contar con un suplen
 
 Invitación a las sesiones
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La presidencia del Consejo Estatal podrá invitar a participar en sus sesiones a personas o instituciones del sector público, social y privado que en razón de su actividad conozcan de asuntos de violencia, atendiendo al tema que se vaya a desarrollar en la sesión, quienes tendrán derecho a voz, pero no a voto.
 
@@ -877,9 +877,9 @@ La prevención es el conjunto de acciones, medidas y estrategias encaminadas a i
 
 Medidas de Prevención
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Las personas integrantes del Consejo Estatal considerarán como medidas de prevención:
 
@@ -915,9 +915,9 @@ III. Los servicios reeducativos integrales especializados y gratuitos a las pers
 
 Acciones y campañas para implementar una Cultura de Paz
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 52.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Las personas integrantes del Sistema Estatal, para el desarrollo de una cultura de paz, llevarán a cabo las siguientes acciones y campañas, de conformidad con el Programa Estatal:
 
@@ -937,9 +937,9 @@ V. La promoción de la igualdad.
 
 Autoridades para la Atención de la Violencia
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 La atención de la violencia corresponde, dentro de sus respectivos ámbitos de competencia, a las autoridades siguientes:
 
@@ -953,17 +953,17 @@ IV. A la Fiscalía General del Estado de Guanajuato.
 
 Las autoridades a que se refiere este artículo deberán celebrar convenios y protocolos de derivación y atención conjunta.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
-
 #### Capítulo II · De la atención a las personas receptoras y generadoras de violencia
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
 
 *REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
 
 Atención a personas receptoras y generadoras de violencia
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Las autoridades a las que se refiere el artículo anterior deberán atender a las personas receptoras y generadoras de violencia de conformidad con sus atribuciones previstas en la Ley y demás disposiciones jurídicas aplicables. Sus servicios serán gratuitos.
 
@@ -975,9 +975,9 @@ Las autoridades a las que se refiere el artículo anterior deberán atender a la
 
 Infraestructura
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Las autoridades a que se refiere el artículo 53 deberán contar con espacios diferenciados para la atención a las personas receptoras de violencia y para la rehabilitación de las personas generadoras de violencia, que garanticen la privacidad y la atención por separado a mujeres y a hombres.
 
@@ -993,9 +993,9 @@ Las autoridades a que se refiere el artículo 53 deberán contar con espacios di
 
 Personal de las autoridades competentes para la atención de la violencia
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Las autoridades a las que se refiere el artículo 53 contarán con personal debidamente capacitado y especializado en las materias relacionadas con la atención que brinden, así como con el perfil y aptitudes adecuados para la atención y el tratamiento de los casos de violencia.
 
@@ -1007,9 +1007,9 @@ El personal de las autoridades competentes para la atención de la violencia deb
 
 Capacitación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 58 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Tratándose de violencia de género, la capacitación del personal incluirá además, como mínimo, los siguientes aspectos formativos en:
 
@@ -1037,25 +1037,25 @@ X. Técnicas de orientación civil y penal, y en caso de litigio.
 
 El Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato y la Secretaría de las Mujeres podrán brindar al personal municipal competente para la atención de la violencia la capacitación para la prevención, atención y erradicación de la violencia, así como su actualización.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2014*
-
 ###### Articulo 58 Ter.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2014*
 
 Atención femenina
 
 Cuando la persona víctima de violencia sea del género femenino, preferentemente deberá ser atendida por una persona del mismo género.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
-
 #### Capítulo III · Atribuciones de las autoridades competentes para la atención de la violencia
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
 
 *REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
 
 Atribuciones de las autoridades Competentes para la atención de la violencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Las autoridades a las que se refiere el artículo 53 tendrán las siguientes atribuciones:
 
@@ -1087,9 +1087,9 @@ El seguimiento a que se refiere la fracción III de este artículo, consiste en 
 
 Facultades del personal de las autoridades competentes para la atención de la violencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 El personal de las autoridades a las que se refiere el artículo 53 tendrán (sic) las siguientes facultades:
 
@@ -1127,21 +1127,21 @@ Estas facultades podrán ser delegadas a excepción de las señaladas en las fra
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
-
 #### Capítulo IV · De los Servicios para las personas receptoras y generadoras de violencia
 
 *REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
 
 ##### Sección Primera · De la Atención a las Personas Receptoras de Violencia
 
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
+
 *REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
 
 Atención
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 La atención de las personas receptoras de violencia debe iniciarse con la evaluación del impacto psicológico y del riesgo que sufra para estar en posibilidad de que el personal de las autoridades a las que se refiere el artículo 53 tome las mejores medidas para su protección.
 
@@ -1149,17 +1149,17 @@ Por cada persona receptora de violencia se abrirá un expediente, que deberá co
 
 Representación Jurídica
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 La representación jurídica de las personas receptoras de violencia con restricción a la capacidad de ejercicio y tengan conflicto de intereses con quien ejerza la patria potestad o la tutela, se ejercerá en los términos de las disposiciones aplicables.
 
 Resguardo de las Personas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Las autoridades a las que se refiere el artículo 53 podrán acordar en cualquier momento el resguardo de personas en refugios, en los siguientes casos:
 
@@ -1169,17 +1169,17 @@ I. Cuando lo solicite la persona receptora de violencia, por sí misma o por con
 
 II. Cuando se trate de personas que carezcan de capacidad de ejercicio y exista conflicto de intereses entre éste y quien ejerza la patria potestad o la tutela, para salvaguardar su integridad, debiendo promover la medida legal conducente dentro de los cinco días siguientes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
-
 ##### Sección Segunda · De los Servicios para la Rehabilitación de las Personas Generadoras de Violencia
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE AGOSTO DE 2019*
 
 *REFORMADO SU ACÁPITE, P.O. 1 DE AGOSTO DE 2019*
 
 Rehabilitación
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 Las personas generadoras de violencia tienen derecho a obtener la asistencia adecuada e integrarse nuevamente a la sociedad, sin perjuicio de las responsabilidades de carácter penal. Estarán obligados a recibir la asistencia referida cuando esta situación sea ordenada por determinación judicial, sin perjuicio de que las personas generadoras de violencia puedan solicitarla de manera voluntaria.
 
@@ -1187,9 +1187,9 @@ Las personas generadoras de violencia tienen derecho a obtener la asistencia ade
 
 Tipos de servicios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE AGOSTO DE 2019*
 
 Las personas generadoras de violencia tienen derecho a los servicios siguientes:
 
@@ -1207,9 +1207,9 @@ II. Información jurídica sobre las consecuencias legales de sus conductas.
 
 Creación de los Refugios
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona Titular del Poder Ejecutivo del Estado y los ayuntamientos, para salvaguardar a las personas receptoras de violencia, podrán:
 
@@ -1301,9 +1301,9 @@ Las autoridades, dependencias e instituciones señaladas en esta ley deberán co
 
 Responsabilidades
 
-*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2019*
 
 El personal de las autoridades a las que se refiere el artículo 53, de los refugios y en general cualquier servidor público que no actúe con la diligencia debida en el cumplimiento de las obligaciones que esta Ley les impone, serán sancionados de acuerdo con la Ley de Responsabilidades Administrativas para el Estado de Guanajuato, sin menoscabo de las acciones penales, civiles o cualquier otra que se derive de su incumplimiento.
 

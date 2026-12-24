@@ -723,9 +723,9 @@ La dependencia, funcionario o empleado que preste el servicio por el cual se pag
 
 El funcionario o empleado público que preste algún servicio por el que se cause un derecho, en contravención a lo dispuesto en los Artículos anteriores, será solidariamente responsable de su pago, sin perjuicio de las sanciones que procedan y destitución de su cargo sin responsabilidad para el Municipio.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
 Los derechos de alumbrado público se cubrirán conforme a la tarifa que se establezca en la Ley de Ingresos del Municipio de Asientos, Aguascalientes, relativa al Ejercicio Fiscal de que se trate; los importes que resulten serán recaudados por conducto de la Comisión Federal de Electricidad, en términos del convenio que al efecto se suscriba, adicionando su monto en las facturas de los consumidores.
 
@@ -1175,9 +1175,9 @@ Contra la revocación de licencias, no procederá el recurso de que establece es
 
 #### CAPÍTULO III · Del Recurso de Revocación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
 
 En contra de los actos y procedimientos precisados en el Artículo siguiente, y que emanen de las autoridades fiscales del Municipio, sólo procederá el recurso administrativo de revocación; sin embargo, el afectado podrá optar entre interponer el recurso a que se refiere este Capítulo, o demandar su nulidad ante la Sala Administrativa, siguiendo el procedimiento establecido para ese efecto, en la Ley del Procedimiento Contencioso Administrativo del Estado.
 

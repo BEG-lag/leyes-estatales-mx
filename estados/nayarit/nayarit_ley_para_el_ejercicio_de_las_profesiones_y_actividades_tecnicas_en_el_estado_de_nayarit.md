@@ -277,9 +277,9 @@ O).- Las demás que sus Estatutos les señalen.
 
 Se entiende por servicio social el trabajo de carácter temporal que, oneroso o gratuito ejecuten o presten los estudiantes en intereses de la sociedad y del Estado.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 3 DE OCTUBRE DE 2022*
 
 Todas las y los estudiantes de las profesiones o actividades técnicas a que se refiere esta Ley, que no estén legalmente impedidos, deberán prestar su servicio social en los términos de esta Ley.
 

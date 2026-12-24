@@ -25,9 +25,9 @@ pending_reforms:
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018*
 
 Las disposiciones contenidas en la presente ley son de orden público e interés social y tienen por objeto establecer las bases y procedimientos para prevenir la violencia en las familias; asistir y atender integralmente a las personas receptoras de la violencia familiar y, en su caso, promover los tratamientos y las sanciones de las personas generadoras de la misma, de conformidad con las disposiciones jurídicas correspondientes, con el fin de erradicar la violencia familiar en el estado.
 
@@ -35,17 +35,17 @@ Se reconoce la diversidad de los tipos de familias, por lo que se deberán consi
 
 La unidad familiar, la igualdad de género, la igualdad de derechos y deberes de los cónyuges o de la pareja, de las hijas y de los hijos; así como la protección de las niñas, niños y adolescentes, de las mujeres, de las personas con discapacidad y de las personas adultas mayores, constituyen principios fundamentales para la aplicación e interpretación de esta ley.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018*
 
 Las autoridades de la administración pública estatal y de los municipios del estado de Coahuila de Zaragoza, en el ámbito de sus respectivas competencias, deberán instrumentar políticas públicas coordinadas, bajo un enfoque de derechos humanos, para la prevención, asistencia y atención de la violencia familiar, como elemento indispensable para el desarrollo de las niñas, niños y adolescentes, de las mujeres, de las personas con discapacidad y de las personas adultas mayores.
 
 Los bienes jurídicos tutelados por la presente ley son: la integridad, la preservación y el desarrollo integral de todas las personas integrantes de las familias.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018*
 
 Ninguna forma de maltrato se encuentra justificada con motivo de la educación o formación de alguna de las y los integrantes de la familia.
 
@@ -59,9 +59,9 @@ La participación jurídica del Estado en la familia tendrá por propósito gara
 
 La atención especializada que se proporcione en materia de violencia familiar por cualquier institución, ya sea pública o privada, no contará entre sus criterios con patrones estereotipados de comportamiento, ni prácticas sociales y culturales basadas en conceptos discriminatorios o de subordinación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2020*
 
 Las funciones de atención, prevención, erradicación y sanción, se realizarán en los ámbitos de su competencia, por las instituciones siguientes:
 
@@ -125,9 +125,9 @@ V. La Fiscalía General del Estado.
 
 Para el cabal cumplimiento de los objetivos de esta Ley, las instituciones señaladas en este artículo dispondrán y programarán las acciones necesarias, con sus propias estructuras administrativas, humanas, presupuestales y operativas. Igualmente, dichas instituciones, remitirán mensualmente los informes que, en términos de esta Ley, recaben sobre los probables casos de violencia familiar que sean de su conocimiento, a la Secretaría Ejecutiva de la Junta Directiva para la Prevención, Asistencia y Atención de la Violencia Familiar en el Estado, para los efectos de recopilación, diagnóstico, programación y seguimiento de acciones.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Para los efectos de esta ley, la Procuraduría de la Familia, las Delegaciones de la misma y las Unidades de Atención, podrán actuar con el carácter de autoridades para decretar custodias de emergencia; separaciones provisionales o preventivas del seno familiar; medidas de apremio; prohibición para ir a lugar determinado o residir en él; imponer sanciones administrativas y en los demás casos en que la ley les autorice.
 
@@ -345,9 +345,9 @@ Estos Consejos Regionales tendrán las mismas características del Consejo Estat
 
 Los Consejos Regionales, previa convocatoria de las Delegaciones de la Procuraduría de la Familia, se reunirán una vez al mes para atender los asuntos de su competencia.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 La Procuraduría con la asistencia de la Junta Directiva, creará en cada cabecera municipal una o más Unidades de Atención, según sea necesario, para la Prevención, Atención y Asistencia de la Violencia Familiar, las que deberán contar con los recursos necesarios para el cumplimiento de sus funciones.
 
@@ -461,9 +461,9 @@ II. Tomarán en cuenta el interés superior de las personas receptoras de violen
 
 ##### SECCION PRIMERA · DISPOSICIONES COMUNES
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 Es deber del Estado y sus autoridades resguardar a la familia como un espacio de afecto, seguridad y desarrollo, a cuyo efecto deberá implementar todas las medidas indispensables para impedir que en su seno se produzca cualquier forma de maltrato que afecte a sus miembros, así mismo brindará particular atención a las niñas, niños y adolescentes, a las mujeres, a las personas con discapacidad o de las personas adultas mayores, evitando que sean víctimas de la violencia familiar.
 
@@ -513,9 +513,9 @@ XIV. Llevar registro de los casos de violencia familiar que tengan lugar en los 
 
 XV. Las demás que establezcan las leyes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde a la Secretaría de Inclusión y Desarrollo Social:
 
@@ -577,9 +577,9 @@ VI. Y las demás que les confieran las leyes.
 
 ##### SECCION TERCERA · DE LA ASISTENCIA Y ATENCIÓN
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2020*
 
 La atención especializada que se proporcione en materia de violencia familiar, por las Unidades de Atención o por cualquier institución de la administración pública o del sector privado, tendrá por objeto la protección de la integridad física y mental de la víctima receptora de la violencia familiar, así como la reeducación, respecto a quien la provoca en la familia, respetando la dignidad y las diferentes opiniones de las partes involucradas, a través de acciones de tipo:
 
@@ -591,9 +591,9 @@ III. Protector: Para garantizar la integridad, seguridad física y jurídica de 
 
 Del mismo modo, la intervención integral estará libre de prejuicios de género, raza, condición socioeconómica, religión o credo, nacionalidad o de cualquier otro tipo, y no contará entre sus criterios con patrones estereotipados de comportamiento o prácticas sociales y culturales basadas en conceptos de inferioridad o de subordinación entre las personas; y se basará en modelos psicoterapéuticos adecuados y específicos para personas con perfiles definidos, así como en programas susceptibles de evaluación.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 26 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
 
 Los servidores públicos del ámbito estatal o municipal, que por razón del puesto que desempeñan, de manera directa o indirecta, intervenga con una persona que manifieste ser víctima receptora de la violencia familiar, deberán:
 
@@ -657,9 +657,9 @@ V. Vigilar y garantizar el cumplimiento de esta ley, de conformidad con las atri
 
 VI. Las demás que establecen las leyes.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Corresponde a la Fiscalía General del Estado:
 
@@ -745,9 +745,9 @@ XXI. Solicitar al órgano jurisdiccional competente, las medidas preparatorias, 
 
 XXII. Canalizar a las víctimas de delitos resultantes de violencia familiar a los hospitales de la Secretaría de Salud, cuando se requiera.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2020*
 
 Corresponde a la Secretaría de Seguridad Pública:
 
@@ -793,9 +793,9 @@ X. Llevar un registro puntual de los casos de violencia familiar que se atienden
 
 XI. Las demás que establezcan las leyes.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
 
 Corresponde a los Ayuntamientos del Estado:
 
@@ -811,9 +811,9 @@ V. Difundir, en el ámbito de su competencia, el contenido y alcance de la prese
 
 #### CAPITULO III · DE LAS ACCIONES PRIVADAS
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 El Estado incentivará todas las iniciativas del sector privado y social, con miras a la creación de centros o establecimientos de asistencia, habilitación y rehabilitación para niñas, niños y adolescentes, mujeres, personas con discapacidad y de personas adultas mayores, que sufran violencia familiar.
 
@@ -831,9 +831,9 @@ El personal que atienda y dirija los centros o establecimientos, deberá reunir 
 
 Corresponderá al ente regulador, asegurar la orientación y capacitación del personal y la supervisión y certificación de los citados centros y establecimientos.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 El ingreso de las niñas, niños y adolescentes, mujeres, personas con discapacidad y de personas adultas mayores a los centros o establecimientos, deberá ser objeto de un estudio socio-psicológico previo, del que deberá llevarse un seguimiento. En la atención y tratamiento se procurará mantener permanentemente la relación con los familiares del ingresado.
 
@@ -869,17 +869,17 @@ El impulso y dirección de los procesos o procedimientos corresponde a quienes d
 
 Los órganos del Poder Judicial, del Ministerio Público, Registros y demás autoridades y funcionarios del Estado, prestarán gratuitamente los oficios legales de su cargo a los instructores de los procesos o procedimientos, en cualquier acto o diligencia en que sea necesario contar con constancias o copias certificadas.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
 
 A fin de buscar mecanismos eficaces que permitan atender a las personas víctimas de violencia familiar y apoyar especialmente a aquellas en mayor condición de vulnerabilidad, y ante la necesidad de adoptar estrategias integrales para prevenir, atender, sancionar y erradicar la violencia familiar, en la esfera de la procuración y administración de justicia, se proporcionará la asesoría y acompañamiento jurídico, por parte de la abogada victimal adscrita al Centro de Justicia y Empoderamiento de las Mujeres, quien podrá tener la representación legal de las víctimas cuando no cuenten con los medios económicos suficientes para contratar una o un defensor particular.
 
 La representación legal que se proporcione a las víctimas, consistirá en el patrocinio y asesoría legal especializada, en asuntos del fuero común, en materia penal, civil, familiar y laboral.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 En todo lo que no se oponga a las normas especiales de esa ley, son aplicables las disposiciones del Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza y la Ley para la Familia, vigentes.
 
@@ -887,9 +887,9 @@ En todo lo que no se oponga a las normas especiales de esa ley, son aplicables l
 
 MATERIA DE VIOLENCIA FAMILIAR
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Para el conocimiento de los conflictos en materia de violencia familiar en las vías de mediación y conciliación, podrán ser competentes las Unidades de Atención.
 
@@ -903,9 +903,9 @@ En los lugares en que no fuese posible contar con una persona especialista dentr
 
 En los conflictos en materia de violencia familiar, será competente por razón del territorio, la Unidad de Atención en que resida la persona receptora de la violencia.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 Cuando la controversia en materia de violencia familiar amerite la intervención del órgano jurisdiccional; será competente para conocer de ella los Jueces de Primera Instancia en Materia Familiar en los términos previstos por la Ley Orgánica del Poder Judicial y del Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza vigente.
 
@@ -915,9 +915,9 @@ Cuando la controversia en materia de violencia familiar amerite la intervención
 
 En la tramitación y resolución de los procesos y procedimientos de violencia familiar, rigen los principio de oficio, de gratuidad, de reserva, de confidencialidad, de mejor interés de la persona receptora de violencia familiar, de inmediación, de breve trámite y de oralidad.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 Los órganos encargados del conocimiento de los asuntos de violencia familiar, dictarán las medidas que estimen convenientes con prevalencia del interés superior de la víctima. Así mismo, están obligados a investigar la verdad de los conflictos que se les plantean, mediante la práctica de las diligencias probatorias que consideren necesarias. Además de los medios de prueba establecidos por el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza vigente, podrán utilizarse cualquiera otro medio probatorio no prohibido por la ley. Las pruebas serán apreciadas conforme a las reglas de la sana crítica.
 
@@ -939,9 +939,9 @@ Las diligencias sobre notificaciones y citatorios podrán practicarse según las
 
 #### CAPITULO IV · DEL IMPULSO INICIAL DE LOS PROCESOS Y PROCEDIMIENTOS
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 Toda persona que sufra violencia familiar, cuando esta no revista carácter judicial, podrá requerir los servicios de las Unidades de Atención. Si la violencia familiar amerita la intervención de un órgano jurisdiccional, la petición se formulará en los términos previstos por el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza vigente para la tramitación de los procesos en caso de violencia familiar.
 
@@ -975,25 +975,25 @@ Cualquier persona, funcionario o institución obligados a suministrar informaci�
 
 Las informaciones falsas proporcionadas por particulares, darán lugar a la imposición de una multa equivalente a la mínima prevista en esta ley.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Las dependencias de la Fiscalía General del Estado y de la Procuraduría de la Familia, particularmente encargadas de los asuntos de violencia familiar, contarán con un sistema especial de comunicación telefónica denominado “Línea Directa para Situaciones de Violencia Familiar”, a través del cual todas las personas e instituciones podrán informar sobre los casos de que tengan conocimiento, a cualquier hora del día o de la noche y cualquier día de la semana.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2020*
-
 #### CAPITULO V · ÓRDENES Y MEDIDAS DE PROTECCIÓN
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2020*
 
 ###### Artículo 60.
 
+*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
+
 Toda autoridad administrativa, director o administrador de un hospital u otra institución de salud pública o privada, director de escuela o maestro, podrá asumir la protección de niñas, niños y adolescentes, mujeres, personas con discapacidad o de personas adultas mayores, cuando tenga motivo razonable para creer que ha sido víctima de violencia familiar. Esta protección no podrá exceder de 36 horas, excepción hecha de que por cualquier medio se produzca la intervención de un Juez de lo Familiar, en cuyos casos se estará a lo que éste disponga.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Los Juzgados de lo Familiar o la Procuraduría de la Familia a través de su titular, o por conducto de sus Delegados o titulares de las Unidades de Atención, en caso de urgencia, informados de una situación de violencia familiar o requeridos al efecto, adoptarán las medidas que estimen convenientes, según la gravedad del caso, incluyendo la hospitalización y el tratamiento médico de la persona receptora de la violencia.
 
@@ -1017,9 +1017,9 @@ La entrevista podrá practicarse en la escuela, pública o privada, en los hospi
 
 Quien tiene a su cargo la sustanciación de un proceso o procedimiento de violencia familiar, cuando considere necesaria la protección de los derechos de la persona receptora de la violencia, antes o durante la tramitación de aquellos, podrá decretar de oficio o a petición de parte, las medidas cautelares o tutelares que estime convenientes, las cuales se ordenarán sin más trámite y sin necesidad de prestar caución, cuando tenga justo motivo.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 64 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2020*
 
 Las órdenes o medidas de protección vinculadas a casos de violencia familiar se aplicarán en los términos y condiciones que se establecen en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Coahuila de Zaragoza y las demás disposiciones aplicables.
 
@@ -1043,9 +1043,9 @@ IV. Ordenar el reintegro al domicilio a petición de quien debió salir del mism
 
 En todos estos casos deberá establecerse la duración de la medida, en vista a la determinación definitiva que habrá de adoptarse.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 La Procuraduría de la Familia proveerá de servicios de protección, directamente o mediante contratos o acuerdos con organismos e instituciones que los presten, a las niñas, niños y adolescentes, mujeres, personas con discapacidad o de las personas adultas mayores, que estén en riesgo sustancial de ser víctimas de la violencia familiar y no tengan domicilio o persona que se haga cargo de su cuidado.
 
@@ -1099,15 +1099,15 @@ Quien sufra violencia familiar en cualquiera de las modalidades previstas por el
 
 En los lugares donde no resida Juez en materia Familiar, los Jueces de Primera Instancia en materia Civil, asumirán plenamente la competencia de aquellos para la recepción de la denuncia, el conocimiento de los hechos y la resolución del conflicto.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 Cuando la persona afectada fuere niña, niño o adolescente, persona con discapacidad o adulta mayor, los hechos deberán ser denunciados por sus representantes legales, por el Ministerio Público, por el Procurador de la Familia, por sus Delegados o por quienes presidan las Unidades de Atención.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 Los procesos en los casos de violencia familiar se tramitarán en la forma y términos previstos por el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza vigente.
 
@@ -1137,9 +1137,9 @@ Interpuesta la revisión por escrito en el que se expresarán agravios y decreta
 
 El Delegado de la Procuraduría de la Familia calificará la procedencia del recurso y acto seguido dentro de los tres días siguientes lo resolverá de plano.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 En los casos de las resoluciones dictadas por los Jueces de Primera Instancia en materia Familiar, los recursos procedentes serán los que establece el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza vigente y de ellos conocerán las autoridades judiciales en los términos de la Ley Orgánica del Poder Judicial del Estado.
 

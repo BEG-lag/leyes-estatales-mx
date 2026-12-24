@@ -51,11 +51,11 @@ II. La práctica de auditorías sobre el desempeño para verificar el grado de c
 
 La fiscalización de la Cuenta Pública tiene el objeto establecido en esta Ley y se llevará a cabo conforme a los principios de legalidad, definitividad, imparcialidad y confiabilidad.
 
+###### Artículo 4.
+
 *Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
-###### Artículo 4.
 
 Para efectos de esta Ley, se entenderá por:
 
@@ -161,9 +161,9 @@ La información contenida en los Informes Generales, Informes Específicos e Inf
 
 La fiscalización de la Cuenta Pública que realiza la Auditoría Superior del Estado se lleva a cabo de manera posterior al término de cada ejercicio fiscal, una vez que el programa anual de auditoría esté aprobado y publicado en su página de internet; tiene carácter externo y por lo tanto se efectúa de manera independiente y autónoma de cualquier otra forma de control o fiscalización que realicen los Órganos Internos de Control.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 7.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 A falta de disposición expresa en esta Ley, se aplicarán en forma supletoria y en lo conducente, la Ley Federal de Presupuesto y Responsabilidad Hacendaria; la Ley General de Contabilidad Gubernamental; la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios; la Ley de Coordinación Fiscal; la Ley General de Responsabilidades Administrativas; Ley General del Sistema Nacional Anticorrupción; la legislación en materia de responsabilidades administrativas; la Ley del Sistema Anticorrupción del Estado de Chiapas; la Ley de Ingresos del Estado y las de los Municipios; el Código de la Hacienda Pública para el Estado de Chiapas; el Código Fiscal Municipal; la Ley de Presupuesto, Contabilidad y Gasto Público Municipal; la Ley de Procedimientos Administrativos para el Estado de Chiapas y el Presupuesto de Egresos del Estado y los Municipios, así como las disposiciones relativas del derecho común estatal, sustantivo y procesal, estos últimos en ese orden.
 
@@ -171,9 +171,9 @@ A falta de disposición expresa en esta Ley, se aplicarán en forma supletoria y
 
 La Auditoría Superior del Estado deberá emitir los criterios relativos a la ejecución de auditorías, mismos que deberán sujetarse a las disposiciones establecidas en la presente Ley y publicarse en el Periódico Oficial.
 
-(Adición publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020) (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 8 Bis.
+
+(Adición publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020) (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 La Auditoría Superior del Estado tendrá las siguientes atribuciones:
 
@@ -233,9 +233,9 @@ Cuando derivado de la complejidad de los requerimientos de información formulad
 
 La información solicitada deberá acompañarse de los anexos, estudios soporte, memorias de cálculo y demás documentación soporte relacionada con la solicitud, en original y/o copias certificadas, mismas que también deberán presentar en archivos magnéticos.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 10.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Auditoría Superior del Estado a través de sus áreas competentes, podrá imponer multas, conforme a lo siguiente:
 
@@ -261,9 +261,9 @@ La negativa a entregar información a la Auditoría Superior del Estado, así co
 
 Cuando los Servidores Públicos y las personas físicas y morales, públicas o privadas aporten información falsa, serán sancionados penalmente.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 12.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 El contenido del Informe de Avance de Gestión Financiera se referirá a los programas a cargo de los Entes Públicos, para conocer el grado de cumplimiento de los objetivos, metas y satisfacción de necesidades en ellos proyectados y contendrá:
 
@@ -279,9 +279,9 @@ El Informe de Avance de Gestión Financiera deberá presentarse ante la Auditor�
 
 La Auditoría Superior del Estado realizará un análisis del Informe de Avance de Gestión Financiera 30 días hábiles posteriores a la fecha de su presentación y lo entregará a la Comisión.
 
-(Adición publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020)
-
 ###### Artículo 12 Bis.
+
+(Adición publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020)
 
 Los Ayuntamientos deberán remitir a la Auditoría Superior del Estado, los avances mensuales de la Cuenta Pública, en los términos que establece la Ley de Presupuesto, Contabilidad y Gasto Público Municipal.
 
@@ -291,11 +291,11 @@ En caso de incumplimiento le será requerido, para que en un término no mayor d
 
 #### Capítulo I · De la Fiscalización de las Cuentas Públicas
 
+###### Artículo 13.
+
 *Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
-###### Artículo 13.
 
 Las cuentas públicas del Estado y municipios serán presentadas a más tardar el día treinta del mes de abril del año siguiente al del ejercicio de que se trate, puede ser de manera física o por Medios Electrónicos.
 
@@ -359,9 +359,9 @@ II. Recomendaciones.
 
 La Mesa Directiva del Congreso turnará, a más tardar en dos días hábiles, contados a partir de su recepción, la Cuenta Pública a la Comisión. Esta Comisión tendrá el mismo plazo para turnarla a la Auditoría Superior del Estado.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 17.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Para la fiscalización de la Cuenta Pública, la Auditoría Superior del Estado tendrá las atribuciones siguientes:
 
@@ -433,15 +433,15 @@ XIX. Imponer las multas correspondientes por incumplimiento a sus requerimientos
 
 XX. Las demás que le sean conferidas por esta Ley o cualquier otro ordenamiento para la fiscalización de la Cuenta Pública.
 
-(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 17 Bis.
+
+(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 Los procesos de fiscalización a que hace referencia esta Ley, podrán ser realizados por la Auditoría Superior del Estado de manera presencial o por Medios Electrónicos a través de las herramientas tecnológicas y de conformidad con los lineamientos, manuales y demás normas que al efecto se emitan.
 
-(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 17 Ter.
+
+(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 La Auditoría Superior del Estado contará con un Buzón Digital, a través del cual, de manera enunciativa más no limitativa, realizará la notificación de solicitudes de información, órdenes de Auditoría, requerimientos, actas de Auditoría e informes, así como, en su caso, cualquier acto que se emita, los cuales constarán en Documentos Electrónicos.
 
@@ -449,9 +449,9 @@ Por su parte, las Entidades Fiscalizadas presentarán solicitudes y/o darán ate
 
 Los procedimientos a que se refieren los párrafos anteriores se harán constar en Expedientes Digitales.
 
-(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 17 Quater.
+
+(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 Las disposiciones legales relativas al procedimiento de Fiscalización Superior, serán aplicables al que se realice a través de Medios Electrónicos, sin perjuicio de que de manera particular se esté a lo siguiente:
 
@@ -473,9 +473,9 @@ Con el objeto de cumplir en tiempo y forma con los plazos y términos establecid
 
 Las Entidades Fiscalizadas a las que se les formule a través de Medios Electrónicos solicitudes de información, órdenes de Auditoría, requerimientos, actas de Auditoría e informes, así como cualquier acto que se emita o que la ley les obligue a presentar, tendrán la obligación de proporcionarlos dentro del plazo que se les requiera, contados a partir de que la Notificación Digital surta sus efectos.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 18.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Durante la práctica de auditorías, la Auditoría Superior del Estado podrá convocar a las Entidades Fiscalizadas a reuniones de trabajo para la revisión de los resultados preliminares y/o para las demás del ejercicio de sus funciones.
 
@@ -501,9 +501,9 @@ En caso de que la Auditoría Superior del Estado considere que las Entidades Fis
 
 Se Deroga
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 22.
+
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 La Auditoría Superior del Estado podrá solicitar y revisar, de manera casuística y concreta, información y documentación de ejercicios anteriores al de la Cuenta Pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la Cuenta Pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación, contenidos en el Presupuesto de Egresos en revisión abarque para su ejecución y pago diversos ejercicios fiscales o se trate de Auditorías sobre el desempeño. Las observaciones, incluyendo las acciones y recomendaciones que la Auditoría Superior del Estado emita, sólo podrán referirse al ejercicio de los recursos públicos de la Cuenta Pública en revisión. Lo anterior, sin perjuicio de que, de encontrar en la revisión que se practique presuntas responsabilidades a cargo de servidores públicos o particulares, correspondientes a otros ejercicios fiscales, se dará vista a la unidad administrativa a cargo de las investigaciones de la Auditoría Superior del Estado para que proceda a formular los informes de presunta responsabilidad administrativa y/o promociones de responsabilidad administrativa sancionatoria, así como las denuncias penales correspondientes.
 
@@ -511,9 +511,9 @@ La Auditoría Superior del Estado podrá solicitar y revisar, de manera casuíst
 
 La Auditoría Superior del Estado tendrá acceso a contratos, convenios, documentos, datos, libros, archivos y documentación justificativa y comprobatoria relativa al ingreso, gasto público y cumplimiento de los objetivos de los programas de los Entes Públicos, así como a la demás información que resulte necesaria para la revisión y fiscalización de la Cuenta Pública siempre que al solicitarla se expresen los fines a que se destine dicha información.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 24.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Los órganos internos de control deberán colaborar con la Auditoría Superior del Estado en lo que concierne al fortalecimiento de las acciones de control interno, prevención y corrección, así como en la revisión de la Cuenta Pública, debiendo establecer una coordinación entre ambos a fin de garantizar el debido intercambio de información que al efecto se requiera, y otorgar las facilidades que permitan a los auditores llevar a cabo el ejercicio de sus funciones, estando obligados a mantener la reserva o confidencialidad, en términos de las disposiciones aplicables. Asimismo, deberán proporcionar la documentación que les solicite la Auditoría Superior del Estado sobre los resultados de la fiscalización que realicen o cualquier otra que se les requiera, para realizar la auditoría correspondiente.
 
@@ -567,9 +567,9 @@ A solicitud de la Comisión o de la mesa directiva del Congreso, el Auditor Supe
 
 Lo anterior, sin que se entienda para todos los efectos legales como una modificación al Informe General.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 34.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 El Informe General contendrá como mínimo:
 
@@ -591,9 +591,9 @@ VIII. La demás información que se considere necesaria.
 
 #### Capítulo III · De los Informes Individuales
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 35.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Los Informes Individuales de auditoría que concluyan durante el periodo respectivo deberán ser entregados al Congreso, por conducto de la Comisión, el último día hábil de los meses de junio y octubre, y a más tardar el 20 de febrero del año siguiente al de la presentación de la Cuenta Pública.
 
@@ -639,9 +639,9 @@ En cuanto a las denuncias penales formuladas ante la Fiscalía o las autoridades
 
 #### Capítulo IV · De las Acciones y Recomendaciones derivadas de la Fiscalización
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 39.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 El Titular de la Auditoría Superior del Estado enviará a las Entidades Fiscalizadas, dentro de un plazo de diez días hábiles siguientes a que haya sido entregado al Congreso, el informe individual que contenga las acciones y las recomendaciones que les correspondan, para que, en un plazo de treinta días hábiles, presenten la información y realicen las consideraciones pertinentes.
 
@@ -675,21 +675,21 @@ VI. Mediante las denuncias de hechos, hará del conocimiento de la Fiscalía, la
 
 VII. Por medio de la denuncia de juicio político, hará del conocimiento del Congreso la presunción de actos u omisiones de los Servidores Públicos a que se refiere el artículo 110 fracción I de la Constitución Política del Estado Libre y Soberano de Chiapas, que redunde en perjuicio de los intereses públicos fundamentales o de su buen despacho, a efecto de que se substancie el procedimiento y resuelva sobre la responsabilidad política correspondiente.
 
-(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 40 Bis.
+
+(Se adiciona mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 En los casos en que, una vez agotado el proceso de solventación, los pliegos de observaciones que mantengan un monto persistente que no exceda de mil veces el valor diario de la Unidad de Medida y Actualización en la fecha en que se cometa la infracción, serán remitidos por la Auditoría Superior del Estado a los Órganos Internos de Control o quienes ejerzan esta función en las Entidades Fiscalizadas, a efecto de que instrumenten el procedimiento de responsabilidad respectivo, debiendo estos últimos informar a la Unidad de Asuntos Jurídicos de la Auditoría Superior del Estado el inicio, seguimiento y resultado de su procedimiento.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 41.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Auditoría Superior del Estado deberá pronunciarse en un plazo máximo de ciento veinte días hábiles, contados a partir del vencimiento de los treinta días hábiles que establece el artículo 39 de esta Ley, sobre las respuestas emitidas por las Entidades Fiscalizadas, en caso de no hacerlo, se tendrán por atendidas las acciones y recomendaciones.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 42.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Antes de emitir sus recomendaciones, la Auditoría Superior del Estado analizará con las Entidades Fiscalizadas los resultados que dan motivo a las mismas. En las reuniones de resultados finales las Entidades Fiscalizadas a través de sus representantes o enlaces suscribirán conjuntamente con el personal de las áreas auditoras correspondientes de la Auditoría Superior del Estado, las Actas en las que consten los términos de las recomendaciones que, en su caso, sean acordadas y los mecanismos para su atención. Lo anterior, sin perjuicio de que la Auditoría Superior del Estado podrá emitir recomendaciones en los casos en que no logre acuerdos con las Entidades Fiscalizadas.
 
@@ -697,11 +697,11 @@ La información, documentación o consideraciones aportadas por las Entidades Fi
 
 Dentro de los treinta días hábiles posteriores a la conclusión del plazo a que se refiere el artículo que antecede, la Auditoría Superior del Estado enviará al Congreso por conducto de la Comisión, un reporte final sobre las recomendaciones correspondientes a las Cuentas Públicas en revisión, detallando la información a que se refiere el párrafo anterior.
 
+###### Artículo 43.
+
 *Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
-###### Artículo 43.
 
 La Auditoría Superior del Estado, podrá promover, en el momento en que cuente con los elementos necesarios, el informe de presunta responsabilidad ante el Tribunal; así como la denuncia de hechos ante la Fiscalía; la denuncia de juicio político ante el Congreso, o las promociones de responsabilidad administrativa sancionatoria ante el Órgano Interno de Control competente, en los términos del Título Quinto de esta Ley y en lo que disponga la Ley de Responsabilidades Administrativas para el Estado de Chiapas.
 
@@ -733,9 +733,9 @@ La aprobación del dictamen no suspende el trámite de las acciones promovidas p
 
 #### Capítulo I · De la Fiscalización del Gasto Federalizado
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 47.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Auditoría Superior del Estado fiscalizará, conforme al programa anual de auditoría aprobado, el cual deberá remitir al Ejecutivo del Estado para su publicación en el Periódico Oficial, y en su caso en coordinación con la Auditoría Superior de la Federación, los recursos federales que administren o ejerzan el Estado y los municipios; asimismo, fiscalizará los recursos federales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, mandatos, fondos o cualquier otra figura jurídica, sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero.
 
@@ -753,9 +753,9 @@ Asimismo, en los casos en que sea procedente en términos del Título Quinto de 
 
 #### Capítulo II · De la Fiscalización de las Participaciones Federales
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 50.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Auditoría Superior del Estado fiscalizará las participaciones federales en los términos que establezca la Ley de la materia.
 
@@ -845,9 +845,9 @@ Para los efectos de lo previsto en la fracción I, del artículo 50 de la Consti
 
 Las denuncias podrán presentarse al Congreso, a la Comisión o directamente a la Auditoría Superior del Estado.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 60.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Las denuncias que se presenten deberán estar acompañadas con documentos o evidencias mediante los cuales se presuma el manejo, aplicación o custodia irregular de recursos públicos o de su desvío, y fundadas en los supuestos establecidos en esta Ley.
 
@@ -901,9 +901,9 @@ La Auditoría Superior del Estado, deberá reportar en los informes correspondie
 
 De la revisión efectuada al ejercicio fiscal en curso o a los ejercicios anteriores, la Auditoría Superior del Estado rendirá un informe al Congreso por conducto de la Comisión, a más tardar a los 10 días hábiles posteriores a la conclusión de la auditoría. Asimismo, promoverá las acciones que, en su caso, correspondan para el fincamiento de las responsabilidades administrativas, penales y políticas a que haya lugar, conforme lo establecido en esta Ley y demás legislación aplicable.
 
-(Se adiciona mediante p.o. num. 101 de fecha 04 de Mayo de 2020) (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 65 Bis.
+
+(Se adiciona mediante p.o. num. 101 de fecha 04 de Mayo de 2020) (Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 El informe específico de Auditoría contendrá como mínimo lo siguiente:
 
@@ -983,9 +983,9 @@ La unidad administrativa de la Auditoría Superior del Estado a cargo de las inv
 
 Las responsabilidades que se finquen a los Servidores Públicos de los Entes Públicos y de la Auditoría Superior del Estado, no eximen a éstos ni a los particulares, personas físicas o morales, de sus obligaciones, cuyo cumplimiento se les exigirá aun cuando la responsabilidad se hubiere hecho efectiva total o parcialmente.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 71.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La unidad administrativa a cargo de las investigaciones de la Auditoría Superior del Estado, promoverá el Informe de Presunta Responsabilidad ante la unidad de la propia Auditoría Superior del Estado encargada de fungir como autoridad substanciadora, cuando de la investigación realizada de los pliegos de observaciones no solventados, se encuentren conductas relacionadas con Faltas Administrativas Graves.
 
@@ -993,17 +993,17 @@ Lo anterior, sin perjuicio de que la unidad administrativa a cargo de las invest
 
 El procedimiento para promover el informe de presunta responsabilidad administrativa y la imposición de sanciones por parte del Tribunal, se regirá por lo dispuesto en la legislación en materia de Responsabilidades Administrativas.
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 72.
+
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 De conformidad con lo dispuesto en la legislación en materia de Responsabilidades Administrativas, la unidad administrativa de la Auditoría Superior del Estado a la que se le encomiende la substanciación del procedimiento de responsabilidades administrativas por faltas graves ante el Tribunal, deberá ser distinta de la que se encargue de las labores de investigación.
 
 Para efectos de lo previsto en el párrafo anterior, el Reglamento Interior de la Auditoría Superior del Estado, deberá contener una unidad administrativa a cargo de las investigaciones que será la encargada de ejercer las facultades que la legislación en materia de Responsabilidades Administrativas le confieren a las autoridades investigadoras; así como una unidad administrativa que ejercerá las atribuciones que la citada legislación otorga a las autoridades substanciadoras. Los titulares de las unidades referidas deberán cumplir para su designación con los requisitos que se prevén en el artículo 94 de esta Ley.
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 73.
+
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 Los Órganos Internos de Control deberán informar a la Auditoría Superior del Estado, dentro de los treinta días hábiles siguientes de recibidas las promociones de responsabilidad administrativa sancionatoria, el número de expediente con el que se inició la investigación o procedimiento respectivo.
 
@@ -1057,9 +1057,9 @@ Las responsabilidades distintas a las mencionadas en el artículo anterior, que 
 
 #### Capítulo Único · De las Notificaciones y los Términos
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 80.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Las notificaciones de los actos administrativos se efectuarán de la siguiente manera:
 
@@ -1081,9 +1081,9 @@ Las notificaciones surtirán sus efectos al día hábil siguiente en que fueron 
 
 La manifestación que haga el interesado o su representante legal de conocer el acto administrativo, surtirá efectos de notificación en forma desde la fecha en que se manifieste haber tenido tal conocimiento, si ésta es anterior a aquélla en que debiera surtir efectos la notificación de acuerdo con el párrafo anterior.
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
-
 ###### Artículo 82.
+
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024)
 
 Las notificaciones se podrán hacer en las oficinas de la Auditoría Superior del Estado, si las personas a quienes debe notificarse se presentan en las mismas. También podrán efectuarse en el domicilio que el interesado haya señalado en el Registro de Firmas a que se refiere la presente Ley, o en aquel que hubiera designado para recibir notificaciones al iniciar alguna instancia o en el curso de un procedimiento administrativo, tratándose de las actuaciones relacionadas con el trámite o la resolución de los mismos.
 
@@ -1185,9 +1185,9 @@ V. Contar el día de su designación, con título de antigüedad mínima de diez
 
 VI. No haber sido inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público, ni removido por causa grave de algún cargo del sector público o privado.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 92.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 El titular de la Auditoría Superior del Estado tendrá las siguientes atribuciones:
 
@@ -1267,9 +1267,9 @@ XXXIV. Coordinarse con los integrantes del Sistema Estatal Anticorrupción, para
 
 XXXV. Las demás que señale esta Ley y demás disposiciones legales aplicables. Las atribuciones previstas en las fracciones II, IV, V, VI, VII, VIII, XIII, XV, XVIII, XIX, XX, XXIII, XXVI y XXXII de este artículo, se consideran indelegables.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 93.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 El titular de la Auditoría Superior del Estado será auxiliado en sus funciones por dos auditores especiales, así como por jefes de unidad, directores, coordinadores, subdirectores, supervisores, auditores, especialistas, mandos medios, investigadores y demás servidores públicos que al efecto señale el Reglamento Interior de la Auditoría Superior del Estado, de conformidad con el presupuesto autorizado. En dicho Reglamento se asignarán las facultades y atribuciones previstas en esta Ley.
 
@@ -1331,9 +1331,9 @@ El titular de la Auditoría Superior del Estado podrá adscribir orgánicamente 
 
 La Auditoría Superior del Estado podrá establecer un servicio fiscalizador de carrera, debiendo emitir para ese efecto un estatuto que deberá publicarse en el Periódico Oficial.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 101.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Auditoría Superior del Estado elaborará su proyecto de presupuesto anual que contenga, de conformidad con las previsiones de gasto, los recursos necesarios para cumplir con su encargo, el cual será remitido por su titular a la Comisión, para su inclusión en el proyecto de Presupuesto de Egresos para el siguiente ejercicio fiscal. La Auditoría Superior del Estado ejercerá autónomamente su presupuesto aprobado con sujeción a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, el Presupuesto de Egresos correspondiente y las demás disposiciones que resulten aplicables.
 
@@ -1345,9 +1345,9 @@ La Auditoría Superior del Estado remitirá al Ejecutivo del Estado su normativi
 
 Los servidores públicos de la Auditoría Superior del Estado se clasifican en trabajadores de confianza y trabajadores de base, y se regirán por lo dispuesto en la Ley del Servicio Civil del Estado y los Municipios de Chiapas.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 103.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 Son trabajadores de confianza, el titular de la Auditoría Superior del Estado, los auditores especiales, los jefes de unidad, directores, coordinadores, subdirectores, supervisores, auditores, especialistas, mandos medios, investigadores y los demás que tengan dicho carácter conforme a lo previsto en la Ley del Servicio Civil del Estado y los Municipios de Chiapas.
 
@@ -1357,21 +1357,21 @@ Son trabajadores de base los que desempeñan labores en puestos no incluidos en 
 
 La relación jurídica de trabajo se entiende establecida entre la Auditoría Superior del Estado, a través de su titular y los trabajadores a su servicio para todos los efectos.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ### TÍTULO NOVENO · De la Participación Social
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 #### Capítulo Único
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 105.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Comisión recibirá peticiones, propuestas, solicitudes y denuncias fundadas y motivadas presentadas por la sociedad civil, en materia de fiscalización y rendición de cuentas, las cuales podrán ser consideradas por la Auditoría Superior del Estado en el programa anual de auditorías y cuyos resultados deberán ser considerados en los informes individuales específicos y, en su caso, en el Informe General. Dichas propuestas también podrán ser presentadas por conducto del Comité de Participación Ciudadana a que se refiere la Ley General del Sistema Nacional Anticorrupción y la Ley del Sistema Anticorrupción del Estado de Chiapas, debiendo el Auditor Superior del Estado informar a la Comisión, así como a dicho Comité sobre las determinaciones que se tomen con relación con las propuestas relacionadas con el programa anual de auditorías.
 
-*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
-
 ###### Artículo 106.
+
+*Reforma publicada mediante p.o. num. 101 de fecha 04 de Mayo de 2020*
 
 La Comisión recibirá de parte de la sociedad, opiniones, solicitudes y denuncias sobre el funcionamiento de la fiscalización que ejerce la Auditoría Superior del Estado a efecto de participar, aportar y contribuir a mejorar la fiscalización.
 

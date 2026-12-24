@@ -115,9 +115,9 @@ Cuando la autoridad administrativa tenga conocimiento de las faltas administrati
 
 Los agentes del Ministerio Público ejercitarán acción penal ante los jueces comunales, por la comisión de los delitos previstos por este ordenamiento, siempre que el ofendido y el indiciado sean miembros de las comunidades de su jurisdicción y que el ofendido opte por someterse a la justicia comunal.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Fiscalía General del Estado en el área de su competencia, dictará las medidas correspondientes, a fin de que las agencias del Ministerio Público con jurisdicción en las comunidades en las que tenga competencia un Juez Comunal, coadyuven con éste en la vigilancia y cumplimiento de los objetivos de esta Ley.
 

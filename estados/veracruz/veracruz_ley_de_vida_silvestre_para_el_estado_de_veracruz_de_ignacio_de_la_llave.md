@@ -343,9 +343,9 @@ El Ejecutivo del Estado, a través de la Secretaría y la Coordinación, en tér
 
 ##### SECCIÓN IV · Trato digno a la fauna silvestre
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2016*
 
 El Ejecutivo del Estado, a través de la Secretaría y la Coordinación, así como los Ayuntamientos, promoverán y adoptarán las medidas de trato digno y respetuoso para todos los ejemplares de fauna silvestre, de conformidad con las disposiciones de la Ley General y demás ordenamientos aplicables en la materia.
 
@@ -507,23 +507,23 @@ Las autoridades del Estado coadyuvarán a la conservación de las especies migra
 
 ##### SECCIÓN VI · Conservación de la vida silvestre fuera de su hábitat natural
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 38.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2016*
 
 La conservación de la vida silvestre fuera de su hábitat natural se llevará a cabo de acuerdo con las disposiciones de la Ley General, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley Estatal de Protección Ambiental, la Ley de Protección a los Animales para el Estado de Veracruz de Ignacio de la Llave, de esta Ley y de los ordenamientos que de ellas se deriven, así como con arreglo a los planes de manejo aprobados.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 39.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2016*
 
 Los responsables de los Santuarios de Animales establecidos y pertenecientes al Estado deberán contemplar en sus planes de manejo, aspectos de educación ambiental y de conservación de las especies mexicanas en peligro de extinción; además, sin perjuicio de las demás disposiciones aplicables, deberán registrarse y actualizar sus datos ante las autoridades en materia de vida silvestre estatales, en el padrón que para tal efecto se lleve.
 
 Asimismo, las autoridades responsables de la ejecución de esta ley deberán observar en su actuar los principios de honradez, imparcialidad y eficiencia, siendo responsables, en su caso, por no cumplir lo establecido en el presente ordenamiento, conforme a la Ley de Responsabilidades de los Servidores Públicos para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave y demás ordenamientos legales.
 
-*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
 
 Se entenderá por Santuarios de Animales, aquellas instalaciones/predios, donde se recibirán y resguardarán los Animales que así lo requieran y los que indica el artículo 40, para su resguardo, rehabilitación y posterior reinserción en sus hábitats naturales si fuera posible o traslado a Santuarios foráneos más adecuados para su especie, o su estancia definitiva por el resto de sus vidas.
 
@@ -541,27 +541,27 @@ IV. Cualquier otra actividad incompatible con el cuidado humano, trato ético y 
 
 b) Para el subsidio de los Santuarios, el Ejecutivo del Estado, anualmente deberá incluir en su proyecto de presupuesto de egresos, la asignación de la partida de presupuesto que garantice el correcto funcionamiento de los mismos y el bienestar de los animales que ahí se encuentren.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2016*
 
 En términos de las disposiciones aplicables, las Unidades de Manejo para la Conservación de la Vida Silvestre en el Estado, podrán ser proveedoras por excelencia de especies nativas para la integración de Santuarios, principalmente los establecidos en el Estado. Los Santuarios estarán obligados a recibir en sus instalaciones a aquellos ejemplares provenientes de circos y/o de particulares y brindarles las atenciones necesarias para su bienestar y conservación.
 
-*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 40 bis.
+
+*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
 
 Los Santuarios establecerán y mantendrán un plan de emergencia en caso de que algún espécimen se escape, en caso de incendio, inundación u otra catástrofe. Los santuarios proveerán cuidado veterinario apropiado para todos los animales por los cuales son responsables. Asimismo, los santuarios establecerán y mantendrán una política de eutanasia humanitaria para los animales que están gravemente heridos, con enfermedades incurables o en sufrimiento terminal. Este programa estará bajo la supervisión de un veterinario con licencia.
 
-*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 40 Ter.
+
+*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
 
 Se creará un Comité Estatal de Supervisión, Asesoría, Reglamentación y Manejo de los santuarios, que contará con Médicos Veterinarios Especializados, Etólogos, Biólogos, expertos en conservación del equilibrio ecológico y medio ambiente y abogados, así como también se permitirá el acceso y participación activa de organizaciones defensoras de animales que cuenten con el permiso previo del santuario para observar el cumplimiento de los artículos 39, 40 y 40 bis.
 
-*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
-
 ###### Artículo 40 Quáter.
+
+*ADICIONADO, G.O. 29 DE ABRIL DE 2016*
 
 El Santuario de Animales deberá contemplar horarios de visita controlados, las reglas durante la visita y la cantidad de visitantes por temporada. Se destinarán espacios para que los visitantes participen de los programas educativos antes y después de haber ingresado al Santuario.
 

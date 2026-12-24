@@ -71,15 +71,15 @@ XII. Reglamento. Al Reglamento Interior de la Administración Pública del Estad
 
 La persona titular del Poder Ejecutivo se auxiliará para el mejor desempeño de sus funciones, en estas formas de organización administrativa, de conformidad con las necesidades que requiera el ejercicio de sus facultades, y podrá contar además con unidades, coordinaciones, comisiones y asesorías, así como con el apoyo técnico que requiera para atender los programas prioritarios en el Estado; pudiendo crear además, los órganos desconcentrados que se requieran y que permita su presupuesto.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 5.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 La persona Titular del Poder Ejecutivo representa al Gobierno del Estado en los asuntos en que éste sea parte, directamente o por conducto de la persona titular del Instituto de la Consejería Jurídica del Gobierno del Estado, salvo que exista disposición expresa conferida a otras Dependencias y/o Entidades, en el ámbito de sus respectivas competencias.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
-
 ###### Artículo 6.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 La persona titular del Poder Ejecutivo contará con un órgano de apoyo directo, el cual se denominará como Oficina de Gubernatura; estará a cargo de administrar la oficina del Gobernador o Gobernadora del Estado y dará seguimiento permanente a los acuerdos y órdenes que éste emita, así como de la agenda de reuniones institucionales e interinstitucionales, garantizando el cumplimiento de las órdenes y acuerdos que al efecto emita el Gobernador o Gobernadora del Estado, y por acuerdo de éste, convocará a las reuniones de gabinete; acordará con las y los titulares de la Administración Pública Estatal, las acciones necesarias para dicho cumplimiento y requerirá a los mismos los informes que considere necesarios.
 
@@ -97,9 +97,9 @@ La Oficina de Gubernatura tendrá las atribuciones y estará integrada con base 
 
 #### CAPÍTULO SEGUNDO · DEL FUNCIONAMIENTO DE LA ADMINISTRACIÓN PÚBLICA ESTATAL
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
 ###### Artículo 7.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 El ejercicio del Poder Ejecutivo corresponde originalmente al Gobernador o Gobernadora del Estado, quien tendrá las atribuciones que señalen la Constitución Política Local, las leyes y demás normativa aplicable.
 
@@ -179,9 +179,9 @@ VII. Atender de manera prioritaria, los requerimientos derivados de la práctica
 
 VIII. Las demás que les impongan las disposiciones jurídicas y administrativas aplicables o las que determine la persona titular del Poder Ejecutivo.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 17.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
 
 Las personas titulares de las Dependencias de la Administración Pública Estatal, formularán las iniciativas o proyectos de leyes, decretos, reglamentos, lineamientos o manuales de las materias que les competan, y una vez que éstos fueren validados por el Instituto de la Consejería Jurídica del Gobierno del Estado y signados por la Secretaría General de Gobierno y Mediación, serán remitidos a la persona titular del Poder Ejecutivo para su suscripción correspondiente.
 
@@ -373,9 +373,9 @@ XXXIII. Coordinar los proyectos de promoción y difusión de las obras y accione
 
 XXXIV. Los demás asuntos que le corresponda, en los términos de las leyes aplicables y los que determine la persona titular del Poder Ejecutivo.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
-
 ###### Artículo 32.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 La Secretaría de Finanzas es la dependencia de gobierno del Estado de Chiapas, responsable de la administración y gestión de las finanzas públicas en el Estado. Le corresponde el despacho de los siguientes asuntos:
 
@@ -713,13 +713,13 @@ XXII. Ejecutar el programa estatal de manejo integral del fuego.
 
 XXIII. Los demás asuntos que le correspondan, en los términos de las leyes aplicables y su reglamento interior, las que establezca el Consejo Estatal de Protección Civil, y los que determine la persona titular del Poder Ejecutivo.
 
+###### Artículo 36.
+
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 057, DE FECHA 27 DE AGOSTO DEL 2025*
-
-###### Artículo 36.
 
 La Secretaría de Infraestructura es la Dependencia de Gobierno del Estado responsable, conforme a su competencia, la planificación, programación y ejecución de la obra pública en el Estado. Le corresponde el despacho de los siguientes asuntos:
 
@@ -985,9 +985,9 @@ XLIII. Coordinar y participar en el funcionamiento y administración del Fideico
 
 XLIV. Los demás asuntos que le correspondan, en los términos de las leyes aplicables, su reglamento interior y los que determine la persona titular del Poder Ejecutivo.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
-
 ###### Artículo 39.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 La Secretaría del Humanismo es la dependencia de gobierno del Estado que se enfoca en la promoción, respeto, protección y garantía de los derechos humanos, la dignidad y el bienestar de las personas en el Estado. Le corresponde el despacho de los siguientes asuntos:
 
@@ -1083,9 +1083,9 @@ XXXVII. Formular, instrumentar e implementar la política estatal de la juventud
 
 XXXVIII. Los demás asuntos que le correspondan en los términos de las leyes aplicables, su reglamento interior, y los que determine la persona titular del Poder Ejecutivo.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 081, DE FECHA 31 DE DICIEMBRE DEL 2025*
-
 ###### Artículo 40.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 081, DE FECHA 31 DE DICIEMBRE DEL 2025*
 
 La Secretaría del Campo es la dependencia de Gobierno del Estado responsable de la promoción y desarrollo de la agricultura, el fomento de la ganadería, así como, el fomento de la competitividad agropecuaria y desarrollo rural. Le corresponde el despacho de los siguientes asuntos:
 
@@ -1197,9 +1197,9 @@ XIV. Fortalecer a nivel nacional e internacional, la imagen e identidad turísti
 
 XV. Los demás asuntos que le correspondan, en los términos de las leyes aplicables, su reglamento interior y los que determine la persona titular del Poder Ejecutivo.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 108, DE FECHA 27 DE MAYO DEL 2026*
-
 ###### Artículo 42.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 108, DE FECHA 27 DE MAYO DEL 2026*
 
 La Secretaría de los Pueblos Indígenas y Afromexicanos es la dependencia de gobierno del Estado, encargada de la promoción y protección de los derechos de los pueblos y comunidades indígenas y afromexicanas, así como de fomentar su desarrollo sustentable en el Estado. Para cumplir con su encargo, le corresponde el despacho de los siguientes asuntos:
 
@@ -1455,11 +1455,11 @@ IX. Elaborar su normatividad interna para el logro de sus fines y el funcionamie
 
 X. Los demás asuntos que le correspondan en términos de las leyes aplicables, su reglamento interior y los que determine la persona titular del Poder Ejecutivo.
 
+###### Artículo 48.
+
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 008, DE FECHA 10 DE ENERO DEL 2025*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
-
-###### Artículo 48.
 
 El Instituto de la Consejería Jurídica del Gobierno del Estado es el encargado de proporcionar asesoramiento jurídico a la Administración Pública Estatal, así como la revisión de su normatividad y, en su caso, la validación de la misma, en términos de lo señalado en la presente Ley; además llevará la representación legal de la persona Titular del Poder Ejecutivo del Estado, correspondiéndole el despacho de los siguientes asuntos.
 
@@ -1523,9 +1523,9 @@ XXII. Se deroga.
 
 XXIII. Los demás asuntos que le correspondan en términos de las leyes aplicables, su reglamento interior y los que le instruya la persona titular del Poder Ejecutivo.
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 081, DE FECHA 31 DE DICIEMBRE DEL 2025)
-
 ###### Artículo 49.
+
+(SE ADICIONA MEDIANTE EL P.O. NUM. 081, DE FECHA 31 DE DICIEMBRE DEL 2025)
 
 La Secretaría de Pesca y Acuacultura del Pueblo, es la dependencia de gobierno del Estado responsable de la promoción, desarrollo y fomento de la pesca y acuacultura. Le corresponde el despacho de los siguientes asuntos:
 

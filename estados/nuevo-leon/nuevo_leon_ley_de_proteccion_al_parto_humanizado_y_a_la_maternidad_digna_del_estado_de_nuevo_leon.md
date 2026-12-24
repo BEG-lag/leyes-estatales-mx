@@ -357,13 +357,13 @@ XI.- La persona recién nacida tendrá derecho a las pruebas de escrutinio de ta
 
 XII.- A dar en adopción al recién nacido, en términos de las disposiciones aplicables en materia civil, para lo cual recibirá asesoría psicológica a través del Sistema para el Desarrollo Integral de la Familia del Estado y atención psiquiátrica a través de la Secretaría de Salud del Estado.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 28 DE MAYO DE 2025*
-
 ##### Sección Cuarta · Después del Parto
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2025*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 28 DE MAYO DE 2025*
 
 ###### Artículo 23 bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2025*
 
 La mujer tiene derecho hasta un año después del parto, a lo siguiente:
 
@@ -445,9 +445,9 @@ La atención del parto respetuoso con pertinencia cultural deberá promoverse en
 
 #### Capítulo VI · De las Atribuciones de las Dependencias Estatales y Municipales
 
-*REFORMADO, P.O. 28 DE MAYO DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2025*
 
 Corresponde a la Secretaría de Salud:
 
@@ -569,19 +569,19 @@ El Gobierno del Estado deberá coordinarse con las organizaciones de la sociedad
 
 Para el cumplimiento a los objetivos de la presente ley, las autoridades en sus respectivos ámbitos de competencia harán uso de los recursos humanos, financieros y materiales con los que dispongan al momento de la aprobación y publicación de la misma.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2025*
-
 #### Capítulo VIII · De la Atención Integral y el Cuidado de la Salud Mental de la Mujer en casos de Duelo por Pérdida Gestacional o Perinatal.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE MAYO DE 2025*
 
 ###### Artículo 45.
 
-La atención integral en casos de duelo por pérdida gestacional o perinatal, es aplicable a las instituciones de salud, públicas o privadas que tengan a cargo la atención materna perinatal y de salud mental.
-
 *ADICIONADO, P.O. 28 DE MAYO DE 2025*
 
+La atención integral en casos de duelo por pérdida gestacional o perinatal, es aplicable a las instituciones de salud, públicas o privadas que tengan a cargo la atención materna perinatal y de salud mental.
+
 ###### Artículo 46.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2025*
 
 Corresponde a las instituciones de salud, públicas o privadas, brindar lo siguiente:
 
@@ -599,9 +599,9 @@ VI. Proporcionar información veraz, comprensible, oportuna, suficiente, adecuad
 
 VII. Proporcionar asistencia psicosocial oportuna, durante toda la permanencia en las instituciones prestadoras de servicios de salud.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2025*
-
 ###### Artículo 47.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2025*
 
 Las instituciones de salud, públicas o privadas, deberán:
 

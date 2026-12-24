@@ -166,9 +166,9 @@ Los actos y contratos descritos en las fracciones que preceden, deberán llevars
 
 Sin perjuicio de lo que esta Ley establece, el gasto de las adquisiciones, los arrendamientos y los servicios se sujetarán a lo previsto en la Ley de Presupuestación, Contabilidad y Gasto Público de la Administración del Gobierno del Estado de Nayarit y su Reglamento, así como al Presupuesto de Egresos del Estado, en lo que corresponda.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Los entes públicos podrán convocar, adjudicar o llevar a cabo adquisiciones, arrendamientos y contratar prestación de servicios, bajo las modalidades que se contemplan en la presente Ley; tratándose del ente público del Poder Ejecutivo será el Instituto quien lleve a cabo estas modalidades.
 
@@ -818,9 +818,9 @@ DEROGADO, P.O. 24 DE MAYO DE 2023
 
 DEROGADO, P.O. 24 DE MAYO DE 2023
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2023*
 
 Para contratar adquisiciones, arrendamientos y prestación de servicios mediante los procedimientos que establece esta Ley, los entes públicos, deberán observar los criterios y directrices que determine el Comité Técnico de Adquisiciones o sus propios Comités, dentro del ámbito de su competencia y de conformidad con la normatividad aplicable.
 
@@ -1242,9 +1242,9 @@ Salvo en las cancelaciones por caso fortuito y fuerza mayor, los entes públicos
 
 #### CAPÍTULO TERCERO · DE LAS COMPRAS CONSOLIDADAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
-
 ###### Artículo 99.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2023*
 
 Los entes públicos, previa autorización de su comité o del comité Técnico, según corresponda, podrán utilizar el abastecimiento simultáneo a efecto de distribuir entre dos o más proveedoras o proveedores las partidas de bienes, servicios o arrendamientos, cuando así lo hayan establecido en el procedimiento que corresponda de los señalados en la convocatoria y bases de licitación respectivas.
 

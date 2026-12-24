@@ -41,9 +41,9 @@ VIII. Implementar los mecanismos jurídicos y financieros para que los beneficia
 
 IX. Establecer y regular los lineamientos y mecanismos para el establecimiento y operación de sistemas de financiamiento e inversión; producción y distribución de materiales para la construcción de vivienda; diseño y desarrollo de tecnología para la misma y, la promoción y otorgamiento de estímulos para la inversión en proyectos de vivienda social.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 En los casos no previstos por esta Ley, se aplicarán supletoriamente la Ley de Vivienda; la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Tlaxcala, la Ley de Protección al Medio Ambiente y el Desarrollo Sostenible del Estado de Tlaxcala y demás ordenamientos legales relacionados en materia de vivienda, vigentes en la Entidad.
 
@@ -255,9 +255,9 @@ IV. Los mecanismos de información, seguimiento y evaluación del mismo, y
 
 V. La identificación de los sectores de la población beneficiada.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría presentará al Ejecutivo del Estado, a más tardar el treinta de septiembre de cada año, el presupuesto que contendrá las necesidades contempladas en el Programa Operativo Anual de Vivienda, con la finalidad de que se establezcan los recursos económicos para el ejercicio de dicho Programa, dentro del Presupuesto de Egresos del Poder Ejecutivo del Estado.
 
@@ -327,9 +327,9 @@ VI. Las demás que en materia de vivienda le confiere esta Ley y demás ordenami
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2023
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Instituto además de las atribuciones que le confiere el Decreto que lo crea, tendrá las siguientes:
 
@@ -473,9 +473,9 @@ XI. Facilitar mecanismos de información y elaboración de estudios sobre las ne
 
 XII. Realizar las demás acciones tendientes a cumplir con los fines previstos en esta Ley.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 En los convenios de coordinación que señala el artículo anterior, en lo referente al suelo para vivienda, tendrán que observarse las disposiciones correspondientes que establezca la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano y demás ordenamientos legales aplicables.
 
@@ -499,9 +499,9 @@ Se crea el Consejo Estatal de Fomento a la Vivienda de Tlaxcala, como órgano de
 
 En la integración del Consejo deberán observarse los principios de pluralidad y equidad; para lo cual se considerará a los sectores público, social y privado.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Consejo tendrá la integración siguiente:
 
@@ -547,9 +547,9 @@ VI. Aprobar la creación de comités y grupos de trabajo para la atención de te
 
 La aplicación de recursos públicos para la vivienda en la Entidad, tiene por objeto promover la producción, ampliar la oferta habitacional y regular la relación entre el cumplimiento del derecho a la vivienda y los intereses de mercado, de conformidad con el Programa Estatal de Vivienda.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Ejecutivo del Estado propondrá al Congreso, como mínimo, la cantidad igual al presupuesto total ejercido por la Secretaría en el año inmediato anterior, más el coeficiente de inflación oficial del Banco de México, para la formulación, evaluación y ejecución de los programas de acciones de vivienda que apoyen al cumplimiento de sus políticas sociales en este rubro, de acuerdo con las políticas establecidas en el Programa Estatal de Vivienda de la Entidad, y en otros programas que concurran, los cuales serán ejecutados a través de la Secretaría.
 
@@ -589,9 +589,9 @@ V. Ahorro colectivo de los beneficiarios, conforme a las disposiciones legales p
 
 Los Organismos Públicos, deberán llevar a cabo acciones, que generen recursos financieros y faciliten el sustento económico para el cumplimiento del Programa Operativo Anual de Vivienda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 A efecto de cumplir con su objeto, en materia de vivienda, los recursos de la Secretaría, presupuestados para tal fin, se destinarán a realizar las acciones siguientes:
 
@@ -625,9 +625,9 @@ XI. Promover el mejoramiento de las condiciones de habitación de los sectores d
 
 XII. Las demás que las leyes y reglamentos aplicables le señalen.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría impulsará la
 
@@ -663,9 +663,9 @@ Se impulsará el fomento del ahorro, crédito, subsidio y otras aportaciones a f
 
 #### CAPÍTULO II · CRÉDITO Y BENEFICIARIOS
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría, con la participación de los sectores social y privado, diseñará, coordinará, concretará y fomentará esquemas para que el crédito destinado a los distintos tipos, modalidades y necesidades de vivienda sean accesibles a toda la población, de conformidad con lo establecido en la presente Ley y demás disposiciones aplicables.
 
@@ -673,9 +673,9 @@ La Secretaría, con la participación de los sectores social y privado, diseñar
 
 Los créditos de vivienda suponen la devolución de los mismos, en los términos que señale la normatividad aplicable. En consecuencia sólo podrán otorgarse en proporción a la capacidad de pago del beneficiario.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El monto total por concepto de servicio de amortizaciones e intereses, de créditos de vivienda otorgados por la Secretaría, en ningún caso deberá superar el treinta por ciento de los ingresos nominales mensuales de la familia beneficiaria.
 
@@ -683,9 +683,9 @@ El monto total por concepto de servicio de amortizaciones e intereses, de crédi
 
 Para garantizar el derecho a la información, las autoridades de vivienda o cualquier otra Dependencia u Organismo Público, relacionados con la producción de vivienda, comunicarán y difundirán con claridad y oportunidad a los interesados sobre cualquier trámite o gestión que deba realizarse entre ellas.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría informará de los procedimientos, tiempos de respuesta, costos y requisitos necesarios para producir y adquirir vivienda, mediante la elaboración y difusión de material informativo dirigido a los promotores y productores sociales y privados, principalmente sobre sus programas y reglas de operación; de igual manera elaborará y difundirá material informativo para la población acreditada o solicitante de algún crédito de vivienda.
 
@@ -715,9 +715,9 @@ Con el objeto de hacer más rápidos y expeditos los trámites para vivienda, el
 
 Para efectos de titulación, registrales o catastrales, los datos del inmueble relativos a ubicación, superficie, medidas y linderos serán los que aparezcan en los libros del Registro Público de la Propiedad y del Comercio del Estado.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 En los programas de construcción de vivienda que realicen los sectores privado y social, se les otorgará las facilidades administrativas, apoyos fiscales, notariales y registrales necesarios; siempre y cuando estén registrados y calificados por la Secretaría como una acción de vivienda contemplada en el contexto de los programas de vivienda.
 
@@ -729,15 +729,15 @@ En los programas de construcción de vivienda que realicen los sectores privado 
 
 Los apoyos e instrumentos del Ejecutivo del Estado en materia de vivienda, estarán orientados a generar la oferta de suelo para el desarrollo de acciones de vivienda y a fomentar esquemas y programas que contemplen recursos provenientes de crédito, ahorro y subsidio para la adquisición de suelo para vivienda.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Ejecutivo del Estado, a través de la Secretaría, instrumentará acciones, programas y estímulos que induzcan a la colaboración y coordinación con el Gobierno Federal y los municipios, así como la participación de propietarios y desarrolladores, para generar suelo con servicios, preferentemente para beneficio de la población en situación de pobreza, marginación o vulnerabilidad y de los productores sociales de vivienda, para lo cual celebrará los convenios y acuerdos necesarios.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La secretaría promoverá e impulsará proyectos inmobiliarios en los que se transfieran tierras de uso común o parcelario a sociedades mercantiles o civiles en los que participen ejidatarios o comuneros, dando prioridad a los productores sociales de vivienda, de conformidad con esta Ley, la Ley Agraria y demás disposiciones aplicables.
 
@@ -745,27 +745,27 @@ La secretaría promoverá e impulsará proyectos inmobiliarios en los que se tra
 
 Se considera de utilidad pública la incorporación de suelo para la construcción de viviendas de tipo social o para la constitución de reservas territoriales con fines habitacionales del mismo tipo.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 Los programas que se destinen a la constitución de reservas territoriales y de aprovechamiento de suelo para su incorporación al desarrollo habitacional, deberán observar las disposiciones señaladas en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Tlaxcala, los planes y programas de desarrollo urbano vigentes, así como en materia agraria y ambiental aplicables.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 De acuerdo con lo establecido en la presente Ley, la Secretaría, realizará estudios que determinen los requerimientos de tierra urbana para vivienda, a efecto de desarrollar y operar un programa de reservas territoriales.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría podrá adquirir predios para destinarse a programas de vivienda, apegándose a las disposiciones legales y normativas aplicables en materia de desarrollo urbano y evaluando la disponibilidad de infraestructura, equipamiento y servicios públicos en los predios de que se trate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría podrá enajenar áreas o predios de su dominio, observando en todo caso:
 
@@ -779,9 +779,9 @@ II. Que se cuente con un programa técnico y financiero, en el que definan las n
 
 La Secretaría establecerá las disposiciones reglamentarias por medio de las cuales fijarán los mecanismos de información, calificación y clasificación de los bienes de su dominio, con el objeto de normar técnicamente, financiera y socialmente su aprovechamiento.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría formulará un inventario de terrenos que física y legalmente sean susceptibles de incrementar o mejorar el desarrollo habitacional.
 
@@ -793,9 +793,9 @@ La Secretaría formulará un inventario de terrenos que física y legalmente sea
 
 Las acciones para la producción y el mejoramiento de la vivienda que lleven a cabo las dependencias o entidades de la Administración Pública Estatal, se sujetarán a las normas de diseño, tecnología de la construcción, uso y aprovechamiento de suelo y guardarán congruencia con lo dispuesto en los ordenamientos legales aplicables.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 Las acciones de suelo para vivienda y de vivienda financiadas con recursos federales, así como las de los organismos que financien vivienda para los trabajadores, deberán observar los lineamientos que en materia de equipamiento, infraestructura y vinculación con el entorno, establezca la Secretaría del Bienestar del Gobierno Federal, escuchando la opinión de la Comisión Nacional de Vivienda para cada grupo objetivo de la población, a fin de considerar los impactos de las mismas, de conformidad con lo establecido en la Ley de Vivienda, la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano y demás disposiciones aplicables.
 
@@ -811,17 +811,17 @@ Con la finalidad de promover una adecuada convivencia social, la administración
 
 El Ejecutivo del Estado y los municipios, podrán celebrar Acuerdos o Convenios con los sectores social y privado, que tengan por objeto el mejoramiento de las condiciones de convivencia, impulsar la dotación y administración de la infraestructura, el equipamiento y los servicios urbanos necesarios, así como el financiamiento compartido para el adecuado mantenimiento sustentable de las unidades y desarrollos habitacionales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría fomentará la participación de los sectores público, social y privado en esquemas de financiamiento, dirigidos al desarrollo y aplicación de ecotécnicas y de nuevas tecnologías en vivienda y saneamiento, principalmente de bajo costo y alta productividad, que cumplan con parámetros de certificación y cumplan con los principios de una vivienda digna y decorosa.
 
 Asimismo, promoverá que las tecnologías, sean de acuerdo con los requerimientos sociales, regionales y con las características propias de la población, estableciendo mecanismos de investigación y experimentación tecnológica.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría promoverá la celebración de Acuerdos y Convenios con productores de materiales básicos para la construcción de vivienda a precios preferenciales para:
 
@@ -831,9 +831,9 @@ II. Apoyar programas de producción social de vivienda, particularmente aquellos
 
 Asimismo, promoverá la celebración de convenios para el otorgamiento de asesoría y capacitación a los adquirentes de materiales para el uso adecuado de los productos, sobre sistemas constructivos y prototipos arquitectónicos, así como para la obtención de licencias y permisos de construcción necesarios.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría promoverá el uso de materiales y productos que contribuyan a evitar afluentes y emisiones que deterioren el medio ambiente, así como aquellos que propicien ahorro de energía, uso eficiente de agua, un ambiente más confortable y saludable dentro de la vivienda de acuerdo con las características climáticas de la región.
 
@@ -845,9 +845,9 @@ La Secretaría promoverá el uso de materiales y productos que contribuyan a evi
 
 El Ejecutivo del Estado y los municipios impulsarán, facilitarán y promoverán el desarrollo y la consolidación de la producción social de vivienda y propiciarán la concertación de acciones y programas entre los sectores público, social y privado, particularmente los que apoyen la producción social de vivienda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 68.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría promoverá la asistencia técnica, a los productores sociales de vivienda, la cual se podrá proporcionar a través de:
 
@@ -863,9 +863,9 @@ IV. Colegios, asociaciones o gremios de profesionales en la materia, y
 
 V. Dependencias y organismos del sector público, en particular la Secretaría.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 Para la investigación y desarrollo de la innovación tecnológica para la vivienda, el Ejecutivo del Estado, a través de la Secretaría, celebrará Convenios con los organismos interesados, además de propiciar la participación de las Instituciones de Educación Superior de la Entidad, para lo que se destinarán recursos públicos.
 
@@ -889,9 +889,9 @@ III. Considerar la integralidad y progresividad en la solución de las necesidad
 
 IV. Atender las distintas formas legales de propiedad y posesión de la tierra, así como de tenencia individual o colectiva, en propiedad privada o no, adecuando los diversos instrumentos y productos financieros al efecto. Tratándose de las comunidades rurales e indígenas deberán ser reconocidas y atendidas sus características culturales, respetando sus formas de asentamiento territorial y favoreciendo los sistemas constructivos de acuerdo con el entorno bioclimático de las regiones, así como sus modos de producción de vivienda.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Ejecutivo del Estado, a través de la Secretaría, y los municipios fomentarán en los programas y proyectos de producción social de vivienda, la inclusión de actividades productivas y el desarrollo de actividades generadoras de ingreso orientadas al fortalecimiento económico de la población participante en ello, de conformidad con lo establecido en las disposiciones aplicables.
 
@@ -937,21 +937,21 @@ IX. Impulsar y desarrollar modelos educativos para formar especialistas en vivie
 
 X. Las demás acciones que acuerden las partes para el cumplimiento de esta Ley.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La participación de los promotores privados en los programas de vivienda del Estado, estará sujeta a la supervisión de la Secretaría, la cual dictará las normas para la ejecución de obras, los requisitos y trámites, el registro de los promotores y la entrega de fianza y garantías, dependiendo del alcance de obra, en observancia de las disposiciones vigentes.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La participación de los promotores sociales en los Programas de Vivienda del Estado, estará sujeta a la supervisión de la Secretaría ante el que deberán estar acreditados y registrados, conforme las disposiciones que éste emita, mismas que permitirán el desarrollo autónomo de los promotores sociales y básicamente estarán orientadas a garantizar la transparencia en el manejo y aplicación de los recursos, vigilando en todo momento que estén a salvo sus derechos como beneficiarios y productores.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 La Secretaría podrá celebrar convenios con productores sociales e instituciones de educación superior, orientadas a la investigación, asesoría y apoyo técnico.
 
@@ -959,9 +959,9 @@ La Secretaría podrá celebrar convenios con productores sociales e institucione
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Ejecutivo del Estado a través de la Secretaría en coordinación con los municipios, deberá establecer y apoyar programas colectivos de autoconstrucción cuando se trate de vivienda rural; donde los integrantes de la propia comunidad participen en los trabajos respectivos de manera conjunta, considerando que además de abatir los costos, se fomente la participación comunitaria y se aprovechen los materiales que de manera natural existan en la zona.
 
@@ -975,9 +975,9 @@ La promoción social y la organización de los beneficiarios será un requisito 
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2023*
 
 El Ejecutivo del Estado, los municipios y la Secretaría en el ámbito de sus respectivas facultades, vigilarán el cumplimiento de las disposiciones de esta Ley.
 

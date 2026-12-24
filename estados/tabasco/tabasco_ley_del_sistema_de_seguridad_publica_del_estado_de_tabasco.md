@@ -144,17 +144,17 @@ El Sistema Estatal combatirá las causas que generan la comisión de delitos y d
 
 En el marco del Sistema Estatal, los Gobiernos estatal y municipales garantizarán la seguridad pública a través del diseño transversal de políticas de prevención y su implementación efectiva, que permitan identificar y erradicar los factores de riesgo que originan conductas antisociales y delincuencia, así como establecer los mecanismos necesarios para la reinserción social. Asimismo, desarrollarán políticas, programas y acciones para que la sociedad participe en la planeación y supervisión de la seguridad pública y se fomenten valores culturales y cívicos que estimulen el respeto a la legalidad.
 
-*REFORMADO P.O. 7979 23-FEB-2019*
-
 ###### Artículo 4.
+
+*REFORMADO P.O. 7979 23-FEB-2019*
 
 Función de seguridad pública
 
 De conformidad con lo dispuesto en el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos y en la Ley General del Sistema Nacional de Seguridad Pública, la función de seguridad pública se realizará, en los diversos ámbitos de competencia, por conducto de la Secretaría; de la Fiscalía General; de las instituciones policiales; de los ayuntamientos municipales; de las instancias encargadas de aplicar las infracciones administrativas; de los responsables de la prisión preventiva y la ejecución de penas; de las autoridades competentes en materia de justicia para adolescentes; de las instancias encargadas de aplicar las infracciones administrativas, así como de las demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al cumplimiento del objeto de esta Ley.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 5.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Fines de la Ley
 
@@ -240,9 +240,9 @@ Información en materia de seguridad pública.
 
 *ADICIONADO P.O. 8693 27 Las Instituciones de Seguridad Pública estarán obligadas a compartir y actualizar diariamente la información que generen en el ámbito de su competencia al Sistema Nacional de Información, en los términos de la Ley General y la normativa que al respecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.*
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 11.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Competencia para el ejercicio de la función de la seguridad pública.
 
@@ -544,9 +544,9 @@ XXII. Impulsar la coordinación con las autoridades que deban contribuir directa
 
 XXIII. Las demás que le confieran otras disposiciones legales.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 20.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Reuniones del Consejo Estatal
 
@@ -570,9 +570,9 @@ Las convocatorias a las reuniones ordinarias del Consejo Estatal deberán inform
 
 Las reuniones del Consejo Estatal podrán ser públicas o privadas, conforme lo decida el propio Consejo a propuesta de su Presidente, atendiendo la naturaleza de los asuntos a tratar.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 22.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Instancias auxiliares del Consejo Estatal
 
@@ -752,17 +752,17 @@ XIV. La representación de la Secretaría de Gobernación del Gobierno Federal, 
 
 La persona titular del Tribunal Superior de Justicia será invitado permanente a la Mesa de Paz. Asimismo, podrán ser invitados a la mesa de paz por acuerdo de sus integrantes o solicitud de su presidente, los titulares de los Ayuntamientos Municipales con motivo de acciones que requieran su participación, al igual que titulares de las dependencias, órganos y entidades de la administración pública.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 32.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Mesas de paz regionales.
 
 Se establecerán mesas de paz regionales que se integrarán por dos o más municipios, la cual será presidida de manera rotativa, por las personas titulares de los Ayuntamientos que las conformen, las cuales replicarán la constitución de la mesa de paz, en términos de la Ley General, la presente Ley y demás disposiciones aplicables.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 33.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Funciones de la Mesa de Paz.
 
@@ -800,9 +800,9 @@ XI. Las demás necesarias para su funcionamiento.
 
 COORDINACIÓN Y ORGANIZACIÓN POLICIAL
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 Mando Único
 
@@ -824,17 +824,17 @@ II. La transparencia y rendición de cuentas en la administración de los recurs
 
 III. La suscripción de instrumentos en el que se establezcan las funciones operativas, administrativas y financieras, así como los mecanismos de supervisión y evaluación.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 34 Ter.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 El mando coordinado es el modelo de organización policial en el que se concentran las funciones operativas de seguridad pública en la Secretaría de Seguridad, en tanto las administrativas continúan bajo la responsabilidad del municipio.
 
 El mando coordinado se podrá establecer a través de convenios entre el Estado y los municipios.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 34 Quáter.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 Instancias de coordinación.
 
@@ -900,11 +900,11 @@ El Fiscal General del Estado, como parte integrante del Sistema Estatal, se regi
 
 PODER EJECUTIVO Y DEL SECRETARIO
 
+###### Artículo 38.
+
 *REFORMADO P.O. 8746 “G” 01-JUL-2026*
 
 *REFORMADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 38.
 
 Atribuciones del Gobernador
 
@@ -948,9 +948,9 @@ X. Informar periódicamente a la población sobre políticas, planes, programas 
 
 XI. Las demás que le confieran la Constitución Federal, la Constitución Local, esta Ley y otros ordenamientos aplicables.
 
-*REFORMADO P.O. 7979 23-FEB-2019*
-
 ###### Artículo 39.
+
+*REFORMADO P.O. 7979 23-FEB-2019*
 
 Atribuciones del Secretario
 
@@ -1080,9 +1080,9 @@ XLIII. Solicitar a los comercializadores y prestadores de servicios de telecomun
 
 XLIV. Las demás que establezcan la Constitución Local y demás disposiciones aplicables en la materia.
 
-*ADICIONADO P.O. 7979 23-FEB-2019*
-
 #### CAPITULO II BIS · DE LAS UNIDADES ESPECIALIZADAS
+
+*ADICIONADO P.O. 7979 23-FEB-2019*
 
 ###### Artículo 40.
 
@@ -1106,9 +1106,9 @@ Auxilio en materia de protección civil
 
 En casos de emergencia o de desastre en el Estado o los municipios, todas las instituciones y los cuerpos de seguridad pública y de protección civil se coordinarán y actuarán conjuntamente en el marco del Sistema Estatal de Protección Civil, conforme a lo establecido en la Ley de Protección Civil del Estado de Tabasco, con el objeto de aprovechar de manera más eficiente los recursos humanos y materiales para el auxilio de la población.
 
-*ADICIONADO P.O. 7979 23-FEB-2019*
-
 ###### Artículo 41 Bis.
+
+*ADICIONADO P.O. 7979 23-FEB-2019*
 
 La Unidad de Inteligencia Patrimonial y Económica es un órgano desconcentrado con autonomía técnica y funcional, de la Secretaría. Se organizará y funcionará conforme a su reglamento y a esta Ley, teniendo por objeto recabar, generar, analizar, consolidar y diseminar información patrimonial, financiera y económica para la prevención, identificación, combate al delito de Operaciones con Recursos de Procedencia Ilícita y los relacionados; así como a las estructuras patrimoniales, financieras y económicas de la delincuencia.
 
@@ -1226,13 +1226,13 @@ Las Direcciones de Seguridad de Seguridad Pública Municipal, serán integradas 
 
 ### TÍTULO PRIMERO · CUERPOS POLICIALES CAPÍTULO I GENERALIDADES
 
+###### Artículo 46.
+
 *REFORMADO EN SU TOTALIDAD P.O. 8770 23-SEP-2026*
 
 *REFORMADO P.O. 8746 “G” 01-JUL-2026*
 
 *REFORMADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 46.
 
 Clasificación de las Instituciones Policiales.
 
@@ -1254,13 +1254,13 @@ II. Los cuerpos de seguridad pública de los municipios, se rigen conforme a la 
 
 Los aspirantes o integrantes de las Instituciones Policiales, se sujetarán al Servicio de Carrera, en los términos previstos por la Ley General y la presente Ley.
 
+###### Artículo 47.
+
 *REFORMADO P.O. 8770 23-SEP-2026*
 
 *REFORMADO EN SU TOTALIDAD P.O. 8746 “G” 01-JUL-2026*
 
 *REFORMADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 47.
 
 Mando de la Guardia Estatal
 
@@ -1340,11 +1340,11 @@ XXII. Informar al Secretario sobre el desempeño de las atribuciones de la Guard
 
 XXIII. Las demás que le señale esta Ley, otras disposiciones legales y administrativas y las que determine el Secretario.
 
+###### Artículo 48.
+
 *REFORMADO EN SU TOTALIDAD P.O. 8746 “G” 01-JUL-2026*
 
 *REFORMADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 48.
 
 De la Guardia Estatal
 
@@ -1352,11 +1352,11 @@ La Guardia Estatal es un órgano desconcentrado de la Secretaría, con autonomí
 
 La Guardia Estatal ejercerá en todo el territorio del Estado las atribuciones que le otorga la presente Ley, con estricto respeto a las que corresponden a las competencias de las instituciones de policía federal y municipal.
 
+###### Artículo 48 Bis.
+
 *REFORMADO P.O. 8770 23-SEP-2026*
 
 *ADICIONADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 48 Bis.
 
 De la Guardia de Investigación e Inteligencia
 
@@ -1372,11 +1372,11 @@ Al frente de la Guardia de Investigación e Inteligencia habrá un titular, quie
 
 La Guardia de Investigación e Inteligencia ejercerá en todo el territorio del Estado, en coordinación con los tres órdenes de gobierno, las atribuciones que le otorga la Ley General y la presente Ley, en el ámbito de su competencia.
 
+###### Artículo 48 Ter.
+
 *REFORMADO P.O. 8770 23-SEP-2026*
 
 *ADICIONADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 48 Ter.
 
 De la Guardia Estatal de Caminos
 
@@ -1388,11 +1388,11 @@ La Guardia Estatal de Caminos, se organizará y funcionará conforme a esta Ley 
 
 La Guardia Estatal de Caminos ejercerá en todo el territorio del Estado las atribuciones que le otorga la presente Ley, así como la Ley General de Tránsito y Vialidad del Estado de Tabasco y demás disposiciones aplicables, en coordinación con las autoridades de los tres órdenes de gobierno, con estricto respeto a las que corresponden a las competencias de las instituciones del orden federal y municipal.
 
+###### Artículo 48 Quater.
+
 *REFORMADO P.O. 8770 23-SEP-2026*
 
 *ADICIONADO P.O. 8693 27-DIC-2025*
-
-###### Artículo 48 Quater.
 
 De la Guardia Penitenciaria
 
@@ -1404,9 +1404,9 @@ La Guardia Penitenciaria, se organizará y funcionará conforme a esta Ley y sus
 
 La Guardia Penitenciaria ejercerá en todo el territorio del Estado las atribuciones que le otorga la presente Ley y la Ley Nacional de Ejecución Penal, en el ámbito de su competencia.
 
-*REFORMADO P.O. 8770 23-SEP-2026*
-
 ###### Artículo 49.
+
+*REFORMADO P.O. 8770 23-SEP-2026*
 
 De la Guardia Auxiliar, Bancaria, Industrial y Comercial
 
@@ -1426,9 +1426,9 @@ Los cuerpos de seguridad pública municipales se organizarán y funcionarán de 
 
 #### CAPÍTULO II · DISPOSICIONES COMUNES A LOS INTEGRANTES DE LOS CUERPOS POLICIALES
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 51.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Atribuciones de las Instituciones Policiales
 
@@ -1790,9 +1790,9 @@ Cuando elementos de diversas corporaciones policiales conozcan de un mismo hecho
 
 En su caso, el diseño y formatos del Informe Policial Homologado se ajustarán a los modelos y las directrices que establezcan las instancias competentes.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 62.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Servicios Penitenciarios
 
@@ -1890,9 +1890,9 @@ CARRERA
 
 GENERALES
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 65.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Servicio de Carrera El servicio de carrera es el sistema integral de carácter obligatorio y permanente, conforme al que se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, registro, profesionalización, certificación individual, permanencia, promoción, reconocimiento, reingreso y terminación del servicio de las personas integrantes de las Instituciones de Seguridad Pública.
 
@@ -2678,9 +2678,9 @@ Objeto
 
 Se establecen las Comisiones del Servicio Profesional de Carrera Policial y las Comisiones de Honor y Justicia, como las instancias colegiadas, encargadas de conocer y resolver, ya sea en el ámbito estatal o municipal, sobre las reglas y procesos para el ingreso, percepción, permanencia, reconocimientos y separación o baja del Servicio de Carrera Policial y de los procedimientos por incumplimiento a los requisitos de ingreso y permanencia, así como los asuntos y controversias relacionados con el Servicio de Carrera Policial; y por violación a las obligaciones y deberes relativos al régimen disciplinario, en los términos de esta Ley.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 122.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Integración de la Comisión Estatal del Servicio Profesional de Carrera Policial
 
@@ -3024,17 +3024,17 @@ El Centro Estatal contará con las facultades que al efecto determine la normati
 
 Las instituciones de seguridad pública, deberán cumplir con la política nacional en materia de acreditación y certificación que señala la Ley General, misma que incluirá la certificación y acreditación de las instituciones de seguridad pública y la certificación individual del personal integrante de las mismas, siendo aplicable a las personas servidoras públicas en instituciones policiales, ministeriales, periciales y penitenciarias.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 147.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Certificación Individual.
 
 La certificación individual es el proceso por el que las personas Integrantes de las Instituciones de Seguridad Pública estatal y municipal, se someten a las evaluaciones para comprobar conocimientos, habilidades, aptitudes y competencias, para el correcto desempeño de sus labores en concordancia a los perfiles establecidos por el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública de conformidad con la Ley General.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 148.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Certificación Institucional.
 
@@ -3042,9 +3042,9 @@ La certificación institucional será el parámetro del nivel de cumplimiento de
 
 La acreditación institucional permitirá a la Institución de Seguridad Pública que cuente con ella, a realizar evaluaciones en una determinada materia y a prestar servicios de certificación de personal.
 
-*DEROGADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 149.
+
+*DEROGADO P.O. 8693 27-DIC-2025*
 
 Se deroga
 
@@ -3056,9 +3056,9 @@ Confidencialidad
 
 Los resultados de las evaluaciones de control de confianza, así como los expedientes que se formen de los mismos serán estrictamente confidenciales y su acceso se mantendrá como información restringida de manera indefinida en términos de las disposiciones aplicables, por lo que sólo podrán ser entregados cuando sean requeridos con motivo de procedimientos administrativos o judiciales.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 151.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Objeto de las evaluaciones
 
@@ -3098,9 +3098,9 @@ Solo podrán incorporarse a las Instituciones de Seguridad Pública y a los cent
 
 Las personas integrantes de las Instituciones de Seguridad Pública, deberán someterse y aprobar los procesos de evaluación de control de confianza y del desempeño con la periodicidad y en los casos que establezca la normativa aplicable.
 
-*DEROGADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 152.
+
+*DEROGADO P.O. 8693 27-DIC-2025*
 
 Se deroga
 
@@ -3108,9 +3108,9 @@ Se deroga
 
 153\. Se deroga.
 
-*DEROGADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 154.
+
+*DEROGADO P.O. 8693 27-DIC-2025*
 
 Se deroga
 
@@ -3256,9 +3256,9 @@ c. Las Academias de Policía municipales para la formación, la capacitación y 
 
 V. Las demás dependencias y entidades de la administración pública estatal y municipal que generen información relevante en materia de seguridad pública o de protección civil y determine el Consejo Estatal.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 162.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Suministro e intercambio obligatorio de la información
 
@@ -3270,9 +3270,9 @@ Se clasifica como reservada la información contenida en todas y cada una de las
 
 No se clasificará como reservada aquella información estadística requerida por el Instituto Nacional de Estadística y Geografía para los Censos Nacionales y Estatales de Gobierno, la que se apegará a las políticas de confidencialidad de ese organismo autónomo.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 163.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Acceso a la información.
 
@@ -3280,9 +3280,9 @@ Las Instituciones de Seguridad Pública, tendrán acceso a la información conte
 
 El acceso al Sistema Estatal de Información, estará condicionado al cumplimiento de la presente ley, los acuerdos generales que emita el consejo estatal, los convenios y demás disposiciones aplicables.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 163 Bis.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 Atribuciones de la Secretaría en materia del Sistema Estatal de Información.
 
@@ -3304,9 +3304,9 @@ VII. Diseñar, implementar y evaluar los programas de capacitación para el uso 
 
 VIII. Las demás que determinen las normativas aplicables.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 163 Ter.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 Atribuciones del Secretariado Ejecutivo en relación con el Sistema Estatal de Información.
 
@@ -3324,9 +3324,9 @@ V. Evaluar el suministro, la integridad y la oportunidad de la información cont
 
 VI. Las demás que determine la presente ley y demás normatividad aplicable.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 163 Quáter.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 Registros que conforman el Sistema Estatal de Información:
 
@@ -3352,9 +3352,9 @@ X. Los que se establezcan en otras disposiciones y los que determine el Consejo 
 
 La información que proporcione la Fiscalía General del Estado, para la integración de los Registros Estatales, no implica una afectación a su autonomía, esto en términos de lo dispuesto por la Ley General, la presente Ley y demás normativa aplicable.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 163 Quinquies.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 Bases de datos
 
@@ -3434,9 +3434,9 @@ XI. Las demás que determinen la presente Ley y demás normativas aplicables.
 
 Las atribuciones establecidas en las fracciones II, IV, V, VI, VII y X, serán competencia exclusiva del Centro de Comando y Control en términos del título Cuarto de la presente Ley.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 166.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 El Centro de Comando y Control estará en contacto permanente con el Centro Nacional de Información para efectos de lograr un adecuado intercambio y suministro de la información generada a nivel estatal y nacional, será responsable de la información que comparte procurando además la homologación de los sistemas de información relativos a la Seguridad Pública en los registros nacionales y bases de datos del Sistema Nacional de Información.
 
@@ -3444,9 +3444,9 @@ Los centros de comando y control pueden decidir sobre su actualización, modific
 
 Los centros de comando y control serán sujetos de la certificación y acreditación de conformidad en los términos de la Ley General, la presente Ley y demás normativas aplicables.
 
-*ADICIONADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 166 Bis.
+
+*ADICIONADO P.O. 8693 27-DIC-2025*
 
 De la Coadyuvancia Las Instituciones de Seguridad Pública, servicios médicos de emergencia, protección civil y cualquier otra instancia de atención a emergencias, en el ámbito estatal y municipal, están obligadas a:
 
@@ -3464,9 +3464,9 @@ Por su parte, la Fiscalía General del Estado estará obligada a atender las den
 
 El incumplimiento de estas disposiciones será sancionado conforme a lo establecido en la Ley General, esta Ley y las demás disposiciones aplicables.
 
-*REFORMADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 167.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 El Centro de Comando y Control del Estado coadyuvará con las Instituciones de Seguridad Pública para la obtención de usuarios y controles de acceso a los registros y bases de datos que establezca la Ley General y esta Ley, de conformidad con los niveles de consulta que para tal efecto se establezcan; del mismo modo llevará un control pormenorizado de los accesos, movimientos y consultas realizados.
 
@@ -3476,77 +3476,77 @@ En ningún caso se proporcionará información que ponga en riesgo la Seguridad 
 
 *DEROGADO P.O. 8693 27-DIC-2025 CAPÍTULO III SE DEROGA*
 
-*DEROGADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 168.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 169.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 170.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 171.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 172.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
 
+Se deroga
+
 ###### Artículo 173.
+
+*DEROGADO P.O. 8693 27-DIC-2025*
 
 Se deroga
 
 *DEROGADO P.O. 8693 27-DIC-2025 CAPÍTULO IV Se deroga*
 
-*DEROGADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 174.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 175.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 176.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 177.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 178.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
 
+Se deroga
+
 ###### Artículo 179.
+
+*DEROGADO P.O. 8693 27-DIC-2025*
 
 Se deroga
 
@@ -3592,33 +3592,33 @@ Las corporaciones policiales, así como las Comisiones del Servicio de Carrera P
 
 *DEROGADO P.O. 8693 27-DIC-2025 CAPÍTULO VI SE DEROGA*
 
-*DEROGADO P.O. 8693 27-DIC-2025*
-
 ###### Artículo 183.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 184.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 185.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
+
+Se deroga
 
 ###### Artículo 186.
 
-Se deroga
-
 *DEROGADO P.O. 8693 27-DIC-2025*
 
+Se deroga
+
 ###### Artículo 187.
+
+*DEROGADO P.O. 8693 27-DIC-2025*
 
 Se deroga
 

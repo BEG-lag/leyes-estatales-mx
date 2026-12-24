@@ -332,17 +332,17 @@ VI. Realizar estudios y diagnósticos sobre la situación de la discriminación 
 
 VII. Todas las acciones que permitan que las personas que habitan o transitan en el Estado logren la igualdad real de oportunidades y de trato.
 
-*ADICIONADO, P.O. 09 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 16 BIS.
+
+*ADICIONADO, P.O. 09 DE DICIEMBRE DE 2022*
 
 Todas las oficinas de los poderes públicos del Estado, de los Ayuntamientos, Dependencias y Entidades Estatales y Municipales y de los Organismos Autónomos del Estado de Nuevo León, deberán de contar, como medida de acción integral, con señalética visible, legible y entendible para todo el público, la siguiente leyenda:
 
 “En este lugar NO DISCRIMINAMOS. En NUEVO LEÓN se prohíbe negar, excluir o distinguir el acceso o prestación del servicio a cualquier persona o colectivo social por su origen étnico, nacional, raza, lengua, sexo, género, edad, color de piel, discapacidad, condición jurídica, social o económica, migratoria, identidad indígena, identidad de género, apariencia física, condiciones de salud, religión, formas de pensar, orientación o preferencia sexual, por tener tatuajes, perforaciones o cualquier otra razón que tenga como propósito impedir el goce y ejercicio de los derechos humanos.”
 
-*ADICIONADO, P.O.17 DE MARZO DE 2023*
-
 ###### ARTÍCULO 16 BIS 1.
+
+*ADICIONADO, P.O.17 DE MARZO DE 2023*
 
 Todos los establecimientos mercantiles que operen dentro de la entidad tiene la obligación de exhibir y/o señalar en un lugar visible, legible y entendible al público, la siguiente leyenda:
 
@@ -578,9 +578,9 @@ V. Las demás que señalen esta Ley y otras disposiciones aplicables.
 
 #### CAPÍTULO II · Medidas Generales a Favor de la Igualdad de Trato y Oportunidades
 
-*REFORMADO, P.O. 19 DE MARZO DE 2025*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2025*
 
 Los poderes públicos Estatales, los Municipios, así como los organismos públicos descentralizados y organismos constitucionalmente autónomos, para garantizar la igualdad de oportunidades y la no discriminación, observarán las siguientes medidas:
 

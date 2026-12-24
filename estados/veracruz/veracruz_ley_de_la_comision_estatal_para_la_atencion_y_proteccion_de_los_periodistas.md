@@ -255,9 +255,9 @@ Serán responsables penal y administrativamente por los actos u omisiones en que
 
 #### CAPÍTULO IX · De la Contraloría
 
-*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
 
 La Contraloría de la Comisión para la Atención y Protección de los Periodistas contará con autonomía técnica y de gestión para cumplir con las funciones de control e inspección del cumplimiento de las normas de funcionamiento administrativo que rigen a las áreas, departamentos, funcionarios y empleados de la Comisión, así como con los recursos suficientes y necesarios, que deberán estar etiquetados dentro del presupuesto de la Comisión, para el cumplimiento de sus funciones de prevención, detección, combate y sanción de la corrupción.
 
@@ -401,9 +401,9 @@ XXXIV. Ejercer las acciones que le correspondan en materia de transparencia, acc
 
 XXXV. Las demás que expresamente establezcan las Leyes, las disposiciones aplicables y las que le sean asignadas por el Pleno en lo que no contravenga la Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 9 DE OCTUBRE DE 2018*
-
 ###### Artículo 28.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 9 DE OCTUBRE DE 2018*
 
 El contralor de la Comisión Estatal para la Atención y Protección de los Periodistas, el cual tendrá un nivel jerárquico equivalente, como mínimo, al de Director General, para su designación, debe reunir los requisitos siguientes:
 
@@ -415,9 +415,9 @@ III. Contar con título profesional legalmente expedido y cédula profesional en
 
 IV. Gozar de buena reputación, y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza, u otro que lastime su buena fama, lo inhabilitará para el cargo, cualquiera que haya sido la pena.
 
-*ADICIONADO, G.O. 9 DE OCTUBRE DE 2018*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, G.O. 9 DE OCTUBRE DE 2018*
 
 Para su funcionamiento, la Contraloría contará con las siguientes Subdirecciones, o equivalentes, en las áreas que a continuación se señalan:
 

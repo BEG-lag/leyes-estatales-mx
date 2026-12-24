@@ -19,9 +19,9 @@ congress_last_reform: '2026-12-15'
 
 #### CAPITULO UNICO · Principios, Conceptos y Derechos de las Personas Adultas Mayores
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2016*
 
 La presente Ley es de orden público e interés social y observancia general en el Estado; establece las acciones de concurrencia que corresponden al Estado y Municipios, conforme a la Ley de los Derechos de las Personas Adultas Mayores.
 
@@ -385,9 +385,9 @@ XIX. A la información, plural, oportuna y accesible, la cual será garantizada 
 
 XX. Los demás que establezca la ley.
 
-*REFORMADO, P.O. 08 DE JUNIO DE 2018*
-
 ###### ARTICULO 7°.
+
+*REFORMADO, P.O. 08 DE JUNIO DE 2018*
 
 Ninguna persona adulta mayor podrá ser discriminada en razón de su origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
@@ -467,11 +467,11 @@ VII. Las demás que establezca el Reglamento de esta Ley.
 
 Los ayuntamientos del Estado, las secretarías, organismos públicos descentralizados, desconcentrados y organismos autónomos competentes, trabajarán coordinadamente mediante convenios que al efecto celebren con el INAPAM, para crear, planear, establecer y dar seguimiento a las políticas públicas necesarias para las personas adultas mayores.
 
+###### ARTÍCULO 11 BIS.
+
 *ADICIONADO, P.O. 01 DE AGOSTO DE 2013*
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
-###### ARTÍCULO 11 BIS.
 
 La familia de la persona adulta mayor deberá cumplir su función social; por tanto, de manera constante y permanente deberá velar por cada una de las personas adultas mayores que formen parte de ella, siendo responsable de mantener y preservar su calidad de vida, teniendo las siguientes obligaciones para con ellos:
 
@@ -507,9 +507,9 @@ V. Atender sus necesidades psicoemocionales cuando el adulto mayor se encuentre 
 
 VI. Fomentar y promover de forma activa, la observancia y la práctica de los derechos contenidos en esta y en otras leyes aplicables, así como garantizar el respeto a la libertad en la toma de decisiones de las personas adultas mayores.
 
-*ADICIONADO P.O. 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 11 TER.
+
+*ADICIONADO P.O. 17 DE NOVIEMBRE DE 2026*
 
 Las autoridades a que se refieren las fracciones II, V, VI, VIII, IX, XIII, XIV, XX y XXIV del Artículo 3º de esta Ley, en conjunto con el INAPAM, deberán coordinarse para planear, diseñar y ejecutar con base en sus recursos disponibles, la difusión de campañas informativas sistemáticas, dirigidas a personas adultas mayores que las alerte sobre la posibilidad de ser víctimas de fraudes, estafas, robo de identidad y demás delitos cibernéticos y de la forma de no incurrir en errores o conductas riesgos para su seguridad y su patrimonio.
 
@@ -777,9 +777,9 @@ III. Supervisión y evaluación de las estancias de día y permanentes, y
 
 IV. Las demás que establezca el Reglamento de esta Ley.
 
-*ADICIONADO, P.O. 01 DE AGOSTO DE 2013*
-
 ###### ARTÍCULO 23 BIS.
+
+*ADICIONADO, P.O. 01 DE AGOSTO DE 2013*
 
 Corresponde al DIF Estatal integrar padrón de las estancias temporales y permanentes, ya sean públicas o privadas, que brinden atención a las personas adultas mayores en la Entidad.
 
@@ -999,9 +999,9 @@ Para dar cumplimiento a lo dispuesto en el párrafo anterior, las instituciones,
 
 #### CAPITULO X · Condiciones Urbanísticas que Permitan el Libre Desplazamiento y Vivienda Adaptable y Accesible
 
-*REFORMADO, P.O. 18 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 18 DE OCTUBRE DE 2016*
 
 Con el objeto de facilitar el desplazamiento de los adultos mayores, la Secretaría de Comunicaciones y Transportes, al otorgar las concesiones para la prestación del servicio público de transporte, establecerá que en cada ruta se tomen las medidas necesarias para la accesibilidad a éstas, así como los asientos a que se refiere expresamente el artículo 44 de la Ley de Transporte Público del Estado, debiendo realizarse de acuerdo a los Lineamientos Generales de Accesibilidad.
 
@@ -1109,23 +1109,23 @@ El Ejecutivo del Estado establecerá acuerdos con las dependencias, institucione
 
 El Ejecutivo del Estado, a través de la Secretaría de Finanzas, otorgará incentivos fiscales a aquéllas personas físicas o morales que contraten personas adultas mayores.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 04 DE JULIO DE 2009*
-
 #### CAPITULO XII · De la Atención Preferente
 
-*ADICIONADO, P.O. 04 DE JULIO DE 2009*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 04 DE JULIO DE 2009*
 
 ###### ARTICULO 44 BIS.
+
+*ADICIONADO, P.O. 04 DE JULIO DE 2009*
 
 Las instituciones públicas y privadas que proporcionen servicios públicos, designarán lugares especiales para atender a los adultos mayores, quienes tendrán prioridad en su atención.
 
 Para tal efecto, se deberán colocar en un lugar visible, rótulos con la señalética de la materia que indiquen los lugares designados.
 
+###### ARTÍCULO 44 TER.
+
 *ADICIONADO, P.O. 04 DE JULIO DE 2009*
 
 *REFORMADO, P.O. 01 DE DICIEMBRE DE 2016*
-
-###### ARTÍCULO 44 TER.
 
 Las instituciones públicas o privadas que brinden atención al público deben adecuar su infraestructura arquitectónica y equipamiento, de conformidad con la NOM-233-SSA12003, con la finalidad de brindar atención preferente a las personas beneficiarias de la presente Ley.
 
@@ -1141,9 +1141,9 @@ Asimismo, brindar atención preferente en todos los casos a las personas benefic
 
 #### CAPITULO UNICO
 
-*ADICIONADO, P.O. 07 DE MAYO DE 2011*
-
 ###### ARTICULO 45.
+
+*ADICIONADO, P.O. 07 DE MAYO DE 2011*
 
 La familia de la persona adulta mayor deberá cumplir su función social y moral; por tanto, de manera constante y permanente deberá hacerse cargo de cada una de las personas adultas mayores que formen parte de ella, conocerá sus necesidades y propiciará los elementos necesarios para su atención.
 
@@ -1277,9 +1277,9 @@ A la falta de un ordenamiento jurídico aplicable en la presente Ley, se aplicar
 
 ### TITULO SEXTO · DISPOSICIONES FINALES
 
-*REFORMADA SU DENOMINACION, P.O. 04 DE JULIO DE 2009*
-
 #### CAPITULO UNICO · Violencia Hacia las Personas Adultas Mayores; Sanciones y Medios de Defensa
+
+*REFORMADA SU DENOMINACION, P.O. 04 DE JULIO DE 2009*
 
 ###### ARTICULO 57.
 
@@ -1287,9 +1287,9 @@ La violencia hacia las personas adultas mayores que se ejerza con fuerza física
 
 Los directores y personal médico de las instituciones de salud pública o privada, ante cualquier indicio de violencia o abuso cometido hacia los adultos mayores, estarán obligados a denunciarlo ante las autoridades competentes. Igual obligación tendrán las autoridades y personal que labore en estancias de día o permanentes.
 
-*ADICIONADO, P.O. 04 DE JULIO DE 2009*
-
 ###### ARTICULO 58.
+
+*ADICIONADO, P.O. 04 DE JULIO DE 2009*
 
 El incumplimiento de los preceptos establecidos por esta Ley, será sancionado conforme lo prevé la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de San Luis Potosí, así como demás ordenamientos legales.
 
@@ -1297,9 +1297,9 @@ El incumplimiento de los preceptos establecidos por esta Ley, será sancionado c
 
 (DEROGADO, P.O. 01 DE DICIEMBRE DE 2016)
 
-*ADICIONADO, P.O. 04 DE JULIO DE 2009*
-
 ###### ARTICULO 60.
+
+*ADICIONADO, P.O. 04 DE JULIO DE 2009*
 
 En contra de las resoluciones que dicten Ias autoridades previstas en esta Ley, en su respectivo ámbito de competencia, procederá el recurso que establece la Ley de Procedimientos Administrativos del Estado y Municipios de San Luis Potosí.
 

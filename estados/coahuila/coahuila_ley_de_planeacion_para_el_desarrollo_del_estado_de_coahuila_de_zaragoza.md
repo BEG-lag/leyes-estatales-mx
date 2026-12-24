@@ -34,9 +34,9 @@ IV. La promoción de la participación democrática y responsable de la sociedad
 
 V. El alcance de los objetivos y prioridades de los planes y programas a que se refiere esta ley.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2016*
-
 ###### Artículo 2.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2016*
 
 La planeación democrática para el desarrollo equitativo, igualitario, integral y sustentable debe concebirse como el proceso de ordenación racional y sistemática de acciones de la administración pública estatal y municipal, que tiene como finalidad el crecimiento económico sostenido y el progreso social, de conformidad con las normas, principios y objetivos que la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza y la presente ley establecen.
 
@@ -114,9 +114,9 @@ Las dependencias y entidades de la administración pública estatal y municipal,
 
 El titular del ejecutivo conducirá la planeación estatal del desarrollo, con la participación coordinada, concertada y democrática de los municipios, grupos sociales y particulares, de conformidad con lo dispuesto en la presente ley, y en congruencia con los objetivos y prioridades de la planeación nacional del desarrollo.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2016*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2016*
 
 Los Municipios, a través de sus Ayuntamientos, conducirán sus procesos de planeación con base en la transversalización de la perspectiva de género, en las disposiciones legales y en el ejercicio pleno de sus atribuciones, manteniendo congruencia con los principios, objetivos y prioridades del Plan Estatal.
 
@@ -260,9 +260,9 @@ El Código Municipal del Estado de Coahuila de Zaragoza y la reglamentación mun
 
 Todo lo relativo al Plan Municipal de Desarrollo se regirá por lo establecido en el Código Municipal del Estado de Coahuila de Zaragoza y demás disposiciones aplicables, y deberá observar en lo conducente lo previsto en el Plan Estatal y demás programas que de éste se deriven.
 
-*ADICIONADO, P.O. 27 DE MAYO DE 2016*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 27 DE MAYO DE 2016*
 
 El Plan Municipal de Desarrollo que corresponda a cada municipio, de conformidad al Código Municipal para el Estado de Coahuila de Zaragoza y a esta Ley, definirán estrategias para la transversalización de la perspectiva de género en las cuales se considerarán:
 
@@ -314,9 +314,9 @@ IV. Las demás que al efecto disponga esta ley y otras disposiciones aplicables.
 
 La integración, organización y funcionamiento de los COPLADER se regirá conforme a lo que al efecto dispongan sus instrumentos de creación.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Los subcomités a que se refiere la fracción I del artículo 13 de esta ley, estarán integrados por:
 
@@ -394,9 +394,9 @@ V. Verificar, en coordinación con las instancias correspondientes, el cumplimie
 
 VI. Las demás previstas en esta ley y otros ordenamientos aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 20 bis.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Instituto Coahuilense de las Mujeres., deberá promover los acuerdos generados en materia de planeación en el Sistema Estatal de Acceso a las Mujeres a una Vida Libre de Violencia y el Sistema Estatal para la Igualdad entre Mujeres y Hombres a todas las dependencias y entidades, para que puedan ser incorporados en la planeación para el desarrollo.
 
@@ -478,9 +478,9 @@ VIII. Las demás que le señale esta ley y otras disposiciones aplicables.
 
 #### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN SOCIAL
 
-*REFORMADO, P.O. 27 DE MAYO DE 2016*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2016*
 
 El COPEEC organizará foros de consulta para la participación permanente de las organizaciones representativas de los sectores obrero, popular, campesino, empresarial, de instituciones académicas, profesionales, de investigación, de mujeres y demás agrupaciones sociales para la elaboración, actualización y ejecución de los planes y programas a que se refiere esta Ley.
 
@@ -546,9 +546,9 @@ II. La evaluación de los avances logrados en el cumplimiento de los objetivos y
 
 III. La estimación de los costos para alcanzar los resultados cuantitativos y cualitativos, así como los indicadores necesarios para medir su desempeño.
 
-*REFORMADO PRIMERA PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMERA PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2021*
 
 Los anteproyectos deberán sujetarse a la estructura programática aprobada por la Secretaría de Finanzas y demás instancias correspondientes, la cual contendrá los objetivos, metas, indicadores de desempeño y la dependencia o entidad responsable, en congruencia con el Plan Estatal y con los programas derivados.
 
@@ -560,9 +560,9 @@ Los proyectos de presupuesto de egresos del estado, la iniciativa de Ley de Ingr
 
 ##### SECCIÓN TERCERA · DEL CONTROL Y EVALUACIÓN
 
-*REFORMADO PRIMERA PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMERA PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2021*
 
 La Secretaría de Fiscalización y Rendición de Cuentas, en coordinación con la Secretaría de Finanzas, a través del personal que se designe para tal efecto o por profesionales externos que se contraten para tal fin, establecerán la metodología, procedimientos y mecanismos para el adecuado control, seguimiento, revisión, evaluación y supervisión de la ejecución de los programas, el uso y destino de los recursos asignados a ellos y la vigilancia de su cumplimiento.
 

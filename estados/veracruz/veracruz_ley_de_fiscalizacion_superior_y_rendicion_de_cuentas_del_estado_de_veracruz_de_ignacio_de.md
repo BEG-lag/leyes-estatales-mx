@@ -23,9 +23,9 @@ congress_last_reform: '2026-07-24'
 
 Esta Ley es de orden público e interés social y tiene por objeto reglamentar lo dispuesto por los artículos 116, fracción II, de la Constitución Política de los Estados Unidos Mexicanos; 33, fracciones XXIX y XXX, y 67 fracción III, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave; así como, establecer las bases para la organización y el funcionamiento, del Órgano de Fiscalización Superior del Estado.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2025*
 
 Para efectos de esta Ley se entenderá por:
 
@@ -159,9 +159,9 @@ V. Ostentar la firma autógrafa del funcionario competente y el nombre del Ente 
 
 Para el mejor cumplimiento de sus facultades, el Órgano, proporcionará asistencia durante el Procedimiento de Fiscalización Superior a los Entes Fiscalizables, procurando orientarlos y auxiliarlos cuando éstos lo soliciten.
 
-*REFORMADO, PRIMER PÁRRAFO; 29 DE ABRIL DE 2025*
-
 ###### Artículo 6.
+
+*REFORMADO, PRIMER PÁRRAFO; 29 DE ABRIL DE 2025*
 
 A falta de disposición expresa y en las cuestiones no previstas por esta Ley, se aplicará en forma supletoria y en lo conducente, lo dispuesto por el Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave y, complementariamente, las disposiciones del Código Financiero y el Código Hacendario Municipal, ambos para el Estado de Veracruz de Ignacio de la Llave, así como los Códigos Hacendarios Municipales equivalentes para los municipios que cuenten con ellos y la Ley de Firma Electrónica Avanzada para el Estado de Veracruz de Ignacio de la Llave y sus Municipios, además de las disposiciones en materia de medios electrónicos siempre y cuando no se opongan a la presente Ley; asimismo, las disposiciones aplicables de carácter federal, como la Ley General de Contabilidad Gubernamental; la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios; la Ley de Coordinación Fiscal, y las disposiciones que resulten aplicables en materia de responsabilidades administrativas; igualmente, aquellas disposiciones relacionadas con el ejercicio de la fiscalización superior, así como las demás que resulten aplicables a la materia..
 
@@ -177,9 +177,9 @@ Asimismo, los manuales, guías, instructivos, formatos y demás instrumentos que
 
 Además, contará con los medios electrónicos que permitan la práctica de auditorías en vía remota, con la finalidad de simplificar, facilitar y agilizar el Procedimiento de Fiscalización Superior, así como las demás actuaciones electrónicas que realice el Órgano.
 
-*REFORMADO, PRIMERO PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 8.
+
+*REFORMADO, PRIMERO PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
 
 El Órgano, expedirá certificaciones de los documentos físicos y electrónicos que obren en sus archivos y que no exijan reserva, previo pago que se realice en términos de esta Ley, salvo aquéllos que sean solicitados por la autoridad competente, conforme a las disposiciones legales aplicables.
 
@@ -191,23 +191,23 @@ b) Por copias simples, 0.02 de la Unidad de Medida Actualizada, por hoja.
 
 En el caso de las solicitudes de información recibidas a través de la Unidad de Transparencia, su tramitación se realizará conforme a los procedimientos de la ley de la materia, considerando las cuotas señaladas en el presente artículo.
 
-*REFORMADO, PRIMERO PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 9.
+
+*REFORMADO, PRIMERO PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
 
 Los Entes Fiscalizables retendrán el cinco al millar del monto de las obras contratadas por concepto de inspección, supervisión y vigilancia de las mismas, sobre el importe de cada una de las estimaciones de obra. Estos recursos serán enterados al Órgano de manera simultánea con cada pago que se realice al contratista, lo que será revisado en los correspondientes Estados Mensuales de Obra Pública. El incumplimiento en la entrega de estos recursos será sancionado por el Órgano con la imposición de una multa al servidor público responsable, de trescientas a mil veces el valor diario vigente de la Unidad de Medida y Actualización.
 
 En el caso del Poder Ejecutivo, se estará a lo dispuesto por la ley en materia de obra pública para el Estado.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 10.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2025*
 
 El Órgano emitirá las reglas de carácter general para devolver o destruir la documentación que obre en sus archivos, así como para el tratamiento de la información generada por los medios electrónicos de que dispone, después de que prescriban las facultades de fiscalización, observando lo que para tal efecto establezca la legislación local en materia de archivos y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2025*
 
 El Órgano resguardará la documentación de las Cuentas Públicas de cada ejercicio, los Informes que se emitan y la demás documentación física o electrónica que genere en el ejercicio de sus facultades, conforme a los plazos de prescripción que establezcan, según el caso, la Constitución del Estado, esta Ley y demás disposiciones legales aplicables, mientras sean exigibles las responsabilidades administrativas o de cualquier otra naturaleza, derivadas de las irregularidades que se detecten en los actos y procedimientos objeto de revisión.
 
@@ -225,9 +225,9 @@ La información que genere, reciba, recopile o resguarde el Órgano, tendrá el 
 
 Tendrán el carácter de Entes Fiscalizables, las Dependencias y Entidades de los Poderes, los Organismos Autónomos, la Universidad Veracruzana, los ayuntamientos, las Entidades Paraestatales y Paramunicipales, los Organismos Descentralizados, los Organismos Desconcentrados, las Empresas de Participación Estatal o Municipal, así como cualquier otro ente sobre el que el Estado y los municipios tengan control sobre sus decisiones o acciones; los mandantes, mandatarios, fideicomitentes, fiduciarios, fideicomisarios o cualquier otra figura jurídica análoga; así como, los mandatos, fondos o fideicomisos, públicos o privados, cuando hayan recibido por cualquier título, recursos públicos estatales y municipales y demás que competa fiscalizar o revisar al Órgano, y aun cuando pertenezcan al sector privado o social; y, en general, cualquier entidad, persona física o moral, pública o privada, que haya captado, recaudado, administrado, ministrado, manejado, ejercido, cobrado o recibido en pago directo o indirectamente recursos públicos estatales o municipales, incluidas aquellas personas morales de derecho privado que tengan autorización para expedir recibos deducibles de impuestos por donaciones destinadas para el cumplimiento de sus fines.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2025*
 
 Los Entes Fiscalizables, servidores públicos y demás autoridades del Estado, así como las personas físicas o morales sujetas a esta Ley, los Despachos y Personas Prestadoras de Servicios de Auditoría, tendrán las obligaciones siguientes:
 
@@ -317,9 +317,9 @@ Si el día del vencimiento fuere inhábil, éste se correrá al primer día háb
 
 Cuando en la presente Ley no se señale un término para la práctica de un acto, diligencia o el ejercicio de un derecho, el Órgano podrá fijarlo y no será inferior a tres días hábiles, ni mayor a quince días hábiles.
 
-*REFORMADO, PRIMERO PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, PRIMERO PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
 
 Las notificaciones de los actos administrativos o resoluciones, se efectuarán, a más tardar el quinto día hábil siguiente a aquél en que se dicten y se harán:
 
@@ -357,9 +357,9 @@ El notificador asentará razón de todas y cada una de las circunstancias observ
 
 Las notificaciones deberán hacerse en días y horas hábiles.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2025*
 
 Las notificaciones surtirán sus efectos el día hábil siguiente al en que se practiquen o, en su caso, el día hábil siguiente al en que el interesado o su representante legal se hagan sabedores de la notificación omitida o irregular. Toda notificación practicada en día inhábil surtirá sus efectos legales el día hábil siguiente.
 
@@ -491,17 +491,17 @@ En el caso del Poder Ejecutivo, independientemente de lo anterior, para su integ
 
 Los titulares de las Dependencias y Entidades serán los responsables directos de atender las revisiones o auditorías, en el proceso de la Fiscalización Superior, que deriven de la información proporcionada para la integración de la Cuenta Pública, debiendo aportar al Órgano los soportes documentales que sustenten dicha información para los efectos de la validación a que haya lugar.
 
-*REFORMADO, PRIMER PÁRRAFO; 2 DE JUNIO DE 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, PRIMER PÁRRAFO; 2 DE JUNIO DE 2026*
 
 Las Cuentas Públicas del año anterior, serán presentadas por los Entes Fiscalizables al Congreso, a más tardar el día treinta de abril. Sólo se podrá ampliar el plazo de presentación de la Cuenta Pública del Gobierno del Estado, hasta por treinta días naturales, mediante solicitud de la persona titular del Poder Ejecutivo y con autorización del Congreso, pudiendo en su caso, comparecer la persona titular de la Secretaría de Despacho correspondiente. La Cuenta Pública se presentará a través de medios electrónicos, de conformidad con las disposiciones que para tal efecto emita el Congreso.
 
 El Congreso, por conducto de la Comisión, remitirá al Órgano las Cuentas Públicas dentro de los primeros quince días del mes posterior en que éste las reciba, con las opiniones y recomendaciones que se estimen pertinentes.
 
-*REFORMADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO, G.O. 29 DE ABRIL DE 2025*
 
 Los Entes Fiscalizables, con excepción de los Ayuntamientos y las Entidades Paramunicipales, a través de sus respectivas unidades administrativas responsables del ejercicio presupuestal, estarán obligados a presentar al Congreso y al Órgano a través de los medios electrónicos que determine y de conformidad con las reglas de carácter general que para tal efecto emita, los informes trimestrales sobre su Gestión Financiera en los términos señalados por ésta y demás leyes aplicables.
 
@@ -563,9 +563,9 @@ El Órgano fiscalizará en forma posterior los ingresos, egresos y deuda públic
 
 Asimismo, cuando el Estado o sus municipios, celebren empréstitos y obligaciones de pago, con independencia del origen de los recursos afectados como garantía, el Órgano podrá fiscalizar el destino y ejercicio de los recursos correspondientes; así también, fiscalizará los recursos estatales y municipales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, fondos y mandatos, públicos o privados, o cualquier otra figura jurídica, entidad o institución a la que la Constitución, esta Ley o las demás leyes del Estado, les den el carácter de Ente Fiscalizable, de conformidad con el Procedimiento de Fiscalización Superior establecido en esta Ley y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero.
 
-*ADICIONADO, G.O. 24 DE JULIO DE 2026*
-
 ###### Artículo 35 Bis.
+
+*ADICIONADO, G.O. 24 DE JULIO DE 2026*
 
 Tratándose de proyectos de inversión en infraestructura educativa que tengan como propósito la construcción, mantenimiento o equipamiento de planteles educativos públicos, el Órgano fiscalizará el manejo, custodia y aplicación de los fondos y recursos públicos estatales y municipales destinados a ello, para lo cual verificará que se hayan aplicado en inmuebles cuya propiedad esté debidamente acreditada a favor del Ente Fiscalizable correspondiente.
 
@@ -625,9 +625,9 @@ El Ente Fiscalizador será responsable subsidiario de los daños y perjuicios qu
 
 El Procedimiento de Fiscalización Superior, podrá iniciar a partir del primer día hábil del año siguiente al cierre del ejercicio fiscal, sin perjuicio de que las observaciones o recomendaciones que, en su caso, realice el Órgano se refieran a la información definitiva presentada en las Cuentas Públicas.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
 
 El Órgano podrá solicitar en cualquier momento y por cualquiera de los medios previstos en esta Ley, a los Entes Fiscalizables, responsables solidarios o terceros relacionados con ellos, datos, documentos e información impresa o electrónica del ejercicio en curso, respecto de procesos concluidos, así como aquéllos que considere necesarios para la planeación y programación de las auditorías.
 
@@ -657,9 +657,9 @@ V. El documento a través del cual se dé cumplimiento al requerimiento deberá 
 
 Los Órganos Internos de Control de los Entes Fiscalizables, deberán colaborar con el Ente Fiscalizador.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
 
 El Procedimiento de Fiscalización Superior inicia con la notificación personal; por correo registrado con acuse de recibo o por vía electrónica a través del Buzón Fiscalizador, a los Titulares de los Entes Fiscalizables, del oficio que contenga la Orden de Auditoría, sin perjuicio de que el mismo pueda tratarse de un documento electrónico, y concluirá con la entrega de los Informes Individuales y el Informe General Ejecutivo, al Congreso a través de la Comisión.
 
@@ -769,9 +769,9 @@ Subsección Segunda
 
 De la Visita Domiciliaria o de Campo
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 51.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL DE 2025*
 
 El Procedimiento iniciará con la notificación al Ente Fiscalizable, del oficio de Orden de Visita Domiciliaria o de Campo del Ente Fiscalizador, la cual será practicada con las formalidades de una notificación personal; por correo registrado con acuse de recibo; a través del Buzón Fiscalizador, o en las oficinas del Órgano, y deberá expresar:
 
@@ -841,9 +841,9 @@ Subsección Tercera
 
 Del Pliego de Observaciones
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL 2025*
-
 ###### Artículo 52.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE ABRIL 2025*
 
 Si como resultado del Procedimiento de Fiscalización Superior se determinaran observaciones, el Ente Fiscalizador notificará personalmente o a través del Buzón Fiscalizador el pliego correspondiente a los servidores públicos o personas responsables de su solventación, aun cuando se hayan separado del cargo público, otorgándoles un plazo de quince días hábiles, contados a partir del día siguiente a aquél en que surta sus efectos la notificación respectiva, para que presenten las aclaraciones y la documentación justificatoria y comprobatoria que las solvente debidamente.
 
@@ -943,9 +943,9 @@ La Comisión someterá al Pleno del Congreso el dictamen de los informes corresp
 
 El Congreso del Estado por conducto de la Comisión, analizará el contenido de los informes presentados por el Órgano, con el propósito de aportar las sugerencias que considere convenientes, junto con las que hubiere realizado el Órgano, respecto de las propuestas de reformas o modificaciones a las disposiciones legales, que en su consideración contribuirían a mejorar la gestión financiera y el desempeño de los Entes Fiscalizables; asimismo, en las materias de transparencia y rendición de cuentas.
 
-*ADICIONADO, G.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 60 Bis.
+
+*ADICIONADO, G.O. 29 DE ABRIL DE 2025*
 
 Una vez aprobados los Informes Individuales y el Informe General Ejecutivo por el H. Congreso del Estado, el Órgano notificará al Titular del Órgano Interno de Control del Ente Fiscalizable que corresponda, o a quien ejerza esas funciones, las Observaciones y Recomendaciones determinadas que sean de su competencia para su debida atención.
 
@@ -1389,9 +1389,9 @@ Los servidores públicos del Órgano, por la naturaleza de las facultades que de
 
 #### CAPÍTULO IV · Del Control Interno y de la Política de Integridad
 
-*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 95.
+
+*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
 
 El Órgano contará en su estructura organizacional con un Órgano Interno de Control, con autonomía técnica y de gestión, así como con los recursos suficientes y necesarios, que deberán estar etiquetados dentro del presupuesto del Órgano, para el cumplimiento de sus funciones de prevención, detección, combate y sanción de la corrupción, cuyo titular será designado en términos del artículo 33, fracción XLI Bis, de la Constitución del Estado, el cual tendrá un nivel jerárquico equivalente, como mínimo, al de Director General.
 
@@ -1399,9 +1399,9 @@ El Órgano contará en su estructura organizacional con un Órgano Interno de Co
 
 La persona titular del órgano interno de control durará en sus funciones cinco años y podrá ser reelegida hasta por un periodo.
 
-*ADICIONADO, G.O. 9 DE OCTUBRE DE 2018*
-
 ###### Artículo 95 Bis.
+
+*ADICIONADO, G.O. 9 DE OCTUBRE DE 2018*
 
 Para su funcionamiento, el Órgano Interno de Control contará con las siguientes áreas:
 

@@ -17,17 +17,17 @@ congress_last_reform: '2021-05-28'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Objeto.
 
 La presente Ley tiene por objeto regular lo relativo a las obras de pavimentación que se realicen en los términos de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nuevo León, y la Ley de Obras Públicas para el Estado y Municipios de Nuevo León, a fin de que cuenten con las características adecuadas en materia de calidad y rodamiento seguro.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTICULO 2.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Glosario.
 
@@ -161,9 +161,9 @@ L. Valor soporte de California o VRS: propiedad mecánica de un suelo que repres
 
 LI. Vida útil: número de años desde la apertura de un camino al tránsito hasta el final de la vida funcional de un pavimento.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Sujetos obligados.
 
@@ -183,9 +183,9 @@ V. A las dependencias federales que realicen obras que impliquen la apertura o m
 
 En los casos que los municipios autoricen la realización de obras que impliquen la apertura o modificación temporal de los pavimentos de las vías públicas, la rehabilitación de los mismos se llevará a cabo bajo la supervisión de la autoridad municipal, la cual verificará que se cumplan los lineamientos de esta Ley para dichos casos.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Legislación aplicable.
 
@@ -219,9 +219,9 @@ Las personas morales interesadas en realizar las funciones reservadas por esta L
 
 Dicha certificación tendrá una vigencia por tres años, y para su renovación el interesado deberá someterse de nuevo al procedimiento de certificación.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Profesional responsable.
 
@@ -425,9 +425,9 @@ Para los materiales utilizables en la formación de las terracerías, las especi
 
 El Valor Soporte de California se determinará de acuerdo con las condiciones especificadas de puesta en obra, y su valor se empleará exclusivamente para la aceptación o rechazo de los materiales utilizables en las diferentes capas.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2010*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 24 DE JULIO DE 2010*
 
 Catálogo de secciones de pavimento.
 
@@ -1935,9 +1935,9 @@ El proyecto de rehabilitación deberá incluir también un plan de manejo del tr
 
 #### CAPÍTULO SEXTO · CONTROL, INFRACCIONES, MEDIDAS DE SEGURIDAD Y SANCIONES
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Las autoridades administrativas estatales y municipales en el ámbito de su competencia, llevarán a cabo visitas de inspección para comprobar el cumplimiento de las disposiciones de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nuevo León, y demás disposiciones de carácter general en la materia.
 
@@ -1945,17 +1945,17 @@ En todo lo relativo al control, infracciones, medidas de seguridad y sanciones, 
 
 Los Profesionales Técnicos que intervengan en los actos a que se refiere esta Ley mediante su aval o firma, serán responsables en los términos de la legislación y serán reportados a las autoridades correspondientes y en su caso, tendrán la obligación de indemnizar por los daños y perjuicios causados, además se informará al Colegio de Profesionales al que pertenezca el infractor, para los efectos a que haya lugar.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 La violación a las disposiciones de esta Ley, se sancionarán con multa de dos mil hasta diez mil Unidades de Medida y Actualización, cuya sanción se ejecutará conforme a la Ley de Responsabilidades Administrativas del Estado de Nuevo León. En caso de una obra ejercida con recursos públicos será aplicada al contratista y/o responsable técnico, supervisor responsable por parte del ejecutor de los trabajos; por detección de obra de mala calidad o por violación de las disposiciones previstas en esta Ley
 
 Los Municipios en el ámbito de su competencia llevarán el procedimiento y aplicarán multa de dos mil hasta diez mil Unidades de Medida y Actualización, a los particulares que realicen pavimentos en obras de urbanización reguladas por esta ley y que hubieren infringido sus disposiciones.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 Contra los actos y resoluciones de las autoridades administrativas estatales y municipales, los interesados afectados podrán interponer los medios de defensa previstos en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nuevo León, o intentar el juicio contencioso administrativo correspondiente.
 

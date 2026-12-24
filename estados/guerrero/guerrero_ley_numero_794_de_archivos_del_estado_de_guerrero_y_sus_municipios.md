@@ -900,31 +900,31 @@ Los sujetos obligados que tengan conocimiento de la enajenación por venta de un
 
 Las autoridades del Estado y sus municipios deberán coadyuvar con el Archivo General, en un marco de respeto de sus atribuciones, para promover acciones coordinadas que tengan como finalidad el cumplimiento de las obligaciones de conservación, preservación y acceso público de los archivos privados de interés público en posesión de particulares.
 
-*REFORMADA DENOMINACIÓN, P.O. 104 ALCANCE XIX, 29 DE DICIEMBRE DE 2023*
-
 #### Capítulo V · Registro Estatal de Archivo
 
-*REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
+*REFORMADA DENOMINACIÓN, P.O. 104 ALCANCE XIX, 29 DE DICIEMBRE DE 2023*
 
 ###### Artículo 77.
 
-El Consejo Estatal coordinará la implementación de los criterios que apruebe el Consejo Nacional de Archivos con el objetivo para que cada sujeto obligado concentre y registre la información sobre los sistemas institucionales de archivo, así como con las instituciones que cuenten con archivos privados de interés público, en el Registro Nacional administrado por el Archivo General de la Nación
-
 *REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
+
+El Consejo Estatal coordinará la implementación de los criterios que apruebe el Consejo Nacional de Archivos con el objetivo para que cada sujeto obligado concentre y registre la información sobre los sistemas institucionales de archivo, así como con las instituciones que cuenten con archivos privados de interés público, en el Registro Nacional administrado por el Archivo General de la Nación
 
 ###### Artículo 78.
 
-La inscripción al Registro Nacional es obligatoria para los sujetos obligados quienes deberán actualizar anualmente la información requerida en dicho Registro, de conformidad con las disposiciones que para tal efecto emita el Consejo Nacional, en términos de lo dispuesto por la normativa aplicable.
-
 *REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
+
+La inscripción al Registro Nacional es obligatoria para los sujetos obligados quienes deberán actualizar anualmente la información requerida en dicho Registro, de conformidad con las disposiciones que para tal efecto emita el Consejo Nacional, en términos de lo dispuesto por la normativa aplicable.
 
 ###### Artículo 79.
 
-El registro de información en el Registro Nacional será supervisado por el Archivo General del Estado, que mantendrá comunicación y coordinación permanente con los sujetos obligados sobre la organización y funcionamiento del mismo, conforme las disposiciones que emita el Consejo Nacional
-
 *REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
 
+El registro de información en el Registro Nacional será supervisado por el Archivo General del Estado, que mantendrá comunicación y coordinación permanente con los sujetos obligados sobre la organización y funcionamiento del mismo, conforme las disposiciones que emita el Consejo Nacional
+
 ###### Artículo 80.
+
+*REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
 
 El Archivo General del Estado pondrá a disposición de los sujetos obligados y de los particulares, propietarios o poseedores de archivos privados de interés público, la información, manuales y lineamientos validades por el Consejo Nacional que permita a los sujetos obligados registrar y mantener actualizada la información que les competa en el Registro Nacional.
 
@@ -1064,9 +1064,9 @@ Los usuarios de los archivos deberán respetar las disposiciones aplicables para
 
 #### Capítulo I · Organización y funcionamiento
 
-*REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
 
 El Archivo General es un Organismo Público Descentralizado, con personalidad jurídica y patrimonio propio, autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objeto y atribuciones; su domicilio legal es en la Ciudad de Chilpancingo, municipio de Chilpancingo de los Bravo.
 
@@ -1148,9 +1148,9 @@ XXXIII. Organizar y participar en eventos estatales, nacionales e internacionale
 
 XXXIV. Las demás establecidas en esta Ley y en otras disposiciones legales aplicables.
 
-*REFORMADO, P.O. 104 ALCANCE XIX,VIERNES 29 DE DICIEMBRE DE 2023*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 104 ALCANCE XIX,VIERNES 29 DE DICIEMBRE DE 2023*
 
 Para el cumplimiento de su objeto, el Archivo General contará con los órganos siguientes:
 
@@ -1162,9 +1162,9 @@ III. Comité Técnico y Científico Archivístico, y
 
 IV. La estructura administrativa y órganos técnicos establecidos en su Estatuto Orgánico.
 
-*ADICIONADO CAPÍTULO CON SUS RESPECTIVOS ARTÍCULOS, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
-
 #### Capítulo II · DEL ÓRGANO DE GOBIERNO
+
+*ADICIONADO CAPÍTULO CON SUS RESPECTIVOS ARTÍCULOS, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
 
 ###### Artículo 105 BIS.
 
@@ -1252,9 +1252,9 @@ DE DICIEMBRE DE 2023)
 
 #### Capítulo IV · Órgano de Control Interno
 
-*REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 104 ALCANCE XIX, VIERNES 29 DE DICIEMBRE DE 2023*
 
 El Archivo General del Estado contará con un Órgano de Control Interno de conformidad con la Ley Orgánica de la Administración Pública del Estado de Guerrero, su Estatuto Orgánico y demás disposiciones legales aplicables.
 

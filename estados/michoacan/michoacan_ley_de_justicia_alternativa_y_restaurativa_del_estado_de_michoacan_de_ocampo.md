@@ -103,9 +103,9 @@ VII. Neutralidad. El facilitador debe mantener una postura y mentalidad de no ce
 
 VIII. Voluntariedad. La participación de las partes debe ser estrictamente voluntaria.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 Los mecanismos alternativos serán proporcionados de manera gratuita por los Centros y por los ayuntamientos, en unidades que dependerán de las sindicaturas. Los notarios públicos que intervengan como facilitadores podrán cobrar honorarios por la expedición del instrumento notarial que contenga el convenio que concluya el procedimiento de que se trate.
 
@@ -119,15 +119,15 @@ Cada unidad contará con el número de facilitadores que permitan las posibilida
 
 En materia penal se estará a lo dispuesto en la legislación única nacional y a la legislación nacional en materia de mecanismos alternativos de solución de controversias en materia penal. Los notarios públicos no podrán intervenir como facilitadores en asuntos de naturaleza penal
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 Las unidades de atención del Centro de la Fiscalía proporcionarán exclusivamente los mecanismos alternativos establecidos en el Código, ajustándose en lo conducente a esta Ley.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 El Poder Judicial y la Fiscalía, a través de sus institutos, así como el Colegio de Notarios de Michoacán, implementarán las acciones necesarias a fin de que los mecanismos alternativos sean cada vez más eficaces y eficientes, para lo cual impartirán al menos un curso de capacitación y actualización al año a sus facilitadores.
 
@@ -181,9 +181,9 @@ II. Cumplir con las obligaciones de dar, hacer o no hacer establecidas en el con
 
 #### CAPÍTULO CUARTO · FACILITADORES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
 
 A excepción de los notarios públicos, los facilitadores serán nombrados por el Poder Judicial y por la Fiscalía, respectivamente, mediante convocatoria y concurso de oposición públicos. En el concurso de oposición que implemente la Fiscalía se deberán tomar como referencia los supuestos y procedimientos establecidos en el Código, además de lo dispuesto en esta Ley.
 
@@ -421,9 +421,9 @@ IV. La negativa de las partes para la suscripción del convenio o acuerdo repara
 
 V. Cuando se hayan girado dos invitaciones a la parte invitada y no se haya logrado su asistencia.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 En el caso de los asuntos que conozcan los facilitadores de la Fiscalía, si las partes no llegaren a un acuerdo, el asunto se canalizará ante la unidad de investigación correspondiente.
 
@@ -469,9 +469,9 @@ Cuando sea necesario tratar el incumplimiento de un convenio o acuerdo reparator
 
 #### CAPÍTULO SÉPTIMO · FALTAS ADMINISTRATIVAS
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 Los servidores públicos de los Centros y de los ayuntamientos, así como los notarios públicos que participen en los mecanismos alternativos estarán sujetos a responsabilidad administrativa en los términos que señale la normatividad aplicable y en la Ley del Notariado, respectivamente.
 

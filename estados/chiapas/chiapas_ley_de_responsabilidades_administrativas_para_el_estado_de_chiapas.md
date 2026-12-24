@@ -39,9 +39,9 @@ IV.Determinar los mecanismos para la prevención, corrección e investigación d
 
 V.Crear las bases para que todo Ente público establezca políticas eficaces de ética pública y responsabilidad en el servicio público.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 3.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Para efectos de esta Ley se entenderá por:
 
@@ -159,9 +159,9 @@ Las autoridades del Estado y Municipios concurrirán en el cumplimiento del obje
 
 El Sistema Anticorrupción del Estado de Chiapas establecerá las bases y principios de coordinación entre las autoridades competentes en la materia en el Estado y los municipios.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 9.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 En el ámbito de su competencia, serán autoridades facultadas para aplicar la presente Ley:
 
@@ -313,9 +313,9 @@ La información relacionada con las declaraciones de situación patrimonial y de
 
 Las declaraciones patrimoniales y de intereses serán públicas salvo los rubros cuya publicidad pueda afectar la vida privada o los datos personales protegidos por la Constitución, la Constitución Local y la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas. Para tal efecto, el Comité Coordinador, a propuesta del Consejo de Participación Ciudadana, emitirá los formatos respectivos, garantizando que los rubros que pudieran afectar los derechos aludidos queden en resguardo de las autoridades competentes.
 
-*Reforma Publicada Mediante P.O. Núm. 346, de fecha 15 de Mayo de 2024).*
-
 ###### Artículo 30.
+
+*Reforma Publicada Mediante P.O. Núm. 346, de fecha 15 de Mayo de 2024).*
 
 La Secretaría, los Órganos Internos de Control y el Centro Estatal de Control de Confianza Certificado, en el ámbito de sus respectivas competencias, podrán realizar una verificación aleatoria de las declaraciones patrimoniales que obren en el sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal, así como de la evolución del patrimonio de los Servidores Públicos.
 
@@ -383,9 +383,9 @@ En la declaración inicial y de conclusión del encargo, se manifestarán los bi
 
 En las declaraciones de modificación patrimonial se manifestarán sólo las modificaciones al patrimonio, con fecha y valor de adquisición. En todo caso se indicará el medio por el que se hizo la adquisición.
 
-*Reforma Publicada Mediante P.O. Núm. 346, de fecha 15 de Mayo de 2024).*
-
 ###### Artículo 36.
+
+*Reforma Publicada Mediante P.O. Núm. 346, de fecha 15 de Mayo de 2024).*
 
 La Secretaría, los Órganos Internos de Control y el Centro Estatal de Control de Confianza Certificado, en el ámbito de sus respectivas competencias estarán facultados para llevar a cabo investigaciones o auditorías para verificar la evolución del patrimonio de los Declarantes.
 
@@ -537,9 +537,9 @@ Para efectos del artículo anterior, se considera información privilegiada la q
 
 La restricción prevista en el artículo anterior será aplicable inclusive cuando el Servidor Público se haya retirado del empleo, cargo o comisión, hasta por un plazo de un año.
 
-*Reforma Publicada Mediante P.O. Núm. 111, Tomo III, de fecha 29 de Junio de 2020).*
-
 ###### Artículo 57.
+
+*Reforma Publicada Mediante P.O. Núm. 111, Tomo III, de fecha 29 de Junio de 2020).*
 
 Incurrirá en abuso de funciones la persona servidora o servidor público que ejerza atribuciones que no tenga conferidas o se valga de las que tenga, para realizar o inducir actos u omisiones arbitrarios, para generar un beneficio para sí o para las personas a las que se refiere el artículo 52 de esta ley o para causar perjuicio a alguna persona o al servicio público; así como cuando realice por sí o a través de un tercero, alguna de las conductas descritas en el artículo 52 Bis, de la Ley de Desarrollo Constitucional para la Igualdad de Género y Acceso a una Vida Libre de Violencia para las Mujeres.
 
@@ -583,9 +583,9 @@ III. Revelen la identidad de un denunciante anónimo protegido bajo los precepto
 
 Para efectos de la fracción anterior, los Servidores Públicos que denuncien una Falta Administrativa Grave o Faltas de Particulares, o sean testigos en el procedimiento, podrán solicitar medidas de protección que resulten razonables. La solicitud deberá ser evaluada y atendida de manera oportuna por el Ente Público donde presta sus servicios el denunciante.
 
-(SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
-
 ###### Artículo 64 Bis.
+
+(SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
 
 Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en la Ley del Servicio Civil del Estado y los Municipios de Chiapas.
 
@@ -705,9 +705,9 @@ La Secretaría o los Órganos Internos de Control dejarán constancia de la no i
 
 #### Capítulo II · De las Sanciones para los Servidores Públicos por Faltas Graves
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 78.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Las sanciones administrativas que imponga el Tribunal a través del Juzgado Especializado a los Servidores Públicos, derivado de los procedimientos por la comisión de Faltas Administrativas Graves, consistirán en:
 
@@ -811,9 +811,9 @@ Las personas morales serán sancionadas por la comisión de Faltas de Particular
 
 #### Capítulo IV · De las Disposiciones Comunes para la Imposición de Sanciones por Faltas Administrativas Graves y Faltas de Particulares
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 84.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Para la imposición de las sanciones por Faltas Administrativas Graves y Faltas de Particulares, se observarán las siguientes reglas:
 
@@ -823,9 +823,9 @@ II. La inhabilitación temporal para desempeñar un empleo, cargo o comisión en
 
 III. Las sanciones económicas serán impuestas por el Tribunal a través del Juez Especializado y ejecutadas por la Secretaría de Hacienda en términos de la legislación aplicable.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 85.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 En los casos de sanción económica, el Juez Especializado ordenará a los responsables el pago que corresponda y, en el caso de daños y perjuicios que afecten a la Hacienda Pública, o al patrimonio de los Entes Públicos, adicionalmente el pago de las indemnizaciones correspondientes. Dichas sanciones económicas tendrán el carácter de créditos fiscales.
 
@@ -835,9 +835,9 @@ Las cantidades que se cobren con motivo de las indemnizaciones por concepto de d
 
 El monto de la sanción económica impuesta se actualizará, para efectos de su pago, en la forma y términos que establece el Código de la Hacienda Pública para el Estado de Chiapas, en tratándose de contribuciones y aprovechamientos.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 87.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Cuando el Servidor Público o los particulares presuntamente responsables de estar vinculados con una Falta Administrativa Grave, desaparezcan o exista riesgo inminente de que oculten, enajenen o dilapiden sus bienes a juicio del Juez Especializado, se solicitará a la Secretaría de Hacienda, en cualquier fase del procedimiento proceda al embargo precautorio de sus bienes, a fin de garantizar el cobro de las sanciones económicas que llegaren a imponerse con motivo de la infracción cometida. Impuesta la sanción económica, el embargo precautorio se convertirá en definitivo y se procederá en los términos de la legislación aplicable.
 
@@ -979,21 +979,21 @@ El escrito de impugnación deberá presentarse ante la Autoridad Investigadora q
 
 Interpuesto el recurso, la Autoridad Investigadora deberá correr traslado al Juzgado Especializado, adjuntando el expediente integrado y un informe en el que justifique la calificación impugnada, en un término no mayor a cinco días hábiles.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 105.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 En caso de que el escrito por el que se interponga el recurso de inconformidad fuera obscuro o irregular, el Juez Especializado requerirá al promovente para que subsane las deficiencias o realice las aclaraciones que corresponda, para lo cual le concederán un término de cinco días hábiles. De no subsanar las deficiencias o aclaraciones en el plazo antes señalado, el recurso se tendrá por no presentado.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 106.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 En caso de que el Juez Especializado tenga por subsanadas las deficiencias o por aclarado el escrito por el que se interponga el recurso de inconformidad; o bien, cuando el escrito cumpla con los requisitos señalados en el artículo 109 de esta Ley, admitirán dicho recurso y darán vista al presunto infractor para que en el término de cinco días hábiles manifieste lo que a su derecho convenga.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 107.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Una vez subsanadas las deficiencias o aclaraciones o si no existieren, el Juez Especializado resolverá el recurso de inconformidad en un plazo no mayor a treinta días hábiles.
 
@@ -1635,13 +1635,13 @@ X.Una vez trascurrido el periodo de alegatos, la Autoridad Resolutora del asunto
 
 XI.La resolución deberá notificarse personalmente al presunto responsable. En su caso, se notificará a los denunciantes únicamente para su conocimiento, y al jefe inmediato o al titular de la dependencia o entidad, para los efectos de su ejecución, en un plazo no mayor de diez días hábiles.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 #### Capítulo III · Del Procedimiento de Responsabilidad Administrativa ante el Juzgado Especializado
 
 *Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 ###### Artículo 209.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 En los asuntos relacionados con Faltas Administrativas Graves o Faltas de Particulares, se deberá proceder de conformidad con el procedimiento previsto en este artículo.
 
@@ -1721,9 +1721,9 @@ La resolución de la reclamación no admitirá recurso legal alguno.
 
 ##### Sección Tercera · Del Recurso de Apelación
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 215.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Las resoluciones emitidas por el Juez Especializado, podrán ser impugnadas por los responsables o por los terceros, mediante el recurso de apelación, ante la Sala de Revisión.
 
@@ -1741,9 +1741,9 @@ I.La que determine imponer sanciones por la comisión de Faltas Administrativas 
 
 II.La que determine que no existe responsabilidad administrativa por parte de los presuntos infractores, ya sean Servidores Públicos o particulares.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 217.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 La Sala de Revisión que conozca de la apelación deberá resolver en el plazo de tres días hábiles si admite el recurso, o lo desecha por encontrar motivo manifiesto e indudable de improcedencia.
 
@@ -1751,9 +1751,9 @@ Si hubiera irregularidades en el escrito del recurso por no haber satisfecho los
 
 La Sala de Revisión, dará vista a las partes para que, en el término de tres días hábiles, manifiesten lo que a su derecho convenga; transcurrido este término se procederá a resolver con los elementos que obren en autos.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 218.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 La Sala de Revisión procederá al estudio de los conceptos de apelación, atendiendo a su prelación lógica. En todos los casos, se privilegiará el estudio de los conceptos de apelación de fondo por encima de los de procedimiento y forma, a menos que invertir el orden dé la certeza de la inocencia del Servidor Público o del Particular, o de ambos; o en caso que el recurrente sea la Autoridad Investigadora, las violaciones de forma que hayan impedido conocer con certeza la responsabilidad de los involucrados.
 
@@ -1769,9 +1769,9 @@ Se exceptúan del párrafo anterior, los fiscales del Ministerio Público, perit
 
 ##### Sección Cuarta · De la Revisión
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 220.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Las sentencias definitivas que emita el Juez Especializado, podrán ser impugnadas por la Secretaría, los Órganos Internos del Control o el Órgano de Fiscalización, y se tramitará en los mismos términos que el Recurso de Apelación.
 
@@ -1789,15 +1789,15 @@ Tratándose de los Servidores Públicos de base, la suspensión y la destitució
 
 ##### Sección Segunda · Del Cumplimiento y Ejecución de Sanciones por Faltas Administrativas Graves y Faltas de Particulares
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 223.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Las sanciones económicas impuestas por el Juez Especializado o por la Sala de Revisión al conocer del recurso de apelación, constituirán créditos fiscales a favor de la Hacienda Pública, o del patrimonio de los Entes Públicos, según corresponda. Dichos créditos fiscales se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Hacienda, a la que será notificada la resolución emitida por el Tribunal.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 224.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine la plena responsabilidad de un Servidor Público por Faltas Administrativas Graves, el Juez Especializado, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de esta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -1807,9 +1807,9 @@ II. Cuando se haya impuesto una indemnización y/o sanción económica al respon
 
 En el oficio respectivo, el Juez Especializado prevendrá a las autoridades señaladas para que informen, dentro del término de diez días, sobre el cumplimiento que den a la sentencia en los casos a que se refiere la fracción I de este artículo. En el caso de la fracción II, la Secretaría de Hacienda informará al Juzgado Especializado una vez que se haya cubierto la indemnización y la sanción económica que corresponda.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 225.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine la comisión de Faltas de Particulares, el Juez Especializado, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de esta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -1817,9 +1817,9 @@ I. Cuando el particular haya sido inhabilitado para participar con cualquier car
 
 II. Cuando se haya impuesto una indemnización y/o sanción económica al responsable, se dará vista a la Secretaría de Hacienda.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 226.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Cuando el particular tenga carácter de persona moral, sin perjuicio de lo establecido en el artículo que antecede, el Juez Especializado girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -1827,9 +1827,9 @@ I.Cuando se decrete la suspensión de actividades de la sociedad respectiva, se 
 
 II.Cuando se decrete la disolución de la sociedad respectiva, los responsables procederán de conformidad con la Ley General de Sociedades Mercantiles en materia de disolución y liquidación de las sociedades, o en su caso, conforme al Código Civil para el Estado de Chiapas, y las demás disposiciones aplicables.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 227.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine que no existe una Falta Administrativa Grave o Faltas de Particulares, el Juez Especializado, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento. En los casos en que haya decretado la suspensión del Servidor Público en su empleo, cargo o comisión, ordenará la restitución inmediata del mismo.
 
@@ -1977,9 +1977,9 @@ II. El Jurado de Acusación acordará, por el voto de las dos terceras partes de
 
 Si el Jurado de Acusación acuerda que no ha lugar a proceder contra el denunciado, o no se integra la mayoría calificada que exige el párrafo primero del artículo anterior, se ordenará archivar el expediente como asunto totalmente concluido.
 
-*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
-
 ###### Artículo 246.
+
+*Reforma Publicada Mediante P.O. Núm. 122, de fecha 19 de Agosto de 2020).*
 
 La Sala de Revisión, dentro del término de treinta días hábiles, contados a partir del día siguiente en que reciba del Congreso del Estado la acusación respectiva, erigido en tribunal de sentencia, emitirá la resolución respectiva en términos del artículo 111 de la Constitución Política del Estado Libre y Soberano de Chiapas.
 

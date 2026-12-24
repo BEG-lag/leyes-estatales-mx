@@ -301,9 +301,9 @@ La Secretaría deberá notificar lo conducente a las autoridades involucradas en
 
 Las solicitudes de estímulos fiscales sólo se tendrán por recibidas en forma oficial cuando a juicio de la Secretaría, éstas hayan sido plenamente requisitadas, de lo que se asentará constancia.
 
-*REFORMADO, P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
 
 La Secretaría estará obligada a dar respuesta por escrito a las solicitudes de estímulos fiscales debidamente requisitadas, en un plazo no mayor a diez días hábiles posteriores a la presentación de las mismas, salvo en el caso de estímulos y apoyos adicionales que en base a sus atribuciones puede otorgar el Ejecutivo Estatal como los Presidentes Municipales en las que se dará respuesta en un plazo no mayor a quince días hábiles.
 
@@ -403,15 +403,15 @@ II.- Programas Regionales por medio de los cuales se expresan prioridades y acci
 
 III.- Programas Especiales orientados a materias específicas o a grupos sociales que por su problemática requieran tratamiento específico.
 
-*ADICIONADO, P. O. No. 93, DE FECHA MARTES 19 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 35 Bis.
+
+*ADICIONADO, P. O. No. 93, DE FECHA MARTES 19 DE NOVIEMBRE DE 2013*
 
 Los programas prioritarios de Fomento Económico, Inversión y Desarrollo en el Estado de Guerrero, contaran con Gasto Programable anual por la vía de inversión en programas y proyectos de Infraestructura y Equipamiento asignado a cada uno de ellos, en el Presupuesto de Egresos del Estado, del ejercicio Fiscal correspondiente y estarán basados en la obtención resultados y cumplimiento de objetivos y en lo dispuesto en esta Ley.
 
-*ADICIONADO, P. O. No. 93, DE FECHA MARTES 19 DE NOVIEMBRE DE 2013*
-
 ###### Artículo 35 Bis 1.
+
+*ADICIONADO, P. O. No. 93, DE FECHA MARTES 19 DE NOVIEMBRE DE 2013*
 
 Son programas prioritarios de Fomento Económico, Inversión y Desarrollo en el Estado.
 
@@ -463,9 +463,9 @@ VI.- Las que determine el propio Consejo en sus objetivos y estrategias de desar
 
 #### CAPITULO II · De la Integración del Consejo Estatal
 
-*REFORMADO, P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
 
 El Consejo Estatal de Fomento Económico, Inversión y Desarrollo estará integrado por:
 
@@ -579,9 +579,9 @@ V.- Realizar las actividades que determine el Consejo Estatal o su Presidente.
 
 #### CAPITULO I · De la Integración de los Consejos Regionales
 
-*REFORMADO, P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. No. 33, DE FECHA MARTES 25 DE ABRIL DE 2017*
 
 La Secretaría de Fomento y Desarrollo Económico, en su calidad de Presidencia Ejecutiva del Consejo Estatal de Fomento Económico, Inversión y Desarrollo promoverá la creación y funcionamiento de los Consejos Regionales en aquellas regiones que por su propio dinamismo y auge empresarial lo requieran.
 

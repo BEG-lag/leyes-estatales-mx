@@ -530,15 +530,15 @@ Las sesiones extraordinarias serán convocadas por el Presidente, se dará aviso
 
 #### CAPÍTULO QUINTO · CONTRALOR INTERNO
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 El Órgano Interno de Control es el área encargada de la investigación, tramitación, sustanciación y resolución, en su caso, de los procedimientos y recursos establecidos en la Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo.
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 Al frente del Órgano Interno de Control habrá un titular, que será nombrado por el voto de las dos terceras partes de los diputados del Congreso, durará en su encargo cinco años y no podrá ser reelecto, estará adscrito administrativamente a la Presidencia del Consejo.
 
@@ -554,9 +554,9 @@ IV. El Consejo garantizará que quienes califiquen el examen, no conozcan la ide
 
 V. El Consejo remitirá al Congreso la lista, acompañada del expediente debidamente foliado y pormenorizado de cada aspirante evaluado, en el que se incluirá la documentación que acredita el cumplimiento de los requisitos constitucionales, el examen practicado y su resultado, para que el Congreso designe de entre los cinco con más alta evaluación.
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 Para ser Contralor deben reunirse los siguientes requisitos:
 
@@ -580,9 +580,9 @@ VII. No desempeñar ni haber desempeñado cargo de dirección nacional o estatal
 
 El titular del Órgano Interno de Control será sancionado y removido conforme a los términos de la normatividad en materia de responsabilidad de servidores públicos. El Consejo resolverá sobre la aplicación de las sanciones a éste por faltas administrativas no graves.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2018*
 
 El titular del Órgano Interno de control tendrá las siguientes atribuciones:
 
@@ -1094,9 +1094,9 @@ V. No haber sido inhabilitado para ejercer el comercio, empleo, profesión o par
 
 VI. Haberse conducido en el ejercicio de su profesión con un constante respeto por la observancia de los Derechos Humanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE MARZO DE 2017*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE MARZO DE 2017*
 
 La Subcoordinacioin (sic) para la Atención a Grupos en Situación de Vulnerabilidad, tendrá las siguientes atribuciones:
 
@@ -1198,9 +1198,9 @@ X. Dejar de cumplir, durante el ejercicio del cargo, con alguno de los requisito
 
 XI. Las demás que le señale la ley.
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 El titular del Órgano Interno de Control, instaurará el procedimiento previsto en la Ley que regula la materia de responsabilidades de los servidores públicos; cuando los servidores públicos de la Comisión, incurran en alguna de las causales a que hace mención el artículo anterior e impondrá las sanciones que señale la misma Ley.
 
@@ -1444,15 +1444,15 @@ Ninguna autoridad o servidor público dará instrucciones a la Comisión, con mo
 
 #### CAPÍTULO SEXTO · FE PÚBLICA E INCOMPATIBILIDADES
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 El Presidente, los Visitadores Regionales, los Visitadores Auxiliares, el Secretario Ejecutivo, el Coordinador de Orientación Legal, Quejas y Seguimiento y el titular del Órgano Interno de Control tendrán fe pública en sus actuaciones para certificar la veracidad de los hechos en relación con las quejas, inconformidades, declaraciones y demás documentos presentados ante la Comisión.
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 Las funciones del Presidente, de los Visitadores Regionales y Auxiliares, del Secretario Ejecutivo, del Coordinador de Orientación Legal, Quejas y Seguimiento, del Coordinador de Estudios, Divulgación y Capacitación de los Derechos Humanos, de los Subcoordinadores, del titular del Órgano Interno de Control y la Coordinación Administrativa serán incompatibles con el ejercicio de cualquier otro empleo, cargo o comisión en el sector público, partidos u organizaciones políticas, excepción hecha de los de instrucción y beneficencia siempre y cuando no interfieran con el horario de labores de la Comisión, tampoco podrán desempeñarse como ministro de culto religioso.
 

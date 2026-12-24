@@ -40,9 +40,9 @@ V. La integración de la cuenta pública estatal, y
 
 VI. El manejo de la deuda pública estatal.
 
-*REFORMADO, G.O 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 2.
+
+*REFORMADO, G.O 30 DE DICIEMBRE DE 2016*
 
 Para los efectos de este Código se entenderá por:
 
@@ -188,17 +188,17 @@ Todos los caudales públicos pertenecientes al Estado ingresarán a la Secretar�
 
 La Secretaría hará la distribución de los recursos públicos de acuerdo con las disposiciones de este Código y con base en el presupuesto aprobado por el Congreso.
 
-*REFORMADO, PRIMER PÁRRAFO. G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, PRIMER PÁRRAFO. G.O. 30 DE DICIEMBRE DE 2016*
 
 Las finanzas públicas del Estado estarán apegadas a las reglas de disciplina financiera establecidas en el Título Segundo Capítulo Primero de la Ley de Disciplina, así como a criterios de racionalidad y de estricta disciplina fiscal, de manera que para cada año se cumpla con el balance presupuestario.
 
 (RFORMADO, G.O. 23 DE AGOSTO DE 2018) Asimismo, para satisfacer los objetivos a los que estén destinados, los recursos públicos de que dispongan las Unidades Presupuestales se administrarán de conformidad con los principios de: eficiencia, eficacia, economía, transparencia, honradez, rendición de cuentas y evaluación del desempeño. Para tal efecto, los Poderes, así como los Organismos Autónomos, tienen la obligación de publicar en sus portales de Internet, en los primeros cinco días de cada mes, la información financiera de sus unidades presupuestales, tanto sus ingresos como egresos; las participaciones mensuales por fondos que reciben distinguiendo los factores de distribución que le corresponde al Estado, los descuentos por concepto que realiza la Secretaría de Hacienda y Crédito Público, las aportaciones federales, los convenios provenientes del Ramo 23, los recursos de hidrocarburos recibidos tanto terrestres como marítimos, los remanentes de la bursatilización; el Impuesto Sobre la Renta participable, la deuda pública con su destino final, deuda contingente o circulante por dependencia, entidad, municipio u órgano autónomo; los estados financieros de los informes trimestrales del gasto público con las notas describiendo las cuentas de orden debidamente desglosadas como la marca la Ley de Contabilidad Gubernamental, así como todo reporte que deba ser entregado a la Federación en cumplimiento a la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y al cumplimiento del principio de transparencia a que se refiere la fracción I del presente Código. El incumplimiento de este artículo será sancionado conforme a la Ley de Responsabilidades de los Servidores Públicos para el Estado.
 
-*ADICIONADO, G. O. 30 DE MAYO DE 2025*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, G. O. 30 DE MAYO DE 2025*
 
 El Gobierno del Estado, a través de la Secretaría de Finanzas y Planeación, revisará, dictaminará e integrará la totalidad de los adeudos y pasivos de las Dependencias, Organismos Públicos Descentralizados y Municipios, con la finalidad de realizar una planeación financiera integral de todos los adeudos y pasivos del Estado de Veracruz de Ignacio de la Llave.
 
@@ -206,9 +206,9 @@ La revisión se realizará sobre el ejercicio fiscal inmediato anterior al ejerc
 
 Una vez concluida la revisión y presentado el Dictamen de integración de adeudos y pasivos del ejercicio correspondiente, no se podrán incluir adeudos y pasivos adicionales, los cuales se tendrán que incorporar en el ejercicio siguiente, previa dictaminación de la SEFIPLAN, siempre y cuando se justifique su reconocimiento como adeudo y/o pasivo.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 El Gobierno del Estado podrá recurrir al endeudamiento directo como fuente de recursos, para casos excepcionales, previa autorización del Congreso y en los términos establecidos en el presente ordenamiento, así como en la Ley de Disciplina.
 
@@ -216,9 +216,9 @@ El Gobierno del Estado podrá recurrir al endeudamiento directo como fuente de r
 
 Los Poderes Legislativo y Judicial y los Organismos Autónomos, sin menoscabo del principio de División de Poderes y con estricto respeto a su funcionamiento autónomo, observarán las disposiciones de este Código en las materias en que le sean aplicables.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 9.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 Para los efectos de los libros Cuarto y Quinto de este Código, se estará a lo siguiente:
 
@@ -226,9 +226,9 @@ I. Se privilegiará el principio de transparencia y máxima publicidad de la inf
 
 II. Los plazos fijados en días, meses o años se computarán como días naturales salvo disposición en contrario y con excepción de lo dispuesto en el Libro Segundo, relativo a las disposiciones de carácter tributario.
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 9 Bis.
+
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Para la celebración de contratos o convenios con proveedores o contratistas, registrados en el padrón correspondiente, éstos deberán presentar constancia de cumplimiento de obligaciones fiscales por contribuciones estatales y opinión de cumplimiento de obligaciones fiscales, la primera expedida por la Dirección General de Recaudación de la Secretaría de Finanzas y Planeación, y la segunda emitida por el Página Servicio de Administración Tributaria respecto de impuestos federales; las que deberán tener como máximo 30 días de haber sido expedidas, sin las cuales no será posible la celebración del contrato o convenio.
 
@@ -316,9 +316,9 @@ Los impuestos, derechos y aprovechamientos, se regirán por este Código y suple
 
 Los productos, las participaciones federales, las aportaciones federales, así como los demás ingresos federales transferidos, se regirán por las disposiciones estatales o federales y, en su caso, por los convenios respectivos.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 El monto de las contribuciones, aprovechamientos, así como de las devoluciones a cargo del fisco estatal, se actualizará por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo entre el citado índice correspondiente al mes anterior al más antiguo de dicho periodo. Las contribuciones, los aprovechamientos, así como las devoluciones a cargo del fisco estatal, no se actualizarán por fracciones de mes.
 
@@ -352,9 +352,9 @@ Las autoridades a que se refiere este precepto ejercerán sus facultades en todo
 
 Los titulares de los órganos desconcentrados y demás servidores públicos que, por disposición de la ley o de los reglamentos aplicables, tengan el carácter de autoridades fiscales, ejercerán sus facultades dentro del ámbito de competencia territorial que les corresponda, conforme lo dispongan los ordenamientos respectivos.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 20 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 Los servidores públicos que intervengan en los diversos trámites relativos a la aplicación de las disposiciones tributarias estarán obligados a guardar absoluta reserva y confidencialidad en lo concerniente a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados, así como los obtenidos en el ejercicio de las facultades de comprobación. Dicha reserva y confidencialidad no comprenderá los casos que señalen las disposiciones legales correspondientes.
 
@@ -368,9 +368,9 @@ Mediante acuerdo de intercambio recíproco de información, suscrito por el titu
 
 Las autoridades fiscales podrán aplicar el procedimiento administrativo de ejecución, con la finalidad de recuperar créditos fiscales insolutos, de conformidad con el Código de la materia.
 
-*REFORMADO, G.O. 4 DE JULIO DE 2002*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 4 DE JULIO DE 2002*
 
 Sólo podrá afectarse un ingreso fiscal a un fin especial, cuando así lo dispongan expresamente este Código y las demás leyes aplicables.
 
@@ -562,9 +562,9 @@ Los responsables solidarios proporcionarán, a solicitud de las autoridades, la 
 
 El crédito fiscal es la obligación fiscal determinada en cantidad líquida proveniente de impuestos, derechos y aprovechamientos que tiene derecho a percibir el Estado o sus organismos descentralizados, así como los que deriven de responsabilidades que el Estado tenga derecho a exigir de sus servidores públicos o de particulares, incluyendo aquellos a los que las leyes les den ese carácter y el Estado tenga derecho a percibir por cuenta ajena.
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
-
 ###### Artículo 36.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
 
 El pago de los créditos fiscales y cualquier ingreso a favor del Estado, deberá hacerse en efectivo con moneda de curso legal y se utilizarán invariablemente los formatos autorizados por la Secretaría. Las autoridades competentes de la Secretaría podrán aceptar pagos en especie, ya sea en bienes o servicios, a fin de asegurar la recaudación de toda clase de créditos a favor del Gobierno del Estado, siempre que sea la única forma que tenga el deudor para cumplir con la obligación a su cargo y éstos sean de fácil realización o venta, o resulten aprovechables en los servicios públicos del Estado, a juicio de la propia Secretaría, siguiendo el procedimiento de Dación en Pago que prevé el Código de Procedimientos Administrativos para el Estado.
 
@@ -576,9 +576,9 @@ Cuando el Contribuyente opte por realizar el pago de Contribuciones Estatales me
 
 La Secretaría podrá autorizar expresamente la aceptación de otros instrumentos de pago, conforme a los lineamientos que se expidan y publiquen en la Gaceta Oficial del Estado.
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 Para determinar las contribuciones se considerarán las fracciones del peso; para efectuar su pago, el monto se ajustará para que las que contengan cantidades que incluyan de uno hasta cincuenta centavos se ajusten a la unidad del peso inmediato inferior, y las que contengan cantidades de cincuenta y uno a noventa y nueve centavos, se ajusten a la unidad del peso inmediato superior.
 
@@ -644,9 +644,9 @@ Los contribuyentes que se encuentren en cualesquiera de los supuestos mencionado
 
 En lo supuestos a que se refiere este artículo, las autoridades fiscales requerirán y harán exigible el saldo insoluto mediante el procedimiento administrativo de ejecución.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 42.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE DICIEMBRE DE 2013*
 
 Cuando no se cubran las contribuciones o los aprovechamientos en la fecha o dentro del plazo señalados en las disposiciones respectivas, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe; además deberán pagarse recargos por mora en concepto de indemnización al fisco estatal por falta de pago oportuno a la tasa que anualmente autorice el Congreso.
 
@@ -760,9 +760,9 @@ Cuando la autoridad requiera al contribuyente los datos, informes o documentos a
 
 La compensación entre particulares y el fisco estatal, entre el Estado y la Federación, demás Entidades Federativas y Municipios, podrá ser realizada respecto de cualquier clase de contribuciones, aprovechamientos, créditos o deudas, si unos y otros son líquidos.
 
-*REFORMADO PRIMER PARRAFO, G.O. 4 DE JULIO DE 2002*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PARRAFO, G.O. 4 DE JULIO DE 2002*
 
 Los contribuyentes que presenten declaraciones periódicas y tengan saldos a su favor, podrán optar por compensar las cantidades que resulten a su cargo provenientes de la misma contribución, inclusive sus accesorios, cuando se encuentren en alguno de los siguientes supuestos:
 
@@ -966,17 +966,17 @@ X. Indicar si los hechos o circunstancias sobre los que versa la promoción han 
 
 XI. Indicar si el contribuyente se encuentra sujeto a las facultades de comprobación por parte de las autoridades fiscales estatales o federales, señalando los periodos y las contribuciones objeto de la revisión.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 6 DE ENERO DE 2003*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, G.O. 6 DE ENERO DE 2003*
 
 Los sujetos pasivos que causan contribuciones estatales y federales coordinadas, se inscribirán en el Registro Estatal de Contribuyentes de la Secretaría. Igual obligación tendrán los retenedores aun cuando no causen directamente alguna de estas contribuciones.
 
 Quienes deban inscribirse en el registro estatal de contribuyentes, presentarán su solicitud en las formas aprobadas por la Secretaría, en las que se indicarán los datos que al efecto se exijan y, en su caso, se acompañarán los documentos que se requieran.
 
-*REFORMADO, G.O. 6 DE ENERO DE 2003*
-
 ###### Artículo 60.
+
+*REFORMADO, G.O. 6 DE ENERO DE 2003*
 
 Los sujetos pasivos y los retenedores darán aviso a la Secretaría cuando ocurran los siguientes supuestos:
 
@@ -1044,9 +1044,9 @@ V. Canje de placas, tarjeta de circulación y calcomanía numeral, dentro del pl
 
 Los sujetos pasivos y los retenedores a que se refiere este artículo, citarán el número de registro que les sea asignado por la Secretaría en las declaraciones, manifestaciones, promociones, solicitudes o gestión que realicen ante la Oficina de Hacienda o autoridad fiscal competente. Cuando la autoridad fiscal ordene su verificación, exhibirán el documento que acredite su inscripción al citado registro.
 
-*REFORMADO, PRIMER PÁRRAFO. G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 61.
+
+*REFORMADO, PRIMER PÁRRAFO. G.O. 2 DE FEBRERO DE 2004*
 
 Los contribuyentes están obligados a llevar la contabilidad y demás registro de sus operaciones, así como a expedir los comprobantes fiscales con todos sus requisitos, conforme a las disposiciones fiscales estatales y federales aplicables.
 
@@ -1120,9 +1120,9 @@ a) Que la comisión de la infracción sea en forma continuada.
 
 b) Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor.
 
-*ADICIONADO, G.O. 6 DE ENERO DE 2003*
-
 ###### Artículo 67 Bis.
+
+*ADICIONADO, G.O. 6 DE ENERO DE 2003*
 
 La autoridad fiscal, podrá condonar las multas por infracción a las disposiciones fiscales, inclusive las determinadas por el propio contribuyente, cuando hubieren quedado firmes, para lo cual apreciará discrecionalmente las circunstancias del caso y los motivos que tuvo la autoridad que impuso la sanción.
 
@@ -1132,9 +1132,9 @@ La solicitud de condonación de multas en los términos de este artículo, no co
 
 Tratándose de la presentación de declaraciones o avisos cuando por diferentes contribuciones se deba presentar una misma forma oficial y se omita hacerlo por alguna de ellas, se aplicará una multa por cada contribución no declarada u obligación no cumplida.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2014*
-
 ###### Artículo 69.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2014*
 
 Cuando la comisión de una o varias infracciones origine la omisión total o parcial en el pago de contribuciones, y sea descubierta por las autoridades fiscales mediante el ejercicio de sus facultades de comprobación, se aplicarán las siguientes multas:
 
@@ -1312,15 +1312,15 @@ II. Asentar falsamente que se ha dado cumplimiento a las disposiciones fiscales 
 
 III. Exigir una prestación que no esté prevista en las disposiciones fiscales, aun cuando se destine a un gasto público. Se aplicará multa de 106.0272 a 1060.2788 Unidades de Medida y Actualización.
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 78.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 La infracción en cualquier forma a las disposiciones fiscales, diversa a las previstas en este Capítulo, se sancionará con multa de 10.6027 a 106.0272 Unidades de Medida y Actualización.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2014*
-
 ###### Artículo 78 Bis.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2014*
 
 En el caso de que las multas a que se refiere este capítulo sean pagadas dentro de los quince días siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción o el contribuyente se autocorrija en forma total a satisfacción de la autoridad, la multa se reducirá en un 50% de su monto, sin necesidad de que la autoridad que la impuso dicte una nueva resolución.
 
@@ -1472,9 +1472,9 @@ c) De dos a nueve años de prisión, al que altere en sus características las p
 
 d) De dos a ocho años de prisión y una multa de 31.8081 a 530.1364 Unidades de Medida y Actualización, a quien forme las cosas y objetos señalados en los incisos anteriores con los fragmentos de otros recortados o mutilados.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 96.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 2 DE FEBRERO DE 2004*
 
 Comete el delito de defraudación fiscal quien haga uso del engaño o aproveche el error para omitir total o parcialmente el pago de alguna contribución fiscal.
 
@@ -1536,17 +1536,17 @@ IV. Imprima formas de control fiscal, ordene la emisión de sellos o grabados, s
 
 V. Altere documentación oficial o expida una falsa en cualquier tipo de trámite del orden fiscal.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 97 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 Cometen el delito de peculado fiscal, las autoridades fiscales señaladas en el artículo 20 de este Código o los funcionarios o empleados que laboren en las Oficinas de Hacienda del Estado, que se apoderen o permitieren que un tercero lo hiciere, de recursos públicos que tengan a su cargo por razón de sus funciones, sin importar el origen de éstos, siempre y cuando devengan de las atribuciones inherentes a su cargo público o comisión, excepto cuando el apoderamiento sea realizado por el servidor público y en ejercicio de alguna atribución establecida en las leyes que rigen sus funciones; en este caso, se impondrá una pena de 8 a 16 años de prisión.
 
 Serán sancionados en los términos del presente artículo, el tercero, ya sea o no servidor público, que a sabiendas de la comisión del delito de peculado fiscal se apodere del producto materia del mismo, o bien los particulares que sin el consentimiento de alguna autoridad fiscal, ejerzan de hecho, atribuciones propias de las autoridades establecidas en el artículo 20 del presente Código o de los funcionarios o empleados de las Oficinas de Hacienda del Estado.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 97 Ter.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 Comete el delito de abuso de autoridad en materia fiscal, el servidor público de la Hacienda Pública Estatal que por sí o por interpósita persona, utilice formatos oficiales o cualquier tipo de documentación que se halle bajo su custodia o a la cual tenga acceso o conocimiento, en virtud de su empleo, cargo o comisión, para ordenar, ejecutar, cancelar o reproducir un acto de manera ilícita o iniciar un procedimiento en beneficio propio o ajeno, o en perjuicio de los contribuyentes o de la Hacienda Pública.
 
@@ -1554,9 +1554,9 @@ Comete el delito de abuso de autoridad en materia fiscal, el servidor público d
 
 Al infractor se le impondrán de 6 a 12 años de prisión, multa de 31.8081 a 318.0818 Unidades de Medida y Actualización vigente en el momento de comisión del delito y destitución e inhabilitación de 6 a 12 años para desempeñar otro empleo, cargo o comisión públicos.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 97 Quáter.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 Comete el delito de desvío de recursos en materia fiscal, aquel servidor público que a sabiendas del fin al cual están dirigidos, aplique el pago enterado por concepto de contribuciones, sus accesorios o multas no fiscales, así como cualquier otro ingreso de los señalados en el artículo 11 del presente Código, a un fin distinto al cual están dirigidos o destinados, para obtener un beneficio propio o de tercero.
 
@@ -1568,13 +1568,13 @@ En el caso de que el delito lo cometa cualquier persona que realice las funcione
 
 ### TÍTULO PRIMERO · DE LOS IMPUESTOS
 
-*REFORMADA SU DENOMINACIÓN, G.O. 27 DE DICIEMBRE DE 2010*
-
 #### CAPÍTULO PRIMERO · DEL IMPUESTO SOBRE EROGACIONES POR REMUNERACIONES AL TRABAJO PERSONAL
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
+*REFORMADA SU DENOMINACIÓN, G.O. 27 DE DICIEMBRE DE 2010*
 
 ###### Artículo 98.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
 
 Son objeto de ese impuesto:
 
@@ -1598,15 +1598,15 @@ Para efectos del presente artículo, se entenderá por personas morales a todas 
 
 Son sujetos de este impuesto las personas físicas y morales que realicen las erogaciones a que se refiere el artículo anterior, así como los Gobiernos Federal, Estatal y Municipal, los organismos descentralizados, los desconcentrados, los autónomos y los fideicomisos de los tres órdenes de Gobierno.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
-
 ###### Artículo 100.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
 
 La base del impuesto es el monto total de las erogaciones realizadas por concepto de remuneraciones al trabajo personal en términos del artículo 98 de este Código.
 
-*REFORMADO, G.O. 20 DE OCTUBRE DE 2015*
-
 ###### Artículo 101.
+
+*REFORMADO, G.O. 20 DE OCTUBRE DE 2015*
 
 Este impuesto se causará, liquidará y pagará aplicando la tasa del 3% sobre la base que señala el artículo anterior.
 
@@ -1614,9 +1614,9 @@ Este impuesto se causará, liquidará y pagará aplicando la tasa del 3% sobre l
 
 Derogado.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
-
 ###### Artículo 102.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
 
 El impuesto se causará en el momento en que se efectúen las erogaciones por el trabajo personal.
 
@@ -1632,9 +1632,9 @@ a) Solicitar la devolución de la cantidad pagada indebidamente.
 
 b) Compensar las cantidades que tenga a su favor contra el importe que deba enterar en el mes siguiente.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
-
 ###### Artículo 103.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2010*
 
 Se exceptúan del pago del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal:
 
@@ -1758,19 +1758,19 @@ IV. Proporcionar a las autoridades fiscales, la información a la que se encuent
 
 V. Presentar ante la autoridad fiscal la información que contenga los datos de todas las personas que le prestaron servicios en el formato oficial en el mes de febrero del siguiente año.
 
-*DEROGADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 105.
 
-Derogado.
+*DEROGADO, G.O. 30 DE DICIEMBRE DE 2016*
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
+Derogado.
 
 #### CAPÍTULO SEGUNDO · Del Impuesto por la Prestación de Servicios de Hospedaje
 
 *REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 ###### Artículo 106.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Es objeto de este impuesto, la prestación de servicios de hospedaje, proporcionados dentro del territorio del Estado, ya sea de manera permanente o temporal, por:
 
@@ -1798,35 +1798,35 @@ No se considerarán servicios de hospedaje, el albergue o alojamiento prestados 
 
 Se entiende por plataforma digital la aplicación tecnológica mediante la cual la persona física o moral administradora opera en su carácter de gestor, intermediario, promotor, facilitador o cualquier otra actividad análoga, que permite a los usuarios contratar servicios de hospedaje.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 107.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Para efectos de este impuesto, se entiende por prestación de los servicios de hospedaje, el otorgamiento de albergue o alojamiento a cambio de una contraprestación.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 108.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Son sujetos de este impuesto las personas físicas o morales que presten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 109.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 El impuesto a que se refiere este Capítulo se causará al momento en que se perciba el importe correspondiente a la contraprestación por los servicios de hospedaje, incluyendo depósitos, anticipos, gastos de toda clase y cualquier otro concepto de la misma naturaleza.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 110.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Los contribuyentes sujetos al pago de este impuesto trasladarán su importe en forma expresa y por separado a las personas que reciban los servicios de hospedaje. Se entenderá por traslado del impuesto, el cobro o cargo que los contribuyentes sujetos de este impuesto efectúen a los usuarios del servicio de hospedaje por un monto equivalente al impuesto establecido en este Capítulo.
 
 Tratándose de contribuyentes que de acuerdo con las disposiciones fiscales federales expidan comprobantes simplificados, formularán una factura global diaria que contenga el orden consecutivo de operaciones, el resumen total de las ventas diarias y el desglose por separado del impuesto que se traslada por la prestación de servicios de hospedaje.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 111.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Es base de esta contribución el monto total de las contraprestaciones causadas por la prestación de servicios de hospedaje. Cuando los contribuyentes convengan en la prestación de este servicio e incluyan servicios accesorios, tales como transportación, alimentos, uso de instalaciones u otros similares y no desglosen y comprueben la prestación de estos últimos, se entenderá que el valor de la contraprestación respectiva corresponde a la prestación de servicios de hospedaje.
 
@@ -1834,23 +1834,23 @@ En ningún caso se considera que el Impuesto al Valor Agregado forma parte de es
 
 El impuesto a que se refiere este Capítulo se causará al momento en que se hagan exigibles las contraprestaciones por los servicios de hospedaje.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 112.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Este impuesto se pagará y determinará aplicando la tasa de 2% (dos por ciento) a la base gravable a que se refiere el artículo 111 de este Código.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE ENERO DE 2026*
-
 ###### Artículo 113.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE ENERO DE 2026*
 
 El ingreso que perciba el Estado a través de la Secretaría, proveniente del impuesto y sus accesorios, se destinará única y exclusivamente a los conceptos de publicidad, promoción y difusión de actividades turísticas, prestación de servicios, a la realización de obras de infraestructura pública de interés turístico y en general todas las actividades relacionadas con actividad turística del Estado, para lo cual el gobierno estatal constituirá un Fideicomiso, centro de capital, con sus respectivos fondos productos, para que sean transparentados a través de un administrador especializado, que cuente con un sistema propio para controlar el cumplimiento de los fines del Fideicomiso, operación de flujo de efectivo y el cumplimiento de la normatividad aplicable. El Fideicomiso destinará hasta un máximo de 10% (diez por ciento), para gastos de operación del mismo.
 
 El patrimonio de dicho Fideicomiso podrá ser incrementado con las aportaciones que realicen el Gobierno del Estado, el Gobierno Federal a través de sus dependencias o entidades, los gobiernos municipales, los integrantes del sector hotelero de la entidad de manera directa o a través de sus organizaciones y, en general, los empresarios del sector turístico, así como los demás recursos que legalmente pueda procurarse para el cumplimiento de sus fines.
 
-*REFORMADO, G.O. 12 DE ENERO DE 2026*
-
 ###### Artículo 114.
+
+*REFORMADO, G.O. 12 DE ENERO DE 2026*
 
 Para los efectos del ejercicio de los recursos del Fideicomiso, éste contará con un Comité Técnico que estará integrado por:
 
@@ -1880,9 +1880,9 @@ En caso de empate en la toma de decisiones o determinaciones por parte de las pe
 
 Los cargos de quienes integren el Comité Técnico serán honoríficos, por lo que no podrán recibir emolumento alguno en su desempeño.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 115.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 El Comité Técnico del Fideicomiso tendrá como principales facultades las siguientes:
 
@@ -1914,9 +1914,9 @@ X. Aprobar sus Reglas de Operación, que regirán la actividad del Fideicomiso; 
 
 XI. Realizar, de común acuerdo con el Fiduciario, los actos legales necesarios para el mejor cumplimiento de los fines del Fideicomiso, así como instruir al Fiduciario, a efecto de señalar a la persona que será apoderada para el caso de que sea necesaria la defensa del patrimonio.
 
-*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
-
 ###### Artículo 116.
+
+*REFORMADO, G.O. 16 DE OCTUBRE DE 2017*
 
 Los contribuyentes de este impuesto estarán obligados a:
 
@@ -1932,9 +1932,9 @@ V. Presentar, ante la Oficina de Hacienda del Estado que corresponda a la jurisd
 
 VI. Expedir comprobantes fiscales, señalando en los mismos, además de los requisitos exigidos en las disposiciones fiscales federales, el impuesto por la prestación de servicios de hospedaje que se traslada en forma expresa y por separado a quien reciba los servicios que marca este Capítulo.
 
-*REFORMADO, PRIMERO PÁRRAFO; G.O. 2 DE JULIO DE 2019*
-
 ###### Artículo 117.
+
+*REFORMADO, PRIMERO PÁRRAFO; G.O. 2 DE JULIO DE 2019*
 
 Las personas físicas o morales que, en su carácter de intermediarias, promotoras o facilitadoras, intervengan en el cobro de las contraprestaciones por servicios de hospedaje y en caso de que se cubra a través de ellas lo correspondiente al Impuesto por la Prestación de Servicios de Hospedaje, deberán inscribirse en el Registro Estatal de Contribuyentes en su carácter de promotor o facilitador, a efecto de coadyuvar en el cumplimiento de lo establecido en el presente capítulo.
 
@@ -1950,9 +1950,9 @@ Los contribuyentes del Impuesto por la Prestación de Servicios de Hospedaje deb
 
 Del Impuesto Sobre Loterías, Rifas, Sorteos, Juegos con Apuestas y Concursos
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2019*
-
 ###### Artículo 118.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2019*
 
 Son objeto de este impuesto los ingresos provenientes de la realización o celebración, la obtención de premios en efectivo o en especie, derivados de rifas, sorteos, loterías, apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, concursos de cualquier índole, que lleven a cabo entidades públicas o privadas, así como las erogaciones que se realicen por participar en juegos con apuestas.
 
@@ -1986,9 +1986,9 @@ Se incluyen como erogaciones que se realicen por participar en juegos con apuest
 
 Para los efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto sumado a la cantidad arriesgada deberá ser superior a ésta.
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Son sujetos de este impuesto, las personas físicas o morales, o unidades económicas sin personalidad jurídica, considerándose estas últimas dotadas de personalidad jurídica para los efectos de este impuesto:
 
@@ -2004,9 +2004,9 @@ II. Que obtengan ingresos o premios derivados o relacionados con las actividades
 
 III. Que realicen erogaciones dentro del territorio veracruzano por la participación en juegos con apuestas.
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 120.
+
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 La base del impuesto se determinará conforme a lo siguiente:
 
@@ -2032,9 +2032,9 @@ El impuesto a que se refiere este Capítulo no se expresará por separado en los
 
 El pago de este impuesto no libera de la obligación de obtener los permisos o autorizaciones correspondientes.
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 121.
+
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Para efectos del cálculo para la determinación de este impuesto se estará a lo siguiente:
 
@@ -2060,9 +2060,9 @@ Las erogaciones a que se refiere el párrafo anterior incluyen la carga y cualqu
 
 Cuando el pago o contraprestación a favor del operador del establecimiento se realice en especie, el contribuyente deberá proveer de recursos en efectivo al operador del establecimiento para que éste pueda retener el impuesto, y la omisión del contribuyente no liberará al operador de la responsabilidad solidaria que, en su caso, se configure de conformidad con el artículo 30, fracción I de este Código.
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 122.
+
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Los sujetos que realicen o exploten de manera habitual las actividades gravadas por este impuesto, deberán presentar su declaración y enterar el pago mensualmente los días diecisiete del mes inmediato posterior, siguiente al de su causación.
 
@@ -2076,9 +2076,9 @@ En los casos de premios en especie, el contribuyente deberá proveer al retenedo
 
 En el caso de los juegos con apuestas, los operadores de los establecimientos en los que se realicen los juegos o concursos o en los que se encuentren instaladas las máquinas de juegos, así como los organizadores de los juegos con apuestas deberán retener el impuesto por las erogaciones que se realicen por participar en juegos con apuestas, al momento de recibir el pago o contraprestación correspondiente y deberá enterarlo en los términos establecidos en el primer párrafo de este artículo.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 122 Bis.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Son obligaciones de los contribuyentes de este impuesto, a que se refiere la fracción I del artículo 119:
 
@@ -2118,9 +2118,9 @@ i) Proporcionar a las autoridades fiscales, la información solicitada por ésta
 
 II. Tratándose de sujetos eventuales tendrán las obligaciones señaladas en los incisos b), c), f), g) e i) de la fracción anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2019*
-
 ###### Artículo 122 Ter.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2019*
 
 No se pagará este impuesto por la celebración de loterías, rifas, sorteos, juegos con apuestas y concursos de cualquier índole, que lleven a cabo las dependencias del Gobierno Federal, de los Gobiernos de los Estados y de los municipios; así como los organismos públicos descentralizados de la administración pública federal, estatal y municipal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública; así como las donatarias autorizadas para recibir donativos deducibles en los términos de la Ley del Impuesto sobre la Renta.
 
@@ -2158,9 +2158,9 @@ a) El vehículo en cuestión circule con placas del Estado de Veracruz; o
 
 b) La documentación de pagos de otros impuestos o derechos a que esté afecto el vehículo de que se trate, haya sido tramitada ante autoridades domiciliadas en el Estado.
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 125.
+
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 La base del impuesto será la que resulte de aplicar al valor total del vehículo, en términos de lo dispuesto por el artículo 136-A fracción II de este ordenamiento, el factor de la siguiente tabla de acuerdo al año de antigüedad de la unidad.
 
@@ -2192,33 +2192,33 @@ Para los supuestos previstos en este artículo, en ningún caso el impuesto ser�
 
 En todo caso, los vehículos a que se refiere el inciso e) de la fracción I del Artículo 2-A de la Ley del Impuesto al Valor Agregado, pagarán 2.1205 Unidades de Medida y Actualización, independientemente de su antigüedad.
 
-*DEROGADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 126.
 
-Derogado.
-
 *DEROGADO, G.O. 16 DE DICIEMBRE DE 2013*
+
+Derogado.
 
 ###### Artículo 127.
 
-Derogado.
+*DEROGADO, G.O. 16 DE DICIEMBRE DE 2013*
 
-*REFORMADO, G.O. 2 DE JULIO DE 2019*
+Derogado.
 
 ###### Artículo 127 Bis.
 
-La tasa del impuesto es el 0.60% sobre la base indicada en el artículo 125.
+*REFORMADO, G.O. 2 DE JULIO DE 2019*
 
-*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
+La tasa del impuesto es el 0.60% sobre la base indicada en el artículo 125.
 
 ###### Artículo 128.
 
+*REFORMADO, G.O. 16 DE DICIEMBRE DE 2013*
+
 Los sujetos de este impuesto están obligados a exhibir ante la Oficina de Hacienda del Estado correspondiente, el documento original, con una copia del mismo, que ampare la propiedad del vehículo objeto de la adquisición, debiendo efectuar el pago del impuesto dentro de los cinco días siguientes a la adquisición del mismo a través de los medios autorizados por la Secretaría.
 
-*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 128 Bis.
+
+*ADICIONADO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Los vehículos con antigüedad igual o mayor de diez años:
 
@@ -2264,9 +2264,9 @@ Queda eximido del pago de este impuesto, cuando por el mismo concepto se cause e
 
 #### CAPÍTULO QUINTO · DEL IMPUESTO ADICIONAL PARA EL FOMENTO DE LA EDUCACION
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 27 DE DICIEMBRE DE 2010*
-
 ###### Artículo 134.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 27 DE DICIEMBRE DE 2010*
 
 Es objeto de este impuesto, la realización de pagos por concepto de impuesto y derechos establecidos en las disposiciones de carácter tributario.
 
@@ -2280,9 +2280,9 @@ Este impuesto se liquidará formando parte de los impuestos y derechos sobre los
 
 El ingreso que se perciba se aplicará íntegramente al fomento de la educación.
 
-*ADICIONADO, CAPITULO SEXTO; G.O. 13 DE JULIO DE 2011*
-
 #### CAPÍTULO SEXTO · DEL IMPUESTO ESTATAL SOBRE TENENCIA O USO DE VEHÍCULOS
+
+*ADICIONADO, CAPITULO SEXTO; G.O. 13 DE JULIO DE 2011*
 
 *ADICIONADO, APARTADO I; G.O. 13 DE JULIO DE 2011*
 
@@ -2290,9 +2290,9 @@ APARTADO I
 
 DISPOSICIONES GENERALES
 
-*REFORMADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136.
+
+*REFORMADO, G.O. 13 DE JULIO DE 2011*
 
 Están obligadas al pago del impuesto establecido en este Capítulo las personas físicas y las morales tenedoras o usuarias de los vehículos a que se refiere el mismo y que se hayan dado de alta en los registros del Estado.
 
@@ -2338,9 +2338,9 @@ Noviembre 0.17
 
 Diciembre 0.08
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 A.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Para efectos de este Capítulo, se entiende por:
 
@@ -2380,15 +2380,15 @@ g). Automóviles eléctricos, vehículos híbridos, o bien, accionados por hidr�
 
 IX. Comerciantes en el ramo de vehículos: a las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 B.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Las dependencias, las entidades, los organismos autónomos, los Municipios, los organismos descentralizados, la Federación, los Poderes Estatales o cualquier otra persona, deberán pagar el impuesto que establece este Capítulo, con las excepciones que en el mismo se señalan, aun cuando de conformidad con otras leyes o decretos no estén obligados a pagar impuestos o estén exentos de ellos.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 C.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Son solidariamente responsables del pago del impuesto establecido en este Capítulo:
 
@@ -2400,9 +2400,9 @@ III. Las autoridades competentes, que autoricen el registro de vehículos, permi
 
 Las autoridades estatales competentes solamente registrarán vehículos cuyos propietarios se encuentren domiciliados en su territorio.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 D.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Los contribuyentes comprobarán el pago del impuesto con la copia de la forma por medio de la cual lo hayan efectuado.
 
@@ -2412,9 +2412,9 @@ APARTADO II
 
 AUTOMÓVILES
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 E.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de automóviles, omnibuses, camiones y tractores no agrícolas tipo quinta rueda, el impuesto se calculará como a continuación se indica:
 
@@ -2452,9 +2452,9 @@ III. Tratándose de automóviles de más de diez años modelos anteriores al de 
 
 Para los efectos de este artículo, se entiende por vehículos destinados a transporte de más de 15 pasajeros o para el transporte de efectos, los camiones, vehículos Pick Up sin importar el peso bruto vehicular, tractores no agrícolas tipo quinta rueda, así como minibuses, microbuses y autobuses integrales, cualquiera que sea su tipo y peso bruto vehicular.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 F.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 No se pagará el impuesto en los términos de este Capítulo, por la tenencia o uso de los siguientes vehículos:
 
@@ -2476,21 +2476,21 @@ APARTADO III
 
 OTROS VEHÍCULOS
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 G.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de aeronaves nuevas, el impuesto será la cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresado en toneladas, por la cantidad de \$7,313.00 para aeronaves de pistón, turbohélice y helicópteros, y por la cantidad de \$7,877.00, para aeronaves de reacción.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 H.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, nuevos, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 I.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de motocicletas nuevas, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente:
 
@@ -2512,9 +2512,9 @@ inferior superior \$ inferior
 
 369,693.58 En adelante 25,117.08 16.8
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 J.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de vehículos de más de diez años de fabricación anteriores al de aplicación de este Capítulo, el impuesto se pagará conforme a la siguiente:
 
@@ -2534,15 +2534,15 @@ HELICÓPTEROS 551.00
 
 Tratándose de motocicletas de más de diez años modelos anteriores al de aplicación de este Capítulo, el impuesto se pagará a la tasa del 0%.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2014*
-
 ###### Artículo 136 K.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2014*
 
 Tratándose de automóviles eléctricos, vehículos híbridos, o bien, accionados por hidrógeno o por cualquier otra fuente de energía alternativa no contaminante nuevos, el impuesto se pagará a la tasa del 0%.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 L.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 No se pagará el impuesto en los términos de este Capítulo por la tenencia o uso de los siguientes vehículos:
 
@@ -2564,9 +2564,9 @@ APARTADO IV
 
 VEHÍCULOS USADOS
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 M.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de los vehículos señalados en los artículos 136 E, fracción II, y 136 K de este Capítulo, así como de aeronaves, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor que corresponda, conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente:
 
@@ -2594,9 +2594,9 @@ Años de antigüedad Factor
 
 Para los efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos, a partir del año modelo al que corresponda el vehículo.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 N.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de automóviles de servicio particular que posteriormente se empleen para el servicio público de transporte denominados “taxis”, el impuesto sobre tenencia o uso de vehículos se calculará, para el ejercicio fiscal siguiente a aquel en el que se de esta circunstancia, conforme al siguiente procedimiento:
 
@@ -2688,9 +2688,9 @@ b) Al resultado se le aplicará la tasa a que hace referencia el artículo 136 H
 
 Para los efectos de la depreciación a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 P.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Tratándose de motocicletas de fabricación nacional o importadas de hasta nueve años modelos anteriores al de aplicación de este Capítulo, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
@@ -2728,9 +2728,9 @@ APARTADO V
 
 Obligaciones
 
-*ADICIONADO, G.O. 13 DE JULIO DE 2011*
-
 ###### Artículo 136 Q.
+
+*ADICIONADO, G.O. 13 DE JULIO DE 2011*
 
 Los fabricantes, ensambladores y distribuidores autorizados, así como los comerciantes en el ramo de vehículos, tendrán la obligación de proporcionar a la Secretaría, a más tardar el día 17 de cada mes, la información relativa al precio de enajenación al consumidor de cada unidad vendida en el Estado en el mes inmediato anterior, a través de los formatos que se expidan para tales efectos.
 
@@ -2742,37 +2742,35 @@ APARTADO VI
 
 Destino del Impuesto
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 136 R.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 La recaudación, efectivamente ingresada, del impuesto a que se refiere este Capítulo se destinará a cubrir las obligaciones garantizadas con esta contribución y el remanente del monto recaudado será destinado, en partes iguales, al financiamiento del gasto público en el rubro de seguridad pública y de combate a la pobreza.
 
-*DEROGADO, G.O. 31 DE JULIO DE 2013*
-
 ### TÍTULO SEGUNDO · DE LOS DERECHOS
+
+*DEROGADO, G.O. 31 DE JULIO DE 2013*
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*DEROGADO, G.O. 31 DE JULIO DE 2013*
-
 ###### Artículo 137.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 ###### Artículo 138.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 ###### Artículo 139.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPÍTULO SEGUNDO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA SECRETARÍA DE GOBIERNO
 
@@ -2780,15 +2778,15 @@ Derogado.
 
 ###### Artículo 140.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 ###### Artículo 141.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPITULO SEGUNDO BIS · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA SECRETARÍA DE SEGURIDAD PÚBLICA
 
@@ -2796,9 +2794,9 @@ Derogado.
 
 ###### Artículo 142.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPÍTULO TERCERO · DE LOS DERECHOS PRESTADOS POR LA SECRETARÍA DE FINANZAS Y PLANEACION
 
@@ -2806,9 +2804,9 @@ Derogado.
 
 ###### Artículo 143.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPÍTULO CUARTO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA SECRETARÍA DE COMUNICACIONES
 
@@ -2816,9 +2814,9 @@ Derogado.
 
 ###### Artículo 144.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPÍTULO QUINTO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA SECRETARÍA DE EDUCACIÓN Y CULTURA
 
@@ -2826,9 +2824,9 @@ Derogado.
 
 ###### Artículo 145.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPÍTULO SEXTO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA SECRETARÍA DE DESARROLLO SOCIAL Y MEDIO AMBIENTE
 
@@ -2836,11 +2834,13 @@ Derogado.
 
 ###### Artículo 146.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
 
+Derogado.
+
 ###### Artículo 147.
+
+*DEROGADO, G.O. 31 DE JULIO DE 2013*
 
 Derogado.
 
@@ -2848,17 +2848,15 @@ Derogado.
 
 Derogado.
 
-*DEROGADO, G.O. 31 DE JULIO DE 2013*
-
 #### CAPÍTULO SÉPTIMO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR EL PODER JUDICIAL DEL ESTADO
 
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
 
 ###### Artículo 149.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 #### CAPÍTULO OCTAVO · DE LOS DERECHOS POR SERVICIOS DIVERSOS
 
@@ -2866,17 +2864,19 @@ Derogado.
 
 ###### Artículo 150.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
+
+Derogado.
 
 ###### Artículo 150 Bis.
 
-Derogado.
-
 *DEROGADO, G.O. 31 DE JULIO DE 2013*
 
+Derogado.
+
 ###### Artículo 150 ter.
+
+*DEROGADO, G.O. 31 DE JULIO DE 2013*
 
 Derogado.
 
@@ -2922,9 +2922,9 @@ Los productos por conceptos diversos se cobrarán atendiendo a los contratos cel
 
 Los ingresos que obtenga el Estado por la explotación de bienes inmuebles de su propiedad afectos a fideicomisos estatales integrantes de la administración pública paraestatal, con excepción de aquellos que se encuentren destinados a la prestación de un servicio público, también quedarán comprendidos en la categoría de productos y se encontrarán destinados primordialmente a cubrir las erogaciones necesarias para la correcta administración, operación, mantenimiento, conservación y modernización de dichos inmuebles.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 152.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Por los servicios prestados por la Secretaría de Gobierno se pagarán los siguientes productos:
 
@@ -3036,9 +3036,9 @@ d) El excedente de 200 has en adelante 2.3326 UMA
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 153.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 Quedan comprendidos dentro de esta clasificación los ingresos que obtenga el Estado por concepto de:
 
@@ -3100,15 +3100,15 @@ Los ingresos relativos a la fracción IV serán parte del Fondo Forestal Estatal
 
 #### CAPÍTULO PRIMERO · DE LA INTEGRACIÓN Y ESTRUCTURA DEL PRESUPUESTO
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 154.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 El presupuesto estatal será el que apruebe el Congreso a iniciativa del Gobernador del Estado; en él se estimarán los ingresos a obtener por contribuciones estatales, aprovechamientos, productos y trasferencias federales, así como el costo de las actividades, obras y servicios públicos previstos en los Programas Presupuestarios y Actividades Institucionales a cargo de quienes ejercen el gasto público.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 154 Bis.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 En el proceso presupuestal se deberán observar las normas contenidas en la Ley de Contabilidad en materia de contabilidad, presupuestación, evaluación del desempeño, cuenta pública y difusión de la información financiera.
 
@@ -3122,9 +3122,9 @@ b. Programación: Es la fase donde se definen, ordenan y jerarquizan los Program
 
 c. Presupuestación: Es la fase de costeo y asignación de los Recursos Públicos para su aplicación al cumplimiento de Programas Presupuestarios y Actividades Institucionales seleccionados en la fase anterior.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 154 Ter.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 La programación y presupuestación del gasto público se realizará con base en:
 
@@ -3138,9 +3138,9 @@ III. El diagnóstico económico y financiero que para el ejercicio correspondien
 
 La Secretaría difundirá a las Unidades Presupuestales los documentos y metodologías relativos a la programación y presupuestación del gasto público, derivados de este Código, de la Ley de Contabilidad, de la ley de Disciplina y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 155.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2001*
 
 El Presupuesto del Estado se compone de las previsiones de ingreso y gasto público comprendidas entre enero y diciembre de cada año, así como los criterios especiales para su ejercicio y control.
 
@@ -3148,15 +3148,15 @@ Los Ingresos del Estado comprenderán los conceptos de ingresos ordinarios y en 
 
 Al presentarse el Presupuesto del Estado se señalará sólo el monto de los ingresos ordinarios que puedan ser cuantificados; pero, en su caso, al rendir la cuenta pública el Titular del Ejecutivo Estatal, cuantificará y desglosará la totalidad de los ingresos obtenidos en el ejercicio fiscal de que se trate.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 156.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 El gasto público estatal se basará en presupuestos con enfoque en resultados que se integrarán con programas presupuestarios y actividades institucionales. Para ello se observará lo establecido en la Ley de Contabilidad, la Ley de Disciplina y demás disposiciones aplicables. Los presupuestos se elaborarán para cada año calendario.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 156 Bis.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 Conforme a los criterios y lineamientos que emita la Secretaría, las Dependencias y Entidades establecerán para cada Programa Presupuestario y Actividad Institucional, en su caso:
 
@@ -3176,15 +3176,15 @@ Los Programas Presupuestarios y Actividades Institucionales y demás programas d
 
 La Secretaría será la encargada de efectuar las previsiones de ingresos, en las que quedarán comprendidos aquellos que se obtengan por la recaudación de contribuciones estatales, productos, aprovechamientos, transferencias federales y demás ingresos federales.
 
-*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 158.
+
+*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
 
 Las unidades presupuestales remitirán sus respectivos anteproyectos de presupuesto, dentro de los cinco primeros días hábiles del mes de septiembre de cada año, a la Secretaría, con sujeción a las normas y estimaciones financieras que la Gobernadora o el Gobernador del Estado establezca por conducto de la Secretaría y cumpliendo con la Ley de Contabilidad, la Ley de Disciplina y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 158 Bis.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 En sus anteproyectos de presupuesto, las unidades presupuestales determinarán las previsiones del gasto y su calendarización de acuerdo con la clasificación por objeto del gasto y demás clasificaciones que señale la Secretaría, para cada una de las categorías programáticas establecidas por ésta, y apegándose a lo preceptuado por la Ley de Contabilidad, por la Ley de Disciplina y demás disposiciones aplicables.
 
@@ -3196,17 +3196,17 @@ Con objeto de lograr un mejor aprovechamiento y eficiencia en el ejercicio de lo
 
 La Secretaría consolidará e integrará el proyecto de presupuesto del Gobierno del Estado para ser presentado a consideración de la Gobernadora o el Gobernador a más tardar el cinco de octubre de cada año.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 160.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 26 DE AGOSTO DE 2013*
 
 La Secretaría autorizará los anteproyectos de presupuesto de las dependencias y de las entidades que tengan a su cargo Programas Presupuestarios y Actividades Institucionales que deban quedar comprendidos en la integración del proyecto de presupuesto del Estado.
 
 Las entidades no comprendidas dentro del presupuesto del Estado, a través de sus órganos de gobierno o equivalentes, aprobarán sus presupuestos de ingresos y egresos, de los cuales informarán a la Secretaría.
 
-*REFORMADO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 161.
+
+*REFORMADO; G.O. 26 DE AGOSTO DE 2013*
 
 El proyecto de Presupuesto del Estado se integrará con los documentos e información siguientes:
 
@@ -3266,9 +3266,9 @@ En todo caso, el proyecto de Presupuesto de Egresos deberá cumplir con los requ
 
 El proyecto de Presupuesto de Egresos enviado al Congreso, así como las disposiciones aplicables a su proceso de integración, los dictámenes, acuerdos de comisión y, en su caso, actas de aprobación correspondientes, conforme al marco jurídico aplicable, deberán publicarse en los términos de la Ley de Contabilidad y demás disposiciones aplicables.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 161 Bis.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 El proyecto de Ley de Ingresos del Estado contendrá cuando menos:
 
@@ -3292,9 +3292,9 @@ En todo caso el proyecto de Ley de Ingresos deberá cumplir con los requisitos q
 
 La Ley de Ingresos aprobada por el Congreso y la iniciativa correspondiente, así como los dictámenes, acuerdos de comisión y, en su caso, las actas de aprobación respectivas, conforme al marco jurídico vigente, así como las disposiciones aplicables a su proceso de integración, deberán publicarse en los términos de la Ley de Contabilidad y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 162.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 La división de los capítulos del Presupuesto de Egresos en conceptos y partidas específicas se hará de acuerdo a la normatividad que al efecto emita la Secretaría y de acuerdo a lo que disponga la Ley de Contabilidad y demás disposiciones aplicables.
 
@@ -3302,17 +3302,17 @@ El gasto público se ejercerá con base en los calendarios financieros y de meta
 
 Los calendarios de presupuesto de egresos con base mensual deberán publicarse en los términos de la Ley de Contabilidad y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 163.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Durante el mes de agosto de cada año, la Secretaría dará a conocer a las unidades presupuestales los criterios y los lineamientos para la formulación del presupuesto, observando la Ley de Contabilidad, la Ley de Disciplina y demás disposiciones aplicables.
 
 #### CAPÍTULO SEGUNDO · DE LA INICIATIVA, APROBACIÓN Y REFORMAS DEL PRESUPUESTO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 164.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
 
 En cumplimiento de lo dispuesto en el artículo 26, fracción I, inciso a) de la Constitución Política local, la Gobernadora o el Gobernador del Estado presentará al Congreso, durante la segunda quincena de octubre de cada año, el presupuesto estatal para su aprobación, el cual detallará ampliamente los ingresos y egresos del año siguiente, debiendo cumplir en lo conducente, además de con lo establecido en este Código, con la Ley de Contabilidad, la Ley de Disciplina y demás disposiciones aplicables. Cuando sea año de renovación conjunta del Congreso del Estado y de la persona Titular del Poder Ejecutivo, ésta tendrá, a más tardar, hasta el día quince de noviembre para presentar el presupuesto. Si al 31 de diciembre no se han aprobado la Ley de Ingresos y el Decreto de Presupuesto de Egresos, el Gobierno del Estado recaudará los ingresos establecidos en este Código; asimismo ejercerá en cada mes una doceava parte del último presupuesto ejercido, en tanto se aprueben dichas Ley o Decreto.
 
@@ -3320,9 +3320,9 @@ En cumplimiento de lo dispuesto en el artículo 26, fracción I, inciso a) de la
 
 Las unidades presupuestales están impedidas para presentar al Congreso modificación alguna a la iniciativa de Decreto de Presupuesto de Egresos del Estado.
 
-*REFORMADO, PRIMER PÁRRAFO. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 166.
+
+*REFORMADO, PRIMER PÁRRAFO. 2 DE FEBRERO DE 2004*
 
 Cuando las asignaciones establecidas en el presupuesto resultaren insuficientes para cubrir el servicio a que se destinen, las unidades presupuestales podrán solicitar al Gobernador del Estado, por conducto de la Secretaría, las modificaciones correspondientes a su respectivo presupuesto. Dichas solicitudes se acompañarán con los informes que las justifiquen.
 
@@ -3336,9 +3336,9 @@ Al efecto, la Secretaría, con base en la disponibilidad presupuestal existente,
 
 Tratándose del Poder Judicial, del Poder Legislativo y de los Organismos Autónomos, el Ejecutivo Estatal enviará las modificaciones al Congreso, el cual, en su caso, las aprobará.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 166 Bis.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 El Ejecutivo del Estado por conducto de la Secretaría de Finanzas, en el momento de elaborar las iniciativas de leyes y decretos que se tenga programado presentar al Congreso, así como reglamentos, decretos, convenios, acuerdos y demás documentos análogos que impliquen repercusiones financieras, deberá realizar y entregar una evaluación sobre el impacto presupuestal correspondiente.
 
@@ -3356,9 +3356,9 @@ V. El destino específico de gasto público de conformidad con las distintas cla
 
 VI. Deberá acompañarse, en su caso, con la correspondiente iniciativa de ingreso o compensarse con reducciones en otras previsiones de gasto.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 166 Ter.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Las dependencias y entidades presentarán a la Secretaría, para su autorización, la solicitud de suficiencia presupuestaria acompañada de la evaluación del impacto presupuestal de los anteproyectos referidos en el artículo anterior, de conformidad con las prioridades de desarrollo del Estado y de la capacidad financiera de la hacienda pública estatal. La Secretaría podrá solicitar a la dependencia o entidad, la información complementaria que considere pertinente para dar el trámite respectivo. La Secretaría podrá emitir, cuando así lo considere, recomendaciones que incidan en el ámbito presupuestal respecto del anteproyecto, conforme a la Ley de Disciplina y las disposiciones jurídicas vigentes. A la autorización que emita la Secretaría, se anexarán los anteproyectos referidos en este artículo y el anterior, para presentarlos a la consideración del Gobernador del Estado.
 
@@ -3404,9 +3404,9 @@ Se exceptúan de estas disposiciones las reglas de disciplina financiera del Tí
 
 El Gobernador del Estado podrá autorizar la participación estatal en empresas, sociedades y asociaciones civiles y mercantiles, ya sea para su creación o para la adquisición de todo o parte de su capital social o su patrimonio, previa autorización del Congreso.
 
-*REFORMADO, G.O. 12 DE ABRIL DE 2002*
-
 ###### Artículo 175.
+
+*REFORMADO, G.O. 12 DE ABRIL DE 2002*
 
 Cuando los fideicomisos públicos tengan por objeto crear entidades paraestatales, éstos sólo se podrán constituir previo decreto del Gobernador o del Congreso. El incremento en el patrimonio de los fideicomisos públicos se hará con autorización del Gobernador del Estado, emitida por conducto de la Secretaría; y cuando así convenga al interés público, la misma propondrá al ejecutivo Estatal la modificación o extinción de éstos.
 
@@ -3464,9 +3464,9 @@ Las unidades presupuestales se abstendrán de formalizar y modificar convenios, 
 
 Los fideicomisos públicos que se constituyan para ejercer recursos obtenidos de contribuciones estatales, estarán facultados para liberar recursos de sus patrimonios fideicomitidos, a través de las instrucciones que generen sus comités técnicos a sus respectivos fiduciarios, en términos de lo dispuesto por el instrumento de su creación.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 177.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 Las unidades presupuestales serán responsables de la administración de los recursos estatales y federales de que dispongan para la realización de los Programas Presupuestarios y Actividades Institucionales a su cargo.
 
@@ -3482,9 +3482,9 @@ La Secretaría será responsable de llevar un padrón de servidores públicos au
 
 Los servidores públicos que administren fondos y valores del Estado caucionarán debidamente su manejo.
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2015*
-
 ###### Artículo 179.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2015*
 
 Las dependencias y entidades del Poder Ejecutivo deberán enviar a la Secretaría, a través de sus respectivas unidades administrativas responsables del ejercicio presupuestal, informes trimestrales sobre el ejercicio de sus correspondientes gastos públicos dentro de los diez días hábiles posteriores a la terminación del trimestre que se deba informar. Éstos deberán ser difundidos por la Secretaría en su página electrónica de Internet.
 
@@ -3494,15 +3494,15 @@ La Secretaría, el Poder Judicial y los Organismos Autónomos del Estado, a trav
 
 El Congreso, por conducto de la Comisión de Vigilancia, remitirá al Órgano de Fiscalización Superior estos informes de manera escrita y, cuando sea el caso, de manera electrónica, para su revisión, dentro de los diez días siguientes al de su recepción.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 180.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 El gasto público se ajustará al monto autorizado para los Programas Presupuestarios, Actividades Institucionales y partidas presupuestales, excepto para aquellas erogaciones cuyo monto no sea posible prever.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 181.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 Una vez concluida la vigencia de un presupuesto, sólo procederá hacer pagos con base en él por los conceptos efectivamente devengados en el año que corresponda, siempre que se hubieren contabilizado debida y oportunamente las operaciones correspondientes y, en su momento, se hubiere presentado el informe a la Secretaría. En caso de que existan adeudos provenientes de ejercicios anteriores, se estará a lo dispuesto en la Ley de Disciplina.
 
@@ -3518,9 +3518,9 @@ En el caso de que las unidades presupuestales requieran efectuar erogaciones por
 
 La procedencia de los pagos señalados en los párrafos anteriores será verificada por los órganos de control de las unidades presupuestales.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 183.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 Las unidades presupuestales no contraerán obligaciones que impliquen comprometer recursos de los subsecuentes ejercicios presupuestales, así como tampoco celebrarán contratos o ejecutarán proyectos de infraestructura de largo plazo, ni otorgarán concesiones, permisos, licencias y autorizaciones o cualquier otro acto de naturaleza análoga, que implique la posibilidad de algún gasto contingente o adquirir obligaciones futuras. Se exceptuarán de lo anterior, los casos previstos en los ordenamientos jurídicos aplicables.
 
@@ -3530,9 +3530,9 @@ En casos excepcionales, debidamente justificados y dictaminados, el Gobernador d
 
 Para los efectos del párrafo anterior, las dependencias remitirán a la Secretaría los proyectos respectivos, mismos que contendrán la estimación de la cantidad total a erogar, el monto total de la operación, la justificación del gasto, el periodo de ejecución, el calendario de ministraciones e indicación de las áreas responsables de su ejercicio.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 184.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 Las entidades se sujetarán a las disposiciones legales referentes a la aprobación de su presupuesto y rendición de cuentas que se determinen en los ordenamientos que las crean, debiendo observar, en lo que les sea aplicable, las disposiciones que sobre el ejercicio del gasto se detallan en este Título. En todo caso deberán observar la regulación prevista en la Ley de Contabilidad y la Ley de Disciplina, así como las demás disposiciones aplicables.
 
@@ -3542,9 +3542,9 @@ Los órganos de gobierno de las entidades reportarán en tiempo y forma a la Sec
 
 El Ejecutivo del Estado podrá ordenar las modificaciones presupuestales de las entidades no incorporadas al presupuesto estatal, mismas que informarán a la Secretaría los cambios efectuados, los que se integrarán al informe trimestral correspondiente.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 185.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE FEBRERO DE 2012*
 
 Corresponde a las respectivas unidades administrativas de los Poderes Legislativo y Judicial y de los Organismos Autónomos de Estado, en el ejercicio del gasto público, presupuestar, programar, ejercer y registrar los recursos financieros, humanos y materiales que tengan asignados, de conformidad con lo dispuesto por este Código, la Ley General de Contabilidad Gubernamental, sus correspondientes leyes y demás disposiciones aplicables. Dichas unidades administrativas tendrán, en lo conducente, las responsabilidades que para éstas dispone el artículo siguiente.
 
@@ -3554,9 +3554,9 @@ Cuando, por la naturaleza de las funciones que correspondan a la dependencia, o 
 
 Para el ejercicio del gasto público, las coordinaciones administrativas tendrán las mismas facultades que la unidad administrativa, salvo las que se señalen como exclusivas de esta última.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 186.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 Los respectivos titulares de las unidades administrativas en las dependencias o entidades de su adscripción, serán responsables del ejercicio del gasto público asignado a la dependencia o entidad de que se trate, de conformidad con lo dispuesto por la Ley Orgánica del Poder Ejecutivo, este Código, la Ley de Contabilidad, la Ley de Disciplina y demás disposiciones aplicables, para lo cual contarán con las siguientes responsabilidades en el ejercicio del gasto público:
 
@@ -3688,31 +3688,31 @@ V. Elaborar el programa anual de adquisiciones de la dependencia.
 
 En el caso de la Secretaría, las funciones que corresponden a la unidad administrativa se desarrollarán conforme a la distribución de competencias que establezca su reglamento interior.
 
-*REFORMADO, G.O. 4 DE JULIO DE 2002*
-
 ###### Artículo 188.
+
+*REFORMADO, G.O. 4 DE JULIO DE 2002*
 
 El Gobernador del Estado podrá disponer que los fondos o pagos de alguna dependencia o entidad, así como su registro, sean manejados temporal o permanentemente de manera centralizada por la Secretaría.
 
 #### CAPÍTULO SEGUNDO · DE LA ADMINISTRACIÓN DE LOS RECURSOS FINANCIEROS
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 189.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 La Secretaría dará a conocer el presupuesto autorizado por el Congreso y el calendario a las Unidades Presupuestales, durante los primeros cinco días del mes de enero de cada año. Asimismo deberá de publicarlas en los términos que establece la Ley de Contabilidad y demás disposiciones aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 190.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 Con base en el presupuesto autorizado, las unidades presupuestales harán las adecuaciones que correspondan a sus Programas Presupuestarios y Actividades Institucionales, y calendarios anuales; presentándolos a la Secretaría antes de que concluya el mes de enero de cada año.
 
 Se faculta a la Secretaría para elaborar los calendarios cuando éstos no se le hubieran presentado en tiempo y forma por las unidades presupuestales.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 191.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 La Secretaría autorizará la suficiencia presupuestaria a las unidades presupuestales conforme a la calendarización respectiva y al monto global estimado para atender los Programas Presupuestarios y Actividades Institucionales a ejecutar.
 
@@ -3730,9 +3730,9 @@ Asimismo, serán responsables por los cargos financieros causados por no cubrir 
 
 Tratándose de los pagos que la Secretaría efectúe a través de la Tesorería, se estará a lo dispuesto por el artículo 233 de este Código.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 193.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 La Secretaría determinará los lineamientos a que se sujetarán las dependencias y entidades, respecto de las disponibilidades financieras con que cuenten durante cada ejercicio presupuestal, cumpliendo en todo momento con las reglas establecidas en la Ley de Disciplina, las cuales no se invertirán en mecanismos bursátiles de renta variable, ni afectarán con su inversión su liquidez financiera. Para tal efecto, las dependencias y entidades proporcionarán la información financiera que requiera la Secretaría.
 
@@ -3762,9 +3762,9 @@ II. Los montos objeto de la solicitud; y
 
 III. El plazo para el reintegro de dichos recursos.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 195.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Los montos presupuestales no devengados y las economías presupuestales, previa autorización de la Secretaría, podrán aplicarse a programas presupuestarios y actividades institucionales de las unidades presupuestales que los originen, conforme a la Ley de Disciplina y los lineamientos administrativos que al efecto expida la Secretaría.
 
@@ -3778,9 +3778,9 @@ Las unidades administrativas, durante los primeros cinco días hábiles del mes 
 
 Todas las unidades presupuestales informarán a la Secretaría, dentro de los primeros cinco días del mes de enero de cada año, el monto, estructura y características de su pasivo circulante al fin del año anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 198.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 Las ministraciones de fondos a las Dependencias y Entidades serán autorizadas por la Secretaría, de acuerdo con los Programas Presupuestarios y Actividades Institucionales. La Secretaría podrá reservarse dicha autorización, cuando las Dependencias y Entidades:
 
@@ -3820,9 +3820,9 @@ V. Que se cumpla con la normatividad expresa en la Ley de Disciplina.
 
 La autorización de las transferencias que refiere este artículo, se integrará al informe trimestral correspondiente.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 200.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 El Ejecutivo Estatal, por conducto de la Secretaría, efectuará las reducciones a los montos de los presupuestos aprobados a las dependencias y entidades, cuando se presenten contingencias que repercutan en una disminución de los ingresos presupuestados, cumpliendo en todo momento con lo establecido en la Ley de Disciplina.
 
@@ -3862,9 +3862,9 @@ Los recursos excedentes podrán destinarse a cubrir gastos contingentes no previ
 
 #### CAPÍTULO TERCERO · DE LA ADMINISTRACIÓN DE LOS RECURSOS HUMANOS
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 202.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 En la administración de los recursos humanos, las unidades administrativas se sujetarán a lo dispuesto por este Código, la Ley Estatal del Servicio Civil, la Ley de Disciplina, las condiciones generales de trabajo y demás disposiciones aplicables.
 
@@ -3916,9 +3916,9 @@ VIII. Vigilar que no se realicen pagos de servicios personales por medio de fond
 
 IX. Proporcionar a la Contraloría y a la Secretaría, cuando lo requieran, la información relativa a la estructura y plantilla de personal que labora en la dependencia, con objeto de coadyuvar al control y ejercicio presupuestal.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 208.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 Las unidades administrativas deberán analizar las estructuras orgánicas y ocupacionales de sus Dependencias y Entidades, a efecto de promover su racionalización, sin detrimento de su eficiencia y productividad para cumplir con las prioridades que establece el Plan; así como los Programas Presupuestarios y Actividades Institucionales.
 
@@ -3930,9 +3930,9 @@ Los servidores públicos adscritos a las dependencias se abstendrán de interven
 
 Las unidades administrativas se abstendrán de contratar personas inhabilitadas en el servicio público, estatal o federal, para desempeñar un empleo, cargo o comisión.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 211.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Las unidades administrativas no comprometerán los recursos del capítulo de servicios personales para ejercicios posteriores; asimismo, cualquier modificación a las estructuras orgánicas o remuneraciones se deberán cubrir con recursos presupuestales del ejercicio fiscal en que se realicen, cumpliendo en todo momento con lo establecido en la Ley de Disciplina, de tal forma que no generen necesidades presupuestales adicionales en los años subsecuentes.
 
@@ -3964,9 +3964,9 @@ Corresponde a la unidad administrativa de cada dependencia elaborar el programa 
 
 La unidad administrativa determinará la pertinencia de consolidar los requerimientos de adquisiciones y contratación de servicios.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 215.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 La adquisición de bienes inmuebles para integrarlos al patrimonio estatal debe estar considerada en el presupuesto aprobado de los Programas Presupuestarios y Actividades Institucionales de la Secretaría.
 
@@ -4012,9 +4012,9 @@ III. Tratándose de procedimientos expropiatorios en los cuales se convenga con 
 
 Para todos los casos referidos en este artículo, la Dirección General del Patrimonio del Estado acreditará que procede efectuar un pago superior al avalúo catastral, basado en un dictamen emitido por institución de crédito, perito calificado o por el Instituto de Administración y Avalúos de Bienes Nacionales.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2010*
-
 ###### Artículo 218.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2010*
 
 Efectuada la adquisición del inmueble, la Secretaría deberá registrarlo en el inventario de bienes inmuebles estatales.
 
@@ -4166,9 +4166,9 @@ c) Derogada.
 
 En los casos señalados en las fracciones anteriores, quien realice la recaudación deberá informar a la Secretaría mensualmente el monto de lo recaudado, para que ésta, a su vez, lo reporte en la cuenta pública. Asimismo, quien recaude observará las normas relativas a tesorería, contabilidad y control que en este Código, en la Ley de Contabilidad y demás disposiciones se establezcan y le sean aplicables.
 
-*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 230 Bis.
+
+*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
 
 Los ingresos obtenidos por concepto de concesiones de tiendas para la venta de alimentos dentro de los espacios físicos de los planteles educativos del sistema público en el Estado se destinarán al mantenimiento y conservación de la infraestructura física de los mismos y servicios correlacionados, así como para las consecuentes tareas de supervisión educativa y apoyo a la gestión docente.
 
@@ -4198,17 +4198,17 @@ El servicio de recaudación y concentración de fondos podrá efectuarse por con
 
 Las instituciones bancarias o terceros pagarán intereses, por concepto de indemnización, en caso de entrega o concentración extemporánea de fondos, conforme a la tasa que al respecto determine la Secretaría, misma se establecerá en los contratos de prestación de servicios que con ellos se celebren.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 232.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2001*
 
 Cuando la ley destine los fondos a un fin determinado, con objeto de aprovecharlos en actividades de la administración pública estatal, sólo podrá disponerse de ellos mediante asignación presupuestal. Los Fideicomisos Públicos constituidos para administrar recursos derivados de contribuciones estatales ejercerán los montos incorporados a sus patrimonios fideicomitidos a través de las instrucciones que generen sus Comités Técnicos.
 
 #### CAPÍTULO SEGUNDO · DE LOS PAGOS Y MINISTRACIONES
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 233.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 La Tesorería de la Secretaría efectuará el pago de las obligaciones a cargo del Gobierno del Estado con base en el Dictamen de Suficiencia Presupuestal que emita la Secretaría a solicitud de las dependencias y entidades.
 
@@ -4240,17 +4240,17 @@ Los depósitos de los particulares en las cuentas de gobierno no generarán inte
 
 #### CAPÍTULO CUARTO · DE LAS GARANTÍAS A FAVOR O A CARGO DEL ESTADO
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
-
 ###### Artículo 238.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
 
 La Secretaría podrá establecer lineamientos generales para el otorgamiento de pólizas de fianzas que garanticen obligaciones no fiscales que deban constituirse a favor del Gobierno del Estado, en los actos y contratos que celebren las dependencias y entidades que integran el Poder Ejecutivo.
 
 Corresponde a las unidades administrativas o equivalentes de las dependencias y entidades conservar la documentación respectiva y, en su caso, remitirla a la Secretaría para que ésta proceda a ejercitar los derechos que correspondan al Gobierno del Estado, a cuyo efecto y con la debida oportunidad, se le presentará la información y documentación necesarios.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE JULIO DE 2017*
-
 ###### Articulo 239.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE JULIO DE 2017*
 
 El Gobierno del Estado está exento de otorgar garantías y depósitos para el cumplimiento de sus obligaciones de pago con cargo a su presupuesto, con excepción de las previstas para garantizar el pago de (i) deuda pública estatal directa o contingente o (ii) las obligaciones que deba pagar el Estado, los municipios o las entidades estatales o municipales adquiridas por la celebración de contratos de prestación de servicios de conformidad con la Ley de Asociaciones Público-Privadas para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -4260,9 +4260,9 @@ Tratándose de deuda pública, la Secretaria otorgará las garantías y avales a
 
 Tratándose de las obligaciones que deba pagar el Estado o los municipios o las entidades estatales o municipales adquiridas por la celebración de contratos de prestación de servicios, de conformidad con la Ley de Asociaciones Público-Privadas para el Estado de Veracruz de Ignacio de la Llave, se otorgarán las garantías correspondientes mediante la suscripción de documentos que lo constituyan, así como también podrán implementarse mecanismos financieros y documentos que las conformen, cuando así proceda promover la oportuna cancelación de dichas obligaciones de pago establecidas en los mismos.
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
-
 ###### Artículo 240.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
 
 Las dependencias y entidades, a través de su Unidad Administrativa o equivalente, calificarán, aceptarán, registrarán, conservarán en guarda y custodia y sustituirán, según proceda, las pólizas de fianza que garanticen obligaciones no fiscales otorgadas a favor del Gobierno del Estado.
 
@@ -4276,9 +4276,9 @@ Las garantías que aseguren el interés fiscal, se otorgarán a favor de la Secr
 
 Las fianzas para asegurar el interés fiscal que expidan instituciones autorizadas, registrarán, invariablemente, como beneficiaria a la Secretaría.
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
-
 ###### Artículo 242.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
 
 Las pólizas de fianza que reciban las dependencias y entidades por contratos administrativos, en materia de obras pública y adquisiciones, anticipos, permisos, autorizaciones, concesiones y otras obligaciones de naturaleza no fiscal, considerarán como único beneficiario al Gobierno del Estado de Veracruz de Ignacio de la Llave, y se constituirán conforme a las formalidades que señalen las disposiciones legales aplicables.
 
@@ -4330,21 +4330,21 @@ IV. Establecer y mantener los registros necesarios que provean la información p
 
 V. Aportar los elementos que permitan determinar la responsabilidad de los servidores públicos en materia de manejo de fondos y valores mediante controles contables y administrativos.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 250.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 Los ingresos resultantes de la recaudación se reflejarán de inmediato en los registros de la oficina receptora, salvo que se trate de instituciones bancarias o terceros autorizados, en cuyo caso éstas efectuarán el registro en los plazos establecidos en las autorizaciones relativas que emita la Secretaría, considerándose en lo conducente la Ley de Contabilidad y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 251.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 Los bienes que excepcionalmente se reciban para el pago de adeudos a favor del gobierno estatal, se registrarán conforme a lo dispuesto en este Código, en la Ley de Contabilidad y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 252.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 Los fondos que resulten del ejercicio de los derechos patrimoniales, inherentes a los valores que representen inversiones financieras del gobierno estatal, deberán registrarse en el subsistema de contabilidad de fondos estatales, considerándose lo establecido en la Ley de Contabilidad y demás disposiciones aplicables.
 
@@ -4392,15 +4392,15 @@ DE LA CONTABILIDAD GUBERNAMENTAL Y CUENTA PÚBLICA
 
 #### CAPÍTULO PRIMERO · DE LA CONTABILIDAD GUBERNAMENTAL
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 257.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 La contabilidad gubernamental deberá ajustarse a las disposiciones de la Ley General de Contabilidad Gubernamental y del presente Código y demás aplicables.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 258.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Las unidades presupuestales, a través de sus unidades administrativas u órganos equivalentes, llevarán su propia contabilidad con base en los postulados básicos a que se refieren la Ley General de Contabilidad Gubernamental y este Código, asegurándose de que el sistema de contabilidad gubernamental:
 
@@ -4426,9 +4426,9 @@ VII. Facilite el registro y control de los inventarios de los bienes muebles e i
 
 Será responsabilidad de los titulares de cada unidad administrativa o equivalente, la confiabilidad de las cifras consignadas en su contabilidad, así como de la representatividad de los saldos de las cuentas de balance, en función de los activos y pasivos reales de la misma, adoptando para ello las medidas de control y depuración correspondientes.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 259.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 El registro de las etapas del presupuesto se efectuará en las cuentas contables que deberán reflejar:
 
@@ -4436,27 +4436,27 @@ I. En lo relativo al ingreso, el estimado, modificado, devengado y recaudado; y
 
 II. En lo relativo al gasto, el aprobado, modificado, comprometido, devengado, ejercido y pagado.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 260.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Para el registro único de las operaciones presupuestarias y contables, las unidades presupuestales dispondrán de catálogos de cuentas, clasificadores presupuestarios y catálogos de bienes o instrumentos similares que permitan su interrelación automática.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 261.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Los registros contables de los entes públicos se llevarán con base acumulativa. La contabilización de las transacciones de gasto se hará conforme a la fecha de su realización, independientemente de la de su pago, y la del ingreso se registrará cuando exista jurídicamente el derecho de cobro.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 262.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 El sistema de contabilidad gubernamental comprenderá el conjunto de registros, procedimientos, criterios e informes, estructurados sobre la base de principios técnicos comunes destinados a captar, valuar, registrar, clasificar, informar e interpretar las transacciones, transformaciones y eventos que, derivados de la actividad económica, modifican la situación patrimonial del gobierno y de las finanzas públicas de las unidades presupuestales, a efecto de integrar la información que coadyuve a la toma de decisiones, así como a la verificación y evaluación de las actividades realizadas.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 263.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 El sistema de contabilidad de las unidades presupuestales permitirá la generación periódica de los estados y la información financiera siguiente:
 
@@ -4470,9 +4470,9 @@ III. Contable; y
 
 IV. Notas a los estados financieros, que deberán tomar como base la información que genera el sistema de contabilidad.
 
-*ADICIONADO, G.O. 1 DE JULIO DE 2022*
-
 ###### Artículo 263 Bis.
+
+*ADICIONADO, G.O. 1 DE JULIO DE 2022*
 
 Las unidades administrativas de las dependencias, a través del sistema de contabilidad, generarán información periódica de los estados y la información financiera siguiente:
 
@@ -4484,49 +4484,49 @@ III. Informe de saldos, y
 
 IV. Presentar notas a los informes de saldos.
 
-*REFORMADO, G.O. 1 DE JULIO DE 2022*
-
 ###### Artículo 264.
+
+*REFORMADO, G.O. 1 DE JULIO DE 2022*
 
 La Secretaría consolidará mensualmente los estados financieros, presupuestales y contables, que emanen de la contabilidad de las unidades presupuestales del Poder Ejecutivo.
 
-*REFORMADA SU DENOMINACIÓN G.O. 15 DE FEBRERO DE 2012*
-
 #### CAPÍTULO SEGUNDO · DEL REGISTRO CONTABLE DE LAS OPERACIONES
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADA SU DENOMINACIÓN G.O. 15 DE FEBRERO DE 2012*
 
 ###### Artículo 265.
 
-Las unidades presupuestales deberán registrar y valuar las operaciones y preparar sus informes financieros, de acuerdo con los postulados básicos, normas, políticas y lineamientos que se emitan de conformidad con la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+Las unidades presupuestales deberán registrar y valuar las operaciones y preparar sus informes financieros, de acuerdo con los postulados básicos, normas, políticas y lineamientos que se emitan de conformidad con la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables.
 
 ###### Artículo 266.
 
-Las unidades presupuestales, con base en sus necesidades de administración financiera, de control y fiscalización, emitirán y modificarán sus respectivos catálogos de cuentas para el registro de las operaciones presupuestarias y contables, conforme a las bases que emita la Secretaría, mismos que serán autorizados por el órgano administrativo competente.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+Las unidades presupuestales, con base en sus necesidades de administración financiera, de control y fiscalización, emitirán y modificarán sus respectivos catálogos de cuentas para el registro de las operaciones presupuestarias y contables, conforme a las bases que emita la Secretaría, mismos que serán autorizados por el órgano administrativo competente.
 
 ###### Artículo 267.
 
-La Secretaría establecerá la forma en que las unidades administrativas del Poder Ejecutivo llevarán su contabilidad y registros auxiliares, así como los períodos para la rendición de sus informes y cuentas para fines de consolidación. Igualmente, examinará el funcionamiento del sistema de contabilidad de cada dependencia y entidad y, en su caso, autorizará su modificación o simplificación.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+La Secretaría establecerá la forma en que las unidades administrativas del Poder Ejecutivo llevarán su contabilidad y registros auxiliares, así como los períodos para la rendición de sus informes y cuentas para fines de consolidación. Igualmente, examinará el funcionamiento del sistema de contabilidad de cada dependencia y entidad y, en su caso, autorizará su modificación o simplificación.
 
 ###### Artículo 268.
 
-Las unidades presupuestales deberán mantener un registro histórico detallado de las operaciones realizadas como resultado de su gestión financiera, en los libros diario, mayor e inventarios y balances; y su contabilidad deberá contener registros auxiliares que muestren los avances presupuestarios y contables, que permitan realizar el seguimiento y evaluar la captación del ingreso y el ejercicio del gasto público.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+Las unidades presupuestales deberán mantener un registro histórico detallado de las operaciones realizadas como resultado de su gestión financiera, en los libros diario, mayor e inventarios y balances; y su contabilidad deberá contener registros auxiliares que muestren los avances presupuestarios y contables, que permitan realizar el seguimiento y evaluar la captación del ingreso y el ejercicio del gasto público.
 
 ###### Artículo 269.
 
-Las provisiones que, conforme al clasificador por objeto del gasto, se constituyan para hacer frente a los pasivos y la deuda pública, en términos del presente Código, serán materia de registro y valuación. Dichas provisiones deberán ser revisadas y ajustadas periódicamente para mantener su vigencia.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
+Las provisiones que, conforme al clasificador por objeto del gasto, se constituyan para hacer frente a los pasivos y la deuda pública, en términos del presente Código, serán materia de registro y valuación. Dichas provisiones deberán ser revisadas y ajustadas periódicamente para mantener su vigencia.
+
 ###### Artículo 270.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 La Secretaría podrá modificar los catálogos de cuentas a que se sujetarán las unidades presupuestales del Poder Ejecutivo, en los siguientes casos:
 
@@ -4538,41 +4538,41 @@ III. Adecuaciones por reformas administrativas; y
 
 IV. Actualización de la técnica contable.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 271.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Las unidades presupuestales deberán registrar sus bienes muebles e inmuebles de acuerdo con los postulados básicos, normas, políticas y lineamientos que se emitan de conformidad con la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 272.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Las unidades presupuestales están obligadas a resguardar y conservar en su poder y poner a disposición de las autoridades competentes, en su caso, los libros, registros auxiliares e información correspondiente, así como los documentos originales justificativos y comprobatorios de sus operaciones, por los plazos que al respecto se establezcan en los ordenamientos legales aplicables.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 273.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Los órganos internos de control o sus equivalentes, en casos excepcionales o extraordinarios y debidamente justificados, podrán autorizar a las unidades administrativas que lo soliciten, los documentos que sustituyan a aquellos justificativos y comprobatorios de egresos, a efecto de que se contabilicen las operaciones que amparen.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 274.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Para efectos de lo dispuesto en el artículo anterior, las unidades administrativas o sus equivalentes deberán consignar en las solicitudes que con tal motivo formulen, entre otros datos, la causa de la falta de los comprobantes justificatorios, los importes, así como las fechas de las operaciones que amparen.
 
 En caso de pérdida o destrucción de los documentos originales, la unidad administrativa amparará dicha situación con el documento público respectivo.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 275.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Las unidades administrativas registrarán anualmente, como asiento de apertura en los libros principales y registros auxiliares de contabilidad, los saldos de las cuentas de balance del ejercicio inmediato anterior.
 
-*REFORMADO, PRIMER PÁRAFO; G.O. 1 DE JULIO DE 2022*
-
 ###### Artículo 276.
+
+*REFORMADO, PRIMER PÁRAFO; G.O. 1 DE JULIO DE 2022*
 
 Las entidades a través de sus unidades administrativas, enviarán a la Secretaría dentro de los primeros diez días de cada mes, la información relativa a:
 
@@ -4598,9 +4598,9 @@ X. Indicadores de resultados; y
 
 XI. La demás que requiera la Secretaría.
 
-*ADICIONADO, G.O. 1 DE JULIO DE 2022*
-
 ###### Artículo 276 Bis.
+
+*ADICIONADO, G.O. 1 DE JULIO DE 2022*
 
 Las dependencias a través de sus unidades administrativas, enviarán a la Secretaría dentro de los primeros diez días de cada mes, la información relativa a:
 
@@ -4612,81 +4612,81 @@ III. Notas a los informes de saldos, y
 
 IV. Las demás que requiera la Secretaría.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 277.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Las dependencias y entidades que participen en la realización de programas de carácter multisectorial, estratégico o prioritario, reportarán trimestralmente a la Secretaría, dentro de los primeros diez días del mes siguiente, los avances financieros y de metas que tengan a su cargo, especificando, entre otros, la identificación del proyecto, la entidad responsable, la ubicación geográfica, las metas que se realizaron y el monto financiero que se aplicó.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 278.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Los beneficiarios de subsidios y transferencias con cargo al presupuesto del Estado, rendirán trimestralmente, dentro de los primeros cinco días del mes siguiente, cuenta detallada de la aplicación de los fondos a las unidades administrativas por el cual se les hubiere canalizado, así como la información y justificación correspondiente; las unidades presupuestales informarán con el mismo detalle a la Secretaría, del ejercicio de estos recursos, dentro de los primeros quince días del mes siguiente.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 279.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 La Secretaría y la Contraloría General, en el ámbito de sus competencias, harán del conocimiento de las unidades administrativas sus requerimientos de información adicional, para lo cual dictarán las normas y lineamientos necesarios.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 15 DE FEBRERO DE 2012*
-
 #### CAPÍTULO TERCERO · DE LA CUENTA PÚBLICA
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, G.O. 15 DE FEBRERO DE 2012*
 
 ###### Artículo 280.
 
-La Secretaría emitirá y dará a conocer a las unidades presupuestales, los lineamientos para obtener de éstas los datos necesarios para la elaboración de la cuenta pública, a más tardar el día 31 de octubre de cada año. Los lineamientos correspondientes deberán observar lo dispuesto por la Ley General de Contabilidad Gubernamental, la Ley de Disciplina y demás disposiciones aplicables.
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2015*
+La Secretaría emitirá y dará a conocer a las unidades presupuestales, los lineamientos para obtener de éstas los datos necesarios para la elaboración de la cuenta pública, a más tardar el día 31 de octubre de cada año. Los lineamientos correspondientes deberán observar lo dispuesto por la Ley General de Contabilidad Gubernamental, la Ley de Disciplina y demás disposiciones aplicables.
 
 ###### Artículo 281.
 
-Los titulares de las unidades presupuestales autorizarán y enviarán a la Secretaría, a más tardar en la primera quincena del mes de enero, la información que, en su caso, aquella requiera para la formulación de la Cuenta Pública del Poder Ejecutivo.
+*REFORMADO, G.O. 10 DE AGOSTO DE 2015*
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+Los titulares de las unidades presupuestales autorizarán y enviarán a la Secretaría, a más tardar en la primera quincena del mes de enero, la información que, en su caso, aquella requiera para la formulación de la Cuenta Pública del Poder Ejecutivo.
 
 ###### Artículo 282.
 
-Tratándose de las unidades administrativas o sus equivalentes, sus titulares remitirán, en la fecha antes señalada, la información a que se refieren los artículos 263 y 276 para efectos de la formulación de la Cuenta Pública del Poder Ejecutivo.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+Tratándose de las unidades administrativas o sus equivalentes, sus titulares remitirán, en la fecha antes señalada, la información a que se refieren los artículos 263 y 276 para efectos de la formulación de la Cuenta Pública del Poder Ejecutivo.
 
 ###### Artículo 283.
 
-Corresponde a las unidades administrativas, captar y validar la información que sus coordinaciones o enlaces administrativos deben rendir para la integración de la cuenta pública.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+Corresponde a las unidades administrativas, captar y validar la información que sus coordinaciones o enlaces administrativos deben rendir para la integración de la cuenta pública.
 
 ###### Artículo 284.
 
-Las unidades administrativas darán a conocer a sus coordinaciones o enlaces administrativos la forma, términos y periodicidad conforme a los cuales deberán proporcionarles información contable, financiera, presupuestal, programática y económica.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+
+Las unidades administrativas darán a conocer a sus coordinaciones o enlaces administrativos la forma, términos y periodicidad conforme a los cuales deberán proporcionarles información contable, financiera, presupuestal, programática y económica.
 
 ###### Artículo 285.
 
-Corresponde a las unidades administrativas consolidar la información contable, financiera, presupuestal, programática y económica de la dependencia o entidad, de acuerdo con sus necesidades y para cumplir los requerimientos de la Secretaría.
-
 *REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
+Corresponde a las unidades administrativas consolidar la información contable, financiera, presupuestal, programática y económica de la dependencia o entidad, de acuerdo con sus necesidades y para cumplir los requerimientos de la Secretaría.
+
 ###### Artículo 286.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Las unidades administrativas serán responsables de que la información consolidada que proporcionen a la Secretaría, cumpla con las normas y lineamientos establecidos.
 
 La información a que se refiere este artículo, deberá contar con la aprobación del titular de la dependencia o entidad.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 287.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 La Secretaría formulará la cuenta pública y la someterá a consideración del Titular del Poder Ejecutivo durante la última semana del mes de febrero de cada año, para su presentación al Congreso en los términos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave. La cuenta pública se formulará observando las disposiciones de este Código, la Ley de Disciplina, la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
-
 ###### Artículo 288.
+
+*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 El Titular del Poder Ejecutivo, por sí o por conducto de la Secretaría, presentará al Congreso la cuenta pública del ejercicio presupuestal inmediato anterior, para los efectos de su fiscalización superior, en términos de lo previsto por la Constitución Política del Estado de Veracruz de Ignacio de la Llave y la ley de la materia.
 
@@ -4694,9 +4694,9 @@ El Titular del Poder Ejecutivo, por sí o por conducto de la Secretaría, presen
 
 #### CAPÍTULO PRIMERO · DEL CONTROL Y EVALUACIÓN
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 289.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 El control y evaluación del gasto público estatal comprende:
 
@@ -4710,9 +4710,9 @@ La Secretaría será la instancia técnica a que se refiere el artículo 134 de 
 
 La información que se genere en el marco del Sistema de Evaluación del Desempeño, se difundirá en los términos de la Ley de Contabilidad, por parte de la Secretaría y la Contraloría en el ámbito de sus respectivas competencias.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 289 Bis.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 Son atribuciones de la Secretaría en relación al Sistema de Evaluación del Desempeño:
 
@@ -4738,9 +4738,9 @@ X. Impartir, a petición de parte, capacitación en materia de seguimiento y eva
 
 La evaluación del desempeño que realice la Secretaría se efectuará sin perjuicio de la que lleve a cabo el Órgano de Fiscalización Superior del Estado y la Contraloría dentro de sus respectivas competencias.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 289 Ter.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 Son obligaciones de las Dependencias y Entidades en materia de evaluación del desempeño:
 
@@ -4760,15 +4760,15 @@ VII. Acordar con la Secretaría las adecuaciones a los Programas Presupuestarios
 
 Las Dependencias y Entidades deberán tomar las previsiones presupuestales para contar con los recursos necesarios y dar cumplimiento a las disposiciones de esta Ley, en materia del Sistema de Evaluación del Desempeño.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 289 Quater.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 Las unidades presupuestales deberán conservar la documentación que se genere con motivo de la Evaluación del Desempeño.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 289 Quinquies.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 La Contraloría realizará la evaluación de la gestión de los Programas Presupuestarios y Actividades Institucionales de las Dependencias y Entidades, e informará a la Secretaría los resultados que obtenga.
 
@@ -4792,9 +4792,9 @@ VIII. Elaborar un informe anual que contenga los aspectos relevantes de los resu
 
 IX. Impartir, a petición de parte, capacitación en materia de seguimiento y evaluación.
 
-*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 289 Sexies.
+
+*ADICIONADO, G.O. 26 DE AGOSTO DE 2013*
 
 El Gobernador del Estado, a través de la Secretaría y a petición expresa de los Poderes Legislativo y Judicial, así como de los Organismos Autónomos, proporcionará la asesoría y apoyo técnico que requieran en materia de Evaluación del Desempeño, así como todos los datos estadísticos, estudios o informes que soliciten y que sean necesarios para llevar a cabo tal evaluación en el ámbito de su competencia.
 
@@ -5008,15 +5008,15 @@ La Contraloría, en los términos de la Ley de Responsabilidades de los Servidor
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 27 DE JUNIO DE 2006*
-
 ###### Artículo 311.
+
+*REFORMADO, G.O. 27 DE JUNIO DE 2006*
 
 Sólo se concertarán créditos para las inversiones públicas productivas cuya definición y razonabilidad hayan sido sustentadas por el Ejecutivo y aprobadas por le Congreso del Estado, y únicamente para los conceptos y montos autorizados anualmente en el presupuesto estatal. Estos créditos se contratarán por conducto de la Secretaría.
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
-
 ###### Artículo 312.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
 
 El presente libro regula las operaciones de endeudamiento relativas a las bases para la concertación, contratación y reestructuración de las diversas operaciones de financiamiento, a los requisitos para emitir valores, tales como bonos, obligaciones de deuda, certificados bursátiles, pagarés y a la celebración de actos jurídicos análogos a los anteriores en los que el Estado asuma obligaciones directas o contingentes, que se destinen al establecimiento de las inversiones públicas productivas enunciadas en el artículo 316 de este Código.
 
@@ -5024,9 +5024,9 @@ El presente libro regula las operaciones de endeudamiento relativas a las bases 
 
 La deuda pública deberá ser transparentada y publicada en términos de la Ley de Contabilidad, Ley de Disciplina y demás disposiciones aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 313.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 La deuda pública, en su conjunto, se integra por las obligaciones directas o indirectas a cargo del Estado, por sí o por sus entidades paraestatales, derivadas de la celebración de financiamientos, reestructuraciones, adquisición de bienes o contratación de obra o servicios cuyo pago se pacte a plazos, así como la emisión de valores, tales como bonos u obligaciones de deuda, certificados bursátiles y pagarés en los que el Estado asuma obligaciones directas o contingentes, constituidos en términos de lo dispuesto por este Código y la celebración de actos jurídicos análogos que, previa autorización del Congreso, se generen a cargo del Estado, por sí o por sus entidades, obligaciones que podrán tener como garantía o fuente de pago, o ambas, los ingresos estatales derivados de impuestos, derechos, productos, aprovechamientos y sus respectivos accesorios, así como las participaciones federales derivadas del Sistema Nacional de Coordinación Fiscal.
 
@@ -5034,21 +5034,21 @@ La deuda pública, en su conjunto, se integra por las obligaciones directas o in
 
 Las obligaciones directas o indirectas a cargo del Estado o municipios, o las entidades estatales o municipales, que sean consecuencia de la creación de fuentes de pago indirectas, mecanismos financieros o fuentes alternas de pago, respecto de los contratos de prestación de servicios a que se refiere la Ley de Asociaciones Público-Privadas para el Estado de Veracruz de Ignacio de la Llave, no constituirán deuda pública y se registrarán como gasto corriente.
 
-*DEROGADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 314.
+
+*DEROGADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Derogado.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 315.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 La deuda pública de los municipios y sus entidades se integrará por las operaciones de endeudamiento que, para cumplir con los objetivos encomendados, celebren aquéllos o sus propias entidades. La deuda pública municipal estará regulada por las disposiciones de este Código, de la Ley de Disciplina y demás aplicables.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 316.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Las operaciones de endeudamiento que, previo cumplimiento de los requisitos detallados por este Código, asuma el Estado, por sí o por sus entidades, se destinarán a inversiones públicas productivas, cumpliendo en cualquier momento con las reglas mencionadas en la Ley de Disciplina.
 
@@ -5116,9 +5116,9 @@ Derogado.
 
 #### CAPÍTULO PRIMERO · ATRIBUCIONES DE LAS AUTORIDADES ESTATALES EN MATERIA DE DEUDA PÚBLICA
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 12 DE ABRIL DE 2002*
-
 ###### Artículo 323.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 12 DE ABRIL DE 2002*
 
 En materia de deuda pública, corresponde al Ejecutivo del estado, por conducto de la Secretaría, lo siguiente:
 
@@ -5148,15 +5148,15 @@ X. Llevar el registro de obligaciones derivadas de la contratación de todas las
 
 El Ejecutivo del Estado podrá solicitar al Congreso la contratación de montos adicionales de endeudamiento a los originalmente presupuestados, cuando considere que existen situaciones económicas extraordinarias que así lo exijan.
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 325.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Corresponde al Congreso autorizar al Ejecutivo Estatal para que éste celebre, de conformidad con lo establecido en este Código, las operaciones de endeudamiento sobre el crédito del Estado y otorgue a los Ayuntamientos el aval del Estado; así como autorizar el pago de las obligaciones de deuda contraídas y la emisión de valores, tales como bonos, obligaciones de deuda, certificados bursátiles y pagarés, afectando en caso necesario, las participaciones derivadas del Sistema Nacional de Coordinación Fiscal y los ingresos derivados de impuestos, derechos, productos, aprovechamientos y sus respectivos accesorios que le correspondan al Estado, cumpliendo en todo momento con las reglas establecidas en la Ley de Disciplina.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 326.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 Para la realización de las operaciones de endeudamiento que requieran el aval del Gobierno del Estado, los municipios y sus entidades observarán las disposiciones de este Código, así como de las reglas establecidas en la Ley de Disciplina.
 
@@ -5166,9 +5166,9 @@ En el presupuesto anual se señalarán los montos autorizados para las operacion
 
 #### CAPÍTULO SEGUNDO · DE LA CONTRATACIÓN DE LAS OPERACIONES DE ENDEUDAMIENTO
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 327.
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2016*
 
 Las dependencias y entidades que requieran concertar alguna operación de endeudamiento o que intenten reestructurar obligaciones de deuda para proyectos relacionados con sus funciones, deberán contar con el visto bueno de la Secretaría; para ello, deberán solicitarlo, por escrito de su Titular, proporcionando sus programas financieros anuales y de mediano y largo plazo, así como toda aquella información que les sea solicitada.
 
@@ -5192,17 +5192,17 @@ El manejo de los recursos provenientes de las operaciones contratadas, será sup
 
 Los titulares de las dependencias y entidades que administren recursos provenientes de la contratación de deuda pública, serán responsables del estricto cumplimiento de las disposiciones legales aplicables y de las directrices que determine la Secretaría.
 
-*REFORMADO, G. O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 330.
+
+*REFORMADO, G. O. 30 DE DICIEMBRE DE 2016*
 
 Las dependencias y entidades estatales, así como los Ayuntamientos y sus entes públicos, presentarán periódicamente y en la forma que la Secretaría lo requiera, la información que permita determinar su capacidad de pago y la justificación del tipo de gasto que se pretenda financiar con los recursos obtenidos, justificando la necesidad de la contratación de deuda a partir de los beneficios que se obtendrán con los recursos del financiamiento. Para el caso de los Ayuntamientos y sus entes públicos dichos informes serán únicamente para efectos de registro.
 
 El endeudamiento concertado en favor de las dependencias y entidades estatales, así como los Ayuntamientos y sus entes públicos, estará invariablemente calendarizado y se ajustará a las demás previsiones en materia de deuda pública y financiamiento.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 331.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE DICIEMBRE DE 2016*
 
 Cuando los municipios pretendan celebrar operaciones de financiamiento o la reestructuración de su deuda con o sin el aval del Gobierno del Estado, deberán:
 
@@ -5224,9 +5224,9 @@ Los municipios y sus entidades presentarán periódicamente, en la forma en que 
 
 #### CAPÍTULO TERCERO · DE LOS TÍTULOS DE DEUDA PÚBLICA
 
-*REFORMADO, G.O. 24 DE JULIO DE 2003) (F. DE E., G.O. 1 DE AGOSTO DE 2003*
-
 ###### Artículo 333.
+
+*REFORMADO, G.O. 24 DE JULIO DE 2003) (F. DE E., G.O. 1 DE AGOSTO DE 2003*
 
 Son títulos de deuda pública los valores, tales como los bonos u obligaciones de deuda, los certificados bursátiles, los pagarés y otros títulos de deuda que se emitan en serie o en masa y que estén destinados a circular en el mercado de valores en los que el Estado asuma obligaciones directas o contingentes, sujetos a los siguientes requisitos y previsiones:
 
@@ -5250,9 +5250,9 @@ IX. Deberán contener los datos fundamentales de su autorización y la prohibici
 
 Siempre que se cumpla con las disposiciones del presente Código, y demás ordenamientos legales aplicables, el Gobernador, a través de la Secretaría, estará facultado para resolver definitivamente todos los aspectos relacionados con la emisión de valores que no se encuentren previstos en el presente Código.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 24 DE JULIO DE 2003*
-
 ###### Artículo 334.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 24 DE JULIO DE 2003*
 
 El Estado podrá ocurrir al Mercado de Valores para captar, por sí o a través de fideicomisos bursátiles de conformidad con lo establecido en el Artículo 175 del presente Código y mediante la emisión de valores de deuda pública en los que el Estado asuma obligaciones directas o contingentes, los recursos que financiarán aquellos proyectos dirigidos a constituir inversiones públicas.
 
@@ -5270,9 +5270,9 @@ Al colocarse una emisión de obligaciones en el Mercado de Capitales, se nombrar
 
 La duración del plazo que regirá a las emisiones estará acorde con los proyectos que se pretendan financiar a través de la captación de los recursos colocados.
 
-*DEROGADO, G.O. 12 DE ABRIL DE 2002*
-
 ###### Artículo 336.
+
+*DEROGADO, G.O. 12 DE ABRIL DE 2002*
 
 Derogado.
 
@@ -5292,9 +5292,9 @@ En todo lo referente al manejo y operación de los instrumentos bursátiles enun
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 24 DE JULIO DE 2003*
-
 ###### Artículo 339.
+
+*REFORMADO, G.O. 24 DE JULIO DE 2003*
 
 El Ejecutivo del Estado, a través de la Secretaría, contará con un Registro Público de Deuda Estatal en el cual se inscribirán los documentos en que se hagan constar las operaciones de endeudamiento que efectúe el Estado y sus entidades, por sí o a través de fideicomisos bursátiles de conformidad con lo establecido en el Artículo 175 del presente Código, así como las operaciones de deuda de los Ayuntamientos o sus entidades que se contraten con el aval del Estado; además, se inscribirán en este las emisiones de valores tales como bonos, obligaciones de deuda, certificados bursátiles y pagarés que emita el Estado, en los que se hayan requerido de afectación de participaciones federales en pago, en garantía o en ambos.
 
@@ -5352,9 +5352,9 @@ Para la cancelación de la inscripción en el Registro Público de Deuda Estatal
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 21 DE JULIO DE 2017*
-
 ###### Artículo 344.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 21 DE JULIO DE 2017*
 
 Las participaciones que corresponden al Estado y los municipios son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones contraídas con apego a lo dispuesto en este Código, a cargo del Estado o municipios, entidades estatales o municipales, incluyendo las que provengan de la celebración de los contratos de prestación de servicios a que se refiere la Ley de Asociaciones Público-Privadas para el Estado de Veracruz de Ignacio de la Llave, o de los fideicomisos bursátiles establecidos de conformidad con el artículo 175 del presente Código, que hayan requerido de afectación de pago, en garantía o en ambos, para la emisión de valores tales como bonos, obligaciones de deuda, certificados bursátiles y pagarés y la celebración de actos jurídicos análogos ante personas físicas o morales de nacionalidad mexicana.
 
@@ -5362,17 +5362,17 @@ Las participaciones que corresponden al Estado y los municipios son inembargable
 
 Las operaciones deberán estar debidamente inscritas en el registro de la Secretaría de Hacienda y Crédito Público mencionado en la Ley de Disciplina y en el Registro Público de Deuda Estatal.
 
-*REFORMADO, PRIMER PARRAFO, G.O. 28 DE NOVIEMBRE DE 2002*
-
 ###### Artículo 345.
+
+*REFORMADO, PRIMER PARRAFO, G.O. 28 DE NOVIEMBRE DE 2002*
 
 La Secretaría, previa autorización del Congreso, estará facultada para afectar directamente el monto de las participaciones que en ingresos federales le correspondan al Estado o a los municipios, con el propósito de efectuar las amortizaciones de las operaciones de endeudamiento asumidas por éstos, previa verificación de los documentos que acrediten su legítima procedencia en el Registro Público de Deuda Estatal a través del mecanismo financiero creado para tal efecto.
 
 Lo previsto en el párrafo anterior será aplicable cuando la persona física o moral acreditante haga del conocimiento de la Secretaría cualquier incumplimiento de pago verificado sobre alguna de las obligaciones adquiridas por el Estado o los municipios y esta situación haya sido confirmada plenamente.
 
-*REFORMADO, G.O. 28 DE NOVIEMBRE DE 2002*
-
 ###### Artículo 346.
+
+*REFORMADO, G.O. 28 DE NOVIEMBRE DE 2002*
 
 El descuento en el importe de las participaciones federales que correspondan a los municipios, podrá efectuarse cuando se cuente con la respectiva autorización del Congreso del Estado.
 
@@ -5380,25 +5380,25 @@ Para efectos de lo dispuesto en el párrafo anterior, en caso de que el descuent
 
 De no demostrar el cumplimiento se procederá a efectuar los pagos de las erogaciones que se hayan dejado de amortizar, mediante la afectación de las participaciones que en ingresos federales le correspondan.
 
-*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, G.O. 24 DE JULIO DE 2003*
-
 ### TÍTULO QUINTO · (F. DE E., G.O. 1 DE AGOSTO DE 2003) DE LA AFECTACIÓN DE INGRESOS ESTATALES
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 24 DE JULIO DE 2003*
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, G.O. 24 DE JULIO DE 2003*
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE JULIO DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 24 DE JULIO DE 2003*
 
 ###### Artículo 347.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE JULIO DE 2017*
 
 Los ingresos derivados de impuestos, derechos, productos, aprovechamientos y sus respectivos accesorios, así como las participaciones federales y los demás ingresos derivados de la coordinación fiscal cuya recaudación corresponde al Estado son inembargables, no pueden afectarse para fines específicos, ni estar sujetos a retención, salvo para financiar rubros específicos del gasto público determinados en la propia Ley, así como para el pago de obligaciones contraídas con apego a los dispuesto en este Código a cargo del Estado, incluyendo las que provengan de los contratos de prestación de servicios a que se refiere la Ley de Asociaciones Público-Privadas para el Estado de Veracruz de Ignacio de la Llave, o de los fideicomisos bursátiles establecidos de conformidad con el artículo 175 del presente Código, que hayan requerido de su afectación de pago, en garantía o en ambos, para la emisión de valores, tales como bonos, obligaciones de deuda, certificados bursátiles, pagarés y para la celebración de actos jurídicos análogos ante personas físicas o morales de nacionalidad mexicana.
 
 Las afectaciones a estos ingresos deberán estar debidamente inscritas en el Registro Público de Deuda Estatal y, en su caso, en el Registro de Deuda Pública Municipal correspondiente o en el registro de la Secretaría de Hacienda y Crédito Publico.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 348.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 El Estado, por conducto del Gobernador, a través de la Secretaría y previa autorización del Congreso, podrá afectar los ingresos estatales derivados de impuestos, derechos, productos, aprovechamientos, y sus respectivos accesorios, así como las participaciones federales y los demás ingresos derivados de la coordinación fiscal que no tenga un fin específico como fuente o garantía de pago, o ambas, sobre las obligaciones que contraiga por si, incluyendo las que deriven de la celebración de los contratos de prestación de servicios a que se refiere la Ley de Proyectos para la Prestación de Servicios para el Estado de Veracruz de Ignacio de la Llave, o a través de los fideicomisos bursátiles establecidos de conformidad con el artículo 175 del presente Código, incluyendo los valores emitidos de conformidad con lo establecido en este Código.
 

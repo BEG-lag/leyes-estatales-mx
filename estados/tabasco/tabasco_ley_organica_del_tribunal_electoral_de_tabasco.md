@@ -71,17 +71,17 @@ Partidos Políticos: Los nacionales y locales, constituidos y registrados confor
 
 Tribunal: El Tribunal Electoral de Tabasco.
 
+###### Artículo 4.
+
 *Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 *Reformado P.O. 6941 Spto. C 14-Marzo-2009*
 
-###### Artículo 4.
-
 El Tribunal es la máxima autoridad jurisdiccional en materia electoral en la entidad; es un órgano permanente, autónomo, dotado de personalidad jurídica y patrimonio propio; sujetará sus actos y resoluciones a lo establecido en la Constitución Federal, la Constitución local, la Ley de Medios de Impugnación, La Ley General, la Ley Electoral, esta Ley, y demás leyes aplicables.
 
-*Reformado P.O. 6941 Spto. C 14-Marzo-2009*
-
 ###### Artículo 5.
+
+*Reformado P.O. 6941 Spto. C 14-Marzo-2009*
 
 El Tribunal, al resolver los asuntos de su competencia, garantizará que los actos y resoluciones electorales se sujeten al principio de legalidad; podrá resolver la no aplicación de normas en materia electoral, que contravengan a la Constitución Local en cuyo caso, las resoluciones que se dicten en ejercicio de esta función se limitarán al caso concreto planteado en el juicio de que se trate.
 
@@ -95,11 +95,11 @@ El Tribunal funcionará siempre en Pleno; sus sesiones de resolución jurisdicci
 
 #### CAPÍTULO SEGUNDO · DE SU INTEGRACIÓN
 
+###### Artículo 8.
+
 *Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 *Reformado P.O. 6941 Spto. C 14-Marzo-2009*
-
-###### Artículo 8.
 
 El Tribunal se integrará con tres Magistrados Electorales permanentes, que deberán cumplir los requisitos señalados en la Constitución Federal y en la Ley General.
 
@@ -133,9 +133,9 @@ El Secretario General de Acuerdos, los Jueces Instructores, los Actuarios y dem�
 
 La retribución que reciban los Magistrados será la prevista en el Presupuesto General de Egresos del Estado y en ningún caso podrá ser superior a la que perciban los del Tribunal Superior de Justicia del Estado.
 
-*Derogado P.O. 7494 Spto. C 2-Julio-2014*
-
 ###### Artículo 9.
+
+*Derogado P.O. 7494 Spto. C 2-Julio-2014*
 
 Se deroga.
 
@@ -265,9 +265,9 @@ X. Realizar tareas de docencia e investigación en el Tribunal; y
 
 XI. Las demás que señale esta Ley o el Reglamento Interior del Tribunal.
 
-*Reformado P.O. 7494 Spto. C 2-Julio-2014*
-
 ###### Artículo 16.
+
+*Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 Durante el tiempo que ejerzan las funciones de su cargo, los Magistrados no podrán, en ningún caso, aceptar y desempeñar empleo o encargo de la Federación, de los Estados, Municipios o de los particulares, salvo aquellos en que actúen en representación de la autoridad electoral jurisdiccional local, los cargos docentes, literarios, de beneficencia y honoríficos en asociaciones científicas, cuando sean compatibles con el ejercicio de la magistratura. La infracción a esta disposición será castigada con la pérdida del cargo.
 
@@ -275,11 +275,11 @@ Durante el tiempo que ejerzan las funciones de su cargo, los Magistrados no podr
 
 #### CAPÍTULO PRIMERO · DEL PRESIDENTE DEL TRIBUNAL
 
+###### Artículo 17.
+
 *Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 *Reformado P.O. 6941 Spto. C 14-Marzo-2009*
-
-###### Artículo 17.
 
 El Presidente del Tribunal será electo por el Pleno en los términos del artículo 13 fracción I, de esta Ley y durará en el cargo dos años.
 
@@ -421,11 +421,11 @@ El Secretario General de Acuerdos, percibirá la remuneración prevista en el Pr
 
 #### CAPITULO TERCERO · DE LOS JUECES INSTRUCTORES
 
+###### Artículo 21.
+
 *Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 *Reformado P.O. 6941 Spto. C 14-Marzo-2009*
-
-###### Artículo 21.
 
 El Pleno del Tribunal Electoral contará, en años no electorales con tres Jueces Instructores; en los años electorales podrán aumentar a juicio del Pleno, sin que puedan exceder de diez.
 
@@ -511,11 +511,11 @@ VI. No haber sido condenado por delito con sanción privativa de libertad mayor 
 
 VII. Las demás que el Pleno determine.
 
+###### Artículo 27.
+
 *Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 *Reformado P.O. 6941 Spto. C 14-Marzo-2009*
-
-###### Artículo 27.
 
 Los actuarios deberán satisfacer los requisitos señalados en el artículo anterior, con excepción de la fracción II que deberá contar por lo menos con veintiún años al momento de la designación, y fracción III, que puede ser sustituida por carta de pasante.
 
@@ -641,9 +641,9 @@ Los servidores públicos del Tribunal, gozarán de descanso durante los días do
 
 Los servidores públicos del Tribunal, acorde a las necesidades del servicio, estarán obligados a prestar sus servicios durante los horarios, que señale el Reglamento Interior.
 
-*Reformado P.O. 7494 Spto. C 2-Julio-2014*
-
 ###### Artículo 35.
+
+*Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 Las vacantes temporales y definitivas de los Magistrados Electorales del Tribunal serán cubiertas de conformidad con el párrafo décimo del artículo 63 bis de la Constitución local, la Ley General y esta Ley Orgánica; aplicándose además las siguientes reglas:
 
@@ -689,9 +689,9 @@ Una vez concluido el plazo a que se refiere el artículo anterior, el Tribunal p
 
 #### CAPÍTULO PRIMERO · DE LAS RESPONSABILIDADES
 
-*Reformado P.O. 7494 Spto. C 2-Julio-2014*
-
 ###### Artículo 41.
+
+*Reformado P.O. 7494 Spto. C 2-Julio-2014*
 
 Las responsabilidades de todos los miembros del Tribunal se regirán por lo establecido en esta Ley, y en lo conducente por la Constitución local y la Ley de Responsabilidades de los Servidores Públicos. Los magistrados electorales además serán responsables en los términos del artículo 117 de la Ley General.
 
@@ -699,9 +699,9 @@ Las responsabilidades de todos los miembros del Tribunal se regirán por lo esta
 
 Los magistrados electorales sólo podrán ser privados de sus cargos en términos del Título Cuarto de la Constitución Federal y las leyes de responsabilidades de los servidores públicos aplicables.
 
-*Reformado P.O. 6941 Spto. C 14-Marzo-2009*
-
 ###### Artículo 42.
+
+*Reformado P.O. 6941 Spto. C 14-Marzo-2009*
 
 Los Magistrados Electorales, el Secretario General de Acuerdos, los Jueces Instructores, Secretarios proyectistas, Actuarios, Secretario Administrativo, Coordinadores, secretarios particulares y los demás servidores públicos que el Pleno determine, en los términos de la Ley de Responsabilidades de los Servidores Públicos, cumplirán sus obligaciones respecto a la declaración de situación patrimonial, presentándola ante la Contraloría Interna del Tribunal, quien a su vez lo hará del conocimiento del Órgano Superior de Fiscalización del Congreso, en términos de lo señalado en la ley mencionada.
 
@@ -785,9 +785,9 @@ En todo caso, se considerarán como faltas graves, el incumplimiento de las obli
 
 Con independencia de si el motivo de la queja da o no lugar a responsabilidad, el Presidente del Tribunal, dictará las providencias oportunas para su corrección o remedio inmediato.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 49.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Si se estimare que la queja fue interpuesta sin motivo, se impondrá al quejoso, a su representante o abogado, o a ambos, una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización al momento de interponerse la queja.
 
@@ -801,9 +801,9 @@ Cuando con motivo de la tramitación de un procedimiento de naturaleza administr
 
 #### CAPÍTULO SEGUNDO · DE LOS IMPEDIMENTOS Y EXCUSAS
 
-*Reformado en su totalidad P.O. 7494 Spto. C 2-Julio-2014*
-
 ###### Artículo 51.
+
+*Reformado en su totalidad P.O. 7494 Spto. C 2-Julio-2014*
 
 Los Magistrados y Jueces del Tribunal deberán excusarse de conocer algún asunto en el que tengan interés personal por relaciones de parentesco, negocios, amistad estrecha o enemistad que pueda afectar su imparcialidad. Los magistrados electorales además deberán excusarse por las causas previstas en el artículo 113 de la Ley General.
 

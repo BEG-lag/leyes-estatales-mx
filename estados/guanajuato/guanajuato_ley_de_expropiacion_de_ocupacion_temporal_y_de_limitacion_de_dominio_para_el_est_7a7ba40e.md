@@ -135,9 +135,9 @@ Recibida la solicitud acompañada por los estudios técnicos en que se funde la 
 
 Integrado el expediente, el Ejecutivo del Estado procederá, en su caso, a emitir la Declaratoria de Expropiación, de Ocupación Temporal o de Limitación de Dominio, determinando la causa de utilidad pública por la que se afecta; el destino del bien y el monto de la indemnización, así como la Cláusula de Reversión, la que establecerá el tiempo máximo para que la cosa afectada se destine al objeto de la expropiación y los datos necesarios para la identificación de la cosa afectada.
 
-*REFORMADO, P.O. 14 DE JUNIO DE 2002*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 14 DE JUNIO DE 2002*
 
 La Declaratoria deberá publicarse en el Periódico Oficial del Gobierno del Estado y en uno de los periódicos de mayor circulación en la localidad en donde se encuentre el bien afectado o, en su caso, en el tablero de avisos de la Presidencia Municipal.
 
@@ -153,9 +153,9 @@ Cuando se ignore el domicilio del afectado y sea imposible para la autoridad pre
 
 Contra la Declaratoria de Expropiación, Ocupación Temporal o Limitación de Dominio de un bien de propiedad particular, procederá el Recurso de Revocación.
 
-*REFORMADO, P.O. 14 DE JUNIO DE 2002*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 14 DE JUNIO DE 2002*
 
 El Recurso de Revocación deberá interponerse ante el Ejecutivo del Estado, a través de la Secretaría de Gobierno, dentro de los diez días hábiles siguientes al en que se haya practicado la notificación personal al propietario o poseedor de la cosa afectada.
 

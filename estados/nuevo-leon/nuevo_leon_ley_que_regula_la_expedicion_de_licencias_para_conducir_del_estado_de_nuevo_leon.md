@@ -103,15 +103,15 @@ V. Autorizar instituciones de enseñanza de manejo o conducción de vehículos; 
 
 VI. Las demás que dispongan las normas de carácter general.
 
-*ADICIONADO, P.O. 01 DE JUNIO DE 2020*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 01 DE JUNIO DE 2020*
 
 En ningún caso se asegurarán como garantía de pago de las infracciones el permiso para circular, la tarjeta de circulación, la licencia de manejo o placas de circulación, a los conductores que infrinjan esta Ley o su Reglamento, exceptuando aquellas que estén contempladas en las leyes y reglamentos aplicables.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 En lo no previsto expresamente en esta Ley en materia de transporte, se aplicará supletoriamente la Ley del Transporte para la Movilidad Sustentable del Estado de Nuevo León y su Reglamento. En materia de tránsito y vialidad, los reglamentos correspondientes definirán las normas administrativas correspondientes para el cumplimiento de la presente Ley.
 
@@ -147,9 +147,9 @@ a) Provisional de automovilista: Máxima de dos años.
 
 b) Provisional de motociclista: Máxima de dos años.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 8º Bis.
+
+*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Estado y los Municipios, establecerán en su normativa aplicable que todas las personas que realicen el trámite para obtener o renovar una licencia o permiso de conducir, deberán acreditar el examen de valoración integral que demuestre su aptitud para ello, así como el examen teórico y práctico de conocimientos y habilidades necesarias, antes de la fecha de expedición o renovación de la licencia o permiso. Asimismo, podrán establecer que las licencias no tengan una vigencia mayor a cinco años de forma general y de dos años en el caso de licencias para la conducción de vehículos de emergencia, incluyendo aquellos para actividades de atención médica o policiaca y vehículos de transporte escolar.
 
@@ -157,9 +157,9 @@ Para personas con discapacidad, el examen de valoración deberá realizarse en f
 
 Las autoridades competentes establecerán en sus respectivos reglamentos de tránsito que a las personas que sean sorprendidas manejando bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, se les retire la licencia o permiso para conducir por un periodo no menor a un año y por un periodo no menor a seis meses en caso de conductores de transporte público o transporte de carga.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 8 Bis 1.
+
+*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Estado y los Municipios, emitirán las disposiciones que regulen lo siguiente:
 
@@ -185,9 +185,9 @@ Las licencias para conducir de chofer son las que se expiden a los conductores d
 
 El titular de la licencia de chofer estará facultado para conducir vehículos de acuerdo a lo mencionado en el párrafo anterior, así como para los usos señalados en el artículo 9 de la presente Ley.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 Las licencias especiales son las que se expiden a los conductores de vehículos que presten el servicio público de transporte, de acuerdo a lo dispuesto en la Ley de Movilidad Sostenible, de Accesibilidad y Seguridad Vial para el Estado de Nuevo León.
 
@@ -197,9 +197,9 @@ El titular de la licencia especial estará facultado para conducir vehículos en
 
 La vigencia de las licencias para conducir de las personas de dieciséis años o mayores pero menores de dieciocho años en ningún caso podrá exceder de dos años. Cuando los titulares de dichas licencias cumplan los dieciocho años de edad, podrán solicitar ante la autoridad estatal competente en materia de expedición de licencias cualquiera de los otros tipos de licencia, previo cumplimiento de los requisitos correspondientes que ésta Ley señale.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 Para autorizar la expedición de licencias para conducir o renovación de la misma, los solicitantes, según su edad, deberán acreditar, según corresponda, lo siguiente:
 
@@ -311,15 +311,15 @@ Para la expedición de licencias especiales o renovación de las mismas, se debe
 
 El curso de manejo deberá incluir una presentación audiovisual, por medio de la cual se les informará con relación a los inconvenientes y consecuencias de conducir a alta velocidad, en estado de voluntaria intoxicación ya sea bajo el efecto de las bebidas alcohólicas o intoxicado con cualquier sustancia, además de incluir los riesgos de los accidentes que se pueden ocasionar cuando al conducir vehículos motores se utilice teléfono celular, radio o cualquier aparato de comunicación, ya sea para hablar o enviar cualquier tipo de mensajes de texto utilizando dispositivos móviles de comunicación.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 Se les podrá condonar hasta el 50% de los derechos a los que hace referencia los incisos h) y j) del artículo anterior, a quien acredite la propiedad de un vehículo eléctrico o híbrido.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 Las licencias podrán ser renovadas siempre que la autoridad estatal competente revise la Base de Datos y se desprenda de esta que el conductor no tiene impedimento judicial o administrativo para conducir vehículos.
 
@@ -335,21 +335,21 @@ II. Pierda la consecutividad de la renovación en los registros de la Autoridad 
 
 Para el cumplimiento de la presente disposición, la Autoridad Estatal contará con un Padrón de Conductores Infractores, el cual será integrado por la información de las infracciones cometidas por los conductores que circulan en el Estado de Nuevo León, misma que deberá ser compartida por la Autoridad Municipal.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2026*
 
 El Instituto de Control Vehicular podrá otorgar a las personas que, sin ser propietarias de un vehículo, requieran tramitar por primera vez o renovar cualquier tipo de licencia con motivo del desempeño de su actividad laboral que implique la conducción, podrán ser acreedores de un 25% de descuento en el pago de su licencia.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 La autoridad estatal competente en materia de expedición de licencias podrá verificar la información proporcionada para los trámites señalados en el artículo 14 de esta Ley, conforme a los sistemas y procedimientos informáticos que resulten aplicables y, en su caso, solicitará las aclaraciones pertinentes. En los casos en que la autoridad estatal competente en materia de expedición de licencias detecte que la información proporcionada para el trámite de licencia o renovación de la misma es falsa, procederá a dar parte al Ministerio Público para los efectos legales que procedan.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2025*
 
 En los casos de extravío o robo de la licencia, se podrá solicitar la renovación de la misma ante la autoridad estatal competente en materia de expedición de licencias, mediante la acreditación del requisito que señala el Artículo 14 fracción XI de esta Ley y en el caso de licencias especiales acreditar además los requisitos que establece la Ley de Movilidad Sostenible, de Accesibilidad y Seguridad Vial para el Estado de Nuevo León y su reglamento.
 
@@ -415,9 +415,9 @@ El uso indebido de la misma será causa de responsabilidad conforme a las dispos
 
 #### CAPÍTULO III · DE LA SUSPENSIÓN, CANCELACIÓN O REVOCACIÓN DE LA LICENCIA
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
 
 Las autoridades municipales, al tener conocimiento de la comisión de infracciones que tengan como sanción la suspensión, cancelación o revocación de licencias de conducir:
 
@@ -433,9 +433,9 @@ III. Notificarán de inmediato la situación de la infracción a la autoridad es
 
 IV. Notificarán la autoridad municipal competente, remitiéndole los datos de la licencia que permitan su identificación y copia del documento en el que consten las infracciones cometidas para efectos de que ésta sustancie el procedimiento correspondiente y emita la resolución que proceda.
 
-*ADICIONADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### Artículo 20 Bis.
+
+*ADICIONADO, P.O. 29 DE OCTUBRE DE 2014*
 
 La conducción de vehículo automotor en estado de voluntaria intoxicación que afecten la capacidad de manejo, o utilizando simultáneamente algún tipo de aparato de comunicación, salvo que se utilice con tecnología de manos libres u otra tecnología que evite la distracción del conductor, será sancionada al menos, en los términos siguientes:
 
@@ -461,23 +461,23 @@ En todos los casos de infracciones con motivo de conducción en estado de volunt
 
 Tratándose de menores no emancipados que hayan cometido infracciones con motivo de conducción de vehículos en alguna de las condiciones señaladas en el primer párrafo de este artículo, se les cancelará la licencia para conducir o estarán inhabilitados para obtenerla hasta por doce meses, y en su caso el tratamiento o curso se acordará con quienes ejerzan la patria potestad o custodia, quienes deberán acompañar al infractor a dicho tratamiento o curso.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2014*
 
 La autoridad municipal dentro de los siguientes diez días hábiles, contados a partir de la fecha de la infracción, notificará al titular de la licencia a fin de que dentro del plazo de quince días hábiles manifieste lo que a su derecho convenga, presente las pruebas y genere los alegatos de su intención.
 
 Vencido el término para su defensa, dicha autoridad resolverá en definitiva y lo notificará dentro de los quince días hábiles siguientes al titular de la licencia.
 
-*REFORMADO, P.O. 01 DE JUNIO DE 2020*
-
 ###### Artículo 21 Bis.
+
+*REFORMADO, P.O. 01 DE JUNIO DE 2020*
 
 Posteriormente, la mencionada autoridad municipal notificará a la autoridad estatal competente en materia de expedición de licencias, sobre la resolución definitiva y en su caso reactivará la licencia, a fin de que ésta efectúe las anotaciones correspondientes en la Base de Datos donde se registren dichas sanciones, así como su cumplimiento, lo cual deberá tomarse en cuenta para determinar la reincidencia.
 
-*ADICIONADO, P.O. 29 DE OCTUBRE DE 2014*
-
 ###### Artículo 21 Bis 1.
+
+*ADICIONADO, P.O. 29 DE OCTUBRE DE 2014*
 
 Dicha autoridad podrá reactivar la licencia de conducir si el infractor demuestra haber cumplido la sanción, o en su caso, solicite y realice 30 horas de servicio en la comunidad por cada mes que se le haya decretado la suspensión de la licencia de conducir.
 

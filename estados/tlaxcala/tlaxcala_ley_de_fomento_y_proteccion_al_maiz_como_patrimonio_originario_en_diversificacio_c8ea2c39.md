@@ -191,15 +191,15 @@ En caso de que suceda la liberación involuntaria de organismos genéticamente m
 
 #### Capítulo IV · Del Consejo Estatal del Maíz
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 El Consejo Estatal del Maíz es un órgano consultivo del Poder Ejecutivo del Estado encargado de coordinar, planificar, formular, ejecutar y evaluar programas relacionados con la protección, fomento, comercialización y difusión del maíz criollo.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 El CEM estará integrado de la manera siguiente:
 
@@ -229,15 +229,15 @@ XII. Tres guardianes del Maíz, representantes de los Fondos de Maíz reconocido
 
 Las personas vocales a que se refieren las fracciones VIII a XII del párrafo anterior tendrán esa calidad durante tres años, y podrán ratificarse para otro periodo igual, de forma inmediata, por una sola vez.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Las personas que ocupen las vocalías a que se refieren las fracciones VIII a XII del párrafo primero del artículo anterior serán designadas por la SIA, la cual podrá convocar a los municipios, ejidos y Fondos de Maíz a celebrar las asambleas correspondientes para que formulen sus propuestas, de entre las cuales se elegirán.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Las personas integrantes del CEM tendrán voz y voto y sesionarán, de forma ordinaria, por lo menos una vez cada tres meses; y de forma extraordinaria cuando existan asuntos urgentes que tratar.
 
@@ -245,9 +245,9 @@ En caso de ausencia del Presidente del CEM, las sesiones serán presididas por e
 
 Las actas, minutas o acuerdos que se generen en el CEM deberán publicarse en la página oficial de internet de la SIA.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 En caso de ausencia definitiva de alguna de las personas vocales previstas en las fracciones VIII a XII del artículo 13, se nombrará a otra, con el mismo procedimiento, para qué concluya el periodo de la ausente.
 
@@ -291,21 +291,21 @@ X. Las demás que las leyes le confieran.
 
 Las funciones de los miembros del CEM tendrán carácter honorífico, por lo que los Consejeros no percibirán retribución alguna, emolumento o compensación por su participación.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La protección y fomento del maíz criollo incluyen la tramitación y gestión a cargo de la SIA con la opinión del CEM, que deban realizarse ante las instancias competentes para obtener las declaraciones necesarias que establezca la normatividad Federal, como declarar a Tlaxcala Zona Libre a las que se refiere la LBOGMS, así como denominaciones de origen, patentes y derechos por variedades vegetales.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 El CEM deberá informar semestralmente al Poder Ejecutivo y al Poder Legislativo sobre los trámites, gestiones y demás acciones que realice sobre el tema del maíz y permanentemente hará del conocimiento de la SIA los avances en esta materia.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA deberá:
 
@@ -327,9 +327,9 @@ VI. Resolver sobre las autorizaciones: comunitaria, del Patrimonio Estatal y San
 
 VII. Conocer del recurso de inconformidad administrativa que establece esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2024*
 
 En materia de trámite y gestión de la declaratoria de Zona Libre de OGMS del maíz, la SIA deberá:
 
@@ -347,9 +347,9 @@ El inicio de las gestiones antes referidas, tendrá los efectos de opinión favo
 
 #### Capítulo V · De la Denominación de Origen y Obtentores de Variedades Vegetales
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 El CEM a través de la SIA deberá fomentar, asesorar y apoyar a los productores originarios interesados en la gestión de denominaciones de origen, y derechos de obtentores de variedades vegetales.
 
@@ -373,15 +373,15 @@ V. La distribución de las semillas en los módulos regionales para la distribuc
 
 VI. Impulsar la investigación y el desarrollo de tecnología necesaria para conservar las características del maíz criollo.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA será la dependencia encargada de planear, diseñar, normar, elaborar los anteproyectos de presupuesto y ejecutar los programas estatales de semillas del maíz criollo y coordinarse con las autoridades para programas federales relativos.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA con el apoyo del CEM revisará y, en su caso, modificará los programas estatales de semillas de maíz criollo, para que se ajusten a las disposiciones legales aplicables, en materia de fondos de semillas.
 
@@ -395,9 +395,9 @@ El Ejecutivo Estatal al remitir al Congreso del Estado el Proyecto de Presupuest
 
 El Congreso del Estado para determinar el presupuesto deberá revisar a través de las comisiones correspondientes, la evaluación de los programas que contempla esta Ley, y demás acciones realizadas para el cumplimiento de la misma, pudiendo requerir información oficial, así como la comparecencia de los funcionarios públicos estatales o municipales involucrados, además de las audiencias con los sectores e individuos interesados o expertos en la materia.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 El ejercicio del presupuesto aludido en este capítulo, estará a cargo de la SIA.
 
@@ -407,15 +407,15 @@ El ejercicio del presupuesto aludido en este capítulo, estará a cargo de la SI
 
 Para los efectos de esta Ley, el Directorio se utiliza como el registro de productores para clasificarles por Sistema Producto, así como requisito que permite ofrecer los programas y servicios que se prestan.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 El Directorio será público y estará integralmente y sin ninguna restricción a disposición de la SIA y con la aprobación del CEM. Deberá elaborarse una versión pública en términos de las disposiciones aplicables de transparencia y acceso a la información, tomando en cuenta que los beneficiarios reciben recursos públicos.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La posibilidad de acceder a los programas y servicios que establece esta Ley sin estar registrado en el Directorio estará regulada por las normas generales que emita la SIA.
 
@@ -429,9 +429,9 @@ La categoría de Productor Originario no representa discriminación que menoscab
 
 Los productores originarios serán sujetos de las acciones afirmativas que conforme al principio de equidad, dispone esta Ley y las demás que se establezcan legalmente.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Para ser registrados en el Directorio los productores deberán llenar la solicitud que la SIA pondrá a disposición del público en general en todas sus instalaciones, incluyendo las unidades móviles y en su página de internet.
 
@@ -455,17 +455,17 @@ Deberá presumirse la veracidad de los documentos, incurriendo en los delitos co
 
 #### Capítulo IV · Del Recurso Administrativo de Inconformidad
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Contra actos y resoluciones de la SIA, que con motivo de la aplicación de la presente Ley se originen y den fin a una instancia, los interesados podrán promover el Recurso de Inconformidad, de acuerdo a lo establecido por el Capítulo IV del Título Quinto de la Ley para el Desarrollo Agrícola Sustentable del Estado de Tlaxcala.
 
 #### Capítulo V · Del Padrón de Profesionistas y Técnicos, por Especialidad
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La constitución, administración, registro, reglamentación y seguimiento del Padrón de Profesionistas y Técnicos, por Especialidad, corresponde a la SIA.
 
@@ -479,49 +479,49 @@ II. Documentación oficial que lo acredite en sus conocimientos y experiencia, y
 
 III. Cualquier medio de prueba por el que se demuestre que a pesar de no contar con estudios oficiales, sí posee los conocimientos y experiencia necesarios.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA podrá negar la inscripción al Padrón, a quien esté inscrito ante la Federación, si es que constata la falsedad u omisión en el registro Federal o, en su caso, si el solicitante ha actuado en contra del maíz criollo.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Los aspirantes a la inscripción deberán cumplir con lo establecido por el Capítulo VI del Título Primero de la Ley para el Desarrollo Agrícola Sustentable del Estado de Tlaxcala, y en su caso, podrán interponer recurso de inconformidad regulado por la Ley.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA deberá especificar en el Padrón la especialidad de los profesionistas y técnicos, informando al CEM sobre aquellos que tengan especialidad en maíz criollo y en OGMs del maíz.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA podrá certificar anualmente a los profesionistas y técnicos inscritos en el Padrón conforme a los estándares que apruebe y publique.
 
 #### Capítulo VI · De los Convenios de Coordinación con Autoridades Federales
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 La SIA estará facultada para celebrar convenios de coordinación con las autoridades en materia de registro de profesionistas y técnicos, por especialidad.
 
 #### Capítulo VII · Del Inventario de la Biodiversidad del Maíz
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Con base en la información que la SIA o sus profesionistas y técnicos le proporcionen al CEM, éste elaborará y publicará el Inventario.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2024*
 
 La SIA, el CEM y las autoridades estatales y municipales preservarán y conservarán las especies que se contemplen en el inventario, tanto a través de la conservación in situ, como a través de los fondos de semilla.
 
@@ -529,9 +529,9 @@ Las especies que se contemplen en el Inventario se considerarán Patrimonio Esta
 
 #### Capítulo VIII · De los Fondos de Semillas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2024*
 
 La SIA establecerá Fondos de Semillas de maíz criollo para proteger el Patrimonio Originario y de Diversificación Constante, así como el Patrimonio Alimentario.
 
@@ -545,15 +545,15 @@ Los ejidos y municipios tendrán derecho a establecer y constituir Fondos de Sem
 
 Cada fondo ejidal o municipal será administrado por un Comité que se designe ya sea, en consulta pública, por usos y costumbres o en asamblea ejidal, según corresponda.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Una vez establecido el Fondo ejidal o municipal, y designado su correspondiente Comité, se deberá dar aviso a la SIA a través del CEM.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2024*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2024*
 
 Los Fondos de Semillas de maíz criollo serán autorizados por la SIA y supervisados por el CEM, que podrá intervenirlos en caso de contradicción con esta Ley. La SIA contará con todas las facultades administrativas que conceden la legislación administrativa a fin de asegurar que los fondos de semillas de maíz cumplan con el objeto de esta Ley.
 

@@ -39,9 +39,9 @@ El particular: Persona física ajeno a la Sociedad de Convivencia Solidaria que 
 
 Concubinato: A la relación marital que sostiene una pareja sin estar casados.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 3.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 El compromiso adquirido por los convenientes dentro de la Sociedad de Convivencia Solidaria es de carácter obligatorio para ambos en cuanto a proveerse ayuda mutua para la vida y el sostenimiento del hogar común establecido por ambos, el cual para que surta efectos legales ante terceros, deberá inscribirse ante el Oficial del Registro Civil de la localidad donde establezcan su domicilio común o por los medios electrónicos de carácter oficial.
 
@@ -55,21 +55,21 @@ No podrán establecer una Sociedad de Convivencia Solidaria los parientes consan
 
 #### CAPÍTULO II · DE LA FORMALIZACIÓN DE LA SOCIEDAD DE CONVIVENCIA SOLIDARIA
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 6.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 Para la disolución de la Sociedad de Convivencia Solidaria, bastará la manifestación de voluntad expresada por escrito, de manera impresa o por medios electrónicos de carácter digital, ante el Oficial del Registro Civil de los dos convenientes después de un plazo mínimo de dos años de haber establecido dicha sociedad.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 7.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 La formalización de la Sociedad de Convivencia Solidaria se hará por escrito, de manera impresa o por medios electrónicos, ante el Oficial del Registro Civil que corresponda al domicilio establecido por los convenientes, quien actuará como instancia registradora y quien llevará un libro de inscripciones específico para asentar los registros de estas sociedades.
 
-*REFORMADO PRIMER PÁRRAFO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO P.O. 03 DE OCTUBRE DE 2023*
 
 El formato, tanto en su modalidad física como electrónica, por medio del cual se formalice la Sociedad de Convivencia Solidaria deberá contener los siguientes datos:
 
@@ -85,9 +85,9 @@ V. De manera opcional, la manifestación de la forma bajo la cual se regirá la 
 
 VI. Las firmas de los convenientes, de los testigos y del Oficial del Registro Civil correspondiente.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 9.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 Los convivientes podrán de mutuo acuerdo, modificar en cualquier momento la forma en que patrimonialmente se rija la Sociedad de Convivencia Solidaria, mediante la manifestación por escrito presentada por cuadruplicado ante la autoridad del Registro Civil que hizo el asentamiento de la Sociedad, o por medios electrónicos, quien para los efectos de este acto tendrá fe pública y anexará una vez sellado y firmado por él, el escrito o formato virtual de modificación, un tanto a la inscripción de los convivientes, entregará o en su caso, remitirá por medios electrónicos otro a cada uno de los convivientes y enviará otro tanto a la Coordinación del Registro Civil del Estado para su anexión en el libro correspondiente.
 
@@ -99,15 +99,15 @@ Por los trámites de registro, modificaciones o disolución de la Sociedad de Co
 
 La autoridad del Registro Civil que se negase a cumplir con la solicitud de registro, modificaciones o finiquito de una Sociedad de Convivencia Solidaria sin causa justificada alguna, deberá ser denunciada mediante escrito por los interesados ante la Dirección Coordinadora del Registro Civil del Estado, quien deberá apercibir de inmediato al Oficial del Registro Civil, para que en un plazo no mayor a 3 días, cumpla con el registro, y en caso de persistir la negativa proceder a instruirle procedimiento sancionador en los términos que prevengan las leyes. Ante la negativa a que se refiere este artículo, la Dirección Coordinadora del Registro Civil del Estado procederá a realizar el registro, modificaciones o finiquito solicitado por los convivientes.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 12.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 La Dirección Coordinadora del Registro Civil del Estado de Tlaxcala, llevará el control de todos los actos referentes a las Sociedades de Convivencia Solidaria, para las cuales establecerá libros de registro y formatos de inscripción así como la plataforma digital para la realización de dichos actos por medios electrónicos, las cuales, proporcionará a los oficiales del Registro Civil de los municipios del Estado, quienes periódicamente reportarán a la Dirección Coordinadora los actos realizados al respecto, en los términos reglamentarios correspondientes.
 
-*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 13.
+
+*REFORMADO P.O. 03 DE OCTUBRE DE 2023*
 
 Cualquiera de los convivientes podrá solicitar, previa identificación, presencialmente o por los medios electrónicos institucionales, copia certificada o impresión con sello digital del registro, modificaciones o finiquito de la Sociedad de Convivencia Solidaria al Oficial del Registro Civil correspondiente o a la Dirección Coordinadora del Registro Civil, previo pago de derechos correspondiente. La autoridad no expedirá copias de los actos referentes a las Sociedades de Convivencia Solidaria a personas distintas a los propios convivientes, salvo mandato judicial que lo obligue.
 

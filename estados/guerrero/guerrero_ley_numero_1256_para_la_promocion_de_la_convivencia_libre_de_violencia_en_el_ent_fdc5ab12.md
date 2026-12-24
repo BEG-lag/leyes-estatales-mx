@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · Del objeto, definiciones y principios
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
-
 ###### Artículo 1.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
 
 Las disposiciones de esta Ley son de orden público, interés social y observancia general en el Estado de Guerrero y tienen por objeto:
 
@@ -104,9 +104,9 @@ XIV. Resolución no violenta de conflictos;
 
 Los principios de esta Ley constituyen el marco conforme al cual las autoridades deberán planear, crear, ejecutar, dar seguimiento y evaluar el conjunto de acciones de gobierno para garantizar un ambiente libre de violencia en el entorno escolar y de maltrato escolar.
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
-
 ###### Artículo 4.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
 
 La persona receptora de cualquier tipo y modalidad de violencia en el entorno escolar o de maltrato escolar tiene derecho a:
 

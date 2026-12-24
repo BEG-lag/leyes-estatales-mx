@@ -547,9 +547,9 @@ Las disposiciones establecidas en este Capítulo se regirán de conformidad con 
 
 Las personas servidoras públicas que infrinjan las disposiciones de esta Ley serán sancionados de conformidad con la Ley de Responsabilidades Administrativas para el Estado de Chiapas y demás ordenamientos aplicables.
 
-(SE DEROGA MEDIANTE P.O. NÚM. 071 DE FECHA 19 DE NOVIEMBRE DE 2025)
-
 ###### Artículo 53.
+
+(SE DEROGA MEDIANTE P.O. NÚM. 071 DE FECHA 19 DE NOVIEMBRE DE 2025)
 
 Se Deroga
 

@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 Esta Ley es de orden público, interés social y de observancia general y obligatoria y establece los principios y criterios que, desde la perspectiva de género, orienten las políticas públicas para reconocer, promover, proteger y garantizar el derecho de las mujeres a una vida libre de violencia, que favorezca su desarrollo y bienestar conforme a los principios de igualdad y de no discriminación, establecidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza y los Tratados Internacionales en materia de derechos humanos de las mujeres, ratificados por el Estado Mexicano.
 
@@ -462,27 +462,27 @@ XIV. Cualesquiera otras formas análogas que lesionen o sean susceptibles de da�
 
 Las políticas de prevención, atención, investigación, sanción y reparación integral del daño derivado de los tipos de violencia del presente Capítulo, atenderán y garantizarán en todo momento el cumplimiento de los principios del interés superior de la niñez y la autonomía progresiva en el ejercicio de los derechos de las niñas.
 
-*ADICIONADO, P.O. 17 DE ENERO DE 2017*
-
 ###### Artículo 8 Bis.
 
-(DEROGADO, P.O. 20 DE OCTUBRE DE 2020)
-
 *ADICIONADO, P.O. 17 DE ENERO DE 2017*
+
+(DEROGADO, P.O. 20 DE OCTUBRE DE 2020)
 
 ###### Artículo 8 Ter.
 
-(DEROGADO, P.O. 20 DE OCTUBRE DE 2020)
-
 *ADICIONADO, P.O. 17 DE ENERO DE 2017*
+
+(DEROGADO, P.O. 20 DE OCTUBRE DE 2020)
 
 ###### Artículo 8 Quater.
 
+*ADICIONADO, P.O. 17 DE ENERO DE 2017*
+
 El Gobierno del Estado, a través de la Secretaría de Salud, deberá desarrollar programas que fomenten la atención integral de la mujer durante el embarazo, el parto, el puerperio o en emergencias obstétricas, e instrumentará políticas públicas transversales para prevenir, erradicar y sancionar la violencia obstétrica.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
 
 Las modalidades de la violencia contra las mujeres son:
 
@@ -522,9 +522,9 @@ VI. Comete violencia vicaria, quien por medio de cualquier acto u omisión, util
 
 Queda comprendido en cualquiera de las anteriores modalidades, la violencia digital que se presente a través de las Tecnologías de la Información y la Comunicación (TIC), plataformas de internet, redes sociales o correo electrónico, que atente contra la integridad, la dignidad, la intimidad, la libertad, la vida privada de las mujeres o cause daño o sufrimiento psicológico, físico, económico o sexual; así como daño moral a ellas y/o su familia. Se manifiesta mediante el acoso, hostigamiento, amenazas, insultos, divulgación de información apócrifa, mensajes de odio, difusión sin consentimiento de contenido íntimo, erótico o sexual, textos, fotografías, videos y/o datos personales u otras impresiones gráficas o sonoras verdaderas o alteradas.
 
-*ADICIONADO, P.O. 18 DE ABRIL DE 2025*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 18 DE ABRIL DE 2025*
 
 Para efectos del hostigamiento o el acoso sexual, corresponde al gobierno estatal:
 
@@ -546,9 +546,9 @@ VI. Tratándose de víctimas mujeres menores de dieciocho años de edad, deberá
 
 La protección y asistencia a las mujeres víctimas o en situación de riesgo de violencia, tiene por objeto promover su desarrollo integral, su reinserción a la vida pública, privada, social y su participación en todos los niveles de la vida, económica, política, laboral, profesional, académica, social, privada y cultural.
 
-*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 6 DE OCTUBRE DE 2017*
 
 El Gobierno del Estado de Coahuila de Zaragoza y los municipios preverán en sus presupuestos de egresos, los recursos necesarios para promover las políticas, programas y acciones a favor de la igualdad de oportunidades entre el hombre y la mujer, la erradicación de toda forma de discriminación en contra de la mujer, el acceso de las mujeres a una vida libre de violencia y para hacer frente a la declaratoria de alerta de violencia de género contra las mujeres.
 
@@ -616,9 +616,9 @@ XXI. Informar de inmediato a la víctima cuando la persona generadora de violenc
 
 Las acciones que se lleven a cabo con motivo de esta Ley, y demás disposiciones aplicables, tienen por objeto la protección y asistencia a las víctimas, o a aquellas en situación de riesgo de violencia y además promover su desarrollo integral y su participación en los ámbitos de la vida pública y privada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2016*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2016*
 
 Las entidades públicas deberán contribuir, en sus respectivas esferas de competencia, al reconocimiento y ejercicio de derechos y a la aplicación de los principios establecidos en la Declaración sobre la Eliminación de la Violencia contra la Mujer, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Ley de Prevención, Asistencia y Atención de la Violencia Familiar, la Ley para la Familia de Coahuila de Zaragoza, el Código Civil para el Estado de Coahuila de Zaragoza y el Código Penal de Coahuila de Zaragoza, en materia de prevención y erradicación de la violencia en contra de las mujeres y, con este fin, deberán:
 
@@ -692,9 +692,9 @@ Todas las acciones que se realicen con motivo de la prevención, atención, asis
 
 #### CAPÍTULO IV · DE LAS ÓRDENES DE PROTECCIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2025) (REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2025) (REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 Las órdenes de protección, son actos de urgente aplicación en función del interés superior de la víctima, son fundamentalmente precautorias y cautelares, podrán otorgarse e instrumentarse de oficio o a petición de parte, por las autoridades administrativas, los órganos internos de control, por el Ministerio Público o por los órganos jurisdiccionales competentes en materia penal, civil, familiar, laboral o administrativo en el momento en que tenga conocimiento de los hechos de violencia contra las mujeres presuntamente constitutivos de infracciones o delitos, evitando en todo momento que la persona agresora, por sí o a través de algún tercero, tenga contacto de cualquier tipo ya sea con la víctima directa, indirectas o ambas.
 
@@ -714,9 +714,9 @@ II. Preventivas; y
 
 III. De naturaleza civil o familiar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2025) (REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 17 DE ENERO DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ABRIL DE 2025) (REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 17 DE ENERO DE 2017*
 
 Las órdenes de protección deberán ser otorgadas e implementadas por el Ministerio Público, por los órganos jurisdiccionales o administrativos competentes inmediatamente que tenga conocimiento de los hechos que las generen, en todos los casos relacionados con violencia familiar, violencia de género y delitos contra la libertad, la seguridad sexual y contra la familia, y deberán tomar en consideración:
 
@@ -770,9 +770,9 @@ Las medidas a que se refiere el presente artículo podrán ser emitidas por cual
 
 Para la aplicación de estas medidas se atenderá a lo dispuesto en la Ley para la Emisión y Seguimiento de las Medidas de Protección para Mujeres en Situación de Violencia del Estado de Coahuila de Zaragoza, así como el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 Para la emisión de las órdenes de protección de emergencia, cualquier autoridad competente en el momento en que tenga conocimiento de los hechos de violencia contra las mujeres, tomará en consideración:
 
@@ -810,9 +810,9 @@ IV. El acceso al domicilio en común, de autoridades policiacas o de personas qu
 
 V. Brindar servicios reeducativos integrales especializados y gratuitos, con perspectiva de género al agresor en instituciones públicas debidamente acreditadas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
 
 Son órdenes de protección de naturaleza civil y familiar las siguientes:
 
@@ -836,9 +836,9 @@ IV. El embargo precautorio de bienes inmuebles propiedad de la persona agresora,
 
 V. Tratándose de alimentos, se fijará a petición del acreedor, sin audiencia del deudor, una pensión alimenticia provisional e inmediata, mientras se resuelve el juicio, para lo cual el órgano jurisdiccional en materia familiar cuando reciba la demanda, o a solicitud del Ministerio Público cuando reciba la denuncia de incumplimiento injustificado de obligaciones alimenticias, girará oficio al lugar o empresa donde labore el agresor ordenando el descuento provisional y la entrega a la mujer.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 Las órdenes de protección preventivas, civiles y familiares serán tramitadas ante los órganos jurisdiccionales competentes.
 
@@ -860,9 +860,9 @@ Para los efectos previstos en este capítulo, los cuerpos de seguridad pública 
 
 La tramitación y otorgamiento de una orden de protección, podrá contener una o varias medidas, atendiendo al principio de integralidad. No se necesita una orden para cada medida, una sola orden de protección podrá concentrar el número de medidas necesarias para garantizar la seguridad y bienestar de la mujer en situación de violencia y en su caso de las víctimas indirectas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
 
 Las autoridades competentes deberán de atender los lineamientos básicos para la implementación de las órdenes de protección, en coordinación con las instancias responsables de atender a las mujeres y niñas en situación de violencia, observando lo establecido por la Ley para la Emisión y Seguimiento de las Medidas de Protección para Mujeres en Situación de Violencia del Estado de Coahuila de Zaragoza.
 
@@ -880,9 +880,9 @@ La autoridad deberá informar con un lenguaje claro, sencillo y empático a la m
 
 La autoridad deberá de realizar a la mujer o niña víctima de violencia, la medición y valoración del riesgo, la valoración médica en caso de requerirla, así como la valoración psicológica.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2020*
 
 La autoridad ministerial o judicial responsable, con el auxilio de la policía preventiva estatal o municipal, deberá de realizar las gestiones necesarias para notificar a la persona agresora, para informar a las autoridades responsables de la implementación de la medida, así como para verificar que la misma se cumpla en los términos para los que fue dictada.
 
@@ -890,25 +890,25 @@ Por ninguna circunstancia el Ministerio Público notificará de sus actuaciones 
 
 Las autoridades que intervengan en el cumplimiento de una orden de protección también serán las responsables de informar a la autoridad ordenadora sobre su implementación conforme a la Ley para la Emisión y Seguimiento de las Medidas de Protección para Mujeres en Situación de Violencia del Estado de Coahuila de Zaragoza.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 28 Ter.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 Las medidas u órdenes de protección podrán solicitarse a la autoridad competente, con independencia del lugar en donde se suscitaron los hechos, sea en cualquier entidad federativa o en alguno de los municipios del Estado, sin que la competencia en razón del territorio pueda ser usada como excusa para no recibir la solicitud. Lo anterior de conformidad con el Artículo 34 Bis de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
 
 Para efectos del párrafo anterior, las autoridades administrativas, la Fiscalía General del Estado y el Poder Judicial del Estado, podrán celebrar convenios de colaboración con las entidades públicas para garantizar la efectiva protección de las mujeres, adolescentes, niñas y niños conforme a los principios rectores de las medidas u órdenes de protección.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 Las órdenes de protección deberán ser registradas dentro del Banco de Datos respecto a las órdenes de protección y de las personas sujetas a ellas, que podrá ser consultable por todas las autoridades de primer contacto con hechos de violencia contra mujeres y niñas y estará cargo de la Secretaría Técnica del Sistema Estatal de Acceso de las Mujeres a una Vida Libre de Violencia.
 
 El Banco de Datos contará con la información del Ministerio Público, de las autoridades judiciales competentes y demás autoridades estatales y municipales que emitan, implementen o den seguimiento a las órdenes de protección, impulsando el efectivo intercambio de la información.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2026*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2026*
 
 Durante los primeros seis días posteriores a la implementación de las órdenes de protección, la autoridad que la emitió mantendrá contacto directo con la mujer víctima de violencia cada 24 horas. A partir del séptimo día, se establecerá un plan de seguimiento personalizado, de acuerdo a las circunstancias, la valoración del riesgo y el avance en la carpeta de investigación.
 
@@ -924,9 +924,9 @@ En caso de que la persona agresora incumpla la orden de protección, se emitirá
 
 La alerta de violencia de género, es el conjunto de acciones gubernamentales de emergencia para enfrentar y erradicar la violencia feminicida en un territorio determinado, ya sea ejercida por individuos o por la propia comunidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2020*
 
 La alerta de violencia de género contra las mujeres tendrá como objetivo fundamental garantizar la seguridad de las mismas, el cese de la violencia en su contra y eliminar las desigualdades producidas por una legislación que agravia sus derechos humanos, por lo que se deberá:
 
@@ -1124,9 +1124,9 @@ XXI. Instituto Electoral de Coahuila; e
 
 XXII. Institutos o instancias de las mujeres de los 38 municipios del Estado de Coahuila.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
 
 Cuando se trate de asuntos de su competencia, puede convocarse a las sesiones del Consejo a:
 
@@ -1146,9 +1146,9 @@ IV. Las organizaciones de la sociedad civil que tengan por objeto, realizar acci
 
 Podrán asistir también otras instituciones con el carácter de invitados para el desahogo de alguno de los puntos del orden del día, que por acuerdo de la Presidencia o Secretaría Técnica del Consejo deban participar en la sesión que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2021*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE FEBRERO DE 2021*
 
 Consejo sesionará de forma ordinaria dos veces al año, y de forma extraordinaria las veces que se considere necesario; debiendo asistir el titular de cada dependencia, quien, en caso de ausencia, podrá designar a un representante, el cual participará con voz y voto.
 
@@ -1200,9 +1200,9 @@ La Secretaría Técnica del Consejo, elaborará el proyecto de reglamento para e
 
 El Programa Estatal, es el instrumento que contiene las acciones, planes y programas que llevarán a cabo las entidades públicas, de manera coordinada para prevenir, atender y erradicar la violencia contra las mujeres.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2022*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2022*
 
 El Programa Estatal, deberá ser congruente con los planes Estatal y Nacional de Desarrollo, así como con los demás instrumentos y disposiciones aplicables a la materia.
 
@@ -1314,9 +1314,9 @@ VII. Promover, respetar y proteger, a través de las autoridades penitenciarias 
 
 VIII. Las demás previstas para el cumplimiento de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2018*
-
 ###### Artículo 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2018*
 
 La Fiscalía General del Estado, además de las atribuciones previstas en los ordenamientos descritos en esta Ley, tendrá las atribuciones siguientes:
 
@@ -1348,9 +1348,9 @@ IX. Implementar ajustes de procedimiento, en su caso, para recabar información 
 
 X. Las demás previstas para el cumplimiento de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde a la Secretaría de Seguridad Pública:
 
@@ -1458,9 +1458,9 @@ VIII. Promover, respetar y proteger, a través de las autoridades sanitarias com
 
 IX. Las demás previstas para el cumplimiento de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde a la Secretaría de Inclusión y Desarrollo Social:
 
@@ -1486,9 +1486,9 @@ VII. Promover, en su caso, en conjunto con la Secretaría del Trabajo y la Secre
 
 VIII. Las demás previstas para el cumplimiento de la presente Ley.
 
-*ADICIONADO, P.O. 18 DE ABRIL DE 2025*
-
 ###### Artículo 54 bis.
+
+*ADICIONADO, P.O. 18 DE ABRIL DE 2025*
 
 Corresponde a la Secretaría del Trabajo:
 
@@ -1520,9 +1520,9 @@ IX.- Diseñar, con una visión integral y transversal, una política estatal con
 
 X.- Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2026) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2026) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde la Secretaría de las Mujeres:
 
@@ -1626,9 +1626,9 @@ XIII. (DEROGADA, P.O. 19 DE OCTUBRE DE 2018); y
 
 XIV. Las demás previstas para el cumplimiento de esta Ley.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2022*
-
 ###### Artículo 56 Bis.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2022*
 
 Corresponde al Instituto Electoral de Coahuila:
 
@@ -1670,9 +1670,9 @@ X. Celebrar convenios de cooperación, coordinación y concertación en la mater
 
 XI. La atención de los demás asuntos que en materia de violencia contra las mujeres que les conceda esta Ley u otros ordenamientos legales.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2022*
-
 ###### Artículo 57 Bis.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2022*
 
 Corresponde a los institutos o Instancias municipales de las mujeres, como mecanismos para el adelanto de las mujeres dentro del ámbito municipal:
 
@@ -1726,9 +1726,9 @@ IV. Las demás previstas para el cumplimiento de la presente Ley.
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
 
 Las medidas de atención en materia de violencia contra las mujeres consisten en brindar servicios médicos, psicológicos, jurídicos y sociales con calidad y calidez para su empoderamiento, el desarrollo integral de sus potencialidades y el acceso efectivo a sus derechos, los cuales deberán ser gratuitos y expeditos.
 
@@ -1858,9 +1858,9 @@ VII. Orientar a las víctimas para que no sean obligadas a participar en mecanis
 
 VIII. Informar de inmediato a la víctima cuando la persona generadora de violencia recupere su libertad, a fin de que esté en condiciones de tomar las medidas pertinentes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Centro contará con protocolos de actuación y atención, así como con la infraestructura adecuada y los recursos materiales y humanos para su operación. La Secretaría de Gobierno, es la instancia encargada de la supervisión de dicho Centro.
 
@@ -1868,9 +1868,9 @@ SECCIÓN TECERA
 
 LA ATENCIÓN VÍA TELEFÓNICA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de las Mujeres será la entidad responsable de brindar atención vía telefónica a las víctimas de violencia con perspectiva de género.
 
@@ -1878,9 +1878,9 @@ El servicio de atención telefónica a las víctimas tendrá cobertura en todo e
 
 ##### SECCIÓN CUARTA · DE LOS REFUGIOS
 
-*REFORMADA PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2021*
-
 ###### Artículo 71.
+
+*REFORMADA PRIMER PÁRRAFO, P.O. 29 DE OCTUBRE DE 2021*
 
 Los refugios, son espacios confidenciales, seguros, accesibles y gratuitos que ofrecen servicios de seguridad y protección, así como de atención integral especializada para las mujeres, hijas e hijos de mujeres víctimas de violencia, atendiendo a los principios de accesibilidad, interculturalidad y enfoque diferencial y especializado. Lo anterior con el fin de salvaguardar su integridad física y emocional, contribuyendo a superar la situación de violencia y facilitar su proceso de autonomía y empoderamiento.
 
@@ -1978,9 +1978,9 @@ I. Actualización y profesionalización en atención a la violencia contra las m
 
 II. Experiencia en la atención de víctimas, y deberá cumplir con los requisitos legales para el ejercicio de su respectiva profesión.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de las Mujeres, podrá monitorear y dar seguimiento al funcionamiento de los refugios, para lo cual considerará la participación de las organizaciones y personas de la sociedad civil, en la supervisión de las actividades y los servicios que se brindan en los refugios.
 
@@ -2008,15 +2008,15 @@ Las entidades públicas, con la participación que corresponda de los sectores s
 
 El Estado, podrá establecer, en coordinación con los municipios y los sectores social y privado, centros de rehabilitación para personas agresoras, los cuales proporcionarán atención gratuita y especializada.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Las personas agresoras recibirán rehabilitación en estos centros en los términos del mandato de la autoridad competente, sin perjuicio de las medidas y acciones que deban cumplir.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 85 Bis.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2021*
 
 Cuando en términos de la normatividad aplicable la autoridad judicial imponga a la persona agresora un tratamiento psicológico especializado como medida de seguridad, la educación proporcionada estará dirigida a eliminar las causas generadoras de la violencia.
 
@@ -2048,9 +2048,9 @@ III. Información jurídica sobre las consecuencias legales de sus conductas; y
 
 IV. Servicios de capacitación que les permitan obtener habilidades para desempeñar una actividad de carácter económico.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 87 Bis.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2021*
 
 Las personas agresoras que hayan sido condenadas por tipos y modalidades de violencia distintos a los señalados en el artículo 85 Bis de esta Ley podrán acceder a los servicios señalados en el artículo 87 de esta Ley en los términos de la normatividad aplicable.
 
@@ -2134,15 +2134,15 @@ Pudiendo realizar actividades de acompañamiento y de traslado a favor de la ví
 
 ##### SECCIÓN TERCERA · DE LAS OBLIGACIONES DE LAS AUTORIDADES Y ÓRGANOS AUXILIARES DE PROCURACIÓN DE JUSTICIA PARA ACTUAR CON LA DEBIDA DILIGENCIA
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Fiscalía General del Estado, deberá actuar e investigar cualquier caso de violencia contra las mujeres y las niñas, con base en lo establecido en esta ley, garantizando la debida diligencia, la perspectiva de género, el interés superior de la niñez y el respeto a los derechos humanos en todas sus actuaciones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Fiscalía General del Estado, está obligada a garantizar el derecho a interponer denuncias de las mujeres víctimas de violencia, sin restringirlo o negarlo por requisitos de carácter formal.
 
@@ -2342,9 +2342,9 @@ Nada de lo enunciado en la presente Ley, afectará a disposición alguna que pue
 
 La violencia ejercida contra las mujeres será sancionada en los términos de la legislación civil, penal, administrativa, laboral y demás aplicables.
 
-*ADICIONADO CON SUS ARTÍCULADOS, P.O. 18 DE ABRIL DE 2025*
-
 #### Capitulo XIII · De los Protocolos de Actuación para la Prevención, Atención, Sanción y Erradicación de Violencia de Género contra Mujeres, Adolescentes y Niñas
+
+*ADICIONADO CON SUS ARTÍCULADOS, P.O. 18 DE ABRIL DE 2025*
 
 ###### Artículo 121.
 

@@ -47,15 +47,15 @@ g) Atender solicitudes de trámites, así como prestar servicios catastrales med
 
 El registro y la valuación catastral se declaran de utilidad pública, para fines fiscales, socioeconómicos y urbanísticos.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 A falta de disposición expresa, en cuanto a la aplicación e interpretación de esta Ley, se aplicarán supletoriamente, en cuanto se refieran a sus materias, el Código Fiscal del Estado de Aguascalientes, Código Civil para el Estado de Aguascalientes, Ley sobre el Uso de Medios Electrónicos para el Estado de Aguascalientes, Código de Procedimientos Civiles del Estado de Aguascalientes, Ley del Procedimiento Administrativo del Estado de Aguascalientes, Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda para el Estado de Aguascalientes, Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios, Ley de Hacienda del Estado de Aguascalientes y Ley de Ingresos del Estado de Aguascalientes para el ejercicio fiscal que corresponda, y las Leyes de Hacienda de los Municipios y Leyes de Ingresos de los mismos para el ejercicio fiscal de los años que correspondan.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -215,9 +215,9 @@ IV. Las demás que expresamente determine esta Ley y demás disposiciones juríd
 
 Corresponde al Congreso del Estado analizar y en su caso aprobar las propuestas que los Ayuntamientos, en el ámbito de su competencia, formulen sobre las cuotas y tarifas aplicables a impuestos, derechos, contribuciones de mejoras y las Tablas de Valores Unitarios del suelo y/o construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria. Las mencionadas tablas de valores serán enviadas al Poder Ejecutivo para su publicación en el Periódico Oficial del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Secretario tendrá las siguientes atribuciones:
 
@@ -281,9 +281,9 @@ Del Principio de Fe Pública Catastral.- Consiste en que debe presumirse, que lo
 
 #### CAPÍTULO V · Del Instituto Catastral
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Instituto Catastral del Estado de Aguascalientes, es un organismo público desconcentrado con autonomía técnica y de gestión, dependiente de la Secretaría, con domicilio en la ciudad de Aguascalientes, pudiendo tener dentro del Estado delegaciones y oficinas donde se requiera.
 
@@ -389,9 +389,9 @@ XLI. Las demás que le determinen esta Ley y otras disposiciones legales aplicab
 
 La inscripción de un predio en el Padrón Catastral no genera ningún derecho de propiedad o posesión del mismo a favor de la persona a cuyo nombre aparezca inscrito.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 Para el estudio, planeación, despacho de los asuntos de su competencia y el logro de sus objetivos institucionales, el Instituto se auxiliará de las jefaturas de departamento y demás unidades administrativas necesarias con base en lo establecido en el Reglamento Interior.
 
@@ -465,9 +465,9 @@ XXI. (DEROGADA, P.O. 28 DE NOVIEMBRE DE 2019)
 
 XXII. Las demás facultades o atribuciones que para el buen funcionamiento de la institución le otorguen otras disposiciones legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El trámite y resolución de los asuntos que sean competencia del Instituto, corresponden originariamente al Director General, quién podrá delegar cualquiera de sus facultades, al Jefe de Departamento o al servidor público de la jerarquía inmediata inferior que él designe.
 
@@ -475,9 +475,9 @@ El trámite y resolución de los asuntos que sean competencia del Instituto, cor
 
 #### CAPÍTULO VII · Del Consejo Técnico Catastral y de Valuación
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Consejo Técnico Catastral y de Valuación se integrará de la siguiente manera:
 
@@ -581,9 +581,9 @@ Al inscribir un predio en el Padrón Catastral, el Instituto elaborará la Cédu
 
 El Instituto podrá realizar, visitas de inspección o verificación y de estudios técnicos en los predios para facilitar la operación de catastro, cumpliendo con los requisitos y procedimientos que establece la Ley del Procedimiento Administrativo. Cuando no coincidan los datos manifestados con las características reales del inmueble, se realizarán los trabajos de campo necesarios, y se impondrán las sanciones que procedan.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Instituto rechazará la inscripción en el padrón catastral, de los trámites relacionados con fusiones de predios de propietarios distintos, salvo que se trate de constitución de copropiedades. Igual se procederá en el caso de aportaciones de bienes a sociedades o asociaciones de cualquier tipo, si tales aportaciones implican fusión de predios de propietarios distintos. Para lo anterior se tomará en cuenta lo que disponga al respecto el Código.
 
@@ -595,9 +595,9 @@ El Instituto proporcionará información y certificaciones de los datos que obre
 
 En relación con lo anterior, el Instituto deberá observar las disposiciones que establece la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 Las Constancias certificadas de los registros catastrales se expedirán a quien acredite tener interés jurídico en ello, y sólo serán tramitados y expedidos si las medidas propuestas por el solicitante son las correctas, previa inspección y verificación que se realice del predio motivo de certificación. En relación con lo anterior, el Instituto deberá observar las disposiciones que al afecto establece la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios.
 
@@ -619,9 +619,9 @@ En cuanto se refiere a relotificaciones, sólo se inscribirán cuando los predio
 
 En los casos de predios no registrados, el Instituto está facultado para llevar a cabo su inscripción en el catastro, de acuerdo con el estado que guardan dichos predios en la fecha de su descubrimiento.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El padrón catastral deberá contener registro sobre la constitución de reservas territoriales y áreas de protección ecológica, delimitación de centros de población, zonas destinadas a conservación y las zonas, edificaciones y elementos que formen el patrimonio natural y cultural de los centros de población. Para lo anterior se tomará en cuenta lo que establezca el Código.
 
@@ -789,23 +789,23 @@ La información de la base de datos que se creará con el Sistema de Informació
 
 El padrón catastral estará bajo el control y administración del Instituto y podrá ser consultado por dependencias y organismos auxiliares del Estado o de la Federación, así como por los Ayuntamientos, previo cumplimiento de los requisitos y/o convenios que para tal efecto se requieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 La Secretaría podrá establecer convenios, gratuitos u onerosos con instituciones y dependencias públicas para el intercambio de información, siempre y cuando se justifique y se acredite el objeto y la necesidad para ello y se garantice en todo momento que se usará conforme a los fines y objetivos que establece esta Ley. Para lo anterior, se deberá observar las disposiciones que establece la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2019*
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 La información contenida en el Sistema de Información Catastral deberá ser respaldada en los medios de almacenamiento digital, a través de procedimientos de recuperación de la información; dichos respaldos serán resguardados de acuerdo con los procedimientos de control, además de mantener replicada diariamente la información en un sitio alterno, conforme a los lineamientos establecidos por la Secretaría de Administración del Estado.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Instituto en coordinación con la Secretaría de Administración del Estado garantizará el respaldo, y el mantenimiento de la información Catastral.
 
@@ -1031,9 +1031,9 @@ Los propietarios de inmuebles en el Estado tienen la obligación de manifestar a
 
 La obligación de manifestar al Instituto no exime a los propietarios de predios que por disposición de la Ley en la materia, se encuentren en el registro de exenciones.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Gobierno del Estado, a través de la Secretaría y los Ayuntamientos de los Municipios, por medio de sus órganos de Planeación, estarán obligados a proporcionar al Instituto los informes que sean necesarios para su incorporación al Padrón Catastral, tan pronto como sean acordadas o constituidas las reservas territoriales, áreas de protección ecológica o delimitación de centros de población, zonas destinadas a conservación o de edificaciones y elementos que formen el patrimonio natural y cultural de los centros de población.
 
@@ -1091,9 +1091,9 @@ VIII. Realicen avalúos que no cumplan con las normas de valuación establecidas
 
 IX. Realizar cualquier acción o incurrir en omisión a los preceptos de esta Ley o de sus reglamentos, que sean distintas a las previstas en las Fracciones anteriores.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
 
 Las infracciones a la presente Ley señaladas en el Artículo anterior, serán sancionadas por el Instituto, con multa expresada en unidades de medida y actualización, conforme a los siguientes montos:
 
@@ -1125,9 +1125,9 @@ En contra de los actos y las resoluciones definitivas que dicte el Instituto, el
 
 Las notificaciones que deban hacerse por el Instituto, a las autoridades, a los solicitantes, a los terceros interesados, o a cualquier otra persona, se harán en los términos en que lo ordene la Ley del Procedimiento Administrativo del Estado.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 Las notificaciones deberá hacerlas, el empleado o funcionario que sea habilitado como notificador por la Secretaría.
 

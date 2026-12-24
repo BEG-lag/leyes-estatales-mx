@@ -59,9 +59,9 @@ Los vehículos a que se refiere este Capítulo, no serán considerados bienes mo
 
 #### Capítulo I · Generalidades
 
-*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
-
 ###### Artículo 6.
+
+*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
 
 El Ejecutivo del Estado, a través del Instituto del Patrimonio del Estado, la Secretaría de Hacienda, la Secretaría de Seguridad y Protección Ciudadana, la Secretaría de Salud y los Ayuntamientos, en el ámbito de sus respectivas competencias, quedan facultados para aplicar la presente Ley y demás disposiciones aplicables, asegurando el respeto de los derechos de los gobernados en lo relativo a los bienes referidos en este ordenamiento.
 
@@ -75,9 +75,9 @@ El aseguramiento, declaración de abandono, devolución y destrucción de vehíc
 
 La Comisión tendrá como objeto la supervisión, control y administración de los vehículos abandonados.
 
-*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
-
 ###### Artículo 9.
+
+*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
 
 La Comisión estará integrada de la siguiente manera:
 
@@ -193,9 +193,9 @@ La autoridad facultada que haya asegurado el vehículo, accesorio o componente, 
 
 Los vehículos no motorizados, como bicicletas y similares que acompañaren al vehículo asegurado al momento de su depósito, podrán ser sujetos del procedimiento establecido en el presente Capítulo.
 
-*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
-
 ###### Artículo 21.
+
+*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
 
 \- Una vez transcurridos tres meses contados a partir de la fecha del aseguramiento, la Comisión deberá publicar en el Periódico Oficial y en al menos dos diarios de mayor circulación en el Estado, la Declaratoria de Abandono y Enajenación de Vehículos a favor del Estado, otorgando un término de tres días hábiles para efecto de que, quien se considere interesado o su legítimo representante, manifieste lo que a su derecho convenga.
 
@@ -247,9 +247,9 @@ III. El número de control, folio o marca que le corresponda, así como la fecha
 
 #### Capítulo I · De la devolución
 
-*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
-
 ###### Artículo 29.
+
+*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
 
 La devolución de vehículos, accesorios o componentes abandonados, procederá cuando el interesado o su legítimo representante, presente los documentos que acrediten su propiedad ante la Comisión, en los términos establecidos en la presente Ley y las disposiciones normativas que para tal efecto emita la Comisión.
 
@@ -313,9 +313,9 @@ VIII. Las demás que por cualquier causa se encuentren impedidas para ello por d
 
 Cualquier procedimiento de enajenación o acto que se realice en contra de lo dispuesto en esta Ley, será nulo de pleno derecho.
 
-*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
-
 ###### Artículo 37.
+
+*Reforma Publicada mediante P.O Num. 220, Segunda Sección de fecha 13 de Abril de 2022*
 
 \- Los servidores públicos que participen en la realización de los procedimientos de enajenación previstos en la presente Ley, serán responsables por la inobservancia de las disposiciones establecidas en la misma, en términos de la Ley de Responsabilidades Administrativas para el Estado de Chiapas, sin perjuicio de la responsabilidad penal que corresponda conforme a las leyes.
 

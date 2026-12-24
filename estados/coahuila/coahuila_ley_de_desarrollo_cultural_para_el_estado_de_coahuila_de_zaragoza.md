@@ -196,9 +196,9 @@ IV. Fomentar la cooperación con las organizaciones culturales privadas existent
 
 LA GARANTÍA DE EXPRESIÓN CULTURAL. El Estado garantizará la libertad de expresión y creación cultural.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2022*
 
 LA GARANTÍA DE LA NO DISCRIMINACIÓN CULTURAL. Las dependencias y entidades públicas diseñarán e instrumentarán políticas, acciones afirmativas, compensatorias o cualquier otra medida para prevenir todo tipo de discriminación cultural, a fin de garantizar efectivamente el acceso al derecho a la cultura.
 
@@ -208,9 +208,9 @@ LA INSTRUMENTACIÓN DE LAS GARANTÍAS CULTURALES. Las acciones para el desarroll
 
 #### CAPÍTULO TERCERO · LA POLÍTICA CULTURAL
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 EL ESTADO COMO RECTOR DE LA POLÍTICA CULTURAL. El Estado, a través de la Secretaría, tiene a su cargo la rectoría del desarrollo cultural.
 
@@ -264,9 +264,9 @@ XIV. El respetuoso intercambio cultural.
 
 XV. En la creación, ampliación, remodelación y acondicionamiento de los inmuebles destinados a las actividades culturales y artísticas. Asimismo promoverá su uso adecuado a través de programas culturales específicos, acordes con la vocación del espacio.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 EL PROGRAMA DE CULTURA. Para la ejecución de la política cultural del Estado, la Secretaría diseñará e instrumentará el Programa de Desarrollo Cultural que será de observancia general para todas las dependencias y entidades estatales, municipales y particulares.
 
@@ -274,15 +274,15 @@ EL PROGRAMA DE CULTURA. Para la ejecución de la política cultural del Estado, 
 
 LA GARANTÍA FISCAL. Las organizaciones, empresas e industrias del sector privado que realicen acciones tendientes a incentivar el desarrollo cultural en el estado, serán beneficiarios de subsidios y estímulos fiscales en las contribuciones estatales y municipales, en los términos aprobados por el Congreso del Estado en las leyes de ingresos correspondientes y demás ordenamientos legales aplicables.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA GARANTÍA INSTITUCIONAL PARA PROTEGER LOS DERECHOS CULTURALES. La Secretaría es la encargada de proteger los derechos culturales consignados en la presente ley.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA GARANTÍA DE LA ACCIÓN CULTURAL Y ARTÍSTICA. La Secretaría, a través de sus instancias competentes, es la encargada de proteger los derechos que resulten del ejercicio de la acción cultural y artística en el estado consignados en el Capítulo Cuarto del Título Segundo de esta ley, así como ser el conducto institucional en la materia con las instancias federales competentes.
 
@@ -296,17 +296,17 @@ EL TRABAJO CULTURAL Y ARTÍSTICO EN EL FORTALECIMIENTO DE LA IDENTIDAD CULTURAL.
 
 EL TRABAJO CULTURAL Y ARTÍSTICO EN LA SOCIEDAD DEMOCRÁTICA. El Estado reconoce que el trabajo cultural y artístico es un factor determinante para la preservación de la identidad cultural. Impulsa la calidad de vida, la tolerancia, la justicia, la paz social y el desarrollo de la sociedad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 LA GARANTÍA DE NO-DISCRIMINACIÓN CULTURAL. Queda prohibida toda discriminación cultural motivada por origen étnico o nacional, género, edad, situación de discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias u orientación sexual, estado civil o cualquier otra circunstancia o condición que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades individuales y colectivos.
 
 Toda persona tiene derecho a adquirir y desarrollar la formación necesaria para el ejercicio de sus facultades creativas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LAS ACCIONES EN EL CAMPO DE LA CULTURA. La Secretaría promoverá acciones en el campo de la cultura para:
 
@@ -324,9 +324,9 @@ VI. La difusión de actividades culturales.
 
 VII. La protección y estímulo para el desarrollo de los niños creadores y artistas.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LAS REDES DE CASAS DE CULTURA, DE CENTROS CULTURALES Y DE MUSEOS. Para impulsar el desarrollo cultural en el estado, la Secretaría propiciará la creación de redes de casas de cultura, de centros culturales, museos y demás espacios de desarrollo cultural.
 
@@ -422,9 +422,9 @@ IV. Si las normas en la materia tienen diversas interpretaciones prevalecerá aq
 
 V. Si resulta algún conflicto entre métodos de interpretación prevalecerá aquél que desarrolle los principios del Estado humanista, social y democrático que postula la Constitución Política del Estado de Coahuila.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA COMO ÓRGANO GARANTE DE INTERPRETACIÓN GENERAL. La Secretaría establecerá criterios generales de interpretación de las normas en la materia, para que las dependencias y entidades públicas y los particulares apliquen con certeza el principio de la interpretación más favorable del derecho de acceso a la cultura.
 
@@ -632,9 +632,9 @@ EL ACCESO A LAS ZONAS PROTEGIDAS. Se permitirá el acceso al personal del Comit�
 
 LA PROTECCIÓN DE VALORES Y BIENES INTANGIBLES. La protección de los valores culturales y bienes intangibles a que se refiere esta ley comprende las acciones de investigar, rescatar, restaurar, habilitar, registrar, preservar y difundir su conocimiento, tanto por las autoridades y órganos de apoyo, como por los particulares interesados.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LAS ACCIONES DE LA SECRETARÍA. Las acciones a que se refiere el artículo anterior serán coordinadas por la Secretaría, en colaboración con los órganos de apoyo y de los particulares interesados, y su finalidad será proteger los bienes culturales del estado, tanto tangibles como intangibles, como factor de integración de sus habitantes.
 
@@ -684,9 +684,9 @@ Los notarios públicos mencionarán la declaratoria del bien y darán aviso al R
 
 EL AVISO. Las partes que intervengan en actos traslativos de dominio de bienes inmuebles objeto de declaratoria deberán dar aviso de su celebración dentro de los 30 días siguientes al Comité del Patrimonio Cultural del estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 EL INVENTARIO. La Secretaría formulará los inventarios de los bienes que se encuentren dentro de los inmuebles adscritos al patrimonio cultural.
 
@@ -720,9 +720,9 @@ EL PRINCIPIO DE ASESORÍA Y APOYO PROFESIONAL. Las autoridades encargadas de la 
 
 LA INSTRUMENTACIÓN JURÍDICA. La Secretaría de Gobierno será la encargada de tramitar los expedientes y formular los proyectos de decreto que deba dictar el Ejecutivo del Estado en aplicación de esta ley.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA CAMPAÑA PARA LA PROTECCIÓN DEL PATRIMONIO CULTURAL. Los sectores cultural, educativo, turístico y ambiental, y la Secretaría, en coordinación con las demás autoridades federales, estatales, municipales y los particulares, realizarán campañas permanentes para fomentar y difundir el conocimiento, respeto, conservación y enriquecimiento del patrimonio cultural.
 
@@ -740,9 +740,9 @@ LAS OBLIGACIONES DE LOS AYUNTAMIENTOS EN MATERIA CULTURAL. Los ayuntamientos pro
 
 La Secretaría promoverá que en el sistema educativo del estado se realicen las actividades necesarias para dar a conocer a las nuevas generaciones los valores culturales y despertar en ellas el aprecio y respeto por dichos valores.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 EL RECONOCIMIENTO CIUDADANO. Los donativos, herencias y legados significativos que se realicen para enriquecer el patrimonio cultural del estado, serán objeto de reconocimiento mediante la inscripción del nombre de la persona que lo efectúe, en la placa de donadores que al efecto se instale en la Secretaría. La declaración correspondiente se efectuará anualmente por la Secretaría.
 
@@ -872,15 +872,15 @@ Si el daño fuere irreparable, además de las sanciones penales que se impongan,
 
 LA RESPONSABILIDAD SOLIDARIA. En los casos del artículo anterior serán solidaria y mancomunadamente responsables, quienes hayan ordenado las obras y el contratista encargado de ejecutarlas.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA REPRODUCCIÓN DE BIENES DEL PATRIMONIO CULTURAL. La reproducción de bienes adscritos al patrimonio cultural del estado requiere el consentimiento previo y por escrito del propietario y de la Secretaría.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA REPRODUCCIÓN CON FINES COMERCIALES. La reproducción con fines comerciales de bienes de propiedad estatal o municipal adscritos al patrimonio cultural, requiere del consentimiento por escrito de la Secretaría, previo dictamen del Comité y pago de los derechos correspondientes, los cuales formarán parte del patrimonio de la Secretaría para el desarrollo de sus objetivos institucionales.
 
@@ -946,9 +946,9 @@ II. Quienes ordenen o hayan ordenado las acciones constitutivas de la violación
 
 III. Quienes retiren, efectúen demoliciones o modificación de construcciones en contravención a lo dispuesto por esta ley y su reglamento.
 
-*REFORMADO SU DENOMINACIÓN, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ### TITULO CUARTO · DE LAS FUNCIONES DE LA SECRETARÍA EN EL DESARROLLO CULTURAL
+
+*REFORMADO SU DENOMINACIÓN, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 #### CAPÍTULO PRIMERO · BASES GENERALES
 
@@ -960,9 +960,9 @@ III. Quienes retiren, efectúen demoliciones o modificación de construcciones e
 
 (DEROGADO, P.O. 26 DE SEPTIEMBRE DE 2017)
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA EN EL MARCO DE LA POLÍTICA CULTURAL. La Secretaría es la dependencia de la Administración Pública centralizada, encargada de diseñar la política cultural del Estado en los términos de esta ley.
 
@@ -980,9 +980,9 @@ Para efectos del párrafo anterior, la Secretaría realizará diagnósticos y ev
 
 (DEROGADO, P.O. 26 DE SEPTIEMBRE DE 2017)
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA COMO ENCARGADA DE LAS DEPENDENCIAS QUE CONTRIBUYAN AL DESARROLLO CULTURAL. La Secretaría es la dependencia a través del cual se establecen, mantienen y fortalecen las relaciones con otros organismos e instancias de carácter cultural de los tres ámbitos de gobierno, además de los sectores educativo y científico, que desarrollen programas culturales sin menoscabo de la autoridad de éstos en las áreas de su propia competencia.
 
@@ -992,9 +992,9 @@ El Instituto tiene a su cargo la dirección, operación y administración de las
 
 EL INSTITUTO COMO ENCARGADO DE LAS DEPENDENCIAS QUE CONTRIBUYAN AL DESARROLLO CULTURAL. El Instituto tiene a su cargo la dirección, operación y administración de las dependencias e instalaciones que, para el cumplimiento de su objeto, le sean asignadas a efecto de contribuir a la preservación del patrimonio cultural, histórico, artístico, paleontológico, arqueológico y arquitectónico en los términos de la legislación aplicable.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 INFRAESTRUCTURA CULTURAL DE LA SECRETARÍA. Forman parte de la estructura orgánica y administrativa de la Secretaría, las siguientes entidades.
 
@@ -1050,9 +1050,9 @@ XXV. Escuela de Danza.
 
 Las demás que el Estado le transfiera, determine o asigne.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 ESTRUCTURA ORGÁNICA. Pertenecen a la estructura orgánica de la Secretaría:
 
@@ -1070,9 +1070,9 @@ ESTRUCTURA ORGÁNICA. Pertenecen a la estructura orgánica de la Secretaría:
 
 5\. El Coro Infantil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LAS FUNCIONES DE LA SECRETARÍA. Para el cumplimiento de sus objetivos, la Secretaría tiene las siguientes funciones:
 
@@ -1118,39 +1118,39 @@ XX. Ejecutar, celebrar y suscribir contratos, convenios, y toda clase de actos j
 
 XXI. En general, todas aquellas necesarias para el cumplimiento de sus objetivos y funciones que se señalen en la presente ley y las que le confieran otras disposiciones legales aplicables.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA EN EL DESARROLLO CULTURAL. La Secretaría tendrá facultades para elaborar y, en su caso, supervisar y autorizar anualmente los anexos y expedientes técnicos de los convenios estatales de desarrollo, para todos aquellos capítulos relacionados con la cultura en los aspectos de equipamiento, proyectos especiales, promoción, fomento y construcción de obra pública destinada al servicio cultural, así como para la restauración de obras artísticas y del patrimonio arquitectónico e histórico del Estado.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA COMO GUARDIÁN DE LOS BIENES CULTURALES. La Secretaría establecerá y mantendrá activo el registro e inventario de bienes y recursos culturales del estado.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA COMO ENTIDAD NORMATIVA. La Secretaría es la entidad normativa técnica en materia de educación cultural y artística en el estado, en estrecha coordinación y vinculación con las autoridades federales y estatales correspondientes, con las instituciones de educación superior del estado y del país y con todas las instancias nacionales e internacionales, cuyos objetivos sean afines.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA COMO PROMOTOR DEL DESARROLLO CULTURAL. La Secretaría llevará a cabo acciones que, conforme a sus programas y partidas presupuestales aprobadas, tiendan a otorgar reconocimientos, estímulos y becas que impulsen el desarrollo cultural.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 ###### ARTÍCULO 116.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA SECRETARÍA COMO PROMOTORA DE LA IDENTIDAD. La Secretaría promoverá la difusión de tradiciones y valores estatales, regionales y nacionales que fortalezcan la identidad como coahuilenses y como mexicanos.
 
-*DEROGADO, P.O. 26 DE SEPTIEMBRE DE 2017*
-
 #### CAPÍTULO SEGUNDO · LOS ÓRGANOS DEL INSTITUTO
+
+*DEROGADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 ###### ARTÍCULO 117.
 
@@ -1212,39 +1212,39 @@ LA SECRETARÍA COMO PROMOTORA DE LA IDENTIDAD. La Secretaría promoverá la difu
 
 (DEROGADO, P.O. 26 DE SEPTIEMBRE DE 2017)
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
-
 #### CAPÍTULO CUARTO · LA PROTECCIÓN DE LOS DERECHOS CULTURALES
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2006*
 
 ###### ARTÍCULO 131.
 
-LA SECRETARÍA COMO PROTECTORA DE LOS DERECHOS CULTURALES. La Secretaría, a través de sus instancias facultadas para ello, conocerá las quejas por violación a los derechos culturales.
-
 *REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+LA SECRETARÍA COMO PROTECTORA DE LOS DERECHOS CULTURALES. La Secretaría, a través de sus instancias facultadas para ello, conocerá las quejas por violación a los derechos culturales.
 
 ###### ARTÍCULO 132.
 
-EL DERECHO DE QUEJA. Toda persona podrá presentar ante la Secretaría, queja por presunta violación a sus derechos culturales.
-
 *REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+EL DERECHO DE QUEJA. Toda persona podrá presentar ante la Secretaría, queja por presunta violación a sus derechos culturales.
 
 ###### ARTÍCULO 133.
 
-EL PROCEDIMIENTO. La Secretaría, una vez recibida la queja señalará fecha y hora para desahogar una audiencia y pedirá un informe circunstanciado a la autoridad responsable.
-
 *REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
+EL PROCEDIMIENTO. La Secretaría, una vez recibida la queja señalará fecha y hora para desahogar una audiencia y pedirá un informe circunstanciado a la autoridad responsable.
+
 ###### ARTÍCULO 134.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
 
 LA AUDIENCIA. En la audiencia, la Secretaría le hará saber al quejoso y a la autoridad responsable las opciones probables para solucionar la queja. Si elige cualquiera de ellas, levantará el acta respectiva con el convenio o la medida conducente para resolver la queja.
 
 En caso contrario, la Secretaría emitirá una recomendación a la autoridad responsable para solucionar el conflicto.
 
-*ADICIONADO CON SUS ARTICULADOS, P.O.18 DE ENERO DE 2013*
-
 ### TÍTULO QUINTO · EL CONSEJO DE CULTURA.
+
+*ADICIONADO CON SUS ARTICULADOS, P.O.18 DE ENERO DE 2013*
 
 #### CAPÍTULO ÚNICO · DE LAS ATRIBUCIONES, INTEGRACIÓN Y FUNCIONAMIENTO DEL CONSEJO DE CULTURA.
 

@@ -331,9 +331,9 @@ Las licencias deberán refrendarse cada ejercicio fiscal en los términos del ar
 
 Refrendo de las licencias
 
-*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 15.
+
+*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Los titulares de las licencias que se encuentren vigentes deberán refrendarlas dentro de los primeros tres meses de cada ejercicio fiscal.
 
@@ -347,9 +347,9 @@ En caso de que los titulares de las licencias no realicen el trámite de refrend
 
 Determinación del tipo de licencia
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 El SATEG determinará el tipo de licencia que le corresponda de conformidad con las actividades que los solicitantes tengan registradas ante las autoridades fiscales federales y estatales, así como las señaladas en la constancia de factibilidad que emita el ayuntamiento; los elementos de la verificación de la ubicación y condiciones que guarden las instalaciones del establecimiento; y los datos que los solicitantes proporcionen en el cuestionario que el SATEG proporcione en el medio que determine para presentar las solicitudes de licencias.
 
@@ -443,9 +443,9 @@ En los términos del párrafo que antecede, los titulares del permiso global deb
 
 De conformidad con el artículo 49, fracción VIII del Código Fiscal del Estado de Guanajuato, los titulares de los permisos eventuales globales a que hace referencia el primer párrafo del presente artículo, aún y cuando no realicen actividades reguladas por la presente Ley, deberán manifestar de forma expresa en la solicitud de que se trate, que es su voluntad asumir la responsabilidad solidaria respecto de las obligaciones fiscales por cada uno de las personas físicas o morales que pretendan desarrollar las actividades de producir o almacenar y, enajenar bebidas alcohólicas, al amparo del permiso eventual global que se les otorgue.
 
-*ARTICULO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Bis.
+
+*ARTICULO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Permisos provisionales
 
@@ -455,9 +455,9 @@ El permiso señalado en este artículo es intransferible, se entregará en forma
 
 El otorgamiento de un permiso provisional no constituye un derecho adquirido para la obtención de una licencia.
 
-*ARTICULO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Ter.
+
+*ARTICULO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Vigencia de los permisos provisionales
 
@@ -469,9 +469,9 @@ Una vez fenecida la vigencia del permiso provisional de que se trate se tendrá 
 
 Los permisos provisionales se otorgarán por una única ocasión para el mismo contribuyente o establecimiento.
 
-*ARTICULO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Quáter.
+
+*ARTICULO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Tarifa de los permisos provisionales
 
@@ -493,9 +493,9 @@ Las tarifas base y excedentes señaladas en el presente artículo se establecer�
 
 #### Capítulo III · Requisitos
 
-*SECCIÓN ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
-
 ##### Sección I · Licencias
+
+*SECCIÓN ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
 Requisitos
 
@@ -715,9 +715,9 @@ Para el otorgamiento de los permisos previstos en esta Ley, se sujetará al proc
 
 Modificaciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE SEPTIEMBRE DE 2021*
 
 El SATEG podrá autorizar la modificación de domicilio, de titular o de modalidades complementarias, para lo cual, su titular deberá dar cumplimiento a lo establecido en los artículos 20 y 21 de esta Ley.
 
@@ -891,9 +891,9 @@ XIII. Exhibir las declaraciones relacionadas con el Impuesto a la Venta Final de
 
 Prohibiciones de las personas físicas o morales
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 31.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Son prohibiciones de las personas físicas o morales que realizan actividades materia de la presente Ley, las siguientes:
 
@@ -1023,9 +1023,9 @@ En caso de que la persona con quien se practica la visita de inspección o verif
 
 Infracciones de la Ley
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Son infracciones a las disposiciones de esta Ley las que a continuación se señalan y a cada una se impondrá multa en términos del valor diario de la Unidad de Medida y Actualización, conforme a lo siguiente:
 
@@ -1293,17 +1293,17 @@ P.O. 24 DE SEPTIEMBRE DE 2021)
 
 #### Capítulo Único
 
-*ADICIONADO, P.O. 24 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 48.
+
+*ADICIONADO, P.O. 24 DE SEPTIEMBRE DE 2021*
 
 Presentación de denuncia ciudadana
 
 Cualquier persona podrá presentar denuncia cuando observe el incumplimiento de las obligaciones y prohibiciones establecidas en los artículos 30 y 31 de la presente Ley.
 
-*ADICIONADO, P.O. 24 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 49.
+
+*ADICIONADO, P.O. 24 DE SEPTIEMBRE DE 2021*
 
 Recepción de denuncia ciudadana
 
@@ -1311,9 +1311,9 @@ El SATEG, así como los ayuntamientos, en términos de los convenios celebrados 
 
 Se procurará que dichos medios faciliten la presentación de la denuncia ciudadana, por lo que deben considerar los medios electrónicos o digitales a su alcance.
 
-*ADICIONADO, P.O. 24 DE SEPTIEMBRE DE 2021*
-
 ###### Artículo 50.
+
+*ADICIONADO, P.O. 24 DE SEPTIEMBRE DE 2021*
 
 Protección de datos personales del denunciante
 

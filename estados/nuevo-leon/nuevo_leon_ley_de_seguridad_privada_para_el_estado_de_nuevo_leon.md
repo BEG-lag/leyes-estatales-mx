@@ -19,9 +19,9 @@ congress_last_reform: '2026-04-22'
 
 #### Capítulo Único · Prevenciones Generales
 
-*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
 
 La presente Ley tiene por objeto regular las actividades y prestación de servicios de seguridad privada en todas sus modalidades en el territorio del Estado, así como la infraestructura, equipo e instalaciones inherentes a las mismas en el ámbito de competencia del Estado de Nuevo León.
 
@@ -33,9 +33,9 @@ Los servicios se prestarán tomando en cuenta los principios de legalidad, objet
 
 Sus disposiciones son de orden público e interés social y de observancia general en todo el territorio estatal.
 
-*ADICIONADO, P.O. 04 DE OCTUBRE DE 2023*
-
 ###### Artículo 1 BIS.
+
+*ADICIONADO, P.O. 04 DE OCTUBRE DE 2023*
 
 Es responsabilidad del Estado de Nuevo León a través de la Secretaría de Seguridad controlar, supervisar y vigilar que las actividades y servicios de seguridad privada, se lleven a cabo con apego a la normatividad aplicable en la materia, así como a las políticas, programas y estrategias diseñadas por la administración pública del Estado.
 
@@ -115,9 +115,9 @@ VI.- La consolidación de un régimen que privilegie la función preventiva, a f
 
 VII.- Procurar políticas, lineamientos y acciones, mediante la suscripción de convenios con las autoridades competentes de la Federación, los Estados y Municipios, para la mejor organización, funcionamiento, regulación y control de los servicios de seguridad privada.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 En todo lo no previsto por la presente Ley, será aplicable en forma supletoria, la Ley de Seguridad Pública del Estado de Nuevo León.
 
@@ -131,9 +131,9 @@ Los prestadores de servicios de seguridad privada son auxiliares a la función d
 
 La autorización obtenida para funcionar como prestador de servicios de seguridad privada, no faculta para realizar investigaciones, intervenir o interferir en asuntos que sean competencia del Ministerio Público u instituciones de seguridad pública, aún en los lugares o áreas de trabajo del personal operativo, en caso de que sucedan hechos que ameriten la intervención de la autoridad, la función de dicho personal operativo cesará en cuanto hagan acto de presencia los Agentes del Ministerio Público o instituciones policiales.
 
-*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
 
 No se podrá prestar el servicio de seguridad privada sin el registro y la autorización correspondiente por parte de la Secretaría; las personas físicas o morales que sin haberlos obtenido proporcionen el servicio en cualquiera de sus modalidades serán sancionados en los términos previstos en esta Ley y su Reglamento, sin perjuicio de la responsabilidad civil y penal que pudiere resultar.
 
@@ -197,9 +197,9 @@ IV.- La verificación del cumplimiento a la normatividad federal y estatal.
 
 La Secretaría, implementará y mantendrá actualizado un Registro Estatal con la información necesaria para la supervisión, control, vigilancia y evaluación de los prestadores de servicios, su personal, armamento y equipo, mismo que constituirá un sistema de consulta y acopio de información integrado por una base de datos suministrado por el prestador de servicios y las autoridades competentes.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría será responsable de la guarda, custodia y reserva de la información inscrita en el Registro Estatal de Empresas, Personal y Equipo de Seguridad Privada, de acuerdo con las normas jurídicas establecidas en la presente Ley. La información contenida en dicho Registro se considerará como confidencial para los fines de la Ley de Transparencia y Acceso a la Información Pública.
 
@@ -433,9 +433,9 @@ Este requisito no aplicará tratándose de los Municipios.
 
 #### Capítulo V · De la Capacitación
 
-*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
 
 Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá llevarse a cabo en la Universidad de Ciencias de la Seguridad. El Reglamento establecerá los tiempos, formas y plazos para ello, otorgándose dicha capacitación como mínimo de forma trimestral.
 
@@ -447,9 +447,9 @@ La capacitación que se imparta será acorde a las modalidades en que se autoric
 
 La Dirección podrá concertar acuerdos con los prestadores de servicios para la instrumentación y modificación a sus planes y programas de capacitación y adiestramiento.
 
-*ADICIONADO, P.O. 22 DE ABRIL DE 2026*
-
 ###### Artículo 29 BIS.
+
+*ADICIONADO, P.O. 22 DE ABRIL DE 2026*
 
 Como base del programa de capacitación, los prestadores de servicios procurarán brindar las capacitaciones siguientes:
 
@@ -471,9 +471,9 @@ El prestador de servicios deberá registrar ante la Dirección los planes y prog
 
 #### Capítulo Único · De las Obligaciones de los Prestadores de Servicios de Seguridad Privada
 
-*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 04 DE OCTUBRE DE 2023*
 
 Son obligaciones de los prestadores de servicios:
 

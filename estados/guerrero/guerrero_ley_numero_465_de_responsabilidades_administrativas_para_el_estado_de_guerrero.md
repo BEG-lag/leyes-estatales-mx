@@ -544,9 +544,9 @@ Será obligación del jefe inmediato determinar y comunicarle al servidor públi
 
 Será responsable de contratación indebida el servidor público que autorice cualquier tipo de contratación, así como la selección, nombramiento o designación, de quien se encuentre impedido por disposición legal o inhabilitado por resolución de autoridad competente para ocupar un empleo, cargo o comisión en el servicio público o inhabilitado para realizar contrataciones con los entes públicos, siempre que en el caso de las inhabilitaciones, al momento de la autorización, éstas se encuentren inscritas en el Sistema Estatal de Servidores Públicos.
 
-*ADICIONADO, P.O. EDICIÓN No. 78 ALCANCE VI, 29 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 59 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 78 ALCANCE VI, 29 DE SEPTIEMBRE DE 2026*
 
 Incurre en nepotismo, el servidor público que, valiéndose de las atribuciones o facultades de su empleo, cargo o comisión, directa o indirectamente, designe, nombre o intervenga para que se contrate como personal de confianza, estructura, base o por honorarios en el ente público en que ejerza sus funciones, a personas con las que tenga lazos de parentesco por consanguinidad hasta el cuarto grado, de afinidad hasta el segundo grado, o vínculos de matrimonio y concubinato.
 
@@ -578,15 +578,15 @@ III. Revelen la identidad de un denunciante anónimo protegido bajo los precepto
 
 Para efectos de la fracción anterior, los servidores públicos que denuncien una falta administrativa grave o faltas de particulares, o sean testigos en el procedimiento, podrán solicitar medidas de protección que resulten razonables. La solicitud deberá ser evaluada y atendida de manera oportuna por el ente público donde presta sus servicios el denunciante.
 
-*ADICIONADO, P.O. EDICIÓN No. 93, DE FECHA VIERNES 27 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 64 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 93, DE FECHA VIERNES 27 DE NOVIEMBRE DE 2020*
 
 Serán responsables el, la o los servidores públicos que obstruyan, impidan o se nieguen a realizar el proceso de entrega recepción, así como ocultar o no proporcionar la información correspondiente señalada en la Ley número 213 de Entrega Recepción de las Administraciones Públicas del Estado y Municipios de Guerrero.
 
-*ADICIONADO, P.O. EDICIÓN No. 34 ALCANCE II, MARTES 29 DE ABRIL DE 2025*
-
 ###### Artículo 64 Ter.
+
+*ADICIONADO, P.O. EDICIÓN No. 34 ALCANCE II, MARTES 29 DE ABRIL DE 2025*
 
 Incurrirán en falta administrativa grave las personas servidoras públicas que, estando obligada a ello, omitan enterar las aportaciones de seguridad social que hayan sido retenidas a las personas trabajadoras al servicio del Estado, en los términos y condiciones establecidos por las leyes laborales y de seguridad social aplicables.
 

@@ -90,9 +90,9 @@ DE ABRIL DE 2026)
 
 #### Capítulo I · (SIC) Bases y criterios objetivos para la determinación de las remuneraciones.
 
-*REFORMADO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07 DE ABRIL DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07 DE ABRIL DE 2026*
 
 La remuneración de las personas servidoras públicas del Estado de Guerrero, se determinará con sujeción a los principios de adecuación, irrenunciabilidad, proporcionalidad, equidad, igualdad, transparencia, desempeño, fiscalización y rendición de cuentas, conforme a las bases siguientes:
 
@@ -168,9 +168,9 @@ DE ABRIL DE 2026)
 
 #### Capítulo II · (SIC) Tabuladores y estructura del sistema de remuneraciones
 
-*REFORMADO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07 DE ABRIL DE 2026*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07 DE ABRIL DE 2026*
 
 La remuneración de las personas servidoras públicas se determinará anualmente en el Presupuesto de Egresos del Estado y, en su caso, en los presupuestos de egresos de los municipios y demás entes públicos, con base en los estudios técnicos y lineamientos emitidos por el Comité Técnico de Remuneraciones del Estado, y deberá observar lo siguiente:
 
@@ -240,9 +240,9 @@ V. En el ámbito municipal, los ayuntamientos deberán elaborar y aprobar sus ta
 
 Procedimiento para la programación y presupuestación de remuneraciones (SIC)
 
-*REFORMADO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07 DE ABRIL DE 2026*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07 DE ABRIL DE 2026*
 
 Durante el procedimiento de programación y presupuestación establecido en la legislación estatal en materia de presupuesto y contabilidad gubernamental, los Poderes Legislativo, Ejecutivo y Judicial, los organismos constitucionales autónomos, los entes públicos con autonomía técnica o de gestión y los municipios deberán observar, al integrar sus proyectos de presupuesto, lo siguiente:
 
@@ -326,9 +326,9 @@ Los conceptos descritos en el párrafo precedente no se hacen extensivos a favor
 
 Las remuneraciones, incluyendo prestaciones o beneficios económicos, establecidas en contratos colectivos de trabajo, contratos ley o condiciones generales de trabajo que por mandato de la ley que regula la relación jurídico laboral se otorgan a los servidores públicos que ocupan puestos de los niveles descritos en el párrafo anterior se fijan en un capítulo específico de dichos instrumentos y se incluyen en los tabuladores respectivos. Tales remuneraciones sólo se mantienen en la medida en que la remuneración total del servidor público no excede los límites máximos previstos en el artículo 127 de la Constitución Federal y el Presupuesto de Egresos del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 68, DE FECHA MARTES 24 DE AGOSTO DE 2021*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. EDICIÓN No. 68, DE FECHA MARTES 24 DE AGOSTO DE 2021*
 
 No se autorizará a ningún servidor público, la contratación con cargo al erario, de seguros privados de separación individualizada o colectiva, gastos médicos o de vida.
 

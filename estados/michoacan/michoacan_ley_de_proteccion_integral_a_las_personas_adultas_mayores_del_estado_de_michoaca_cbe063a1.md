@@ -283,17 +283,17 @@ XXXVIII. A demandarles alimentos a su familia en los términos del Código Famil
 
 XXXIX. Las demás que le confiera esta Ley y otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2023*
-
 ###### ARTÍCULO 9 Bis.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2023*
 
 Las personas adultas mayores tienen derecho a vivir en un entorno seguro y libre de cualquier tipo de violencia o maltrato, así como a recibir un trato digno, ser respetadas y valoradas sin discriminación.
 
 Para efectos de la presente ley, la violencia comprenderá, de manera enunciativa más no limitativa, cualquier acción u omisión cometida por personas particulares o personas servidoras públicas que le cause un daño físico, psicológico, sexual o institucional a una persona mayor. También se entenderá por violencia el abuso económico, financiero o patrimonial, la explotación laboral, el maltrato institucional, abandono a su persona, el perjuicio o la destrucción de sus bienes personales o la negligencia en sus cuidados.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2023*
-
 ###### ARTÍCULO 9 Ter.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2023*
 
 Se entenderá por violencia contra las personas adultas mayores cualquier acción u omisión que se genere tanto en el ámbito privado como en el público, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte.
 
@@ -313,9 +313,9 @@ VI. La violencia institucional. Son todos aquellos actos, procedimientos u omisi
 
 VII. Cualquier otra forma análoga que lesione o sea susceptible de dañar la dignidad, integridad o libertad de las personas adultas mayores.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2023*
-
 ###### ARTÍCULO 9 Quater.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2023*
 
 A fin de eliminar toda forma de violencia contra las personas adultas mayores, las autoridades pertenecientes a los Poderes Públicos, organismos autónomos y municipios del Estado, en el ámbito de sus respectivas competencias, deberán realizar todas las acciones necesarias, para erradicar el maltrato y la violencia.
 
@@ -497,13 +497,13 @@ XXI. Fomentar en la población estudiantil y el profesorado una cultura de respe
 
 XXII. Las demás que le confiera esta Ley y otras disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 4 DE DICIEMBRE DE 2020*
-
 ##### SECCIÓN V · DE LA SECRETARÍA DE DESARROLLO SOCIAL Y HUMANO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 4 DE DICIEMBRE DE 2020*
 
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
 
 Corresponde a la Secretaría de Desarrollo Social y Humano en el Estado en materia de adultos mayores las siguientes atribuciones:
 
@@ -617,13 +617,13 @@ IX. Fomentar la creación de empleos permanentes así como temporales, en los cu
 
 X. Las demás que le confiera esta Ley y otras disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE AGOSTO DE 2019*
-
 ##### SECCIÓN VIII · DE LA FISCALÍA GENERAL DEL ESTADO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE AGOSTO DE 2019*
 
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Corresponde a la Fiscalía General del Estado a través de la Fiscalía Especializada para la Atención del Delito de Violencia Familiar y las áreas afines a la atención de las personas adultas mayores las siguientes atribuciones:
 
@@ -713,15 +713,15 @@ XXXII. Vigilar que las instituciones públicas y privadas presten a las personas
 
 XXXIII. Las demás que le confiera esta Ley y otras disposiciones aplicables.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 2 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN X · (SIC)
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 2 DE SEPTIEMBRE DE 2022*
 
 PROCURADURÍA DE LA DEFENSA Y REPRESENTACIÓN DEL ADULTO MAYOR
 
-*ADICIONADO, P.O. 2 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 19 Bis.
+
+*ADICIONADO, P.O. 2 DE SEPTIEMBRE DE 2022*
 
 La Procuraduría de la Defensa y Representación del Adulto Mayor, es un órgano especializado del DIF, contará con autonomía técnica y de gestión, tendrá como objetivo, la atención a las personas adultas mayores en situación de riesgo o desamparo, sus atribuciones son:
 
@@ -769,9 +769,9 @@ XXI. Realizar campañas de sensibilización en coordinación con la Delegación 
 
 XXII. Las demás que le confiera esta Ley y otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 2 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 19 Ter.
+
+*ADICIONADO, P.O. 2 DE SEPTIEMBRE DE 2022*
 
 El titular de la Procuraduría, será nombrado y removido por el Gobernador del Estado y tendrá las siguientes atribuciones:
 
@@ -841,9 +841,9 @@ VIII. Incluir dentro del presupuesto de egresos municipal los recursos necesario
 
 IX. Vigilar en la esfera de su competencia, el cumplimiento de la presente Ley, así como de las demás disposiciones legales y reglamentarias aplicables en esta materia.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2022*
 
 Cada Gobierno Municipal dentro del DIF, deberá contar con un CEMAIPAM, el cual en su estructura orgánica tendrá una Dirección, un área de atención médica, psicológica, jurídica y de orientación para la asistencia social.
 
@@ -889,27 +889,27 @@ XII. Las atribuciones que se establecen para la Procuraduría de Protección y R
 
 XIII. Las demás que le confiera esta Ley y otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 24 Bis.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2021*
 
 Las instalaciones de las estancias, casas hogar, albergues, y centros de atención integral, deberán contar con las áreas y especificaciones que establezcan las Normas Oficiales Mexicanas vigentes emitidas en la materia, y las mejores prácticas y los más altos estándares internacionales de protección de los derechos humanos fundamentales de las personas adultas mayores, teniendo la obligación de adoptar las medidas de ajustes razonables y apoyo que cada situación requiera, así como una visión de acceso universal y de plena inclusión, que garantice su independencia, integridad e intimidad.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 24 Ter.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2021*
 
 Las estancias, casas hogar, albergues y centros de atención integral, deberán someterse a las inspecciones que lleve a cabo la Dirección de Protección Civil y a las visitas anuales que lleve a cabo la Comisión Estatal de los Derechos Humanos para vigilar el respeto a los derechos humanos de las personas adultas mayores residentes y usuarios; así como contar con los dispositivos, equipamientos y el suficiente personal interdisciplinar capacitado para prodigar un trato digno y respetuoso de la autonomía e independencia de las personas adultas mayores, que logre un ambiente de seguridad y salubridad, cumpliendo en todo momento de forma puntual con las observaciones y recomendaciones que al efecto se emitan de conformidad con la Ley de la materia.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 24 Quater.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2021*
 
 Las estancias, casas hogar, albergues y centros de atención integral, deberán contar con material suficiente de primeros auxilios para atender cualquier contingencia que se suscite, así como con equipos multidisciplinares de especialistas en geriatría, gerontología, psicología, terapia ocupacional, nutrición y cuidados paliativos.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 24 Quinquies.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2021*
 
 Las estancias, casas hogar, albergues y centros de atención integral deberán de contar, como mínimo, con el siguiente personal:
 
@@ -935,9 +935,9 @@ X. Intendente; y,
 
 XI. Vigilante, las 24 horas.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 24 Sexies.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2021*
 
 Las estancias, casas hogar, albergues y centros de atención integral, que brinden servicios de manera temporal a las personas adultas mayores, deberán de contar preferentemente con el siguiente personal:
 
@@ -957,9 +957,9 @@ VII. Cuidador (los necesarios para atender a los ingresados de forma adecuada y 
 
 VIII. Vigilante, las 24 horas.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2021*
-
 ###### ARTÍCULO 24 Septies.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2021*
 
 Independientemente de las profesiones u oficios a los que hacen referencia los artículos 24 quinquies y 24 sexies, para formar parte del personal laboral de las estancias, casas hogar, albergues y centros de atención integral, es obligatorio que la persona cumpla con cada uno de los requisitos siguientes:
 

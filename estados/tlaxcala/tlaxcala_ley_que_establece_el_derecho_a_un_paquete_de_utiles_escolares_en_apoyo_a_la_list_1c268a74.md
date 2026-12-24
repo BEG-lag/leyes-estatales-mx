@@ -21,11 +21,11 @@ congress_last_reform: '2010-09-01'
 
 Las disposiciones de esta ley tienen por objeto establecer el derecho a un paquete de útiles escolares, por ciclo escolar a todos los alumnos de escuelas públicas del Estado, en los niveles de preescolar, primaria y secundaria.
 
+###### Artículo 2.
+
 *N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2010*
-
-###### Artículo 2.
 
 La Secretaría de Educación Pública del Estado y la Unidad de Servicios Educativos del Estado de Tlaxcala (USET), son las entidades responsables de operar el proceso de formación, adquisición, distribución y entrega del paquete de útiles escolares en apoyo a la lista oficial conforme lo dispone esta ley.
 
@@ -33,11 +33,11 @@ La Secretaría de Educación Pública del Estado y la Unidad de Servicios Educat
 
 Los alumnos inscritos en los niveles de preescolar, primaria y secundaria escolarizados en las escuelas públicas del Estado, tienen derecho a recibir gratuitamente un paquete de útiles escolares en apoyo a la lista oficial aprobada por la Secretaría de Educación Pública, en correspondencia con el ciclo escolar que inicien. La entrega del paquete de útiles escolares se realizará al momento de la entrega de los libros de texto gratuitos.
 
+###### Artículo 4.
+
 *N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2010*
-
-###### Artículo 4.
 
 El titular del Poder Ejecutivo deberá incluir en su Presupuesto de Egresos correspondiente, el monto que garantice la operación del programa de útiles escolares en apoyo a la lista oficial, a todos los alumnos inscritos en escuelas públicas del Estado en los niveles de preescolar, primaria y secundaria, incluyendo la educación indígena, los Centros de Desarrollo Infantil (CENDIS) y Estancias Infantiles dependientes del Gobierno del Estado de Tlaxcala. Así como los alumnos de educación especial inscritos en los Centros de Atención Múltiple (CAM) y las Unidades de Servicios de Apoyo a la Escuela Regular (USAER) y la que Imparte el Consejo Nacional de Fomento Educativo en la Entidad.
 
@@ -49,11 +49,11 @@ El Poder Legislativo del Estado deberá aprobar en el Presupuesto de Egresos cor
 
 En el ámbito de sus facultades el titular del Poder Ejecutivo del Estado expedirá la reglamentación del programa en el que se establezcan los requisitos y procedimientos necesarios para hacer efectivo los derechos que establece esta ley, así como los mecanismos para la evaluación y fiscalización del programa, remitiéndolos al Órgano de Fiscalización Superior del Estado.
 
+###### Artículo 7.
+
 *N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2010*
-
-###### Artículo 7.
 
 El Poder Ejecutivo, sus dependencias y funcionarios educativos de las escuelas públicas, no podrán condicionar la entrega del paquete de útiles escolares en apoyo a la lista oficial con fines políticos, económicos y sociales, que conlleven a algún tipo de discriminación.
 

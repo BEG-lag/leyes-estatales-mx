@@ -19,9 +19,9 @@ congress_last_reform: '2024-06-07'
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO P.O. 20 DE FEBRERO DE 2024*
 
 La presente Ley es de orden público y de observancia general en todo el Estado de San Luis Potosí, y tiene por objeto establecer los principios y bases generales para la organización y conservación, administración y preservación homogénea de los archivos en posesión de cualquier autoridad, entidad, órgano y organismo del Estado, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad de la entidad federativa y los municipios, así como determinar las bases de organización y funcionamiento del Sistema Estatal de Archivos.
 
@@ -311,11 +311,11 @@ Los servidores públicos que deban elaborar un acta de entrega-recepción al sep
 
 El patrimonio documental en poder de los sujetos obligados, cuyas unidades administrativas hayan sido modificadas o extinguidas, deberá pasar a aquéllas que asuman sus atribuciones, para su administración y preservación.
 
+###### ARTÍCULO 19.
+
 *REFORMADA P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 19.
 
 Tratándose de la liquidación o extinción de un sujeto obligado, será obligación del liquidador remitir copia del inventario de los expedientes del fondo que se resguardará, al Archivo General del Estado, así como al Archivo Histórico del Estado.
 
@@ -499,11 +499,11 @@ Los responsables de los archivos históricos deben contar con los conocimientos,
 
 El Archivo Histórico del Estado en coordinación con el Consejo, será el encargado de guiar y brindar apoyo en los procesos archivísticos, a los archivos históricos de los demás sujetos obligados.
 
+###### ARTÍCULO 34.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 34.
 
 Los sujetos obligados que no cuenten con archivo histórico deberán promover su creación o establecimiento, mientras tanto, deberán transferir sus documentos con valor histórico al Archivo Histórico del Estado.
 
@@ -717,11 +717,11 @@ Los sujetos obligados deberán publicar en la Plataforma Nacional y Estatal, los
 
 Los sujetos obligados distintos al Poder Ejecutivo del Estado transferirán los dictámenes y actas que refiere el presente artículo a sus respectivos archivos históricos, para su conservación permanente.
 
+###### ARTÍCULO 59.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 59.
 
 Los sujetos obligados que cuenten con un archivo histórico deberán transferir los documentos con valor histórico a dicho archivo, debiéndolo informar al Archivo General del Estado, y al Archivo Histórico del Estado, en un plazo de cuarenta y cinco días naturales posteriores a la transferencia secundaria.
 
@@ -765,15 +765,15 @@ IX. Reflejar en el sistema, de manera coherente y auditable, la política de ges
 
 Los sujetos obligados desarrollarán medidas de interoperabilidad que permitan la gestión documental integral, considerando el documento electrónico, el expediente, la digitalización, el copiado auténtico y conversión; la política de firma electrónica, la intermediación de datos, el modelo de datos y la conexión a la red de comunicaciones de los sujetos obligados.
 
-*REFORMADA SU DENOMINACION, P.O. 06 DE ENERO DE 2023*
-
 ### TÍTULO CUARTO · DEL SISTEMA ESTATAL DE ARCHIVOS
+
+*REFORMADA SU DENOMINACION, P.O. 06 DE ENERO DE 2023*
 
 #### CAPÍTULO I · DE LA ORGANIZACIÓN Y FUNCIONAMIENTO
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 El Sistema Estatal es un conjunto orgánico y articulado de estructuras, relaciones funcionales, métodos, normas, instancias, instrumentos, procedimientos y servicios tendientes a cumplir con los fines de la organización y administración homogénea de los archivos de los sujetos obligados.
 
@@ -789,9 +789,9 @@ Las instancias del Sistema Estatal observarán lo dispuesto en las resoluciones 
 
 #### CAPÍTULO II · DEL CONSEJO ESTATAL DE ARCHIVOS
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 El Consejo Estatal de Archivos es el órgano de coordinación del Sistema Estatal, que estará integrado por:
 
@@ -953,9 +953,9 @@ V. Publicar en su portal electrónico las determinaciones y resoluciones general
 
 VI. Las demás que le otorga esta Ley y otras disposiciones aplicables.
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 El Consejo Estatal de Archivos, para el cumplimiento de sus atribuciones, podrá crear comisiones de carácter permanente o temporal, que se organizarán de conformidad con lo dispuesto en las disposiciones jurídicas que al efecto emita.
 
@@ -969,11 +969,11 @@ Los miembros de las comisiones no recibirán emolumento, ni remuneración alguna
 
 #### CAPÍTULO III · DE LOS ARCHIVOS PRIVADOS
 
+###### ARTÍCULO 73.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 73.
 
 Las personas físicas y morales, propietarios o poseedores de documentos o archivos considerados de interés público, deberán garantizar su conservación, preservación y acceso, en términos de la Ley General de Archivos, esta Ley y demás disposiciones aplicables. Asimismo, los particulares podrán solicitar al Archivo General del Estado, y al Archivo Histórico del Estado, asistencia técnica en materia de gestión documental y administración de archivos. Se consideran de interés público los documentos o archivos cuyo contenido resulte de importancia o de relevancia para el conocimiento de la historia estatal y nacional, considerando los elementos característicos del patrimonio documental de la Nación.
 
@@ -987,17 +987,17 @@ El Archivo General del Estado o el Archivo Histórico del Estado, conforme a la 
 
 Los poseedores de documentos y archivos privados de interés público deberán ordenar sus acervos y restaurar los documentos que así lo ameriten, apegándose a la normatividad existente. Los archivos privados de interés público en posesión de particulares en el estado serán respetados en términos del artículo 76 de la Ley General de Archivos, para lo cual sus titulares deberán cumplir con los requisitos de conservación, preservación y acceso público.
 
+###### ARTÍCULO 75.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
 
-###### ARTÍCULO 75.
-
 En los casos de enajenación por venta de un acervo o archivos privados de interés público, propiedad de un particular, el particular que pretenda trasladar el dominio deberá notificar por escrito al Archivo General del Estado y al Archivo Histórico del Estado, para que éstos manifiesten en un plazo de veinte días hábiles su interés de adquirirlo, en cuyo caso contará con un derecho preferente respecto de los demás compradores. La omisión en la notificación por parte del particular será causa de nulidad de la operación de traslado de dominio y podrá expropiarse el acervo o documento objeto de la misma en términos de la normatividad aplicable.
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTERGAN P.O. 06 DE ENERO DE 2023*
-
 #### CAPÍTULO IV · DEL REGISTRO ESTATAL DE ARCHIVOS
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTERGAN P.O. 06 DE ENERO DE 2023*
 
 ###### ARTÍCULO 76.
 
@@ -1025,9 +1025,9 @@ El Gobierno del Estado deberá crear y administrar un Fondo de Apoyo Económico 
 
 El Gobierno del Estado podrá otorgar subsidios a los Fondos de Apoyo Económico para los archivos municipales en términos de las disposiciones aplicables y conforme a los recursos que, en su caso, sean previstos y aprobados en el Presupuesto de Egresos del Estado del Ejercicio Fiscal que corresponda.
 
-*DEROGADO, CON EL ARTICULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
-
 #### CAPÍTULO VI · DEL CONSEJO TÉCNICO Y CIENTÍFICO ARCHIVÍSTICO
+
+*DEROGADO, CON EL ARTICULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 81 BIS.
 
@@ -1067,69 +1067,69 @@ IV. Dar seguimiento a las acciones que surjan como consecuencia del incumplimien
 
 Los sujetos obligados deberán coadyuvar con el Consejo Estatal de Archivos, en un marco de respeto de sus atribuciones, para promover acciones coordinadas que tengan como finalidad la protección del patrimonio documental de la Entidad.
 
+###### ARTÍCULO 87.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 87.
 
 El Archivo General del Estado y el Archivo Histórico del Estado podrán recibir documentos de archivo de los sujetos obligados en comodato para su estabilización.
 
+###### ARTÍCULO 88.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 88.
 
 En los casos en que el Archivo General del Estado o el Archivo Histórico del Estado considere que los archivos privados de interés público se encuentren en peligro de destrucción, desaparición o pérdida, deberán establecer mecanismos de coordinación con las autoridades pertinentes, a fin de determinar las vías aplicables para su rescate.
 
+###### ARTÍCULO 89.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 89.
 
 En términos del artículo 92 de la Ley General de Archivos, para el caso de que los archivos privados de interés público sean objeto de expropiación, el Archivo General del Estado y el Archivo Histórico del Estado designarán cada uno un representante para que formen parte del Consejo que deba emitir la opinión técnica sobre la procedencia de la expropiación.
 
+###### ARTÍCULO 90.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 90.
 
 Las autoridades estatales y municipales, deberán coordinarse con el Archivo General del Estado y con el Archivo Histórico del Estado para la realización de las acciones conducentes a la conservación de los archivos, cuando la documentación o actividad archivística de alguna región esté en peligro o haya resultado afectada por fenómenos naturales o cualquiera de otra índole, que pudieran dañarlos o destruirlos.
 
 #### CAPÍTULO II · DEL PATRIMONIO DOCUMENTAL DEL ESTADO EN POSESIÓN DE PARTICULARES
 
+###### ARTÍCULO 91.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 91.
 
 Los particulares en posesión de documentos de archivo que constituyan patrimonio documental del Estado, podrán custodiarlos, siempre y cuando apliquen las medidas técnicas, administrativas, ambientales o tecnológicas para la conservación y divulgación de los archivos, conforme los criterios que emita de acuerdo con la materia de su competencia el Archivo General del Estado o el Archivo Histórico del Estado, y el Consejo Estatal de Archivos, o que emanen de esta Ley y la demás normativa aplicable.
 
+###### ARTÍCULO 92.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 92.
 
 Los particulares en posesión de documentos de archivo que constituyan patrimonio documental del Estado al formar parte del patrimonio documental del Estado podrán restaurarlos, previa autorización y bajo la supervisión del Archivo General del Estado y del Archivo Histórico del Estado y, en su caso del Consejo Estatal de Archivos, en términos de la normativa aplicable.
 
+###### ARTÍCULO 93.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 93.
 
 El Archivo General del Estado y el Archivo Histórico del Estado deberán coadyuvar con el Archivo General de la Nación cuando se trate de recuperar la posesión del documento de archivo que constituya patrimonio documental del Estado y que así mismo forme parte del patrimonio documental de la Nación.
 
+###### ARTÍCULO 94.
+
 *REFORMADO P.O. 06 DE ENERO DE 2023*
 
 *REFORMADO P.O. 20 DE FEBRERO DE 2024*
-
-###### ARTÍCULO 94.
 
 Para vigilar el cumplimiento de lo establecido en el presente capítulo, el Archivo General del Estado y el Archivo Histórico del Estado de acuerdo con la materia de su competencia, podrán efectuar visitas de verificación, en los términos establecidos en las disposiciones aplicables.
 
@@ -1159,29 +1159,29 @@ IV. Promover la celebración de convenios y acuerdos en materia archivística, c
 
 Los usuarios de los archivos deberán respetar las disposiciones aplicables para la consulta y conservación de los documentos.
 
-*REFORMADA SU DENOMINACION.O. 20 DE FEBRERO DE 2024*
-
 ### TÍTULO SEXTO · DEL ARCHIVO GENERAL DEL ESTADO
 
 *REFORMADA SU DENOMINACION.O. 20 DE FEBRERO DE 2024*
 
 #### CAPÍTULO I · DE SU NATURALEZA JURÍDICA, ATRIBUCIONES Y ORGANIZACIÓN
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
+*REFORMADA SU DENOMINACION.O. 20 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 98 BIS.
 
-El Archivo General del Estado es un organismo descentralizado no sectorizado, con personalidad jurídica y patrimonio propio, con autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objeto y fines.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2024*
+
+El Archivo General del Estado es un organismo descentralizado no sectorizado, con personalidad jurídica y patrimonio propio, con autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objeto y fines.
 
 ###### ARTÍCULO 98 TER.
 
-El Archivo General del Estado es la entidad especializada en materia de archivos, que tiene por objeto promover la organización y administración homogénea de archivos, preservar, incrementar y difundir el patrimonio documental del Estado, con el fin de salvaguardar la memoria del Estado de corto, mediano y largo plazo; así como contribuir a la transparencia y rendición de cuentas.
-
 *ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
+El Archivo General del Estado es la entidad especializada en materia de archivos, que tiene por objeto promover la organización y administración homogénea de archivos, preservar, incrementar y difundir el patrimonio documental del Estado, con el fin de salvaguardar la memoria del Estado de corto, mediano y largo plazo; así como contribuir a la transparencia y rendición de cuentas.
+
 ###### ARTÍCULO 98 QUÁTER.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 Para el cumplimiento de su objeto, el Archivo General del Estado tiene las siguientes atribuciones:
 
@@ -1243,15 +1243,15 @@ XXVIII. Organizar y participar en eventos nacionales e internacionales en la mat
 
 XXIX. Las demás establecidas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 98 QUINQUIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 Las relaciones laborales entre el Archivo General del Estado y sus trabajadores deben sujetarse a lo dispuesto en el Apartado B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y las demás disposiciones jurídicas aplicables.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 98 SEXIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 Para el cumplimiento de su objeto, el Archivo General del Estado contará con los siguientes órganos:
 
@@ -1267,13 +1267,13 @@ IV. Las estructuras administrativas establecidas en su Estatuto Orgánico.
 
 El Consejo Técnico operará conforme a los lineamientos emitidos por el Órgano de Gobierno.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2024*
-
 #### CAPÍTULO II · DE LA JUNTA DE GOBIERNO
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 98 SEPTIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 La Junta de Gobierno es el órgano colegiado de administración del Archivo General del Estado, con atribuciones para:
 
@@ -1283,9 +1283,9 @@ II. Emitir los lineamientos para el funcionamiento del Consejo Técnico, y
 
 III. Las demás previstas en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 98 OCTIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 La Junta de Gobierno estará integrada por la persona titular de las instancias siguientes:
 
@@ -1307,13 +1307,13 @@ Por acuerdo de la Junta de Gobierno, podrá invitarse a sus sesiones, a represen
 
 Las personas integrantes de la Junta de Gobierno no percibirán remuneración, compensación o emolumento por su participación en dicho órgano.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2024*
-
 #### CAPÍTULO III · DE LA DIRECCIÓN GENERAL
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 20 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 98 NONIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 La persona titular de la Dirección General será nombrada por el Gobernador del Estado y deberá cubrir los siguientes requisitos:
 
@@ -1331,9 +1331,9 @@ V. No contar con sanción de inhabilitación para desempeñar empleo, cargo o co
 
 Durante su gestión, el Director General no podrá desempeñar ningún otro empleo, cargo o comisión, con excepción de aquellos que puede desempeñar en las instituciones docentes, científicas o de beneficencia, siempre que sean compatibles con sus horarios, responsabilidades y actividades dentro del Archivo General del Estado.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 98 DECIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 La persona titular de la Dirección General, tendrá las siguientes facultades:
 
@@ -1347,21 +1347,21 @@ IV. Nombrar y remover a los servidores públicos del Archivo General del Estado,
 
 V. Las demás previstas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
-
 #### CAPÍTULO IV · DEL ÓRGANO INTERNO DE CONTROL
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 98 UNDECIES.
 
 El Archivo General del Estado contará con un órgano interno de control, que tendrá las atribuciones que establecen la Ley General de Responsabilidades Administrativas, y la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí, y demás disposiciones legales aplicables.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
-
 #### CAPÍTULO V · DEL CONSEJO TÉCNICO Y CIENTÍFICO ARCHIVÍSTICO
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 98 DUODECIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 El Archivo General del Estado contará con un Consejo Técnico que la asesorará en las materias históricas, jurídicas, de tecnologías de la información y las disciplinas afines al quehacer archivístico.
 
@@ -1377,15 +1377,15 @@ LO INTEGRAN, P.O. 20 DE FEBRERO DE 2024)
 
 #### CAPÍTULO ÚNICO
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 98 TERDECIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 El Archivo Histórico del Estado se organizará y funcionará en los términos establecido en esta Ley, su Decreto de creación y Reglamento Interno.
 
-*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 98 QUATERDECIES.
+
+*ADICIONADO P.O. 20 DE FEBRERO DE 2024*
 
 Además de las atribuciones que establece su Decreto de creación, el Archivo Histórico del Estado tiene las siguientes atribuciones:
 
@@ -1427,15 +1427,15 @@ XVIII. Proporcionar los servicios complementarios que determinen las disposicion
 
 XIX. Las demás establecidas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*REFORMADA SU DENOMINACION, P.O. 06 DE ENERO DE 2023*
-
 ### TÍTULO OCTAVO · DE LAS INFRACCIONES
+
+*REFORMADA SU DENOMINACION, P.O. 06 DE ENERO DE 2023*
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 Se consideran infracciones a la presente Ley, las siguientes:
 
@@ -1455,21 +1455,21 @@ VI. No publicar el catálogo de disposición documental, el dictamen y el acta d
 
 VII. Cualquier otra acción u omisión que contravenga lo dispuesto en la Ley General, esta Ley y demás disposiciones aplicables que de ellos deriven
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 Las infracciones administrativas a que se refiere este título o cualquier otra derivada del incumplimiento de las obligaciones establecidas en la Ley General de Archivos o en la presente Ley, cometidas por servidores públicos, serán sancionadas por la autoridad competente en términos de la ley aplicable en materia de responsabilidades administrativas de los servidores públicos, según corresponda.
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 Las infracciones administrativas cometidas por personas que no revistan la calidad de servidores públicos serán sancionadas por las autoridades que resulten competentes de conformidad con las normas aplicables.
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 La autoridad competente podrá imponer multas de diez y hasta mil quinientas veces el valor diario de la unidad de medida y actualización, e individualizará las sanciones considerando los siguientes criterios:
 
@@ -1485,9 +1485,9 @@ Se considerará reincidente al que habiendo incurrido en una infracción que hay
 
 Se considera grave el incumplimiento a las fracciones I, II, III, IV y V del artículo 99 de esta Ley; asimismo, las infracciones serán graves si son cometidas en contra de documentos que contengan información relacionada con graves violaciones a derechos humanos.
 
-*REFORMADO P.O. 06 DE ENERO DE 2023*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO P.O. 06 DE ENERO DE 2023*
 
 Las sanciones administrativas señaladas en esta Ley son aplicables sin perjuicio de la responsabilidad civil o penal de quienes incurran en ellas.
 

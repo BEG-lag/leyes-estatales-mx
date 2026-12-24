@@ -324,9 +324,9 @@ f) La reparación colectiva se entenderá como un derecho del que son titulares 
 
 Las medidas colectivas tenderán al reconocimiento y dignificación de los sujetos colectivos victimizados; la reconstrucción del proyecto colectivo de vida, y el capital social y cultural; la recuperación psicosocial de las poblaciones y grupos afectados y la promoción de la reconciliación y la cultura de la protección y promoción de los derechos humanos en las comunidades y colectivos afectados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O.25 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O.25 DE NOVIEMBRE DE 2014*
 
 En el proceso penal, las víctimas gozarán de todos los derechos consagrados en la Ley General de Víctimas y el Código Nacional de Procedimientos Penales en cada caso concreto, así como:
 
@@ -408,9 +408,9 @@ XXXI. Los demás que le otorguen esta ley y demás disposiciones aplicables.
 
 #### CAPÍTULO QUINTO · MEDIDAS DE AYUDA INMEDIATA
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 La atención inmediata es aquella brindada a una persona con la finalidad de preservar el mínimo estado de bienestar físico, psíquico, jurídico, familiar, y cualquier otro que afecte su esfera personal, y cuya ausencia al momento de ser solicitada pone en riesgo cualquiera de los estados de bienestar señalados en este párrafo.
 
@@ -420,9 +420,9 @@ La gravedad del daño sufrido por las víctimas determinará la necesidad de asi
 
 Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de mujeres, niñas, niños, adultos mayores y población indígena y comunidades afromexicanas.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Las instituciones hospitalarias públicas del Estado y de los municipios o del sector social y privado, tienen la obligación de dar atención de urgencia de manera inmediata a las víctimas que lo requieran, con independencia de su capacidad socioeconómica, nacionalidad y sin exigir condición previa para su admisión.
 
@@ -486,15 +486,15 @@ A toda víctima de violación sexual o cualquier otra conducta que afecte su int
 
 En cada uno de los organismos que brinden servicios, asistencia y atención a las víctimas, se dispondrá de personal capacitado en el tratamiento de la violencia sexual con un enfoque transversal de género.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El Gobierno Estatal, a través del Sistema Estatal de Salud Pública y en coordinación con la Comisión Estatal de Víctimas, expedirán los lineamientos para garantizar, de manera gratuita, los servicios de atención médica preoperatoria, postoperatoria, quirúrgica, hospitalaria y odontológica a que hubiese lugar de acuerdo al concepto médico y valoración, que permita atender lesiones transitorias y permanentes y las demás afectaciones de la salud física y psicológica que tengan relación causal directa con el delito cometido en contra de la víctima o con la violación a sus derechos humanos. Los servicios de salud municipales que cuenten con la infraestructura y la capacidad de prestación de servicios en la materia, se sujetarán a dichos lineamientos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 En caso de que la institución médica del Sistema Estatal de Salud a la que la víctima acuda o sea enviada no cumpla con lo señalado en los artículos anteriores y sus gastos hayan sido cubiertos por la propia víctima, la Comisión Ejecutiva, con cargo al Fondo, se los reembolsará de manera completa y expedita, teniendo dicha autoridad el derecho de repetir contra los responsables.
 
@@ -510,9 +510,9 @@ El Sistema para el Desarrollo Integral de la Familia y Protección de Derechos d
 
 El alojamiento y la alimentación se brindarán durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de emergencia y pueda retornar libremente en condiciones seguras y dignas a su hogar.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Cuando la víctima se encuentre en un lugar distinto al de su lugar de residencia y desee regresar al mismo, la Comisión Ejecutiva en coordinación con el Sistema para el Desarrollo Integral de la Familia y Protección de Derechos del Estado de Coahuila de Zaragoza, los Sistemas Municipales de Asistencia Social, la Procuraduría para Niños, Niñas y la Familia, la Secretaría de Inclusión y Desarrollo Social, la Secretaría de Salud, el Instituto Coahuilense de las Mujeres, el Instituto Coahuilense de la Juventud, la Fiscalía General del Estado, la Secretaría de Seguridad Pública, de conformidad con el Reglamento, gestionarán y pagarán los gastos correspondientes, garantizando, en todos los casos, que el medio de transporte usado por la víctima para su regreso es el más seguro y el que le cause menos trauma de acuerdo con sus condiciones.
 
@@ -544,9 +544,9 @@ Serán sancionadas administrativa, civil y penalmente, según proceda de conform
 
 En aquellos casos en que la Comisión Ejecutiva identifique la actualización de los supuestos enunciados en el párrafo que precede, realizará, de oficio la denuncia de hechos que corresponda ante la autoridad competente y le dará seguimiento. Cuando el personal implicado sea parte de la Comisión Ejecutiva, además de las sanciones civiles y penales a que haya lugar, procederá la inhabilitación de cinco a diez años para desempeñar cualquier cargo o función pública en el Estado.
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019) (REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019) (REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 La Fiscalía General de la República, emitirá los lineamientos respectivos y elaborará el Programa Estatal de Prevención y Protección de los derechos a la vida, la libertad, la integridad y la seguridad de víctimas, personas defensoras de derechos humanos y servidores públicos, teniendo en cuenta las recomendaciones que al respecto realice la Comisión Ejecutiva. El objetivo del programa será 18 desarrollar los procedimientos y mecanismos de implementación de las medidas de prevención y protección integral contemplados por la presente Ley, así como determinar los ámbitos de competencia estatal y municipal en la materia, así como las acciones de coordinación, seguimiento y monitoreo del cumplimiento de dichas acciones.
 
@@ -560,15 +560,15 @@ Cuando las mujeres soliciten protección y ésta sea aprobada, se deberán tener
 
 Las medidas de protección podrán extenderse al núcleo familiar siempre que exista amenaza contra sus derechos fundamentales a la vida, la integridad, la libertad y la seguridad personal, de acuerdo a los procedimientos establecidos en el Programa de Prevención y Protección.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Cuando la Comisión Ejecutiva, las autoridades judiciales, administrativas o el Ministerio Público, tengan conocimiento de situaciones de riesgo o de peligro inminente, remitirán de inmediato la información a la autoridad competente designada de conformidad con el Programa de Prevención y Protección, para que se inicie el procedimiento urgente que sea conducente a la protección de la víctima.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Las medidas adoptadas deberán ser acordes con la amenaza que tratan de conjurar y deberán tener en cuenta la condición de especial vulnerabilidad de las víctimas, así como respetar, en todos los casos, su dignidad y podrán consistir en el otorgamiento de los siguientes beneficios:
 
@@ -584,9 +584,9 @@ V. Las demás que establezcan esta ley, el Programa de Prevención y Protección
 
 Con el propósito de proteger a la víctima por delitos cometidos en su contra, el Ministerio Público velará porque no se ejerza coacción física o moral sobre ellas al rendir sus declaraciones en cualquier etapa del procedimiento penal.
 
-*REFORMADO, P.O.25 DE JUNIO DE 2019*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O.25 DE JUNIO DE 2019*
 
 Las dependencias y entidades de la Administración Pública Estatal y municipal, en el ámbito de su competencia, están obligadas a prestar la colaboración que les requiera la Fiscalía General de la República, para la aplicación de las Medidas de Protección previstas en esta Ley.
 
@@ -604,17 +604,17 @@ Los servidores públicos que dejen de prestar sus servicios en el Programa de Pr
 
 #### CAPÍTULO OCTAVO · MEDIDAS EN MATERIA DE ASESORÍA JURÍDICA
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Las autoridades estatales y municipales, brindarán de inmediato a las víctimas información y asesoría legal completa y clara sobre los recursos y procedimientos judiciales, administrativos o de otro tipo a los cuales ellas tienen derecho para la mejor defensa de sus intereses y satisfacción de sus necesidades, así como sobre el conjunto de derechos de los que son titulares en su condición de víctima. La Comisión Ejecutiva garantizará lo dispuesto en el presente artículo a través de la Asesoría Jurídica Estatal.
 
 La información y asesoría deberán brindarse en forma gratuita y por profesionales conocedores de los derechos de las víctimas, garantizándoles, en todo momento, un trato respetuoso de su dignidad y el acceso efectivo al ejercicio pleno y tranquilo de todos sus derechos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Además de las funciones y atribuciones que señala esta ley y el Reglamento acerca de la asesoría y representación legal, en materia penal, esta comprenderá:
 
@@ -642,9 +642,9 @@ VI. En los casos de desaparición forzada de personas y desaparición cometida p
 
 Dentro de la política de desarrollo social el Estado, tendrá la obligación de garantizar que toda víctima reciba los beneficios del desarrollo social conforme a sus necesidades, particularmente para atender a las víctimas que hayan sufrido daños graves como consecuencia del hecho victimizante.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Son derechos para el desarrollo social: la educación, la salud, la alimentación, la vivienda, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Ley para Promover la Igualdad y Prevenir la Discriminación en el Estado de Coahuila de Zaragoza.
 
@@ -728,9 +728,9 @@ Cuando se otorguen medidas de rehabilitación se dará un trato especial a los n
 
 #### CAPÍTULO DÉCIMO TERCERO · MEDIDAS DE COMPENSACIÓN
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 La compensación se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia de la violación de derechos humanos o la comisión de delitos, ambos considerados como graves, en aquellos casos en que la víctima haya sufrido daño o menoscabo a su libertad o si la víctima directa hubiera fallecido o sufrido un deterioro incapacitante en su integridad física y/o mental, incluyendo el error judicial, de conformidad con lo que establece esta Ley y el Reglamento.
 
@@ -760,9 +760,9 @@ El Reglamento establecerá el procedimiento y el monto de gasto comprobable mín
 
 La compensación a las víctimas de los delitos señaladas en el primer párrafo de éste artículo, consistirá en apoyo económico cuya cuantía tomará en cuenta la proporcionalidad del daño y los montos señalados en el artículo 50 de este ordenamiento.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Todas las víctimas de violaciones graves a los derechos humanos serán compensadas, en los términos y montos que determine la resolución que emita en su caso:
 
@@ -782,9 +782,9 @@ Cuando se trate de resoluciones judiciales que determinen la compensación a la 
 
 Sólo en caso de que no se actualicen los supuestos anteriores, se estará a lo dispuesto en el artículo 50 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 El Comité Interdisciplinario Evaluador de la Comisión Ejecutiva, determinará el pago de una compensación subsidiaria a cargo del Fondo en los términos de la presente ley, así como de las normas reglamentarias correspondientes, tomando en cuenta:
 
@@ -804,9 +804,9 @@ El monto de la compensación subsidiaria, podrá ser hasta de quinientas veces e
 
 El Estado compensará de forma subsidiaria el daño causado a la víctima de los delitos considerados como graves en el ámbito de su competencia en aquellos casos en que la víctima haya sufrido daño o menoscabo a su libertad, o si la víctima directa hubiera fallecido o sufrido un deterioro incapacitante en su integridad física y/o mental como consecuencia del delito.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 La Comisión Ejecutiva ordenará la compensación subsidiaria cuando la víctima que no haya sido reparada, exhiba ante ella todos los elementos a su alcance que lo demuestren y le presente sus alegatos. La víctima podrá presentar entre otros:
 
@@ -846,9 +846,9 @@ VI. La realización de actos que conmemoren el honor, la dignidad y la humanidad
 
 #### CAPÍTULO DÉCIMO QUINTO · MEDIDAS DE NO REPETICIÓN
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Las medidas de no repetición son aquéllas que se adoptan con el fin de evitar que las víctimas vuelvan a ser objeto de violaciones a sus derechos y para contribuir a prevenir o evitar la repetición de actos de la misma naturaleza. Estas consistirán en las siguientes:
 
@@ -896,15 +896,15 @@ Para efectos de este artículo, se entenderá por supervisión de la autoridad, 
 
 Esta medida se establecerá cuando la privación de la libertad sea sustituida por otra sanción, sea reducida la pena privativa de libertad o se conceda la suspensión condicional de la pena.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El juez, en la sentencia, exigirá una garantía de no ofender que se hará efectiva si el acusado violase las disposiciones del artículo anterior o, de forma alguna, reincidiera en los actos de molestia a la víctima. Esta garantía no deberá ser inferior a la de la multa aplicable y podrá ser otorgada en cualquiera de las formas autorizadas por las leyes.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Cuando el sujeto haya sido sentenciado por delitos o violación a los derechos humanos cometidos bajo el influjo de sustancias alcohólicas, estupefacientes, psicotrópicos o similares, independientemente de la pena que corresponda, se podrá ordenar que el sentenciado tomé los cursos y tratamientos idóneos para evitar su reincidencia y fomentar su deshabituación o desintoxicación, sólo si el juez así lo ordena.
 
@@ -912,9 +912,9 @@ Cuando el sujeto haya sido sentenciado por delitos o violación a los derechos h
 
 #### CAPÍTULO PRIMERO · DEL SISTEMA ESTATAL DE ATENCIÓN Y PROTECCIÓN A VICTIMAS
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 El Estado de Coahuila de Zaragoza se integra al Sistema Nacional de Atención a Víctimas a través del Sistema Estatal de Atención y Protección a Víctimas, que será la instancia de coordinación y formulación de políticas públicas y tendrá por objeto proponer, establecer y supervisar las directrices, servicios, planes, programas, proyectos, acciones institucionales e interinstitucionales, y demás acciones que se implementen para la protección, ayuda, asistencia, atención, acceso a la justicia, a la verdad y a la reparación integral de las víctimas.
 
@@ -966,15 +966,15 @@ XXI. Centro de Justicia y Empoderamiento para las Mujeres; y
 
 XXII. Dirección de Prevención Social de la Violencia y la Delincuencia.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 Las personas integrantes del Sistema se reunirán en Pleno o en comisiones, de conformidad con lo establecido en el Reglamento.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El Pleno se reunirá, por lo menos, una vez cada seis meses. Las personas integrantes del mismo tienen la obligación de comparecer a todas las sesiones.
 
@@ -1000,15 +1000,15 @@ El quórum para las reuniones del Sistema Estatal se conformará con la mitad m�
 
 Corresponderá a la persona titular del Poder Ejecutivo la facultad de promover en todo tiempo la efectiva coordinación y funcionamiento del Sistema Estatal. Los integrantes del mismo podrán formular propuestas de acuerdos que permitan el mejor funcionamiento del Sistema.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Las personas integrantes del Sistema podrán comisionar, en sus ausencias, a una persona suplente, quien adquirirá las facultades de voz, deliberación y decisión a nombre del poder, dependencia u órgano al que representa.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Podrán participar con carácter de invitados en las sesiones del Sistema o de las Comisiones, las organizaciones de la sociedad civil, los colectivos o grupos de víctimas o las demás instituciones nacionales e internacionales, previo acuerdo de la Secretaría Ejecutiva, cuya participación se solicite por:
 
@@ -1036,17 +1036,17 @@ Se considera que existen violaciones graves a los derechos humanos cuando se pre
 
 El Gobierno del Estado y los municipios, en el ámbito de sus respectivas competencias, así como los sectores social y privado, deberán coordinarse para establecer los mecanismos de organización, supervisión, evaluación y control de los servicios en materia de atención, protección, ayuda, asistencia, acceso a la justicia, a la verdad y reparación integral a víctimas, previstos en esta Ley.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 La Comisión Ejecutiva es el órgano operativo del Sistema Estatal de Atención y Protección a Víctimas en el ámbito local, la cual se constituirá como un organismo público descentralizado, no sectorizado, de la Administración Pública Estatal; estará dotado de personalidad jurídica, tendrá patrimonio propio y gozará de autonomía técnica y de gestión, así como de autonomía financiera.
 
 La Comisión Ejecutiva establecerá su domicilio principal en la ciudad de Saltillo. Para la eficiente y amplia cobertura de sus servicios en el Estado, establecerá delegaciones con base a los distritos definidos por la Ley Orgánica del Poder Judicial del Estado.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 69 bis.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 Constituye el patrimonio de la Comisión Ejecutiva, los siguientes elementos:
 
@@ -1070,17 +1070,17 @@ VIII. Cualquier otro ingreso que le señalen las disposiciones jurídicas aplica
 
 La Comisión Ejecutiva garantizará la representación y participación directa de las víctimas y organizaciones de la sociedad civil, propiciando su intervención en la construcción de políticas públicas, así como el ejercicio de labores de vigilancia, supervisión y evaluación de las instituciones integrantes del Sistema con el objetivo de garantizar un ejercicio transparente de sus atribuciones.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, el Gobierno Estatal contará con un Fondo, un área de Asesoría Jurídica y un Registro para la Atención a Víctimas en los términos dispuestos por esta ley.
 
 De la Comisión Ejecutiva depende el Fondo, el área de Asesoría Jurídica Estatal y el Registro Estatal de Víctimas.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 La Comisión Ejecutiva tendrá un titular de la Presidencia, quién será elegido y designado por el Congreso del Estado de entre una terna de candidatos propuestos por el titular del Ejecutivo Local.
 
@@ -1090,17 +1090,17 @@ Para la conformación de la terna señalada en el párrafo anterior, el Ejecutiv
 
 (DEROGADO, P.O.29 DE AGOSTO DE 2017)
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Para la elección del titular de la Presidencia, los Diputados del Congreso del Estado conformarán una comisión plural, integrada por los presidentes de las Comisiones de Gobernación, Puntos Constitucionales y Justicia, de la Defensa de los Derechos Humanos, de Seguridad Pública, de Atención a Grupos Vulnerables, de Asuntos Fronterizos, de Desarrollo Social, de Asuntos Municipales y Zonas Metropolitanas, de Atención Ciudadana y de Equidad y Género, quienes constituirán la Comisión responsable de encabezar el proceso de selección y recibirán la terna para elegir al titular de la Presidencia.
 
 En su conformación, el Poder Ejecutivo y Legislativo, procurarán la representación de las diversas regiones geográficas del Estado, así como de las diversas especializaciones sobre hechos victimizantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Para ser titular de la Presidencia se requiere:
 
@@ -1116,9 +1116,9 @@ IV. No haber ocupado cargo público ni haber desempeñado cargo de dirección na
 
 (DEROGADO, P.O.29 DE AGOSTO DE 2017)
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El titular de la Presidencia se desempeñará en su cargo por siete años, con posibilidad de ser ratificado únicamente por otro periodo igual.
 
@@ -1202,9 +1202,9 @@ XXXIII. Recibir y evaluar los informes rendidos por el titular del Fondo, de la 
 
 XXXIV. Las demás que se deriven de la presente Ley.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 79 bis.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 La Comisión Ejecutiva contará con un Servicio Público de Carrera de Atención a Víctimas, el cual se encargará de regular la normatividad y los procedimientos de selección, ingreso, adscripción, permanencia, promoción, capacitación, prestaciones, estímulos y sanciones de los trabajadores de planta de la Comisión Ejecutiva.
 
@@ -1220,17 +1220,17 @@ En los casos de graves violaciones a los derechos humanos o delitos cometidos co
 
 Estos programas también podrán ser creados por la Comisión Ejecutiva a propuesta de alguno de sus integrantes cuando del análisis de la información con que se cuente se determine que se requiere la atención especial de determinada situación o grupos de víctimas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 82.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Los diagnósticos que elabore la Comisión Ejecutiva deberán focalizarse en situaciones específicas de determinado territorio del estado o de ciertos grupos de víctimas tales como niños y niñas, miembros de pueblos indígenas o comunidades afromexicanas, migrantes, mujeres, personas con discapacidad. Igualmente, podrán focalizarse a delitos como violencia familiar, sexual, secuestro, homicidios, así como a determinadas violaciones a derechos humanos, tales como desaparición forzada, ejecución arbitraria, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
 
 Los diagnósticos servirán de base para crear programas especiales, reorganizar o redireccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema, así como para canalizar o distribuir los recursos necesarios.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 La Comisión Ejecutiva contará con un Consejo Consultivo cuyo objetivo será servir como órgano de consulta del titular de la Presidencia en el desempeño de las actividades y atribuciones contempladas en esta ley y sus disposiciones jurídicas derivadas.
 
@@ -1244,9 +1244,9 @@ Para la designación de los integrantes del Consejo Consultivo, la Comisión cor
 
 Una vez cerrada la convocatoria, se harán públicas las postulaciones recibidas para que el Congreso del Estado en sesión del Pleno elija a los integrantes del Consejo Consultivo, quienes permanecerán en su cargo por un período de cuatro años con posibilidad de ser ratificados por otro periodo igual.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Para ser integrante del Consejo Consultivo se requiere:
 
@@ -1260,9 +1260,9 @@ IV. No formar parte de la administración pública ya sea estatal, federal o mun
 
 V. No haber sido condenado por delito doloso que amerite pena de prisión, así como por robo, fraude, falsificación, abuso de confianza u otro que lastime la buena fama en concepto público, cualquiera que haya sido la pena.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 84 bis.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 El Consejo Consultivo tiene la atribución de solicitar información, conocer y emitir su opinión al Comisionado sobre los siguientes asuntos:
 
@@ -1314,9 +1314,9 @@ IX. Comité de derechos económicos, sociales, culturales y ambientales.
 
 Se podrán establecer también comités por grupo de víctimas tales como niños y niñas, adultos mayores, mujeres, miembros de pueblos indígenas o comunidades afromexicanas, migrantes, personas con discapacidad, entre otros.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Los comités de la Comisión Ejecutiva generarán diagnósticos situacionales y precisos que les permitan evaluar leyes y políticas públicas, casos concretos o aquellas acciones que impiden un acceso efectivo de las víctimas a la atención, asistencia, protección, justicia, verdad o reparación integral.
 
@@ -1324,9 +1324,9 @@ Salvo el Comité Interdisciplinario Evaluador contemplado en la fracción VIII d
 
 El Reglamento de la presente ley deberá precisar los requisitos para integrar los comités y las condiciones laborales brindadas para quienes los conformen.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 86 bis.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 El Comité Interdisciplinario Evaluador que establece el artículo 85, fracción VIII de esta ley estará integrado por los titulares del Registro, el área de Asesoría Jurídica, el Fondo, así como por un representante del área encargada directamente de la Atención Inmediata. Este comité contará con las siguientes atribuciones:
 
@@ -1342,9 +1342,9 @@ V. Elaborar y presentar al Comisionado, las constancias y dictámenes emanados d
 
 VI. Las demás que esta ley, el reglamento de la misma y las disposiciones normativas aplicables le confiera.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 87.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 El titular de la Presidencia tendrá las siguientes facultades:
 
@@ -1378,9 +1378,9 @@ XII. Recabar información que pueda mejorar la gestión y desempeño de la Comis
 
 XIII. Las demás que se requiera para el eficaz cumplimiento de las funciones de la Comisión Ejecutiva.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 87 bis.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 Para que la Comisión Ejecutiva cumpla de manera eficaz, especializada y coordinada con las facultades que le confiere esta ley, contará con relatorías cuyos mandatos podrán ser:
 
@@ -1398,9 +1398,9 @@ La duración de la titularidad del mandato se decidirá en función de la situac
 
 Durante su encargo los titulares de los mandatos no podrán tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes, científicas, académicas, universitarias o de beneficencia. En todo caso, los titulares de las relatorías serán perfiles de académicos, profesores, expertos o defensores de reconocido prestigio en los derechos humanos.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 87 ter.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 Son atribuciones de las relatorías, dentro de su área de especialización:
 
@@ -1422,9 +1422,9 @@ VIII. Apoyar en la creación de protocolos generales de actuación, y
 
 IX. Las demás que se deriven de la presente ley, su reglamento y demás disposiciones aplicables a la Comisión.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 87 quater.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 El nombramiento de los titulares de las relatorías se hará por el titular de la Presidencia de la Comisión Ejecutiva. En todo caso, las relatorías que deberán ser permanentes son las siguientes:
 
@@ -1436,9 +1436,9 @@ III. Relator de los Derechos de los Defensores.
 
 IV. Relator de los Derechos de la Libertad de Expresión.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 87 quinquies.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 Los titulares de las relatorías deberán presentar anualmente para su aprobación al Comisionado y al Consejo Consultivo en términos de las disposiciones reglamentarias aplicables su plan de trabajo, así como un informe de las actividades realizadas.
 
@@ -1516,9 +1516,9 @@ II. La atención y protección jurídica de los niños, niñas, adolescentes, mu
 
 III. Las demás que establezca la presente ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 92.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde al titular de la Secretaría de Seguridad Pública el ejercicio de las atribuciones siguientes:
 
@@ -1536,9 +1536,9 @@ VI. Colaborar en la protección de la integridad física de las víctimas y en l
 
 VII. Las demás que establezcan la presente ley y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 Corresponde al titular de la Secretaría de Desarrollo Social, el ejercicio de las atribuciones siguientes:
 
@@ -1584,15 +1584,15 @@ III. Promover y coadyuvar con las instancias competentes, en la realización de 
 
 IV. Las demás que establezcan el presente ordenamiento y otras disposiciones aplicables.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El Sistema para el Desarrollo Integral de la Familia y Protección de Derechos, y la Secretaría de Desarrollo Social en el ámbito de sus respectivas competencias, proporcionarán apoyo de tipo asistencial, social y económico a las víctimas cuando se trate de personas adultas mayores, menores de edad y personas con alguna discapacidad o bien que se encuentren en estado de vulnerabilidad o de escasos recursos económicos. Para cumplir esta obligación deberán establecer una partida especial en su presupuesto.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 96 bis.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 Corresponde al titular del Instituto Estatal de la Defensoría Pública el ejercicio de las atribuciones siguientes:
 
@@ -1606,9 +1606,9 @@ IV. Capacitar a sus defensores públicos en los temas relacionados con la atenci
 
 V. Las demás que les señale la presente ley, su reglamento, o demás disposiciones aplicables.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 96 ter.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2017*
 
 Corresponde al Ministerio Público del Estado:
 
@@ -1856,9 +1856,9 @@ El procedimiento y los elementos a acreditar, se determinarán por la Comisión 
 
 #### CAPÍTULO SEXTO · FONDO DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 114.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.29 DE AGOSTO DE 2017*
 
 El fondo tiene por objeto brindar los recursos necesarios para la ayuda, asistencia y reparación integral de las víctimas del delito y las víctimas de violaciones graves a los derechos humanos.
 
@@ -2046,9 +2046,9 @@ Cuando parte del daño sufrido se explique a consecuencia del actuar u omitir de
 
 Cuando el daño haya sido causado por más de un agente y no sea posible identificar la exacta participación de cada uno de ellos, se establecerá una responsabilidad subsidiaria frente a la víctima, y se distribuirá el monto del pago de la indemnización en partes iguales entre todos los cocausantes previo acuerdo de la Comisión Ejecutiva.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Las medidas de ayuda y asistencia podrán ser de diversa índole, en cumplimiento de las disposiciones de esta Ley y su Reglamento. La reparación integral deberá cubrirse mediante moneda nacional, con la excepción de que se podrá pagar en especie de acuerdo a la resolución dictada por la Comisión Ejecutiva.
 
@@ -2062,9 +2062,9 @@ Cuando proceda el pago de la reparación, el fondo registrará el fallo judicial
 
 #### CAPÍTULO NOVENO · DE LA ASESORÍA JURÍDICA ESTATAL DE ATENCIÓN A VÍCTIMAS
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Se crea en la Comisión Ejecutiva, la Asesoría Jurídica Estatal de Atención a Víctimas, área especializada en asesoría jurídica para víctimas; gozará de independencia técnica y operativa. Para fines de este capítulo, se entenderá por asesoría jurídica la garantía del derecho a una defensa y asesoría jurídica adecuada e inmediata, reconocido por el artículo 17 del Código Nacional de Procedimientos Penales.
 
@@ -2114,9 +2114,9 @@ IV. Los miembros de pueblos indígenas o comunidades afromexicanas, y
 
 V. Las personas que por cualquier razón social o económica tengan la necesidad de estos servicios.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 Se crea la figura del Asesor Jurídico Estatal de Atención a Víctimas, el cual tendrá las siguientes funciones:
 
@@ -2184,9 +2184,9 @@ El Asesor Jurídico será asignado inmediatamente por la Comisión Ejecutiva, si
 
 (DEROGADO, P.O.29 DE AGOSTO DE 2017)
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El Director General de la Asesoría Jurídica Estatal será designado por el titular de la Presidencia de la Comisión Ejecutiva.
 
@@ -2242,9 +2242,9 @@ El incumplimiento de los deberes aquí señalados para los servidores públicos,
 
 Todo particular que ejerza funciones públicas en virtud de mecanismos de concesión, permiso, contratación o cualquier otro medio idóneo, estará sujeto a la presente Ley, con los alcances y limitaciones del ámbito de su competencia. Las obligaciones regirán desde el primer momento en que tenga contacto con la víctima en cumplimento de las medidas a que se refieren esta Ley.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2017*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
 El incumplimiento por parte de los servidores públicos a las disposiciones contenidas en este ordenamiento, será sancionado conforme a la Ley General de Responsabilidades Administrativas, sin perjuicio de las demás que resulten.
 

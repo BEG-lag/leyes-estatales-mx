@@ -18,15 +18,15 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 La presente ley es de orden público e interés social y tiene por objeto establecer el marco normativo e institucional para establecer las medidas y acciones a seguir que contribuyan al desarrollo integral, la participación y representación de los jóvenes, como sujetos estratégicos del desarrollo de la entidad; así como regular el funcionamiento del Instituto de la Juventud Michoacana.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Para efectos de esta Ley se entiende por:
 
@@ -78,13 +78,13 @@ XXII. Plan: Al Plan integral de desarrollo para el Estado de Michoacán; y,
 
 XXIII. Secretaría: Secretaría de Desarrollo Social y Humano.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
-
 #### CAPÍTULO SEGUNDO · DE LOS DERECHOS Y OBLIGACIONES DE LOS JOVENES
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
 
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Los jóvenes en el estado, son titulares de todos los derechos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales ratificados por el Estado Mexicano, la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, los demás ordenamientos aplicables, quedando reafirmado el pleno goce y disfrute de sus derechos humanos, civiles, políticos, económicos, sociales y culturales.
 
@@ -142,9 +142,9 @@ y) Libertad de pensamiento, conciencia y religión; y,
 
 z) Libertad de expresión, reunión y asociación.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Es deber de todo joven respetar y hacer cumplir la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo; así como todas las normas que de ella emanen, en concordancia con el respeto irrestricto de los derechos de los demás grupos y segmentos de la sociedad, a través de la convivencia pacífica, la tolerancia, el compromiso social y la sustentabilidad ambiental.
 
@@ -168,9 +168,9 @@ VII. Contribuir a la conservación y mejoramiento del medio ambiente.
 
 #### CAPÍTULO TERCERO · DE LAS AUTORIDADES
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 El Titular del Poder Ejecutivo a través de las dependencias, entidades e instituciones correspondientes, garantizará a los jóvenes las condiciones necesarias para el ejercicio de sus derechos, creando políticas públicas con perspectiva juvenil, en materia laboral, educativa, de salud, cultura, arte, ciencia, deporte y cualquier otra que permita garantizar a los jóvenes las condiciones necesarias para el ejercicio de sus derechos, con medidas como:
 
@@ -192,9 +192,9 @@ VIII. Promover a nivel nacional e internacional, medidas que faciliten la movili
 
 IX. Promover que las instituciones gubernamentales y legislativas fomenten la participación de los jóvenes en la formulación de políticas y leyes referidas a la juventud.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Son autoridades en materia de juventud, en el ámbito de sus respectivas competencias:
 
@@ -206,9 +206,9 @@ II. El Instituto de la Juventud Michoacana; y,
 
 III. Los Ayuntamientos.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 La Secretaría a través del Instituto, además de las atribuciones conferidas en la Ley Orgánica de la Administración Pública del Estado de Michoacán de Ocampo, tendrá las siguientes obligaciones:
 
@@ -240,9 +240,9 @@ XIII. Ejecutar las acciones que le correspondan y que estén previstas en el Pla
 
 XIV. Las demás que promuevan la participación y desarrollo integral de los jóvenes.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Los ayuntamientos además de las obligaciones conferidas en la Ley Orgánica Municipal del Estado de Michoacán de Ocampo, tendrán las siguientes obligaciones:
 
@@ -262,13 +262,13 @@ VII. Fomentar la construcción de espacios públicos y preservarlos, para aplica
 
 VIII. Las demás que le confieran las disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
-
 #### CAPÍTULO CUARTO · DEL DIRECTOR GENERAL DEL INSTITUTO
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
 
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Serán requisitos para ser nombrado Director General del Instituto:
 
@@ -282,33 +282,33 @@ IV. Gozar de buena reputación; y,
 
 V. Haber destacado por su labor con los jóvenes o tener experiencia en actividades relacionadas con la atención a la problemática de la juventud.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
-
 #### CAPÍTULO QUINTO · DEL PROGRAMA DE TRABAJO DEL INSTITUTO
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
 
 ###### ARTÍCULO 11.
 
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2020*
+
 El Instituto a través de la Secretaría de Desarrollo Social y Humano elaborará anualmente su Programa de trabajo, tomando en cuenta las propuestas de la Comisión Interinstitucional y de los Consejos.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 El Programa de trabajo estará integrado por el conjunto de acciones, lineamientos y políticas públicas con perspectiva juvenil encaminadas a cumplir con los ejes del Plan de Desarrollo Integral del Estado, con el objeto de impulsar el desarrollo integral de los jóvenes.
 
 Por su parte, el Gobierno adoptará las medidas adecuadas para garantizar la asignación de los recursos humanos, técnicos y financieros necesarios para llevar a cabo el desarrollo e implementación de dichas políticas públicas.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 El Programa de trabajo establecerá los objetivos a corto, mediano y largo plazo, además de incluir metas programáticas e indicadores, para que se evalúe semestralmente y se dé seguimiento del trabajo realizado en materia de juventud.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 El Programa tendrá como ejes rectores en materia de juventud los siguientes:
 
@@ -342,9 +342,9 @@ XII. Respetar y cumplir con los derechos laborales y a la seguridad social e ind
 
 La Comisión Interinstitucional es una instancia de concurrencia, decisión, coordinación y apoyo, que tiene por objeto coordinar, promover, apoyar y conjuntar esfuerzos, recursos, políticas públicas, programas, servicios y acciones a favor de los jóvenes, que coadyuvará con el Poder Ejecutivo y los municipios en el cumplimiento del objeto de esta Ley.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 La Comisión Interinstitucional se integrará de la siguiente manera:
 
@@ -364,9 +364,9 @@ VII. Un representante de los Consejos Municipales; y,
 
 VIII. Un representante de los recipiendarios del Premio Estatal del Deporte.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 La Comisión Interinstitucional deberá sesionar públicamente y de manera ordinaria, por lo menos dos veces por año, a convocatoria del Presidente; y, podrá sesionar de manera extraordinaria a solicitud del Presidente o por mayoría de los integrantes.
 
@@ -378,9 +378,9 @@ El Consejo Estatal de Jóvenes es un órgano colegiado de carácter consultivo, 
 
 Los miembros del Consejo Estatal tendrán carácter honorífico.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 El Consejo Estatal estará integrado por:
 
@@ -494,9 +494,9 @@ IV. Integrar un registro de todas las organizaciones juveniles dentro de su muni
 
 V. Proponer políticas públicas en materia de jóvenes dentro del Plan Municipal de Desarrollo.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2016*
 
 Para el cumplimiento de sus funciones, los Consejos Municipales contarán con Comisiones, las cuales serán integradas de conformidad al Reglamento del Instituto.
 
@@ -534,13 +534,13 @@ VIII. Elaborar y aprobar su reglamento interior, apegándose a los ejes rectores
 
 IX. Las demás disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
-
 #### CAPÍTULO OCTAVO · DE LAS POLÍTICAS TRANSVERSALES EN MATERIA DE JUVENTUD
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
 
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2020*
 
 Las políticas transversales se planificarán de acuerdo con las necesidades y demandas que la sociedad plantee al Estado, y la Secretaría de Desarrollo Social y Humano actuará para resolverlas orientada con lo especificado en la Ley Orgánica de la Administración Pública del Estado de Michoacán de Ocampo.
 
@@ -552,13 +552,13 @@ Las políticas, programas y proyectos en materia de juventud considerarán y rec
 
 El Poder Ejecutivo a través de la Comisión Interinstitucional deberán (sic) ajustar sus objetivos, programas, proyectos y políticas de conformidad con las competencias previstas en el presente ordenamiento, cumpliendo y contando con políticas transversales para la atención integral de los jóvenes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
-
 #### CAPÍTULO NOVENO · DE LA UNIDAD DE INDICADORES EN MATERIA DE JUVENTUD
 
-*REFORMADA, P.O. 25 DE ABRIL DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ABRIL DE 2016*
 
 ###### ARTÍCULO 38.
+
+*REFORMADA, P.O. 25 DE ABRIL DE 2016*
 
 El Instituto deberá contar con una Unidad de Indicadores y metas programáticas que permita la evaluación de las políticas públicas, a partir de la difusión, información, recopilación, sistematización e investigación en temas como: educación, salud, empleo, seguridad, migración, entre otros relacionados con la juventud.
 

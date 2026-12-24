@@ -58,9 +58,9 @@ XII. Establecer las obligaciones, así como regular las actuaciones de las servi
 
 XIII. Establecer las bases y propiciar mecanismos que permitan la participación ciudadana en los procesos de planeación, administración y gestión del territorio, con base en la transparencia y acceso a la información completa y oportuna, así como la creación de instrumentos que garanticen la corresponsabilidad del gobierno y la ciudadanía en la formulación, seguimiento y evaluación de la política pública en la materia, a partir de la gobernanza territorial.
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 2.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 Toda persona tiene derecho a vivir y disfrutar ciudades y asentamientos humanos en condiciones sostenibles, sustentables, resilientes, saludables, productivos, equitativos, justos, incluyentes, democráticos y seguros, para el ejercicio pleno de sus derechos humanos, políticos, económicos, sociales, culturales y ambientales.
 
@@ -214,9 +214,9 @@ LVIII. Zonificación primaria: La determinación de las áreas que integran y de
 
 LIX. Zonificación Secundaria: La determinación de los usos de suelo en un espacio edificable y no edificable, así como la definición de los destinos específicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 El ordenamiento territorial de los asentamientos humanos y el desarrollo urbano de los centros de población, se orientarán a mejorar la calidad y el nivel de vida de la población urbana y rural, en materia de planeación y administración urbana, mediante:
 
@@ -340,9 +340,9 @@ Las expropiaciones sólo podrán hacerse por causa de utilidad pública y median
 
 #### Capítulo I · Concurrencia
 
-*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 Las atribuciones en materia de planeación, así como de ordenamiento territorial, asentamientos humanos, desarrollo urbano y desarrollo metropolitano, serán ejercidos de manera concurrente por la federación, el estado y los municipios, en el ámbito de la competencia que les otorga la Constitución Federal, la Constitución del Estado, este ordenamiento, la Ley Orgánica del Municipio Libre del Estado de Guerrero, así como a través de los mecanismos de coordinación y concertación que se generen.
 
@@ -362,9 +362,9 @@ IV. Las demás que se le otorguen en la presente Ley y otros ordenamientos.
 
 ##### Sección Segunda · Ejecutivo Estatal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 La persona titular del Poder Ejecutivo tendrá las atribuciones siguientes:
 
@@ -434,9 +434,9 @@ XX. Las demás que le otorgue la presente Ley y otros ordenamientos jurídicos.
 
 ##### Sección Tercera · Secretaría
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 La Secretaría de Desarrollo Urbano, Obras públicas y Ordenamiento Territorial ejercerá las atribuciones que esta Ley otorga a la persona titular del Poder Ejecutivo, salvo las que de acuerdo a la ley deba ejercer de manera directa, para lo cual tendrá las atribuciones siguientes:
 
@@ -694,9 +694,9 @@ Será responsabilidad de la Secretaría y de los municipios según sea el caso, 
 
 El Consejo Estatal es la instancia de carácter consultivo, de opinión y deliberación, de conformación plural y de participación ciudadana, convocada por el titular de la Secretaría, para la consulta, asesoría, seguimiento y evaluación de las políticas estatales en la materia.
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 El Consejo Estatal, estará integrado de la manera siguiente:
 
@@ -836,9 +836,9 @@ XVIII. Las demás que le señale esta Ley y otras disposiciones legales aplicabl
 
 Las comisiones metropolitanas o de conurbaciones intraestatales, coordinarán, formularán y aprobarán los programas metropolitanos, así como su gestión, evaluación y cumplimiento.
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 23.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 Las comisiones metropolitanas o de conurbaciones intraestatales, estarán integradas de la manera siguiente:
 
@@ -952,9 +952,9 @@ XXII. Las demás que le señale esta Ley y otras disposiciones legales aplicable
 
 Los consejos municipales de desarrollo urbano y vivienda, son las instancias de carácter consultivo, de opinión y deliberación, de conformación plural y de participación ciudadana.
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 26.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 Los consejos municipales de desarrollo urbano y vivienda, estarán integrados de la manera siguiente:
 
@@ -1220,9 +1220,9 @@ El Programa deberá publicarse en el Periódico Oficial del Gobierno del Estado 
 
 Los planes y programas estatales para su aprobación, publicación y registro observarán el procedimiento previsto en el artículo anterior.
 
-*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 38.
+
+*REFORMADO ARTÍCULO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 El estado de Guerrero y los municipios, por razones de excepcional interés público, fuerza mayor o caso fortuito, cualquier momento podrán iniciar el proceso de revisión a los planes o programas de desarrollo urbano y los que deriven de éstos, en los supuestos siguientes:
 
@@ -1236,9 +1236,9 @@ IV. La preservación del equilibrio ecológico y la protección al ambiente de l
 
 #### Capitulo IV · Programas de zonas metropolitanos o conurbadas intraestatales
 
-*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 Se podrán crear zonas metropolitanas o conurbadas intraestatales, cuando uno o más centros urbanos situados en territorios municipales o con otra entidad federativa formen una continuidad física y demográfica. El estado y los municipios concernientes, en el ámbito de sus respectivas competencias, planearán y regularán de manera conjunta y coordinada el desarrollo de dichos centros urbanos con apego a lo dispuesto por esta Ley, y constituirán una zona metropolitana o conurbada interestatal, respectivamente, la cual procurará contar con un instituto metropolitano de planeación, integrado y operado por miembros de cada municipio que constituyan dicha zona metropolitana.
 
@@ -1282,9 +1282,9 @@ XIII. Metodología o indicadores para dar seguimiento y evaluar la aplicación y
 
 Una vez aprobados los programas de las zonas metropolitanas o de conurbación, los ayuntamientos en el ámbito de sus jurisdicciones tendrán un plazo de un año para expedir o adecuar sus planes o programas de desarrollo urbano y los correspondientes a los centros de población involucrados, los cuales deberán tener la debida congruencia, coordinación y ajuste con el programa de la zona metropolitana o conurbación correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 El estado y los municipios cuando sea procedente el estudio y planeación conjunta de dos o más centros de población, o entre estos, con el territorio de otra entidad federativa, podrán convenir la delimitación y constitución de zonas metropolitanas o conurbadas.
 
@@ -1346,9 +1346,9 @@ La Secretaría emitirá los lineamientos a través de los cuales se establecerá
 
 ##### Sección Única · Gobernanza metropolitana o de conurbación intraestatal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 39 ALCANCE IV, 14 DE MAYO DE 2024*
 
 Para lograr una eficaz gobernanza metropolitana, el Estado y los municipios, establecerán los mecanismos y los instrumentos de carácter obligatorio que aseguren la acción coordinada institucional y la participación de la sociedad.
 
@@ -1372,9 +1372,9 @@ IV. Las instancias que permitan la prestación de servicios públicos comunes, y
 
 V. Los mecanismos y fuentes de financiamiento de las acciones, programas e instrumentos de planeación metropolitanos contemplando, entre otros, el fondo metropolitano.
 
-*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 La Comisión de Ordenamiento Metropolitano o de Conurbación Intraestatal, estará integrada de la manera siguiente:
 
@@ -1426,9 +1426,9 @@ La Comisión de Ordenamiento Metropolitano o de Conurbación, podrá invitar a l
 
 Para la validez de la sesión se requieren la asistencia del cincuenta por ciento más uno de sus miembros, teniendo la presidenta o presidente voto de calidad en caso de empate.
 
-*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 El Consejo Consultivo de Desarrollo Metropolitano o de Conurbación, estará integrado de la manera siguiente:
 
@@ -1530,9 +1530,9 @@ Todos los instrumentos de planeación municipal para su formulación, actualizac
 
 El Estado y los municipios, en la esfera de sus respectivas competencias, harán cumplir los planes o programas de desarrollo urbano y la observancia, de la presente Ley y la legislación en materia de desarrollo urbano.
 
-*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. EDICIÓN No. 39 ALCANCE IV, MARTES 14 DE MAYO DE 2024*
 
 El ayuntamiento, una vez que apruebe el plan o programa de desarrollo urbano, y como requisito previo a su inscripción en el Registro Público de la Propiedad y del Comercio del Estado, deberá enviarlo para revisión y evaluación al Poder Ejecutivo del estado, para que este determine sobre la congruencia con esta Ley, así como la coordinación y ajuste de dicho instrumento con la planeación estatal y federal. La autoridad estatal contará con un plazo de sesenta días hábiles para dar respuesta, contados a partir de que sea presentada la solicitud, señalará con precisión si existe o no la congruencia y ajuste. Ante la omisión de respuesta opera la afirmativa ficta.
 
@@ -3048,9 +3048,9 @@ Las medidas de seguridad y de urgente aplicación son las acciones encaminadas a
 
 Las medidas de seguridad y de urgente aplicación son de inmediata ejecución, tienen carácter temporal y preventivo y se aplicarán sin perjuicio de las sanciones que, en su caso, corresponda.
 
-*REFORMADO, P.O. EDICIÓN No. 15 ALCANCE IV, VIERNES 20 DE FEBRERO DE 2026*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. EDICIÓN No. 15 ALCANCE IV, VIERNES 20 DE FEBRERO DE 2026*
 
 Para los efectos de esta Ley, se considerarán como medidas de seguridad de urgente aplicación:
 

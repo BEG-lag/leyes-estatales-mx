@@ -61,15 +61,15 @@ VIII. Cumplir con las obligaciones que le correspondan, en el marco del Convenio
 
 IX. Realizar todos los demás actos que sean necesarios o conducentes para el logro de su misión.
 
-*ADICIONADO, P.O. 10 DE MARZO DE 2025*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. 10 DE MARZO DE 2025*
 
 Adicionalmente a lo estipulado en el artículo anterior, el Instituto en coordinación con la Secretaría del Trabajo, fomentará la implementación de campañas de información y cursos, encaminados a brindar a los trabajadores los conocimientos y herramientas necesarias de educación financiera, posibilitando así una mejor toma de decisiones en esta materia, obteniendo en consecuencia bienestar personal y familiar.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 4 Bis 1.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
 El Instituto en coordinación con la Corporación para el Desarrollo Turístico de Nuevo León, impulsará la celebración de acuerdos y convenios para el desarrollo e implementación de programas de capacitación y adiestramiento para personas que participen en actividades económicas, comerciales, turísticas y culturales con el propósito de mejorar la calidad del servicio, promover la inclusión laboral y fortalecer la imagen turística del Estado, en términos de la Ley de Fomento al Turismo del Estado de Nuevo León.
 
@@ -85,9 +85,9 @@ IV. Conocimiento sobre la cultura e identidad de Nuevo León.
 
 Para efectos de lo anterior, el Instituto a través de su junta directiva podrá establecer los convenios y acuerdos con organismos públicos, sociales o privados tanto a nivel nacional como internacional para una mejor implementación.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2025*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2025*
 
 Los programas de estudio que imparta el Instituto, así como las modalidades educativas, deberán garantizar la estructuración de aprendizajes significativos que sean acordes con los requerimientos de la industria, el comercio y los servicios. Los planes y programas de estudio se diseñarán y adecuaran conforme a la metodología que permita contar con un diagnóstico cierto de los requerimientos del mercado laboral al que sea destinado. Dichos programas serán elaborados bajo la coordinación del Director General del Instituto y presentados a consideración de la Junta Directiva para su aprobación y posterior impartición.
 

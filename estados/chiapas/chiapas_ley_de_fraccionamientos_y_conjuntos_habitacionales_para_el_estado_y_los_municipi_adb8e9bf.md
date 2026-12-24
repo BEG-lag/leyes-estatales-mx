@@ -191,9 +191,9 @@ III. Proponer y gestionar los convenios o la expropiación en su caso, de los bi
 
 IV. Las demás que se le señalen en esta Ley y demás disposiciones relativas.
 
-(SE DEROGA MEDIANTE DECRETO 421, PUBLICADA EN EL P. O No. 086 DE FECHA 05 DE FEBRERO 2014).
-
 ###### Artículo 9 Bis.
+
+(SE DEROGA MEDIANTE DECRETO 421, PUBLICADA EN EL P. O No. 086 DE FECHA 05 DE FEBRERO 2014).
 
 Se Deroga.
 
@@ -693,9 +693,9 @@ IV. Copia de recibo del pago predial actualizado; y,
 
 V. Original y copia del comprobante de pago indicado en la ley de ingresos municipal.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 020 DE FECHA 13 DE FEBRERO DE 2025*
-
 ###### Artículo 57.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 020 DE FECHA 13 DE FEBRERO DE 2025*
 
 La solicitud para tramitar u obtener la segunda fase denominada Autorización del Proyecto de Lotificación y Servicios, se formulará por escrito y se presentará ante el municipio. Dicha solicitud, deberá acompañarse de los siguientes documentos:
 
@@ -737,9 +737,9 @@ VII. Copia de la cédula catastral.
 
 VIII. Dictamen de Riesgos emitido por el Instituto para la Gestión Integral de Riesgos de Desastres del Estado de Chiapas o profesionales acreditados por el mismo.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 020 DE FECHA 13 DE FEBRERO DE 2025*
-
 ###### Artículo 58.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 020 DE FECHA 13 DE FEBRERO DE 2025*
 
 La solicitud para tramitar u obtener la tercera fase denominada Autorización del Proyecto Ejecutivo y Licencia de Urbanización, se formulará por escrito y se presentará ante el Municipio. Dicha solicitud, deberá acompañarse de los siguientes documentos:
 
@@ -817,9 +817,9 @@ V. Relación de planos y proyectos, así como memoria descriptiva de la lotifica
 
 Autorizado el proyecto ejecutivo y otorgada la licencia de urbanización, se otorgará ante notario público la escritura de lotificación del predio. Así mismo, se deberá otorgar escritura de transmisión de propiedad a favor del municipio o en cuya demarcación territorial se encuentra el inmueble, o del organismo público que corresponda, de las áreas de donación, áreas verdes, vialidades públicas, servidumbres de paso o áreas de obras de cabeceras como líneas de agua o drenaje, tanques de distribución, cárcamos de bombeo o cualquier tipo de obra que hubiere sido requerido por el órgano operador del sistema y que se ubiquen fuera de las vialidades y áreas comunes no vendibles.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 020 DE FECHA 13 DE FEBRERO DE 2025*
-
 ###### Artículo 61.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 020 DE FECHA 13 DE FEBRERO DE 2025*
 
 La solicitud para tramitar u obtener la cuarta fase denominada Autorización de Comercialización, se formulará por escrito y se presentará ante el municipio. Dicha solicitud deberá acompañarse de los siguientes requisitos:
 

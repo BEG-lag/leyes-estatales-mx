@@ -192,9 +192,9 @@ La negativa a entregar información a la Auditoría Superior del Estado, así co
 
 Cuando los servidores públicos y las personas físicas y morales, públicas o privadas aporten información falsa, serán sancionados penalmente conforme a lo previsto por el Código Penal para el Estado Libre y Soberano de Guerrero.
 
-*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
-
 ###### Artículo 12.
+
+*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 (Derogado)
 
@@ -216,15 +216,15 @@ La falta de presentación de la Cuenta Pública dentro del término establecido 
 
 Se Deroga
 
-*DEROGADO, P.O. EDICIÓN No. 85 ALCANCE IV, DE FECHA 25 DE OCTUBRE DE 2022*
-
 ###### Artículo 13 Bis.
+
+*DEROGADO, P.O. EDICIÓN No. 85 ALCANCE IV, DE FECHA 25 DE OCTUBRE DE 2022*
 
 SE DEROGA
 
-*ADICIONADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
-
 ###### Artículo 13. Ter.
+
+*ADICIONADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
 
 Derivado de la conclusión del encargo, las personas que manejaron recursos públicos durante su gestión, son corresponsables en la integración de la Cuenta Pública del Ente Fiscalizable en el que se desempeñaron, por lo que deberán cumplir cabalmente con los procesos de entrega recepción que la normatividad estipule, a efecto que toda la información relacionada con su gestión sea debidamente entregada durante el proceso de entrega recepción.
 
@@ -386,9 +386,9 @@ XXVII. Solicitar la información financiera, incluyendo los registros contables,
 
 XXVIII. Las demás que le sean conferidas por esta Ley o cualquier otro ordenamiento para la fiscalización de la Cuenta Pública.
 
-*ADICIONADO, P.O. EDICIÓN No. 61 DE FECHA VIERNES 30 DE JULIO DE 2021*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 61 DE FECHA VIERNES 30 DE JULIO DE 2021*
 
 Los procesos de fiscalización a que hace referencia esta Ley, podrán ser realizados por la Auditoría Superior del Estado de manera presencial o por medios electrónicos a través de las herramientas tecnológicas y de conformidad con sus Reglas de carácter general.
 
@@ -398,9 +398,9 @@ Por su parte, las entidades fiscalizadas presentarán solicitudes o darán atenc
 
 Los procesos de fiscalización que se realicen a través de medios electrónicos mediante las herramientas tecnológicas constarán en expedientes electrónicos o digitales.
 
-*ADICIONADO, P.O. EDICIÓN No. 61 DE FECHA VIERNES 30 DE JULIO DE 2021*
-
 ###### Artículo 18 Ter.
+
+*ADICIONADO, P.O. EDICIÓN No. 61 DE FECHA VIERNES 30 DE JULIO DE 2021*
 
 Las disposiciones relativas a la auditoría presencial le serán aplicables en lo conducente a la auditoría realizada a través de medios digitales o electrónicos, sin perjuicio de que de manera particular se esté a lo siguiente:
 
@@ -568,9 +568,9 @@ La Auditoría Superior del Estado dará cuenta al Congreso en los Informes Indiv
 
 Si el Auditor Superior del Estado no presenta en el año correspondiente y en los términos de la presente Ley, sin causa justificada, los Informes Individuales y el Informe General, se impondrá la sanción prevista en el artículo 96 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.48 ALCANCE IV, 14 DE JUNIO DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.48 ALCANCE IV, 14 DE JUNIO DE 2024*
 
 La Auditoría Superior del Estado informará al Congreso, por conducto de la Comisión, del estado que guarda la solventación de observaciones a las entidades fiscalizadas, respecto a cada uno de los Informes Individuales que se deriven de las funciones de fiscalización.
 
@@ -590,9 +590,9 @@ En cuanto a las denuncias penales formuladas ante la Fiscalía Especializada o l
 
 #### Capítulo IV · Acciones y Recomendaciones derivadas de la Fiscalización
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.48 ALCANCE IV, 14 DE JUNIO DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.48 ALCANCE IV, 14 DE JUNIO DE 2024*
 
 Artículo 40. La persona titular de la Auditoría Superior del Estado notificará a las entidades fiscalizadas, dentro de un plazo de 10 días hábiles siguientes a que haya sido entregado al Congreso, el Informe Individual que contenga las acciones y las recomendaciones que les correspondan, para que, en un plazo de hasta 30 días hábiles, presenten la información y realicen las consideraciones pertinentes.
 
@@ -1030,9 +1030,9 @@ El titular de la Auditoría Superior del Estado durará en el encargo siete año
 
 Si esta situación se presenta estando en receso el Congreso, la Comisión Permanente podrá convocar a un periodo extraordinario para que resuelva en torno a dicha remoción.
 
-*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
 
 En las ausencias de la persona titular de la Auditoría Superior del Estado serán cubiertas por las personas titulares de las auditorías especiales, en el orden que señale el Reglamento de la Auditoría. En caso de ausencia definitiva, la Comisión dará cuenta al Congreso para que en un plazo no mayor a treinta días emita la convocatoria correspondiente para designar a la persona titular de la Auditoría Superior del Estado.
 
@@ -1060,9 +1060,9 @@ VIII. No haber sido titular de ninguna dependencia, entidad u organismo de la ad
 
 IX. No haber sido dirigente de algún partido político, ni postulado para cargo de elección popular dentro de los tres años anteriores a su designación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.48 ALCANCE IV, 14 DE JUNIO DE 2024*
-
 ###### Artículo 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No.48 ALCANCE IV, 14 DE JUNIO DE 2024*
 
 La persona titular de la Auditoría Superior del Estado tendrá las siguientes atribuciones:
 
@@ -1162,27 +1162,27 @@ De las atribuciones previstas a favor del titular de la Auditoría Superior del 
 
 El Auditor Superior del Estado no podrá ser perseguido o reconvenido por las opiniones emitidas en el ejercicio de su función, ni por el sentido de sus informes, observaciones, recomendaciones, votos o resoluciones.
 
-*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
 
 El Titular de la Auditoría Superior del Estado será auxiliado en sus funciones por los auditores especiales, así como el Órgano Interno de Control, los titulares de unidades, directores generales, auditores y demás servidores públicos que al efecto señale el Reglamento de la Auditoría, de conformidad con el presupuesto autorizado. En dicho Reglamento se asignarán las facultades y atribuciones previstas en esta Ley.
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 Para ejercer el cargo de Auditor Especial se deberán cumplir los mismos requisitos exigidos para ser Auditor Superior del Estado, señalados en el artículo 88 de la presente Ley.
 
-*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
-
 ###### Artículo 93.
+
+*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 (Derogado)
 
-*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
-
 ###### Artículo 94.
+
+*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 (Derogado)
 
@@ -1212,9 +1212,9 @@ V. Obtener una evaluación del desempeño poco satisfactoria sin justificación,
 
 VI. Incurrir en cualquiera de las conductas consideradas faltas administrativas graves, en los términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Guerrero, así como la inobservancia de lo previsto en el artículo 3 de la presente Ley.
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 El Congreso dictaminará sobre la existencia de los motivos de la remoción del titular de la Auditoría Superior del Estado por causas graves de responsabilidad, y deberá dar derecho de audiencia al afectado. La remoción requerirá del voto de las dos terceras partes de los miembros presentes.
 
@@ -1252,15 +1252,15 @@ La relación jurídica de trabajo se entiende establecida entre la Auditoría Su
 
 #### Capítulo II · Vigilancia de la Auditoría Superior del Estado
 
-*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
 
 La Comisión vigilará que la función de fiscalización superior del Poder Legislativo que realiza la Auditoría Superior del Estado, se ejecute dentro de los plazos establecidos en la norma y que el proceso de fiscalización se realice apegado a los principios establecidos en la legislación aplicable.
 
-*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
 
 Para el efecto de apoyar a la Comisión en el cumplimiento de sus atribuciones, se constituye la Unidad encargada de vigilar el estricto cumplimiento de las funciones a cargo de las personas servidoras públicas de la Auditoría Superior del Estado, la cual formará parte de la estructura de la Comisión.
 
@@ -1268,9 +1268,9 @@ La Comisión, derivado de los trabajos de seguimiento al cumplimiento de atribuc
 
 Se deberá garantizar la estricta separación de las unidades administrativas adscritas a la Unidad, en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Guerrero. Asimismo, deberá proporcionar apoyo técnico a la Comisión en la evaluación del desempeño de la Auditoría Superior del Estado.
 
-*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. EDICIÓN No.48 ALCANCE IV, VIERNES 14 DE JUNIO DE 2024*
 
 La Unidad previo autorización de la Comisión tendrá las atribuciones siguientes:
 
@@ -1332,9 +1332,9 @@ XV. Se deroga
 
 Las entidades fiscalizadas podrán formular queja ante la Comisión, a través de la Unidad sobre los actos de desempeño de la o el titular de la Auditoría Superior del Estado que contravengan las disposiciones de esta Ley, en cuyo caso la Unidad sustanciará la investigación preliminar por vía especial, para dictaminar si ha lugar a iniciar el procedimiento de remoción a que se refiere este ordenamiento, o bien el previsto en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Guerrero, previa aprobación de la Comisión, remitirá al Órgano Interno de Control de la Auditoría para la sustanciación correspondiente, quien a su vez deberá notificar a la parte quejosa notificará a la parte quejosa el dictamen que emita.
 
-*ADICIONADO, P.O. EDICIÓN NO. 85 ALCANCE IV, MARTES 25 DE OCTUBRE DE 2022*
-
 ###### Artículo 107 Bis.
+
+*ADICIONADO, P.O. EDICIÓN NO. 85 ALCANCE IV, MARTES 25 DE OCTUBRE DE 2022*
 
 Las auditorías, así como las evaluaciones técnicas que, en su caso realice la Unidad, deberán garantizar que las revisiones a cargo de la Auditoría Superior del Estado fueron llevadas a cabo con estricto apego a la normatividad relativa a la materia.
 

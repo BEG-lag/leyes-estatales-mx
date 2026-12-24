@@ -127,9 +127,9 @@ VI. Las demás que por competencia y consecuencia fiscal o penal, tuvieren que c
 
 #### CAPITULO I · DEL REGISTRO
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 Se considerarán con reconocimiento oficial aquellos Bancos de Alimentos registrados ante la Secretaría de Igualdad e Inclusión, los cuales se constituyan en asociaciones o sociedades civiles de asistencia social; para obtener dicho registro deberán cumplir con los siguientes requisitos:
 
@@ -149,9 +149,9 @@ Para el rescate de alimentos aptos para consumo humano y evitar el desperdicio, 
 
 Las Entidades Alimentarias, donantes de alimentos pueden suprimir la marca de los alimentos, conservando los datos que identifiquen la caducidad y la descripción de los mismos.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 La Secretaría de Igualdad e Inclusión, podrá celebrar convenios con los Bancos de Alimentos, a fin de que sean estos quienes realicen el rescate de alimento con los productores agrícolas. Para lo anterior se destinará una partida presupuestal que se transferirá a los Bancos de Alimentos a fin de apoyarlos con los gastos operativos que llegaran a suscitarse, lo cual quedará especificado en los convenios que suscriban, dichos convenios establecerán los mecanismos de fiscalización para las remesas transferidas.
 
@@ -209,13 +209,13 @@ XX. Llevar registro y monitoreo de la cantidad de productos donados por cada Ent
 
 XXI. Las demás que se desprendan de las Leyes aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MARZO DE 2022*
-
 #### CAPITULO IV · DE LA SECRETARÍA DE IGUALDAD E INCLUSIÓN DEL ESTADO DE NUEVO LEÓN
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MARZO DE 2022*
 
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 Corresponde a la Secretaría de Igualdad e Inclusión de conformidad con las disposiciones jurídicas aplicables:
 
@@ -321,9 +321,9 @@ Para valorar los precios de los productos de manera unitaria y emitir el comprob
 
 La autoridad fiscal competente se encargará de verificar la correcta emisión de los comprobantes fiscales que expidan los Bancos de Alimentos.
 
-*ADICIONADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTÍCULO 25 BIS.
+
+*ADICIONADO, P.O. 28 DE MARZO DE 2022*
 
 El Gobierno del Estado de Nuevo León, a través de la Secretaría de Igualdad e Inclusión otorgará cada año un reconocimiento público a los donantes que destaquen por las aportaciones que realicen a favor de los bancos de alimentos.
 
@@ -333,23 +333,23 @@ El Gobierno del Estado de Nuevo León, a través de la Secretaría de Igualdad e
 
 Para la verificación y debido cumplimiento de la presente Ley, la Secretaría de Salud realizará las visitas de verificación conforme al procedimiento señalado en la Ley Estatal de Salud.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 La Secretaría de Igualdad e Inclusión efectuará los estudios y evaluaciones necesarias que originen la estadística de pobreza alimentaria en el Estado, identificando las zonas susceptibles de aplicación de esta Ley. La información se difundirá de acuerdo con la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León y demás normatividad aplicable.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 La estadística de pobreza alimentaria será atendida por la Secretaría de Igualdad e Inclusión, se analizarán las causas y motivos que originan la pobreza con base en esta información y coordinaran esfuerzos con los Bancos de Alimentos para que en sinergia se cumpla de manera eficaz la presente Ley.
 
 #### CAPITULO III · DEL CONTROL DE LOS ALIMENTOS CONSUMIBLES Y LAS DONACIONES
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 La Secretaria de Igualdad e Inclusión con la información solicitada que reciba de los donantes y de los Bancos de Alimentos, realizará el estudio y acciones conducentes, que permitan vigilar y verificar la correcta aplicación de las disposiciones consignadas en esta Ley, y con ello lograr minimizar o erradicar el desperdicio de alimentos.
 

@@ -384,15 +384,15 @@ XXV. Solicitar información y documentación complementaria de los avances de Ge
 
 XXVI. Las demás que señalen esta ley y las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponde originalmente al Auditor Superior el trámite y resolución de los asuntos de la competencia de la Auditoría Superior del Estado, pero para la mejor organización del trabajo podrá delegar en servidores públicos subalternos cualquiera de sus atribuciones, excepto las mencionadas en las fracciones II, V, VI, VIII y XI del artículo anterior, o aquellas que señale de manera expresa el Reglamento Interior de la Auditoría Superior del Estado, las cuales no podrán ser delegables. Para su validez, los actos de delegación deberán constar por escrito y publicarse en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En caso de falta absoluta o renuncia del Auditor Superior, la presidencia de la Mesa Directiva la hará del conocimiento del Congreso y solicitará a la Comisión que proceda de conformidad a lo previsto por el artículo 11 de la presente ley, a efecto de designar al Auditor Superior que iniciará un nuevo periodo.
 
@@ -406,17 +406,17 @@ No requerirán autorización las ausencias temporales que se motiven por la comi
 
 En cualquier caso, las ausencias temporales del Auditor Superior serán suplidas por los auditores especiales de Auditoría Financiera, de Auditoría de Obra Pública, de Auditoría al Desempeño o por el titular de la Dirección General de Asuntos Jurídicos, en el respectivo orden de prelación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 Para el mejor desempeño de sus funciones, la Auditoría Superior del Estado en su estructura administrativa contará con auditores especiales de Auditoría Financiera, Auditoría de Obra Pública, Auditoría al Desempeño, la Secretaría Ejecutiva, la Dirección General de Asuntos Jurídicos, el Órgano Interno de Control y la Dirección General de Administración, así como titulares de unidades, directores de área, coordinadores, jefaturas, auditores, asesores jurídicos y demás servidores públicos que al efecto señale el Reglamento Interior de la Auditoría Superior del Estado, de conformidad con el presupuesto autorizado.
 
 La Auditoría Superior del Estado, en los términos de su reglamento interior, contará además con un órgano interno de control, con las facultades para prevenir, corregir e investigar actos u omisiones que, en el ámbito de su competencia pudieran constituir responsabilidades administrativas para sancionar aquéllas distintas a las que son competencia del Tribunal de Justicia Administrativa; revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públicos estatales; así como presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para ejercer el cargo de titulares de las auditorías especiales de Auditoría Financiera, de Auditoría de Obra Pública, de Auditoría al Desempeño y de la Dirección General de Asuntos Jurídicos se deberán cumplir los siguientes requisitos:
 
@@ -440,9 +440,9 @@ VIII. Contar al momento de su designación con una experiencia de al menos tres 
 
 *DEROGADO TERCER PÁRRAFO, 23 DE DICIEMBRE DE 2024*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2020*
 
 El Auditor Superior, los auditores especiales de Auditoría Financiera, Auditoría de Obra Pública, Auditoría al Desempeño y el titular de la Dirección General de Asuntos Jurídicos durante el ejercicio de su cargo, tendrán prohibido:
 
@@ -478,9 +478,9 @@ VIII. Incurrir en cualquiera de las conductas consideradas faltas administrativa
 
 La Comisión dictaminará sobre la existencia de los motivos de la remoción del Auditor Superior por causas graves de responsabilidad administrativa, y deberá dar derecho de audiencia al afectado. La remoción requerirá del voto de las dos terceras partes de los miembros presentes del Congreso.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2020*
 
 El Auditor Superior, los auditores de Auditoría Financiera, Auditoría de Obra Pública, Auditoría al Desempeño y el titular de la Dirección General de Asuntos Jurídicos sólo estarán obligados a absolver posiciones o rendir declaración en juicio, en representación de la Auditoría Superior del Estado o en virtud de sus funciones, cuando las posiciones y preguntas se formulen por medio de oficio expedido por autoridad competente, misma que contestarán por escrito dentro del término establecido por dicha autoridad.
 
@@ -492,21 +492,21 @@ El Auditor Superior podrá adscribir orgánicamente las unidades administrativas
 
 La Auditoría Superior del Estado elaborará su proyecto de presupuesto anual que contenga, de conformidad con las previsiones de gasto, los recursos necesarios para cumplir con su encargo, el cual será remitido a la Comisión antes de los plazos establecidos en el artículo 13 de la Ley de Presupuestación, Contabilidad y Gasto Público de la Administración del Gobierno del Estado de Nayarit. La Auditoría Superior del Estado ejercerá autónomamente su presupuesto aprobado de conformidad con las disposiciones aplicables.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Los servidores públicos de la Auditoría Superior del Estado se clasifican como trabajadores de confianza y trabajadores de base, y se regirán por el Apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado de Nayarit.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2024*
 
 Son trabajadores de confianza: El Auditor Superior, los Auditores Especiales de Auditoría Financiera, Auditoría de Obra Pública y la Auditoría al Desempeño, la Secretaría Ejecutiva, el titular del Órgano Interno de Control, la Dirección General de Asuntos Jurídicos y la Dirección General de Administración, así como titulares de unidades, directores de área, coordinadores, jefaturas, auditores, asesores jurídicos y demás servidores públicos que tengan tal carácter conforme a lo previsto en la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado de Nayarit y el Reglamento Interior de la Auditoría Superior del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 Son trabajadores de base los que desempeñen labores en puestos no incluidos en el párrafo anterior y que estén previstos con tal carácter en la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado de Nayarit.
 
@@ -548,9 +548,9 @@ XII. Las demás que le atribuyan expresamente las disposiciones legales y la nor
 
 Para el cumplimiento de las atribuciones que esta ley le otorga a la Comisión, ésta contará con los servicios de apoyo técnico de la Contraloría Interna del Congreso y de la asesoría que éste apruebe de conformidad a las posibilidades presupuestales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2024*
 
 Cualquier ciudadano en pleno ejercicio de sus derechos y bajo su más estricta responsabilidad, podrá presentar ante la Comisión, denuncia escrita por la que se solicite la remoción del Auditor Superior, sujetándose a las siguientes formalidades:
 

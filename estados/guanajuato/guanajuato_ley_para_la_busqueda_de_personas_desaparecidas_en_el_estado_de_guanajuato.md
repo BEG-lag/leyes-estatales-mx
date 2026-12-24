@@ -191,9 +191,9 @@ XIV. Verdad: el derecho de conocer con certeza lo sucedido y recibir informació
 
 Además de los antes mencionados, también serán principios rectores para la búsqueda de personas desaparecidas los aprobados por el Comité Contra la Desaparición Forzada, de la Organización de las Naciones Unidas.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Supletoriedad
 
@@ -209,13 +209,13 @@ Los datos personales que se obtengan con motivo de la búsqueda de personas desa
 
 En el caso de que los datos reservados sean requeridos por autoridad diversa a las que tienen competencia en la investigación de desaparición forzada, deberá observarse el procedimiento de resguardo y protección que establecen las leyes general y local en materia de acceso a la información y protección de datos personales en poder de particulares.
 
-*DENOMINACIÓN REFORMADA, P.O. 20 DE NOVIEMBRE DE 2023*
-
 #### Capítulo II · Disposiciones para Niñas, Niños y Adolescentes desaparecidos
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
+*DENOMINACIÓN REFORMADA, P.O. 20 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 7.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Búsqueda especializada y diferenciada
 
@@ -233,17 +233,17 @@ Las autoridades que administren las herramientas del Sistema Estatal deberán to
 
 La divulgación que hagan o soliciten las autoridades responsables en medios de telecomunicación sobre la información de una niña, niño y adolescente, se hará de conformidad con las disposiciones aplicables de la materia.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 9.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Enfoque integral
 
 Todas las acciones que se emprendan para la investigación y búsqueda de Niñas, Niños y Adolescentes desaparecidos garantizarán un enfoque integral, transversal y con perspectiva de derechos humanos de la niñez y de género, que tome en cuenta las características particulares, incluyendo su identidad y nacionalidad.
 
-*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 10.
+
+*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Salvaguarda de derechos
 
@@ -253,9 +253,9 @@ Las autoridades de búsqueda e investigación, en el ámbito de sus competencias
 
 Acciones específicas tratándose de Niñas, Niños y Adolescentes
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 11.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 En los casos de Niñas, Niños y Adolescentes o mujeres desaparecidos, las medidas de reparación integral, así como de atención terapéutica y acompañamiento, deberán realizarse por personal especializado en derechos de la niñez y adolescencia y de conformidad con la legislación aplicable.
 
@@ -265,9 +265,9 @@ La Comisión de Víctimas, sin detrimento de la reparación integral del daño, 
 
 La Comisión de Víctimas deberá tomar en cuenta y considerar las causas, efectos y consecuencias del hecho victimizante, los aspectos culturales, éticos, afectivos, educativos, de género y de salud de Niñas, Niños y Adolescentes, de acuerdo con su edad, desarrollo evolutivo, cognoscitivo y madurez.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 12.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Servicios de asesoría
 
@@ -341,9 +341,9 @@ Naturaleza de la búsqueda e investigación
 
 La búsqueda e investigación será permanente y continua, en tanto la suerte y el paradero de la persona desaparecida no se hayan determinado o sus restos no hayan sido localizados y plenamente identificados. No procederá el archivo temporal de la investigación, aun cuando de las diligencias practicadas no resulten elementos suficientes para el ejercicio de la acción penal.
 
-*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 15.
+
+*ARTÍCULO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Sanción ante el incumplimiento de la Ley
 
@@ -355,9 +355,9 @@ Conductas graves
 
 Para efectos de lo previsto en esta Ley, se considerará grave el incumplimiento injustificado o la actuación negligente ante cualquier obligación relacionada con la búsqueda inmediata de personas, en la investigación ministerial, pericial y policial, así como en los procedimientos establecidos en los protocolos correspondientes.
 
-*ADICIONADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 21 DE ABRIL DEL 2026*
 
 Infracciones de particulares
 
@@ -807,9 +807,9 @@ III. Solicitar al área de análisis de contexto informes para el cumplimiento d
 
 IV. Disolver los grupos de trabajo cuando hayan cumplido su finalidad.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 30.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Certificación y especialización de la Comisión de Búsqueda
 
@@ -855,9 +855,9 @@ III. Área de Gestión y Procesamiento de Información, la cual desempeñará, a
 
 IV. La estructura administrativa, presupuesto e infraestructura para el cumplimiento de sus funciones.
 
-*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 34.
+
+*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Información en tiempo real
 
@@ -873,9 +873,9 @@ El mecanismo podrá contener información que derive de videograbaciones de segu
 
 La Comisión de Búsqueda proporcionará asistencia a las autoridades o instituciones, públicas o privadas, para la implementación y operación de dicho mecanismo.
 
-*ARTÍCULO ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 34-1.
+
+*ARTÍCULO ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Grupos independientes de búsqueda
 
@@ -995,9 +995,9 @@ Decisiones del Consejo Ciudadano
 
 Las decisiones que el Consejo Ciudadano adopte son públicas, en apego a la legislación en materia de transparencia y protección de datos personales.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 41.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Integración del comité para la evaluación y seguimiento
 
@@ -1107,9 +1107,9 @@ Todas las autoridades, en el ámbito de sus competencias, están obligadas a col
 
 Requisitos de las personas servidoras públicas de la Fiscalía Especializada
 
-*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 46.
+
+*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DEL 2026*
 
 Además de los requisitos establecidos en la Ley Orgánica de la Fiscalía General del Estado de Guanajuato y su reglamento, las personas servidoras públicas que integren la Fiscalía Especializada deberán cumplir con los siguientes:
 
@@ -1209,9 +1209,9 @@ XXIV. Proporcionar a las personas que hagan de conocimiento la desaparición de 
 
 XXV. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 21 DE ABRIL DE 2026*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO, P.O. 21 DE ABRIL DE 2026*
 
 Obligación de informar de la Fiscalía General
 
@@ -1241,9 +1241,9 @@ El servidor público que sea señalado como imputado por el delito de desaparici
 
 Adicionalmente a lo previsto en el párrafo anterior, el superior jerárquico puede adoptar las medidas administrativas y adicionales necesarias para impedir que el servidor público interfiera con las investigaciones.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 50.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Criterios y metodologías para la investigación
 
@@ -1341,9 +1341,9 @@ Las grabaciones deberán ponerse a disposición de las autoridades judiciales, m
 
 ##### Sección Primera · Solicitud de búsqueda
 
-*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 56.
+
+*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Objeto y mecanismos de búsqueda
 
@@ -1473,9 +1473,9 @@ Los familiares y sus representantes tienen acceso de manera íntegra e inmediata
 
 Obligación de la persona agente del Ministerio Público
 
-*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DE 2026*
-
 ###### Artículo 64.
+
+*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DE 2026*
 
 En el caso de la presentación de una denuncia, la persona agente del Ministerio Público que la reciba debe proceder sin dilación a aplicar el Protocolo Homologado de Investigación y remitir la información a la Fiscalía Especializada, así como a la Comisión de Búsqueda.
 
@@ -1493,9 +1493,9 @@ Asimismo, informará sin dilación a la Fiscalía Especializada para que impleme
 
 La Unidad de Gestión podrá solicitar constituirse como coadyuvante en los procesos que se sigan por los delitos de desaparición forzada de personas y de desaparición cometida por particulares.
 
-*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 66.
+
+*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Acciones de búsqueda inmediata
 
@@ -1503,17 +1503,17 @@ La Comisión de Búsqueda debe instrumentar acciones de búsqueda inmediatamente
 
 Asimismo, al momento de iniciar la búsqueda, debe informar a los familiares sobre la posibilidad de canalizarlos a la autoridad de atención a víctimas que corresponda, de conformidad con la legislación en materia de víctimas.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 67.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Solicitud de información
 
 La Comisión de Búsqueda debe solicitar a los familiares, preferentemente a través del cuestionario establecido en el Protocolo Homologado de Búsqueda, y de la entrevista a que alude el Protocolo de Búsqueda de Niñas, Niños y Adolescentes y otros existentes, la información que estime necesaria para localizar e identificar a la persona desaparecida.
 
-*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 68.
+
+*PÁRRAFO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Mecanismos para acceder a los indicios, evidencias y pruebas
 
@@ -1615,9 +1615,9 @@ Acciones de búsqueda, investigación y persecución
 
 La Comisión de Búsqueda y la Fiscalía Especializada, de conformidad con las atribuciones que les confiere esta Ley, deberán realizar las acciones de búsqueda, localización e identificación de personas desaparecidas; así como de investigación y persecución de los delitos materia de la Ley General, conforme a los protocolos a los que hace referencia el artículo 99 de la Ley General.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 75.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Aplicación de los protocolos
 
@@ -1633,9 +1633,9 @@ Naturaleza y objeto del Registro Estatal
 
 El Registro Estatal es una herramienta de búsqueda e identificación que organiza y concentra la información sobre personas desaparecidas en el Estado, con el objeto de proporcionar apoyo en las investigaciones para su búsqueda, localización e identificación, así como de servir de fuente de información del Registro Nacional.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 77.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Apartados del registro estatal
 
@@ -1767,9 +1767,9 @@ Para los efectos de alimentar al Registro Nacional, se deberá hacer la diferenc
 
 Obligación de asentar datos en el Registro Estatal y mecanismo para cuando ello no sea posible
 
-*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 81.
+
+*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DEL 2026*
 
 Los datos obtenidos inicialmente a través de la denuncia, reporte o noticia deberán asentarse en el Registro Estatal de manera inmediata y actualizarse en tiempo real.
 
@@ -1797,9 +1797,9 @@ Consulta de la versión pública del Registro Estatal
 
 El Registro Estatal puede ser consultado en su versión pública, a través de la página electrónica que para tal efecto establezca la Comisión de Búsqueda, de conformidad con lo que determine el protocolo respectivo y las disposiciones jurídicas aplicables en materia de transparencia y protección de datos personales.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2026*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2026*
 
 Criterios de clasificación
 
@@ -1819,9 +1819,9 @@ a) Con carpeta de investigación o averiguación previa.
 
 III. Registros con datos insuficientes para su búsqueda o identificación, pendientes de actualización por la autoridad competente.
 
-*ARTÍCULO ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 84-1.
+
+*ARTÍCULO ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Herramientas del Registro Estatal
 
@@ -2005,9 +2005,9 @@ La obtención, administración, uso y conservación de información forense debe
 
 Una vez identificada la persona desaparecida, los titulares de los datos personales o sus familiares, según sea el caso, podrán solicitar el tratamiento de sus datos en los términos de la legislación de la materia.
 
-*SECCIÓN ADICIONADA CON ARTÍCULOS, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ##### Sección Tercera-1 · Registro Estatal de Fosas
+
+*SECCIÓN ADICIONADA CON ARTÍCULOS, P.O. 20 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 101-1.
 
@@ -2241,9 +2241,9 @@ La Comisión de Víctimas debe proporcionar, en el ámbito de sus atribuciones, 
 
 Derechos de las víctimas directas de los delitos
 
-*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 107.
+
+*PÁRRAFO REFORMADO, P.O. 21 DE ABRIL DEL 2026*
 
 Las víctimas directas de los delitos de desaparición forzada de personas y desaparición cometida por particulares tendrán, además de los derechos a la verdad, memoria, el acceso a la justicia, la reparación del daño y las garantías de no repetición y aquellos contenidos en otros ordenamientos legales, los siguientes:
 
@@ -2347,17 +2347,17 @@ La Comisión de Víctimas es responsable de asegurar la reparación integral a l
 
 El Estado compensará de forma subsidiaria el daño causado a las víctimas de desaparición cometida por particulares en los términos establecidos en la ley en materia de víctimas para el Estado.
 
-*ADICIONADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 112 Bis.
+
+*ADICIONADO, P.O. 21 DE ABRIL DEL 2026*
 
 Acciones de bienestar integral
 
 El Estado establecerá acciones de bienestar integral, con énfasis para hijos e hijas de personas desaparecidas.
 
-*ADICIONADO, P.O. 21 DE ABRIL DEL 2026*
-
 ###### Artículo 112 Ter.
+
+*ADICIONADO, P.O. 21 DE ABRIL DEL 2026*
 
 Planes de seguridad y protección
 
@@ -2505,9 +2505,9 @@ La Comisión de Búsqueda, la Fiscalía Especializada y la autoridad municipal q
 
 Capacitación
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2026*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2026*
 
 La Fiscalía General y las instituciones de seguridad pública, con el apoyo de la Comisión de Búsqueda, deben capacitar, en el ámbito de sus competencias, al personal ministerial, policial, pericial y demás personal para el desarrollo de las funciones, los cuales serán acorde a los objetivos señalados en el artículo 45 de esta Ley conforme a los más altos estándares internacionales, técnicos y científicos para la búsqueda, investigación y análisis de pruebas de los delitos a que se refiere la Ley General, con pleno respeto a los derechos humanos y con enfoque psicosocial.
 
@@ -2519,9 +2519,9 @@ Las instituciones de seguridad pública seleccionarán, de conformidad con los p
 
 Capacitación y certificación
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2026*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2026*
 
 La Fiscalía General y las instituciones de seguridad pública deben brindar formación continua, así como certificar a su personal en las competencias y habilidades necesarias para dar cumplimiento a lo previsto en la Ley General y en la presente Ley.
 

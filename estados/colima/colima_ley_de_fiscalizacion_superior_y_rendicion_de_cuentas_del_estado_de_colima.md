@@ -285,9 +285,9 @@ La documentación de naturaleza distinta a la relacionada con la revisión de la
 
 El Órgano Superior de Auditoría conservará en su poder y bajo reserva, un ejemplar de las cuentas públicas y los informes a que refieren las fracciones XXV, XXVI, XXVII, XXVIII y XXIX del artículo 6 de esta Ley, mientras no prescriban sus facultades para promover las acciones o denuncias correspondientes para la imposición de las sanciones administrativas y penales por las faltas graves que se adviertan derivado de sus auditorías e investigaciones y presuntas irregularidades que, en su caso, pudieran derivarse de las operaciones objeto de revisión, así como las copias autógrafas de las resoluciones de tales acciones y los documentos que contengan las denuncias o querellas penales que se hubieren formulado, como consecuencia de los hechos presuntamente delictivos que se hubieren evidenciado durante la referida revisión.
 
-*ADICIONADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 12 Bis.
+
+*ADICIONADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Órgano Superior de Auditoría coordinará y administrará un Registro de Información y Datos relacionados con los Recursos Financieros Locales, incluyendo los ingresos propios, en el que los entes públicos deberán aportar la información que para tal efecto les requiera el Órgano Superior de Auditoría.
 
@@ -309,9 +309,9 @@ III.- El estado analítico de activos, pasivos y deuda.
 
 La Cuenta Pública mensual señalada en el párrafo anterior, será entregada en forma impresa y en archivo electrónico de datos que permita y facilite su uso y procesamiento informático, independientemente de los demás requisitos que se deban cumplir para su presentación. Los servidores públicos en funciones al momento de elaborar y rendir la Cuenta Pública mensual y sus anexos, serán los responsables de signarla y presentarla en los términos de esta Ley. Cuando la aprobación de la Cuenta Pública mensual para su presentación dependa de un ente colegiado, sus integrantes serán solidaria y subsidiariamente responsables del incumplimiento a lo señalado en el presente artículo. Transcurrido el plazo señalado en el presente artículo, sin que se haya dado cumplimiento a lo dispuesto por el mismo, será motivo suficiente para que el Órgano Superior de Auditoría pueda imponer a los responsables una multa mínima de ciento cincuenta a una máxima de mil veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 14.
+
+*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 Dentro de los treinta días hábiles posteriores a la conclusión del primer semestre del año, los poderes del Estado, los órganos estatales autónomos, los municipios y los entes públicos paraestatales y paramunicipales, que prestan servicios de agua potable, alcantarillado, drenaje y saneamiento, deberán entregar al Congreso del Estado, debidamente aprobado por el órgano de gobierno que les corresponda, el Informe de Avance de la Gestión Financiera, su contenido se referirá a los programas a su cargo y cuya información servirá para conocer el grado de cumplimiento de los objetivos, metas y satisfacción de necesidades en ellos proyectados, y contendrá:
 
@@ -337,9 +337,9 @@ El Órgano Superior de Auditoría realizará un análisis del Informe de Avance 
 
 Dentro de los noventa días hábiles posteriores a la fecha de recepción del Informe de Avance de la Gestión Financiera por parte del Órgano Superior de Auditoría, éste presentará a la Comisión de Hacienda, un análisis de dicho documento, mismo que contendrá el estado que guarda la gestión financiera y el cumplimiento de los programas y objetivos, así como las recomendaciones realizadas al ente público.
 
-*REFORMADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
-
 ###### Artículo 15.
+
+*REFORMADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
 
 La Cuenta Pública anual correspondiente al año anterior de los Poderes Ejecutivo, Legislativo y Judicial, los órganos estatales autónomos, los municipios y los entes púbicos paraestatal o paramunicipales que prestan servicios de agua potable, alcantarillado, drenaje y saneamiento, deberá ser entregada al Congreso del Estado, debidamente aprobada por sus respectivos órganos de gobierno, a más tardar el último día de abril del año siguiente al que corresponda.
 
@@ -597,9 +597,9 @@ c) El objeto y alcance que deban tener, el ejercicio o período presupuestal a q
 
 II. Si al momento de entregar o notificar el oficio a que se refiere la fracción anterior, no se encontrara el titular o representante legal del Ente Fiscalizado en el domicilio señalado en la orden respectiva, se entregar o notificar, en su caso se iniciará la auditoría respectiva, con quien haya sido delegado mediante el oficio respectivo para atender dicha diligencia, o en su defecto con quien se encuentre en el lugar en que se actúa, lo anterior siempre que se acredite como servidor público del Ente Fiscalizado, todo lo anterior se hará constar en el acta correspondiente.
 
-*PÁRRAFO DEROGADO (DECRETO 49, P.O. 25 DICIEMBRE 2021*
-
 ###### Artículo 23.
+
+*PÁRRAFO DEROGADO (DECRETO 49, P.O. 25 DICIEMBRE 2021*
 
 Durante sus actuaciones los auditores comisionados, habilitados o designados para la auditoría por el Órgano Superior de Auditoría, deberán levantar las actas circunstanciadas necesarias, con la participación de dos testigos de asistencia, donde harán constar como mínimo lo siguiente:
 
@@ -635,9 +635,9 @@ En relación con lo señalado en el párrafo anterior, el Órgano Superior de Au
 
 El Órgano Superior de Auditoría podrá grabar en audio o video, cualquiera de las reuniones de trabajo y audiencias previstas en esta Ley, previo consentimiento por escrito de la o las personas que participen en ellas o a solicitud del servidor público titular o representante legal del Ente Fiscalizado, para integrar el archivo electrónico correspondiente.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 26.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Órgano Superior de Auditoría podrá solicitar y revisar, de manera casuística y concreta, información y documentación de ejercicios anteriores al de la Cuenta Pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la Cuenta Pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación, contenidos en el Presupuesto de Egresos en revisión, abarque para su ejecución y pago diversos ejercicios fiscales o se trate de auditorías sobre el desempeño. Las observaciones, incluyendo las acciones y recomendaciones que el Órgano Superior de Auditoría emita, sólo podrán referirse al ejercicio de los recursos públicos de la Cuenta Pública en revisión. Lo anterior, sin perjuicio de que, de encontrar en la revisión que se practique, presuntas responsabilidades a cargo de personas servidoras públicas o particulares, correspondientes a otros ejercicios fiscales, se dará vista a la Unidad Administrativa a cargo de las investigaciones del Órgano Superior de Auditoría para que ejerza las atribuciones que tiene conferidas en la Ley General de Responsabilidades Administrativas y demás ordenamientos legales aplicables y, de ser el caso, presente las promociones de responsabilidades administrativas o las denuncias correspondientes en términos del Título Cuarto de la presente Ley.
 
@@ -697,9 +697,9 @@ III. La imposición de una multa en términos de lo dispuesto en el Titulo Sexto
 
 #### CAPÍTULO III · DEL INFORME DEL RESULTADO
 
-*REFORMADO DECRETO 37 P.O. 25 DICIEMBRE 2021*
-
 ###### Artículo 37.
+
+*REFORMADO DECRETO 37 P.O. 25 DICIEMBRE 2021*
 
 El Órgano Superior de Auditoría rendirá al Congreso del Estado, a más tardar el último día del mes de febrero del año siguiente al de la presentación de la Cuenta Pública respectiva, por conducto de la Comisión de Hacienda, el Informe del resultado correspondiente, el cual tendrá el carácter de público.
 
@@ -773,9 +773,9 @@ Para efectos del seguimiento anual a que se refiere el presente artículo, el Ó
 
 DERIVADAS DE LA FISCALIZACIÓN
 
-*REFORMADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
-
 ###### Artículo 41.
+
+*REFORMADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
 
 El Órgano Superior de Auditoría, conforme a los avances que presenten los trabajos de fiscalización superior, durante los meses de septiembre, octubre y noviembre del año en que se presentó la Cuenta Pública, dará a conocer a los Entes Fiscalizados el Informe de Auditoría y las Cédulas de Resultados Preliminares correspondientes, en las que se contengan las acciones y recomendaciones derivadas de la fiscalización superior a la gestión financiera, a efecto de que dichos entes presenten las justificaciones, aclaraciones y documentación soporte que correspondan.
 
@@ -791,9 +791,9 @@ En caso de que el Órgano Superior de Auditoría considere que los entes fiscali
 
 Con la notificación del Informe del Resultado de la Cuenta Pública a los entes fiscalizados quedarán formalmente promovidas y notificadas las acciones y recomendaciones contenidas en dicho informe, salvo en los casos del Informe de Presunta Responsabilidad Administrativa y de las denuncias penales y de juicio político, los cuales se notificarán a los presuntos infractores en los términos de las leyes que rigen los procedimientos respectivos.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 Si dentro del plazo otorgado al Ente Fiscalizado, éste omite dar respuesta a las observaciones preliminares o atender las acciones o las recomendaciones formuladas, el Órgano Superior de Auditoría podrá imponer, a las personas titulares o responsables del Ente Fiscalizado, una multa mínima de doscientos cincuenta a un máximo de cinco mil veces el valor diario de la Unidad de Medida y Actualización vigente; además podrá promover las acciones legales que correspondan y se tendrán por aceptadas las observaciones, acciones y recomendaciones respectivas.
 
@@ -837,9 +837,9 @@ VII. Por medio de la denuncia de juicio político, hará del conocimiento del Co
 
 El Órgano Superior de Auditoría, podrá promover, en cualquier momento en que cuente con los elementos necesarios, el Informe de Presunta Responsabilidad Administrativa ante el Tribunal; así como la denuncia de hechos ante la Fiscalía Especializada, la denuncia de juicio político ante el Congreso, o los informes de presunta responsabilidad administrativa ante el órgano interno de control competente, en los términos del Título Cuarto de esta Ley.
 
-*ADICIONADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
-
 ###### Artículo 46 BIS.
+
+*ADICIONADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
 
 Para efectos de lo dispuesto en la fracción VII del artículo 116 de la Constitución del Estado, el Órgano Superior de Auditoría podrá solicitar al Congreso del Estado la suspensión de la revisión y fiscalización de las cuentas públicas, así como de cualquier otro procedimiento que tenga a su cargo o que sea parte de sus atribuciones, sin que afecte la validez de los mismos.
 
@@ -863,9 +863,9 @@ El análisis de la Comisión de Hacienda podrá incorporar aquellas sugerencias 
 
 En aquellos casos en que la Comisión de Hacienda detecte errores en el Informe del Resultado de la Cuenta Pública o bien, considere necesario aclarar o profundizar el contenido del mismo, podrá solicitar al Órgano Superior de Auditoría la entrega por escrito de las explicaciones pertinentes, así como la comparecencia del titular del Órgano Superior de Auditoría o de otros servidores públicos del mismo, las ocasiones que considere necesarias, a fin de realizar las aclaraciones correspondientes, sin que ello implique la modificación del Informe del Resultado de la Cuenta Pública.
 
-*REFORMADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
-
 ###### Artículo 49.
+
+*REFORMADO DECRETO 49, P.O. 25 DICIEMBRE 2021*
 
 La Comisión de Hacienda estudiará y dictaminará el Informe del Resultado de la Cuenta Pública. Asimismo, someterá a votación del Pleno del Congreso del Estado, el dictamen correspondiente a más tardar el último día del mes de abril del año siguiente al de la presentación de Cuenta Pública.
 
@@ -977,9 +977,9 @@ El Órgano Superior de Auditoría tendrá todas las atribuciones señaladas en e
 
 El Órgano Superior de Auditoría, deberá reportar en los informes correspondientes en los términos del artículo 40 de esta Ley, el estado que guarden las observaciones, detallando las acciones relativas a dichas auditorías, así como una relación que contenga la totalidad de denuncias recibidas.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 63.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 De a revisión efectuada al ejercicio fiscal en curso o a los ejercicios anteriores, el Órgano Superior de Auditoría rendirá el Informe Específico al Congreso del Estado por conducto de la Comisión de Hacienda, a más tardar a los cuarenta y cinco días hábiles posteriores a la conclusión de la auditoría respectiva, debiendo remitir un tanto en versión pública a la Comisión de Vigilancia para su conocimiento. Asimismo, promoverá las acciones que, en su caso, correspondan para el fincamiento de las responsabilidades administrativas, penales y políticas a que haya lugar, conforme lo establecido en esta Ley y demás legislación aplicable.
 
@@ -987,9 +987,9 @@ De a revisión efectuada al ejercicio fiscal en curso o a los ejercicios anterio
 
 Lo dispuesto en el presente capítulo, no excluye la imposición de las sanciones que conforme a la Ley General de Responsabilidades Administrativas procedan, ni de otras que se deriven de la revisión de la Cuenta Pública.
 
-*ADICIONADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 64 Bis.
+
+*ADICIONADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Órgano Superior de Auditoría podrá, en cualquier momento, ya sea de oficio o derivado de denuncia, investigar las presuntas faltas administrativas graves, en los términos de la Ley General de Responsabilidades Administrativas, independientemente de las que deriven del proceso de fiscalización y del ejercicio fiscal del que se trate.
 
@@ -999,9 +999,9 @@ El Órgano Superior de Auditoría pondrá a disposición de la ciudadanía los c
 
 #### CAPÍTULO ÚNICO · DE LA PROMOCIÓN DE RESPONSABILIDADES
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 65.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 Si de la fiscalización que realice el Órgano Superior de Auditoría, o derivado de investigaciones de las faltas administrativas graves, realizadas de oficio o derivado de denuncia, se detectaran irregularidades que permitan presumir la existencia de responsabilidades a cargo de personas servidoras públicas o particulares, procederá a:
 
@@ -1043,9 +1043,9 @@ La falta de presentación de la Cuenta Pública y de la documentación comprobat
 
 Lo anterior independientemente de denunciar estos hechos ante las instancias de procuración de justicia correspondientes.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 68.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 La Unidad Administrativa del Órgano Superior de Auditoría a cargo de las investigaciones, promoverá el Informe de Presunta Responsabilidad Administrativa ante la Unidad Administrativa del propio Órgano Superior de Auditoría encargada de fungir como autoridad substanciadora, cuando las observaciones no sean solventadas por las entidades fiscalizadas o cuando provengan de investigaciones de faltas administrativas graves, realizadas de oficio o derivado de denuncia; de ser el caso, en contra de las personas servidoras públicas del Órgano Superior de Auditoría, cuando derivado de las auditorías a cargo de éste, no formulen las observaciones sobre las situaciones irregulares que detecten o violen la reserva de información en los casos previstos en esta Ley; y en ambos casos, de contar con los elementos necesarios presentar las denuncias penales que les correspondan.
 
@@ -1081,9 +1081,9 @@ El Órgano Superior de Auditoría, en los términos de la Ley del Sistema Antico
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 74.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 Las actuaciones y diligencias que se lleven a cabo por o ante el Órgano Superior de Auditoría, se practicarán en horas y días hábiles. Son horas hábiles, las comprendidas entre las 08:30 y las 20:00 horas. Para efectos de esta Ley, son hábiles todos los días del año, con excepción de los sábados, los domingos, el 1º de enero, el primer lunes de febrero en conmemoración del 5 de febrero, el tercer lunes de marzo en conmemoración del 21 de marzo, el 1º de mayo en conmemoración del día del trabajo, el 16 de septiembre en conmemoración de la Independencia de México, los días 1 y 2, así como el tercer lunes de noviembre en conmemoración del 20 de noviembre, el 1º de octubre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Federal y el 25 de diciembre.
 
@@ -1129,9 +1129,9 @@ VII. Por instructivo que se fijará en lugar visible del domicilio en que se act
 
 Para efectos de lo señalado en el presente artículo, los servidores públicos de los entes fiscalizados, dentro de los cinco días hábiles posteriores a la conclusión de su empleo, cargo o comisión, comunicarán y actualizaran por escrito al Órgano Superior de Auditoría, el domicilio legal en el Estado de Colima donde se les deba notificar de aquellas acciones resultantes de la fiscalización con los que se encuentren vinculados, o de cualquier otra comunicación al respecto, para que dentro del plazo legal concedido presenten las aclaraciones, justificaciones y probanzas que estimen pertinentes o atiendan el requerimiento de que se trate; de no cumplir con esta obligación el Órgano Superior de Auditoría podrá imponer a los servidores públicos que incumplan con la presente obligación una multa de mil veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 78.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 La designación de personas notificadoras se hará por escrito signado por el Auditor Superior o por el Auditor Especial; la persona servidora pública a quien se le encomiende hacer las notificaciones, no podrá delegar esa función.
 
@@ -1189,9 +1189,9 @@ Las multas que se impongan en términos de este artículo son independientes de 
 
 Las multas a que se refiere el artículo anterior, se aplicarán a los terceros que hubieran firmado contratos para la explotación de bienes públicos, los hubieren recibidos en concesión o hubiesen subcontratado obra pública, administración de bienes o prestación de servicios mediante cualquier título legal con los entes fiscalizados, cuando no entreguen la documentación e información que les requiera el Órgano Superior de Auditoría.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 81.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 La negativa a entregar información al Órgano Superior de Auditoría, así como los actos de simulación, que se traduzcan en la omisión total o parcial injustificada, de atender y dar cumplimiento a los requerimientos que les formule el Órgano Superior de Auditoría, que se presenten para obstaculizar o entorpecer la actividad fiscalizadora del Órgano Superior de Auditoría, serán sancionados en términos del artículo 11 de la presente Ley.
 
@@ -1383,9 +1383,9 @@ VIII. Facilitar la documentación que le sea solicitada sobre los resultados de 
 
 #### CAPÍTULO III · DE LA COORDINACIÓN CON LA AUDITORÍA SUPERIOR DE LA FEDERACIÓN
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 96.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Órgano Superior de Auditoría podrá fiscalizar los recursos federales que administre o ejerza el Gobierno del Estado o el de los municipios en los términos de la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Contabilidad Gubernamental, la Ley de Coordinación Fiscal, la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Ley de Fiscalización y Rendición de Cuentas de la Federación y demás disposiciones legales aplicables. Para tal efecto, el Órgano Superior de Auditoría podrá celebrar convenios con la Auditoría Superior de la Federación, con el objeto de apoyar los trabajos de revisión respecto del ejercicio de recursos federales transferidos al Gobierno del Estado o el de sus municipios, así como a las entidades paraestatales y paramunicipales de la Administración Pública del Estado y de los municipios, lo anterior, conforme a lo señalado en dichos convenios celebrados con la Auditoría Superior de la Federación y atendiendo a que su situación presupuestal se lo permita.
 
@@ -1497,9 +1497,9 @@ El procedimiento de remoción será conocido y substanciado por la Junta de Gobi
 
 La Junta de Gobierno podrá desechar la denuncia en cualquier tiempo. Solo el dictamen que contenga propuesta de remoción será puesto a consideración del Pleno del Congreso del Estado para que éste decida lo conducente.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 104.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 La falta o ausencia definitiva del Auditor Superior será cubierta provisionalmente por el Auditor Especial, quien ejercerá el cargo hasta en tanto se realiza una nueva designación de Auditor Superior en términos de lo dispuesto en el artículo 100 de esta Ley.
 
@@ -1589,9 +1589,9 @@ XXX. Las demás que señale esta Ley y demás disposiciones jurídicas aplicable
 
 De las atribuciones previstas a favor del Auditor Superior en esta Ley, solo las mencionadas en las fracciones V, VI, VII, VIII, IX, X, XI, XII, XVII, XVIII, XIX, XX, XXI, XXVII, XXVIII y XXIX de este artículo son ejercicio exclusivo del referido Auditor Superior y, por tanto, no podrán ser delegadas.
 
-*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 106.
+
+*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Auditor Superior será auxiliado en sus funciones por el Auditor Especial, así como por las personas titulares de las unidades de asuntos jurídicos y administrativa; por quienes desempeñen los cargos de dirección, subdirección, jefatura de área, supervisión y auditoría; y por las demás personas servidoras públicas que al efecto señale su Reglamento Interior. En el Reglamento Interior referido se establecerán las funciones y atribuciones de las personas servidoras públicas del Órgano Superior de Auditoría, sin perjuicio de que las mismas puedan ser ejercidas de manera directa por el Auditor Superior.
 
@@ -1611,9 +1611,9 @@ III. Contar, el día de su designación, con antigüedad mínima de diez años, 
 
 IV. Contar al momento de su designación con una experiencia de cinco años en actividades o funciones relacionadas con el control y fiscalización del gasto público, política presupuestaria; evaluación del gasto público, del desempeño y de políticas públicas, o manejo de recursos.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 108.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Auditor Especial, sin perjuicio de lo que al efecto le atribuya el Reglamento Interior del Órgano Superior de Auditoría, tendrá las atribuciones generales siguientes:
 
@@ -1657,9 +1657,9 @@ XIX. Vigilar el cumplimiento de la normativa aplicable al funcionamiento de las 
 
 XX. Las demás que en el ámbito de su competencia les asigne esta Ley, el Reglamento Interior del Órgano Superior de Auditoría o el Auditor Superior.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 109.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Director de Auditoría, sin perjuicio de las atribuciones del Auditor Superior y del Auditor Especial, tendrá además las siguientes facultades:
 
@@ -1707,9 +1707,9 @@ XIII. Participar en la preparación de estudios y proyectos que competan al Órg
 
 XIV. Las demás que, en el ámbito de su competencia, le asigne esta Ley, el Reglamento Interior del Órgano Superior de Auditoría, el Auditor Superior o el Auditor Especial.
 
-*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 110.
+
+*REFORMADO, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 Sin perjuicio de las atribuciones que corresponden al Auditor Superior, al Auditor Especial y al Director de Auditoría, serán auxiliados por el Subdirector de Auditoría, quien tendrá las siguientes facultades:
 
@@ -1801,9 +1801,9 @@ IX. Participar, a invitación del Auditor Superior, en la revisión de las condi
 
 X. Las demás que le señale el Auditor Superior, las disposiciones legales y administrativas aplicables.
 
-*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 113.
+
+*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Órgano Superior de Auditoría contará con un órgano de control interno que será un ente técnico auxiliar del Auditor Superior, tendrá facultades de vigilancia y supervisión del ejercicio presupuestal del Órgano Superior de Auditoría, ejercerá funciones de auditoría, vigilancia, control, evaluación e inspección, la investigación y substanciación de los procedimientos de responsabilidad administrativa que en esa materia deban instaurarse en contra de las personas servidoras públicas del Órgano Superior de Auditoría, además de promover la aplicación de medios que contribuyan a mejorar los procedimientos administrativos. De igual forma ejercerá las facultades y atribuciones que como Autoridad garante le confiere la Ley General de Transparencia y Acceso a la Información Pública. La Contraloría del Órgano Superior de Auditoría estará a cargo de un titular denominado Contralor Interno, quien será nombrado por el Auditor Superior.
 
@@ -1811,9 +1811,9 @@ El Órgano Superior de Auditoría contará con un órgano de control interno que
 
 Para ser contralor se debe cumplir con los requisitos señalados en el artículo 107 de la presente Ley, con excepción de lo relativo a la profesión, la cual invariablemente deberá estar relacionada con las áreas de contabilidad, derecho o administración.
 
-*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
-
 ###### Artículo 115.
+
+*REFORMADA, DECRETO 384, P.O. 125, SUPL. 4, 05 DICIEMBRE 2026*
 
 El Auditor Superior y el Auditor Especial sólo estarán obligados a absolver posiciones o rendir declaración en juicio, en representación del Órgano Superior de Auditoría o en virtud de sus funciones, cuando las posiciones y preguntas se formulen por medio de oficio expedido por autoridad competente, misma que contestarán por escrito dentro del término establecido por dicha autoridad.
 

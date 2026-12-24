@@ -197,9 +197,9 @@ Podrán ejercer las atribuciones y facultades que correspondan a los Agentes del
 
 La procuración de justicia, como objeto inherente a la Institución del Ministerio Público, consiste en la intervención sobre los actos de autoridad, en los términos y los supuestos contemplados por las leyes, que se realiza en nombre y representación de la sociedad, con el propósito de vigilar el cumplimiento de los principios fundamentales del sistema jurídico, de la legalidad y de las formalidades esenciales del procedimiento, así como en realizar cualquier acción tendiente a la observancia estricta, la salvaguarda y la protección de los derechos humanos.
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
 
 Los Vice Fiscales, Oficial Mayor, Directores Generales, Coordinadores y demás servidores públicos de nivel directivo serán nombrados y removidos libremente por el Fiscal General, debiendo atender al principio de paridad y equidad entre mujeres y hombres.
 
@@ -207,9 +207,9 @@ Los Vice Fiscales, Oficial Mayor, Directores Generales, Coordinadores y demás s
 
 #### CAPÍTULO I · Bases Orgánicas
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para el despacho de los asuntos que le competen, la Fiscalía General contará con una persona que ostente la titularidad de este Organismo Constitucional Autónomo y con la siguiente estructura orgánica básica:
 
@@ -299,21 +299,21 @@ a) Visitador General;
 
 VIII. Los órganos colegiados que se establezcan en la presente Ley, en sus reglamentos, en los acuerdos que para tales efectos emita el Fiscal General, y las demás disposiciones legales relativas y aplicables.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para el cumplimiento de las atribuciones, facultades y funciones que le son propias, la Fiscalía General contará además con todas aquellas Fiscalías Especializadas, Fiscalías Regionales, Unidades Auxiliares tanto Sustantivas como Adjetivas, direcciones, jefaturas, unidades organizativas, agencias o áreas que sean necesarias para tales efectos, cuyo establecimiento y adscripción será determinado por el reglamento de la presente Ley y por las demás disposiciones relativas y aplicables, atendiendo al presupuesto de egresos que corresponda.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Fiscalía General contará con las Fiscalías Especializadas, Unidades Auxiliares tanto Sustantivas como Adjetivas, direcciones, jefaturas, unidades organizativas, agencias o áreas especializadas en la investigación y persecución de géneros de delitos, atendiendo a la naturaleza, complejidad e incidencia de los hechos que presuntamente los constituyen; las cuales se establecerán siguiendo un criterio de especialización y respetando el principio de Racionalidad al que refiere la fracción IV del apartado B del artículo 4° de la presente Ley, y contarán con las atribuciones y la estructura administrativa que establezcan las disposiciones que les sean aplicables.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 11 A.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Conforme al criterio de organización territorial, la Fiscalía General actuará por conducto de las Fiscalías Regionales, a cuya estructura se adscribirán Fiscalías Especializadas, Unidades Auxiliares tanto Sustantivas como Adjetivas, direcciones, jefaturas, agencias o áreas especializadas que ejercerán sus funciones en las circunscripciones territoriales que establezcan las disposiciones aplicables, ello respetando el principio de Racionalidad al que refiere la fracción IV del apartado B del artículo 4° de la presente Ley.
 
@@ -331,9 +331,9 @@ V. El Fiscal General a través del acuerdo de creación, expedirá las normas ne
 
 #### CAPÍTULO II · Fiscalía General
 
-*REFORMADO, P.O. 4 DE FEBRERO DE 2025*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 4 DE FEBRERO DE 2025*
 
 Al frente de la Fiscalía General habrá una persona titular denominada Fiscal General, quien deberá cumplir los requisitos establecidos en el artículo 59 de la Constitución Local. Para el caso de su designación y remoción, se deberá atender al procedimiento que señala dicho precepto constitucional.
 
@@ -549,19 +549,19 @@ XXII. Las demás que les señalen las disposiciones legales y reglamentarias apl
 
 Cada Vicefiscalía contará con las áreas, agencias, Fiscalías Especializadas o Unidades Auxiliares tanto Sustantivas como Adjetivas que sean necesarias para el ejercicio de sus atribuciones, y serán adscritas de conformidad con las disposiciones que para el efecto se establecen en la presente Ley y su reglamento, atendiendo a la disponibilidad y capacidad presupuestaria de la Fiscalía General.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN SEGUNDA · Vicefiscalía de Investigación del Delito
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 17.
 
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+
 La Vicefiscalía de Investigación del Delito será la encargada de reunir todos los indicios y datos de prueba necesarios para el esclarecimiento de los hechos que son de su conocimiento, con el propósito de sustentar el ejercicio de la acción penal en contra de la persona imputada; para lo cual deberá procurar, vigilar, coordinar y, en su caso, llevar a cabo todos los actos propios de la etapa de investigación inicial del procedimiento penal, de organizar la implementación y aplicación de los mecanismos alternativos de solución de controversias en materia penal, así como del ejercicio de la facultad de abstenerse de investigar, de la determinación de archivar temporalmente las investigaciones, de aplicar los criterios de oportunidad y de determinar el no ejercicio de la acción penal, en términos de lo dispuesto para tales efectos por el Código Nacional.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Corresponde a la persona titular de la Vicefiscalía de Investigación del Delito el ejercicio de las siguientes atribuciones y facultades específicas:
 
@@ -605,21 +605,21 @@ XIII. Las demás que se señalen en la presente Ley, en sus reglamentos y en las
 
 XIV. Las demás que se señalen en la presente Ley, en sus reglamentos y en las demás disposiciones que (sic) relativas y aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN TERCERA · Vicefiscalía Jurídica y de Litigación Penal
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Vicefiscalía Jurídica y de Litigación Penal será la encargada de coordinar la defensa y la representación jurídica de la Fiscalía General en aquellos asuntos en los que sea parte o tenga interés; de dirigir el cumplimiento de las obligaciones que le corresponden en materia de transparencia y de atención a víctimas y ofendidos del delito y de fungir como órgano consultivo en los asuntos normativos que le atañen.
 
 En razón de sus atribuciones sustantivas, corresponde a la Vicefiscalía Jurídica y de Litigación Penal la prosecución judicial de los hechos presuntamente constitutivos de delito, con el propósito de sostener y acreditar la acusación formulada en contra de la persona imputada y lograr la reparación del daño a favor de las personas que hayan adquirido la calidad de víctimas u ofendidos; para lo cual deberá procurar, vigilar, coordinar y, en su caso, realizar todos los actos propios de las etapas de investigación complementaria, intermedia y de juicio del procedimiento penal, así como todos aquellos inherentes a la ejecución penal. Asimismo, estarán a su cargo todos los actos que correspondan a la aplicación de los criterios de oportunidad y al desistimiento de la acción penal.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La persona titular de la Vicefiscalía Jurídica y de Litigación Penal tiene a su cargo el ejercicio de las siguientes atribuciones y facultades específicas.
 
@@ -669,19 +669,19 @@ XII. Auxiliarse de la Agencia Estatal de Investigación Criminal para el ejercic
 
 XIII. Las demás que se señalen en la presente Ley, en sus reglamentos y en las demás disposiciones relativas y aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN CUARTA · Vicefiscalía de Control Regional
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 21.
 
-La Vicefiscalía de Control Regional, tendrá a su cargo y adscripción las Fiscalías Regionales creadas en términos de las bases generales previstas por el artículo 11 A de la Ley, por lo que conforme con su competencia y circunscripción será la encargada de reunir todos los indicios y datos de prueba necesarios para el esclarecimiento de los hechos que son de su conocimiento, con el propósito de sustentar el ejercicio de la acción penal en contra de la persona imputada; para lo cual deberá procurar, vigilar, coordinar y, en su caso, llevar a cabo todos los actos propios de la etapa de investigación inicial del procedimiento penal, de organizar la implementación y aplicación de los mecanismos alternativos de solución de controversias en materia penal, así como del ejercicio de la facultad de abstenerse de investigar, de la determinación de archivar temporalmente las investigaciones, de aplicar los criterios de oportunidad y de determinar el no ejercicio de la acción penal, en términos de lo dispuesto para tales efectos por el Código Nacional.
-
 *REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
+La Vicefiscalía de Control Regional, tendrá a su cargo y adscripción las Fiscalías Regionales creadas en términos de las bases generales previstas por el artículo 11 A de la Ley, por lo que conforme con su competencia y circunscripción será la encargada de reunir todos los indicios y datos de prueba necesarios para el esclarecimiento de los hechos que son de su conocimiento, con el propósito de sustentar el ejercicio de la acción penal en contra de la persona imputada; para lo cual deberá procurar, vigilar, coordinar y, en su caso, llevar a cabo todos los actos propios de la etapa de investigación inicial del procedimiento penal, de organizar la implementación y aplicación de los mecanismos alternativos de solución de controversias en materia penal, así como del ejercicio de la facultad de abstenerse de investigar, de la determinación de archivar temporalmente las investigaciones, de aplicar los criterios de oportunidad y de determinar el no ejercicio de la acción penal, en términos de lo dispuesto para tales efectos por el Código Nacional.
+
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Corresponde a la persona titular de la Vicefiscalía de Control Regional el ejercicio de las siguientes atribuciones y facultades específicas:
 
@@ -945,21 +945,21 @@ VIII. Localizar a las familias de las personas localizadas e identificadas; y
 
 IX. Las demás que se señalen en el reglamento de la presente Ley y en otras disposiciones legales aplicables.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN SÉPTIMA · Fiscalía Especializada en Investigación de Delitos de Alto Impacto
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 40 A.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Fiscalía Especializada en Investigación de Delitos de Alto Impacto será la encargada de reunir todos los indicios y datos de prueba necesarios para el esclarecimiento de los hechos presuntamente constitutivos de los delitos de feminicidio, homicidio, privación ilegal de la libertad, extorsión y robo de vehículos previstos en el Código Penal, así como de los hechos presuntamente constitutivos de delitos contra la salud, contemplados en los artículos 475, 476 y 477 de la Ley General de Salud; y en los casos de secuestro, de conformidad con la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, reglamentaria de la fracción XXI del artículo 73 de la Constitución Federal.
 
 La Fiscalía Especializada en Investigación de Delitos de Alto Impacto en el ámbito de su competencia ejercerá sus funciones con el propósito de sustentar el ejercicio de la acción penal en contra de la persona imputada; para lo cual deberá en el ámbito de su competencia procurar, vigilar, coordinar y, en su caso, llevar a cabo todos los actos propios de la etapa de investigación inicial del procedimiento penal, del ejercicio de la facultad de abstenerse de investigar, de la determinación de archivar temporalmente las investigaciones, de aplicar los criterios de oportunidad y de determinar el no ejercicio de la acción penal, en términos de lo dispuesto para tales efectos por el Código Nacional.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 40 B.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Corresponde a la persona titular de la Fiscalía Especializada en Investigación de Delitos de Alto Impacto en el ámbito de su competencia el ejercicio de las atribuciones y facultades específicas que se señalan a continuación:
 
@@ -983,21 +983,21 @@ IX. Auxiliarse de la Comisaría General de la Policía de Investigación, a trav
 
 X. Las demás que se señalen en la presente Ley, en sus reglamentos y en las demás disposiciones relativas y aplicables.
 
-*REFORMADA SU DENOMINACIÓN [N. DE E. ADICIONADO], P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO V · Agencia Estatal de Investigación Criminal
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN [N. DE E. ADICIONADO], P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 40 C.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Fiscalía General contará con una Agencia Estatal de Investigación Criminal la cual será el órgano de coordinación operativa de los servicios auxiliares directos de la institución del Ministerio Público.
 
 La Agencia Estatal de Investigación Criminal tendrá la calidad orgánica y jerárquica de una Vicefiscalía, misma que corresponderá igualmente a la persona designada como su titular; se integrará por Personal Sustantivo Básico o personal adjetivo que se requiera para el ejercicio y cumplimiento de sus atribuciones, facultades y obligaciones.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 40 D.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 La Agencia Estatal de Investigación Criminal tendrá a su adscripción las siguientes Unidades:
 
@@ -1015,17 +1015,17 @@ a) Unidad Auxiliar Sustantiva de Ciberdelitos; y
 
 V. Fiscalía Especializada en Materia de Desaparición y Localización de Personas.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 40 E.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La persona titular de la Agencia Estatal de Investigación Criminal, será designada y removida por el Fiscal General.
 
 Además de los requisitos establecidos en el artículo 14 de la presente Ley, la persona titular de la Agencia Estatal de Investigación Criminal deberá acreditar que cuenta con experiencia mínima de cinco años en áreas afines a la procuración de justicia, la actividad policial o pericial, y cubrir cualquier otro requisito que se establezca en el reglamento de la presente Ley.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 40 F.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 En el ámbito de su competencia, además de las previstas en el artículo 15 de la presente Ley, corresponde a la persona titular de la Agencia Estatal de Investigación Criminal, el ejercicio y cumplimiento de las siguientes atribuciones, facultades, deberes y obligaciones específicas:
 
@@ -1047,15 +1047,15 @@ VII. Las demás que se señalen en la presente Ley, en sus reglamentos y en las 
 
 La Agencia Estatal de Investigación Criminal contará con las áreas que sean necesarias para el ejercicio de sus atribuciones, y serán adscritas de conformidad con las disposiciones que para el efecto se establecen en la presente Ley y su reglamento, atendiendo a la disponibilidad y capacidad presupuestaria de la Fiscalía General.
 
-*REFORMADA SU DENOMINACIÓN [N. DE E. REUBICADO, ANTES CAPÍTULO V], P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO VI · Unidades Auxiliares Sustantivas
+
+*REFORMADA SU DENOMINACIÓN [N. DE E. REUBICADO, ANTES CAPÍTULO V], P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ##### SECCIÓN PRIMERA · Disposiciones Comunes
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Las Unidades Auxiliares Sustantivas contarán con las áreas, oficinas, unidades organizativas, direcciones o jefaturas y con el personal que requieran para el ejercicio de sus funciones, de conformidad con lo dispuesto por la presente Ley, su reglamento y el presupuesto de egresos del ejercicio fiscal que corresponda.
 
@@ -1119,25 +1119,25 @@ XVII. Los demás que se establezcan en la presente Ley, su reglamento y las disp
 
 (DEROGADO, P.O. 30 DE SEPTIEMBRE DE 2022)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ##### SECCIÓN SEGUNDA · Comisaría General de la Policía de Investigación Criminal
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE NOVIEMBRE DE 2023*
 
 ###### ARTÍCULO 45.
 
-La Comisaría General de la Policía de Investigación Criminal será la encargada de coordinar la ejecución de los actos de investigación de los hechos presuntamente constitutivos de delito y de todos aquellos que, bajo su mando y conducción, le encomiende el Ministerio Público, en términos de lo dispuesto por los artículos 21 de la Constitución Federal, 59 y 60 de la Constitución Local.
-
 *REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
+
+La Comisaría General de la Policía de Investigación Criminal será la encargada de coordinar la ejecución de los actos de investigación de los hechos presuntamente constitutivos de delito y de todos aquellos que, bajo su mando y conducción, le encomiende el Ministerio Público, en términos de lo dispuesto por los artículos 21 de la Constitución Federal, 59 y 60 de la Constitución Local.
 
 ###### ARTÍCULO 46.
 
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
+
 Además de los requisitos establecidos en el artículo 42 de la presente Ley, la persona titular de la Comisaría General de la Policía de Investigación Criminal deberá haber acreditado los cursos de formación policial a los que refiere la Ley General de Seguridad Pública, al momento de su designación, y cualquier otro requisito que se establezca en el reglamento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 Corresponde a la persona titular de la Comisaría General de la Policía de Investigación Criminal, además de las señaladas en el artículo 43 de la presente Ley, el ejercicio y cumplimiento de las siguientes atribuciones, facultades, deberes y obligaciones específicas:
 
@@ -1227,13 +1227,13 @@ V. Asesorar, auxiliar y apoyar en la capacitación de los servidores públicos d
 
 VI. Las demás que le encomiende el Fiscal General y que se establezcan en las disposiciones jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ##### SECCIÓN QUINTA · Centro Estatal de Inteligencia y Política Criminal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE NOVIEMBRE DE 2023*
 
 ###### ARTÍCULO 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 La Unidad Auxiliar Sustantiva denominada Centro Estatal de Inteligencia y Política Criminal en materia de análisis de información e inteligencia tendrá a su cargo el establecimiento y el control de los procesos de generación, sistematización, análisis, suministro, intercambio, consulta, explotación, transferencia, integración, administración, preservación y protección de datos relativos al fenómeno criminal en el Estado, con el propósito de integrar el Sistema de Información Criminal y coadyuvar, principalmente, en la investigación de los hechos presuntamente constitutivos de delito y en la integración de la estadística en materia de seguridad pública y de procuración de justicia.
 
@@ -1241,15 +1241,15 @@ La Unidad Auxiliar Sustantiva denominada Centro Estatal de Inteligencia y Polít
 
 Asimismo, en materia de política institucional y criminológica tendrá a su cargo la elaboración y la formulación de políticas, planes y programas en materia de las atribuciones que son propias de la Institución del Ministerio Público; la implementación de las acciones, generales y específicas, necesarias para su estratégico funcionamiento, conforme a lo previsto por la presente ley.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 Además de los requisitos establecidos en el artículo 42 de la presente Ley, la persona titular de la Unidad Auxiliar Sustantiva denominada Centro Estatal de Inteligencia y Política Criminal deberá acreditar que cuenta con preparación y conocimiento académicos en materia de criminología o en cualquier disciplina afín, así como preparación y conocimiento académicos en materia de políticas públicas, y deberá cubrir cualquier otro requisito que se establezca en el reglamento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 Corresponde a la persona titular de la Unidad Auxiliar Sustantiva denominada Centro Estatal de Inteligencia y Política Criminal, además de las señaladas en el artículo 43 de la presente Ley, el ejercicio y cumplimiento de las siguientes atribuciones, facultades, deberes y obligaciones específicas:
 
@@ -1283,9 +1283,9 @@ IX. Proponer al Fiscal General por conducto de su jerarquía la integración est
 
 X. Las demás que le encomiende el Fiscal General y que se establezcan en las disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 56 A.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 El Centro Estatal de Inteligencia y Política Criminal contará con la Unidad de Análisis y Contexto para Atender la Violencia Feminicida.
 
@@ -1335,25 +1335,25 @@ VIII. Cualquier otra información que se considere pertinente y necesaria para e
 
 Para la integración del Sistema de Información Criminal, la Unidad Auxiliar Sustantiva denominada Centro Estatal de Inteligencia y Política Criminal deberá coordinarse con las instancias, órganos y dependencias que correspondan, a fin de obtener la información a la que se refiere el presente artículo.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ##### SECCIÓN SEXTA · De Ciberdelitos
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2023*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE NOVIEMBRE DE 2023*
 
 ###### ARTÍCULO 57 A.
 
-La Unidad Auxiliar Sustantiva de Ciberdelitos adscrita a la Fiscalía Especializada en Investigación de Delitos de Alto Impacto, proveerá la gestión y supervisión de investigaciones cuya comisión del hecho presuntamente constitutivo del delito sea través del uso de funciones o elementos cibernéticos, para tal efecto combatirá las organizaciones criminales operando en o mediante el internet, con un enfoque policial especializado de investigación.
-
 *ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2023*
+
+La Unidad Auxiliar Sustantiva de Ciberdelitos adscrita a la Fiscalía Especializada en Investigación de Delitos de Alto Impacto, proveerá la gestión y supervisión de investigaciones cuya comisión del hecho presuntamente constitutivo del delito sea través del uso de funciones o elementos cibernéticos, para tal efecto combatirá las organizaciones criminales operando en o mediante el internet, con un enfoque policial especializado de investigación.
 
 ###### ARTÍCULO 57 B.
 
-Además de los requisitos establecidos en el artículo 42 de la presente Ley, la persona titular de la Unidad Auxiliar Sustantiva de Ciberdelitos deberá acreditar que cuenta con preparación y conocimiento académicos en materia policial especializada de investigación de ciberdelitos o en cualquier disciplina afín, y deberá cubrir cualquier otro requisito que se establezca en el reglamento de la presente Ley.
-
 *ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2023*
 
+Además de los requisitos establecidos en el artículo 42 de la presente Ley, la persona titular de la Unidad Auxiliar Sustantiva de Ciberdelitos deberá acreditar que cuenta con preparación y conocimiento académicos en materia policial especializada de investigación de ciberdelitos o en cualquier disciplina afín, y deberá cubrir cualquier otro requisito que se establezca en el reglamento de la presente Ley.
+
 ###### ARTÍCULO 57 C.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 Corresponde a la persona titular de la Unidad Auxiliar Sustantiva de Ciberdelitos, además de las señaladas en el artículo 43 de la presente Ley, el ejercicio y cumplimiento de las siguientes atribuciones, facultades, deberes y obligaciones específicas:
 
@@ -1365,9 +1365,9 @@ III. Participar en estudios y su desarrollo en el área de investigaciones ciber
 
 IV. Las demás que le encomiende el Fiscal General y que se establezcan en las disposiciones jurídicas aplicables.
 
-*ADICIONADO [N. DE E. REUBICADO, ANTES CAPÍTULO VI], P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO VII · Unidades Auxiliares Adjetivas
+
+*ADICIONADO [N. DE E. REUBICADO, ANTES CAPÍTULO VI], P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ##### SECCIÓN PRIMERA · Disposiciones Comunes
 
@@ -1435,9 +1435,9 @@ XVII. Los demás que se establezcan en la presente Ley, su reglamento y las disp
 
 (DEROGADO, P.O. 30 DE SEPTIEMBRE DE 2022)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ##### SECCIÓN SEGUNDA · Política Institucional
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE NOVIEMBRE DE 2023*
 
 ###### ARTÍCULO 62.
 
@@ -1487,19 +1487,19 @@ El ejercicio y cumplimiento de las atribuciones, facultades, deberes y obligacio
 
 El personal que preste atención directa a las personas que acudan como usuarias del Centro de Justicia para Mujeres deberá ser del sexo femenino, salvo aquellas excepciones que estén debidamente justificadas por la naturaleza de su función. El resto del personal que labore y opere en las áreas, oficinas, unidades organizativas, jefaturas o direcciones del Centro de Justicia para Mujeres podrá ser tanto del sexo masculino como del sexo femenino, indistintamente, siempre que acrediten tener el perfil y los conocimientos necesarios para desempeñar las funciones que se le encomienden, salvo en el caso particular expresamente prescrito por el artículo 66 de la presente Ley.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 22 DE ENERO DE 2024*
-
 ##### SECCIÓN TERCERA A · Coordinación del Centro de Justicia para Niñas, Niños y Adolescentes
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 22 DE ENERO DE 2024*
 
 ###### ARTÍCULO 69 A.
 
-La Fiscalía General contará con un Centro de Justicia para Niñas, Niños y Adolescentes. La persona designada como titular de esta Unidad Auxiliar Adjetiva será la encargada de coordinarlo y de impulsar políticas públicas, estrategias y acciones en materia de prevención, atención y erradicación de la violencia contra las niñas, niños y adolescentes, así como de facilitarles el acceso a la justicia, favoreciendo el inicio de un proceso de autovaloración tendente a erradicar la violencia de que son o pudieran ser objeto, a través de servicios integrales, con la finalidad de contar con un mejor proyecto de vida y contribuir al mejoramiento de su entorno personal, familiar y social.
-
 *ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
+La Fiscalía General contará con un Centro de Justicia para Niñas, Niños y Adolescentes. La persona designada como titular de esta Unidad Auxiliar Adjetiva será la encargada de coordinarlo y de impulsar políticas públicas, estrategias y acciones en materia de prevención, atención y erradicación de la violencia contra las niñas, niños y adolescentes, así como de facilitarles el acceso a la justicia, favoreciendo el inicio de un proceso de autovaloración tendente a erradicar la violencia de que son o pudieran ser objeto, a través de servicios integrales, con la finalidad de contar con un mejor proyecto de vida y contribuir al mejoramiento de su entorno personal, familiar y social.
+
 ###### ARTÍCULO 69 B.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 Además de los requisitos establecidos en el artículo 59 de la presente Ley, la persona titular de la Coordinación del Centro de Justicia para Niñas, Niños y Adolescentes deberá cubrir los siguientes:
 
@@ -1509,9 +1509,9 @@ II. Con experiencia en la materia familiar o de asistencia social; y
 
 III. Tener buenas costumbres, honorabilidad y de probada integridad familiar.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 69 C.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 Corresponde a la persona titular de la Coordinación del Centro de Justicia de Niñas, Niños y Adolescentes, además de las señaladas en el artículo 60 de la presente Ley, el ejercicio y cumplimiento de las siguientes atribuciones, facultades, deberes y obligaciones específicas:
 
@@ -1531,15 +1531,15 @@ VII. Celebrar convenios con las autoridades competentes de las Entidades Federat
 
 VIII. Las demás que esta ley le confiera y otras disposiciones legales.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 69 D.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 El reglamento interior del Centro de Justicia para Niñas, Niños y Adolescentes establecerá las disposiciones generales, los mecanismos, instancias y procedimientos administrativos que procuren el cumplimiento de las atribuciones que le señala esta sección y las demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### ARTÍCULO 69 E.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 El ejercicio y cumplimiento de las atribuciones, facultades, deberes y obligaciones que corresponden a la Coordinación del Centro de Justicia para Niñas, Niños y Adolescentes deberá sujetarse a lo dispuesto en su propio reglamento y en los manuales de operación, manuales de integración, lineamientos y protocolos de atención que emita la persona titular de la Fiscalía General del Estado para tales efectos y que tendrán efectos vinculantes para todos aquellos órganos, dependencias o instituciones del Poder Ejecutivo, del Poder Judicial o de cualquier otra instancia, que presten servicios en las instalaciones del Centro de Justicia para Niñas Niños y Adolescentes.
 
@@ -1731,19 +1731,19 @@ VI. Garantizar el acceso y el funcionamiento de los medios de difusión de la Fi
 
 VII. Las demás que le encomiende el Fiscal General y que se establezcan en las disposiciones jurídicas aplicables.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 22 DE FEBRERO DE 2021*
-
 ##### SECCIÓN NOVENA · Centro de Evaluación y Control de Confianza
 
-*ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 22 DE FEBRERO DE 2021*
 
 ###### ARTÍCULO 84 A.
 
-La Fiscalía General contará con un Centro de Evaluación y Control de Confianza, el cual gozará de autonomía técnica operativa, de decisión y gestión para establecer los lineamientos, programas, mecanismos y modelos de actuación para coordinar, programar, colaborar y aplicar las evaluaciones periódicas de control de confianza de conformidad con las disposiciones legales vigentes y con base en lo establecido por el Centro Nacional de Certificación y Acreditación y en consecuencia emitir el certificado correspondiente.
-
 *ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
 
+La Fiscalía General contará con un Centro de Evaluación y Control de Confianza, el cual gozará de autonomía técnica operativa, de decisión y gestión para establecer los lineamientos, programas, mecanismos y modelos de actuación para coordinar, programar, colaborar y aplicar las evaluaciones periódicas de control de confianza de conformidad con las disposiciones legales vigentes y con base en lo establecido por el Centro Nacional de Certificación y Acreditación y en consecuencia emitir el certificado correspondiente.
+
 ###### ARTÍCULO 84 B.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
 
 El Centro de Evaluación y Control de Confianza de conformidad con la normatividad de la materia, aplicará las evaluaciones a los aspirantes e integrantes de la Fiscalía General, así como personal de otras instituciones públicas o privadas de seguridad y procuración de justicia que lo requieran formalmente, en los procedimientos de:
 
@@ -1761,9 +1761,9 @@ VI.- Los demás previstos por la normatividad de la materia.
 
 Para la prestación de los servicios de evaluación en materia de control de confianza, y evaluaciones para la portación de arma de fuego a otras Instituciones mediará el pago de una contraprestación, de conformidad con las tarifas que para tal efecto se establezcan en la Ley de Ingresos del Estado de Aguascalientes para el Ejercicio Fiscal correspondiente.
 
-*ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 84 C.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
 
 Las evaluaciones que conforman el proceso de evaluación de control de confianza que aplique el Centro de Evaluación y Control de Confianza al personal evaluado de conformidad con la normatividad de la materia, serán los siguientes:
 
@@ -1779,9 +1779,9 @@ V.- Toxicológica; y
 
 VI.- Los demás que establezcan las normas aplicables.
 
-*ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 84 D.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2021*
 
 Las cuestiones relativas al Centro de Evaluación y Control de Confianza así como a las evaluaciones que realice, serán determinadas en el reglamento correspondiente.
 
@@ -1789,9 +1789,9 @@ Las cuestiones relativas al Centro de Evaluación y Control de Confianza así co
 
 #### CAPÍTULO ÚNICO · Competencia e Integración
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Fiscalía General contará con el Órgano, como parte de su estructura orgánica, el cual se integrará en la forma prescrita por la fracción VII del artículo 9° de la presente Ley; gozará de autonomía operativa, de decisión y de gestión para investigar, sustanciar y resolver los hechos presuntamente constitutivos de faltas administrativas no graves, así como para investigar y substanciar aquéllos presuntamente constitutivos de faltas administrativas graves y actos de particulares vinculados a éstas, y tendrá, para su correcto funcionamiento, las atribuciones y facultades establecidas en la Ley General de Responsabilidades, la Ley Estatal de Responsabilidades y las demás disposiciones relativas y aplicables.
 
@@ -1903,15 +1903,15 @@ La Autoridad de Auditoría Financiera será la encargada de revisar y verificar 
 
 La Autoridad Investigadora será la encargada de recibir las quejas y denuncias de hechos presuntamente constitutivos de faltas administrativas, cometidos por cualquiera de los servidores públicos de la Fiscalía General, de investigarlos y, en su caso, de elaborar el informe de presunta responsabilidad administrativa, por lo que el ejercicio y cumplimiento de sus atribuciones, facultades, obligaciones y deberes se sujetará a lo prescrito por la Ley Estatal de Responsabilidades, el reglamento de la presente Ley y a las demás disposiciones relativas y aplicables.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Autoridad Sustanciadora y Resolutora tendrá a su cargo la dirección y la conducción del procedimiento de responsabilidades administrativas, desde la admisión del informe de presunta responsabilidad administrativa hasta la conclusión de la audiencia inicial, y cuando se trate de faltas administrativas no graves, también le competerá la imposición de las sanciones administrativas a que hubiere lugar, de conformidad con lo dispuesto por la Ley General de Responsabilidades y la Ley Estatal de Responsabilidades.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 En el caso de la comisión de hechos presuntamente constitutivos de faltas administrativas, por parte de cualquiera de los servidores públicos que integran el Órgano, el procedimiento de responsabilidad administrativa que corresponda se sujetará a lo dispuesto en la Ley General de Responsabilidades y la Ley Estatal de Responsabilidades.
 
@@ -2171,9 +2171,9 @@ XXVI. Mantener en reserva toda la información que posea en razón del ejercicio
 
 XXVII. Las demás que se establezcan en el reglamento de la presente Ley, en los demás ordenamientos jurídicos aplicables y por parte de sus superiores jerárquicos.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2023*
 
 Los Agentes de la Policía de Investigación serán adscritos a los diversos elementos y factores que integran la estructura orgánica de la Fiscalía General o la Comisaría General de la Policía de Investigación Criminal, por la persona titular de esta última o por el Fiscal General, atendiendo a las necesidades del servicio y a la disponibilidad presupuestal, de conformidad con las disposiciones aplicables.
 
@@ -2451,9 +2451,9 @@ Desde el momento en que se interponga la recusación, el Agente del Ministerio P
 
 ##### SECCIÓN TERCERA · Responsabilidades
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los servidores públicos de la Fiscalía General, podrán ser sancionados por las faltas administrativas previstas por la Ley General de Responsabilidades y la Ley Estatal de Responsabilidades.
 
@@ -2469,9 +2469,9 @@ Todos los servidores públicos de la Fiscalía General son sujetos del régimen 
 
 (DEROGADO, P.O. 30 DE SEPTIEMBRE DE 2022)
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Las sanciones que correspondan por faltas administrativas, serán las señaladas como tales en la Ley General de Responsabilidades y en la Ley Estatal de Responsabilidades y tanto su determinación e individualización como su ejecución se sujetarán a las reglas que para ello prevén dichas leyes.
 
@@ -2711,9 +2711,9 @@ La remoción del Servicio Profesional de Carrera señalada en la fracción VII d
 
 Las resoluciones que determinen la separación o la remoción de algún servidor público de la Fiscalía General, en términos de lo dispuesto por las fracciones VI y VII del artículo 166 y de los artículos 167 y 168 de la presente Ley, serán definitivas y contra ellas no habrá lugar a la interposición de recurso ordinario alguno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
-
 ###### ARTÍCULO 170.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2025*
 
 En el caso de que la causa de terminación de la sujeción al régimen del Servicio Profesional de Carrera lo haya sido alguna de las establecidas en las fracciones V, VI y VII del artículo 166, el servidor público de la Fiscalía General tendrá derecho al pago de las cantidades proporcionales que correspondan a los conceptos de vacaciones, prima vacacional y aguinaldo, salvo en el caso de que la causa de terminación haya sido encontrada como injustificada o infundada, en cuyo caso se procederá en términos de lo dispuesto por el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados, y la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes. Tratándose de una terminación del servicio injustificada de Agentes del Ministerio Público, Agentes de Policía de Investigación y Peritos se procederá además de las prestaciones previstas en el presente párrafo, al pago de la indemnización correspondiente a tres meses de la última remuneración base diaria percibida, veinte días de salario por cada uno de los años de servicios prestados, además de los salarios caídos con las limitantes que establece la presente ley.
 

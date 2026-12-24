@@ -19,9 +19,9 @@ congress_last_reform: '2021-02-10'
 
 #### CAPÍTULO I · Del Objeto de la Ley
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Las disposiciones de esta Ley son de orden público y tienen por objeto:
 
@@ -29,9 +29,9 @@ I. Establecer las bases normativas generales a que se sujetará la industria de 
 
 II. Establecer que toda construcción cumpla con la normatividad aplicable que aseguren la calidad e integridad física de sus ocupantes.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -65,29 +65,29 @@ XIV. UMA: Unidad de medida y actualización, y
 
 XV. Uso de suelo: Los fines particulares a que podrán dedicarse determinadas zonas o predios de un centro de población o asentamiento humano.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, están facultados para otorgar licencias de construcción y de uso de suelo, en sus jurisdicciones territoriales. En los términos de la presente Ley y las normas técnicas derivadas de la misma; expedirán el Reglamento Municipal de la materia, atendiendo a las condiciones particulares de su territorio.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Es de orden público e interés general la observancia de la presente Ley, las normas técnicas y de las disposiciones reglamentarias aplicables en materia de construcción. Todas las dependencias y entidades de los niveles federal, estatal y municipal, están obligadas a observar las disposiciones de la presente Ley, así como de las Leyes relativas a la conservación del medio ambiente tanto sus elementos como los recursos naturales, así mismo coadyuvar en su cumplimiento.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Las obras públicas federales, estatales y municipales, así como las obras privadas y sociales deben realizarse previa obtención de licencias de construcción y de uso de suelo expedido por los Ayuntamiento (sic), a través de la Dirección de Obras Públicas y Desarrollo Urbano, en el ámbito de su competencia.
 
 #### CAPÍTULO II · De las Autoridades
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Son autoridades para la debida aplicación y vigilancia del cumplimiento de esta Ley, en sus respectivas jurisdicciones territoriales:
 
@@ -101,9 +101,9 @@ IV. Los Presidentes de Comunidad y Delegados Municipales, en los términos de la
 
 V. El Secretario de Obras Públicas, Desarrollo Urbano y Vivienda del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Corresponde a los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano en su respectivo ámbito territorial:
 
@@ -177,9 +177,9 @@ Las licencias de construcción y de uso de suelo, dejarán siempre a salvo los d
 
 Los ayuntamientos celebrarán convenios con otras autoridades, para coadyuvar con ellas en la observancia de este y otros ordenamientos aplicables en la materia, adecuar criterios en las áreas de concurrencia y coordinar la simplificación y posible unificación de trámites, licencias, supervisiones y aprobaciones necesarias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos en su estructura administrativa deberán considerar una Dirección de Obras Públicas y Desarrollo Urbano, que además de tener las atribuciones y responsabilidades especificadas en la Ley Municipal del Estado de Tlaxcala, se encargue del trámite de las solicitudes de licencias de construcción y de uso del suelo.
 
@@ -213,9 +213,9 @@ II. Seguridad estructural, y
 
 III. Las demás que resulten necesarias para la debida regulación de los aspectos técnicos de las construcciones.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Las normas técnicas se revisarán cuando menos cada seis años y deberán ser objeto de actualización cuando las condiciones tecnológicas de los materiales y procedimientos de construcción lo ameriten. En la elaboración y actualización de las normas técnicas podrán participar los colegios de profesionales, las cámaras y asociaciones relacionadas con la construcción, debidamente acreditados ante la CATI y deberán participar los ayuntamientos, las dependencias y entidades del sector público, privado y social, las asociaciones civiles relacionadas con la construcción y la sociedad en general.
 
@@ -271,37 +271,37 @@ IX. Proporcionar a los ayuntamientos el registro único clasificado y actualizad
 
 ##### Sección Primera · Permisos de Uso de Suelo y Constancias de Número y Alineamiento Oficial
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Las licencias de uso del suelo sólo serán expedidas por los Ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, de acuerdo a las normas técnicas y las demás leyes aplicables en la materia.
 
 Para los casos señalados en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Tlaxcala, previamente a la expedición de las licencias de uso de suelo, de construcción y demás autorizaciones que otorguen los ayuntamientos; los interesados deberán obtener el dictamen de congruencia, por el que la Secretaría de Obras Públicas, Desarrollo Urbano y Vivienda revisa y resuelve sobre la congruencia respecto al marco jurídico y normativo vigente en materia de ordenamiento territorial y desarrollo urbano, con lo solicitado por los particulares y niveles de gobierno.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 En los términos de las disposiciones legales aplicables, los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, expedirán las constancias relativas al número y el alineamiento oficiales.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 En la expedición de las licencias de uso del suelo, se deberá respetar el derecho de vía de caminos, carreteras, autopistas, gasoductos, líneas de conducción de energía eléctrica de alta tensión y vías férreas, así como la zona federal de cuerpos y corrientes de agua, las áreas de reserva ecológica y las demás restricciones que señalen otras leyes.
 
-*ADICIONADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. 10 DE FEBRERO DE 2021*
 
 En los casos de las zonas de riesgos se deberá tomar en cuenta lo dispuesto en la Ley de Protección Civil para el Estado de Tlaxcala y en el ATLAS estatal y municipal de riesgos.
 
 ##### Sección Segunda · De las Licencias de Construcción, Demolición y de Excavación
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 La licencia de construcción es el documento expedido por los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, por el que se autoriza a los propietarios, poseedores, concesionarios o dependencia oficial y a los directores responsables de obra, para realizar las construcciones a que se refiere esta Ley.
 
@@ -355,9 +355,9 @@ Cuando se empleen los proyectos tipo aprobados en las normas técnicas, se eximi
 
 Los ayuntamientos serán los responsables del resguardo de los documentos entregados para su futura consulta.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, revisarán que se cumplan los lineamientos de esta Ley y las normas técnicas derivadas de la misma y cuando se cumpla con los requisitos, se dará entrada a la solicitud y en caso contrario la desechará.
 
@@ -365,9 +365,9 @@ Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo
 
 Los ayuntamientos podrán presupuestar el porcentaje que consideren de las contribuciones establecidas en la Ley de Ingresos para el ejercicio fiscal correspondiente, por concepto de: expedición de permisos de uso de suelo, licencias de construcción, por el uso de servicios públicos en la construcción y otras referidas en este ordenamiento y sus normas técnicas a las comunidades donde se recauden, en las obras que aprueben los mismos ayuntamientos.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 La licencia de demoliciones o excavaciones en que se requiera el uso de explosivos, podrá concederse al D.R.O. que acrediten la especialidad y haber obtenido los permisos ante las autoridades correspondientes para adquisición y uso de explosivos con el fin indicado.
 
@@ -375,15 +375,15 @@ La licencia de demoliciones o excavaciones en que se requiera el uso de explosiv
 
 En el caso que el alineamiento sea modificado en el tiempo entre el cual sea expedido éste y la posterior presentación de la solicitud para la licencia de construcción, el proyecto deberá ajustarse al nuevo alineamiento.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 El plazo máximo para expedir la licencia de construcción, será de tres días hábiles, cuando los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, verifiquen que se cumplen los requisitos establecidos en esta Ley y las normas técnicas derivadas de la misma.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 La vigencia de las licencias de construcción que expidan los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano se sujetará a la naturaleza y magnitud de la obra y se regirá por las normas técnicas derivadas de esta Ley.
 
@@ -463,9 +463,9 @@ Todas las obras a que se refiere el artículo anterior y las que requieren de li
 
 Si fenecido el plazo autorizado para la construcción de una obra, ésta no se hubiese terminado, para continuarla se deberá obtener una prórroga de la licencia y cubrir los derechos por la parte no ejecutada de la obra, a la solicitud se acompañará una descripción de los trabajos que se vayan a llevar a cabo y croquis o planos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Cuando se trate de modificaciones substanciales al proyecto original que afecten las condiciones estructurales o de superficie de construcción autorizados en la licencia, se deberá solicitar nueva licencia y cubrir el pago de derechos correspondientes, presentando los documentos siguientes:
 
@@ -481,9 +481,9 @@ III. Copia del plano arquitectónico y estructural propuesto.
 
 En caso contrario, solo se deberá solicitar una licencia de cambio de proyecto que no generará el pago de derecho alguno.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, otorgarán la regularización de la obra que se haya realizado sin licencia, cuando verifique mediante una inspección que la obra cumple con los requisitos legales, técnicos y administrativos aplicables, establecidos en las normas técnicas derivadas de esta Ley, y que se ajusta a los documentos exhibidos con la solicitud de regularización y registro de obra. Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano autorizarán su registro, previo pago de los derechos y las sanciones que establece la Ley de Ingresos Municipal relativa.
 
@@ -495,9 +495,9 @@ Si a juicio de la Dirección de Obras Públicas y Desarrollo Urbano la obra amer
 
 Se eximirá de pago de licencia en los casos de remanentes de predio afectados, por obras públicas, en que se podrá expedir licencia de construcción, siempre que se cumpla con las normas técnicas derivadas de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 No se requerirá de D.R.O., cuando se trate de:
 
@@ -515,39 +515,39 @@ VI. (DEROGADA, P.O. 10 DE FEBRERO DE 2021)
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Serán nulas de pleno derecho las constancias, permisos y licencias que hubieren sido expedidos con violación de las disposiciones de esta Ley, de las normas técnicas derivadas de la misma y de otras disposiciones legales aplicables.
 
 ##### Sección Tercera · De los Permisos de Ocupación
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Recibido el aviso de terminación de obra, así como el reporte final del D.R.O. de la misma, la Dirección de Obras Públicas y Desarrollo Urbano del Municipio ordenará una inspección para verificar el cumplimiento de los requisitos señalados en la licencia.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Cuando los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, comprueben que la construcción se ajustó a las normas técnicas derivadas de esta Ley, los requisitos de seguridad y el permiso sanitario, en su caso, se otorgará la autorización de ocupación, constituyéndose desde ese momento el propietario o el poseedor en el responsable de operación y mantenimiento de la obra.
 
 La Dirección de Obras Públicas y Desarrollo Urbano permitirá diferencias en la obra ejecutada con respecto al proyecto aprobado, debidamente anotadas en el libro de bitácora foliado, siempre que no se afecten las condiciones de seguridad estructural, estabilidad, destino, uso, servicio y sanidad, se respeten las restricciones indicadas en la constancia de alineamiento y las características generales autorizadas en la licencia respectiva.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Cuando se trate de obras civiles, viviendas unifamiliares y multifamiliares, edificios de más de tres niveles, edificios y construcciones de la Administración Pública o de oficinas privadas, así como cualquier otra con acceso al público los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, al autorizar la ocupación de la construcción y la constancia de seguridad estructural de edificaciones ya construidas, expedirán el documento de autorización, que contendrá las especificaciones señaladas en las normas técnicas.
 
 #### CAPÍTULO II · Directores Responsables de Obra y Corresponsables
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Son de carácter obligatorio para obtener el registro de D.R.O., los siguientes requisitos:
 
@@ -565,9 +565,9 @@ III. Las demás que fijen otras disposiciones legales o reglamentarias o las nor
 
 Para obtener registro como corresponsable de obra, se requerirá cumplir con los mismos requisitos previstos en el artículo anterior y además contar con los conocimientos técnicos o profesionales que exijan la especialidad relativa, en los términos de las normas técnicas derivadas de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Para los efectos del presente ordenamiento, se entiende que un D.R.O., otorga su responsiva, cuando tome a su cargo la ejecución de la construcción, aceptando expresamente la responsabilidad de la misma, o cuando suscriba:
 
@@ -579,9 +579,9 @@ II. Un dictamen o una constancia de estabilidad o seguridad estructural de una c
 
 III. El visto bueno de seguridad y operación de una obra.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Son obligaciones del D.R.O.:
 
@@ -657,15 +657,15 @@ XIII. Notificar por escrito la renuncia voluntaria a su responsiva, narrando los
 
 El D.R.O. solo podrá renunciar a su responsabilidad siempre y cuando ésta sea antes de que la Dirección de Obras Públicas y Desarrollo Urbano expida la constancia de terminación y ocupación de obra.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, solicitarán responsiva de corresponsables de obra, en los casos que lo considere necesario, para la seguridad estructural, el diseño urbano y arquitectónico o las instalaciones especializadas que requiera la construcción, de conformidad con las normas técnicas derivadas de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Los corresponsables de obra, responden en forma solidaria con el D.R.O., en todos los aspectos de las obras en las que otorgue su responsiva, en los términos de esta Ley y las normas técnicas derivadas de la misma.
 
@@ -695,17 +695,17 @@ V. Responder de cualquier violación a las disposiciones del presente Capítulo,
 
 VI. Firmar el resumen del criterio y sistema adoptado para el proyecto y cálculo estructural, conjuntamente con el D.R.O. según los casos que marque las normas técnicas.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Cuando ocurra cambio, suspensión, abandono o retiro del D.R.O. o del corresponsable, se deberá levantar un acta pormenorizada, asentando en detalle el avance de la obra, hasta ese momento, la que será suscrita por una persona designada por la Dirección de Obras Públicas y Desarrollo Urbano del Municipio, el D.R.O. o Corresponsable de Obra, según sea el caso, y por el propietario de la obra.
 
 La Dirección de Obras Públicas y Desarrollo Urbano del Municipio ordenarán la suspensión de la obra, cuando el D.R.O. o el Corresponsable de Obra, no sean sustituidos en forma inmediata y no permitirá su reanudación, hasta que se otorgue nueva responsiva en los términos de esta Ley y las normas técnicas derivadas de la misma.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Las funciones del D.R.O. y los Corresponsables, terminarán cuando el Director de Obras Públicas y Desarrollo Urbano del Municipio autorice la terminación y ocupación de la obra.
 
@@ -713,15 +713,15 @@ Sin perjuicio de las responsabilidades de carácter civil, penal o de otra natur
 
 #### CAPÍTULO III · Inspección y Medidas de Seguridad
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 La Dirección de Obras Públicas y Desarrollo Urbano deberá ordenar visitas de inspección que sean necesarias a las construcciones que se encuentren en proceso o terminadas, para verificar que se cumplan con las disposiciones de la Ley, y las normas técnicas derivadas de la misma.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 La Dirección de Obras Públicas y Desarrollo Urbano revisará los proyectos siempre que lo juzgue oportuno, particularmente cuando del resultado de la inspección de la obra o con motivo de la manifestación de su terminación, se detecte alguna irregularidad o violación a las leyes, al presente ordenamiento o a las normas técnicas.
 
@@ -749,9 +749,9 @@ e) Los visitados que no estén conformes con el resultado de la visita, podrán 
 
 f) La Dirección de Obras Públicas y Desarrollo Urbano, en un plazo de cinco días hábiles contados al siguiente, a partir del vencimiento del plazo a que se refiere el inciso anterior, emitirá la resolución, debidamente fundada y motivada, que conforme a derecho proceda, la cual se notificará al visitado personalmente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, podrán ordenar la suspensión de una construcción cuando:
 
@@ -779,17 +779,17 @@ VII. Se ejecute sin licencia de construcción o de uso de suelo, y
 
 VIII. Se realice sin la vigilancia de un D.R.O. o los Corresponsables, en su caso, en los términos del presente ordenamiento.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 En los casos previstos en el artículo anterior, la Dirección de Obras Públicas y Desarrollo Urbano requerirá al propietario o poseedor con la urgencia que el caso amerite, que realice las reparaciones o modificaciones, obras o demoliciones necesarias. Cuando se terminen las obras o los trabajos que hayan sido ordenados, el propietario o poseedor de la construcción o el D.R.O. darán aviso de terminación a la Dirección de Obras Públicas y Desarrollo Urbano del Municipio, la que verificará la correcta ejecución de los trabajos, pudiendo en su caso, ordenar su modificación o corrección y quedando obligados aquellos a realizarlas.
 
 En caso de que el propietario o poseedor de una obra ejecutada no cumpla con las órdenes giradas con base en este ordenamiento y demás disposiciones legales aplicables, la Dirección de Obras Públicas y Desarrollo Urbano, previo dictamen que emita u ordene, estará facultada para ejecutar a costa del propietario o poseedor, las reparaciones, modificaciones o demoliciones que haya ordenado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 53.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 La Dirección de Obras Públicas y Desarrollo Urbano del Municipio podrá ordenar la clausura en obras en proceso y la desocupación de obras terminadas, cuando:
 
@@ -801,9 +801,9 @@ III. El propietario o poseedor de una construcción no cumpla con las órdenes d
 
 #### CAPÍTULO IV · De las Sanciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano sancionarán al D.R.O., Corresponsable de Obra, propietario o al poseedor del predio:
 
@@ -861,17 +861,17 @@ b) No tomen las medidas necesarias para proteger la vida de los trabajadores y d
 
 Procederá la revocación de la licencia de construcción cuando ésta se haya emitido con base en informaciones o documentos falsos o erróneos o se haya expedido en contravención al texto expreso de alguna disposición de este ordenamiento u otras disposiciones legales aplicables.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, sancionarán con multas a los propietarios o poseedores, D.R.O., corresponsables de obra y a quienes resulten responsables de las infracciones comprobadas en revisiones de proyectos y las inspecciones de obra en ejecución o terminadas a que se refiere el Capítulo III del presente Título de esta Ley.
 
 La imposición y cumplimiento de las sanciones no eximirá al infractor de la obligación de corregir las irregularidades que hayan dado motivo al levantamiento de la infracción. Las sanciones que se impongan serán independientes de las medidas de seguridad que ordene la Dirección de Obras Públicas y Desarrollo Urbano en los casos previstos por este ordenamiento y podrán ser impuestas conjunta o separadamente a los D.R.O. o corresponsables de obra.
 
-*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 10 DE FEBRERO DE 2021*
 
 Los ayuntamientos, por conducto de la Dirección de Obras Públicas y Desarrollo Urbano, deberán tomar en cuenta las condiciones personales del infractor, la gravedad de la infracción, y las modalidades y demás circunstancias en que la misma se haya cometido.
 

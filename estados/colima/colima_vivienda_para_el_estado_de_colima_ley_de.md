@@ -127,9 +127,9 @@ Son de aplicación supletoria a lo dispuesto en este ordenamiento, la Ley de Viv
 
 La vivienda es un factor prioritario para el desarrollo económico y un elemento básico para el bienestar de los habitantes del Estado, por lo que esta Ley reconoce el derecho universal a una vivienda adecuada, digna y decorosa.
 
-*REFORMADO DECRETO 576, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 5o.
+
+*REFORMADO DECRETO 576, P.O. 76, 20 OCTUBRE 2018*
 
 Las disposiciones de la presente Ley y sus disposiciones reglamentarias deberán aplicarse bajo los principios de equidad, inclusión social, no discriminación y perspectiva de género, que permitan a todos los habitantes del Estado, sin importar su origen étnico o nacional, género, edad, discapacidad, condición social o económica, condiciones de salud, religión, situación migratoria, opinión, preferencia o estado civil; disfrutar del derecho a una vivienda digna y decorosa, entendiéndose por ésta: decorosa la que cumpla con las disposiciones jurídicas aplicables en materia de asentamientos humanos y construcción, salubridad, cuente con espacios habitables y auxiliares, así como con los servicios básicos y brinde a sus ocupantes seguridad jurídica en cuanto a su propiedad o legítima posesión, y contemple criterios para la prevención de desastres y la protección física de sus ocupantes ante los elementos naturales potencialmente agresivos.
 
@@ -763,9 +763,9 @@ El Reglamento de esta Ley determinará los contenidos mínimos, metodología y d
 
 #### CAPÍTULO XI · DE LOS BENEFICIARIOS
 
-*REFORMADO DECRETO 576, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 48.
+
+*REFORMADO DECRETO 576, P.O. 76, 20 OCTUBRE 2018*
 
 Teniendo la Ley como objeto principal el promover y realizar la construcción de viviendas y fraccionamientos de interés social que beneficie a la población de escasos recursos económicos o en situación de vulnerabilidad o marginación, lo que se comprobará mediante el estudio socioeconómico respectivo, el lnstituto transmitirá los bienes destinados a tales fines mediante el acto o contrato que proceda a las personas que reúnan los siguientes requisitos:
 

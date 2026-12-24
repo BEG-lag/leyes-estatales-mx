@@ -91,9 +91,9 @@ IV. Las asociaciones que tengan otorgado a su favor autorización para prestar s
 
 V. Las personas jurídicas que tienen como objeto principal trabajar exclusivamente en beneficio de sus miembros, o que se dediquen a actividades con fines mercantiles y que no cumplan con los requisitos establecidos en esta Ley.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Dentro de los diez días hábiles siguientes a la recepción de estos documentos, el Consejo emitirá su recomendación, por los mismos canales por los que fue tramitada.
 
@@ -151,9 +151,9 @@ Las organizaciones sociales no desviarán los recursos públicos o destinarlos p
 
 Los representantes legales de las organizaciones sociales, no dispondrán del patrimonio de su representada que provengan de recursos públicos, ni gravarlos o enajenarlos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 03 DE OCTUBRE DE 2023*
 
 Previo al otorgamiento de recursos, las organizaciones sociales registradas entregarán al Consejo por escrito, físicamente o por los medios electrónicos previstos para tales efectos, los proyectos o programas de trabajo compatibles con el Plan Estatal de Desarrollo y contendrá n los requisitos mínimos siguientes:
 

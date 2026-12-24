@@ -19,9 +19,9 @@ congress_last_reform: '2026-06-29'
 
 #### CAPITULO UNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE FEBRERO DE 2010*
-
 ###### ARTICULO 1o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE FEBRERO DE 2010*
 
 La Universidad Tecnológica del Norte de Aguascalientes, funcionará como Organismo Público Descentralizado del Gobierno del Estado de Aguascalientes, dotada de personalidad jurídica y patrimonio propio, integrada al Sistema Nacional de Universidades Tecnológicas, adoptando el modelo pedagógico y los sistemas educativos que señalen la Coordinación General de Universidades Tecnológicas, así como el Instituto de Educación de Aguascalientes y tendrá por objeto:
 
@@ -109,9 +109,9 @@ V. Los órganos colegiados que señale el Reglamento Interior.
 
 #### CAPITULO II · Del Consejo Directivo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2004*
-
 ###### ARTICULO 5o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2004*
 
 El Consejo Directivo estará integrado por los siguientes miembros, de la siguiente forma:
 
@@ -215,9 +215,9 @@ XX. Las demás que le sean conferidas en este ordenamiento y en las disposicione
 
 #### CAPITULO III · Del Rector
 
-*REFORMADO, P.O. 15 DE FEBRERO DE 2016*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 15 DE FEBRERO DE 2016*
 
 El Rector será el titular de la administración de la Universidad y su representante legal, durará en su cargo cuatro años, pudiendo ser ratificado por un período más.
 
@@ -275,9 +275,9 @@ XIV. Expedir constancias, diplomas, certificaciones y demás documentos que conf
 
 XV. Las demás que le otorguen las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 15 DE FEBRERO DE 2016*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 15 DE FEBRERO DE 2016*
 
 Las ausencias del Rector menores de quince días, serán suplidas por el servidor público que él designe, las mayores a dicho plazo, por la persona que acuerde el Consejo Directivo. En el caso de ausencia definitiva, será nombrado un nuevo Rector, por parte del Gobernador del Estado en términos de este ordenamiento y de la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes.
 
@@ -313,9 +313,9 @@ IV. Apoyar las actividades de la Universidad en materia de difusión y vinculaci
 
 V. Las demás que le señalen las disposiciones universitarias.
 
-*REFORMA, P.O 29 DE JUNIO DE 2026.*
-
 ###### ARTICULO 16.
+
+*REFORMA, P.O 29 DE JUNIO DE 2026.*
 
 Para ser miembro del Patronato, respecto a las personas representantes a que se refieren las fracciones II y III del artículo 14 de la presente Ley se requiere:
 
@@ -369,17 +369,17 @@ VII. Las demás que le encomienden las disposiciones legales aplicables.
 
 ### TITULO CUARTO · DEL PATRIMONIO DE LA UNIVERSIDAD
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPITULO UNICO · El Patrimonio de la Universidad, la Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### SECCION PRIMERA · El Patrimonio de la Universidad
 
-*REFORMADO, P.O. 15 DE FEBRERO DE 2016*
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 15 DE FEBRERO DE 2016*
 
 El patrimonio de la Universidad estará constituido por los bienes y recursos que a continuación se enumeran:
 
@@ -409,21 +409,21 @@ Corresponderá al Consejo Directivo solicitar al titular del Poder Ejecutivo la 
 
 Para proceder a la solicitud de desincorporación del dominio público de un inmueble de la Universidad, el Comisario Público deberá emitir el dictamen correspondiente para su análisis y aprobación en su caso por el Consejo Directivo.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### SECCION SEGUNDA · La Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTICULO 25 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### ARTICULO 25 B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 

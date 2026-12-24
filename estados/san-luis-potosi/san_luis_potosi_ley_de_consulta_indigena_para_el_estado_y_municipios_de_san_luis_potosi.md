@@ -309,9 +309,9 @@ III. Encuentros de legisladores y/o funcionarios de las instituciones públicas 
 
 Las sedes de los eventos de la consulta directa serán en las localidades que las comunidades consideren, a través de sus autoridades, y los eventos complementarios de la consulta se definirán atendiendo a los criterios de volumen y densidad de población consultada, en sus regiones tradicionales de asentamiento.
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 21 DE MARZO DE 2025*
-
 ###### ARTICULO 23.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 21 DE MARZO DE 2025*
 
 Para asegurar la eficiente realización del proceso de consulta, el Grupo Técnico Operativo recibirá asesoría de las entidades normativas estatales y, deberá solicitar, en su caso, la asesoría técnica del Instituto Nacional de los Pueblos Indígenas. En su oportunidad este grupo brindará y multiplicará la asesoría técnica y cursos de capacitación al personal de apoyo que trabajará en las sedes, previamente a la celebración de los eventos.
 

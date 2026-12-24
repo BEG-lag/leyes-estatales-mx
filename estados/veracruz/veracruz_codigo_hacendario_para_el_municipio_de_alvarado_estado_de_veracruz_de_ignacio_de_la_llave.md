@@ -513,9 +513,9 @@ Las autoridades fiscales no liberarán ni condonarán, total o parcialmente, el 
 
 Las autoridades fiscales previstas en la fracción I del artículo 14 de este Código solo podrán condonar total o parcialmente recargos a través de un programa temporal por cada ejercicio fiscal, debiendo ser autorizado mediante un acuerdo de cabildo en el que se especifiquen las bases a la que estará sujeta la condonación.
 
-*ADICIONADO, G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 42 Bis.
+
+*ADICIONADO, G.O. 19 DE OCTUBRE DE 2026*
 
 Podrán condonarse las multas que se impongan por no cubrir oportunamente las contribuciones, aprovechamientos o recargos siempre y cuando el contribuyente no hubiere interpuesto medio de defensa y hubiere transcurrido el plazo para presentarlo.
 
@@ -819,9 +819,9 @@ XI. Determinar, mediante resolución, la responsabilidad solidaria.
 
 Para los efectos de notificación de actos administrativos a los interesados, las autoridades fiscales deberán cubrir los requisitos previstos en el Código de Procedimientos Administrativos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 68.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE OCTUBRE DE 2026*
 
 Además de los programas temporales previstos en este Código, el cabildo podrá condonar o reducir los créditos fiscales municipales, cuando por causa de algún siniestro se afecte la situación económica de alguna región del territorio municipal. Lo anterior, previa declaratoria de desastre por parte de la autoridad competente.
 
@@ -1453,9 +1453,9 @@ Las personas mayores de sesenta años, contribuyentes de este impuesto, que no s
 
 El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento del cincuenta por ciento en el pago de esta contribución a madres solteras que sean jefas de familia, así como a las víctimas indirectas de los delitos de desaparición forzada de personas y desaparición cometida por particulares, siempre que reúnan los requisitos señalados en el párrafo anterior. En este caso, la tesorería municipal informará al Congreso del Estado y al Órgano de Fiscalización Superior sobre el acuerdo referido.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 122.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 El impuesto anual a pagar no podrá ser menor a tres y medio salarios mínimos, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -1577,9 +1577,9 @@ Las constancias de no adeudo que, en su caso, expida la Tesorería estarán vige
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-*REFORMADO, G.O. 7 DE AGOSTO DE 2024*
-
 ###### Artículo 136.
+
+*REFORMADO, G.O. 7 DE AGOSTO DE 2024*
 
 El impuesto al que se refiere el presente Capítulo se causará, liquidará y pagará aplicando a la base gravable determinada la tasa del dos por ciento.
 
@@ -1827,9 +1827,9 @@ Son sujetos de este impuesto, las personas físicas o morales, ya sean propietar
 
 Este impuesto se causará mensualmente por cada establecimiento en que se celebren juegos permitidos.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 164.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 Este impuesto se causará y pagará mensualmente conforme a la tarifa mensual de 1.50 salarios mínimos por mesa o máquina de juego.
 
@@ -1901,9 +1901,9 @@ Son sujetos de este impuesto las personas físicas o morales que obtengan ingres
 
 La base de este impuesto será el valor catastral del inmueble o el valor de operación consignado en escritura pública, si este último es mayor.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 177.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 Este impuesto se causará, liquidará y pagará aplicando a la base gravable determinada la tasa de dos al millar.
 
@@ -1999,9 +1999,9 @@ Las cuotas señaladas en este Título para certificados o copias certificadas se
 
 Es objeto de este derecho el otorgamiento de la licencia de funcionamiento, permiso o autorización, registro o refrendo a negociaciones, giros o actividades económicas, cuya reglamentación y vigilancia corresponda a la autoridad municipal.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 196.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 Los propietarios de negociaciones comerciales, industriales, de prestación de servicios, de comisión y, en general, de toda actividad económica, deberán empadronarse en la Tesorería y obtener la cédula respectiva y, en caso de giros que pretendan la enajenación de bebidas alcohólicas, la licencia o autorización de funcionamiento que corresponda, ya sea que sus actividades las realicen en tiendas abiertas al público, en despachos, almacenes, bodegas, interior de casas o edificios o en cualquier otro lugar. Dicha cédula de empadronamiento se mantendrá vigente por año calendario, y deberá refrendarse durante los tres primeros meses del año, hasta en tanto no se realice baja, cambio de giro o de domicilio.
 
@@ -2011,15 +2011,15 @@ En caso de no ser cubierto este pago durante el plazo mencionado en el párrafo 
 
 El inicio de actividades, la ampliación o el cambio de giro de los establecimientos o locales a los que se refiere el artículo anterior, serán autorizados por la Tesorería, de conformidad con los requisitos que establezca el Código municipal respectivo o, en su defecto, el Cabildo.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 198.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 Son sujetos de este derecho las personas físicas o morales que realicen las actividades económicas establecidas en el artículo 195 de este Código.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 199.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 El Municipio, en términos de lo dispuesto por la Ley de Coordinación Fiscal y demás normatividad aplicable, ejercerá facultades operativas de verificación al momento de expedir las licencias a que se refiere este Código y deberá solicitar a los interesados la exhibición de su cédula de inscripción al Registro Federal de Contribuyentes. Para el registro o refrendo anual en su caso, los propietarios cumplirán los requisitos que para el otorgamiento de aquéllos señalen los Códigos municipales y cubrirán el pago del derecho que establece el Artículo 202 de este Código. Se exceptúan de la no causación los giros comerciales que enajenen o expendan bebidas alcohólicas en forma total o parcial al público en general, en cuyo caso deberán cubrir la cuota o tarifa establecida en el presente Código por el otorgamiento o refrendo de cada licencia, pero la omisión a dicha obligación se sancionará con multa equivalente a la cuota o tarifa señalada para el refrendo, según el caso y, de persistir la omisión dentro del término de quince días, se procederá a la clausura.
 
@@ -2033,9 +2033,9 @@ Las licencias, permisos o autorizaciones son intransferibles, otorgados para una
 
 Los permisos o autorizaciones de carácter temporal, para giros comerciales que enajenen o expendan bebidas alcohólicas, tendrán un costo proporcional al número de días para el cual se expidan, en relación con la cuota que corresponda de acuerdo a su giro. En ningún caso el costo será menor al que corresponda a quince días.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 202.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 La expedición de licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales con giros comerciales estará sujeta a los requisitos que establezca el Código municipal respectivo o, en su defecto, el Cabildo, mediante reglas o disposiciones de carácter general.
 
@@ -2199,9 +2199,9 @@ IV. Por la colocación de anuncios comerciales en el interior o exterior de veh�
 
 #### CAPÍTULO III · DE LOS DERECHOS POR OBRAS MATERIALES
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 206.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 Son objeto de este derecho los servicios que el Ayuntamiento preste, a solicitud o en rebeldía del usuario, los que se causarán y pagarán conforme a los conceptos y tarifas siguientes:
 
@@ -2497,9 +2497,9 @@ Comercial 1,200.00
 
 Industrial 1,200.00
 
-*DEROGADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 209.
+
+*DEROGADO, G.O. 5 DE AGOSTO DE 2016*
 
 Derogado.
 
@@ -2721,9 +2721,9 @@ VI. Por uso de frigoríficos, después de transcurridas veinticuatro horas del i
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas o fosas.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 230.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten la prestación de los servicios que señala el artículo anterior, quienes pagarán, en salarios mínimos, las cuotas siguientes:
 
@@ -2813,9 +2813,9 @@ Son objeto de estos derechos, los servicios de limpieza que el Ayuntamiento efec
 
 Son sujetos de estos derechos las personas físicas o morales que sean propietarias o poseedoras de predios, en los cuales el Ayuntamiento haya prestado los servicios a que se refiere este Capítulo.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
-
 ###### Artículo 238.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2016*
 
 El pago de estos derechos se enterará a la Tesorería, dentro del plazo de quince días siguientes a aquél en que se haya efectuado la limpieza. Los derechos por limpieza de predios no edificados se causarán y pagarán de acuerdo al costo del arrendamiento de la maquinaria y la mano de obra utilizada para llevar a cabo el servicio, y será determinado por la Tesorería Municipal. Los propietarios o poseedores de predios están obligados a realizar la limpieza de los mismos, para mantener la buena imagen del Municipio y evitar la proliferación de focos de infección y, en caso de no hacerlo, el servicio será prestado por el Ayuntamiento, a costa del propietario o poseedor.
 
@@ -2835,9 +2835,9 @@ Es base gravable el volumen de material extraído cuantificado en metros cúbico
 
 #### CAPÍTULO XI · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA TESORERÍA
 
-*REFORMADO, G.O. 5 DE AGOSTO 2016*
-
 ###### Artículo 242.
+
+*REFORMADO, G.O. 5 DE AGOSTO 2016*
 
 Son objeto de estos derechos los servicios siguientes, que se causarán y pagarán de conformidad con las cuotas que en cada caso se señalan:
 
@@ -3005,13 +3005,13 @@ IX. La ocupación de espacios en vía pública, en el caso de banquetas, por med
 
 X. El estacionamiento en la vía pública se pagará mediante utilización de parquímetros, por hora o fracción a razón de 0.125 salarios mínimos.
 
-*ADICIONADO, G.O. 5 DE AGOSTO DE 2016*
-
 #### CAPÍTULO XIV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL
 
 *ADICIONADO, G.O. 5 DE AGOSTO DE 2016*
 
 ###### Artículo 248 bis.
+
+*ADICIONADO, G.O. 5 DE AGOSTO DE 2016*
 
 Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en salarios mínimos, los siguientes derechos:
 
@@ -3259,9 +3259,9 @@ Las participaciones que correspondan al Municipio en materia de ingresos federal
 
 ### TÍTULO SÉPTIMO · DE LAS APORTACIONES FEDERALES
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 268.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Las aportaciones federales son ingresos que percibe el Municipio, derivados de los fondos establecidos en el capítulo V de la Ley de Coordinación de Fiscal.
 
@@ -4179,9 +4179,9 @@ XI. Las demás que le atribuya este ordenamiento, las que le sean delegadas conf
 
 Los titulares de las entidades a que se refieren las fracciones II a IV del artículo 400 de este Código, ejercerán en el ámbito de su competencia y en lo conducente, las atribuciones enumeradas, y, adicionalmente, se encontrarán obligados a informar a la Tesorería, del estado que guarda la deuda que contraten, para los efectos de la fracción VIII de este artículo.
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 407.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Corresponde al H. Congreso del Estado:
 
@@ -4319,9 +4319,9 @@ Cuando el Municipio se coordine o asocie a otro o al Estado para la prestación 
 
 DE LAS GARANTÍAS Y FUENTES DE PAGO
 
-*REFORMADO, PRIMER PARRAFO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 422.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 25 DE JULIO DE 2008*
 
 Se podrá otorgar como fuente de pago o garantía cualquier bien, derecho o ingreso que se encuentre dentro del patrimonio de quien contrate operaciones de financiamiento, directas o contingentes, si conforme a la ley no existe impedimento para tales efectos. El Ayuntamiento podrá comprometer hasta el treinta por ciento de los ingresos municipales y de las participaciones federales, cuando no se afecten los programas de gasto corriente ni de inversión prioritaria El Municipio y las entidades podrán otorgar en garantía ingresos hacendarios presentes y futuros, sin exceder el término de su administración, salvo autorización expresa del Congreso.
 
@@ -4569,9 +4569,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 447.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 

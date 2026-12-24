@@ -103,9 +103,9 @@ Adicionalmente, deberá atender el respeto a la libertad de expresión y al fome
 
 La secretaría administradora deberá contemplar en los lineamientos que emita, los criterios de selección del medio de comunicación correspondiente, a fin de garantizar el cumplimiento de los principios previstos en el presente artículo.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Serán aplicables de manera supletoria, en lo conducente, las disposiciones contenidas en el Código Procesal Administrativo para el Estado de San Luis Potosí; la Ley Electoral del Estado de San Luis Potosí; la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí; la Ley de Fiscalización Superior del Estado de San Luis Potosí; la Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí; y la Ley de Adquisiciones del Estado de San Luis Potosí.
 
@@ -385,9 +385,9 @@ Los órganos de control interno de los ayuntamientos, deberán tener un registro
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La revisión y fiscalización de los recursos públicos federales en materia de comunicación social, se realizará a través del Instituto de Fiscalización Superior del Estado, en términos de lo dispuesto por la Ley de Fiscalización Superior del Estado de San Luis Potosí.
 
@@ -421,9 +421,9 @@ Los entes obligados deberán observar lo preceptuado en la Ley de Transparencia 
 
 #### CAPÍTULO II · De la Fiscalización
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La revisión y fiscalización de los recursos públicos en materia de comunicación social de los entes públicos del Estado, y los municipios de la Entidad, se realizará a través del Instituto de Fiscalización Superior del Estado, en términos de lo dispuesto por la legislación aplicable en cada caso, en materia de fiscalización.
 

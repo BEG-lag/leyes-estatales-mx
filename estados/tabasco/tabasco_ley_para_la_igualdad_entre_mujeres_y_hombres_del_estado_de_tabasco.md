@@ -123,9 +123,9 @@ XVII. Transversalidad: Al proceso que permite garantizar la incorporación de la
 
 #### CAPÍTULO SEGUNDO · POLÍTICA ESTATAL EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
-*Reformado P.O. 8688 Spto. L 10-Dic-2025*
-
 ###### Artículo 8.
+
+*Reformado P.O. 8688 Spto. L 10-Dic-2025*
 
 La Política Estatal y municipal en materia de igualdad entre mujeres y hombres establecerá las acciones conducentes a fin de lograr la igualdad sustantiva en los ámbitos familiar, de cuidado, económico, político, de salud, social, laboral y cultural, política que se encuentra comprendida y definida en el Programa Estatal y es encauzada a través del Sistema Estatal, para tal efecto deberá:
 
@@ -511,9 +511,9 @@ X. Fomentar la incorporación a la educación de las personas que en razón de s
 
 XI. Establecer medidas educativas destinadas al reconocimiento y enseñanzas del papel de las mujeres en la historia.
 
-*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
-
 #### CAPÍTULO DÉCIMO · EL MODELO DE IGUALDAD DE GÉNERO
+
+*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
 
 ###### Artículo 28.
 

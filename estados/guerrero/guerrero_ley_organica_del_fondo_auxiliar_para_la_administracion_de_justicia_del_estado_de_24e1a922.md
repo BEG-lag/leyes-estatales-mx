@@ -88,9 +88,9 @@ VIII. A la realización de toda clase de actos que sean conducentes al mejoramie
 
 #### CAPITULO TERCERO · DEL CONSEJO DE ADMINISTRACION DEL FONDO.
 
-*REFORMADO (PRIMER PÁRRAFO) (SIC), P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 5o.
+
+*REFORMADO (PRIMER PÁRRAFO) (SIC), P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 El Pleno del Consejo de la Judicatura del Poder Judicial del Estado constituirá el Consejo de Administración del Fondo Auxiliar para la Administración de Justicia del Estado de Guerrero y tendrá las atribuciones siguientes:
 
@@ -138,23 +138,23 @@ Los intereses a que alude la Fracción VIII del artículo 3o. podrán aplicarse 
 
 El Consejo de Administración sesionará por lo menos una vez al mes, para tratar todos los asuntos que se relacionen con el Fondo.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 8o.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 El Secretario General del Consejo de la Judicatura fungirá como Secretario del Consejo de Administración del Fondo Auxiliar y tendrá a su cargo la elaboración de las actas respectivas, así como la expedición de toda clase de certificaciones relacionadas con el Fondo Auxiliar.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 9o.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Las actas de las sesiones del Consejo de Administración del Fondo Auxiliar, para su validez, deberán ser autorizadas por el Presidente y el Secretario.
 
 #### CAPITULO CUARTO · DE LA ADMINISTRACION DEL FONDO.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 El Presidente del Consejo de la Judicatura del Poder Judicial presidirá el Consejo de Administración, será el Administrador del Fondo Auxiliar y su represente legal, con todas las facultades generales y especiales de apoderado para pleitos y cobranzas, actos de administración y actos de dominio, sin más limitaciones que las que esta Ley le impone.
 
@@ -204,17 +204,17 @@ XVI. Transparentar las acciones y los recursos del Fondo Auxiliar en los términ
 
 Todos los ingresos y egresos del Fondo serán manejados a través de cuentas bancarias en sociedades nacionales de crédito.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 El Contador del Fondo Auxiliar apoyará al presidente en sus labores de administrador y asistirá a las sesiones del Consejo de Administración cuando se estime conveniente escuchar su opinión.
 
 #### CAPITULO QUINTO · DE LA CONSTITUCION Y MANEJO DE LOS DEPOSITOS JUDICIALES.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Todos los depósitos en efectivo que a título de fianza, caución, garantía económica, multa o cualquier otro concepto se constituyan ante o por mandato de las autoridades judiciales del Estado, se efectuarán en las cuentas bancarias del Fondo Auxiliar mediante la expedición del recibo oficial correspondiente.
 
@@ -232,9 +232,9 @@ En todos los expedientes judiciales invariablemente se asentará razón de los d
 
 Los órganos jurisdiccionales, con inserción del mandamiento relativo, remitirán al Fondo los documentos en los que consten los depósitos, endosando a favor de éste todos aquellos que por su naturaleza lo requieran para hacerlos efectivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 La remisión de los documentos a que se refiere el artículo que antecede, se hará dentro de los diez días siguientes al de su exhibición en autos en caso de que no se hubiese hecho su devolución o entrega. Cualquier dilación injustificada será sancionada por el Consejo de la Judicatura.
 
@@ -252,21 +252,21 @@ El Administrador del Fondo procederá a recabar el importe de los documentos alu
 
 Cuando tenga que hacerse la devolución o entrega de algún depósito que ya se encuentre en poder del Fondo, bastará que la autoridad que conoce del asunto haga saber su determinación al Administrador para que éste le haga el envío de su importe por el medio más rápido disponible, pudiendo hacerlo también directamente al interesado cuando así se solicite y se justifique la procedencia.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Los administradores fiscales de la Secretaría de Finanzas y Administración entregarán el importe de los depósitos tan pronto reciban la orden judicial y el recibo oficial que acredite su constitución. Cualquier dilación injustificada será sancionada administrativamente por su superior.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Las multas impuestas por la autoridad judicial se mandarán hacer efectivas a través de la Secretaría de Finanzas y Administración, y conforme a las leyes que rigen el funcionamiento de ésta.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Los depósitos que en propiedad o provisionalmente deban pasar a poder del Fondo Auxiliar, así como el importe de derechos por servicios del Poder Judicial del Estado, se entregarán directamente al Administrador del Fondo Auxiliar por la Secretaría de Finanzas y Administración. A la solicitud que al efecto se formule deberán acompañarse los recibos oficiales que amparen la constitución de los depósitos y el pago de los derechos.
 
@@ -300,15 +300,15 @@ También cuidarán de exigir y registrar en el libro respectivo, bajo su respons
 
 Antes de mandar archivar definitivamente un asunto, las autoridades jurisdiccionales dictarán de oficio los acuerdos que procedan hasta que los depósitos y objetos que estén a su disposición reciban el destino previsto por la Ley.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 La Secretaría de Finanzas y Administración, al cierre de cada ejercicio fiscal, remitirá al Fondo Auxiliar las cantidades que hayan resultado como remanente del presupuesto del Poder Judicial del Estado.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 El Administrador del Fondo Auxiliar y la Secretaría de Finanzas y Administración podrán celebrar convenios de mutua colaboración, para el más adecuado cumplimiento de las disposiciones de esta Ley.
 
@@ -316,9 +316,9 @@ El Administrador del Fondo Auxiliar y la Secretaría de Finanzas y Administraci�
 
 No se causarán impuestos ni derechos estatales y municipales por los actos o contratos que el Fondo realice, así como por la adquisición, conservación o enajenación de bienes, siempre que tengan relación directa con sus fines.
 
-*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. No. 57 ALCANCE VI, DE FECHA MARTES 18 DE JULIO DE 2017*
 
 Las relaciones laborales entre el Fondo Auxiliar y sus trabajadores de base se regirán por la Ley Orgánica del Poder Judicial del Estado y la Ley de los Servidores Públicos del Estado de Guerrero.
 

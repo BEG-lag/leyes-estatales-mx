@@ -18,15 +18,15 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. EDICIÓN NO. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. EDICIÓN NO. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 La presente Ley es de orden público e interés social y reglamentaria de la Sección II del Título Segundo de la Constitución Política del Estado Libre y Soberano de Guerrero, en concordancia con el artículo 2 de la Constitución Política de los Estados Unidos Mexicanos, Tratados Internacionales de los que México es parte, y de aplicación y cumplimiento obligatorio en el Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Son objetivos de la presente Ley:
 
@@ -72,9 +72,9 @@ La aplicación de esta Ley corresponde al Estado, a los Municipios y a las autor
 
 Los indígenas provenientes de cualquier otro Estado de la República que transiten o residan temporal o permanentemente dentro del territorio del Estado de Guerrero, podrán acogerse a los beneficios de la presente Ley, respetando las costumbres y tradiciones de las comunidades indígenas donde residan.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 El Estado de Guerrero sustenta su identidad multiétnica, plurilingüística y pluricultural sustentada originalmente en sus pueblos y comunidades indígenas y afromexicanas y tendrán derecho a la libertad de expresión, a la protección de sus usos y costumbres, tradiciones, lengua, religión, indumentaria, rasgos culturales y educación.
 
@@ -166,9 +166,9 @@ Las comunidades indígenas podrán asociarse para los fines que consideren conve
 
 #### CAPÍTULO III · DE LOS DERECHOS ESPECÍFICOS DE LOS INDÍGENAS
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Es indígena la persona que desciende de poblaciones que habitaban en el territorio actual del país al iniciarse la colonización y que conservan sus propias lenguas, instituciones sociales, económicas, culturales y políticas, o parte de ellas.
 
@@ -180,9 +180,9 @@ Los integrantes de los pueblos y comunidades indígenas tienen derecho a recibir
 
 De la misma manera se mantendrá, pronunciará y escribirá la toponimia de sus asentamientos.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Ninguna persona indígena o afromexicana será discriminada en razón de su condición y origen, por lo que se sancionará cualquier acción o causa, tendiente a denigrar a los integrantes de los pueblos indígenas y comunidades afromexicanas, de conformidad con los tratados internacionales en la materia y a la legislación federal y local referente al combate y eliminación a la discriminación.
 
@@ -224,15 +224,15 @@ Cuando exista duda de su identidad, además de la de su comunidad de origen, se 
 
 #### CAPITULO I · DE LA AUTONOMÍA
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 En el marco del orden jurídico vigente, el Estado respetará los límites de los territorios de los pueblos indígenas y comunidades afromexicanas dentro de los cuales ejercerán la autonomía que esta Ley les reconoce.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Esta Ley reconoce y garantiza el derecho de los pueblos y comunidades indígenas y afromexicanas a la libre determinación y, en consecuencia, a la autonomía, sujetándose a los principios generales de la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Guerrero, en particular aquellos relativos al respeto de los derechos humanos, para:
 
@@ -282,15 +282,15 @@ El Estado de Guerrero reconoce la validez de las normas internas de los pueblos 
 
 Los usos y costumbres que se reconocen legalmente validos y legítimos de los pueblos indígenas, por ningún motivo o circunstancia deberán contravenir la Constitución Política de los Estados Unidos Mexicanos, la del Estado Libre y Soberano de Guerrero, las Leyes Estatales vigentes, ni vulnerar los derechos humanos ni de terceros.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 El Estado, por conducto de la Comisión de Derechos Humanos del Estado, la Secretaría de Asuntos Indígenas y Afromexicanos, vigilará la eficaz protección de los derechos de los pueblos y comunidades indígenas y afromexicanas.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Cuando en los procedimientos intervengan personas colectivas o individuales indígenas o afromexicanas, las autoridades estatales, municipales, administrativas, de procuración y administración de justicia, Ministerio Público, las instancias encargadas de aplicar las infracciones administrativas, de la supervisión de medidas cautelares, de suspensión condicional, del procedimiento, de las responsables de la prisión preventiva y ejecución de penas, aplicarán las leyes estatales vigentes, tomando en cuenta las normas internas de cada pueblo y comunidad, que no se opongan a las primeras. Para ello, se basarán en la información que en diligencia formal les proporcione la autoridad comunitaria del pueblo o comunidad indígena o afromexicana correspondiente, buscando, en todo caso, la apropiada articulación entre dichas normas. En los mismos términos se procederá al resolver las controversias.
 
@@ -312,59 +312,59 @@ MARTES 05 DE JULIO DE 2022)
 
 #### CAPÍTULO I · DE LOS SISTEMAS NORMATIVOS
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 En términos del artículo 14 de la Constitución Local, el estado de Guerrero reconoce las acciones de seguridad pública para la prevención del delito que implementen los pueblos y comunidades indígenas y afromexicanas a sus integrantes, con sujeción a sus sistemas normativos internos, prácticas tradicionales y reglamento interno de su comunidad, respetando las garantías constitucionales, los derechos humanos y, de manera relevante, la dignidad e integridad de los niños, niñas y mujeres, personas con discapacidad y adultos mayores.
 
 La aplicación de la justicia indígena es alterna a la vía jurisdiccional ordinaria y al fuero de los jueces del orden común, conforme a lo dispuesto por el Código Nacional de Procedimientos Penales y la Constitución Política de los Estados Unidos Mexicanos; los tratados internacionales; la Constitución Política del Estado Libre y Soberano de Guerrero, y las leyes de ellas emanadas.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Se reconoce en los pueblos y comunidades indígenas y afromexicanas, el conjunto de normas orales y escritas que se han transmitido por generaciones, enriqueciéndose y adaptándose con el paso del tiempo, de carácter consuetudinario que regulan sus relaciones familiares, comunitarias, la vida civil y la prevención y solución de conflictos al interior de cada pueblo o comunidad, entre sus integrantes.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Las Autoridades del Estado de Guerrero mantendrá una relación de cooperación y comunicación con los pueblos y comunidades indígenas y afromexicanas, para garantizar que sus sistemas normativos internos sean adecuadamente conocidos por personas e instituciones ajenas a ellos, velando que no se contrapongan con lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos; los tratados internacionales; la Constitución Política del Estado, y las leyes que de ella emanen.
 
-*ADICIONADA, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ##### Sección Primera · Sistema de Seguridad Comunitario Indígena y Afromexicano
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
+*ADICIONADA, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 ###### Artículo 38.
 
-El Sistema de Seguridad Comunitario Indígena y Afromexicano es el conjunto articulado de instituciones, autoridades, acciones, instrumentos y mecanismos que implementan los pueblos y comunidades indígenas y afromexicanas, de acuerdo a sus usos y costumbres dentro del Municipio, en la prevención del delito, sin vulnerar sus sistemas normativos, prácticas tradicionales, lo dispuesto por el Código Nacional de Procedimientos Penales, y la presente Ley.
-
 *REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
+
+El Sistema de Seguridad Comunitario Indígena y Afromexicano es el conjunto articulado de instituciones, autoridades, acciones, instrumentos y mecanismos que implementan los pueblos y comunidades indígenas y afromexicanas, de acuerdo a sus usos y costumbres dentro del Municipio, en la prevención del delito, sin vulnerar sus sistemas normativos, prácticas tradicionales, lo dispuesto por el Código Nacional de Procedimientos Penales, y la presente Ley.
 
 ###### Artículo 39.
 
-El Sistema de Seguridad Comunitario Indígena y Afromexicano y el Sistema de Seguridad Pública Estatal constituirán una relación de cooperación en materia de seguridad pública, asentada en el reconocimiento pleno de los pueblos y comunidades indígenas y afromexicanas, el pluralismo jurídico y el respeto mutuo que garantice la prevención de los delitos e infracciones.
-
 *REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
+
+El Sistema de Seguridad Comunitario Indígena y Afromexicano y el Sistema de Seguridad Pública Estatal constituirán una relación de cooperación en materia de seguridad pública, asentada en el reconocimiento pleno de los pueblos y comunidades indígenas y afromexicanas, el pluralismo jurídico y el respeto mutuo que garantice la prevención de los delitos e infracciones.
 
 ###### Artículo 40.
 
-El órgano supremo del Sistema de Seguridad Comunitario Indígena y Afromexicano es la Asamblea General de cada pueblo o comunidad indígena o afromexicana.
-
 *REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
+El órgano supremo del Sistema de Seguridad Comunitario Indígena y Afromexicano es la Asamblea General de cada pueblo o comunidad indígena o afromexicana.
+
 ###### Artículo 41.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 El Sistema de Seguridad Comunitario de los Pueblos Indígenas y Afromexicanos se ajustará a los mecanismos de cooperación establecidos por la Conferencia Estatal de Seguridad Pública.
 
 Las acciones de cooperación se llevarán a cabo a través del municipio y la policía comunitaria de cada pueblo y comunidad indígena y afromexicana.
 
-*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 En la solución de los conflictos internos que involucren a integrantes de los pueblos y comunidades indígenas y afromexicanas se observará lo dispuesto por el Código Nacional de Procedimientos Penales, conforme a las reglas siguientes:
 
@@ -376,21 +376,21 @@ Lo anterior, en observancia a lo dispuesto por el Código Nacional de Procedimie
 
 Las personas no pertenecientes a los pueblos y comunidades indígenas y afromexicanas quedarán sujetas al sistema jurídico ordinario.
 
-*ADICIONADO , P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Bis.
+
+*ADICIONADO , P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 El Sistema de Seguridad Indígena y Afromexicano llevará un registro de las personas que estén sujetas a su procedimiento, mismo que se informará de inmediato al Consejo Municipal de Seguridad Pública para integrarse al Registro Administrativo correspondiente.
 
-*ADICIONADO , P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Ter.
+
+*ADICIONADO , P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 En el marco de la cooperación de ambos Sistemas, y cuando por disposición judicial se establezca que una persona es sujeta de alguna violación que no sea competencia del Sistema de Seguridad Indígena y Afromexicano, el Estado solicitará el resguardo, custodia y, en su caso, entrega para que conforme al marco jurídico aplicable en la materia sea determinada su situación legal.
 
-*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Quáter.
+
+*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 Las autoridades indígenas y afromexicanas, así como su policía, dentro del Municipio, deberán respetar el libre ejercicio de la función de las autoridades de los tres órdenes de gobierno en materia de seguridad pública.
 
@@ -400,21 +400,21 @@ DE JULIO DE 2022)
 
 ##### Sección Segunda · Policía Indígena y Afromexicana
 
-*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Quinquies.
+
+*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 La Policía Indígena y Afromexicana, tiene por objeto la prevención de los delitos e infracciones, se integrará por civiles elegidos conforme a lo dispuesto por el artículo 42 Septies de la presente Ley; su función es auxiliar al Sistema Estatal de Seguridad Pública y funcionará en su Municipio, acorde a sus sistemas normativos internos, a los mecanismos de cooperación mencionados en el artículo 41 y a las acciones señaladas en el artículo 42 Octies de la presente Ley.
 
-*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Sexies.
+
+*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 La Policía Indígena y Afromexicana cooperará en la función de seguridad pública municipal y estatal que se realizará en sus ámbitos de competencia por conducto de las instancias e instituciones reconocidas, de conformidad con sus sistemas normativos internos, esta Ley y demás normatividad aplicable.
 
-*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Septies.
+
+*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 La Policía Indígena y Afromexicana, se conformará y organizará de acuerdo con las bases generales siguientes:
 
@@ -438,9 +438,9 @@ IX. Contar con un registro de identificación actualizado, que contenga mínimam
 
 X. Las demás bases que prevea la presente Ley.
 
-*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42. Octies.
+
+*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 La Policía Indígena y Afromexicana en su Municipio, realizará las acciones siguientes:
 
@@ -452,9 +452,9 @@ III. Colaborará en auxilio y apoyo de las instituciones de seguridad pública, 
 
 IV. Colaborará y auxiliará a la autoridad de procuración e impartición de justicia, cuando sean requeridos en términos de ley.
 
-*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
-
 ###### Artículo 42 Nonies.
+
+*ADICIONADO, P.O. EDICIÓN No. 53 ALCANCE I, DE FECHA MARTES 05 DE JULIO DE 2022*
 
 La actuación de la Policía Indígena y Afromexicana, por su propia naturaleza y características, no generará ninguna relación y obligación laboral, ni podrá considerarse a ninguna autoridad como patrón, por considerarse honorífica, gratuita y constituir una tarea en beneficio de su comunidad, propuesta por la asamblea.
 

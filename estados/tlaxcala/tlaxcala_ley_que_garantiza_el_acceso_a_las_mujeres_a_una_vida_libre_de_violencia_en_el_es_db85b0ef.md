@@ -17,9 +17,9 @@ congress_last_reform: '2026-06-05'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2018*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2018*
 
 Las disposiciones de esta ley, tienen por objeto prevenir, atender, sancionar y erradicar la violencia contra las mujeres, así como, garantizar su acceso a una vida libre de violencia que favorezca su desarrollo y bienestar conforme a los principios de igualdad y de no discriminación en el Estado de Tlaxcala.
 
@@ -65,9 +65,9 @@ XII. Empoderamiento de las mujeres. Es un proceso por medio del cual las mujeres
 
 XIII. Misoginia. Son conductas de odio hacia la mujer y se manifiesta en actos violentos y crueles contra ella por el hecho de ser mujer.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE AGOSTO DE 2020*
 
 Los tipos de violencia contra las mujeres son:
 
@@ -273,9 +273,9 @@ IX. El Derecho a no ser sometida a procedimientos de mediación o conciliación,
 
 X. Los demás que prevea la normatividad aplicable.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 10-Bis.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Las autoridades en el ámbito de sus respectivas competencias deberán prestar atención a las víctimas, consistente en:
 
@@ -369,9 +369,9 @@ En lo relativo a la violencia familiar se aplicarán las disposiciones, siempre 
 
 ##### SECCIÓN SEGUNDA · VIOLENCIA LABORAL Y DOCENTE
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE JUNIO DE 2026*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE JUNIO DE 2026*
 
 Constituye violencia laboral, toda acción u omisión, encaminada a limitar, desacreditar, descalificar o nulificar el trabajo realizado por las mujeres, con independencia de la discriminación de género, las amenazas, las humillaciones, la intimidación y la explotación laboral, que afecte el acceso, permanencia, reconocimiento, salario y prestaciones de las mujeres en los espacios productivos públicos o privados.
 
@@ -461,47 +461,47 @@ Se considera violencia feminicida, la forma extrema de violencia contra las muje
 
 En los casos de feminicidio se aplicarán las sanciones previstas en el artículo 229, 229 Bis y 229 Ter del Código Penal para el Estado Libre y Soberano de Tlaxcala.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 4 DE MARZO DE 2016*
-
 ##### SECCIÓN SEXTA · VIOLENCIA EN EL NOVIAZGO
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2018*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 4 DE MARZO DE 2016*
 
 ###### Artículo 25 Bis.
 
-Violencia en el noviazgo: Es el acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar o agredir a las mujeres de cualquier edad, mediante la realización de uno o varios tipos de violencia, durante el noviazgo, o en el transcurso de alguna relación afectiva o de hecho.
+*REFORMADO, P.O. 13 DE ABRIL DE 2018*
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
+Violencia en el noviazgo: Es el acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar o agredir a las mujeres de cualquier edad, mediante la realización de uno o varios tipos de violencia, durante el noviazgo, o en el transcurso de alguna relación afectiva o de hecho.
 
 ###### Artículo 25 Ter.
 
-Son actos obligados, los no consentidos por alguna de las partes, orientados a satisfacer necesidades o deseos sexuales, mismos que atentan contra la integridad física, psicológica y moral de la mujer.
-
 *ADICIONADO, P.O. 4 DE MARZO DE 2016*
+
+Son actos obligados, los no consentidos por alguna de las partes, orientados a satisfacer necesidades o deseos sexuales, mismos que atentan contra la integridad física, psicológica y moral de la mujer.
 
 ###### Artículo 25 Quater.
 
-Las acciones orientadas a controlar, restringir, vigilar a la mujer, con la intención de aislarla socialmente, desvalorizarla, denigrarla, humillarla, o hacerla sentir mal consigo misma, destruir su confianza en sí mismo (sic) o en la pareja, es considerado también violencia en el noviazgo.
-
 *ADICIONADO, P.O. 4 DE MARZO DE 2016*
+
+Las acciones orientadas a controlar, restringir, vigilar a la mujer, con la intención de aislarla socialmente, desvalorizarla, denigrarla, humillarla, o hacerla sentir mal consigo misma, destruir su confianza en sí mismo (sic) o en la pareja, es considerado también violencia en el noviazgo.
 
 ###### Artículo 25 Quinquies.
 
-El Gobierno del Estado y los Ayuntamientos, a través de sus dependencias en el respectivo ámbito de su competencia, llevarán a cabo, mediante la aplicación de políticas públicas, las acciones necesarias tendientes a identificar, prevenir, atender y disminuir los factores que propician los fenómenos de violencia de pareja, en contra de la mujer, en cualquiera de sus tipos y en consecuencia, erradicar los roles discriminatorios, los estereotipos sexistas, la resolución violenta de conflictos y la misoginia.
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 4 DE MARZO DE 2016*
+El Gobierno del Estado y los Ayuntamientos, a través de sus dependencias en el respectivo ámbito de su competencia, llevarán a cabo, mediante la aplicación de políticas públicas, las acciones necesarias tendientes a identificar, prevenir, atender y disminuir los factores que propician los fenómenos de violencia de pareja, en contra de la mujer, en cualquiera de sus tipos y en consecuencia, erradicar los roles discriminatorios, los estereotipos sexistas, la resolución violenta de conflictos y la misoginia.
 
 ##### SECCIÓN SÉPTIMA · VIOLENCIA OBSTÉTRICA
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2018*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 4 DE MARZO DE 2016*
 
 ###### Artículo 25 Sexies.
 
+*REFORMADO, P.O. 13 DE ABRIL DE 2018*
+
 Violencia obstétrica: Es toda acción u omisión por parte del personal del Sistema de Salud, de tipo médico o administrativo, que dañe, lastime o denigre a las mujeres de cualquier edad durante el embarazo, parto o puerperio, así como la negligencia en su atención médica; se expresa en la falta de acceso a los servicios de salud reproductiva, trato inhumano o degradante, abuso de medicación y patologización de los procesos naturales, menoscabando la capacidad de decidir de manera libre e informada sobre sus cuerpos y los procesos reproductivos.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 25 Septies.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Son actos u omisiones constitutivos de violencia obstétrica, de manera enunciativa, pero no limitativa, los siguientes:
 
@@ -527,37 +527,37 @@ VIII. Cualquier otra forma análoga que lesione o sea susceptible de dañar la d
 
 IX. Obligar a la mujer a parir en condiciones ajenas a su voluntad o contra sus prácticas culturales, cuando existan los medios necesarios para la realización del parto humanizado.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 25 Octies.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 El Gobierno del Estado, a través de la Secretaría de Salud, deberá desarrollar programas que fomenten la atención integral de la mujer durante el embarazo, el parto, el puerperio o en emergencias obstétricas, e instrumentará políticas públicas transversales para prevenir, erradicar y sancionar la violencia obstétrica.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 4 DE MARZO DE 2016*
-
 ##### SECCIÓN OCTAVA · VIOLENCIA DOCENTE
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 4 DE MARZO DE 2016*
 
 ###### Artículo 25 Nonies.
 
-Violencia Docente. Es aquella que puede ocurrir cuando se daña la autoestima de las alumnas o maestras con actos de discriminación por su sexo, edad, condición social, académica, limitaciones y/o características físicas, que les infligen maestras o maestros;
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 4 DE MARZO DE 2016*
+Violencia Docente. Es aquella que puede ocurrir cuando se daña la autoestima de las alumnas o maestras con actos de discriminación por su sexo, edad, condición social, académica, limitaciones y/o características físicas, que les infligen maestras o maestros;
 
 ##### SECCIÓN NOVENA · VIOLENCIA MEDIÁTICA
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 4 DE MARZO DE 2016*
 
 ###### Artículo 25 Decies.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Violencia mediática. Es aquella producida por los medios masivos de comunicación Local, a través de mensajes e imágenes estereotipados, que de manera directa o indirecta, se promueva la explotación de mujeres o de sus imágenes, o que injurie, difame, discrimine, deshonre, humille o atente contra la dignidad de las mismas.
 
 Así también la utilización de adolescentes y niñas en mensajes e imágenes, que legitimen la desigualdad de trato o construya patrones socioculturales reproductores de la desigualdad o generadores de violencia contra las mujeres.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 24 DE DICIEMBRE DE 2019*
-
 ##### SECCIÓN DÉCIMA · VIOLENCIA DIGITAL
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 24 DE DICIEMBRE DE 2019*
 
 *ADICIONADO, P.O. 24 DE DICIEMBRE DE 2019*
 
@@ -781,17 +781,17 @@ III. La armonización normativa y judicial en su completitud y la interpretació
 
 ##### SECCIÓN PRIMERA · ALERTA DE GÉNERO Y AGRAVIO COMPARADO
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 La Alerta de Violencia de Género contra las mujeres consiste en el conjunto de acciones gubernamentales coordinadas, integrales, de emergencia y temporales realizadas entre las autoridades de los tres órdenes y niveles de gobierno, para enfrentar y erradicar la violencia feminicida en un territorio determinado; así como para eliminar el agravio comparado, resultado de las desigualdades producidas por ordenamientos jurídicos o políticas públicas que impiden el reconocimiento o ejercicio de los derechos humanos de las mujeres, las adolescentes y las niñas, a fin de garantizar su pleno acceso al derecho a una vida libre de violencias.
 
 La Alerta de Violencia de Género contra las mujeres tendrá como objetivo garantizarles la vida, la integridad, la libertad y la seguridad, así como el acceso a la justicia; generar condiciones para el cese de todo tipo de violencia en su contra; y eliminar la desigualdad y discriminación producidas por la legislación o por las políticas públicas que agravian derechos humanos de las mujeres, adolescentes y niñas.
 
-*ADICIONADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 03 DE MAYO DE 2023*
 
 Una vez emitida la Alerta de Violencia Género, el sistema estatal deberá ser notificado y tomará las medidas siguientes:
 
@@ -817,9 +817,9 @@ El agravio comparado, implica un trato desigual a las mujeres dentro del marco j
 
 ##### SECCIÓN SEGUNDA · ORDENES DE PROTECCIÓN
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 Las órdenes de protección son actos de urgente aplicación en función del interés superior de la víctima, estas se constituyen fundamentalmente en precautorias y cautelares, podrán otorgarse de oficio o a petición de parte, por el Ministerio Público o por los órganos jurisdiccionales competentes, en el momento en que tenga conocimiento del hecho de violencia presuntamente constitutivo de un delito o de violencia en contra de la mujer en cualquiera de sus modalidades, tienen por objeto evitar en todo momento que la persona agresora, por sí o a través de algún tercero, tenga contacto de cualquier tipo o medio con la víctima y/o víctimas indirectas.
 
@@ -831,9 +831,9 @@ La autoridad competente determinará en cada caso, las órdenes de protección q
 
 En materia de violencia política, el Tribunal Electoral de Tlaxcala y el Instituto Tlaxcalteca de Elecciones, podrán solicitar, de oficio o a petición de parte, a las autoridades competentes el otorgamiento de las medidas a que se refiere esta sección.
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 47 Bis.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 Las autoridades competentes, para la emisión de las órdenes de protección, tomarán en consideración lo siguiente:
 
@@ -853,17 +853,17 @@ La Procuraduría para la Protección de los Derechos de Niñas, Niños y Adolesc
 
 Las órdenes de protección emitidas, en observancia a la Ley General de la materia, deberán ser comunicadas a la Comisión Nacional para Prevenir y Erradicar la Violencia contra las Mujeres, para su registro en el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
-*ADICIONADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 47 Ter.
+
+*ADICIONADO, P.O. 03 DE MAYO DE 2023*
 
 La autoridad competente que emita las órdenes de protección realizará las gestiones necesarias para garantizar su cumplimiento y monitoreo; para ello, podrá solicitar la colaboración de autoridades con atribuciones en la materia.
 
 El incumplimiento de esta disposición no podrá justificarse alegando falta de recursos humanos o materiales.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2018*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2018*
 
 Las órdenes de protección consagradas por la ley como emergentes y preventivas serán aplicadas e instrumentadas por el Agente del Ministerio Público o la autoridad jurisdiccional y, en caso de notoria urgencia, su aplicación podrá corresponder a los jueces municipales, pudiendo elegir la mujer que sufre de algún tipo de violencia ante cuál de dichas autoridades solicitarlas. Si se recurre ante el juez municipal, éste deberá dar vista en un lapso de tres días al Ministerio Público o al Juez de lo Familiar del conocimiento, a efecto de que inicie el procedimiento que corresponda y ratifique o modifique la orden de protección.
 
@@ -901,9 +901,9 @@ XI. Además de las anteriores, aquellas y cuantas sean necesarias para salvaguar
 
 Las medidas señaladas en este artículo, podrán ser ampliadas o modificadas, siempre procurando la mayor protección de la víctima.
 
-*ADICIONADO, P.O. 13 DE ABRIL DE 2018*
-
 ###### Artículo 48 Bis.
+
+*ADICIONADO, P.O. 13 DE ABRIL DE 2018*
 
 Las órdenes de protección judicial, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones:
 
@@ -921,9 +921,9 @@ VI. Obligación alimentaria provisional e inmediata, y
 
 VII. Las demás que se requieran para brindar protección a la víctima.
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 48 Ter.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 Las órdenes de protección deberán ser evaluadas para modificarse o adecuarse, en caso de que se detecten irregularidades en su efectividad o incumplimiento, tales circunstancias se comunicarán a los órganos internos de control de las entidades públicas involucradas.
 
@@ -933,9 +933,9 @@ Al dictarse sentencia, las autoridades competentes determinarán las órdenes de
 
 Tratándose de niñas víctimas de un delito, la autoridad actuará conforme al principio de interés superior de la niñez, para el otorgamiento de órdenes de protección, aun cuando no se presente solicitud al respecto.
 
-*ADICIONADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 48 Quáter.
+
+*ADICIONADO, P.O. 03 DE MAYO DE 2023*
 
 En caso de que la persona agresora incumpla la orden de protección, se dictarán medidas de apremio, conforme a lo previsto en la legislación aplicable. Asimismo, se reforzarán las acciones que se contemplaron en un primer momento, con la finalidad de salvaguardar la vida y seguridad de las mujeres y niñas.
 
@@ -957,9 +957,9 @@ El Sistema Estatal tendrá por objeto la instrumentación de una coordinación �
 
 Independientemente de que se pueda establecer vinculación con los otros poderes.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 17 DE AGOSTO DE 2020*
 
 El Sistema Estatal se conformará de la manera siguiente:
 
@@ -1057,9 +1057,9 @@ XII. Diseñar programas en favor de las mujeres jóvenes que permitan la prevenc
 
 El Programa Estatal para prevenir, atender, sancionar y erradicar la violencia, se diseñará en base a la perspectiva de género y a los ejes de acción que se señalan en esta ley.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2023*
 
 El Programa contendrá acciones con perspectiva de género para:
 
@@ -1189,13 +1189,13 @@ XVII. Garantizar la evaluación anual de los servicios y servidores públicos qu
 
 XVIII. Las demás que le señale esta ley y otras disposiciones legales.
 
-*REFORMADA SU DENOMINACION, P.O. 03 DE MAYO DE 2023*
-
 ##### SECCIÓN TERCERA · SECRETARÍA DE BIENESTAR
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
+*REFORMADA SU DENOMINACION, P.O. 03 DE MAYO DE 2023*
 
 ###### Artículo 60.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 Corresponde a la Secretaría de Bienestar:
 
@@ -1223,13 +1223,13 @@ IX. Brindar la asesoría que requieran los municipios a fin de suscribir conveni
 
 X. Las demás previstas en esta ley y demás ordenamientos legales.
 
-*REFORMADA DENOMINACIÓN, P.O. 26 DE ABRIL DE 2023*
-
 ##### SECCIÓN CUARTA · SECRETARÍA DE SEGURIDAD CIUDADANA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ABRIL DE 2023*
+*REFORMADA DENOMINACIÓN, P.O. 26 DE ABRIL DE 2023*
 
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ABRIL DE 2023*
 
 Corresponde a la Secretaría de Seguridad Ciudadana por conducto de su área respectiva:
 
@@ -1397,13 +1397,13 @@ XIII. Diseñar el Protocolo Único para la Atención Adecuada de la Violencia Di
 
 XIV. Las demás que le señale esta Ley y demás disposiciones legales aplicables.
 
-*REFORMADA DENOMINACIÓN, P.O. 19 DE SEPTIEMBRE DE 2024*
-
 ##### SECCIÓN OCTAVA · SECRETARÍA DE LAS MUJERES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE SEPTIEMBRE DE 2024*
+*REFORMADA DENOMINACIÓN, P.O. 19 DE SEPTIEMBRE DE 2024*
 
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de las Mujeres establecerá las políticas públicas en materia de violencia contra las mujeres en el Estado, coordinándose para tal efecto con todas las dependencias o entidades de la Administración Pública Estatal y Municipal, en concordancia con la política nacional respectiva, desarrollando entre otras facultades las siguientes:
 
@@ -1499,9 +1499,9 @@ XV. La atención de los demás asuntos que en materia de violencia contra las mu
 
 ##### SECCIÓN PRIMERA · PROCEDIMIENTO
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2024*
 
 El procedimiento para la imposición de sanciones se ajustará a las reglas siguientes:
 
@@ -1519,9 +1519,9 @@ Los servidores públicos del Estado y sus municipios, así como aquellos particu
 
 Se exceptúan de lo dispuesto en este capítulo, las infracciones en materia de violencia familiar, ya que las mismas se encuentran reguladas por la ley de la materia.
 
-*ADICIONADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 70.
+
+*ADICIONADO, P.O. 03 DE MAYO DE 2023*
 
 Las sanciones administrativas aplicables a las infracciones serán las siguientes:
 
@@ -1529,17 +1529,17 @@ I. Apercibimiento público, que consistirá en la prevención escrita que se har
 
 II. Multa de treinta a ciento veinte veces el valor de la unidad de medida y actualización vigente al momento de cometerse la infracción.
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 71.
 
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
+
 Las sanciones administrativas consignadas en este capítulo, se impondrán sin perjuicio de las que deriven de las responsabilidades administrativa, civil o penal que pudieran fincarse por los mismos hechos.
+
+###### Artículo 72.
 
 *REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 *REFORMADO PRIMER PÁRRAFO , P.O. 19 DE SEPTIEMBRE DE 2024*
-
-###### Artículo 72.
 
 La Secretaría de las Mujeres considerará, para la individualización de la sanción, los aspectos siguientes:
 
@@ -1549,9 +1549,9 @@ II. Las condiciones socio-económicas del infractor, y
 
 III. Si se trata de reincidencia.
 
-*REFORMADO, P.O. 03 DE MAYO DE 2023*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2023*
 
 En contra de los actos y resoluciones administrativas, dictadas con base en esta Ley, procede el recurso de revisión, previsto en la Ley del Procedimiento Administrativo del Estado de Tlaxcala y sus Municipios.
 

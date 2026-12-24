@@ -387,9 +387,9 @@ V. (DEROGADA, P.O. 17 DE MARZO DE 2020)
 
 VI. Tener residencia efectiva en el Estado durante los dos años anteriores al día de su nombramiento.
 
-*REFORMADA SU DENOMINACION, P.O. 26 ABRIL DE 2018*
-
 #### Capítulo IV · Dirección Especializada en el Sistema Integral de Justicia Penal para Adolescentes
+
+*REFORMADA SU DENOMINACION, P.O. 26 ABRIL DE 2018*
 
 ###### Artículo 25.
 

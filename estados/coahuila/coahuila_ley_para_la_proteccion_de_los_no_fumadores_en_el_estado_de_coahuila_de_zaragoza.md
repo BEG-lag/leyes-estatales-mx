@@ -161,9 +161,9 @@ VII. Imponer las sanciones correspondientes en caso de que se comprueben infracc
 
 VIII. Ejercer las demás atribuciones que determine la presente ley y disposiciones aplicables.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Corresponden a la Secretaría de Salud y a la Secretaría de Medio Ambiente mediante la Procuraduría de Protección al Ambiente:
 
@@ -185,9 +185,9 @@ VI. Realizar, en conjunto con la iniciativa privada u organizaciones no gubernam
 
 VII. Las demás que le otorgue la ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde a la Secretaría de Seguridad Pública y a la policía preventiva de los municipios las siguientes acciones:
 
@@ -285,9 +285,9 @@ Queda prohibido fumar en los establecimientos en que se expendan alimentos y que
 
 Será responsabilidad de los dueños, propietarios o funcionarios de los establecimientos o instalaciones a que se refieren las fracciones II y IX de este artículo, asignar áreas para fumadores, mismas que deberán cumplir con los requisitos definidos en la presente ley.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los dueños, propietarios, concesionarios, poseedores y responsables de los vehículos para transporte individual y colectivo, deberán fijar en el interior y exterior de los mismos, letreros o emblemas que indiquen la prohibición de fumar; En caso de que algún pasajero se niegue a cumplir, deberán dar aviso a la policía preventiva, a efecto de ser remitidos a la autoridad municipal correspondiente.
 
@@ -295,17 +295,17 @@ Los conductores deberán abstenerse de fumar en el interior de los mismos cuando
 
 Los conductores de los vehículos de transporte que no acaten las disposiciones del presente ordenamiento, deberán ser reportados a la Comisión de transporte municipal, a través de la autoridad sanitaria competente que reciba la denuncia, para que ésta implemente las correcciones disciplinarias correspondientes, sin perjuicio de las sanciones que establece esta ley.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Los menores de edad, no podrán ingresar a las secciones de fumar de los lugares públicos señalados por la presente ley.
 
 ##### SECCIÓN SEGUNDA · DE LAS OBLIGACIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE ENERO DE 2023*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE ENERO DE 2023*
 
 En los locales cerrados y establecimientos en los que se expendan al público alimentos para su consumo, los dueños, propietarios, administradores, responsables, empleados y/o encargados podrán establecer secciones de fumar, en los términos establecidos en esta ley.
 
@@ -379,9 +379,9 @@ Y LOS MUNICIPIOS
 
 (DEROGADO, P.O. 3 DE ENERO DE 2023)
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2016) (REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 9 DE AGOSTO DE 2016) (REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Las personas físicas que no sean servidores públicos y que no respeten las disposiciones de la presente ley, cuando se encuentren en un edificio público, y que después de ser exhortadas a modificar su conducta o abandonar el lugar no lo hicieren, deberán ser puestas de inmediato a disposición de la autoridad respectiva, por cualquier elemento de la Policía del Estado de la Procuraduría o de la policía preventiva municipal.
 
@@ -435,9 +435,9 @@ La publicidad de tabaco deberá sujetarse a lo dispuesto en la Ley General de Sa
 
 Queda prohibida la venta de tabaco en cualquiera de sus modalidades a menores de edad, en cualquier establecimiento comercial. Así mismo queda prohibida la instalación y funcionamiento de máquinas automáticas expendedoras de cigarros en los lugares antes mencionados.
 
-*ADICIONADO, P.O. 12 DE MAYO DE 2020*
-
 ###### ARTÍCULO 33 BIS.
+
+*ADICIONADO, P.O. 12 DE MAYO DE 2020*
 
 Se prohíbe el uso, comercio, venta, distribución, exhibición, así como la promoción o producción de cigarros electrónicos o cualquier objeto que no sea un producto del tabaco, que contenga alguno de los elementos de la marca o cualquier tipo de diseño o señal auditiva que lo identifique con productos del tabaco.
 
@@ -447,9 +447,9 @@ Los integrantes de las asociaciones de padres de familia de las escuelas e insti
 
 ##### SECCIÓN QUINTA · DE LAS INSPECCIONES Y VERIFICACIONES
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Secretaría de Salud y a la Secretaria de Medio Ambiente mediante la Procuraduría de Protección al Ambiente ejercerá las funciones de vigilancia, inspección y verificación que correspondan y aplicará las sanciones que en este ordenamiento se establecen, sin perjuicio de las facultades que se confieran a otras dependencias del Ejecutivo Estatal o las que establezcan los ordenamientos federales y locales aplicables.
 
@@ -477,9 +477,9 @@ VI. El verificador comunicará al visitado si existen omisiones en el cumplimien
 
 VII. Uno de los ejemplares legibles del acta quedará en poder de la persona con quien se entendió la diligencia; el original y la copia restante se entregarán a la Autoridad que realizó la verificación.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Transcurrido el plazo a que se refiere la fracción VI del artículo anterior, la Secretaria de Salud o bien la Secretaria de Medio Ambiente por medio de la Procuraduría de Protección al Ambiente, calificará las faltas dentro de un término de tres días hábiles considerando la gravedad de la infracción; determinará si existe reincidencia, las circunstancias en que hubieren concurrido, las pruebas aportadas y los alegatos formulados, en su caso, y dictará la resolución que proceda debidamente fundada y motivada, notificándola personalmente al visitado.
 
@@ -495,9 +495,9 @@ La contravención a las disposiciones de la presente ley, será considerada falt
 
 Para la fijación de la sanción económica, que deberá hacerse entre el mínimo y máximo establecido, se tomará en cuenta la gravedad de la infracción concreta, las condiciones económicas de la persona física o moral a la que se sanciona, la reincidencia y demás circunstancias que sirvan para individualizar la sanción.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 Las sanciones administrativas podrán consistir en:
 
@@ -515,9 +515,9 @@ III. Clausura definitiva del servicio, en cuyo caso quedarán sin efecto las aut
 
 IV. Arresto por 36 horas.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2016) (REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 9 DE AGOSTO DE 2016) (REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Se sancionará con multa equivalente a diez días de salario mínimo diario general vigente, a las personas que fumen en los lugares que prohíbe el presente ordenamiento; la multa será impuesta por la Secretaría de Salud, y será puesto a disposición de ésta o de la autoridad municipal correspondiente, por cualquier elemento de la Policía del Estado de la Procuraduría o de la policía preventiva.
 
@@ -591,31 +591,31 @@ Si transcurrido el plazo no se ha notificado la resolución que corresponda, se 
 
 El procedimiento ante la Secretaría de Salud o en su caso ante la autoridad municipal correspondiente se regulará por lo que establece la Ley de la materia.
 
-*ADICIONADO, P.O. 18 DE MARZO DE 2014*
-
 #### CAPITULO SÉPTIMO · DE LA DENUNCIA CIUDADANA
 
 *ADICIONADO, P.O. 18 DE MARZO DE 2014*
 
 ###### Artículo 55.
 
-Cualquier persona podrá presentar ante la autoridad correspondiente una denuncia ciudadana, en caso de que observe el incumplimiento de cualquiera de las obligaciones establecidas en esta Ley, el Reglamento y demás disposiciones aplicables.
-
 *ADICIONADO, P.O. 18 DE MARZO DE 2014*
+
+Cualquier persona podrá presentar ante la autoridad correspondiente una denuncia ciudadana, en caso de que observe el incumplimiento de cualquiera de las obligaciones establecidas en esta Ley, el Reglamento y demás disposiciones aplicables.
 
 ###### Artículo 56.
 
-La autoridad competente salvaguardará la identidad e integridad del ciudadano denunciante.
-
 *ADICIONADO, P.O. 18 DE MARZO DE 2014*
+
+La autoridad competente salvaguardará la identidad e integridad del ciudadano denunciante.
 
 ###### Artículo 57.
 
-La Secretaria de Salud y la Secretaria de Medio Ambiente mediante la Procuraduría del Ambiente pondrán en operación una línea telefónica de acceso gratuito para que los ciudadanos puedan efectuar denuncias, quejas y sugerencias, así como respecto del incumplimiento de esta Ley, el Reglamento y demás disposiciones aplicables.
-
 *ADICIONADO, P.O. 18 DE MARZO DE 2014*
 
+La Secretaria de Salud y la Secretaria de Medio Ambiente mediante la Procuraduría del Ambiente pondrán en operación una línea telefónica de acceso gratuito para que los ciudadanos puedan efectuar denuncias, quejas y sugerencias, así como respecto del incumplimiento de esta Ley, el Reglamento y demás disposiciones aplicables.
+
 ###### Artículo 58.
+
+*ADICIONADO, P.O. 18 DE MARZO DE 2014*
 
 Al conocer de una denuncia ciudadana mediante la que se reporte el incumplimiento de esta Ley y su Reglamento, la Secretaría y la Procuraduría del Ambiente ordenarán la realización de visitas de verificación en el lugar en que presuntamente se esté cometiendo o se haya cometido la infracción, a efecto de que, en su caso, se impongan las sanciones que correspondan.
 

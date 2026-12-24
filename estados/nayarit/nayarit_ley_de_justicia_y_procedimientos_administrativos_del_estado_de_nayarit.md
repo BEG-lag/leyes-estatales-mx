@@ -103,9 +103,9 @@ PROCESO ADMINISTRATIVO
 
 #### CAPÍTULO PRIMERO · DE LAS FORMALIDADES PROCEDIMENTALES Y PROCESALES
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Las promociones y actuaciones deben escribirse en idioma español. Cuando las promociones no se presenten escritas en español, se acompañarán de su correspondiente traducción; en caso de que no se exhiba ésta, la autoridad administrativa o el Tribunal la obtendrán, de manera oficiosa, de traductor adscrito preferentemente a las dependencias públicas.
 
@@ -149,9 +149,9 @@ En los asuntos en los que intervengan menores de edad y sujetos de interdicción
 
 Cuando una solicitud o promoción se formule por dos o más personas, deberán designar a un representante común de entre ellas. Si no se hace el nombramiento, la autoridad administrativa o el Tribunal por conducto del magistrado instructor, considerarán como representante común a la persona mencionada en primer término. Los interesados podrán revocar, en cualquier momento, la designación del representante común, nombrando a otro, lo que se hará saber a la propia autoridad o al magistrado instructor.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Las promociones y actuaciones se efectuarán en días y horas hábiles. Son horas hábiles las comprendidas entre las 08:00 y las 20:00. Son días hábiles todos los del año, con exclusión de los sábados, domingos y aquellos que se señalen en el calendario oficial correspondiente, que deberá publicarse, en el mes de diciembre del ejercicio anterior, en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit o en la Gaceta Municipal cuando se trate del calendario municipal, así como los que extraordinariamente determine el Tribunal por acuerdo expreso que se hará público.
 
@@ -175,9 +175,9 @@ Las autoridades administrativas y el Tribunal, podrán ordenar de oficio o a pet
 
 En el procedimiento y proceso administrativo no se producirá la caducidad por inactividad de particulares, autoridades administrativas o el Tribunal, sea por falta de promociones o de actuaciones en un determinado tiempo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Los servidores públicos de la autoridad administrativa deberán manifestar que están impedidos para conocer de los asuntos de su competencia, en los casos siguientes:
 
@@ -211,9 +211,9 @@ Al día siguiente de integrado el expediente con la documentación a que se refi
 
 Contra las resoluciones adoptadas en materia de impedimentos, excusas y recusaciones no cabrá recurso, sin perjuicio de la posibilidad de alegar la recusación al interponer el recurso que proceda contra la resolución que dé por concluido el procedimiento.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 El servidor público de la autoridad administrativa que se encuentre en alguna de las circunstancias señaladas en el artículo anterior, tan pronto tenga conocimiento de la misma, se excusará de intervenir en el procedimiento y lo comunicará a su superior inmediato, quien resolverá lo conducente dentro de los tres días siguientes.
 
@@ -231,9 +231,9 @@ La autoridad administrativa o el Tribunal, acordarán la acumulación de los exp
 
 La acumulación a petición de parte se solicitará ante la autoridad administrativa o Magistrado instructor que esté conociendo del asunto que se haya presentado primero; para lo cual, en un término que no exceda de seis días, la autoridad administrativa o Magistrado Instructor solicitará el envío, de manera inmediata, de las actuaciones para su integración a los autos del expediente o juicio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 La autoridad administrativa para hacer cumplir sus determinaciones, resoluciones o para imponer el orden, podrán, según la gravedad de la falta, hacer uso de alguno de los siguientes medios de apremio y medidas disciplinarias:
 
@@ -275,9 +275,9 @@ Se tendrá como fecha de notificación de la resolución, la del acuerdo que dec
 
 #### CAPÍTULO SEGUNDO · DE LAS NOTIFICACIONES Y PLAZOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 Las notificaciones de los actos o resoluciones se efectuarán a las partes, a más tardar el tercer día siguiente a aquél en que el expediente o actuaciones que contengan el acto o resolución a notificar, haya sido turnado al área de notificadores o actuarios correspondiente, siempre que las leyes no dispongan en otro sentido. Para tal efecto, los interesados deberán señalar domicilio en el lugar de la residencia de la autoridad o Tribunal, o bien indicar otro medio o dato para poder ser notificado.
 
@@ -675,9 +675,9 @@ Los actos administrativos legalmente emitidos tienen fuerza ejecutiva de acuerdo
 
 #### CAPÍTULO TERCERO · DEL RECURSO ADMINISTRATIVO DE INCONFORMIDAD
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Contra los actos y resoluciones de las autoridades administrativas y fiscales, los particulares afectados tendrán la opción de interponer el recurso administrativo de inconformidad ante la propia autoridad o iniciar juicio ante la Sala Administrativa del Tribunal. Cuando se esté haciendo uso del recurso de inconformidad, previo desistimiento del mismo, el interesado podrá promover el juicio ante la Sala Administrativa del Tribunal, dentro de los quince días siguientes a la presentación del desistimiento.
 
@@ -837,15 +837,15 @@ III. La motivación y fundamentación legal que la sustenten, y
 
 IV. La expresión en los puntos resolutivos de la reposición del procedimiento que se ordene; los actos cuya validez se reconozca o cuya invalidez se declare; los términos de la modificación del acto impugnado; la condena que en su caso se decrete y, de ser posible, los efectos de la resolución.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ### TÍTULO CUARTO · DEL PROCESO ADMINISTRATIVO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE NOVIEMBRE DE 2020*
 
 #### CAPÍTULO PRIMERO
 
-*DEROGADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ##### SECCIÓN SEGUNDA
+
+*DEROGADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 *DEROGADA, P.O. 26 DE NOVIEMBRE DE 2020*
 
@@ -907,9 +907,9 @@ DEROGADO, P.O. 26 DE NOVIEMBRE DE 2020
 
 ##### SECCIÓN TERCERA
 
-*DEROGADA, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 99.
+
+*DEROGADA, P.O. 26 DE NOVIEMBRE DE 2020*
 
 DEROGADO, P.O. 26 DE NOVIEMBRE DE 2020
 
@@ -923,9 +923,9 @@ DEROGADO, P.O. 26 DE NOVIEMBRE DE 2020
 
 ##### SECCIÓN CUARTA
 
-*DEROGADA, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 102.
+
+*DEROGADA, P.O. 26 DE NOVIEMBRE DE 2020*
 
 DEROGADO, P.O. 26 DE NOVIEMBRE DE 2020
 
@@ -1065,9 +1065,9 @@ A quien incumpla con el párrafo que antecede, se le impondrá una multa de hast
 
 Las Salas Administrativas y la Sala Colegiada de Recursos del Tribunal podrán acordar que en el trámite de exhortos, oficios comisorios y requisitorios que deban diligenciarse en el territorio del Estado o fuera de este, se realicen por medios electrónicos.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Una vez cumplimentado el oficio comisorio este deberá devolverse, según corresponda, a la Sala Administrativa o Sala Colegiada de Recursos por el conducto oficial, dentro del término de tres días contados a partir de la fecha de la última actuación.
 
@@ -1091,9 +1091,9 @@ Las resoluciones del Tribunal tendrán el carácter de acuerdos, sentencias inte
 
 ##### SECCIÓN SEGUNDA · DE LA DEMANDA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 120.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 La demanda deberá formularse por escrito y presentarse, directamente o por correo certificado; con acuse de recibo, ante el Tribunal, dentro de los quince días siguientes a aquel en que surta efectos la notificación del acto que se impugna o aquel en que se haya tenido conocimiento del mismo, con las excepciones siguientes:
 
@@ -1193,9 +1193,9 @@ En su caso, se dictará acuerdo sobre admisión de la demanda, a más tardar al 
 
 El magistrado instructor, antes de desechar cualquier prueba, deberá prevenir al oferente para que, en el término de tres días, aclare, corrija o complete su ofrecimiento, apercibiéndolo del desechamiento de la prueba si no lo hiciere.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 El Magistrado instructor desechará la demanda, cuando:
 
@@ -1371,9 +1371,9 @@ Si se admite la promoción de nulidad, el magistrado instructor resolverá en un
 
 Contestada la demanda, el magistrado instructor examinará el expediente, y si encontrare acreditada claramente alguna causa evidente de improcedencia o sobreseimiento, a petición de parte o de oficio, emitirá la resolución en la que se dé por concluido el juicio. En caso de que la causal no resultare clara, ésta se decidirá en la sentencia que resuelva la cuestión planteada.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 149.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Cuando los Magistrados tengan impedimento para conocer de algún asunto, harán la manifestación ante el Pleno del Tribunal para que lo califique de plano; cuando proceda, ésta designará a quien deba sustituir al Magistrado impedido.
 
@@ -1409,9 +1409,9 @@ Los hechos notorios no necesitarán ser probados y el magistrado instructor del 
 
 Se consideran hechos notorios, entre otros, aquéllos que son del conocimiento público por haber sido publicitados por las autoridades en sitios web oficiales o plataformas tecnológicas, en cumplimiento de disposiciones legales aplicables, o bien en los diarios, periódicos o gacetas oficiales, correspondientes.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 156.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Los servidores públicos y terceros estarán obligados, en todo tiempo, a prestar auxilio al Tribunal en la averiguación de la verdad; en consecuencia, deberán, sin demora, exhibir los documentos y los objetos que tuvieren en su poder, así como declarar, cuando para ello fueren requeridos. El Tribunal tiene la facultad de compeler a los servidores públicos y a terceros por los medios de apremio que estime más eficaces, sin sujetarse a un orden determinado siempre que su decisión se encuentre justificada, para que cumplan con esta obligación; en caso de oposición, oirá las razones en que la funden y resolverá lo conducente.
 
@@ -1449,9 +1449,9 @@ Durante el proceso o procedimiento administrativo no se admitirá la confesional
 
 Pueden articularse posiciones al mandatario, siempre que tenga poder bastante para absolverlas o se refieran a hechos ejecutados por él en el ejercicio del mandato.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 161.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 El particular que haya de absolver posiciones será citado personalmente, a más tardar, 48 horas antes de la señalada para la diligencia, bajo el apercibimiento de que si dejare de comparecer sin justa causa, será tenido por confeso de las posiciones que se declaren legales.
 
@@ -1481,15 +1481,15 @@ VI. No contengan hechos propios del declarante o se refieran a opiniones, creenc
 
 Si fueren varios los que han de absolver posiciones al tenor de un mismo interrogatorio, las diligencias se practicarán separadamente y en un mismo día, siempre que sea posible, evitando que los que absuelvan primero se comuniquen con los que han de absolver después.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 En ningún caso se permitirá que la persona que ha de absolver un pliego de posiciones esté asistida por persona alguna, ni se le dará traslado de las posiciones, ni término para que sea aconsejada; pero si el absolvente no habla español, será asistido por un intérprete nombrado por el Magistrado instructor.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Hecha por el absolvente la protesta de decir verdad, el Magistrado instructor procederá al interrogatorio. El interrogatorio será aclarado y explicado al absolvente al formulársele cada posición, a fin de que conteste a cada una de ellas con pleno conocimiento de causa.
 
@@ -1583,9 +1583,9 @@ III. Los que no hubiere sido posible adquirir con anterioridad, por causas que n
 
 Los servidores públicos tienen la obligación de expedir con toda oportunidad las copias certificadas de los documentos que les soliciten las partes. Si los servidores públicos no cumplieren con esa obligación, las partes podrán solicitar, en cualquier momento, al Tribunal, que requiera a los omisos.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Los documentos que no se presentaren en idioma español, deberán acompañarse de su traducción, de la que se mandará dar vista a las demás partes para que dentro del término de tres días, manifiesten lo que a su derecho convenga. Si estuvieren conformes o no contestaren la vista, se estará a la traducción aportada; en caso contrario, la parte que no estuviere conforme presentará su traducción y el Tribunal, con éstas, nombrará traductor, preferentemente de entre los adscritos a las dependencias públicas, para que haga la traducción que tome en cuenta el Tribunal, remitiéndole copia de las traducciones presentadas por las partes y del escrito a traducir.
 
@@ -1691,9 +1691,9 @@ El Tribunal, de oficio o a petición de parte, ordenará se levanten planos o se
 
 ##### SECCIÓN DÉCIMA SEGUNDA · DE LA PERICIAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 201.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 La prueba pericial procede cuando sean necesarios conocimientos especiales propios de alguna ciencia, técnica o arte, y se ofrecerá expresando los puntos sobre los que versará.
 
@@ -1765,9 +1765,9 @@ Para acreditar hechos o circunstancias que tengan relación con el asunto que se
 
 Como medio de prueba deben admitirse también los registros dactiloscópicos, fonográficos y demás descubrimientos de la ciencia, la técnica o arte que produzcan convicción en el ánimo del Tribunal.
 
-*ADICIONADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 212 bis.
+
+*ADICIONADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Las partes podrán objetar la fidelidad o autenticidad de las pruebas a que se refiere la presente sección, debiendo ofrecer las pruebas, pericial o de otra naturaleza en que se sustente la objeción.
 
@@ -1939,9 +1939,9 @@ En caso de que en la sentencia se condene al pago de daños y perjuicios que se 
 
 Cuando se hubiere declarado la invalidez de una disposición de carácter general, las sentencias privarán de efectos los actos de ejecución ya producidos al actor, y precisarán la forma en que la disposición general no pueda ser aplicada al mismo en casos posteriores.
 
-*REFORMADO PRIMER PÁRRAFO, 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 234.
+
+*REFORMADO PRIMER PÁRRAFO, 26 DE MAYO DE 2023*
 
 Las partes podrán formular excitativa de justicia ante el presidente del Tribunal, si la Sala Administrativa no dicta sentencia dentro del plazo legal respectivo.
 
@@ -1969,9 +1969,9 @@ Cuando hubiere causado ejecutoria una sentencia favorable al actor, el President
 
 En el propio oficio en que se hiciere la notificación a los demandados, se les prevendrá para que, dentro del plazo de 48 horas informen sobre el cumplimiento dado a la sentencia.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 237.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Si vencido el plazo a que alude el artículo anterior, la sentencia no quedare cumplida o no se encontrare en vías de cumplimiento, el Magistrado instructor, de oficio o a petición de parte, impondrá multa equivalente de 50 a 1,000 veces la UMA. Se actuará en los mismos términos cuando el Magistrado instructor advierta defecto o exceso en la ejecución de la sentencia, o que se ha repetido el acto impugnado. Impuesta la multa, el Magistrado instructor concederá a las autoridades un nuevo plazo de 48 horas para que cumplan con la sentencia.
 
@@ -1987,9 +1987,9 @@ Cuando por efecto del cumplimiento de la sentencia se condene a la autoridad al 
 
 En caso de que no existiera partida presupuestal correspondiente o estuviere agotada la misma, en un término de treinta días, las autoridades a que se refiere el párrafo anterior deberán efectuar las gestiones necesarias para la transferencia, ampliación o creación de la partida en su caso.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 238.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 En el supuesto de que la autoridad o servidor público obligados a cumplir, persistieren en su actitud, el Magistrado instructor por conducto de quien ocupe la presidencia del Tribunal, solicitará al titular de la dependencia estatal, municipal u organismo a quien se encuentren subordinados aquellos, conmine a los servidores públicos responsables para que den cumplimiento a la sentencia y determinaciones del Tribunal, en un plazo de 48 horas siguientes a aquel en que surta efectos la notificación, sin perjuicio de que se reitere, cuantas veces sean necesario, la multa impuesta. Cuando la autoridad u organismo no tuvieren superior, el requerimiento se hará directamente a ellos.
 
@@ -2007,9 +2007,9 @@ Las autoridades requeridas como superiores jerárquicos incurren en responsabili
 
 En caso de incumplimiento reiterado por parte de las autoridades, sin perjuicio de las sanciones que proceda, el Magistrado Instructor dará vista con el contenido de las actuaciones al Órgano Interno de Control que corresponda, para que proceda de conformidad con la Ley General de Responsabilidades Administrativas.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 239.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Ante la imposibilidad material del cumplimiento de la sentencia, el Magistrado Instructor podrá determinar de oficio o a petición de cualquiera de las partes, el cumplimiento sustituto de la misma, mediante el pago de los bienes o derechos. Se procederá de la misma manera cuando su ejecución afecte gravemente a la sociedad o a terceros, en mayor proporción que los beneficios económicos que pudiera obtener el actor.
 
@@ -2045,9 +2045,9 @@ V. Las determinaciones que impongan los medios de apremio y medidas disciplinari
 
 VI. En relación a la autoridad demandada, las sentencias que resuelvan sobre el fondo del asunto.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 243.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 El recurso de reconsideración podrá ser interpuesto por cualquiera de las partes, en los supuestos previstos en el artículo 242 de esta Ley, con expresión de agravios, dentro del plazo de los ocho días siguientes al en que surta efectos la notificación de la resolución o sentencia que se impugne.
 
@@ -2055,9 +2055,9 @@ El recurso de reconsideración podrá ser interpuesto por cualquiera de las part
 
 Presentado el recurso, será remitido a la Sala Colegiada de Recursos para su trámite y resolución en los términos y plazo legal establecidos.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 244.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 El Presidente de la Sala Colegiada de Recursos, al admitir el recurso de reconsideración, mandará correr traslado del mismo a las demás partes por el término de tres días posteriores a aquel en que surta efectos la notificación, para que expongan lo que a sus derechos convenga. Vencido este término, presentará en un plazo de tres días el proyecto de resolución a la Sala Colegiada de Recursos, la cual deberá resolver en el plazo de tres días.
 
@@ -2087,25 +2087,25 @@ Las partes podrán formular excitativa de justicia ante el presidente del Tribun
 
 Si el presidente del Tribunal encuentra fundada la excitativa, otorgará un plazo que no excederá de tres días para que el Presidente de la Sala Colegiada de Recursos presente el proyecto de resolución o, en su caso, para que la Sala Colegiada de Recursos resuelva el recurso.
 
-*ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
-
 #### CAPÍTULO CUARTO · DEL JUICIO DE REVISIÓN ADMINISTRATIVA
 
 *ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
 
 ###### ARTÍCULO 246.
 
-La Sala Especializada conocerá de los Juicios de Revisión Administrativa que se interpongan en contra de las resoluciones que se dicten en los recursos de revocación previstos en la Ley General de Responsabilidades Administrativas.
-
 *ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
+
+La Sala Especializada conocerá de los Juicios de Revisión Administrativa que se interpongan en contra de las resoluciones que se dicten en los recursos de revocación previstos en la Ley General de Responsabilidades Administrativas.
 
 ###### ARTÍCULO 247.
 
-La demanda podrá ser interpuesta por los servidores públicos que resulten responsables por la comisión de faltas administrativas no graves; deberá formularse por escrito y presentarse ante el Tribunal, directamente o por correo certificado con acuse de recibo, dentro de los quince días hábiles siguientes a aquel en que surta efectos la notificación de la resolución del recurso de revocación.
-
 *ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
 
+La demanda podrá ser interpuesta por los servidores públicos que resulten responsables por la comisión de faltas administrativas no graves; deberá formularse por escrito y presentarse ante el Tribunal, directamente o por correo certificado con acuse de recibo, dentro de los quince días hábiles siguientes a aquel en que surta efectos la notificación de la resolución del recurso de revocación.
+
 ###### ARTÍCULO 248.
+
+*ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
 
 El escrito por el que se interponga el Juicio de Revisión Administrativa deberá contener los siguientes requisitos:
 
@@ -2129,31 +2129,31 @@ IX. La firma autógrafa del promovente y, en los casos en que éste no sepa o no
 
 Se deberá adjuntar al escrito de demanda el documento que contenga el acto impugnado y su constancia de notificación.
 
-*ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 249.
+
+*ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
 
 La Sala Especializada dentro del plazo de tres días, deberá resolver si admite el Juicio, o lo desecha por encontrar motivo manifiesto e indudable de improcedencia.
 
 Cuando se omita alguno de los requisitos señalados en el artículo anterior, se requerirá al demandante para (sic) subsane las omisiones o corrija los defectos, dentro del término de tres días hábiles, apercibiéndolo que, de no hacerlo en tiempo, se desechará la demanda.
 
-*ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 250.
+
+*ADICIONADO [REFORMADO], P.O. 26 DE MAYO DE 2023*
 
 Admitido el Juicio, la Sala Especializada dará vista a la autoridad que emitió la resolución impugnada, para que en un término que no exceda de cinco días hábiles remita los autos del expediente de responsabilidad administrativa correspondiente y manifieste lo que a su derecho convenga para sostener la legalidad de su determinación. El mismo plazo será otorgado al tercero interesado para que haga las manifestaciones que estime convenientes.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 251.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2023*
 
 Recibidos los autos del expediente y, en su caso, las manifestaciones de la autoridad y del tercero interesado, se declarará cerrada la instrucción y se procederá a formular el proyecto de sentencia, que deberá emitirse dentro del término previsto en el artículo 229 de esta ley.
 
 En el Juicio de Revisión Administrativa no se podrá ofrecer o aportar prueba alguna, salvo en los casos extraordinarios de pruebas supervenientes, cuando a consideración de la Sala Especializada, éstas sean determinantes para acreditar las violaciones reclamadas.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2023*
-
 ###### ARTÍCULO 252.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2023*
 
 Las resoluciones que se dicten podrán:
 

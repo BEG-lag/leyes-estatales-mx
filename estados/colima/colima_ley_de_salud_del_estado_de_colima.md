@@ -309,9 +309,9 @@ La exención a que se refiere la fracción I, del artículo 1°, de la Constituc
 
 El Secretario expedirá el acuerdo conforme al cual se regulen las cuotas de recuperación y su tabulador, acorde al Consejo Nacional de Salud y previa autorización de la Junta de Gobierno del organismo público descentralizado.
 
-*REFORMADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
-
 ###### Artículo 12.
+
+*REFORMADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
 El Gobernador o Gobernadora, coordinadamente con la Secretaría de Salud, podrá convenir con los Ayuntamientos la descentralización de los servicios de salubridad general concurrente, cuando su desarrollo económico y social lo haga necesario.
 
@@ -553,9 +553,9 @@ La acción popular podrá ejercitarse por cualquier persona, bastando para darle
 
 La Secretaría, con la participación que corresponda al Comité de Planeación para el Desarrollo del Estado de Colima, elaborará el programa respectivo de salud, tomando en cuenta las prioridades y servicios del Sistema.
 
-*REFORMADO DECRETO 27, 11 DICIEMBRE 2021*
-
 ###### Artículo 29.
+
+*REFORMADO DECRETO 27, 11 DICIEMBRE 2021*
 
 La atención a la salud sexual, reproductiva y de planificación familiar es prioritaria. Por lo que, las instituciones públicas de salud del Gobierno del Estado de Colima, gratuitamente y en condiciones de calidad, deberán proceder a la interrupción del embarazo en los supuestos permitidos en el Código Penal para el Estado de Colima, cuando la mujer o persona gestante interesada así lo solicite.
 
@@ -563,9 +563,9 @@ Para la cual, estos servicios que se presten en la materia, constituyen un medio
 
 En todo momento, los médicos tendrán la obligación de proporcionar a la persona embarazada, información objetiva, veraz, suficiente y oportuna sobre los procedimientos, riesgos, consecuencias y efectos; así como de los apoyos y alternativas existentes, para que se pueda tomar la decisión de manera libre, informada y responsable.
 
-*REFORMADO DECRETO 27, 11 DICIEMBRE 2021*
-
 ###### Artículo 30.
+
+*REFORMADO DECRETO 27, 11 DICIEMBRE 2021*
 
 El médico a quien corresponda practicar la interrupción legal del embarazo y cuyas creencias religiosas o convicciones personales sean contrarias a tal procedimiento, podrá ser objetor de conciencia y, por tal razón, excusarse de realizarla, teniendo la obligación de referir de inmediato y por escrito a la mujer o persona gestante con un médico no objetor.
 
@@ -613,9 +613,9 @@ X. La prevención y atención médica integral de las infecciones de transmisió
 
 #### Capítulo II · Atención Materno-Infantil
 
-*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
-
 ###### Artículo 33.
+
+*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
 
 Toda mujer o persona con capacidad de gestar en el Estado de Colima tiene derecho a la maternidad. Para posibilitar este derecho fundamental, el Estado fomentará y propiciará las condiciones para hacerlo efectivo. Asimismo, podrá celebrar convenios de coordinación con la Federación, otros Estados y los Municipios para la consecución de este objetivo.
 
@@ -647,9 +647,9 @@ VI. La prevención y erradicación de prácticas médicas y de atención, que pu
 
 VII. La protección de los derechos humanos de las mujeres y personas gestantes y el respeto pleno a su duelo en los casos en los que ocurra muerte gestacional, perinatal o neonatal.
 
-*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
-
 ###### Artículo 34.
+
+*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
 
 Toda mujer o persona gestante en el período de protección materno-infantil tendrá las siguientes prerrogativas:
 
@@ -711,9 +711,9 @@ Las mujeres o personas con capacidad de gestar que realicen actividades de pie e
 
 II. No se podrá negar el acceso a las mujeres o personas con capacidad de gestar embarazadas con hijos en infancia temprana, a los establecimientos mercantiles de acceso al público bajo regulación del Estado o los Municipios, a menos que se trate de prohibiciones fundadas y acreditadas en la misma ley o que pongan en riesgo su salud o la de sus hijos.
 
-*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
-
 ###### Artículo 36.
+
+*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
 
 En el caso de las mujeres o personas con capacidad de gestar embarazadas a las que haya sido diagnosticado síndrome de inmunodeficiencia adquirida, contarán además con atención especializada a efecto de garantizar su salud y la del producto en gestación, otorgando las mejores condiciones de atención médica procurando que los responsables de la atención cuenten con la certificación de médico especialista, conforme a lo dispuesto por el artículo 81 de la Ley General de Salud.
 
@@ -721,9 +721,9 @@ Asimismo, se deberá garantizar la confidencialidad de la identidad de la madre,
 
 Tratándose de partos prematuros o de madres con el síndrome de inmunodeficiencia adquirida, el Estado podrá llevar a cabo acciones que garanticen atención médica y quirúrgica especializada bajo los más altos estándares de calidad en el servicio de la salud.
 
-*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
-
 ###### Artículo 37.
+
+*REFORMADO DECRETO 27, P.O. 11 DICIEMBRE 2021*
 
 A partir del momento en que un médico del servicio de salud público o privado tenga conocimiento de que una de sus pacientes se encuentra embarazada, tiene la obligación de informarle sobre la existencia de estas disposiciones, de su objeto y de la protección que brinda a las mujeres o personas con capacidad de gestar embarazadas, así como de su derecho a acceder a una interrupción legal de embarazo en los términos de las leyes en la materia.
 
@@ -941,35 +941,35 @@ IX. Las demás acciones que contribuyan a la promoción fomento de la salud ment
 
 La Secretaría al momento de brindar atención de la Salud Mental, buscará dar prioridad a los grupos vulnerabilizados.
 
-*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
-
 ###### Artículo 58 Bis.
+
+*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
 La Secretaría de Salud brindará a las niñas, niños y adolescentes que requieran un servicio de atención a la salud mental, el tratamiento, asistencia y atención necesarios, en las que se privilegie en todo momento el interés superior de la niñez y sean los conducentes para su edad.
 
-*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
-
 ###### Artículo 58 Bis 1.
+
+*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
 En los servicios que brinde la Secretaría de Salud a las niñas, niños y adolescentes que requieran de atención a la salud mental, estos últimos deberán encontrarse acompañados de su padre, madre, o quien ejerza la tutela o guarda y custodia, desde el momento del inicio del tratamiento hasta su rehabilitación; y en todo momento se privilegiará el bienestar de la persona en atención.
 
 Cuando no sea posible el acompañamiento de quien ejerza la representación legal de las niñas, niños y adolescentes, deberá solicitarse al efecto la intervención de la Procuraduría de Protección de las Niñas, Niños y Adolescentes, para que en el ámbito de sus atribuciones legales, lleve a cabo dicha representación y las acciones necesarias para garantizar el bienestar de la persona en atención.
 
-*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
-
 ###### Artículo 58 Bis 2.
+
+*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
 Las niñas, niños y adolescentes tendrán derecho a que se les garantice su salud mental y a vivir en condiciones de bienestar, aun ante la negativa de quienes ejerzan su representación legal, por lo que, en este último caso, deberá dársele la intervención legal que le corresponde a la Procuraduría de Protección de las Niñas, Niños y Adolescentes.
 
-*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
-
 ###### Artículo 58 Bis 3.
+
+*ADICIONADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
 Las y los profesionales de la salud mental, que brinden sus servicios a las niñas, niños y adolescentes, cuando adviertan que la persona en atención ha sido o está siendo víctima de violencia o maltrato físico, psicológico, sexual, emocional, o de cualquier otra índole, negligencia o abandono de parte de su padre, madre, o quien ejerza la tutela o guarda y custodia, cuidadores o cualquier otra persona, se encuentran obligados a informarlo por escrito a la Fiscalía General del Estado o a la Procuraduría de Protección de las Niñas, Niños y Adolescentes, según corresponda.
 
-*ADICIONADO DECRETO 501, P.O. NÚM. 94, 19 OCTUBRE 2024*
-
 ###### Artículo 58 Bis 4.
+
+*ADICIONADO DECRETO 501, P.O. NÚM. 94, 19 OCTUBRE 2024*
 
 Las personas con VIH/SIDA o cualquier otra infección de transmisión sexual recibirán servicios de atención integral en materia de salud mental.
 
@@ -1023,9 +1023,9 @@ DE HEMODIALISIS DEL ESTADO DE COLIMA
 
 El Fondo para la Atención y Tratamiento de Hemodiálisis del Estado de Colima, contará con un Consejo Directivo que será el encargado de determinar la administración y políticas de aplicación de los recursos del fondo.
 
-*REFORMADA P.O. 30 DE MAYO DE 2020*
-
 ###### Artículo 62 Bis 1.
+
+*REFORMADA P.O. 30 DE MAYO DE 2020*
 
 El Consejo Directivo del Fondo para la Atención y Tratamiento de Hemodiálisis del Estado de Colima se integrará de la siguiente manera:
 
@@ -1047,9 +1047,9 @@ e) El Titular del DIF Estatal Colima.
 
 Las atribuciones, funcionamiento y operación del Consejo Directivo, así como las reglas para la administración del Fondo se sujetarán a lo previsto por el Reglamento respectivo.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2018) (REFORMADA SU NOMENCLATURA [N. DE E. ANTES ARTÍCULO 62 QUÁTER], P.O. 30 DE MAYO DE 2020*
-
 ###### Artículo 62 Bis 2.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2018) (REFORMADA SU NOMENCLATURA [N. DE E. ANTES ARTÍCULO 62 QUÁTER], P.O. 30 DE MAYO DE 2020*
 
 La aplicación de los recursos del fondo deberá ser en beneficio de los pacientes originarios del Estado de Colima o que comprueben residencia de por lo menos 5 años en el Estado.
 
@@ -1059,9 +1059,9 @@ ARTÍCULOS DECRETO 273, P.O. 30 MAYO 2020)
 
 #### CAPÍTULO VI · DE LA PREVENCIÓN, ATENCIÓN Y COMBATE A LOS PROBLEMAS DE SOBREPESO, OBESIDAD Y LOS TRASTORNOS DE LA CONDUCTA ALIMENTARIA
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 3.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El presente capítulo tiene por objeto:
 
@@ -1075,9 +1075,9 @@ IV. Establecer la corresponsabilidad legislativa del Congreso del Estado para ge
 
 V. Las demás que le señalen otras leyes y disposiciones aplicables.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 4.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El Gobierno del Estado de Colima, a través de la Secretaría, y los Ayuntamientos deberán realizar las siguientes acciones:
 
@@ -1091,9 +1091,9 @@ IV. Coordinar tareas y programas con la Secretaría de Educación y el Instituto
 
 V. Crear y en su caso actualizar, un Plan de Acción Estatal para el cumplimiento de los fines del presente Capítulo, para que los resultados de esas encomiendas se presenten al Consejo para su análisis, discusión y aprobación.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 5.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 Es responsabilidad de los padres de familia y tutores:
 
@@ -1107,15 +1107,15 @@ IV. Incorporar la práctica de la alimentación correcta a la dieta familiar, as
 
 V. Solicitar a las instituciones de salud la prevención, diagnóstico y control de manera integral de Sobrepeso, Obesidad y Trastornos de la conducta alimentaria.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 6.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 Se crea el Consejo de Prevención, Atención y Combate a la Obesidad, como una instancia colegiada permanente de diseño, consulta, evaluación y coordinación de las estrategias y programas orientados a la prevención, atención y combate del Sobrepeso, Obesidad y Trastornos de la conducta alimentaria en el Estado.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 7.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El Consejo estará integrado por:
 
@@ -1145,15 +1145,15 @@ Los integrantes del Consejo tendrán voz y voto, por cada integrante del Consejo
 
 A las reuniones del Consejo podrán ser invitados especialistas, funcionarios públicos o representantes de instituciones de educación, entre otros, cuya trayectoria profesional o actividades los vincule con los objetivos del Consejo. Estos invitados tendrán derecho a voz, pero no a voto.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 8.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El pleno del Consejo sesionará ordinariamente dos veces al año y, de manera extraordinaria, cada vez que lo convoque el Secretario Técnico, mediante acuerdo con el Presidente del Consejo.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 9.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El Consejo tendrá las siguientes funciones:
 
@@ -1177,27 +1177,27 @@ DECRETO 273, P.O. 30 MAYO 2020)
 
 #### CAPÍTULO VII · DEL CÁNCER EN LA INFANCIA Y ADOLESCENCIA
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 10.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El cáncer en la infancia y adolescencia, es la enfermedad que afecta a niños, niñas y adolescentes, caracterizada por la reproducción, crecimiento y diseminación sin control de células específicas, las cuales posteriormente pueden invadir el tejido circundante y/o provocar metástasis en puntos distales del organismo.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 11.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 Las instituciones de salud del Gobierno del Estado, con base en su capacidad de atención y presupuestal, estarán obligadas a proporcionar de manera gratuita servicios médicos adecuados a las niñas, niños y adolescentes que presenten cualquier diagnóstico confirmado de cáncer sin importar derechohabiencia.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 12.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 Los ascendientes, tutores y custodios tienen la obligación de preservar y exigir el cumplimiento de los derechos de las niñas, niños y adolescentes en materia de protección de la salud, velando por el interés superior de la niñez.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 13.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 Se establece que el mes de febrero de cada año sea considerado como el “Mes Dorado”, con el fin de favorecer la detección oportuna y la solidaridad entre la población con respecto al cáncer en la infancia y la adolescencia. Las instituciones de salud difundirán campañas para exponer la necesidad de proteger y mejorar las condiciones de vida de los niños, niñas y adolescentes que padecen dicha enfermedad.
 
@@ -1207,15 +1207,15 @@ DECRETO 273, P.O. 30 MAYO 2020)
 
 #### CAPÍTULO VIII · DE LA MASTECTOMÍA
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 14.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 La mastectomía es una cirugía para extirpar un seno, se realiza para tratar o para prevenir el cáncer de seno, practicándose solamente en pacientes de alto riesgo.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 15.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 Las instituciones de salud del Gobierno del Estado, con base en su capacidad de atención y presupuestal, estarán obligadas a proporcionar de manera gratuita servicios médicos adecuados para brindar atención, tratamiento y cirugía reconstructiva de senos a aquellas personas que por cuestiones de salud perdieron total o parcialmente los senos mediante una mastectomía.
 
@@ -1223,9 +1223,9 @@ Lo anterior, siempre y cuando se realice un estudio socioeconómico donde indiqu
 
 Así mismo, las instituciones de salud del Gobierno del Estado deberán realizar campañas para la detección del cáncer de mama.
 
-*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
-
 ###### Artículo 62 Bis 16.
+
+*ADICIONADO DECRETO 273, P.O. 30 MAYO 2020*
 
 El Estado, adoptará todas las medidas legislativas, administrativas y de cualquier otra índole que sean pertinentes para hacer efectivo el desarrollo integral de las personas que hayan sido intervenidas en cirugía reconstructiva de senos.
 
@@ -1269,9 +1269,9 @@ Las atribuciones, funcionamiento y operación del Consejo Directivo, así como l
 
 La aplicación de los recursos del fondo deberá ser en beneficio de los pacientes originarios del Estado de Colima o que comprueben residencia de por lo menos 5 años en el Estado.
 
-*CAPITULO ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 27, P.O. 11 DICIEMBRE 2021*
-
 #### CAPÍTULO IX · INTERRUPCIÓN LEGAL DEL EMBARAZO
+
+*CAPITULO ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 27, P.O. 11 DICIEMBRE 2021*
 
 ###### Artículo 62 Quinquies.
 
@@ -1319,9 +1319,9 @@ III. Esté próximo a vencer el plazo para inducir una interrupción legal y seg
 
 #### Capítulo I · Disposiciones Comunes
 
-*REFORMADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
-
 ###### Artículo 63.
+
+*REFORMADO DECRETO 176, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
 Compete al Gobernador o a la Gobernadora, a través de la Secretaría, y a los Ayuntamientos, el control sanitario de los establecimientos, productos y servicios a que se refiere el artículo 7, de esta Ley, de conformidad con lo previsto por los artículos 4 y 13 de la misma.
 
@@ -1615,9 +1615,9 @@ II. A las personas que padezcan de alguna enfermedad sexualmente transmisible u 
 
 La autoridad municipal determinará los lugares donde se permitirá el ejercicio de la prostitución, para lo cual podrá solicitar la opinión de la Secretaría, de conformidad con las disposiciones legales reglamentarias aplicables.
 
-*REFORMADA DECRETO 222, P.O. 31 DICIEMBRE 2022*
-
 #### Capítulo X · Reclusorios y Centros Penitenciarios
+
+*REFORMADA DECRETO 222, P.O. 31 DICIEMBRE 2022*
 
 ###### Artículo 113.
 
@@ -1637,9 +1637,9 @@ Los responsables de la aplicación de los servicios médicos, coadyuvarán a la 
 
 Para tal efecto, los directores de dichas instituciones deberán proveer de todos los elementos, equipos y materiales para prevenir, y en su caso, contrarrestar los riesgos y daños en la salud de los internos.
 
-*REFORMADO DECRETO 222, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 113 Bis.
+
+*REFORMADO DECRETO 222, P.O. 31 DICIEMBRE 2022*
 
 Los centros penitenciarios destinados a mujeres privadas de su libertad contarán de forma permanente con servicios médicos de atención integral con perspectiva de género, de la salud sexual y reproductiva. Para tal efecto, la Secretaría tendrá, entre otras, las siguientes atribuciones:
 
@@ -1653,15 +1653,15 @@ III. Desarrollar programas para la prevención y atención de los problemas deri
 
 IV. Brindar la atención integral de salud materno infantil durante el embarazo, parto, puerperio, lactancia y del recién nacido, así como la atención integral a la salud de madres y de sus hijas e hijos que permanezcan con ellas, hasta los seis años de edad.
 
-*ADICIONADO DECRETO 222, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 113 Bis 1.
+
+*ADICIONADO DECRETO 222, P.O. 31 DICIEMBRE 2022*
 
 La Secretaría en colaboración con la Autoridad Penitenciaria garantizaran que en los centros penitenciarios destinados a mujeres privadas de su libertad se proporcionen de forma gradual y progresiva de acuerdo con la suficiencia presupuestal, el acceso gratuito a los productos adecuados para la gestión menstrual, tales como, toallas sanitarias desechables y de tela, tampones, copas menstruales o cualquier otro bien destinado a la gestión menstrual dándoles preferencia a las personas menstruantes que enfrenten condiciones económicas que les impidan el ejercicio de una gestión menstrual digna.
 
-*REFORMADO DECRETO 222, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 114.
+
+*REFORMADO DECRETO 222, P.O. 31 DICIEMBRE 2022*
 
 Los reclusorios y centros penitenciarios deberán contar, además de lo previsto por las disposiciones legales aplicables y las normas técnicas correspondientes, con un consultorio médico que tenga el equipo necesario para la atención de aquellos casos de enfermedad de los internos en que no sea necesario su traslado a un hospital.
 

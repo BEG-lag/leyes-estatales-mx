@@ -17,9 +17,9 @@ congress_last_reform: '2024-12-16'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El objeto de esta Ley es regular el Sistema de Coordinación Fiscal del Estado de Michoacán y sus municipios, así como establecer las bases de cálculo, montos, y plazos para la distribución de las Participaciones e Incentivos que en Ingresos Federales y Estatales y Fondos de Aportaciones Federales y Estatales, les corresponden a los municipios del Estado.
 
@@ -33,19 +33,19 @@ Las Participaciones e Incentivos que correspondan a los municipios del Estado se
 
 A falta de disposición expresa en esta Ley, se aplicará de manera supletoria la Ley de Coordinación Fiscal, misma que estará a la interpretación de la Secretaría de Finanzas y Administración para los efectos respectivos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2020*
-
 #### CAPÍTULO II · De las Participaciones e Incentivos en Ingresos Federales y Estatales a los Municipios
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2020*
 
 ###### ARTÍCULO 2°.
 
-De los ingresos que perciba el Gobierno del Estado por concepto de Participaciones e Incentivos en Ingresos Federales, mismos que se determinan con la recaudación de los Impuestos Federales y los Derechos sobre la Extracción de Petróleo y de Minería, de conformidad con lo establecido por los artículos 2º, 2º-A fracción III, 3ºA, 3°-B, 4°, 4º-A y 6° de la Ley de Coordinación Fiscal, 14 de la Ley del Impuesto sobre Automóviles Nuevos, Cláusula Décima Novena fracción VI del Convenio de Colaboración Administrativa en Materia Fiscal Federal; así como de la recaudación del Impuesto sobre Loterías, Rifas, Sorteos y Concursos, conforme a lo dispuesto por el artículo 6° tercer párrafo de la Ley de Hacienda del Estado de Michoacán de Ocampo; los municipios percibirán a través de la Secretaría de Finanzas y Administración los montos que refiere este (sic) Ley, y la Ley de Coordinación Fiscal.
-
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
+De los ingresos que perciba el Gobierno del Estado por concepto de Participaciones e Incentivos en Ingresos Federales, mismos que se determinan con la recaudación de los Impuestos Federales y los Derechos sobre la Extracción de Petróleo y de Minería, de conformidad con lo establecido por los artículos 2º, 2º-A fracción III, 3ºA, 3°-B, 4°, 4º-A y 6° de la Ley de Coordinación Fiscal, 14 de la Ley del Impuesto sobre Automóviles Nuevos, Cláusula Décima Novena fracción VI del Convenio de Colaboración Administrativa en Materia Fiscal Federal; así como de la recaudación del Impuesto sobre Loterías, Rifas, Sorteos y Concursos, conforme a lo dispuesto por el artículo 6° tercer párrafo de la Ley de Hacienda del Estado de Michoacán de Ocampo; los municipios percibirán a través de la Secretaría de Finanzas y Administración los montos que refiere este (sic) Ley, y la Ley de Coordinación Fiscal.
+
 ###### ARTÍCULO 3°.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Con el monto de las participaciones e incentivos que correspondan a los Municipios del Estado, conforme a las disposiciones a que se refiere el artículo anterior, se constituirán dos Fondos: el Fondo Participable y el Fondo de Gasolinas y Diésel, con el equivalente a las proporciones siguientes:
 
@@ -91,9 +91,9 @@ III. Adicionalmente a lo referido en las fracciones I y II anteriores, los munic
 
 IV. El Municipio de Lázaro Cárdenas, recibe directamente por parte de la Secretaría de Hacienda y Crédito Público, el monto de Participaciones en Ingresos Federales del 0.136% que refiere el artículo 2-A, fracción I de la Ley de Coordinación Fiscal, por ser municipio colindante con litoral por el que se realiza materialmente la entrada al país o la salida de él, de los bienes que se importen o exporten, como consecuencia.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 3° Bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2021*
 
 El anticipo mensual al Fondo General de Participaciones, a que refiere el artículo 3°, fracción I, inciso A) de esta Ley, será hasta el 40% sobre el monto estimado a dicho Fondo para el ejercicio fiscal vigente, el cual se determina y publica por acuerdo administrativo en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, a más tardar el 31 de enero de cada año, conforme a lo establecido por el Artículo 17 de esta Ley.
 
@@ -101,9 +101,9 @@ El anticipo se cubrirá a los municipios, con el primer anticipo que la Secretar
 
 Cuando el Estado reciba un pago provisional mensual a cuenta del Fondo General de Participaciones, en un monto menor, la Secretaría de Finanzas y Administración, ajustará el monto pagado de más, en el mismo mes a cada municipio.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo Participable, referido en el artículo 3°, fracción I del de esta Ley, se distribuirá conforme a la fórmula siguiente:
 
@@ -121,9 +121,9 @@ Fórmula para establecer el coeficiente C1it., mismo que se determina en base a 
 
 *[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA 3.]*
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Fórmula para establecer el coeficiente C2it, o Desarrollo Relativo: Mismo que se determina en base a la suma de los cinco coeficientes de las variables siguientes: Superficie Territorial; Densidad de Población; Recaudación de los Derechos de Alumbrado Público; Número de Localidades; y Participaciones Pagadas en base al Desarrollo Relativo, del año inmediato anterior.
 
@@ -157,9 +157,9 @@ Fórmula para establecer el coeficiente C3it:, el cual se determina en base al i
 
 *[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA 6.]*
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 6° BIS.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Fomento Municipal se distribuirá conforme a lo establecido por el artículo 3°, inciso B), fracción I de esta Ley, mismo que corresponde al 70% referido en el Artículo 2- A fracción III de la Ley de Coordinación Fiscal; excepto el 30% que refiere este último artículo, mismo que se distribuirá entre los municipios conforme a lo señalado a continuación:
 
@@ -173,9 +173,9 @@ A los Municipios referidos en el párrafo anterior, se les distribuirá el monto
 
 PÁGINAS DE LA 6 A LA 7.]
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Gasolinas y Diésel, señalado en el artículo 3° fracción II del de esta Ley, mismo que se integra con:
 
@@ -197,9 +197,9 @@ PÁGINAS DE LA 7 A LA 8.]
 
 (DEROGADO, P.O. 28 DE DICIEMBRE DE 2017)
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Compensación de Gasolinas y Diésel referido en el artículo 7° fracción II de esta Ley, se distribuirá conforme a la fórmula siguiente:
 
@@ -207,21 +207,21 @@ El Fondo de Compensación de Gasolinas y Diésel referido en el artículo 7° fr
 
 PÁGINAS DE LA 8 A LA 9.]
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La metodología de cálculo y desarrollo de las fórmulas señaladas en este Capítulo, se realizarán en el «Acuerdo para la distribución de las Participaciones e Incentivos en Ingresos Federales, estableciéndose el calendario de entrega, porcentaje, fórmulas y variables utilizadas, así como el monto estimado, que recibirá cada Municipio del Fondo Participable y el Fondo de Gasolinas y Diésel, referidos en el artículo 3° de esta Ley para cada ejercicio fiscal, a más tardar el 31 de enero del ejercicio de que se trate.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Los coeficientes determinados conforme a lo establecido por los artículos 4° BIS, 5°, 6°, 6° BIS, 8 y 9°, de esta Ley se aplicarán durante los meses de febrero a diciembre del año en cuestión, así como en el mes de enero del año siguiente. Los cuales se mantienen fijos, por lo que no cambian durante el transcurso del ejercicio fiscal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 11 BIS.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Impuesto sobre la Renta a que se refiere el artículo 3° fracción III de esta Ley, será participable en un 100% a los municipios del Estado, siempre y cuando éstos efectivamente lo enteren a la Federación, y corresponda al salario del personal que preste o desempeñe un servicio personal subordinado en las dependencias, así como en las entidades paramunicipales, siempre y cuando el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones u otros ingresos de origen local; de conformidad con lo dispuesto por el artículo 3-B de la Ley de Coordinación Fiscal.
 
@@ -229,23 +229,23 @@ La Secretaría de Finanzas y Administración del Estado, enterará el 100% del I
 
 Para efectos de lo dispuesto en los párrafos anteriores, se considerará la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto, dichos descuentos se podrán aplicar con cargo al Fondo General de Participaciones.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las participaciones e Incentivos en ingresos federales que reciban los Municipios, mismas que se refieren en el artículo 3 fracciones I y II de esta Ley, incluyendo sus incrementos, nunca serán inferiores al 20% de las cantidades que correspondan al Estado, con excepción del Fondo de Fomento Municipal, del cual se les participará el 100%.
 
 Por lo que corresponde al Impuesto sobre Loterías, Rifas, Sorteos y Concursos que es una contribución estatal, se les otorga a los municipios el 80% de la recaudación del mismo.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las liquidaciones y pago de las participaciones e Incentivos en ingresos federales que reciban los Municipios, las realizará la Secretaría de Finanzas y Administración en base a la documentación oficial que al respecto proporcione la Secretaría de Hacienda y Crédito Público. Excepto los Incentivos del Impuesto sobre Automóviles Nuevos, y el Impuesto sobre Loterías, Rifas, Sorteos y Concursos; los cuales proporciona la Secretaría de Finanzas y Administración, ya que se recaudan directamente por ésta.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las Participaciones e incentivos que se determinen y paguen a los Municipios del Fondo Participable, y del Fondo de Gasolinas y Diésel que se establecen en el artículo 3° de esta Ley, estarán sujetas al resultado de la Recaudación de los conceptos participables, así como a la determinación provisional mensual y a los ajustes cuatrimestrales y del ejercicio, que efectúe la Federación para el Estado, mismas que se pagarán dentro de los cinco días siguientes al día en que el Estado las reciba; el retraso dará lugar al pago de intereses a la tasa de recargos que fije el Congreso de la Unión, para los casos de pago a plazos de contribuciones.
 
@@ -255,25 +255,25 @@ La entrega del monto de las participaciones referidas en este artículo, las rea
 
 El CFDI deberá ser entregado a la Secretaría de Fianzas (sic) y Administración, cinco días hábiles posteriores a la recepción del monto de las Participaciones en Ingresos Federales y Estatales pagados.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las cuentas bancarias referidas en el artículo anterior, deberán de ser aperturadas para cada ejercicio fiscal, mismas que serán entregadas por parte de las tesorerías municipales a la Secretaría de Finanzas y Administración a más tardar el día 2 de enero de cada ejercicio fiscal. También pueden ratificarse las mismas cuentas utilizadas en el ejercicio fiscal inmediato anterior.
 
 Cuando se trate de cambios de autoridades municipales, se podrá aplicar lo dispuesto en el párrafo que antecede.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 15 BIS.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Si como resultado de las liquidaciones que la Federación realice para el Estado, surgieran diferencias a cargo de los municipios en relación con los pagos provisionales previamente efectuados, el Estado retendrá el importe pagado en exceso, en la liquidación provisional correspondiente al mismo mes en que se le retenga al Estado.
 
 Para efectos de lo dispuesto en el párrafo anterior, el monto a cargo de cada Municipio se determinará con los mismos coeficientes con los que se les hayan efectuado los pagos provisionales.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las participaciones que correspondan a los municipios serán cubiertas en efectivo, no en obra, sin condicionamiento alguno, serán inembargables; no podrán afectarse a fines específicos, ni estar sujetas a retención, salvo aquellas que correspondan al Fondo General, Fondo de Fomento Municipal, e Impuesto a la Venta de Gasolinas y Diésel referidas en el artículo 3° de esta Ley, las que podrán ser afectadas en garantía como fuente de pago de obligaciones contraídas por los municipios y sus organismos descentralizados, previo Acuerdo de Cabildo del Ayuntamiento y autorización del Congreso del Estado, e inscritas en el Registro Público Único referido por la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios a favor de la Federación, de las instituciones de crédito que operen en territorio nacional, así como de las personas físicas o morales de nacionalidad mexicana, así como a lo previsto por los artículos 18, 20, 21 y 23 de la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios.
 
@@ -299,17 +299,17 @@ Asimismo, la Secretaría podrá compensar o descontar, según sea el caso, ante 
 
 Lo previsto en el primer párrafo de este artículo, no incluye las compensaciones que se requieran efectuar a los municipios, como consecuencia de los ajustes referidos en el artículo 14 de esta Ley.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 16 BIS.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Para dar cumplimiento a lo dispuesto por el artículo 9° de la Ley de Planeación Hacendaria, Presupuesto, Gasto Público y Contabilidad Gubernamental del Estado de Michoacán de Ocampo, la Secretaría de Finanzas y Administración determinará la estimación de Participaciones y Fondos de Aportaciones Federales y Estatales para los Municipios del Estado, correspondientes al próximo ejercicio fiscal respecto del vigente, utilizando los mismos coeficientes vigentes en el ejercicio en que se lleva cabo dicha estimación.
 
 Los cuales, por ser estimados, podrán presentar variaciones con respecto a los utilizados para determinar la información que señala el artículo 17 de esta Ley.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La Secretaría de Finanzas y Administración publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, Acuerdo para la distribución de las Participaciones e Incentivos en Ingresos Federales, estableciéndose el calendario de entrega, porcentaje, fórmulas y variables utilizadas, así como el monto estimado, que recibirá cada Municipio del Fondo Participable y el Fondo de Gasolinas y Diésel, referidos en el artículo 3° de esta Ley para cada ejercicio fiscal, a más tardar el 31 de enero del ejercicio de que se trate.
 
@@ -319,35 +319,35 @@ El monto estimado se determinará con la información proporcionada por la Secre
 
 En caso de que, con la publicación de las cifras preliminares y revisadas del Producto Interno Bruto por Entidad Federativa del último ejercicio fiscal, por parte del Instituto Nacional de Geografía y Estadística (INEGI), el Estado accediera al Fondo de Compensación 2/11 de Gasolinas y Diésel, establecido en el artículo 4º- A, Fracción II de la Ley de Coordinación Fiscal, y que en el Acuerdo señalado en el párrafo anterior, no se hubiera contemplado el monto de dicho Fondo, se elaborará un Acuerdo del cálculo, distribución y calendario de entrega, del mencionado fondo, y se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, a más tardar 3 días hábiles posteriores a la publicación de las cifras por parte del INEGI.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2020*
 
 La Secretaría de Finanzas y Administración del Estado pondrá a disposición de los funcionarios municipales competentes que lo requieran, la información necesaria que les permita comprobar la correcta determinación de sus coeficientes de distribución de participaciones, así como el monto que de las mismas les correspondan.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La Secretaría de Finanzas y Administración del Estado, publicará trimestralmente en el Periódico Oficial del Gobierno Constitucional del Estado, a más tardar el día 15 del mes siguiente al trimestre que corresponda, el importe de las participaciones pagadas que les hayan correspondido a los municipios, así como el comparativo de éstas en relación a las estimadas para el mismo período.
 
 Así mismo, realizará las publicaciones en el Órgano de difusión Estatal, a que refiere el «ACUERDO 02/2014 por el que se expiden los Lineamientos para la publicación de la información a que se refiere el artículo 6° de la Ley de Coordinación Fiscal», publicado en el Diario Oficial de la Federación, el 14 de febrero del año 2014.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Los presidentes municipales y los directores de los organismos operadores municipales de los sistemas de agua potable, alcantarillado y saneamiento, deberán proporcionar a la Secretaría de Finanzas y Administración del Estado, a más tardar el último día hábil del mes de febrero del ejercicio fiscal vigente, la información relativa a la recaudación del Impuesto Predial y de los Derechos por la Prestación del Servicio de Agua Potable, Alcantarillado y Saneamiento, y sus respectivos accesorios, obtenida en el ejercicio fiscal inmediato anterior, señalando las acciones que se hayan realizado para justificar los incrementos obtenidos, de manera razonablemente aceptable. Para lo cual la Secretaría de Finanzas y Administración del Poder Ejecutivo del Estado, les proporcionará los formatos oficiales respectivos.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La información a que se refiere el artículo anterior, permitirá al Gobierno del Estado a través de la Secretaría de Finanzas y Administración del Estado, proporcionar las cifras consolidadas a la Secretaría de Hacienda y Crédito Público, para la actualización de los coeficientes de distribución de las Participaciones Federales entre las entidades federativas, conforme a lo dispuesto en la Ley de Coordinación Fiscal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Para los efectos de lo señalado en el artículo anterior, de conformidad con lo dispuesto por los artículos 45 y 60 de la Ley del Agua y Gestión de Cuencas para el Estado de Michoacán de Ocampo, los organismos operadores municipales deberán integrar en sus estados financieros, la información relativa a la recaudación que obtengan por la prestación del servicio que regula dicha Ley, tanto en la cabecera municipal correspondiente, como en cada una de las localidades del municipio que cuenten con el servicio; con base en las cuotas y tarifas aprobadas por los ciento trece municipios en los términos de lo dispuesto por la Ley de Ingresos de los Municipios del ejercicio fiscal respectivo.
 
@@ -357,13 +357,13 @@ DICIEMBRE DE 2018)
 
 #### CAPÍTULO III · De los Fondos de Aportaciones Federales y Estatales
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
-
 ##### SECCIÓN I · DE LOS FONDOS DE APORTACIONES FEDERALES
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
 
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Los Fondos de Aportaciones Federales creados a favor de los municipios, que se relacionan a continuación, se integrarán, distribuirán, administrarán, ejercerán y supervisarán, de acuerdo a las disposiciones de la Ley de Coordinación Fiscal, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, de esta Ley, y demás legislación estatal aplicable:
 
@@ -371,9 +371,9 @@ I. Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demar
 
 II. Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Aportaciones Federales para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal FISMDF, se distribuye con los procedimientos y fórmula siguientes:
 
@@ -385,9 +385,9 @@ La fórmula anterior, enfatiza el carácter redistributivo hacia aquellos Munici
 
 La Secretaría de Finanzas y Administración con base en lo previsto en los párrafos anteriores y previo convenio con la Secretaría de Desarrollo Social, calculará las distribuciones del Fondo para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal correspondientes a los Municipios del Estado, debiendo publicarlas en el órgano de difusión oficial del Estado a más tardar el 31 de enero del ejercicio fiscal aplicable, así como la fórmula y su respectiva metodología, justificando cada elemento.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
 
 Las Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, que reciban los Municipios, se destinarán exclusivamente al financiamiento de obras, acciones sociales básicas y a inversiones que beneficien directamente a la población en pobreza extrema, localidades con alto o muy alto nivel de rezago social conforme a lo previsto en la Ley General de Desarrollo Social, y en las zonas de atención prioritaria:
 
@@ -413,15 +413,15 @@ G) Publicar en su página oficial las obras financiadas con los recursos de este
 
 Los Municipios que no cuenten con página oficial, convendrán con el Gobierno del Estado, para que éste publique la información correspondiente al Municipio.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Aportaciones Federales para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, se enterará mensualmente a los municipios durante los diez meses del año por partes iguales; de manera ágil, directa, sin más limitaciones ni restricciones, de conformidad con el calendario de pago que para tal efecto proporcione la Secretaría de Finanzas y Administración.
 
-*REFORMADA SU NUMERACIÓN, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 26 BIS.
+
+*REFORMADA SU NUMERACIÓN, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las aportaciones con cargo al Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, podrán afectarse como fuente de pago, garantía de pago o ambas, de Financiamientos u Obligaciones contratadas en términos de la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios y la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, siempre y cuando se cuente con el Acuerdo del Ayuntamiento correspondiente y se cumpla con lo dispuesto para el efecto en los artículos 50 de la Ley de Coordinación Fiscal y 19, 20, 21 y 22 de la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios.
 
@@ -441,9 +441,9 @@ Tratándose de obligaciones pagaderas en dos o más ejercicios fiscales, para ca
 
 Los Municipios efectuarán los pagos de los Financiamientos u Obligaciones a que se refiere este artículo, con cargo a las aportaciones que les correspondan del Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, a través de mecanismos de garantía o de fuente de pago, sin perjuicio de los instrumentos de registro establecidos en la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 26 TER.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La Secretaría de Finanzas y Administración, con base en los lineamientos establecidos por la Ley de Coordinación Fiscal, elaborará el Acuerdo Administrativo correspondiente al Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, en el cual desarrollará la fórmula, metodología de cálculo, justificando cada elemento de la misma, así como el calendario de pago respectivo. Dicho Acuerdo se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, a más tardar el treinta y uno de enero del ejercicio fiscal aplicable. Además de que se incorporará en el portal de Internet de Transparencia, de la Secretaria de Finanzas y Administración.
 
@@ -451,43 +451,43 @@ La entrega de los montos del Fondo referido en el párrafo anterior, se realizar
 
 El monto del Fondo referido en el párrafo anterior, deberá incorporarse a los presupuestos de ingresos y egresos; así como en la Cuenta Pública de la Hacienda Municipal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La distribución de los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal referido en el artículo 23, fracción II de esta Ley, correspondientes a los Municipios, se realiza en proporción directa al número de habitantes con que cuente cada uno de los Municipios, de conformidad con la última información oficial de población que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía. Siendo la fórmula aplicable la siguiente:
 
 *[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA 13.]*
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
 
 Las aportaciones federales que con cargo al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, reciban los Municipios a través del Estado, se destinarán a la satisfacción de sus requerimientos, dando prioridad al cumplimiento de sus obligaciones financieras, al pago de derechos y aprovechamientos por concepto de agua, descargas de aguas residuales, a la modernización de los sistemas de recaudación locales, mantenimiento de infraestructura, y a la atención de las necesidades directamente vinculadas con la seguridad pública de sus habitantes.
 
 Respecto de las aportaciones que reciban con cargo al Fondo a que se refiere este artículo, los Municipios tendrán las mismas obligaciones a que se refieren los incisos a) y c) de la Fracción III del artículo 25 de esta Ley.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 28 BIS.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Aportaciones Federales para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito federal, se enterará mensualmente a los Municipios durante los doce meses del año por partes iguales, de manera ágil, directa, sin más limitaciones ni restricciones, de conformidad con el calendario de pago que para tal efecto proporcione la Secretaría de Finanzas y Administración.
 
-*REFORMADA SU NUMERACIÓN, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 28 TER.
+
+*REFORMADA SU NUMERACIÓN, P.O. 31 DE DICIEMBRE DE 2020*
 
 Las Aportaciones con cargo al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, podrán afectarse como garantía del cumplimiento de sus obligaciones de pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, previo Acuerdo del Ayuntamiento y cumpliendo en sus términos lo dispuesto por el artículo 51 de la Ley de Coordinación Fiscal.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
 
 Las acciones de administración, inversión y aplicación de los fondos federales a que se refiere el presente Capítulo, se llevarán a cabo, además de lo ya previsto, con apego al Plan Estatal de Desarrollo vigente, a los planes municipales de desarrollo respectivos, a la legislación federal estatal y municipal aplicable y a los convenios que al efecto se suscriban.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 La Secretaría de Finanzas y Administración, con base en los lineamientos establecidos por la Ley de Coordinación Fiscal, elaborará el Acuerdo Administrativo correspondiente al Fondo de Aportaciones para Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, en el cual desarrollará la fórmula, metodología de cálculo, justificando cada elemento de la misma, así como el calendario de pago respectivo. Dicho Acuerdo se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, a más tardar el treinta y uno de enero del ejercicio fiscal aplicable. Además de que se incorporará en el portal de Internet de Transparencia, de la Secretaria de Finanzas y Administración.
 
@@ -497,21 +497,21 @@ La entrega de los montos del Fondo referido en el párrafo anterior, se realizar
 
 Los ayuntamientos deberán hacer del conocimiento de las comunidades beneficiadas, las obras y acciones a realizar con los recursos de los Fondos referidos en este Capítulo, el costo de cada una y su ubicación, metas y beneficiarios, así como cualquier otra información que les sea requerida por la comunidad respectiva.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El monto del Fondo referido en el párrafo anterior, deberá incorporarse a los presupuestos de ingresos y egresos; así como en la Cuenta Pública de la Hacienda Municipal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 El Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, no serán embargables, ni podrán bajo ninguna circunstancia gravarse, afectarse en garantía, ni destinarse a fines distintos a lo expresamente previsto tanto en esta Ley, y en la Ley de Coordinación Fiscal;
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2020*
 
 La Auditoría Superior de la Federación, en el ámbito de sus atribuciones, realizará la inspección y vigilancia de los fondos, de acuerdo con lo establecido en este Capítulo, sin perjuicio de las atribuciones de control y evaluación que correspondan a los órganos de control estatal y municipal.
 
@@ -519,13 +519,13 @@ La Auditoría Superior de la Federación, en el ámbito de sus atribuciones, rea
 
 Las responsabilidades administrativas, civiles y penales en que incurran las autoridades estatales o municipales por el manejo o aplicación indebida de los recursos recibidos de los Fondos Federales señalados en este Capítulo, serán sancionados en los términos de los ordenamientos estatales y municipales correspondientes.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
-
 ##### SECCIÓN II · DEL FONDO DE APORTACIONES ESTATALES
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
 
 ###### ARTÍCULO 35 BIS.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 Con independencia de lo establecido en el Capítulo II de esta Ley, respecto de los recursos que los Municipios reciben del Fondo Participable y del Fondo de Gasolinas y Diesel, se establece una aportación estatal, como recurso que el Estado transfiere a los Municipios, condicionando su gasto a la consecución y cumplimiento de los objetivos que para dicha aportación establece el presente artículo, para un Fondo de Aportaciones Estatales para la Infraestructura de los Servicios Públicos Municipales, el cual se destinará a las inversiones públicas productivas de los Municipios.
 
@@ -573,9 +573,9 @@ X. Administración de contribuciones; y,
 
 XI. Otras actividades que sean afines al Estado y a los municipios.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
 
 Los convenios de colaboración administrativa, serán suscritos, de así considerarlo conveniente, por el Ayuntamiento correspondiente.
 
@@ -595,9 +595,9 @@ La Reunión Estatal de Funcionarios Fiscales, se integra por el Secretario de Fi
 
 La Reunión Estatal de Funcionarios Fiscales tiene por objeto definir los fundamentos de una política tributaria integrada que favorezca la eficiencia de la administración hacendaria, y el desarrollo armónico de la Entidad y los municipios que la integran.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
 
 La Reunión Estatal de Funcionarios Fiscales, sesionará cuando menos una vez al año, en el lugar que elijan los integrantes. Será convocada por la Comisión Estatal Permanente de Funcionarios Fiscales.
 
@@ -657,15 +657,15 @@ Región Diez. Ario de Rosales, Churumuco, Gabriel Zamora, La Huacana, Múgica y 
 
 Los municipios de la Entidad, que integran la Comisión Estatal Permanente de Funcionarios Fiscales, serán representados por un tesorero municipal, de cada una de las diez regiones, referidas en el artículo anterior; representándolos en forma rotativa, por el período de un año.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2011*
 
 La Comisión Estatal Permanente de Funcionarios Fiscales, celebrará reuniones cuatrimestrales ordinariamente, y las extraordinarias que sean necesarias: Las cuales serán convocadas por el Secretario de Finanzas y Administración, o por los representantes de por lo menos seis regiones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2014*
 
 La Comisión Estatal Permanente de Funcionarios Fiscales, tendrá las facultades siguientes:
 

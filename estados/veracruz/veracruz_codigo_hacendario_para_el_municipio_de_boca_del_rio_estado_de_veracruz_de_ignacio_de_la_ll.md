@@ -22,9 +22,9 @@ audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírma
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 18 DE MARZO DE 2003*
 
 Las disposiciones de este Código son de orden público, interés general y observancia obligatoria en el Municipio de Boca del Río del Estado de Veracruz de Ignacio de la Llave, y tienen por objeto regular:
 
@@ -496,9 +496,9 @@ La obligación fiscal nace cuando se realizan las situaciones jurídicas o de he
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 34 bis.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Se causarán honorarios por concepto de entrega de notificaciones por requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales. Serán pagados por el notificado por un monto equivalente a 1 UMA.
 
@@ -552,9 +552,9 @@ La falta de pago de un crédito fiscal en la fecha o dentro del plazo establecid
 
 Las contribuciones o aprovechamientos cuyo pago se haya omitido y que las autoridades fiscales determinen como consecuencia del ejercicio de sus facultades de comprobación, así como de los demás créditos fiscales, deberán pagarse o garantizarse, junto con sus accesorios, dentro de los quince días siguientes a aquél en que haya surtido efectos su notificación.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 40.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
 
 Los adeudos por contribuciones o accesorios podrán pagarse a plazos, en una sola exhibición o en parcialidades, previa suscripción del convenio correspondiente que contenga la autorización del Tesorero, a solicitud por escrito de los obligados. El plazo que al efecto se autorice no podrá ser mayor de veinticuatro meses.
 
@@ -926,9 +926,9 @@ Las demás que con tal carácter le atribuyan expresamente las disposiciones leg
 
 Para los efectos de notificación de actos administrativos a los interesados, las autoridades fiscales deberán cubrir los requisitos previstos en el Código de Procedimientos Administrativos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 68.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
 
 El Cabildo podrá condonar o reducir los créditos fiscales municipales, cuando por causa de algún siniestro se afecten las actividades productivas y/o la situación económica de alguna región del territorio municipal. Lo anterior, previa declaratoria de desastre por parte de la autoridad competente.
 
@@ -1282,9 +1282,9 @@ Cuando por un acto o una omisión se incurra en varias infracciones a las que co
 
 Los ingresos que el Municipio obtenga por la aplicación de multas y sanciones establecidas en disposiciones reglamentarias, así como en otros ordenamientos de carácter hacendario, se enterarán de conformidad con los montos que establezcan los ordenamientos que las contengan.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 93.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 La infracción en cualquier forma a las disposiciones fiscales, diversa a las previstas en este capítulo, se sancionará con multa de 9 a 180 UMA´S.
 
@@ -1472,9 +1472,9 @@ c) Imprima u ordene imprimir formas de control fiscal o emita u ordene la emisi�
 
 Altere documentación oficial o expida una falsa en cualquier tipo de trámite del orden fiscal.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 112.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Se impondrá prisión de seis meses a tres años y se impondrá multa de 54 a 898 UMA´S, a quien entregue u ofrezca dinero o dádivas a los servidores públicos municipales, para incurrir en alguno de los delitos previstos por este Título.
 
@@ -1566,9 +1566,9 @@ Los sujetos de este impuesto que opten por el pago anual podrán efectuarlo en e
 
 Por acuerdo de Cabildo el plazo para el pago del impuesto predial podrá prorrogarse durante el mes de febrero, comunicándolo al Congreso, con un descuento hasta del 20% a quienes realicen el pago anual en una sola exhibición.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 Están exentos del pago del Impuesto Predial, los bienes del dominio público de la Federación, del Estado y del Municipio, salvo que estos bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines distintos de los de su objeto público
 
@@ -1590,9 +1590,9 @@ El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento
 
 A estos descuentos no se podrá adicionar el descuento señalado en el artículo 118 de este Código.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 122.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 El impuesto anual a pagar no podrá ser menor a tres UMA´S, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -1686,9 +1686,9 @@ El Impuesto Sobre Traslación de Dominio de Bienes Inmuebles, se causará en tod
 
 Son sujetos de este impuesto, las personas físicas o morales que adquieran inmuebles ubicados dentro del territorio del Municipio, por alguna de las formas señaladas en el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 133.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE MARZO DE 2015*
 
 Será base gravable del Impuesto Sobre Traslación de Dominio de Bienes Inmuebles, el valor que resulte más alto entre el de operación y el valor catastral o catastral provisional, con base en las Tablas de Valores publicadas en la Gaceta Oficial, Órgano del Gobierno del Estado, en términos de la Ley de Catastro del Estado de Veracruz de Ignacio de la Llave.
 
@@ -1698,9 +1698,9 @@ En los inmuebles adquiridos durante el período de tres años anteriores, contad
 
 En la adquisición por prescripción positiva, la base del impuesto se determinará con valores referidos a la fecha en que cause ejecutoria la resolución judicial; en la adquisición por herencia, a la fecha de la adjudicación; y en la información ad perpetuam, a la fecha de la resolución judicial.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 134.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 Para determinar la base del impuesto los contribuyentes o los fedatarios ante quienes se hagan constar los actos objeto del mismo deberán contar con el Certificado de Valor Catastral o Catastral Provisional, actualizado a la fecha en que se hubiere realizado el acto generador del impuesto, con base en las Tablas de Valores publicadas en la Gaceta Oficial, Órgano del Gobierno del Estado, en términos de la Ley de Catastro del Estado de Veracruz de Ignacio de la Llave.
 
@@ -1712,9 +1712,9 @@ Las constancias de no adeudo en el pago de contribuciones municipales se expedir
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 136.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 El impuesto al que se refiere el presente capítulo se causará, liquidará y pagará aplicando a la base gravable determinada, la tasa del 2.5 por ciento.
 
@@ -1960,9 +1960,9 @@ VI. Retener y enterar el impuesto que corresponda, conforme a los artículos 154
 
 VII. Proporcionar constancia de retención de impuestos a la persona que obtenga el premio.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 159.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 o causarán este impuesto la Federación, los Estados, los Municipios, los Partidos Políticos en los términos de la legislación electoral correspondiente, los organismos públicos descentralizados de la administración pública estatal y federal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública, y las asociaciones de asistencia y beneficencia pública legalmente constituidas, así como las asociaciones religiosas. Tampoco se causará este impuesto cuando los premios en forma global no superen el valor equivalente a 400 UMA´S.
 
@@ -2030,9 +2030,9 @@ La Tesorería podrá nombrar interventores para vigilar el cumplimiento de las o
 
 #### CAPÍTULO VI · DE LA CONTRIBUCIÓN ADICIONAL SOBRE INGRESOS MUNICIPALES
 
-*REFORMADO, G.O. 22 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 169.
+
+*REFORMADO, G.O. 22 DE NOVIEMBRE DE 2016*
 
 Es objeto de esta contribución, la realización de pagos por concepto de impuestos, derechos y productos que establece este Código, excepto el relativo al Impuesto sobre Traslación de Dominio de Bienes Inmuebles, así como los derechos por los servicios de Agua Potable, Drenaje, Alcantarillado, Tratamiento y Disposición de Aguas Residuales.
 
@@ -2178,9 +2178,9 @@ Cuando la ley establezca la obligación de pago de un refrendo de permisos, lice
 
 DE LOS DERECHOS POR REGISTRO Y REFRENDO ANUAL DE TODA ACTIVIDAD ECONÓMICA EN EL PADRÓN FISCAL MUNICIPAL
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 195.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Es objeto de este derecho el registro o refrendo al Padrón Fiscal Municipal de Unidades Económicas existentes en el territorio municipal, así como las autorizaciones que modifiquen su régimen de operación, y las verificaciones o inspecciones que se realicen a los establecimientos, a través del despliegue técnico realizado por las dependencias del Municipio.
 
@@ -2192,15 +2192,15 @@ a) Se entiende por verificaciones ordinarias: Las verificaciones y/o inspeccione
 
 b) Se entiende por verificaciones extraordinarias: Las verificaciones y/o inspecciones que realiza el Municipio a través de sus diversas áreas administrativas de forma espontánea o por caso fortuito, con la finalidad de verificar si los establecimientos comerciales cumplen con los lineamientos señalados en los diversos ordenamientos o en las normas oficiales en la materia.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 196.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Los propietarios de negociaciones comerciales, industriales, de prestación de servicios, de comisión y, en general, de toda actividad económica, deberán empadronarse en la Tesorería y obtener la cédula respectiva y, en su caso, la licencia o autorización de funcionamiento que corresponda, ya sea que sus actividades las realicen en tiendas abiertas al público, en despachos, almacenes, bodegas, interior de casas o edificios o en cualquier otro lugar. Dicha cédula de empadronamiento deberá ser refrendada cada año, hasta en tanto no se realice baja, cambio de giro o de domicilio.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 197.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 El inicio de actividades, la ampliación o el cambio de giro de los establecimientos o locales a los que se refiere el artículo anterior, serán autorizados por la Tesorería y la Dirección de Comercio, o en su caso las áreas equivalentes, de conformidad con los requisitos que establezca el reglamento municipal respectivo o, en su defecto, el Cabildo.
 
@@ -2208,17 +2208,17 @@ Cuando los titulares de establecimientos de tipo comercial, industrial o de pres
 
 La determinación presuntiva a que hace referencia el párrafo anterior no prejuzga ni convalida el funcionamiento del establecimiento comercial, asimismo no preconstituye un derecho y procederá independientemente de las sanciones a que haya lugar.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 198.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Son sujetos de los derechos del presente capítulo, las personas físicas o morales titulares de las unidades económicas que realicen actividades de tipo comercial, industrial o de prestación de servicios, mismos que tienen la obligación de obtener su registro o en su caso el refrendo al Padrón Fiscal Municipal de Unidades Económicas. La base para el cálculo de este derecho será de acuerdo a los impactos causados por las unidades económicas y por la erogación que realiza el Municipio en cada caso específico. El pago del derecho por el Registro al Padrón Fiscal Municipal, deberá realizarse durante los primeros 15 días naturales al que haya iniciado actividades comerciales, industriales o de prestación de servicios, independientemente de la autorización o no de las dependencias adscritas a este Municipio para la obtención del registro de su unidad económica. Para la obtención del registro plasmado con anterioridad, la autoridad fiscal en cualquier momento tendrá la facultad de solicitar los requisitos que considere necesarios de acuerdo a las características particulares del giro comercial que pretende desarrollar en su establecimiento mercantil.
 
 El pago por el refrendo al Padrón Fiscal Municipal se causará de forma anual y se deberá realizar durante los meses de enero, febrero y marzo del ejercicio fiscal que corresponda. Las personas físicas o morales titulares de los establecimientos comerciales, deberán colocar la cédula de registro y/o refrendo correspondiente del giro autorizado, en un lugar visible y de fácil acceso en el inmueble donde ejerzan su actividad..
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 199.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Para los efectos del presente capítulo, los registros y/o verificaciones administrativas de las Unidades Económicas se clasificarán de la siguiente manera:
 
@@ -2232,9 +2232,9 @@ Para efectos de la aplicación del presente capítulo, la clasificación de las 
 
 La Dirección de Protección Civil Municipal, es el área encargada de emitir dictamen técnico, pliego de recomendaciones y opiniones técnicas de acuerdo con lo establecido en los artículos 82 de la Ley de Protección Civil y la Reducción del Riesgo de Desastres para el Estado de Veracruz de Ignacio de la Llave y 79 fracciones XVIII, XIX y XXXI del Reglamento Interior Orgánico del Ayuntamiento y su Administración Pública del Municipio de Boca del Río, de Veracruz Ignacio de la Llave.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 199 Bis.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Por el Registro y/o Refrendo al Padrón Fiscal Municipal de los giros contenidos en el presente apartado de naturaleza especial independientemente del código SCIAN que les corresponda, se pagarán de conformidad con las siguientes tarifas:
 
@@ -2434,9 +2434,9 @@ El cobro de los derechos previstos en el presente capítulo deberá efectuarse d
 
 La Tesorería municipal será la facultada para emitir órdenes de pago de los establecimientos comerciales que se encuentren debidamente registradas en el padrón fiscal municipal y así mismo, realizar el cálculo de los derechos de forma conjunta respecto de las demás contribuciones con motivo de la misma a que sean sujetos los titulares, con la finalidad de determinar el importe total a liquidar. Para las unidades económicas que no se encuentren regularizadas o empadronadas, deberán pagar un 25 por ciento más sobre el monto que corresponde al Registro al Padrón Fiscal Municipal de Unidades Económicas, conjuntamente con el pago de los accesorios a que sea acreedor, debiendo cumplir con los requisitos y procedimientos establecidos para la expedición.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 199 Ter.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Los trámites que modifiquen el régimen de funcionamiento de los establecimientos comerciales derivados de los derechos del presente capítulo, se realizarán mediante los formatos autorizados por las autoridades municipales competentes de conformidad con la reglamentación y demás ordenamientos aplicables y se pagarán de acuerdo a las siguientes tarifas:
 
@@ -2468,17 +2468,17 @@ El horario ordinario de funcionamiento de las unidades económicas a que se refi
 
 El Titular que haya solicitado la suspensión temporal y/o baja definitiva y pretenda reanudar actividades en el mismo establecimiento, deberá solicitar el Registro al Padrón fiscal Municipal, cubriendo la totalidad los derechos correspondientes.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 199 Quáter.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Por ejercicios fiscales los contribuyentes tendrán derecho de un 20%, 15% y 10% de descuento en los meses de enero, febrero y marzo respectivamente, en el pago del refrendo al padrón fiscal municipal del giro correspondiente.
 
 Para ser sujetos de los presentes estímulos fiscales, los contribuyentes deberán estar al corriente con el pago de sus obligaciones fiscales respecto al ejercicio fiscal inmediato anterior, debiendo presentar el último recibo de pago.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 199 Quinquies.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Por el registro para el funcionamiento de estacionamientos públicos lucrativos, pagaran derechos conforme a la tarifa siguiente:
 
@@ -2492,9 +2492,9 @@ II. Por el registro para el funcionamiento de los que se encuentren dentro de es
 
 DE LOS ESTABLECIMIENTOS QUE ENAJENEN BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 200.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Es objeto de este derecho el registro, refrendo, permiso o autorización al padrón fiscal municipal de establecimientos comerciales, industriales o de prestación de servicios, que enajenen, fabriquen o expendan bebidas alcohólicas, así como las autorizaciones que modifiquen su régimen de operación, y verificaciones o inspecciones que se realicen a los establecimientos, a través del despliegue técnico realizado por las dependencias del Municipio.
 
@@ -2502,9 +2502,9 @@ El pago por la expedición de la licencia de establecimientos comerciales, indus
 
 Para el caso de lo plasmado con anterioridad, la autoridad tendrá la facultad de solicitar los requisitos necesarios que considere pertinentes de acuerdo a las características particulares de cada establecimiento comercial, industrial o de prestación de servicios
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 201.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Son sujetos de este derecho las personas físicas o morales que realicen actividades de tipo comercial, industrial o de prestación de servicios que incluye la enajenación, fabricación o que expendan de bebidas alcohólicas de manera total o parcial con el público en general.
 
@@ -2512,9 +2512,9 @@ El Titular que suspenda actividades ante la Secretaría de Hacienda y Crédito P
 
 El Titular que haya solicitado la suspensión temporal y/o baja definitiva y pretenda reanudar actividades en el mismo establecimiento, deberá solicitar nuevamente la expedición de su licencia de funcionamiento, cubriendo la totalidad de los derechos correspondientes.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 202.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Por la expedición de licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la enajenación, fabricación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, estará sujeta a los requisitos que establezca el reglamento municipal respectivo o, en su defecto, el Cabildo, mediante reglas o disposiciones de carácter general.
 
@@ -2588,9 +2588,9 @@ Para efectos de esta sección, los establecimientos comerciales que presten serv
 
 El horario ordinario de funcionamiento de las unidades económicas a que se refiere este capítulo será según lo dispuesto por el Reglamento de Actividades de Comercio, Industria y Espectáculos del Municipio de Boca del Río, Veracruz, o el ordenamiento legal vigente que regule el horario de establecimientos comerciales en cualquiera de sus modalidades. Así mismo, la autoridad fiscal podrá acordar la ampliación o disminución temporal de los horarios establecidos en el reglamento aplicable, cuando existan eventos o situaciones especiales en la ciudad que a su consideración lo ameriten.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 202 Bis.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Los servicios y trámites que modifiquen el régimen de funcionamiento de los establecimientos comerciales, industriales o de prestación de servicios de esta sección, se tramitarán mediante los formatos previamente autorizados por las autoridades fiscales y se pagarán de acuerdo a las siguientes tarifas:
 
@@ -2664,9 +2664,9 @@ b) De 4.01 m2 en adelante 1.50 0.5
 
 XIII. Por autorización de trámite especial la tarifa será de 5 UMA´S.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 202 Ter.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse de propietario y del domicilio señalado en los mismos, sin la autorización previa del Cabildo o Tesorería Municipal, en términos de las disposiciones legales correspondientes, sujetándose a las condiciones siguientes:
 
@@ -2680,9 +2680,9 @@ IV. No se podrá vender bebidas alcohólicas, en envase cerrado y/o abierto y/o 
 
 Los traspasos, cambios de giro, cambios de nombre de negocio, cambios de domicilio o ampliaciones de horarios que se realicen sin el consentimiento del H. Ayuntamiento, serán nulos y se aplicará una multa al propietario de la licencia de acuerdo a lo establecido en el artículo siguiente. Asimismo, las licencias de funcionamiento que después de 5 años, de la fecha de otorgamiento o último pago, no se encuentren refrendadas, serán canceladas.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 202 Quáter.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 La autoridad municipal, en el ámbito de su competencia tendrá la facultad de imponer las sanciones respectivas, considerando las circunstancias particulares del caso, la situación económica del contribuyente, las reincidencias y los motivos de la sanción, conforme a lo siguiente:
 
@@ -2816,15 +2816,15 @@ XII. Las zonas económicas especiales y de desarrollo turístico, y
 
 XIII. Cualquier otro previsto en el presente capítulo.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 206 Bis.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Son sujetos de este derecho las personas físicas o morales que soliciten el servicio a que se refiere el artículo anterior, o que realicen por cuenta propia o ajena las mismas actividades referidas y que causen el pago de este derecho.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 206 Ter.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Estos derechos, se tramitará mediante los formatos previamente autorizados por la Tesorería y deberán cubrirse con anticipación al otorgamiento de las licencias o permisos referidos, se causarán y pagarán conforme a los conceptos y tarifas siguientes:
 
@@ -3246,61 +3246,61 @@ En el caso de que el servicio se preste en rebeldía del usuario, se notificará
 
 Los servicios de deslinde de predios tendrán como base la superficie del predio y se realizarán por peritos designados por el Ayuntamiento. Si practicado el deslinde resulta una diferencia en la superficie del predio, superior o inferior, sobre la que se utilizó como base para el pago de los derechos, se hará el ajuste correspondiente, procediendo al cobro o devolución, según el caso.
 
-*DEROGADO, G.O. 9 DE ENERO DE 2007*
-
 #### CAPÍTULO IV
 
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
 
 ###### Artículo 212.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 213.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 214.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 215.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 216.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 217.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 218.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 219.
 
-Derogado.
-
 *DEROGADO, G.O. 9 DE ENERO DE 2007*
 
+Derogado.
+
 ###### Artículo 220.
+
+*DEROGADO, G.O. 9 DE ENERO DE 2007*
 
 Derogado.
 
@@ -3326,9 +3326,9 @@ III. La expedición de copias simples o certificadas, o por hoja impresa por med
 
 Son sujetos de este derecho, las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 223.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Los funcionarios facultados para prestar los servicios a que se refiere este Capítulo verificarán que previamente se hayan cubierto los derechos correspondientes. Los derechos por expedición de certificaciones y otros servicios, se causarán y pagarán conforme a las cuotas siguientes:
 
@@ -3562,9 +3562,9 @@ VI. Por uso de frigoríficos, después de transcurridas veinticuatro horas del i
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas, fosas o nichos.
 
-*REFORMADO, G.O 29 DE DICIEMBRE 2022*
-
 ###### Artículo 229.
+
+*REFORMADO, G.O 29 DE DICIEMBRE 2022*
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten la prestación de los servicios que señala el artículo anterior, quienes pagarán, en Unidades de Medida y Actualización, las cuotas siguientes:
 
@@ -3600,9 +3600,9 @@ X. Nichos en el panteón municipal 13
 
 Son objeto de estos derechos los servicios de recolección, transporte y disposición final de los residuos sólidos que preste el Ayuntamiento a casa habitación, condominios, departamentos, unidades habitacionales o a sus similares; así como a comercios, industrias, prestadores de servicios o empresas de espectáculos públicos.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 231.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Son sujetos de estos derechos las personas físicas o morales que sean propietarias, poseedoras o usufructuarias de los predios o establecimientos comerciales, industriales o de prestación de servicios, en que se presten los servicios a que se refiere este capítulo.
 
@@ -3696,9 +3696,9 @@ En el caso de que no sea posible determinar el volumen de material extraído, es
 
 #### CAPÍTULO XI · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA TESORERÍA
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 241.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Son objeto de estos derechos los servicios siguientes, que se causarán y pagarán de conformidad con las cuotas que en cada caso se señalan:
 
@@ -3770,9 +3770,9 @@ Son objeto de estos derechos los servicios de inscripción de actos del estado c
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 245.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Los derechos a que se refiere este capítulo se causarán y pagarán, en Unidades de Medida y Actualización, de acuerdo a las cuotas siguientes:
 
@@ -3882,13 +3882,13 @@ IX. La ocupación de espacios en vía pública, en el caso de banquetas, por med
 
 El estacionamiento en la vía pública se pagará mediante utilización de parquímetros, por hora o fracción a razón de 0.125 UMA
 
-*ADICIONADO CAPÍTULO XIV; G.O. 13 E MARZO DE 2015*
-
 #### CAPÍTULO XIV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL
 
-*ADICIONADO, G.O. 13 DE MARZO DE 2015*
+*ADICIONADO CAPÍTULO XIV; G.O. 13 E MARZO DE 2015*
 
 ###### Artículo 247 Bis.
+
+*ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
 Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en salarios mínimos, los siguientes derechos:
 
@@ -4166,25 +4166,25 @@ XVII. Las personas físicas y/o morales que incumplan lo establecido en el regla
 
 En estos casos la autoridad en materia de Protección Civil tendrá la facultad de reclasificar la multa de acuerdo a la falta.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 23 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO XV · DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE, DRENAJE, ALCANTARILLADO, TRATAMIENTO Y DISPOSICIÓN DE AGUAS RESIDUALES
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 23 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 247 Ter.
 
-Es objeto de los derechos a que se refiere este Capítulo, la prestación de los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, así como sus servicios anexos y conexos.
-
 *ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
+
+Es objeto de los derechos a que se refiere este Capítulo, la prestación de los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, así como sus servicios anexos y conexos.
 
 ###### Artículo 247 Quáter.
 
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
+
 Son sujetos de estos derechos el propietario o poseedor del predio donde se presten o se soliciten los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, así como sus servicios anexos y conexos.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 247 Quinquies.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Los derechos a que se refiere este Capítulo, por los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, así como sus servicios anexos y conexos se causarán de conformidad con lo siguiente:
 
@@ -4490,15 +4490,15 @@ o A los precios de todos los servicios se les aplicará adicionalmente la tasa d
 
 I.V.A vigente.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 247 Sexies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
 
 Los sujetos de estos derechos que opten por el pago anual podrán efectuarlo en los meses de enero y febrero, en una sola exhibición y, en este caso, obtendrán un descuento del diez por ciento.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 247 Septies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
 
 Los contribuyentes de estos derechos que sean pensionados o jubilados y, en caso de fallecimiento de éstos, la viuda o concubina legalmente reconocida, tendrán derecho a un descuento del cincuenta por ciento del importe anual a pagar, o mensual, previa acreditación fehaciente de los supuestos respectivos y de encontrarse al corriente en el pago de estos derechos. Esta prerrogativa se aplicará únicamente a un inmueble, siempre que se trate de la casa habitación del contribuyente y el pago se realice durante los meses de enero o febrero del ejercicio correspondiente.
 
@@ -4506,27 +4506,27 @@ Las personas mayores de sesenta años, contribuyentes de estos derechos, que no 
 
 A estos descuentos no se podrá adicionar el descuento señalado en el artículo anterior.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 247 Octies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
 
 La Tesorería tendrá acción real para el cobro de estos derechos y de las prestaciones accesorias a éste.
 
 En consecuencia, el procedimiento administrativo de ejecución, que establece el Código de la materia, afectará directamente los predios y a quien resulte ser el propietario, nudopropietario, copropietario, poseedor o coposeedor.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 247 Nonies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2016*
 
 Los Notarios Públicos exigirán la constancia de no adeudo en el pago de estos derechos y la última boleta o recibo de pago, correspondiente al ejercicio fiscal en que se efectúe la operación que corresponda.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 29 DE DICIEMBRE DE 2022*
-
 #### CAPÍTULO XVI · DE LOS DERECHOS POR LOS SERVICIOS PRESTADOS EN MATERIA DE MEDIO AMBIENTE Y PROTECCIÓN ANIMAL
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 29 DE DICIEMBRE DE 2022*
 
 ###### Artículo 247 Decies.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Por los servicios prestados en materia de Medio Ambiente y Protección Animal, se causarán y cobrarán en Unidades de Medida y Actualización, los siguientes derechos:
 
@@ -4542,9 +4542,9 @@ V. Los montos de los derechos por tala no deberán ser menor a 10 UMA y deberá 
 
 VI. El monto por los derechos de poda no deberá ser menor a 2 UMA por ejemplar a podar.
 
-*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 247 Undecies.
+
+*ADICIONADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 Con independencia de las sanciones que señalan otras disposiciones legales, la falta de cumplimiento al Reglamento de Protección al Medio Ambiente, Equilibrio Ecológico, Cultura del Agua y para la Protección y el Bienestar de los Animales, para el Municipio de Boca del Rio, Veracruz de Ignacio de la Llave, y a las determinaciones y requerimientos que con fundamento en él se dicten, dará lugar a la imposición de los siguientes medios de apremio:
 
@@ -4794,9 +4794,9 @@ Las participaciones que correspondan al Municipio en materia de ingresos federal
 
 ### TÍTULO SÉPTIMO · DE LAS APORTACIONES FEDERALES
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 267.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Las aportaciones federales con ingresos que percibe el Municipio, derivados de los fondos establecidos en el Capítulo V de la Ley de Coordinación Fiscal.
 
@@ -5100,9 +5100,9 @@ XI. En general, toda la información que se considere útil para mostrar la prop
 
 Con objeto de lograr un mejor aprovechamiento y eficiencia en el ejercicio de los recursos públicos, la Comisión de Hacienda, el Presidente y el Tesorero analizarán e integrarán, durante la segunda quincena de agosto, los proyectos de presupuestos de egresos elaborados por las Comisiones, así como de las dependencias y entidades.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 307.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 La Comisión de Hacienda presentará al Cabildo, para su discusión y, en su caso, aprobación, los proyectos presupuestales de Ingresos y de Egresos del Municipio, durante la primera quincena del mes de septiembre del año anterior al de su vigencia, para su posterior remisión al Congreso.
 
@@ -5380,23 +5380,23 @@ Si existen contratos por honorarios, no incrementarán sus percepciones ni obten
 
 ##### SECCIÓN I · DE LA CONTABILIDAD GUBERNAMENTAL
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 353.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 La Tesorería y cada entidad, en el ámbito de su competencia, llevarán su propia contabilidad, de conformidad con lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables, con el propósito de incluir las cuentas para registrar los activos, pasivos, hacienda pública o patrimonio, ingresos, gastos y otras pérdidas, cuentas de cierre o corte contable, cuentas de orden contables, cuentas de orden presupuestarias y cuentas de liquidación y cierre presupuestario.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 354.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 Los registros contables del Ayuntamiento y los correspondientes a las entidades se llevarán con base acumulativa, que se registrarán en los momentos contables correspondientes para determinar costos y facilitar la formulación, ejercicio y evaluación de los presupuestos y sus programas con objetivos, metas y unidades responsables de su ejecución, a efecto de integrar la información que coadyuve a la toma de decisiones, así como a la verificación y evaluación de las actividades realizadas.
 
 Los sistemas de contabilidad que establezcan los manuales e instructivos que el H. Congreso del Estado apruebe, se operarán en forma que facilite la fiscalización de los activos, pasivos, ingresos, egresos, avances del ejercicio de los presupuestos, avances en la ejecución de programas y, en general, de manera que permitan medir la eficacia y eficiencia del gasto público municipal.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 355.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE MARZO DE 2015*
 
 Las dependencias y entidades suministrarán a la Tesorería, mensualmente, la información contable, presupuestal, programática y de otra índole que requiera la propia Tesorería. Será responsabilidad de cada entidad la confiabilidad de las cifras consignadas en su contabilidad, así como de la representatividad de los saldos de las cuentas de balance, en función de los activos y pasivos reales de la misma, adoptando para ello las medidas de control y depuración correspondientes.
 
@@ -5408,9 +5408,9 @@ La Tesorería emitirá las instrucciones sobre la forma y términos en que las e
 
 Las entidades someterán a la consideración de la Tesorería las modificaciones que consideren necesarias o convenientes a su sistema de contabilidad.
 
-*REFORMADO, PÁRRAFO PRIMER; 13 DE MARZO DE 2015*
-
 ###### Artículo 357.
+
+*REFORMADO, PÁRRAFO PRIMER; 13 DE MARZO DE 2015*
 
 Los estados financieros y demás información contable, presupuestal y programática, serán consolidados por la Tesorería, la que será responsable de:
 
@@ -5434,17 +5434,17 @@ VII. Participar en la depuración de cuentas de balance; y
 
 VIII. Las demás que le indique el Presidente y las que se deriven de otros ordenamientos.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 358.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades deberán llevarse a cabo de acuerdo con los postulados básicos de contabilidad gubernamental, así como con las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades o instancias competentes.
 
 ##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 359.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 El H. Congreso del Estado, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas y clasificadores por rubros de ingresos y por objeto del gasto a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Los catálogos y clasificadores se sujetarán a lo establecido en la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables. Los catálogos contables se integran por los siguientes grupos de cuentas:
 
@@ -5466,9 +5466,9 @@ VIII. Cuentas presupuestarias; y
 
 IX. Cuentas de liquidación y cierre presupuestario.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 360.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 El registro presupuestal de las erogaciones del Ayuntamiento y sus entidades, se efectuará en las cuentas que para tal efecto establezca el H. Congreso del Estado, las que deberán reflejar los momentos contables de los ingresos y de los egresos.
 
@@ -5484,9 +5484,9 @@ Será responsabilidad de las dependencias y entidades la desagregación de las s
 
 La contabilidad de las dependencias y entidades contendrá los registros auxiliares para los programas presupuestales que muestren de manera sistemática los avances financieros y de consecución de metas, con objeto de facilitar la evaluación en el ejercicio del gasto público.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 364.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 El Ayuntamiento y sus entidades llevarán registros auxiliares que permitan el control y conocimiento individual de los distintos saldos integrantes de cada cuenta de balance, ingresos, gastos, presupuestarias y de orden.
 
@@ -5498,17 +5498,17 @@ El Ayuntamiento y sus entidades están obligados a resguardar y conservar en su 
 
 El Ayuntamiento y sus entidades registrarán anualmente, como asiento de apertura en los libros principales y registros auxiliares de contabilidad, los saldos de las cuentas de balance del ejercicio inmediato anterior.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 367.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 El registro contable de los pagos correspondientes al pasivo a corto plazo, por operaciones de ejercicios anteriores de las dependencias y entidades, se efectuará de acuerdo con lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código, las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades competentes.
 
 ##### SECCIÓN III · DE LOS ESTADOS FINANCIEROS
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 368.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 Para efectos de su integración y remisión, los estados financieros mensuales que elabore la Tesorería deberán contener los rubros de información previstos para la cuenta pública en la Ley de Fiscalización Superior, correspondiente al lapso que se informa.
 
@@ -5534,9 +5534,9 @@ La Tesorería emitirá y dará a conocer a las dependencias y entidades, los lin
 
 Para efectos de la formulación de la cuenta pública, la información que proporcionen las dependencias y entidades estará debidamente clasificada, de conformidad con los lineamientos que para tal fin emita el Congreso.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 374.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 Para la integración de la cuenta pública anual del Municipio, las entidades, previa aprobación de su titular, proporcionarán oportunamente a la Tesorería, la información a que se refiere la Ley de Fiscalización Superior para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -5554,9 +5554,9 @@ La Tesorería será responsable de integrar la cuenta pública del Municipio, la
 
 La Tesorería determinará la forma en que se presentarán los informes para la integración de la cuenta pública, para lo cual podrá solicitar a las dependencias y entidades la información complementaria y aclaraciones que considere convenientes.
 
-*REFORMADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 378.
+
+*REFORMADO, G.O. 13 DE MARZO DE 2015*
 
 La Comisión de Hacienda, en coordinación con la Tesorería, someterá a la consideración del Cabildo la Cuenta Pública Municipal del ejercicio inmediato anterior, a más tardar el treinta de abril de cada año.
 
@@ -5822,9 +5822,9 @@ XI. Las demás que le atribuya este ordenamiento, las que le sean delegadas conf
 
 Los titulares de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, ejercerán en el ámbito de su competencia y en lo conducente, las atribuciones enumeradas, y, adicionalmente, se encontrarán obligados a informar a la Tesorería, del estado que guarda la deuda que contraten, para los efectos de la fracción VIII de este artículo.
 
-*REFORMADO; PRIMER PÁRRAFO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 405.
+
+*REFORMADO; PRIMER PÁRRAFO, G.O. 25 DE JULIO DE 2008*
 
 Corresponde al H. Congreso del Estado:
 
@@ -5970,9 +5970,9 @@ Cuando el Municipio se coordine o asocie a otro o al Estado para la prestación 
 
 DE LAS GARANTÍAS Y FUENTES DE PAGO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 420.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
 
 Se podrá otorgar como fuente de pago o garantía o cualquier bien, derecho o ingreso que se encuentre dentro del patrimonio de quien contrate operaciones de financiamiento, directas o contingentes, si conforme a la ley no existe impedimento aproa tales efectos.
 
@@ -6096,9 +6096,9 @@ La inscripción en el Registro de Deuda Pública Municipal de las obligaciones a
 
 Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismos requisitos y formalidades relativos a su autorización.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 28 DE JULIO DE 2008*
-
 #### CAPÍTULO VII · DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL
+
+*REFORMADA SU DENOMINACIÓN; G.O. 28 DE JULIO DE 2008*
 
 ###### Artículo 434.
 
@@ -6250,9 +6250,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 445.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 
@@ -6484,9 +6484,9 @@ Los Notarios Públicos al otorgar las escrituras o instrumentos que contengan la
 
 *Notariado y demás disposiciones legales aplicables, sin perjuicio de otras responsabilidades que pudieren resultarles. Para su ejercicio se otorga acción pública.*
 
-*ADICIONADA, SECCIÓN TERCERA; G.O. 07 DE DICIEMBRE DE 2006*
-
 ##### SECCIÓN TERCERA · De los inmuebles baldíos
+
+*ADICIONADA, SECCIÓN TERCERA; G.O. 07 DE DICIEMBRE DE 2006*
 
 ###### Artículo 477 Bis.
 

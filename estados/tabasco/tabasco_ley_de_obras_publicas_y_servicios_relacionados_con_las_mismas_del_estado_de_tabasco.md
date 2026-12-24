@@ -41,9 +41,9 @@ La Secretaría Anticorrupción emitirá las políticas, bases y lineamientos par
 
 Previa autorización de la Secretaría Anticorrupción, las Dependencias y Entidades podrán emitir lineamientos de contratación específicos para precisar situaciones particulares en relación con los actos vinculados con las obras públicas y los servicios relacionados con las mismas a contratar.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 2.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Para los efectos de la presente Ley se entenderá por:
 
@@ -155,11 +155,11 @@ XXIII.- Secretaría: La Secretaría de Administración y Finanzas del Gobierno d
 
 XXIV.- SOTOP: La Secretaría de Ordenamiento Territorial y Obras Públicas del Gobierno del Estado.
 
+###### Artículo 3.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 3.
 
 Para efectos de esta Ley, se consideran obras públicas, los trabajos que tengan por objeto construir, instalar, ampliar, adecuar, remodelar, restaurar, conservar, mantener, modificar y demoler bienes inmuebles. Asimismo quedan comprendidos dentro de las obras públicas, los siguientes conceptos:
 
@@ -239,9 +239,9 @@ X.- Todos aquellos de naturaleza análoga.
 
 La aplicación de esta Ley será sin perjuicio de lo dispuesto en cualquier Tratado Internacional, que el Estado Mexicano haya celebrado en términos del artículo 133 de la Constitución Federal.
 
-*REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 6.
+
+*REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
 
 El Comité Intersecretarial Consultivo de la Obra Pública (CICOP) fungirá exclusivamente como órgano de asesoría y consulta para el establecimiento de políticas generales, prioridades, objetivos y metas en la materia, así como para la aplicación de esta Ley en el ámbito de las dependencias y entidades del Poder Ejecutivo.
 
@@ -257,9 +257,9 @@ El CICOP invitará a sus sesiones a representantes de otras Dependencias y Entid
 
 EL ejecutivo estatal emitirá el reglamento para el funcionamiento del CICOP.
 
-*REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 7.
+
+*REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
 
 La Secretaría Anticorrupción integrará el Registro Único de Contratistas y fijará los criterios y procedimientos de clasificación, de acuerdo con su especialidad, así como a su capacidad técnica y económica, verificando que los inscritos en el mismo estén al corriente en el cumplimiento de sus obligaciones fiscales en el Estado.
 
@@ -275,11 +275,11 @@ La clasificación a que se refiere este artículo deberá de considerarse por la
 
 Los ayuntamientos y demás entes públicos obligados tendrán acceso al Registro Único de Contratistas, a efecto de verificar que las personas que participen en los procesos de licitación correspondientes se hallen al corriente en el cumplimiento de sus obligaciones fiscales en el Estado.
 
+###### Artículo 8.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 8.
 
 La Secretaría Anticorrupción, por sí misma o a petición de las Dependencias o Entidades suspenderá temporalmente el registro de los contratistas cuando:
 
@@ -291,11 +291,11 @@ III.- Se registre incumplimiento a obligaciones adquiridas con los diferentes ni
 
 IV.- Incumplan lo dispuesto en el artículo 50, segundo párrafo de esta Ley, respecto a la limitación de contratación.
 
+###### Artículo 9.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 9.
 
 La Secretaría Anticorrupción, por sí misma o a petición de las Dependencias o Entidades, cancelará el registro de los contratistas cuando:
 
@@ -309,9 +309,9 @@ IV.- Hayan celebrado contratos en contravención a lo dispuesto por esta Ley, po
 
 V.- Se les declare incapacitados legalmente para contratar.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 10.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 El gasto de la Obra Pública y los Servicios relacionados con la misma, se sujetará a lo previsto en el Presupuesto General de Egresos del Estado y de los Municipios y en la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios, así como en los convenios de obra que se celebren.
 
@@ -323,9 +323,9 @@ Para los casos de obras con cargo total o parcial a fondos derivados de transfer
 
 La Secretaría y la Secretaría Anticorrupción, dentro del ámbito de sus respectivas competencias, estarán facultadas para interpretar la Ley para efectos administrativos, siendo esta última quien dictará las disposiciones administrativas necesarias para el adecuado cumplimiento de esta Ley, tomando en cuenta la opinión de las otras Dependencias e instancias estatales y municipales, cuando corresponda. Tales disposiciones, se publicarán en el Periódico Oficial.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 11.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Por conducto de la Secretaría Anticorrupción, el Poder Ejecutivo Estatal fijará en las disposiciones reglamentarias los criterios de aplicación de la presente Ley, sin perjuicio de la intervención que a otras Dependencias y Entidades corresponda, conforme a esta u otras disposiciones legales. En el caso de los Ayuntamientos se sujetará a lo dispuesto en las facultades reglamentarias insertas en la Ley Orgánica de los Municipios del Estado de Tabasco.
 
@@ -339,9 +339,9 @@ Las facultades conferidas por esta Ley a los Titulares de las Dependencias podr�
 
 Corresponde a las Dependencias y Entidades llevar a cabo los procedimientos para contratar y ejecutar las obras públicas y servicios relacionados con las mismas.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 14.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 En los casos de Obras Públicas y Servicios relacionados con las mismas, financiados con créditos otorgados al Gobierno Estatal o Municipal, o con su aval, los procedimientos, requisitos y demás disposiciones para su contratación serán los establecidos en la Ley de Deuda Pública del Estado de Tabasco y sus Municipios y en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
@@ -379,9 +379,9 @@ Por disposición especial o en caso de recibir líneas de crédito especificas p
 
 Los actos, contratos y convenios que las Dependencias y Entidades realicen o celebren en contravención a lo dispuesto por esta Ley, serán nulos de pleno derecho.
 
-*ADICIONADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
 En la vigilancia de la obra pública y los servicios relacionados con la misma, se privilegiará la participación ciudadana a través de los comités de contraloría social.
 
@@ -389,11 +389,11 @@ En la vigilancia de la obra pública y los servicios relacionados con la misma, 
 
 #### CAPÍTULO ÚNICO
 
+###### Artículo 19.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 19.
 
 La planeación de la Obra Pública y de los Servicios relacionados con las mismas, que pretendan realizar las Dependencias y Entidades, deberá ejecutarse conforme a los plazos y calendarios presupuestales autorizados y ajustarse a:
 
@@ -465,9 +465,9 @@ Para tal efecto, las Dependencias y Entidades podrán contratar los servicios, d
 
 El programa de la Obra Pública indicará las fechas previstas de iniciación y terminación de todas sus fases, considerando las acciones previas a su iniciación, características ambientales, hidro- climatológicas y geográficas de la región donde deba realizarse.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 22.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las Dependencias y Entidades que realicen Obras Públicas y Servicios relacionados con las mismas, sea por contrato o por administración directa, así como los contratistas con quienes aquellas contraten, observarán las disposiciones que en materia de asentamientos humanos, ordenamiento territorial, desarrollo urbano y construcción rijan en el ámbito federal, estatal y municipal.
 
@@ -483,17 +483,17 @@ Las Dependencias y Entidades, designarán al servidor público que cumpla con lo
 
 En las bases del procedimiento de contratación de que se trate, se precisarán, en su caso, aquellos trámites que corresponderá realizar al contratista, siempre que estos no se contrapongan con los antes establecidos, mismos que se incluirán en el costo de los trabajos correspondientes.
 
+###### Artículo 23.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
 
-###### Artículo 23.
-
 Las Dependencias y Entidades estarán obligadas a considerar los efectos que sobre el medio ambiente pueda causar la ejecución de la Obra Pública, con sustento en los estudios de impacto ambiental previstos por la Ley de Protección Ambiental del Estado de Tabasco. Los proyectos deberán incluir las obras necesarias para que se preserven o restituyan en forma equivalente las condiciones ambientales, cuando éstas pudieren deteriorarse, y se dará la intervención que corresponda a la Secretaría de Medio Ambiente y Desarrollo Sostenible y a las Dependencias y Entidades federales y municipales competentes para la emisión de los dictámenes respectivos.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 24.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 La programación de los recursos de las Obras Públicas y los Servicios relacionados con las mismas no podrán rebasar un ejercicio presupuestal, salvo que se cuente con autorización de la Secretaría, el COPLADET, la Tesorería Municipal, o su equivalente, según sea el caso, en los términos del artículo 29 de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios.
 
@@ -521,11 +521,11 @@ I.- Por contrato; y
 
 II.- Por administración directa, de acuerdo a lo establecido en el Título Quinto de la presente Ley.
 
+###### Artículo 27.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 27.
 
 Las Dependencias y Entidades deberán enviar, posteriormente al acto de entrega– recepción, a la Secretaría, copia de los títulos de propiedad si los hubiere y los datos sobre la localización y construcción de las obras públicas, para que se incluyan en los registros de los bienes inmuebles del Estado o Municipio y, en su caso, para la inscripción en el Registro Público de la Propiedad y del Comercio del Estado.
 
@@ -533,9 +533,9 @@ Las Dependencias y Entidades deberán enviar, posteriormente al acto de entrega�
 
 Desde la planeación deberá de considerarse, que en la ejecución de Obras Públicas por administración directa, no queda comprendida la contratación de servicios relacionados con las obras públicas, que tengan como fin la ejecución de las mismas a través de contratistas.
 
-*REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 29.
+
+*REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
 
 Las Dependencias y Entidades pondrán a disposición de los interesados, a más tardar el primer trimestre de cada año, su Programa Anual de Obras Públicas y Servicios relacionados con las mismas, con excepción de aquella información que, de conformidad con las disposiciones aplicables, sea de naturaleza confidencial o reservada.
 
@@ -551,11 +551,11 @@ Asimismo, la Dependencia o Entidad deberá actualizar las modificaciones al Prog
 
 #### CAPÍTULO PRIMERO · Generalidades
 
+###### Artículo 30.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 30.
 
 Bajo su responsabilidad, las Dependencias y Entidades podrán contratar Obras Públicas y Servicios relacionados con las mismas, mediante los procedimientos de contratación que aseguren al Estado las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes, siendo estos los siguientes:
 
@@ -687,9 +687,9 @@ XII.- Precisar que será requisito el que los licitantes entreguen dentro del so
 
 XIII.- Los demás requisitos generales que en su momento dicte la autoridad competente, previa consulta al Comité de Obra Pública, buscando una equidad y transparencia en el procedimiento.
 
-*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 36.
+
+*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
 
 Las convocatorias se publicarán, por una sola vez en el Periódico Oficial y por medios electrónicos.
 
@@ -831,9 +831,9 @@ Previo al acto de presentación y apertura de proposiciones, las convocantes pod
 
 Lo anterior será optativo para los licitantes, por lo que no se podrá impedir el acceso a quienes hayan cubierto el costo de las bases y decidan presentar su registro en el Registro Único de Contratistas del Estado de Tabasco, documentación y proposiciones durante el propio acto.
 
-*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 41.
+
+*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
 
 La presentación y apertura de propuestas en la que participen los licitantes que hayan adquirido las bases de la licitación de que se trate, se llevará a cabo en un solo acto, de acuerdo con lo siguiente:
 
@@ -885,9 +885,9 @@ X.- Los licitantes sólo podrán presentar una proposición en cada procedimient
 
 No será necesario incluir en el sobre que contenga la propuesta aquellos documentos que los licitantes hubieren presentado para obtener su inscripción en el Registro Único de Contratistas.
 
-*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 42.
+
+*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
 
 Para hacer la evaluación de las proposiciones las Dependencias y Entidades deberán verificar que las mismas cumplan con los requisitos solicitados en las bases de licitación; para tal efecto, la convocante deberá efectuar procedimientos y aplicar criterios claros y detallados para determinar la solvencia de las propuestas.
 
@@ -915,11 +915,11 @@ Contra la resolución que contenga el fallo, los licitantes podrán inconformars
 
 Cuando la convocante detecte en la proposición un error mecanográfico, aritmético o de cualquier otra naturaleza que no afecte el resultado de la evaluación, podrá llevar a cabo su rectificación siempre que la corrección no implique la modificación de precios unitarios o importes de actividades de obra o servicio en precio alzado o de ambos, en este supuesto, la convocante no deberá desechar la proposición y dejará constancia de la corrección efectuada en la documentación soporte utilizada para emitir el fallo que se integrará al expediente de contratación respectivo, asentando los datos que para el efecto proporcione la o las personas servidoras públicas responsables de la evaluación.
 
+###### Artículo 43.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 43.
 
 Las Dependencias y Entidades no adjudicarán el contrato cuando, a su juicio, las posturas presentadas no reúnan los requisitos de las bases de la licitación o sus precios unitarios no fueren aceptables por razones de mercado o las propuestas rebasen el presupuesto base de la Dependencia o Entidad.
 
@@ -935,11 +935,11 @@ Salvo en las cancelaciones por caso fortuito y fuerza mayor, la Dependencia o En
 
 #### CAPÍTULO CUARTO · De las Excepciones a la Licitación Pública
 
+###### Artículo 44.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7941 13-OCTUBRE-2018*
-
-###### Artículo 44.
 
 Las Dependencias y Entidades, bajo su responsabilidad, podrán optar por no llevar a cabo el procedimiento de licitación pública y celebrar contratos a través de las modalidades de invitación a cuando menos tres personas o de adjudicación directa.
 
@@ -959,9 +959,9 @@ IV.- En forma explícita, las razones técnicas, legales y económicas que den l
 
 En estos casos, el Titular del área responsable, o en quien delegue dicha facultad, a más tardar el último día hábil de cada mes, enviará a la Secretaría y a la Secretaría Anticorrupción o Contraloría según corresponda, un informe relativo a los contratos formalizados en el mes calendario inmediato anterior, acompañando copia del dictamen aludido en el tercer párrafo de este artículo.
 
-*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 45.
+
+*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
 
 Las Dependencias y Entidades podrán, bajo su responsabilidad, contratar obras públicas o servicios relacionados con las mismas sin sujetarse al procedimiento de licitación pública, cuando:
 
@@ -1027,17 +1027,17 @@ En todo caso se convocará a la o las personas que cuenten con capacidad de resp
 
 En el supuesto de que en dos ocasiones un procedimiento de invitación a cuando menos a tres personas se haya declarado desierto, la Dependencia o Entidad convocante podrá adjudicar directamente el contrato.
 
+###### Artículo 46.
+
 *REFORMADO P.O. 7941 13-OCTUBRE-2018*
 
 *REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
 
-###### Artículo 46.
-
 Con la excepción de los casos previstos en el artículo 45, fracciones IV, XI y XII de esta Ley, las Dependencias y Entidades, bajo su responsabilidad, podrán contratar Obra Pública y Servicios relacionados con las mismas, a través de los procedimientos de adjudicación directa o invitación a cuando menos tres personas, cuando el importe de cada operación no exceda los montos máximos que se establezcan en el Reglamento de esta Ley en la inteligencia de que, en ningún caso, este importe deberá fraccionarse para quedar comprendido en los supuestos a que se refiere este artículo.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 47.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Los procedimientos de contratación mediante invitación a cuando menos tres personas en los casos de los artículos 30, párrafo primero, fracción II, 45 y 46, de la presente Ley, se sujetarán a lo siguiente:
 
@@ -1057,9 +1057,9 @@ V.- Los plazos para la presentación de las propuestas se fijarán para cada pro
 
 VI.- A las demás disposiciones de esta Ley que, en lo conducente, resulten aplicables.
 
-*ADICIONADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO P.O. 8690 “L” 17-DIC-2025*
 
 El procedimiento de adjudicación directa que se realice bajo los supuestos a que se refieren los artículos 44 y 45 de esta Ley, inicia con la solicitud de la cotización y termina con la notificación de la adjudicación del contrato, o bien con la determinación de la Dependencia o Entidad de no realizar la adjudicación.
 
@@ -1089,9 +1089,9 @@ En la cotización conjunta solo podrán participar las personas que hayan recibi
 
 #### CAPÍTULO PRIMERO · De la Contratación
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 48.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Para los efectos de esta Ley, las condiciones de pago en los contratos de Obras Públicas y de Servicios relacionados con las mismas podrán ser de tres tipos:
 
@@ -1129,9 +1129,9 @@ Los contratos a los que se refiere el párrafo anterior podrán celebrarse bajo 
 
 Los compromisos plurianuales derivados de los contratos de obras públicas y servicios relacionados con las mismas, bajo la modalidad de pagos a plazos preestablecidos tendrán preferencia respecto a otras previsiones de gasto, debiéndose incluir en los presupuestos de egresos de los ejercicios subsecuentes hasta la liquidación total de los contratos respectivos.
 
-*ADICIONADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 48 Bis.
+
+*ADICIONADO P.O. 8690 “L” 17-DIC-2025*
 
 En los casos de obras de gran complejidad o aquellas que se refiere la fracción VIII del artículo 45 de esta Ley, con excepción de los trabajos de mantenimiento y a los que no sea posible determinar con precisión el alcance y cantidades de trabajo, así como la totalidad de sus especificaciones, y por consiguiente tampoco resulte factible definir con exactitud un catálogo de conceptos, se podrán celebrar contratos sobre la base de precios unitarios, siempre y cuando, para cada caso específico, se definan una serie de precios unitarios y una relación de insumos que sirvan de base o referencia para la ejecución de los trabajos y para la conformación de los conceptos no previstos de origen que se requieran de acuerdo a las necesidades de la obra. De resultar estrictamente necesario, la Dependencia o Entidad podrá ordenar el inicio en la ejecución de los trabajos de manera previa a la celebración del contrato.
 
@@ -1179,9 +1179,9 @@ XV.- Precisar que la vigencia del contrato iniciará con la suscripción del mis
 
 Para los efectos de esta Ley, el contrato, sus anexos y la bitácora de los trabajos son los instrumentos que vinculan a las partes en sus derechos y obligaciones.
 
-*REFORMADO P.O. 7853 Suplemento E, 9-Dic-2017*
-
 ###### Artículo 50.
+
+*REFORMADO P.O. 7853 Suplemento E, 9-Dic-2017*
 
 La notificación del fallo obligará a la Dependencia o Entidad y a la persona física o jurídica colectiva a quien se haya adjudicado, a firmar el contrato, en la fecha, hora y lugar previstos en el propio fallo, o bien en la convocatoria a la licitación pública y en defecto de tales previsiones, dentro de los quince días naturales siguientes al de la citada notificación.
 
@@ -1199,11 +1199,11 @@ El contratista a quien se adjudique el contrato, no podrá hacerlo ejecutar por 
 
 Los derechos y obligaciones que se deriven de los contratos no podrán cederse en forma parcial o total en favor de cualquier otra persona, con excepción de los derechos de cobro sobre las estimaciones por trabajos ejecutados, en cuyo caso se deberá contar con el consentimiento de la Dependencia o Entidad de que se trate.
 
+###### Artículo 51.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADO P.O. 7853 SUPLEMENTO E, 9-DIC-2017*
-
-###### Artículo 51.
 
 Los contratistas que celebren los contratos a que se refiere esta Ley, a través de cheque certificado no negociable con la leyenda “para abono en cuenta del beneficiario”, a nombre de la Secretaría de Administración y Finanzas del Gobierno del Estado de Tabasco; fianzas expedidas por afianzadoras de cobertura nacional legalmente constituidas, para lo cual deberá estarse a lo establecido en el Reglamento de esta Ley y demás normatividad aplicable; seguro de caución conforme a la Ley de Instituciones de Seguros y de Fianzas vigente y demás normatividad aplicable; así como cualquier otra garantía, siempre que sea de fácil ejecución, deberán garantizar:
 
@@ -1225,9 +1225,9 @@ II.- Las Tesorerías o su similar de las Entidades a que se refieren las fraccio
 
 III.- Las Tesorerías de los Municipios, en los casos de los contratos celebrados al amparo de la fracción II del artículo 1 de esta Ley.
 
-*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
 ###### Artículo 53.
+
+*REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
 
 El otorgamiento del anticipo se podrá pactar en los contratos y se sujetará a lo siguiente:
 
@@ -1257,9 +1257,9 @@ Para la amortización del anticipo en el supuesto de que sea rescindido el contr
 
 El contratista que no reintegre el saldo por amortizar en el plazo señalado cubrirá los cargos que resulten conforme con lo indicado en el artículo 58 de esta Ley.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 54.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las Dependencias y Entidades se abstendrán de adjudicar y formalizar contrato alguno en las materias a que se refiere esta Ley, con las personas físicas o jurídicas colectivas siguientes:
 
@@ -1315,9 +1315,9 @@ La ejecución de los trabajos deberá iniciarse en la fecha señalada en el cont
 
 El programa de ejecución convenido en el contrato y sus modificaciones será la base conforme al cual se medirá el avance en la ejecución de los trabajos.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 56.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las Dependencias y Entidades establecerán la residencia de obra y, en su caso, la supervisión, por escrito con anterioridad a la iniciación de las mismas, la cual deberá recaer en un servidor público designado por la Dependencia o Entidad, quien fungirá como su representante ante el contratista y será el responsable directo de la supervisión, vigilancia, control y revisión de los trabajos, incluyendo la aprobación de las estimaciones presentadas por los contratistas. La residencia de obra deberá estar ubicada en el sitio de ejecución de los trabajos.
 
@@ -1337,9 +1337,9 @@ Cuando la supervisión sea realizada por contrato, la aprobación de las estimac
 
 La supervisión será responsable solidaria junto con el residente o residentes de obra o de servicios, del alcance del objeto de su contrato, incluyendo la autorización de las estimaciones del contrato de obra que supervisan.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 57.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las estimaciones de los trabajos ejecutados se deberán formular con una periodicidad no mayor a un mes. El contratista deberá presentarlas a la residencia de obra dentro de los seis días naturales siguientes a la fecha de corte para el pago de las estimaciones que hubiere fijado la Dependencia o Entidad en el contrato, acompañadas de la documentación que acredite la procedencia de su pago; la residencia de obra, para realizar la revisión y autorización de las estimaciones, contará con un plazo no mayor de quince días naturales siguientes a su presentación. En el supuesto de que surjan diferencias técnicas o numéricas que no puedan ser autorizadas dentro de dicho plazo, éstas se resolverán e incorporarán en la siguiente estimación.
 
@@ -1431,9 +1431,9 @@ III.- Los precios originales del contrato permanecerán fijos hasta la terminaci
 
 IV.- A los demás lineamientos que para tal efecto emitirá la Secretaría y la Secretaría Anticorrupción.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 62.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las Dependencias y Entidades, podrán, dentro de su presupuesto autorizado, bajo su responsabilidad y por razones fundadas y explícitas, modificar el monto o plazo de los contratos sobre la base de precios unitarios y los mixtos en la parte correspondiente, mediante convenios, siempre y cuando éstos no impliquen variaciones sustanciales al objeto del proyecto original.
 
@@ -1487,9 +1487,9 @@ Previa autorización de la Secretaría Anticorrupción, el Área responsable de 
 
 En el caso de que las Dependencias o Entidades o los entes fiscalizadores derivado de su revisión, detecten que se ejecutaron trabajos conforme al proyecto ejecutivo, especificaciones de construcción y normas de calidad, pero, no sean consistentes con las cantidades de los insumos incluidos en los análisis de precios unitarios pactados, el contratista deberá analizar, calcular e integrar los conceptos de trabajo no previstos en el catálogo original de que se trate, para determinar la procedencia de su pago o la devolución del pago en exceso.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 63.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las Dependencias y Entidades podrán suspender temporalmente, en todo o en parte, los trabajos contratados por cualquier causa justificada. Los Titulares de las Dependencias y los órganos de gobierno de las Entidades designarán a los Servidores Públicos que podrán ordenar la suspensión y determinar, en su caso, la temporalidad de ésta, la cual no podrá ser indefinida.
 
@@ -1563,11 +1563,11 @@ De existir desacuerdo entre las partes respecto al finiquito, o bien, el contrat
 
 Determinado el saldo total, la Dependencia o Entidad pondrá a disposición del contratista el pago correspondiente, mediante su ofrecimiento o la consignación respectiva, o bien, solicitará el reintegro de los importes resultantes; debiendo, en forma simultánea, levantar el acta administrativa correspondiente.
 
+###### Artículo 68.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 68.
 
 A la conclusión de las Obras Públicas, las Dependencias y Entidades deberán registrar en las oficinas de Catastro correspondientes y del Registro Público de la Propiedad y el Comercio, los títulos de propiedad de aquellos inmuebles que se hayan adquirido con motivo de la construcción de las mismas y, en su caso, deberán remitir a la Secretaría o a la Oficina Municipal competente los títulos de propiedad para su inscripción o inclusión en el catálogo o inventario de los bienes muebles e inmuebles y recursos del Estado o del Municipio, según corresponda, dando cuenta de ello al Órgano Superior de Fiscalización, para los efectos conducentes.
 
@@ -1665,17 +1665,17 @@ En la ejecución de obras por administración directa serán aplicables en lo co
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 77.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 La forma y términos en que las Dependencias y Entidades deberán remitir a la Secretaría y a la Secretaría Anticorrupción o Contraloría y demás instancias que correspondan, la información relativa a los actos y contratos materia de esta Ley, en un plazo no mayor a diez días naturales, serán establecidos de manera sistemática y coordinada por dichas Dependencias, en el ámbito de sus respectivas atribuciones.
 
 Para tal efecto, las Dependencias y Entidades conservarán en forma ordenada y sistemática toda la documentación comprobatoria de dichos actos y contratos, de acuerdo al artículo octavo de la Ley de Administración de Documentos del Poder Ejecutivo del Estado de Tabasco.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 78.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 La Secretaría Anticorrupción o Contraloría y demás instancias que correspondan, en el ejercicio de sus respectivas facultades, podrán verificar, en cualquier tiempo, que las Obras Públicas y Servicios relacionados con las mismas se realicen conforme a lo establecido en esta Ley o en otras disposiciones aplicables. Si la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, determina la nulidad total del procedimiento de contratación por causas imputables a la convocante, la Dependencia o Entidad reembolsará a los licitantes los gastos no recuperables en que hayan incurrido, siempre que éstos sean razonables, estén debidamente comprobados y se relacionen directamente con la operación correspondiente.
 
@@ -1683,9 +1683,9 @@ La falta de verificación no impedirá la procedencia del pago de los trabajos r
 
 La Secretaría Anticorrupción o Contraloría en el ejercicio de sus facultades, podrá realizar las visitas e inspecciones que estime pertinentes a las Dependencias y Entidades que realicen Obras Públicas y Servicios relacionados con las mismas, e igualmente podrá solicitar de los Servidores Públicos, todos los datos e informes relacionados con los actos de que se trate, así como intervenir en cualquier acto que contravenga las disposiciones que rigen las materias objeto de esta Ley.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 79.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 En caso de una controversia, la comprobación de la calidad de los trabajos se hará en los laboratorios, instituciones, empresas o con las personas físicas que determine la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, en los términos que establece la Ley de Infraestructura de la Calidad, y que podrán ser aquellos con los que cuente la Dependencia o Entidad, o bien, cualquier tercero con la capacidad necesaria para practicar la comprobación a que se refiere este artículo.
 
@@ -1695,11 +1695,11 @@ El resultado de las comprobaciones se hará constar en un dictamen que será fir
 
 #### CAPÍTULO ÚNICO
 
+###### Artículo 80.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADA P.O. 7808, DE FECHA 05-JULIO-2017*
-
-###### Artículo 80.
 
 Los licitantes, contratistas o Servidores Públicos que infrinjan las disposiciones contenidas en esta Ley y en el Reglamento de la misma por sí o por interpósita persona, serán sancionados por la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, con multa equivalente a la cantidad de diez hasta mil unidades de medida y actualización elevado al mes a la fecha de la infracción, tomando como monto máximo el cinco por ciento del importe de la propuesta entregada o el promedio de las propuestas presentadas en la licitación correspondiente.
 
@@ -1707,11 +1707,11 @@ Los licitantes, contratistas o Servidores Públicos que infrinjan las disposicio
 
 Sin perjuicio de lo anterior, la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, podrá proponer a las Dependencias o Entidades, la suspensión de los actos y procedimientos previstos en la Ley, o en su caso, inicie el procedimiento de rescisión administrativa del contrato respectivo.
 
+###### Artículo 81.
+
 *REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 *REFORMADA P.O. 7439 C 21-DICIEMBRE-2013*
-
-###### Artículo 81.
 
 La Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, además de la sanción a que se refiere el artículo anterior, inhabilitará temporalmente para participar en procedimientos de contratación o celebrar contratos regulados por esta Ley, a un licitante o contratista cuando:
 
@@ -1741,9 +1741,9 @@ La inhabilitación que imponga la Secretaría Anticorrupción o Contraloría en 
 
 Las Dependencias y Entidades, dentro de los quince días siguientes a la fecha en que tengan conocimiento de alguna infracción a las disposiciones de esta Ley, y previo al desahogo de los procedimientos de alegatos correspondientes, remitirán a la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias la documentación comprobatoria de los hechos presumiblemente constitutivos de la infracción.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 82.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 La Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias impondrá las sanciones, considerando:
 
@@ -1775,9 +1775,9 @@ Cuando se haya incurrido en infracción por causa de fuerza mayor o de caso fort
 
 #### CAPÍTULO PRIMERO · De las Inconformidades
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 86.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Las personas afectadas podrán inconformarse ante la Secretaría Anticorrupción o Contraloría, según sea el caso, por cualquier acto del procedimiento de contratación que contravenga las disposiciones que rigen las materias objeto de esta Ley.
 
@@ -1811,9 +1811,9 @@ En las inconformidades que se presenten a través de medios remotos de comunicac
 
 Dichas inconformidades, la documentación que las acompañe y la manera de acreditar la personalidad del promovente, se sujetarán a las disposiciones técnicas que para efectos de la transmisión expida la Secretaría Anticorrupción o Contraloría, en cuyo caso producirán los mismos efectos que las leyes otorgan a los medios de identificación y documentos correspondientes.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 89.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 La Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, podrá de oficio o en atención a las inconformidades a que se refiere el artículo 86 del presente ordenamiento, realizar las investigaciones que resulten pertinentes, a fin de verificar que los actos de cualquier procedimiento de contratación se ajustan a las disposiciones de esta Ley, dentro de un plazo que no excederá de veinte días naturales contados a partir de la fecha en que tenga conocimiento del acto irregular. Realizada la investigación dentro del plazo establecido, deberá emitir la resolución correspondiente dentro de los veinte días naturales siguientes.
 
@@ -1837,9 +1837,9 @@ La suspensión no debe causar perjuicio al interés social, ni contravenir dispo
 
 Cuando sea el inconforme quien solicite la suspensión, éste deberá garantizar los daños y perjuicios que pudiera ocasionar, mediante fianza por el monto que fije la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, de conformidad con los lineamientos que al efecto expida; sin embargo, el tercero perjudicado podrá dar contrafianza equivalente a la que corresponda a la fianza, en cuyo caso quedará sin efecto la suspensión.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 90.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 La resolución que emita la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, tendrá por consecuencia:
 
@@ -1849,17 +1849,17 @@ II.- La nulidad total del procedimiento; y
 
 III.- La declaración relativa a lo infundado de la inconformidad.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 91.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 En contra de la resolución de inconformidad que dicte la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, se podrá impugnar ante las instancias jurisdiccionales competentes.
 
 #### CAPÍTULO SEGUNDO · Del Procedimiento de Conciliación
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 92.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 Los contratistas podrán presentar quejas ante la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, con motivo del incumplimiento de los términos y condiciones pactados en los contratos que tengan celebrados con las Dependencias y Entidades.
 
@@ -1869,9 +1869,9 @@ Una vez recibida la queja respectiva, la Secretaría Anticorrupción o Contralor
 
 La asistencia a la audiencia de conciliación será obligatoria para ambas partes, por lo que la inasistencia por parte del contratista traerá como consecuencia el tenerlo por desistido de su queja; y a su vez, la inasistencia del representante de la Dependencia o Entidades, se entenderá por aceptada y procedente la queja.
 
-*REFORMADO P.O. 8690 “L” 17-DIC-2025*
-
 ###### Artículo 93.
+
+*REFORMADO P.O. 8690 “L” 17-DIC-2025*
 
 En la audiencia de conciliación, la Secretaría Anticorrupción o Contraloría en el ámbito de sus competencias, tomando en cuenta los hechos manifestados en la queja y los argumentos que hiciere valer la Dependencia o Entidad respectiva, determinará los elementos comunes y los puntos de controversia y exhortará a las partes para conciliar sus intereses, conforme a las disposiciones de esta Ley, sin prejuzgar sobre el conflicto planteado.
 

@@ -499,9 +499,9 @@ II. Dirección General, y
 
 III. Las unidades administrativas que se establezcan en el reglamento interior.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2018*
 
 El Director será nombrado y removido por el titular del Ejecutivo y el resto del personal será nombrado y removido por el Director con fundamento en esta Ley.
 
@@ -575,9 +575,9 @@ XVIII. Presentar a los órganos competentes las opiniones, propuestas y recomend
 
 XIX. Las demás que le otorguen el Consejo de Administración y las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Para la vigilancia y el control interno del Instituto, se estará a lo dispuesto en la Ley de las Entidades Paraestatales del Estado de Tlaxcala y demás disposiciones aplicables.
 
@@ -715,21 +715,21 @@ X. Destinar una partida de su Presupuesto de Egresos Anual, para implementar el 
 
 XI. Las demás que señalen esta Ley y las disposiciones legales aplicables en el Estado.
 
-*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2009*
-
 #### Capítulo II · Fideicomiso Estatal de Atención a la Juventud
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
+*REFORMADA SU DENOMINACION, P.O. 19 DE MAYO DE 2009*
 
 ###### Artículo 64.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 El titular del Ejecutivo instaurará un Fideicomiso, que estará a cargo del Instituto y supervisado por un comisario público designado en términos de la ley de las entidades paraestatales del Estado de Tlaxcala.
 
 El Fideicomiso tendrá por objeto promover la participación de los sectores social, público y privado, a efecto de que los jóvenes obtengan créditos económicos, previo estudio de selección.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 Previa la realización del estudio socioeconómico correspondiente, el Fideicomiso otorgará créditos económicos, los jóvenes que tengan iniciativa en los siguientes rubros:
 
@@ -739,9 +739,9 @@ II. Desarrollen proyectos y programas de apoyo a la juventud, y
 
 III. Jóvenes de escasos recursos económicos que estudien en escuelas públicas en los niveles medió superior y superior.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 El crédito económico es el recurso erogado por el Estado a través del Fideicomiso establecido en esta ley, tiene como finalidad apoyar económicamente a los jóvenes en proyectos, acciones y situaciones específicas y tiene carácter devolutivo bajo los requisitos que señala esta ley y la demás normatividad aplicable.
 
@@ -749,9 +749,9 @@ En los créditos económicos otorgados para solventar estudios educativos, el be
 
 ##### Sección Primera · Consejo Consultivo
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 Para acceder a un crédito económico que otorga el Fideicomiso se deberán cumplir como mínimo con los siguientes requisitos:
 
@@ -765,41 +765,41 @@ IV. En su caso, que ha sido admitido en alguna de las carreras de nivel superior
 
 V. Las demás que señale el marco jurídico aplicable.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 Los recursos y patrimonio del fideicomiso sólo podrán ser utilizados para el cumplimiento de su objeto, la contravención a esta disposición dará lugar al finamiento de responsabilidades, civiles, penales y administrativas correspondientes.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 El Fideicomiso, a través de su órgano de administración, deberá emitir la reglamentación correspondiente para su funcionamiento; además, para el conocimiento de los jóvenes, difundirá en los medios masivos de comunicación, durante el primer mes de cada año, los servicios que presta el Fideicomiso; lo anterior sin perjuicio de las campañas informativas correspondientes que se efectúen para el mismo fin.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 Todas las erogaciones y pagos relacionados con el rubro de crédito económico deberán ser especificadas en la normatividad correspondiente que regule el funcionamiento y administración del fideicomiso.
 
 ##### Sección Segunda · Participación de los Municipios en el Sistema Estatal de Atención a la Juventud
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 Para el pago de un crédito económico se deberá fijar un tiempo fijo conforme a las reglas de operación que para tal efecto sean expedidas, sin embargo en caso de así considerarlo el órgano máximo de gobierno del Fideicomiso podrá ampliarlo o reducirlo, pero por ningún motivo podrá exceder de diez años.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2009*
 
 Por ningún motivo se podrá eximir la deuda del crédito económico, salvo en el supuesto en que por muerte o por resolución judicial se declare imposibilidad mental o física del deudor, o bien, según lo determine el comité técnico o su equivalente en el fideicomiso.
 
-*N. DE E. DE CONFORMIDAD CON EL DECRETO NO. 74, PUBLICADO EN EL P.O. DE 19 DE MAYO DE 2009, NO SE HACE REFERENCIA AL PRESENTE CAPITULO, MOTIVO POR EL CUAL SE DEJA A CONSIDERACION DEL USUARIO.*
-
 #### Capítulo III · Fideicomiso Estatal de Atención a la Juventud
+
+*N. DE E. DE CONFORMIDAD CON EL DECRETO NO. 74, PUBLICADO EN EL P.O. DE 19 DE MAYO DE 2009, NO SE HACE REFERENCIA AL PRESENTE CAPITULO, MOTIVO POR EL CUAL SE DEJA A CONSIDERACION DEL USUARIO.*
 
 *N. DE E. DE CONFORMIDAD CON EL DECRETO NO. 74, PUBLICADO EN EL P.O. DE 19 DE MAYO DE 2009, NO SE HACE REFERENCIA AL PRESENTE CAPITULO, MOTIVO POR EL CUAL SE DEJA A CONSIDERACION DEL USUARIO.*
 
@@ -809,39 +809,39 @@ Por ningún motivo se podrá eximir la deuda del crédito económico, salvo en e
 
 #### Capítulo Único · Programa Estatal de Atención a la Juventud
 
-*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 73.
+
+*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
 
 El Consejo de Administración, a través del Director, tiene la obligación de elaborar, presentar y supervisar el Programa.
 
-*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 74.
+
+*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
 
 El Programa debe ser elaborado a partir de la amplia participación de las organizaciones juveniles, especialistas, instituciones académicas, organizaciones no gubernamentales, asociaciones civiles e instituciones de asistencia privada, representantes populares y demás sectores sociales que tienen que ver con la temática juvenil, para la cual se deben llevar a cabo foros, conferencias, seminarios, reuniones de trabajo y demás mecanismos que se consideren necesarios para cumplir con este fin.
 
-*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 75.
+
+*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
 
 Los titulares de los consejos municipales tienen la obligación de presentar, ejecutar y evaluar el Programa Municipal.
 
-*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 76.
+
+*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
 
 El gobierno, a través del Fideicomiso, promoverá los apoyos necesarios para la realización de los proyectos juveniles, con la participación de los sectores público, social y privado.
 
-*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 77.
+
+*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
 
 El Instituto integrará en el Programa la operación del Fideicomiso para el financiamiento en el rubro de proyectos juveniles, con la colaboración de organizaciones de la sociedad e instituciones de asistencia privada.
 
-*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 78.
+
+*REFORMADO Y REUBICADO, P.O. 19 DE MAYO DE 2009*
 
 Las autoridades competentes del gobierno gestionarán ante las autoridades fiscales correspondientes, la deducción de los donativos de las personas físicas o morales, de los sectores social y privado destinados al apoyo de iniciativas con participación juvenil.
 

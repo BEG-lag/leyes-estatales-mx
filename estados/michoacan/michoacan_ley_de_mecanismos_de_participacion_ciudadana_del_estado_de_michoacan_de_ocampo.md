@@ -165,9 +165,9 @@ III. Promover la participación ele la ciudadanía michoacana en los procedimien
 
 IV. Dar certeza, eficacia y transparencia a los resultados de los instrumentos de participación ciudadana, que le correspondan.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2019*
 
 Seis meses previos al día de la jornada electoral y sesenta días posteriores a la conclusión del proceso electoral ordinario, con excepción de algún proceso extraordinario, podrán autorizarse, pero no celebrarse mecanismos de participación ciudadana de Referéndum, Plebiscito, Consulta Ciudadana y Observatorios Ciudadanos, en cuyo caso, su implementación se prorrogará hasta fenecido el citado periodo. Dicho plazo no afectará lo dispuesto en los capítulos Primero y Quinto del Título Segundo, así como los capítulos Primero y Segundo del Título Tercero previstos por esta Ley.
 
@@ -239,9 +239,9 @@ b) Se trate de decretos, reglamentos, órdenes, acuerdos y circulares de observa
 
 c) Se trate de bandos de gobierno o reglamentos que emitan los Ayuntamientos y los solicitantes constituyan por lo menos el dos punto cinco por ciento de la lista nominal respectiva.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2019*
 
 El plazo para presentar la solicitud de Referéndum para los ciudadanos será de sesenta días hábiles, mientras que para el Gobernador y los Gobiernos municipales, será de treinta días hábiles, en ambos casos a partir de la publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo de: leyes y decretos que expida el Congreso; decretos, reglamentos, órdenes, acuerdos y circulares de observancia general que contengan disposiciones sobre asuntos administrativos que expida el Gobernador; así como, bandos de gobierno o reglamentos que emitan los Gobiernos Municipales.
 
@@ -339,9 +339,9 @@ a) Se trate de actos o decisiones del Gobernador y lo solicite el uno punto cinc
 
 b) Se trate de bandos de gobierno o reglamentos que emitan los Ayuntamientos y los solicitantes constituyan por lo menos el dos punto cinco por ciento de la lista nominal.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 30 BIS.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2019*
 
 El plazo para presentar la solicitud de Plebiscito para los ciudadanos será de sesenta días hábiles, mientras que, para el Gobernador y los Gobiernos Municipales, será de treinta días hábiles, en ambos casos después de un acto o decisión del Gobernador o de los Gobiernos Municipales que se considere trascendental para la vida pública y el interés social.
 
@@ -405,9 +405,9 @@ V. Cuando la solicitud no cumpla con los requisitos y formalidades exigidas por 
 
 El Consejo General del Instituto podrá pedir el apoyo técnico especializado de instituciones académicas y científicas relacionadas con la materia que trate el Plebiscito para la elaboración de las preguntas que se someterán a consulta pública.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2019*
 
 El acto o decisión de gobierno podrá someterse a Plebiscito cuando sus implicaciones sean valoradas trascendentales, en el ámbito correspondiente, por el Consejo General, que deberá fundar y motivar, así como hacer públicas sus conclusiones. Para lo cual podrá solicitar opinión de especialistas en la materia que así estime conveniente.
 
@@ -619,9 +619,9 @@ III. Quienes sean o hayan sido servidores públicos de mando superior, hasta un 
 
 IV. Los servidores públicos de cualquier nivel que deseen participar dentro de la institución o en la dependencia en la que laboran.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2016*
 
 El Observatorio Ciudadano representa los intereses de los sectores de la sociedad frente a las acciones de los órganos del Estado. En ningún caso, este órgano ciudadano o sus integrantes podrán ejercer funciones propias de aquellos, además de que sus cargos serán honorarios, adquiriendo el carácter de observadores ciudadanos, por lo que deberán ser acreditados por el Instituto Electoral de Michoacán.
 
@@ -637,9 +637,9 @@ II. La construcción de propuestas de agendas de desarrollo para el Estado y sus
 
 III. Servir de apoyo especializado para la realización de otros mecanismos de participación ciudadana.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2016*
 
 Los Observatorios Ciudadanos durarán como máximo dos años, salvo disposición en contrario.
 
@@ -657,9 +657,9 @@ Los órganos del Estado que cuenten con algún mecanismo de participación ciuda
 
 En caso de que el lnstituto Electoral de Michoacán valide el mecanismo de participación ciudadana como observatorio ciudadano, su renovación, organización, funcionamiento, atribuciones y decisiones que adopten en el ejercicio de sus atribuciones será conforme a su normativa respectiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
 
 Un mes antes de concluir el periodo para el cual fue acreditado, un Observatorio Ciudadano podrá solicitar su renovación por escrito ante el Instituto hasta en tres ocasiones. El Instituto deberá autorizar dicha petición siempre que se garantice la renovación de la mitad de sus integrantes y deberá notificar al órgano del Estado correspondiente, el cual deberá emitir convocatoria, que deberá desarrollarse y concluirse dentro de un plazo de treinta días.
 
@@ -673,9 +673,9 @@ Podrá negarse la solicitud de renovación si el observatorio ciudadano no ha cu
 
 Las personas que derivado del procedimiento de renovación deban ser sustituidas serán aquellas que tengan mayor tiempo integrando el Observatorio Ciudadano, en caso de que todas tengan la misma antigüedad se atenderá a los términos que sus integrantes acuerden. Las personas que hayan pertenecido a dicho observatorio, una vez sustituidas, no podrán volver a participar para el periodo inmediato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
 
 El Poder Ejecutivo a través de sus dependencias, el Poder Legislativo y los Ayuntamientos, deberán emitir dentro de los treinta días a partir del inicio de su administración convocatoria pública para la integración de su observatorio ciudadano correspondiente, garantizando la publicidad a la que refiere el artículo 9 de esta Ley.
 
@@ -693,9 +693,9 @@ Los órganos del Estado que corresponda deberán informar al Instituto, sobre el
 
 (DEROGADO, P.O. 27 DE ABRIL DE 2016)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
 
 En la integración y funcionamiento de los Observatorios Ciudadanos se deberá de observar lo siguiente:
 
@@ -705,9 +705,9 @@ II. La transparencia en el ejercicio de sus funciones; y,
 
 III. La cultura democrática de participación ciudadana.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2016*
 
 Cada Observatorio Ciudadano se integrará por no menos de tres ni más de treinta ciudadanos, su constitución y funcionamiento se sujetará a lo siguiente:
 
@@ -907,9 +907,9 @@ IV. Incumplir directa o indirectamente las obligaciones que esta Ley les determi
 
 #### CAPÍTULO SEGUNDO · DE LA CONSULTA CIUDADANA A COMUNIDADES INDIGENAS
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
 
 La consulta previa, libre e informada es un derecho derivado de la libre determinación de las comunidades y pueblos indígenas, en tanto sujetos de derecho público, y será regulada en los términos del presente capítulo y, en lo que no contemple éste, le aplicará lo dispuesto en los instrumentos internacionales de los derechos humanos de los pueblos indígenas, atendiendo a los principios de universalidad, interdependencia, indivisibilidad y progresividad.
 
@@ -917,23 +917,23 @@ La autoridad autónoma deberá consultar a las comunidades y pueblos indígenas 
 
 La autoridad autónoma en corresponsabilidad con la comunidad o pueblo indígena deberá realizar la consulta en todas sus etapas. Si así lo acuerda la comunidad, la consulta se realizará en su lengua.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
 
 La autoridad autónoma a solicitud de algún integrante de una comunidad indígena u órgano del Estado, podrá realizar una consulta previa, libre e informada a una comunidad o pueblo indígena a efecto de conocer su decisión sobre algún asunto en particular que afecte sus derechos.
 
 Las consultas deberán efectuarse de buena fe y de manera apropiada de acuerdo con los usos y costumbres o sistemas normativos de las comunidades y pueblos indígenas con la finalidad de llegar a un acuerdo acerca de las medidas propuestas a través de su consentimiento libre e informado. De llevarse adecuadamente la consulta, sus resultados tendrán efectos vinculatorios.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
 
 Para la celebración de la consulta previa, libre e informada, la comunidad indígena puede proponer, además de los medios que este capítulo contempla, algún otro que, derivado de sus usos y costumbres o sistemas normativos y de gobierno interno resulten más convenientes para los efectos requeridos.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2015*
 
 En la realización de cualquier consulta previa, libre e informada la autoridad autónoma deberá observar los principios endógeno, libre, pacifico, informado, democrático, equitativo y autogestionado, garantizando en todo momento los derechos humanos de los pueblos indígenas consagrados en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del estado Libre y Soberano de Michoacán de Ocampo y los instrumentos internacionales.
 

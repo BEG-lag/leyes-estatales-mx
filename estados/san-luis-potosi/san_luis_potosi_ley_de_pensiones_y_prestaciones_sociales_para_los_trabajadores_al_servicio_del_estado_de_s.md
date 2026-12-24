@@ -19,11 +19,11 @@ congress_last_reform: '2026-03-17'
 
 #### CAPITULO UNICO
 
+###### ARTÍCULO 1º.
+
 *REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
 
 *REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
-###### ARTÍCULO 1º.
 
 La presente Ley es de orden público e interés general; tiene por objeto regular las pensiones, jubilaciones, servicios y demás prestaciones de los servidores públicos al servicio de las instituciones de la administración pública estatal, y municipal, en su caso, que contribuyan con aportaciones a la Dirección de Pensiones y que formen parte de cualquiera de los sectores cotizantes; así como las particularidades en cuanto a derechos y obligaciones de las pensiones que otorguen los sectores cotizantes y que se encuentran contenidos en esta Ley.
 
@@ -87,9 +87,9 @@ XVI. TRABAJADOR DEL SECTOR TELESECUNDARIA, SINDICALlZADO. Servidor público del 
 
 XVII. TRABAJADOR DEL SEER, SINDICALIZADO: Servidor Público adscrito al Sistema Educativo Estatal Regular, sindicalizado.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 3º.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 La presente Ley será aplicable a funcionarios y empleados dependientes de las instituciones de la administración pública estatal, o municipal en su caso, cuando expresamente manifiesten aportar a un fondo las cuotas establecidas por esta Ley y por el reglamento respectivo.
 
@@ -121,15 +121,15 @@ X. Las demás que conceda esta Ley.
 
 La administración y el otorgamiento de las prestaciones y servicios que esta Ley y los reglamentos respectivos establezcan, estarán a cargo de la Dirección de Pensiones como organismo público descentralizado, de la administración pública estatal, cuyo gobierno, organización y funcionamiento dependerán de la Junta Directiva, que resolverá mediante acuerdos tomados en sesiones, que ejecutará un Director General.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Los encargados de las oficinas administrativas de la administración pública estatal, o municipal en su caso, enviarán al Director General de Pensiones, en el mes de enero de cada año, una relación del personal sujeto a los descuentos para el sostenimiento de los fondos de pensiones; asimismo, comunicarán los movimientos de altas y bajas correspondientes.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Los pagadores y en general todos los encargados de cubrir sueldos al personal sujeto a esta Ley, están obligados a efectuar los descuentos que la Dirección de Pensiones les solicite por adeudos de los trabajadores, siendo responsables en caso de no hacerlo, en términos de la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí.
 
@@ -169,9 +169,9 @@ III. Las pensiones y jubilaciones de los trabajadores de la Dirección de Pensio
 
 El mecanismo para esta situación administrativa deberá ser resuelto en su momento por la Junta Directiva, de acuerdo a la reglamentación correspondiente.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 El Periódico Oficial del Gobierno Estado “Plan de San Luis” realizará las publicaciones que para el cumplimiento de los preceptos de esta Ley, de sus reglamentos interiores y de los acuerdos de la Junta Directiva, le envíe la Dirección de Pensiones.
 
@@ -183,9 +183,9 @@ Las controversias que surjan en relación con la aplicación de la presente Ley,
 
 #### CAPITULO I · DEL FONDO DE CONTIGENCIA, Y DE CADA UNO DE LOS GRUPOS COTIZADORES
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 El patrimonio de la Dirección de Pensiones se integrará con las aportaciones ordinarias y extraordinarias de los derechohabientes, y las que deberán entregar cuando menos en la misma proporción las instituciones de la administración pública estatal o, municipal en su caso; con las reservas constituidas para los grupos cotizadores y sus intereses; así como con los bienes muebles e inmuebles; y cualquier otra percepción de carácter civil, mercantil o administrativa en que la Dirección de Pensiones resulte beneficiada.
 
@@ -245,25 +245,25 @@ Dicho instrumento será propuesto por el grupo cotizador, por conducto de la Jun
 
 Cada grupo cotizador propondrá a la Junta Directiva de la Dirección de Pensiones, las medidas y/o incrementos que se intenten llevar a cabo para el fortalecimiento de su fondo sectorizado, de conformidad con las disposiciones establecidas en este ordenamiento y en el reglamento respectivo.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Cada vez que un grupo cotizador incremente sus aportaciones para el fortalecimiento de su fondo, las instituciones de la administración pública estatal o, municipal, en su caso, llevarán a cabo el mismo incremento de acuerdo al porcentaje que les corresponda aplicar.
 
 #### CAPITULO II · DE LOS DESCUENTOS Y APORTACIONES
 
+###### ARTÍCULO 22.
+
 *REFORMADO, P.O. 13 DE OCTUBRE DE 2011*
 
 *REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
-###### ARTÍCULO 22.
-
 El descuento a los trabajadores para el fortalecimiento de cada fondo podrá ser hasta el catorce por ciento del sueldo, sin tomar en consideración su edad; por lo que se refiere a las prestaciones que comprende los diversos conceptos a cotizar, quedarán reguladas en el reglamento de cada uno de los grupos cotizadores. Los trabajadores que desempeñen dos o más empleos en las instituciones de la administración pública estatal, o municipal, en su caso, cubrirán el descuento establecido en este artículo sobre el total de los sueldos efectivamente percibidos.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Las aportaciones para cada fondo con que deben contribuir las instituciones de la administración pública estatal o municipal, en su caso, serán en la misma proporción que los descuentos que los trabajadores aportan. Cuando se trate de servicios sostenidos con aportaciones al gobierno federal y local, las que correspondan al gobierno federal serán cubiertas por el Estado.
 
@@ -271,21 +271,21 @@ Las aportaciones para cada fondo con que deben contribuir las instituciones de l
 
 Adicionalmente, y para ser utilizado en forma exclusiva en el otorgamiento de créditos hipotecarios a los servidores públicos al servicio del Gobierno del Estado, éste aportará un cinco por ciento del total del sueldo base que perciba su personal. Este recurso podrá ser utilizado para el pago de pensiones del sector al que corresponda, siempre que se deje a salvo el monto suficiente para continuar con el otorgamiento de dichos créditos a los trabajadores en activo. Los derechohabientes no adquirirán ningún derecho personal o colectivo sobre estos recursos, salvo los previstos en este párrafo.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Los tesoreros o pagadores de las instituciones a que se refiere el artículo anterior, entregarán quincenalmente los porcentajes de los artículos 22 y 23 a la Dirección de Pensiones, sobre los sueldos de los trabajadores comprendidos en esta Ley, correspondiente al descuento obligatorio destinado al fondo de pensión, así como el importe de los descuentos que la Dirección de Pensiones les ordene se hagan a los trabajadores por otros adeudos en la propia Dirección de Pensiones.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Cuando por cualquier motivo no se hubieren hecho a los trabajadores los descuentos procedentes conforme a esta Ley, la Dirección de Pensiones acordará, a petición de los mismos realizarlos, los cuales podrán ser hasta de un cincuenta por ciento de los sueldos mientras el adeudo no esté totalmente cubierto.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Los trabajadores que ingresen al servicio cumpliendo los requisitos establecidos por la institución respectiva, quedarán sujetos a los descuentos para los fondos, y tendrán derecho a recibir todos los beneficios que esta Ley y el reglamento correspondiente conceden.
 
@@ -293,9 +293,9 @@ Los trabajadores que ingresen al servicio cumpliendo los requisitos establecidos
 
 Los encargados de hacer pagos a los trabajadores contribuyentes a los fondos, están obligados a efectuar los descuentos que les ordene la Dirección de Pensiones, en los quince días siguientes a partir de su notificación.
 
-*REFORMADO P.O. 05 DE JULIO DE 2024*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO P.O. 05 DE JULIO DE 2024*
 
 Si llegare a ocurrir en cualquier tiempo que los recursos de uno o varios de los fondos no bastaren para cubrir las prestaciones de los trabajadores activos y pensionados conforme a esta Ley, el déficit que hubiere será cubierto por las instituciones de la administración pública estatal o municipal en su caso, conforme a las disposiciones siguientes.
 
@@ -337,25 +337,25 @@ Todo acto, contrato o documento que implique obligación o derecho inmediato o e
 
 La Dirección de Pensiones dará a conocer con toda oportunidad a los grupos cotizadores, los estados mensuales de sus operaciones y sus estados financieros anuales, autorizados por la Junta Directiva.
 
+###### ARTÍCULO 33.
+
 *REFORMADO, P.O. 13 DE OCTUBRE DE 2011*
 
 *REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 *REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
-###### ARTÍCULO 33.
-
 Las cuentas de los fondos quedarán sujetas a la revisión y fiscalización de la Contraloría General del Estado, y del Congreso del Estado, a través del Instituto de Fiscalización Superior del Estado, pudiendo ser auditados cuando éstas lo estimen pertinente. La Dirección de Pensiones remitirá a la Contraloría, y al Congreso del Estado, dentro de los tres primeros meses de cada año, un informe general sobre su situación contable.
 
 Cada grupo cotizador cuando lo estime necesario, podrá llevar a cabo la auditoría de su fondo la cual se hará con cargo al grupo solicitante.
 
-*REFORMADA SU DENOMINACION, P.O. 26 DE OCTUBRE DE 2013*
-
 #### CAPITULO III · DE LA EROGACION E INVERSION INTERNA DE CADA UNO DE LOS FONDOS
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
+*REFORMADA SU DENOMINACION, P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Cada uno de los fondos sectorizados de los grupos cotizadores de la Dirección de Pensiones, se destinará a cubrir las erogaciones ordinarias y extraordinarias de la institución, e invertirá en las prestaciones siguientes:
 
@@ -403,9 +403,9 @@ Los préstamos serán de tal manera que los abonos para reintegrar la cantidad p
 
 El pago de capital e interés que deberán de cubrir los trabajadores beneficiados con un préstamo a corto plazo, se hará procurando descuentos quincenales por cantidades iguales.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Para conceder nuevo préstamo mientras permanezca insoluto el anterior, de conformidad al porcentaje autorizado en el reglamento de cada grupo cotízador, se renovará liquidando el adeudo anterior, descontando dicha cantidad del nuevo préstamo, siempre y cuando tenga liquidez y que se pague además la prima correspondiente, la cual será fijada en el reglamento respectivo.
 
@@ -415,9 +415,9 @@ Los trabajadores de confianza podrán gozar de los beneficios de préstamos a co
 
 #### CAPITULO II · DE LOS PRESTAMOS HIPOTECARIOS
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Se podrán conceder a los trabajadores comprendidos en esta Ley, préstamos con garantía hipotecaria, en primer lugar sobre inmuebles urbanos en los términos de los reglamentos respectivos, con la obligación a cargo del deudor de contratar un seguro de vida por el importe del préstamo concedido, siendo el pago de primas anuales cubierto por el deudor y/o entre éste y el fondo sectorizado de cada sector, si así lo dispusiere su Reglamento; y en caso de los fideicomisos para la vivienda se aplicará la normatividad establecida en los mismos.
 
@@ -451,9 +451,9 @@ La Junta Directiva y el órgano de gobierno de los fideicomisos constituidos, qu
 
 Los créditos hipotecarios serán debidamente justificados por los grupos cotizadores ante la Junta Directiva, quien elaborará las tablas para determinar las cantidades máximas que puedan ser prestadas a cada servidor público, según su sueldo en los términos de la presente Ley y de los reglamentos respectivos.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 El préstamo hipotecario no excederá del ochenta por ciento del valor comercial fijado por la Dirección de Pensiones al inmueble, a menos que el interesado proporcione otras garantías adicionales bastantes para garantizar el excedente.
 
@@ -547,9 +547,9 @@ Los incrementos de las pensiones que establece este artículo serán del noventa
 
 Tales trabajadores y pensionistas que sigan prestando servicio al Estado, quedarán sujetos a los descuentos para el fondo de pensiones si desean disfrutar de los demás beneficios que esta Ley establece, incluso la devolución de los nuevos descuentos que se les hagan, en caso de que no sea incrementado el porcentaje de la pensión.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 La percepción de una pensión otorgada según esta Ley, es incompatible con la percepción de cualquier otra pensión concedida por las instituciones de la administración pública estatal, y municipal en su caso, y con el desempeño de cualquier cargo, empleo o comisión remunerados en la misma. En caso de contravención quedará en suspenso la pensión mientras el beneficiario se encuentre percibiendo alguna otra o desempeñando algún empleo, cargo o comisión del carácter antes expresado, a reserva de gozar nuevamente de la pensión al desaparecer la incompatibilidad.
 
@@ -613,9 +613,9 @@ Los trabajadores que sean declarados inválidos por causas ajenas a su cargo o e
 
 Para los efectos de la fracción III del artículo anterior, la declaración de invalidez de un trabajador será hecha por peritos médicos designados por las instituciones de seguridad social correspondientes y validados por la Junta Directiva; se considerará inválido al derechohabiente que por enfermedad o accidente no profesionales, por agotamiento de las fuerzas físicas o mentales, o por defectos físicos o mentales, padezca una afección o se encuentre en un estado que se pueda estimar de naturaleza permanente, por el cual se halle imposibilitado para procurarse mediante un trabajo proporcionado a sus fuerzas, a sus capacidades, a su formación profesional u ocupación anterior, una remuneración superior al cincuenta porciento de la remuneración habitual que en la misma región perciba un trabajador sano del mismo sexo, semejante capacidad, igual categoría y formación profesional análoga.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 La pensión por invalidez se suspenderá cuando desaparezca el motivo que le dio origen. La Dirección de Pensiones queda facultada para mandar practicar los reconocimientos necesarios a los pensionistas cada vez que lo juzgue necesario; pero por regla general se llevarán a cabo cada seis meses. Cesará también la pensión cuando el pensionista vuelva a desempeñar cargo o empleo en las instituciones de la administración pública estatal, o municipal en su caso, o cualquier otra, siempre que se demuestre haber cesado la invalidez.
 
@@ -635,11 +635,11 @@ Cuando un pensionista por incapacidad física o mental recupere sus facultades, 
 
 En la concesión de pensiones por incapacidad física o mental transitoria no será necesario que el trabajador cause baja en el servicio, pues podrá otorgarse aunque esté disfrutando de la licencia temporal correspondiente.
 
+###### ARTÍCULO 68.
+
 *REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 *REFORMADO P.O. 31 DE OCTUBRE DE 2023*
-
-###### ARTÍCULO 68.
 
 Se establece un seguro de salud para la familia proporcionado por una institución de seguridad social en favor de los jubilados y pensionados por la Dirección de Pensiones, a fin de que reciban la asistencia médica, quirúrgica, farmacéutica y hospitalaria que sea necesaria en caso de enfermedad, derecho que se hace extensivo al cónyuge, concubina o concubino de cada derechohabiente. Para tal efecto, las instituciones de la administración pública estatal, o municipal en su caso, cubrirán las cuotas correspondientes.
 
@@ -689,9 +689,9 @@ Si al morir el trabajador tenía varias concubinas o concubinos, y éstos demues
 
 Se observará lo conducente, en el caso de beneficiarios del trabajador que hubiere desaparecido de su domicilio por más de un mes sin que se tengan noticias de su paradero.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Los trabajadores antes y después de ser pensionados, declararán por escrito ante la Dirección de Pensiones, cuál será su voluntad acerca de los deudos enumerados en el artículo 70 de esta Ley, a quienes al fallecer se concederá o se transmitirá la pensión, o gozarán de los beneficios que para ello se concede. No obstante este señalamiento, quien tenga derecho de alimentos de acuerdo con la ley civil, gozará de los beneficios de la pensión en la proporción que les corresponda.
 
@@ -879,9 +879,9 @@ Se exceptúa de lo anterior lo dispuesto en la fracción V del artículo 52 de l
 
 Los créditos respecto de los cuales la Dirección de Pensiones tenga el carácter de acreedora, cualquiera que sea su especie, prescribirán en diez años a contar de la fecha en que la propia Dirección pueda conforme a la ley, ejercitar sus derechos.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Las obligaciones de las instituciones de la administración pública estatal, o municipal en su caso, de aportar para el sostenimiento de los fondos las cantidades que esta Ley señala, serán imprescriptibles.
 
@@ -929,9 +929,9 @@ Al trabajador suspendido o cesado por imputársele la comisión de algún delito
 
 Si el trabajador separado del servicio, reingresare y quisiere que el tiempo durante el que trabajó con anterioridad se le compute para los efectos de esta Ley, reintegrarán en un plazo no mayor de 60 días a la Dirección de Pensiones, las cantidades que se le hubieran entregado, más los intereses a la taza que opere en el mercado, la cual será determinada por los grupos cotizadores. Si falleciere antes de concluir el reintegro, sus deudos conforme a esta Ley, tendrán derecho a la devolución de todos los descuentos que se les hubieren practicado, o bien a cubrir íntegramente los adeudos para disfrutar de la pensión, en los casos en que ésta proceda.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Cuando un trabajador contribuyente al fondo de pensiones falleciere, sin que los beneficiarios que esta Ley señala tengan derecho a pensión, la Dirección de Pensiones les entregará el importe de los descuentos hechos al mismo.
 
@@ -939,9 +939,9 @@ Cuando un trabajador contribuyente al fondo de pensiones falleciere, sin que los
 
 #### CAPITULO UNICO
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 Para el gobierno y administración de la Dirección de Pensiones habrá un órgano denominado Junta Directiva, la cual se compondrá de seis miembros; uno nombrado por el Gobernador del Estado; otro por la Secretaría de Finanzas; y otro por cada uno de los grupos cotizadores afiliados a la Dirección de Pensiones; así como por un Director General.
 
@@ -1097,9 +1097,9 @@ VI. Coordinar sus funciones con las que desempeñe la Junta Directiva y el Direc
 
 VII. Las demás que le confieran la presente Ley y los reglamentos respectivos.
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 El personal administrativo de la Dirección de Pensiones, así como los miembros que integran la Junta Directiva de la misma, serán los responsables por su desempeño en los términos establecidos por la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí; y la Ley de Responsabilidades Administrativas del Estado de San Luis Potosí, con independencia que de que, si durante su desempeño cometieren algún ilícito, serán sancionados además conforme a lo establecido en el Código Penal del Estado de San Luis Potosí.
 
@@ -1107,9 +1107,9 @@ El personal administrativo de la Dirección de Pensiones, así como los miembros
 
 #### CAPITULO UNICO
 
-*REFORMADO P.O. 05 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO P.O. 05 DE AGOSTO DE 2019*
 
 En las resoluciones tomadas por la Junta Directiva en las que se considere que se afectan intereses, la persona que se encuentra legitimada podrá recurrirlas en los términos que establece el Código Procesal Administrativo para el Estado San Luis Potosí o, en su caso, ocurrir directamente ante el Tribunal Estatal de Justicia Administrativa.
 
@@ -1117,17 +1117,17 @@ En las resoluciones tomadas por la Junta Directiva en las que se considere que s
 
 Para lo no previsto en esta Ley, la Junta Directiva de Pensiones resolverá las dudas que surjan, con la exacta observancia a las leyes civiles vigentes en el Estado y disposiciones administrativas aplicables.
 
-*ADICIONADA SU DENOMINACION, P.O. 13 DE OCTUBRE DE 2011*
-
 ### TITULO OCTAVO · DE LAS PENSIONES DE LOS TRABAJADORES DEL SISTEMA EDUCATIVO ESTATAL REGULAR SINDICALIZADOS
 
-*ADICIONADO CON LAS SECCIONES Y ARTICULOS QUE LO INTEGRAN, P.O. 13 DE OCTUBRE DE 2011*
+*ADICIONADA SU DENOMINACION, P.O. 13 DE OCTUBRE DE 2011*
 
 #### CAPITULO I · DE LAS PENSIONES
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
+*ADICIONADO CON LAS SECCIONES Y ARTICULOS QUE LO INTEGRAN, P.O. 13 DE OCTUBRE DE 2011*
 
 ###### ARTICULO 112.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Las disposiciones contenidas en este Titulo serán aplicables únicamente a los trabajadores adscritos al SEER, sindicalizados; y para sus efectos se entiende por:
 
@@ -1145,9 +1145,9 @@ II. Las pensiones serán incrementadas anualmente de acuerdo al porcentaje en qu
 
 Se exceptúa incluir cualquier otro concepto que no se haya cotizado en activo.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 114.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Se establece las siguientes pensiones para los trabajadores adscritos al SEER, sindicalizados:
 
@@ -1157,15 +1157,15 @@ II. Pensión por edad avanzada: a la que tienen derecho las y los trabajadores q
 
 III. Pensión por invalidez: a la que tiene derecho los trabajadores que sean declarados inválidos a causa del servicio o a consecuencia de éste, sea cual fuere el tiempo que hubieren contribuido al fondo, a menos que la incapacidad hubiere sido producida voluntariamente por el trabajador; y los trabajadores que sean declarados inválidos por causas ajenas a su cargo, empleo o comisión, si tienen por lo menos quince años de cotización y hubieren contribuido al fondo por ese mismo tiempo y si la invalidez no es intencional, ni consecuencia del abuso de bebidas alcohólicas, barbitúricos o estupefacientes.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 115.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Para los efecto de la fracción III del artículo anterior, la declaración de invalidez de un trabajador será hecha por peritos médicos designados por las instituciones de seguridad social correspondientes, y validados por la Junta Directiva de la Dirección de Pensiones; se considerará inválido el derechohabiente que por enfermedad o accidente no profesionales, por agotamiento de las fuerzas físicas o mentales, o por defectos físicos o mentales, padezca una afección o se encuentre en un estado que se pueda estimar de naturaleza permanente, por el cual se encuentre imposibilitado para procurarse mediante un trabajo proporcionado a sus fuerzas, a sus capacidades, a su formación, la remuneración habitual que en la misma región perciba un trabajador sano del mismo sexo, semejante capacidad, igual categoría y formación profesional análoga.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 116.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 La pensión por invalidez se suspenderá:
 
@@ -1175,29 +1175,29 @@ II. Cuando el pensionista se niegue injustificadamente a someterse a las investi
 
 III. Cuando el pensionista haya obtenido con engaños la pensión, o la causa de la invalidez sea preexistente al inicio de sus servicios al Gobierno del Estado.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 117.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Los trabajadores adscritos al SEER, sindicalizados que estén recibiendo o pretendan recibir la pensión por invalidez, están obligados a someterse a los tratamientos que se les prescriban para prevenir o curar su incapacidad, por la institución de seguridad social correspondiente.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 118.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Cuando un pensionista por incapacidad física o mental recupere sus facultades, el SEER, avisado oportunamente por la Dirección de Pensiones, tendrá la obligación de restituirle en su empleo, si continua apto para el mismo. En tanto no se restituya al trabajador en su empleo, o se le asigne otro en los términos de este artículo, seguirá percibiendo la pensión. En la concesión de pensiones por incapacidad física o mental transitoria, no será necesario que el trabajador cause baja en el servicio, pues podrá otorgarse aunque esté disfrutando de la licencia temporal correspondiente.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 119.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Se establece un seguro de salud para la familia, proporcionado por una institución de seguridad social, en favor de los jubilados y pensionados por la Dirección de Pensiones del Estado, a fin de que reciban la asistencia médica, quirúrgica, farmacéutica y hospitalaria que sea necesaria en caso de enfermedad; derecho que se hace extensivo al cónyuge, concubina, concubinario, e hijos del pensionado, de acuerdo a la normatividad vigente del Instituto Mexicano del Seguro Social. Para tal efecto, la administración pública estatal cubrirá las cuotas correspondientes.
 
 #### CAPITULO II · DE LAS PENSIONES A LOS FAMILIARES DE LOS TRABAJADORES
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 120.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Los familiares de los trabajadores adscritos al SEER, sindicalizados, que tiene derecho a pensión son:
 
@@ -1217,9 +1217,9 @@ IV. Los beneficiarios del trabajador, en activo y con derecho a pensión, que hu
 
 V. Los deudos de los trabajadores que habiéndose separado del servicio después de haber contribuido al fondo no menos de veinticinco años, hubiesen dejado su fondo.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 121.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Las pensiones a que se refiere el artículo anterior únicamente serán otorgadas a los deudos del trabajador en el orden y con las condiciones siguientes:
 
@@ -1253,9 +1253,9 @@ En caso de que dos o más interesados reclamen derecho a pensión como cónyuges
 
 Cuando un solicitante, ostentándose como cónyuge supérstite del trabajador o pensionado reclame un beneficio que ya se haya concedido a otra persona por otro concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio que sirvió de base para la concesión de la pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece, se le concederá pensión, la cual percibirá a partir de la fecha en que se reciba la sentencia señalada, sin que tenga derecho a reclamar a la Dirección, las cantidades cobradas por el primer beneficiario.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 122.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Los trabajadores adscritos al SEER, sindicalizados y los pensionados, declararán por escrito ante la Dirección, cuál será su voluntad acerca de los deudos enumerados en el artículo 121 de esta Ley, a quienes al fallecer se concederá o transmitirá la pensión, o gozarán de los beneficios que para ello se concede, debiendo señalar el porcentaje de la pensión y/o de los beneficios que le corresponderá a cada beneficiario. No obstante este señalamiento, quien tenga derecho de alimentos de acuerdo con la ley de la materia, gozará de los beneficios de la pensión en la proporción que le corresponda.
 
@@ -1271,9 +1271,9 @@ En caso de niñas, niños y adolescentes, cuando exista controversia entre quié
 
 Si el trabajador incluye en su escrito de designación de deudos personas diversas a las señaladas en el artículo 121 de esta Ley, la designación será nula únicamente en la párate conducente y se tendrá por no puesta.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 123.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Si un pensionado desapareciere de su domicilio por más de un mes sin que se tengan noticias de su paradero, quienes tuvieran derecho a la transmisión de la pensión podrán solicitar que se les transfiera con el carácter de provisional, en los términos del artículo 127 fracción VI de esta Ley, y con sólo la comprobación de la desaparición y de su parentesco, sin que sea necesario promover diligencias de declaración de ausencia. Si el pensionista llegare a presentarse tendrá derecho a recibir las diferencias entre el monto de la pensión y la parte entregada a sus beneficiarios. Si se comprueba el fallecimiento del pensionista, la transmisión tendrá el carácter de definitiva.
 
@@ -1281,23 +1281,23 @@ Si un pensionado desapareciere de su domicilio por más de un mes sin que se ten
 
 En caso del trabajador en activo y con derecho a pensión, que hubiere desaparecido de su domicilio por más de un mes sin que se tenga noticias de su paradero, el derechohabiente de aquél podrá solicitar que se le pague con el carácter de provisional la pensión, tan pronto presente la denuncia ante el Ministerio Público, se gire la orden de pesquisas, y demuestre su derecho a la pensión en los términos de la presente Ley; supuesto en el cual la Dirección de Pensiones queda relevada de responsabilidad alguna. Si el trabajador llegare a presentarse podrá recibir el pago de la pensión, descontando la parte entregada al beneficiario; o bien, de ser procedente, reintegrarse al servicio y seguir cotizando al fondo respectivo, descontándose la parte que se entregó al beneficiario. Una vez resueltas las diligencias que declaren la ausencia del trabajador o comprobado el fallecimiento del mismo, el pago del recurso tendrá el carácter de definitivo.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 124.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 El importe de las pensiones concedidas a deudos será otorgado a quien designe la autoridad judicial por sentencia que haya causado ejecutoria, en caso de que el trabajador en vida no hubiere hecho la declaración establecida en el artículo 122 de este Ordenamiento.
 
 #### CAPITULO III · DEL CÓMPUTO DEL TIEMPO DE SERVICIOS
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 125.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 El cómputo de los años de servicio de los trabajadores adscritos al SEER, sindicalizados, se hará conforme al calendario por el simple transcurso del tiempo, sin agregarse nada por el desempeño simultaneo de varios empleos, sean éstos los que fueren, y tomándose en consideración sólo el tiempo de servicios efectivamente cotizados a la Dirección de Pensiones.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 126.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 La separación por licencia sin goce de sueldo solo se computará como tiempo de servicios en los siguientes casos:
 
@@ -1309,9 +1309,9 @@ En todo caso, para poder ser computables tales licencias, se requerirá que el t
 
 #### CAPITULO IV · DEL MONTO DE LAS PENSIONES
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 127.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 El monto de las pensiones a los trabajadores adscritos al SEER, sindicalizados, se fijará como sigue:
 
@@ -1399,9 +1399,9 @@ IX. Cuando fallezca un trabajador que haya pasado a ser pensionista por haber si
 
 X. Cuando fallezca un trabajador que hubiere pasado a ser pensionista por invalidez ajena al servicio, sus familiares recibirán únicamente el importe de seis meses de pensión que venía disfrutando, y no tendrán derecho a gratificación anual.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 128.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 La cantidad que servirá para la determinación de las cuantías de las pensiones a que se refiere esta Ley, estará constituida por el valor presente del promedio del salario cotizado ante la Dirección de Pensiones en los últimos diez años de servicio; excepto las pensiones establecidas en las fracciones IV y VI del artículo 127 de este Ordenamiento, que serán del cien por ciento del último salario base cotizado; y todas las pensiones serán incrementadas anualmente en el mes de febrero de acuerdo al porcentaje en que se aumente el salario mínimo, conforme a la publicación realizada en el Diario Oficial de la Federación, en el mes de diciembre.
 
@@ -1415,9 +1415,9 @@ Esta gratificación no formará parte del pago de la pensión a los derechohabie
 
 #### CAPITULO V · EXTINCIÓN DE LAS PENSIONES Y PREESCRIPCION DE LAS OBLIGACIONES
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 129.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 El derecho a disfrutar de pensión se pierde por resolución judicial de autoridad competente, que expresamente así lo determine.
 
@@ -1429,9 +1429,9 @@ II. Cuando el derechohabiente asiente hechos e información falsa en los formato
 
 Para la aplicación de este artículo, la Dirección de Pensiones, con audiencia del interesado, procederá a la respectiva revisión y, en su caso, denunciara los hechos al Ministerio Público para los efectos que procedan, debiendo suspenderse el pago de la pensión hasta en tanto la autoridad judicial y/o administrativa correspondiente, determine si procede o no la pérdida del derecho a recibir el pago de la pensión en forma definitiva.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 130.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 El derecho a disfrutar pensión concluye:
 
@@ -1445,9 +1445,9 @@ b) Si el hijo se encuentra estudiando en instituciones de educación media super
 
 II. Para el cónyuge supérstite si vuelve a contraer nupcias o viviera en concubinato.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 131.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 El cónyuge supérstite de un pensionista sólo percibirá pensión cuando se encuentre en cualquiera de los siguientes supuestos, a la fecha en que ocurra el deceso del pensionista:
 
@@ -1457,55 +1457,55 @@ II. Dependa económicamente de la pensión, y
 
 III. Cuando tenga más de sesenta y cinco años de edad.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 132.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 La dependencia económica se acreditará mediante instrumentos, estudios y/o procedimientos que establezca la propia Dirección de Pensiones, en coordinación con la Junta Directiva.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 133.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Los divorciados no tendrán derecho a la pensión del que haya sido su cónyuge, a menos que el cónyuge hubiese sido condenado a pagarle alimentos; derecho que perderá al contraer nuevas nupcias o si viviere en concubinato.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 134.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Las pensiones caídas, la devolución de descuentos, los intereses y cualquier prestación a cargo del fondo cotizado ante la Dirección de Pensiones, que no se cobren dentro de los tres años siguientes a la fecha en que hubieren sido exigibles, prescribirán a favor del fondo del sector; excepto cuando los trabajadores que se separen del servicio después de haber contribuido no menos de veinticinco años al fondo, cuando cumplan la edad pensionable. En este caso, se les otorgará la pensión a la que tuvieren derecho según el tiempo contribuido al fondo, siempre que hubieren dejado al separarse, la totalidad de los descuentos que por razón de su cargo se les hayan hecho, y paguen la actualización de sus aportaciones de acuerdo al Índice Nacional de Precios al Consumidor, y la tasa de interés que se cobre por concepto de los préstamos quirografarios.
 
 Se exceptúan además las disposiciones establecidas en el Reglamento correspondiente.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 135.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Los créditos respecto de los cuales la Dirección de Pensiones tenga el carácter de acreedora, cualquiera que sea su especie, prescribirán en diez años a contar de la fecha en que la propia Dirección pueda, conforme a la ley ejercitar sus derechos.
 
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 136.
+
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
 
 Las obligaciones de la administración pública estatal de aportar para el sostenimiento de los fondos las cantidades que esta Ley señala, serán imprescriptibles.
 
-*ADICIONADO, CON LOS ARTICULOS Y CAPITULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
-
 ### TITULO NOVENO · DE LAS PENSIONES DE LOS TRABAJADORES DEL SUBSISTEMA, DE TELESECUNDARIA, ADSCRITOS A LA SECRETARIA DE EDUCACION DE GOBIERNO DEL ESTADO, SINDICALlZADOS
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
+*ADICIONADO, CON LOS ARTICULOS Y CAPITULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 #### CAPITULO I · DE LAS PENSIONES
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 137.
 
-Las disposiciones contenidas en este Título serán aplicables a los trabajadores del Subsistema de Telesecundaria, adscritos a la Secretaría de Educación del Gobierno del Estado, sindicalizados, que inicien a trabajar y a cotizar a la Dirección de Pensiones a la entrada en vigor del presente Decreto.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
+Las disposiciones contenidas en este Título serán aplicables a los trabajadores del Subsistema de Telesecundaria, adscritos a la Secretaría de Educación del Gobierno del Estado, sindicalizados, que inicien a trabajar y a cotizar a la Dirección de Pensiones a la entrada en vigor del presente Decreto.
+
 ###### ARTICULO 138.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Se establecen las siguientes pensiones para los trabajadores del Subsistema de Telesecundaria:
 
@@ -1519,9 +1519,9 @@ II. Pensión por edad avanzada: a la que tienen derecho las y los trabajadores q
 
 III. Pensión por invalidez: a la que tienen derecho los trabajadores que sean declarados inválidos a causa del servicio o a consecuencia de éste, sea cual fuere el tiempo qué hubieren contribuido al fondo, a menos que la incapacidad hubiere sido producida voluntariamente por el trabajador; y los trabajadores que sean declarados inválidos por causas ajenas a su cargo, empleo o comisión, si tienen por lo menos trece años de cotización y hubieren contribuido al fondo por ese mismo tiempo y si la invalidez no es intencional, ni consecuencia del abuso de bebidas alcohólicas, barbitúricos o estupefacientes.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 139.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Para los efecto de la fracción III del artículo anterior, la declaración de invalidez de un trabajador será hecha por peritos médicos designados por las instituciones de seguridad social correspondientes, y validados por la Junta Directiva de la Dirección de Pensiones; se considerará inválido el derechohabiente que por enfermedad o accidente no profesionales, por agotamiento de las fuerzas físicas o mentales, o por defectos físicos o mentales, padezca una afección o se encuentre en un estado que se pueda estimar de naturaleza permanente, por el cual se encuentre imposibilitado para procurarse mediante un trabajo proporcionado a sus fuerzas, a sus capacidades, a su formación, la remuneración habitual que en la misma región perciba un trabajador sano del mismo sexo, semejante capacidad, igual categoría y formación profesional análoga.
 
@@ -1533,9 +1533,9 @@ El carácter temporal de la invalidez se establecerá cuando médicamente se det
 
 El dictamen definitivo considerará el estado de invalidez de naturaleza permanente, cuando médicamente se establezca la imposibilidad de mejoría y recuperación de la capacidad para el trabajo, de tal forma se apegará a lo estipulado en los términos y forma, en relación a los años de cotización y edad del trabajador conforme la tabla de esta Ley y las contenidas en el reglamento del sector.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 140.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 La pensión por invalidez se suspenderá:
 
@@ -1545,31 +1545,31 @@ II. Cuando el pensionista se niegue injustificadamente a someterse a las investi
 
 III. Cuando el pensionista haya obtenido con engaños la pensión, o la causa de la invalidez sea preexistente al inicio de sus servicios al Gobierno del Estado.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 141.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Los trabajadores adscritos al subsistema de telesecundaria sindicalizados que estén recibiendo o pretendan recibir la pensión por invalidez, están obligados a someterse a los tratamientos que se les prescriban para prevenir o curar su incapacidad, por la institución de seguridad social correspondiente.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 142.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Cuando un pensionista por incapacidad física o mental recupere sus facultades, la Secretaría de Educación de Gobierno del Estado, avisada oportunamente por la Dirección de Pensiones, tendrá la obligación de restituirle en su empleo si continua apto para el mismo. En tanto no se restituya al trabajador en su empleo, o se le asigne otro en los términos de este artículo, percibirá salario por parte de la dependencia, sustituyendo la pensión. En la concesión de pensiones por incapacidad física o mental transitoria, no será necesario que el trabajador cause baja en el servicio, pues podrá otorgarse aunque esté disfrutando de la licencia temporal correspondiente.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 143.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Se establece un seguro de salud para la familia, proporcionado por una institución de seguridad social, a favor de los jubilados y pensionados por la Dirección de Pensiones del Estado, a fin de que reciban la asistencia médica, quirúrgica, farmacéutica y hospitalaria que sea necesaria en caso de enfermedad; derecho que se hace extensivo al cónyuge, concubina, concubinario, e hijos del pensionado, de acuerdo a la normatividad vigente del Instituto Mexicano del Seguro Social. Para tal efecto, la administración pública estatal cubrirá las cuotas correspondientes.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
-
 #### CAPITULO II · DEL MONTO DE LAS PENSIONES
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTÍCULO 144.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 El monto de las pensiones que se entregarán a los trabajadores, será de la manera siguiente:
 
@@ -1651,9 +1651,9 @@ X. Cuando fallezca un trabajador que haya pasado a ser pensionista por haber sid
 
 XI. Cuando fallezca un trabajador que hubiere pasado a ser pensionista por invalidez ajena al servicio, sus familiares recibirán únicamente el importe de seis meses de la pensión que venía disfrutando.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 145.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 La cantidad que servirá para la determinación de las cuantías de las pensiones a que se refiere este Título, estará constituida por el monto del último salario base percibido por el trabajador y ésta será actualizada anualmente en el mes de febrero, conforme al índice nacional de precios al consumidor correspondiente al año anterior, sobre los conceptos que se hayan cotizado a la Dirección de Pensiones.
 
@@ -1663,13 +1663,13 @@ Cuando fueren varios los beneficiarios de una pensión y alguno de ellos perdier
 
 Los derechohabientes pensionados y jubilados tendrán derecho al aguinaldo establecido en el reglamento de cada grupo cotizador; en lo concerniente al incremento de sus montos, éste se generará acorde a los mecanismos de inversión que efectúe el sector.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
-
 #### CAPITULO III · DE LAS PENSIONES A LOS FAMILIARES DE LOS TRABAJADORES
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 146.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Los familiares de los trabajadores adscritos al Subsistema de Telesecundaria sindicalizados, que tienen derecho a pensión son:
 
@@ -1683,9 +1683,9 @@ IV. Los deudos de los trabajadores que habiéndose separado del servicio despué
 
 V. Los beneficiarios del trabajador en activo y con derecho a pensión, que hubiere desaparecido por más de un mes sin que se tengan noticias de su paradero, de acuerdo a los requisitos y condiciones establecidas en la presente Ley.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 147.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Las pensiones a que se refiere el artículo anterior únicamente serán otorgadas a los deudos del trabajador, en el orden y con las condiciones siguientes:
 
@@ -1713,9 +1713,9 @@ En caso de que dos o más interesados reclamen derecho a pensión como cónyuges
 
 Cuando un solicitante, ostentándose como cónyuge supérstite del trabajador o pensionado, reclame un beneficio que ya se haya concedido a otra persona por otro concepto, sólo se revocará el anteriormente otorgado si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio que sirvió de base para la concesión de la pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece se le concederá pensión, la cual percibirá a partir de la fecha en- que se reciba la sentencia señalada, sin que tenga derecho a reclamar a la Dirección, las cantidades cobradas por el primer beneficiario.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 148.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Los trabajadores adscritos al Subsistema de Telesecundaria sindicalizados y los pensionados, declararán por escrito ante la Dirección, cuál será su voluntad acerca de los deudos enumerados en el artículo 147 de esta Ley, a quienes al fallecer se concederá o transmitirá la pensión, o gozarán de los beneficios que para ello se conceden, debiendo señalar el porcentaje de la pensión y/o de los beneficios que le corresponderá a cada beneficiario. No obstante este señalamiento, quien tenga derecho de alimentos de acuerdo con la ley de la materia, gozará de los beneficios de la pensión en la proporción que le corresponda.
 
@@ -1731,33 +1731,33 @@ En caso de niñas, niños y adolescentes, cuando exista controversia entre quié
 
 Si el trabajador incluye en su escrito de designación de deudos, personas diversas a las señaladas en el artículo 147 de esta Ley, la designación será nula, únicamente en la parte conducente, y se tendrá por no puesta.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 149.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Si un trabajador pensionado desapareciere de su domicilio por más de un mes sin que se tengan noticias de su paradero, quienes tuvieran derecho a la transmisión de la pensión podrán solicitar que se les transfiera con el carácter de provisional en los términos del artículo 146 fracción V, de esta Ley, y con sólo la comprobación de la desaparición y de su parentesco, sin que sea necesario promover diligencias de declaración de ausencia. Si el pensionista llegare a presentarse, tendrá derecho a recibir las diferencias entre el monto de la pensión y la parte entregada a sus beneficiarios. Si se comprueba el fallecimiento del pensionista, la transmisión tendrá el carácter de definitiva.
 
 En el caso del trabajador en activo y con derecho a pensión, que hubiere desaparecido de su domicilio por más de un mes sin que se tenga noticias de su paradero, el derechohabiente de aquél podrá solicitar que se le pague con el carácter de provisional la pensión, tan pronto presente la denuncia ante el Ministerio Público, se gire la orden de pesquisas y demuestre su derecho a la pensión en los términos de la presente Ley; supuesto en el cual la Dirección de Pensiones queda relevada se responsabilidad alguna. Si el trabajador llegare a presentarse podrá recibir el pago de la pensión, descontando la parte entregada al beneficiario; o bien, de ser procedente, reintegrarse al servicio y seguir cotizando al fondo respectivo, descontándose la parte que se entregó al beneficiario. Una vez resueltas las diligencias que declaren la ausencia del trabajador o comprobado el fallecimiento del mismo, el pago del recurso tendrá .el carácter de definitivo.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 150.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 El importe de las pensiones concedidas a deudos será otorgado a quien designe la autoridad judicial por sentencia que haya causado ejecutoria, en caso de que el trabajador en vida no hubiere hecho la declaración establecida en el artículo 148 de este Ordenamiento.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
-
 #### CAPITULO IV · DEL CÓMPUTO DEL TIEMPO DE SERVICIOS
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 151.
 
-El cómputo de los años de servicio de los trabajadores adscritos al Subsistema de Telesecundaria sindicalizados, se hará conforme al calendario por el simple transcurso del tiempo, sin agregarse nada por el desempeño simultáneo de varios empleos, sean éstos los que fueren, y tomándose en consideración sólo el tiempo de servicios efectivamente cotizados a la Dirección de Pensiones.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
+El cómputo de los años de servicio de los trabajadores adscritos al Subsistema de Telesecundaria sindicalizados, se hará conforme al calendario por el simple transcurso del tiempo, sin agregarse nada por el desempeño simultáneo de varios empleos, sean éstos los que fueren, y tomándose en consideración sólo el tiempo de servicios efectivamente cotizados a la Dirección de Pensiones.
+
 ###### ARTICULO 152.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 La separación por licencia sin goce de sueldo sólo se computará como tiempo de servicios en los siguientes casos:
 
@@ -1767,15 +1767,15 @@ II. Cuando las licencias sean concedidas por un periodo de hasta seis meses.
 
 En todo caso, para poder ser computables tales licencias, se requerirá que el trabajador siga cubriendo al fondo correspondiente, las aportaciones que sobre su sueldo corresponda aplicar, así como las estipuladas por los artículos 22 y 23 de esta Ley, durante todo el tiempo que comprenda Ia licencia.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
-
 #### CAPITULO V · EXTINCION DE LAS PENSIONES Y PREESCRIPCION
+
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 DE LAS OBLIGACIONES
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 153.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 El derecho a disfrutar de pensión se pierde por resolución judicial de autoridad competente, que expresamente así lo determine.
 
@@ -1787,9 +1787,9 @@ II. Cuando el derechohabiente asiente hechos e información falsa en los formato
 
 Para la aplicación de este artículo, la Dirección de Pensiones, con anuencia del interesado, procederá a la respectiva revisión y, en su caso, denunciará los hechos al Ministerio Público para los efectos que procedan, debiendo suspenderse el pago de la pensión hasta en tanto la autoridad judicial y/o administrativa correspondiente, determine si procede o no la pérdida del derecho a recibir el pago de la pensión en forma definitiva.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 154.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 El derecho a disfrutar pensión concluye:
 
@@ -1805,9 +1805,9 @@ II. Para el cónyuge supérstite si vuelve a contraer nupcias o viviera en concu
 
 III. Para el concubino o concubina supérstite cuando contraiga nupcias o viviera en concubinato.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 155.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 EI cónyuge, concubino o concubina supérstite de un pensionista, sólo percibirá pensión cuando se encuentre en los siguientes supuestos, a la fecha en que ocurra el deceso del pensionista:
 
@@ -1817,63 +1817,63 @@ II. Dependa económicamente de la pensión, y
 
 III. Cuando tenga más de sesenta y cinco años de edad.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 156.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 La dependencia económica se acreditará mediante los instrumentos, estudios y/o procedimientos que establezca la propia Dirección de Pensiones, en coordinación con la Junta Directiva.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 157.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Los divorciados no tendrán derecho a la pensión del que haya sido su cónyuge, a menos que el cónyuge hubiese sido condenado a pagarle alimentos; derecho que perderá al contraer nuevas nupcias o si viviere en concubinato.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 158.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Las pensiones caídas, la devolución de descuentos, los intereses y cualquier prestación a cargo del fondo cotizado ante la Dirección de Pensiones, que no se cobren dentro de los tres años siguientes a la fecha en que hubieren sido exigibles, prescribirán a favor del fondo del sector; excepto cuando los trabajadores que se separen del servicio después de haber contribuido no menos de dieciocho años al fondo, y que no cumplan la edad pensionable; cuando cumplan la edad pensionable se les otorgará la pensión a la que tuvieren derecho según el tiempo contribuido al fondo, siempre que hubieren dejado al separarse, la totalidad de los descuentos que por razón de su cargo se les hayan hecho.
 
 Se exceptúan además las disposiciones establecidas en el Reglamento correspondiente.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 159.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Los créditos respecto de los cuales la Dirección de Pensiones tenga el carácter de acreedora, cualquiera que sea su especie, prescribirán en diez años a contar de la fecha en que la propia Dirección pueda, conforme a la ley, ejercitar sus derechos.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 160.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Las obligaciones de la administración pública estatal de aportar para el sostenimiento de los fondos las cantidades que esta Ley señala, serán imprescriptibles.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
-
 #### CAPITULO VI · DE LOS GASTOS DE FUNERAL
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 161.
 
-Los beneficiarios de los trabajadores pensionistas fallecidos, tendrán derecho al otorgamiento de un préstamo hasta por el importe de ciento veinte días de la pensión, para gastos de funeral, con cargo al fondo del sector.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+
+Los beneficiarios de los trabajadores pensionistas fallecidos, tendrán derecho al otorgamiento de un préstamo hasta por el importe de ciento veinte días de la pensión, para gastos de funeral, con cargo al fondo del sector.
 
 ###### ARTICULO 162.
 
-La Dirección de Pensiones entregará a los familiares del extinto la cuota a que se refiere el artículo anterior, previa presentación del certificado de "defunción y documentos con los que comprueben haberse encargado del sepelio, aunque no se comprobara el monto total señalado en el artículo anterior.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+
+La Dirección de Pensiones entregará a los familiares del extinto la cuota a que se refiere el artículo anterior, previa presentación del certificado de "defunción y documentos con los que comprueben haberse encargado del sepelio, aunque no se comprobara el monto total señalado en el artículo anterior.
 
 ###### ARTICULO 163.
 
-Si no hubiere parientes, la Dirección de Pensiones se encargará de la inhumación con cargo al fondo del-sector telesecundaria, limitando los gastos correspondientes al importe de la cuota establecida en el artículo 161 de esta Ley.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
+Si no hubiere parientes, la Dirección de Pensiones se encargará de la inhumación con cargo al fondo del-sector telesecundaria, limitando los gastos correspondientes al importe de la cuota establecida en el artículo 161 de esta Ley.
+
 ###### ARTICULO 164.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 Cuando los familiares del pensionista fallecido reciban su pensión, de la misma se les descontara el importe de los gastos de funeral que se hayan pagado.
 

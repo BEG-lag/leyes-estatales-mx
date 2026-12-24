@@ -673,9 +673,9 @@ IX. Conocer los resultados de las valuaciones actuariales y, en su caso, propone
 
 X. Las demás que establezca esta Ley y sus Reglamentos.
 
-*REFORMADO DECRETO 94, 28 MAYO 2022*
-
 ###### Artículo 48.
+
+*REFORMADO DECRETO 94, 28 MAYO 2022*
 
 Atribuciones de la persona titular de la Dirección General del Instituto
 

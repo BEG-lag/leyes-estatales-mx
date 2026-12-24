@@ -118,9 +118,9 @@ Esta ley se interpretará aplicando cualquier método de interpretación jurídi
 
 Como consecuencia de su personalidad jurídica propia, la Dirección de Pensiones podrá celebrar toda clase de actos y contratos propios de su fin social y defender sus derechos ante los tribunales o fuera de ellos, ejercitando, en su caso, las acciones judiciales que le competan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las entidades y organismos señalados en el artículo 2º de esta ley deberán remitir a la Dirección de Pensiones quincenalmente, una relación del personal sujeto a las cuotas y aportaciones que esta ley establece como obligatorias; asimismo proporcionarán la siguiente información:
 
@@ -140,15 +140,15 @@ IV. Informar si alguno de los pensionados se encuentra en los supuestos de incom
 
 Las entidades y organismos proporcionarán los datos y documentos que la Dirección de Pensiones les solicite en relación a las funciones que les señala esta ley.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las entidades y organismos estarán obligados a inscribir a sus trabajadores en la Dirección de Pensiones y proporcionar a la misma, los informes y documentos que se les solicite con relación a la aplicación de este ordenamiento.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 8º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 A efecto de hacer más rápido y expedito el trámite de las prestaciones establecidas por esta ley, la Dirección de Pensiones formulará el censo general de trabajadores, en el que se registrarán las altas y bajas que ocurran, con el objeto de que sirva de base para efectuar las liquidaciones de las cuotas de los trabajadores y de las aportaciones que las entidades u organismos deben cubrir.
 
@@ -162,9 +162,9 @@ El Periódico Oficial del Gobierno del Estado hará gratuitamente las publicacio
 
 ##### SECCIÓN SEGUNDA · DEL PATRIMONIO DE LA DIRECCIÓN DE PENSIONES
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 11°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El patrimonio de la Dirección de Pensiones se constituirá:
 
@@ -202,9 +202,9 @@ Cada Cuenta Institucional deberá ser destinada únicamente a cubrir las pension
 
 La administración, disposición y control, de las Cuentas Institucionales estará a cargo de la Junta de Gobierno con la colaboración del Director General, la supervisión a cargo de Comités de Administración; se integrará un Comité por cada una de las Cuentas Institucionales, en los términos previstos por el artículo 28 de esta ley.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 11 BIS.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Respecto a las prestaciones de que trata el artículo 46 de la presente ley, las entidades, los organismos y los trabajadores afiliados al régimen de cuentas individuales de la Dirección de Pensiones, aportarán obligatoriamente a ésta, las cantidades siguientes:
 
@@ -226,17 +226,17 @@ La Dirección de Pensiones se considera de acreditada solvencia y no está oblig
 
 No se podrá disponer, en ningún caso y por ninguna autoridad, del patrimonio de la Dirección de Pensiones, ni a título de préstamo reintegrable, para fines o propósitos distintos a los previstos por esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JULIO DE 2022*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JULIO DE 2022*
 
 Las entidades y organismos que se mencionan en el artículo 2° de esta ley no adquirirán derecho alguno, ni individual, ni colectivo, sobre el fondo global o patrimonio de la Dirección de Pensiones. El trabajador sólo adquirirá derechos a recibir los beneficios, así como sobre su Cuenta Individual en los términos de esta ley.
 
 En ningún caso, y bajo ninguna circunstancia las Cuentas Institucionales de cada uno de los organismos o entidades aportantes responderán de manera solidaria por los compromisos u obligaciones financieras, jurisdiccionales o cualquier otra, en las que incurran las demás.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 15º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las aportaciones de las entidades y organismos y las cuotas de los trabajadores previstas en el artículo 11 y 11 BIS, serán entregadas al Director General, dentro de los cinco días siguientes a la fecha del pago de los sueldos de los trabajadores, sin perjuicio de lo previsto en el último párrafo de la fracción IV del artículo 11 de esta ley.
 
@@ -254,9 +254,9 @@ Los trabajadores que desempeñen dos o más empleos sujetos a la presente ley, c
 
 Todo acto, contrato, convenio, documento o instrumento jurídico, cualquiera que sea su denominación, que implique obligación o derecho, inmediato o eventual, para la Dirección de Pensiones, deberá ser registrado en su contabilidad.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 18º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Dirección de Pensiones publicará trimestralmente los Avances de Gestión Financiera, en los términos de las disposiciones aplicables.
 
@@ -274,9 +274,9 @@ El Gobierno del Estado designará y cubrirá los honorarios de un auditor que su
 
 Las entidades y organismos mencionados en el artículo 2° de esta ley, podrán revisar el informe general de su situación financiera en los portales de transparencia de la Dirección de Pensiones que para tales efectos se publicará de manera trimestral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 20º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las dependencias y entidades a que se refiere el artículo 2° de esta ley, están obligadas a efectuar los descuentos derivados de los préstamos, de los sueldos de los trabajadores que de ellos dependan. Los descuentos de que se trata, serán remitidos a la Dirección de Pensiones, dentro de los cinco días siguientes a la fecha en que hayan sido descontados, sin perjuicio de pagar los intereses moratorios a razón de 1.5 veces la tasa de interés interbancaria de equilibrio (TIIE) vigente al momento del incumplimiento, sobre saldos insolutos que rija en el mercado.
 
@@ -284,9 +284,9 @@ La Dirección de Pensiones estará obligada a efectuar los descuentos derivados 
 
 ##### SECCIÓN TERCERA · DE LA INVERSIÓN Y GASTOS DE LA DIRECCIÓN DE PENSIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JULIO DE 2022) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 21°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JULIO DE 2022) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Dirección de Pensiones ejercerá, con cargo a las Cuentas Institucionales en la proporción que corresponda, los sueldos de su personal y gastos ordinarios y extraordinarios entre los que se incluye la adquisición de materiales y suministros, servicios generales, la adquisición y mantenimiento de bienes intangibles, muebles e inmuebles y la conservación o construcción de bienes intangibles, muebles e inmuebles que acuerde su Junta de Gobierno como parte de su patrimonio. Para cada cuenta institucional el monto de los gastos ordinarios y extraordinarios no deberá exceder del equivalente al máximo entre el 1.5% de la nómina integrada del personal activo afiliado y el 1.5% de la nómina de pensionados a cargo de cada cuenta institucional de la Dirección de Pensiones. Este porcentaje se destinará a los gastos de operación de la Dirección de Pensiones.
 
@@ -392,9 +392,9 @@ XVI. Autorizar la creación de comités o subcomités técnicos especializados, 
 
 XVII. Las demás que les confiera esta ley, sus reglamentos y la Ley de Entidades Paraestatales del Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 26°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Junta de Gobierno de la Dirección de Pensiones sesionará de manera ordinaria cuando menos una vez por mes y extraordinariamente cuando fuere necesario previa convocatoria de su Presidente. Las sesiones serán válidas con la asistencia de la mitad más uno de sus miembros. Los acuerdos y resoluciones de la Junta de Gobierno, serán válidas y obligan a las instituciones aportantes cuando sean acordadas por la simple mayoría.
 
@@ -814,9 +814,9 @@ Los beneficios que establece esta ley se proporcionarán de acuerdo con las posi
 
 En caso de que la Dirección de Pensiones reciba solicitudes para gozar de los beneficios que esta ley establece, excepción hecha de las relativas a pensiones y gastos de funeral, y no esté en condiciones financieras de concederlas, acordadas que sean de conformidad dichas peticiones, se sujetará su otorgamiento cuando ello sea posible, al orden en que fueron presentadas.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022*
 
 En caso de que los recursos del fondo global de la Dirección de Pensiones no bastaren para cubrir los beneficios que esta ley establece, el déficit, cualquier que sea su monto incluidos los gastos de administración, será cubierto por las entidades u organismos donde presten o prestaron sus servicios los trabajadores descritos en el artículo 2 de esta Ley, en la proporción que a cada uno corresponda, de acuerdo con la plaza que hubiere desempeñado el trabajador y que originó el beneficio de la pensión.
 
@@ -826,9 +826,9 @@ Las aportaciones antes referidas deberán ser enteradas a la Dirección de Pensi
 
 Para que el trabajador o sus beneficiarios puedan disfrutar de los beneficios que establece esta ley, es indispensable que aquél se encuentre al corriente en sus cuotas y aportaciones a la Dirección de Pensiones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 53°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Cuando por cualquier motivo no imputable al trabajador, no se hubieren hecho a éste los descuentos correspondientes o se hubiesen realizado de manera incompleta, las entidades u organismos correspondientes a que se refiere el artículo 2 de esta ley, con cargo a su patrimonio enterarán a la Dirección de Pensiones los montos correspondientes.
 
@@ -838,9 +838,9 @@ En todo caso, la entidad aportante responsable aportará las cantidades omitidas
 
 Para los efectos del presente artículo el monto de las cuotas y aportaciones a enterar se realizará en la forma y términos que para tales efectos determine la Dirección de Pensiones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 54°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los trabajadores que por cualquier causa no perciban íntegramente su salario y que no encuadren en los supuestos contenidos en los artículos 53 y 55 de esta ley, podrán continuar disfrutando de las prestaciones que esta ley otorga, si cubren oportunamente la totalidad de las cuotas y aportaciones que les corresponda.
 
@@ -868,9 +868,9 @@ La percepción de los beneficios del seguro del maestro o de cualquier otro segu
 
 Es nula toda enajenación, cesión o gravamen de las pensiones que esta ley establece. Aquellas que estuvieran siendo devengadas o las futuras, serán además inembargables, a menos que se trate de resolución judicial expedida con motivo de la obligación de ministrar alimentos o que se trate de adeudos contraídos con la Dirección de Pensiones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 58°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Dirección de Pensiones, podrá deducir descuentos derivados de adeudos contraídos por el pensionado con dicha entidad o por pagos hechos en exceso o indebidos por ésta, distintos a los préstamos, siempre y cuando estos no sobrepasen el 30% del monto mensual de las pensiones.
 
@@ -882,9 +882,9 @@ Se podrán hacer retenciones, descuentos o deducciones de las pensiones, por ade
 
 Tendrán derecho de preferencia para el pago sobre cualquier otro adeudo aquellos generados por concepto de pensiones alimenticias, y en los que la Dirección de Pensiones funja como acreedor.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 59º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para los efectos del otorgamiento de las prestaciones que esta ley establece, la edad de los trabajadores y pensionados y el parentesco con sus beneficiarios, se acreditarán en los términos de la legislación civil o familiar. La dependencia económica de los ascendientes, respecto de los trabajadores y pensionados, así como el concubinato se acreditará mediante información testimonial en vía de jurisdicción voluntaria y sentencia definitiva.
 
@@ -892,9 +892,9 @@ Para los efectos del otorgamiento de las prestaciones que esta ley establece, la
 
 Los trabajadores que tengan derecho a dos o más de las pensiones, por derechos propios, a que se refiere la presente ley, se les otorgará solamente una de ellas, a elección del propio trabajador.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 61º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el efecto de disfrutar de los beneficios que esta ley establece, la antigüedad del trabajador que cause alta a la Dirección de Pensiones se computará únicamente a partir de la fecha en que inició el pago de sus cotizaciones o, en su caso, previa solicitud del trabajador que preste y haya prestado sus servicios en alguna o algunas de las entidades u organismos a que se refiere el artículo 2° de esta ley, la Dirección de Pensiones podrá reconocer su antigüedad previa resolución judicial y pago, en una sola exhibición, del capital constitutivo que garantice el cumplimiento de las prestaciones a que se hace o hará acreedor por el reconocimiento de la antigüedad.
 
@@ -910,9 +910,9 @@ La parte del capital constitutivo que deberá depositarse en el fondo global ser
 
 No procederá el reconocimiento de la antigüedad a que se refiere este artículo, cuando de manera previsible éste pueda comprometer el equilibrio financiero de la Dirección de Pensiones o la calidad de sus servicios.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 62°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las pensiones establecidas en esta ley solamente serán incompatibles, con otras o con el desempeño de cualquier cargo, comisión o empleo remunerado cuando se actualicen los siguientes supuestos:
 
@@ -928,9 +928,9 @@ Las disposiciones de este artículo no serán aplicables a los programas laboral
 
 En caso de existir incompatibilidad de las pensiones que esté recibiendo el pensionado o pensionista, éstas serán suspendidas, y solo podrá disfrutar nuevamente del pago de la pensión una vez que desaparezca la incompatibilidad determinada y se reintegren las mismas indebidamente recibidas, en los términos de esta Ley.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 63°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Sin perjuicio de lo establecido en el artículo que antecede, la percepción de cualquier pensión establecida en esta ley es compatible con:
 
@@ -974,15 +974,15 @@ Las pensiones serán cobradas mensualmente a la Dirección de Pensiones por los 
 
 En este último caso, los apoderados deberán presentar la documentación que les acredite con este carácter, la cual deberá ser renovada cada seis meses.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 67°.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El monto de las rentas vitalicias provenientes de las cuentas individuales se incrementará anualmente en el mismo porcentaje en que aumente la Unidad de Medida y Actualización.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 68º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El monto de las pensiones bajo el régimen de fondo global se incrementará en el mismo porcentaje en que se incrementen el sueldo tabular y/o base del personal activo, según corresponda.
 
@@ -994,15 +994,15 @@ Cuando el trabajador desempeñe simultáneamente varios empleos, el cómputo se 
 
 ##### SECCIÓN SEGUNDA · DE LAS PENSIONES DE RETIRO POR EDAD Y ANTIGUEDAD EN EL SERVICIO
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 70°.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Tienen derecho a recibir la pensión de retiro por edad y antigüedad en el servicio aquellos trabajadores que cuenten con al menos 30 años de servicio y 65 años de edad.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022*
 
 El monto de la pensión de retiro por edad y antigüedad en el servicio será la renta vitalicia que se calcule a la fecha de la solicitud de pensión, tomando en consideración el saldo acumulado en la subcuenta de aportaciones obligatorias a que se refiere el artículo 88, y sujeta a lo establecido en el artículo 91, de esta ley.
 
@@ -1018,9 +1018,9 @@ La pensión garantizada por retiro por edad y antigüedad en el servicio será e
 
 ##### SECCIÓN TERCERA · DE LAS PENSIONES POR RETIRO ANTICIPADO
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022*
 
 Los trabajadores que tengan cuando menos 60 años de edad y al menos 15 años de cotizar al sistema pensionario previsto en esta ley, tendrán derecho a recibir la pensión por retiro anticipado.
 
@@ -1090,9 +1090,9 @@ Antigüedad | Porcentaje
 
 ##### SECCIÓN CUARTA · DE LAS PENSIONES POR INHABILITACION FÍSICA O MENTAL
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 73°.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El trabajador que sea inhabilitado física o mentalmente tendrá derecho a recibir una pensión por inhabilitación, la cual podrá derivar de una:
 
@@ -1156,9 +1156,9 @@ I. Retirar la suma excedente de su Cuenta Individual en una sola exhibición; o
 
 II. Aplicar el excedente para incrementar el monto de su pensión.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 74°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 No se concederá la pensión por inhabilitación física o mental:
 
@@ -1166,15 +1166,15 @@ I. Cuando ésta sea consecuencia de un acto intencional del trabajador u origina
 
 II. Cuando ésta sea anterior a la fecha del alta del trabajador en el servicio.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 75°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La entidad u organismo donde el trabajador hubiese dejado de prestar sus servicios por inhabilitación declarada y comprobada, tendrá la obligación de restituirlo en su empleo u otro equivalente en sueldo y categoría a su empleo original, en caso de que hubiese desaparecido la misma. Si por cualquier circunstancia no fuese cumplido lo anterior, la entidad u organismo de que se trate, pagará, por el tiempo que dure tal situación, el sueldo que corresponda al empleo en cuestión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 76°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las pensiones por inhabilitación física o mental se concederán a solicitud del trabajador o de sus representantes legales previo dictamen de dos médicos, uno emitido por el organismo denominado Servicio Médico y el otro presentado por la Dirección de Pensiones, ambos deberán ser emitidos por médicos especialistas en Medicina del Trabajo.
 
@@ -1190,9 +1190,9 @@ Los dictámenes médicos ofrecidos tanto por el Servicio Médico como por la Dir
 
 Para efectos de la aplicación del presente artículo se atenderá además de lo dispuesto en esta ley, a la normatividad que emita la Dirección de Pensiones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 77°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La pensión por inhabilitación física o mental cesará cuando desaparezca el motivo que la originó. Para tal efecto la Dirección de Pensiones ordenará las investigaciones médicas, económicas y sociales necesarias, en cualquier momento cuando a juicio de la Dirección de Pensiones existan razones suficientes para creer que la inhabilitación sea cual sea su origen ya no subsiste.
 
@@ -1200,15 +1200,15 @@ En caso de existir inconformidad del interesado o de sus representantes legales 
 
 Si se declarase la inhabilitación, el trabajador no podrá volver al servicio activo, a menos que la misma haya cesado en los términos del artículo 75 de la ley.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 78°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El trabajador o el pensionado deberá someterse a todos los tratamientos médicos que prescriba el médico dictaminador de lo contrario la Dirección de Pensiones podrá negar, suspender o revocar la pensión, según corresponda.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 79°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La pensión por inhabilitación física o mental se suspenderá cuando el pensionado:
 
@@ -1228,15 +1228,15 @@ IV. Por no proporcionar la documentación e información que la Dirección de Pe
 
 FALLECIMIENTO DEL TRABAJADOR O PENSIONADO.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 80°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Cuando ocurra la muerte de un trabajador, cualquiera que sea su edad y antigüedad o a la muerte de un pensionado por retiro por edad y antigüedad en el servicio, por retiro anticipado o por inhabilitación física o mental, se dará origen a la pensión por fallecimiento.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los familiares del trabajador fallecido, en el orden que establece el artículo 83 de esta ley, tienen derecho a una pensión y su importe será el resultado del cálculo actuarial individual que se efectúe, tomando como base el saldo acumulado en la subcuenta de aportaciones obligatorias a que se refiere el artículo 91 de esta ley.
 
@@ -1274,9 +1274,9 @@ II. Aplicar el excedente para incrementar el monto de su pensión.
 
 En caso de fallecimiento de un pensionado por edad y antigüedad en el servicio, por retiro anticipado o por inhabilitación física o mental, sus beneficiarios gozarán de una pensión igual a la que percibía el titular a la fecha de su fallecimiento, la cual considerará la reducción descrita en el presente artículo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 82°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 En caso de que los beneficiarios, tanto del trabajador como del pensionado, sean hijos menores de edad, éstos disfrutarán de la pensión que en su favor se establece en este apartado sólo hasta los 18 años de edad, excepto cuando se trate de personas con discapacidad física o intelectual para quienes la pensión será vitalicia siempre y cuando la misma se encuentre acreditada mediante sentencia definitiva de Juicio de Interdicción. Si la discapacidad del beneficiario fuese temporal, la pensión se otorgará sólo por el tiempo que aquélla dure.
 
@@ -1284,9 +1284,9 @@ En caso de que los beneficiarios, tanto del trabajador como del pensionado, sean
 
 Si el hijo beneficiario es estudiante disfrutará la pensión hasta los 25 años de edad, previa presentación de la respectiva constancia de estudios o antes si dicha certificación avala un periodo inferior. Se considerará estudiante aquel que se encuentre cursando carrera profesional o técnica para adquirir un arte, profesión u oficio, en los términos de las leyes educativas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 83°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para el otorgamiento de las pensiones contenidas en el presente capítulo se considerarán como beneficiarios:
 
@@ -1312,9 +1312,9 @@ La Dirección de Pensiones, citará a los jubilados, pensionados y beneficiarios
 
 Es derecho de todo trabajador contar con una Cuenta Individual, para ello la Dirección de Pensiones establecerá en favor de los trabajadores sujetos a las prestaciones que consagra esta ley, una cuenta que servirá para individualizar y administrar las aportaciones obligatorias y voluntarias a que se refiere el artículo 88 de esta ley, así como los rendimientos generados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 85°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las cuotas y aportaciones obligatorias a que se refiere el artículo anterior, serán conforme a los porcentajes señalados en el artículo 11 BIS, fracción I, de esta ley.
 
@@ -1346,9 +1346,9 @@ La inversión de los recursos de la Cuenta Individual, deberá hacerse en las me
 
 Los trabajadores en cualquier momento, podrán solicitar a la Dirección de Pensiones su estado de Cuenta Individual.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2022*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2022*
 
 El trabajador que adquiera el derecho a disfrutar una pensión de retiro por edad y antigüedad en el servicio o cualquier otra prestación señalada en esta ley, previo cumplimiento de los requisitos establecidos para estos efectos, recibirá una renta vitalicia, que es el contrato por el cual la Dirección, a cambio de recibir los recursos acumulados en la Cuenta Individual, se obliga a pagar periódicamente, de conformidad al cálculo actuarial, una pensión durante la vida del pensionado y/o para sus beneficiarios con todas sus prestaciones incluyendo la gratificación de fin de año en la forma y términos a que se refiere esta ley.
 
@@ -1370,9 +1370,9 @@ IV. Retirar el importe total de los fondos acumulados en su Cuenta Individual cu
 
 Para efectos de comparación entre la pensión que resulte de la Cuenta Individual y la pensión mínima garantizada del trabajador que hubiere retirado el saldo total de su Cuenta Individual y posteriormente reingrese al servicio en cualesquiera de las entidades y organismos afiliados a la Dirección de Pensiones, se deberá considerar exclusivamente la antigüedad de la Cuenta Individual a partir de la fecha de su reingreso.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 93°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El régimen financiero de las cuentas individuales, se sujetará a lo establecido en el artículo 23 de esta ley.
 
@@ -1382,9 +1382,9 @@ La Dirección de Pensiones no podrá, bajo ningún concepto, retener el pago de 
 
 ##### SECCION SÉPTIMA · DE LOS MEDIOS DE IMPUGNACIÓN
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 95°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las resoluciones por las que la Dirección de Pensiones conceda o niegue pensiones, de cualquier tipo que sean, se expedirán por escrito y deberán ser notificadas a los interesados personalmente, en un plazo máximo de quince días contados a partir de que se dictamine la pensión.
 
@@ -1392,9 +1392,9 @@ Las resoluciones por las que la Dirección de Pensiones conceda o niegue pension
 
 En contra de las resoluciones a que se refiere el artículo anterior, procede el recurso de revisión ante el Ejecutivo del Estado.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 97°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El recurso de revisión de que se trata, podrá promoverse por los trabajadores, pensionados o beneficiarios, en un término de 30 días naturales, contados a partir de la fecha en que haya causado efecto la notificación de la resolución que se va a recurrir.
 
@@ -1416,15 +1416,15 @@ A efecto de mejor proveer, el Ejecutivo Estatal podrá, si así lo estima pertin
 
 Recibidas y desahogadas las pruebas y las opiniones de la Secretaría de Finanzas del Estado y de la representación sindical correspondiente, dentro de un término no mayor de cinco días, se dictará el fallo correspondiente, revocando, modificando o confirmando la resolución impugnada.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 99°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las resoluciones por las que se ponga fin al recurso de revisión, serán definitivas y no admitirán recurso alguno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 100°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las resoluciones por las que la Dirección de Pensiones conceda o niegue pensiones, de cualquier tipo que sean, podrán ser revisadas en cualquier tiempo, por la citada Dirección, de oficio, o a iniciativa de cualquiera de las entidades y organismos afectos al régimen de esta ley.
 
@@ -1438,9 +1438,9 @@ En el trámite de la revisión a que se refiere el artículo anterior, se oirá 
 
 ##### SECCIÓN OCTAVA · DE LA EXTINCIÓN DE LAS PENSIONES
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 102°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 En el caso de los pensionados por inhabilitación física o mental, el derecho a disfrutar de la pensión se perderá cuando desaparezca la causa de la misma.
 
@@ -1472,31 +1472,31 @@ Los créditos respecto a los cuales la Dirección de Pensiones tenga el carácte
 
 Cuando el trabajador cuente con resolución de Declaración Especial de Ausencia, los créditos a que se refiere el párrafo anterior, quedarán sin efectos transcurridos quince años contados a partir de que concluya la licencia sin goce de sueldo que establece la fracción IX, del artículo 37 del Estatuto Jurídico para los Trabajadores de la Educación al Servicio del Estado y los Municipios de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 106º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las obligaciones que en favor de la Dirección señala la presente ley a cargo de las entidades y organismos son imprescriptibles.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 107º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las diferencias que surjan con motivo de la aplicación de esta ley, serán resueltas por el Tribunal de Justicia Administrativa del Estado de Coahuila de Zaragoza, mediante la tramitación del juicio correspondiente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO CUARTO BIS · DE LOS GASTOS DE FUNERAL
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
 
 ###### ARTÍCULO 108°.
 
-Los beneficiarios del pensionado que fallezca, ya sea en virtud del artículo 83 de la presente ley o por declaración judicial, recibirán lo equivalente a 4 meses del sueldo tabular del 2017 que perciba un inspector de escuelas primarias en la categoría inicial en la zona económica donde preste o hubo prestado su servicio.
-
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
+Los beneficiarios del pensionado que fallezca, ya sea en virtud del artículo 83 de la presente ley o por declaración judicial, recibirán lo equivalente a 4 meses del sueldo tabular del 2017 que perciba un inspector de escuelas primarias en la categoría inicial en la zona económica donde preste o hubo prestado su servicio.
+
 ###### ARTÍCULO 109°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para recibir la cantidad a que se refiere el artículo anterior, bastará que los solicitantes presenten, a satisfacción de la Dirección de Pensiones la totalidad de los siguientes documentos:
 
@@ -1542,9 +1542,9 @@ En caso de que el trabajador cuente con resolución de declaración especial de 
 
 VII. Se podrán realizar abonos a capital por concepto de pago anticipado, haciéndose las reestructuraciones correspondientes en los términos de la normatividad interna que para tales efectos emita la Dirección de Pensiones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 111°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para los efectos de esta ley solo existirán dos tipos de préstamos, los de fondo global y los de cuentas individuales.
 
@@ -1560,9 +1560,9 @@ El pago del capital e intereses se hará en amortizaciones iguales. Solamente se
 
 Las disposiciones reglamentarias preverán los plazos de amortización de los préstamos, cuidando la liquidez del pago de los beneficios sociales establecidas en esta ley
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 113°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El monto del abono para reintegrar la cantidad recibida en préstamos, sus intereses y fondo de garantía, no deberá exceder del equivalente al 30% de la percepción del trabajador y, en su caso, de la pensión que perciba quien disfrute de este beneficio.
 
@@ -1570,9 +1570,9 @@ El monto del abono para reintegrar la cantidad recibida en préstamos, sus inter
 
 El monto del préstamo será documentado con títulos de crédito a favor de la Dirección de Pensiones y a cargo del solicitante, quien deberá ser avalado por un trabajador o pensionado adscrito al sistema pensionario previsto por esta ley.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 115º.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los adeudos por préstamos que después de 1 mes del vencimiento de la amortización que corresponda no hayan sido descontados de las percepciones correspondientes, o no fuesen cubiertos por otros medios por el trabajador o pensionado, se procederá a realizar el cobro al aval registrado en los términos del último párrafo del artículo 111 de esta ley.
 
@@ -1592,9 +1592,9 @@ Se equiparará al fraude y se sancionará como tal en los términos de la legisl
 
 Será sancionado con multa por el importe hasta de cinco días de la percepción que tenga asignado el infractor, la que será duplicada en caso de reincidencia sin perjuicio de la consignación legal ante las autoridades competentes, quien teniendo la obligación de rendir a la Dirección de Pensiones los informes a que se refiere el artículo 6° de esta ley, no lo haga por negligencia, dolo o mala fe. La sanción de que se trata será fijada y ejecutada, a solicitud de la Junta de Gobierno de la Dirección de Pensiones, por el superior jerárquico del responsable, quien deberá remitir el monto de la misma a la propia Dirección.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 118°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Será sancionado con multa por el importe hasta de 3 meses de la percepción que tenga asignado el infractor, a quien no remita a la Dirección de Pensiones en el término señalado, los descuentos a que se refieren los artículos 11, 11 BIS y 20 de esta ley, reteniendo indebidamente las cantidades que hubiere descontado en las nóminas. La reincidencia dará lugar a la separación del empleo sin perjuicio de que se ejercite en su contra la acción o acciones legales a que hubiere lugar. La sanción de que se trata será fijada y ejecutada, a solicitud de la Junta de Gobierno de la Dirección de Pensiones, por el superior jerárquico del responsable, quien deberá remitir el monto de la misma a la propia Dirección.
 
@@ -1602,9 +1602,9 @@ Será sancionado con multa por el importe hasta de 3 meses de la percepción que
 
 Los miembros de la Junta de Gobierno de la Dirección de Pensiones y el Director General que no cumplan fielmente con las obligaciones que les señala esta ley y su reglamento, serán sancionados por la propia Junta, con suspensión temporal en sus funciones por un mes, o la destitución definitiva, sin perjuicio de la responsabilidad penal que les resulte.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 120°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los empleados de la Dirección de Pensiones que no cumplan fielmente con las obligaciones que les señala esta ley y su reglamento, serán sancionados por la Dirección General de esta Dirección, con cuando menos suspensión temporal equivalente a cinco días y como máximo la destitución definitiva, sin perjuicio de las responsabilidades penales que les resulten.
 

@@ -95,9 +95,9 @@ XXXI. Zona de Riesgo Grave: Asentamiento humano que se encuentra dentro de una z
 
 Toda persona que habite o se encuentre de paso por el territorio estatal, tendrá derecho a ser informada, auxiliada y beneficiada de las acciones, recursos y medidas implementadas por las Instituciones de Protección Civil, en cumplimiento al objeto de esta Ley. Asimismo, la población vulnerable y expuesta a un peligro, será informada de ello, y a contar con las vías adecuadas de opinión y participación dentro de la Gestión Integral de Riesgos.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2020*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2020*
 
 EI Gobierno del Estado, en coordinación con las instancias municipales y de la Federación, instrumentará y aplicará de manera continua, programas y estrategias dirigidas al fortalecimiento de los mecanismos de organización y funcionamiento de las Instituciones de Protección Civil, sustentándolos en la Gestión Integral de Riesgos; y supervisará que se realice la actualización del atlas estatal y municipal de riesgo.
 
@@ -565,9 +565,9 @@ XIII. Las demás que señalen otras disposiciones jurídicas aplicables.
 
 Las disposiciones referentes al funcionamiento orgánico y a las atribuciones de las autoridades integrantes del Consejo Municipal, se substanciarán de manera equivalente a lo señalado en el Capítulo del Consejo Estatal y en los ordenamientos municipales que correspondan.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2023*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2023*
 
 En cada Municipio del Estado, se establecerá una Coordinación Municipal de Protección Civil, con la finalidad de formular, organizar y ejecutar los planes, medidas y programas de prevención, auxilio y apoyo a la población ante situaciones de riesgo, emergencia o desastre, en su primer nivel de respuesta. La Coordinadora o el Coordinador Municipal de Protección Civil será nombrado por los integrantes del Cabildo, por mayoría absoluta de votos a propuesta del Presidente Municipal. Para ser coordinador municipal de protección civil, se deberá contar con experiencia comprobable en materia de Protección Civil.
 
@@ -947,15 +947,15 @@ FONDO ESTATAL DE PROTECCIÓN CIVIL Y DESASTRES NATURALES
 
 El Estado, a través de la Secretaría de Gobierno, y con acuerdo del Consejo Estatal, se encargará de crear y administrar un Fondo Estatal de Protección Civil, cuya finalidad será la de promover la prevención, la capacitación, el equipamiento, la capacidad de respuesta, la sistematización institucional y la Gestión Integral de Riesgos, que tengan a cargo las Coordinaciones y otros organismos públicos de Protección Civil que operen en la Entidad y en sus Municipios.
 
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2014*
-
 ###### Artículo 93 Bis.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2014*
 
 El Estado, a través de la Secretaría de Gobierno y con acuerdo del Consejo Estatal, se encargará de crear y administrar el Fondo Estatal de Desastres Naturales, el cual tendrá como finalidad atender dentro de una determinada zona geográfica, la reparación de daños a la infraestructura pública y bienes públicos estatales y municipales no sujetos a aseguramiento, apoyar a toda la población afectada dentro de la zona siniestrada en sus necesidades inmediatas de protección a la vida, salud, alimentación, vestido y albergue; apoyar a las familias de bajos ingresos en la mitigación de los daños a su patrimonio productivo y su vivienda de conformidad con los planes de protección civil y las reglas de operación que para tal efecto se expidan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE DICIEMBRE DE 2014*
-
 ###### Artículo 94.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE DICIEMBRE DE 2014*
 
 El Fondo Estatal de Protección Civil, y Desastres Naturales se integrará con los recursos destinados por el Estado, que estarán contemplados en el Presupuesto de Egresos del Estado, y en su caso, los que se hubieren convenido con los ayuntamientos; además, con los subsidios otorgados por el Gobierno Federal, conforme a los recursos que sean aprobados para este propósito en el Presupuesto de Egresos de la Federación.
 
@@ -963,9 +963,9 @@ El Fondo Estatal de Protección Civil, y Desastres Naturales se integrará con l
 
 El Fondo Estatal, habrá de utilizarse para complementar el presupuesto de gasto anual que se genere en los Municipios, dentro de los rubros señalados en el artículo anterior.
 
-*REFORMADO, P.O. 10 DE DICIEMBRE DE 2014*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 10 DE DICIEMBRE DE 2014*
 
 El Fondo Estatal de Protección Civil, y Desastres Naturales será operado, ejercido, administrado y fiscalizado según lo establezca el Reglamento de esta Ley y la normatividad administrativa y fiscal aplicable. En el caso de recursos federales, se observarán los términos dispuestos en los convenios de coordinación celebrados para tal efecto; debiendo precisar los requisitos para el acceso, ejercicio y comprobación del gasto de los recursos, así como las obligaciones en el manejo, distribución y mantenimiento de equipos e infraestructura adquiridos.
 

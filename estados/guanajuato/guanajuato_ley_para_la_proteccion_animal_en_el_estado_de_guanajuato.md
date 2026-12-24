@@ -175,9 +175,9 @@ XIII. Las demás que se deriven de esta Ley y demás disposiciones jurídicas ap
 
 Atribuciones de la Secretaría
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Medio Ambiente y Ordenamiento Territorial tiene las siguientes atribuciones:
 
@@ -197,9 +197,9 @@ Atribución de la Procuraduría Ambiental
 
 La Procuraduría Ambiental y de Ordenamiento Territorial emitirá recomendaciones en materia de fauna silvestre, con el propósito de promover el cumplimiento de la legislación respectiva.
 
-*ADICIONADO, P.O. 22 DE JUNIO DE 2021*
-
 ###### Artículo 8 bis.
+
+*ADICIONADO, P.O. 22 DE JUNIO DE 2021*
 
 Obligaciones de las Autoridades
 
@@ -275,9 +275,9 @@ Colaboración con las autoridades
 
 Las sociedades o asociaciones protectoras de animales y los médicos veterinarios podrán colaborar con las autoridades municipales y sanitarias en las campañas de vacunación antirrábica, desparasitación, esterilización, promoción de la cultura de respeto a los animales y demás acciones que implementen, para el desarrollo de las políticas en la materia de esta Ley.
 
-*REFORMADO, P.O. 02 DE AGOSTO DE 2024*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 02 DE AGOSTO DE 2024*
 
 Convenios de coordinación
 
@@ -329,9 +329,9 @@ Los ayuntamientos procurarán habilitar en los jardines y parques públicos, esp
 
 ##### Sección Primera · Disposiciones comunes
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2021*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2021*
 
 Obligaciones
 
@@ -471,9 +471,9 @@ IV. El uso de animales domésticos en la prestación de servicios de seguridad p
 
 V. El entrenamiento de animales domésticos para defensa u obediencia bajo cualquier modalidad.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2021*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2021*
 
 Lugares de resguardo
 
@@ -531,9 +531,9 @@ Condiciones para el adiestramiento
 
 Para el adiestramiento o entrenamiento de animales, queda prohibido utilizar técnicas que les causen sufrimiento, así como emplear métodos de castigo como golpes o prácticas de maltrato animal. Para verificar la agresividad de animales queda prohibido utilizar para dicho fin a otros animales vivos, así como las técnicas o métodos antes señalados.
 
-*REFORMMADO EN SU DENOMINACIÓN, P.O. 02 DE AGOSTO DE 2024*
-
 ##### Sección Sexta · Centros de Control y Asistencia Animal y Clínicas Veterinarias Públicas
+
+*REFORMMADO EN SU DENOMINACIÓN, P.O. 02 DE AGOSTO DE 2024*
 
 ###### Artículo 38.
 
@@ -561,9 +561,9 @@ VIII. Llevar un control y estadística de los servicios que preste el Centro; y
 
 IX. Las demás que se señalen en la presente Ley, en el reglamento que para tal efecto expida el Ayuntamiento, así como las Normas Oficiales Mexicanas.
 
-*REFORMADO, P.O. 02 DE AGOSTO DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 02 DE AGOSTO DE 2024*
 
 Infraestructura
 

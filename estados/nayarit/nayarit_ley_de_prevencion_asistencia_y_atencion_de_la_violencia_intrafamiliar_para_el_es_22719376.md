@@ -209,9 +209,9 @@ XIII.- Coordinar y elaborar el proyecto del programa estatal para la prevención
 
 XIV.- Vigilar el cumplimiento y evaluar los resultados del programa estatal para la prevención, asistencia y atención de la violencia intrafamiliar y presentar cada seis meses ante el Consejo, los resultados del mismo, en su caso proponer las reformas, adiciones y ajustes al referido programa.
 
-*REFORMADO PRIMER PARRAFO, P.O. 13 DE AGOSTO DE 2005*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PARRAFO, P.O. 13 DE AGOSTO DE 2005*
 
 En los casos en que las víctimas de violencia intrafamiliar sean menores de edad o incapaces, el Procurador de la Defensa del menor y la Familia, deberá observar las siguientes disposiciones:
 
@@ -273,9 +273,9 @@ Los órganos jurisdiccionales, a través de sus titulares, y una vez que conozca
 
 #### CAPÍTULO II · DE LA PREVENCIÓN
 
-*REFORMADO PRIMER PARRAFO, P.O. 13 DE AGOSTO DE 2005*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PARRAFO, P.O. 13 DE AGOSTO DE 2005*
 
 Con el objeto de prevenir la violencia intrafamiliar, corresponde al DIF, contando con el apoyo del Procurador de la Defensa del Menor y la Familia, además de las funciones que en materia de asistencia social tiene asignadas, las siguientes:
 

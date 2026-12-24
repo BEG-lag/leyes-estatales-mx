@@ -241,9 +241,9 @@ V. Las demás que por cualquier causa se encuentren impedidas por disposición d
 
 (ÚLTIMA REFORMA PUBLICADA EN EL PERIÓDICO OFICIAL NUM 054 DEL 24 DE OCTUBRE DE 2007.)
 
-*Reforma publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018*
-
 ###### Artículo 20.
+
+*Reforma publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018*
 
 Las concesiones podrán otorgarse a través de licitación pública, adjudicación directa e invitación restringida.
 
@@ -353,9 +353,9 @@ Se solicitará al interesado en obtener la concesión de que se trate, que prese
 
 El o los interesados en obtener la concesión, deberán presentar la propuesta técnica a que se refiere el párrafo anterior, de acuerdo a lo dispuesto en la presente Ley y su Reglamento.
 
-(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
-
 ###### Artículo 25 Quater.
+
+(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
 
 Se otorgarán concesiones mediante invitación restringida, en los siguientes supuestos:
 
@@ -375,23 +375,23 @@ VI. Se trate de la sustitución de un concesionario, por la actualización de al
 
 El Ejecutivo o el Ayuntamiento según se trate, al otorgar la concesión por invitación restringida, deberá emitir dictamen en donde se acredite que la concesión otorgada se encuentra en cualesquiera de los supuestos previstos en el presente artículo, expresando el o los criterios en los que funda su determinación, pudiendo ser éstos economía, eficiencia, imparcialidad u honradez, que permitirán asegurar las mejores condiciones para el Estado o municipio, según se trate.
 
-(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
-
 ###### Artículo 25 Quinquies.
+
+(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
 
 El dictamen respecto a que el otorgamiento de la concesión se encuentra en alguno de los supuestos establecidos en el artículo anterior; de la procedencia del otorgamiento y, en su caso, de las circunstancias particulares que ameriten una adjudicación directa, será responsabilidad de la Secretaría.
 
-(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
-
 ###### Artículo 25 Sexties.
+
+(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
 
 Los procedimientos de invitación restringida y de adjudicación directa, deberán de legalidad sujetarse a los principios, objetividad e imparcialidad, transparencia e igualdad de condiciones, así como prever las medidas para que los recursos públicos se administren con eficiencia, eficacia, transparencia y honradez.
 
 Salvo lo expresamente previsto en este Capítulo, las disposiciones previstas para la licitación pública serán aplicables a los procedimientos de invitación restringida y de adjudicación directa en lo que no se contraponga a los mismos.
 
-(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
-
 ###### Artículo 25 Septies.
+
+(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
 
 El procedimiento de invitación restringida se sujetará a lo siguiente:
 
@@ -407,9 +407,9 @@ V. Establecerá el sistema de evaluación de las propuestas, aplicándose lo dis
 
 VI. Las propuestas cuya oferta económica no represente un beneficio para la Entidad o Ayuntamiento, serán desechadas.
 
-(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
-
 ###### Artículo 25 Octies.
+
+(Adición publicada mediante P.O. num.368- 3ª. Secc. de fecha 23 de mayo de 2018)
 
 Las bases para la invitación restringida que emita la Secretaría, se pondrán a disposición de los interesados, cinco días hábiles posteriores a su emisión, siendo responsabilidad exclusiva de los interesados, adquirirlas oportunamente durante este periodo, las bases contendrán, en lo aplicable, lo siguiente:
 

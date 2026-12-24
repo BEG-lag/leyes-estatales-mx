@@ -156,9 +156,9 @@ VI. El Pleno del Tribunal Superior de Justicia.
 
 Los jueces de Comunidad sólo tendrán facultades para llevar a cabo las diligencias que les encomienden los de Primera Instancia, los Menores y los Municipales de su jurisdicción, así como para conocer en casos flagrantes o urgentes de los delitos que se cometan en su ámbito de competencia, a efecto de preservar las pruebas y asegurar a los responsables, a quienes pondrán inmediatamente a disposición del Ministerio Público del Municipio o del Distrito Judicial correspondiente.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Los jueces Municipales son competentes para conocer de los delitos que se cometan en el territorio de su jurisdicción y tengan como sanción la de prisión hasta de dos años, independientemente de cualquiera otra así como de la tentativa de los ilícitos, con excepción de los delitos previstos por los artículos 189, 196, 256, 284, 297, 329, 331 y 335 del Código Penal, que serán competencia de los juzgados menores, y de los señalados en los artículos 181, 303 y 325 fracción I, que serán competencia de los de Primera Instancia.
 
@@ -304,9 +304,9 @@ Los secretarios de los tribunales o del Ministerio Público cotejarán las copia
 
 Las actuaciones serán autorizadas inmediatamente por los servidores públicos a quienes corresponda firmarlas, dar fe o certificar el acto.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Serán nulas las actuaciones en las que no se hayan cumplido las formalidades esenciales o garantías que la ley prevenga y se reclamarán dentro de los tres días siguientes a la fecha en que se tenga conocimiento de ellas.
 
@@ -736,9 +736,9 @@ Las resoluciones judiciales se tendrán por consentidas, cuando notificada la pa
 
 Las notificaciones se harán a más tardar el día siguiente a aquel en que se dicten las resoluciones que las motiven.
 
-*REFORMADO PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 114.
+
+*REFORMADO PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
 
 Las resoluciones contra las que proceda el recurso de apelación serán notificadas personalmente a las partes, al ofendido, a la víctima o su representante legal, en tratándose de la reparación del daño.
 
@@ -872,9 +872,9 @@ A través de los elementos de convicción que obren en la investigación ministe
 
 En el caso del secuestro previsto en la fracción I del artículo 163 del Código Penal para el Estado, el Ministerio Público podrá, inmediatamente que tenga conocimiento de su comisión, solicitar la autorización judicial para el aseguramiento de los bienes de la víctima, mientras ésta permanezca privada de su libertad. De concederse la autorización, el juez lo comunicará a las oficinas del Registro Público de la Propiedad e instituciones y empresas bancarias y de seguros, para que no permitan movimientos en las cuentas y registros sin su autorización, ordenando las medidas provisionales necesarias para su conservación, resguardo o liberación.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 A.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 El Juez o el Ministerio Público podrán imponer una o más de las siguientes medidas precautorias:
 
@@ -904,9 +904,9 @@ XII. La prisión preventiva, si el delito de que se trate está sancionado con p
 
 Las medidas contenidas en las fracciones II, III, V, X, XI y XII serán impuestas exclusivamente por el juez a petición del Ministerio Público, la víctima o el ofendido.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 B.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 El Ministerio Público solicitará, dentro del término de 24 horas siguientes a la imposición de medidas precautorias, audiencia al juez para su revisión. El juez citará para audiencia dentro de los siete días naturales siguientes, en la que resolverá sobre la ratificación, modificación, sustitución o revocación de la medida impuesta.
 
@@ -914,15 +914,15 @@ Las medidas impuestas por el Ministerio Público tendrán plena vigencia y será
 
 El Ministerio Público podrá solicitar la ampliación o prórroga de las medidas precautorias impuestas por el juez en cualquier etapa de la investigación, así como su extensión para la protección y seguridad de personas relacionadas con la víctima u ofendido o cualesquiera otras que deban intervenir en el proceso.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 C.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 El Ministerio Público o el juez, según sea el caso, dictarán las órdenes necesarias para garantizar el cumplimiento de las medidas precautorias.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 D.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Se establecen como medidas de protección, para los efectos de este Código, las siguientes:
 
@@ -954,9 +954,9 @@ XIII. Obligación alimentaria provisional e inmediata; y
 
 XIV. Las demás que determinen las disposiciones legales.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 E.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Para la imposición de medidas u órdenes de protección, el Ministerio Público o el juez deberán considerar:
 
@@ -966,23 +966,23 @@ II. El riesgo existente para la víctima u ofendido u otras personas relacionada
 
 III. Los elementos con que se cuente y demás datos relevantes para el cumplimiento de los fines a que se refiere el artículo 132 de este Código.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 F.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 El Ministerio Público y el juez informarán a la víctima u ofendido sobre las medidas u órdenes de protección pertinentes, así como las condiciones y limitantes para su aplicación y las circunstancias en que podrán ser revocadas.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 G.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Las instituciones policiales y todas las dependencias, entidades y organismos auxiliares de la administración pública del Estado de Veracruz de Ignacio de la Llave y de los municipios están obligados a cumplir las órdenes que emitan el Ministerio Público o el juez para la debida ejecución de las medidas precautorias y medidas de protección que se dicten en los términos de la ley, así como a prestar el auxilio y colaboración que les sea requerido para ello.
 
 El incumplimiento de las órdenes que dicten el Ministerio Público o el juez será sancionado en términos de las disposiciones aplicables, sin perjuicio de la responsabilidad penal a que haya lugar.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 H.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 A la persona agresora que desacate una orden o medida de protección dictada por el Ministerio Público o el juez, éste le aplicará los siguientes medios de apremio:
 
@@ -990,9 +990,9 @@ I. Arresto hasta por 36 horas; o
 
 II. Retención y guarda de armas de fuego o punzo cortantes o punzo contundentes que, independientemente de su uso, hayan sido empleadas para ejercer intimidación o violencia contra la víctima u ofendido.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 I.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 En la investigación ministerial corresponderá al Ministerio Público:
 
@@ -1004,9 +1004,9 @@ III. Canalizar a las víctimas del delito al centro de atención correspondiente
 
 IV. Las demás que señale la ley.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 J.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Si se tratare de homicidio o feminicidio, además de otras diligencias que sean procedentes, dos peritos médicos realizarán la necrocirugía. Sólo podrá dejar de hacerse la necrocirugía cuando el juez lo acuerde, previo dictamen de los peritos médicos.
 
@@ -1024,9 +1024,9 @@ V. Resultados del examen de las áreas genital y para-genital para determinar si
 
 VI. Registrar la temperatura del ambiente y recoger cualquier indicio biológico, para su análisis.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 K.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Los cadáveres deberán ser identificados por los familiares, personas que les conocieran o que les hubieran visto recientemente. Si esto no fuere posible, en caso de que el estado del cuerpo permita su identificación visualmente, se harán fotografías, agregando a la investigación ministerial un ejemplar y poniéndola en lugares públicos, exhortando a la población a identificarlo.
 
@@ -1036,9 +1036,9 @@ En todo momento, se deberán tomar las medidas necesarias para evitar la contami
 
 La entrega de restos sólo podrá realizarse una vez que se haya conseguido una identificación positiva.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 ###### Artículo 132 L.
+
+*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Cuando no sea posible la identificación de los cadáveres, el Ministerio Público investigador deberá determinar y supervisar que los restos humanos sean preservados adecuadamente por el lapso de un año, manteniendo la cadena de custodia respectiva.
 
@@ -1498,9 +1498,9 @@ En los casos de envenenamiento, se recogerán cuidadosamente las vasijas y demá
 
 Si el delito fuere de falsificación de documentos, además de la descripción minuciosa de éstos, se depositarán en lugar seguro y, si fuere posible, firmarán sobre ellos las personas que depongan respecto de su falsedad. En caso contrario, se hará constar el motivo. Si fuere necesario y posible, se agregará al expediente copia certificada del documento señalado como falso y otra copia fotostática del mismo.
 
-*ADICIONADO, G.O. 18 DE JULIO DE 2014*
-
 ###### Artículo 195 Bis.
+
+*ADICIONADO, G.O. 18 DE JULIO DE 2014*
 
 Cuando existan indicios de que las prendas a disposición de las casas de empeño son provenientes de la comisión de delitos, el Ministerio Público podrá ordenar respecto de ellas su verificación, peritajes y aseguramiento y sólo en caso de que ello no entorpezca la investigación podrán quedar en calidad de depósito a disposición de la autoridad, en la casa de empeño. Para el caso de negativa por parte del gerente, representante legal, directivo o encargado de la negociación, procederá solicitar la autorización de cateo respectiva.
 
@@ -1942,9 +1942,9 @@ Los documentos redactados en idioma extranjero se presentarán originales, acomp
 
 Toda persona que tuviere que referirse a otra lo hará de un modo claro y preciso, mencionando, si le fuere posible, el nombre, apellidos, domicilio y demás circunstancias que puedan servir para identificarla.
 
-*REFORMADO PRIMER PARAFO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 271.
+
+*REFORMADO PRIMER PARAFO, G.O. 3 DE AGOSTO DE 2004*
 
 Cuando el que declare no pueda dar noticia exacta de la persona a quien se refiera, pero exprese que podrá reconocerla si se le presenta, el Ministerio Público procederá a la identificación y el tribunal a la confrontación.
 
@@ -2040,9 +2040,9 @@ El juez o tribunal reconocerá el valor de las pruebas aportadas a la investigac
 
 DE LOS JUICIOS ORALES SUMARIOS
 
-*DEROGADO, G.O. 10 DE MAYO DE 2013*
-
 ###### Artículo 279.
+
+*DEROGADO, G.O. 10 DE MAYO DE 2013*
 
 Derogado
 
@@ -2052,59 +2052,59 @@ Derogado
 
 Dergoado
 
-*DEROGADO, G.O. 10 DE MAYO DE 2013*
-
 ###### Artículo 281.
 
-Derogado
-
 *DEROGADO, G.O. 10 DE MAYO DE 2013*
+
+Derogado
 
 ###### Artículo 282.
 
-Derogado
-
 *DEROGADO, G.O. 10 DE MAYO DE 2013*
+
+Derogado
 
 ###### Artículo 283.
 
-Derogado
-
 *DEROGADO, G.O. 10 DE MAYO DE 2013*
+
+Derogado
 
 ###### Artículo 284.
 
-Derogado
-
 *DEROGADO, G.O. 10 DE MAYO DE 2013*
+
+Derogado
 
 ###### Artículo 285.
 
-Derogado
-
 *DEROGADO, G.O. 10 DE MAYO DE 2013*
+
+Derogado
 
 ###### Artículo 286.
 
-Derogado
-
 *DEROGADO, G.O. 10 DE MAYO DE 2013*
 
+Derogado
+
 ###### Artículo 286 Bis.
+
+*DEROGADO, G.O. 10 DE MAYO DE 2013*
 
 Derogado.
 
 #### CAPÍTULO II · PROCEDIMIENTO ORDINARIO
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 287.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Dictado el auto de plazo constitucional se ordenará poner el proceso a la vista de las partes para que ofrezcan las pruebas que a sus intereses convengan, procurando desahogarlas conforme a lo dispuesto en los artículos 162 y 163 de este Código.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 288.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Transcurridos los términos a que se refiere el artículo anterior o si no se promoviere prueba, el juez declarará cerrada la instrucción y abrirá el período de juicio, conforme a lo dispuesto en el párrafo segundo del artículo 163 de este Código.
 
@@ -2234,9 +2234,9 @@ Cuando se siga el procedimiento por dos o más delitos y por lo que toca a algun
 
 El sobreseimiento puede decretarse de oficio o a petición de parte. Se resolverá de plano cuando se decrete de oficio. Si fuere a petición de parte se tramitará por separado y en forma de incidente no especificado.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 308.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 No podrá dictarse auto de sobreseimiento después de que el Ministerio Público formule conclusiones acusatorias, excepto en los casos de perdón judicial.
 
@@ -2264,9 +2264,9 @@ Quien tiene derecho de impugnar lo tiene para desistirse del recurso que interpo
 
 Cuando el inculpado, su defensor, el ofendido, la víctima o su representante legal manifiesten expresamente su inconformidad contra una resolución, se entenderá interpuesto el recurso que sea procedente. Si es errónea la elección del recurso que haga, se tendrá por interpuesto el que la ley autorice.
 
-*REFORMADO, PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 313.
+
+*REFORMADO, PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
 
 La resolución que recaiga a los recursos podrá ser confirmación, revocación, o modificación de la resolución combatida, según corresponda. Para ello, el tribunal que conozca de la impugnación examinará los motivos y fundamentos de la resolución que se combate, su adecuación a la ley aplicable, la apreciación que contenga acerca de los hechos a que se refiere y la debida observancia de las normas relativas a la admisión y valoración de las pruebas, así como el cumplimiento de las disposiciones relativas al desarrollo del procedimiento.
 
@@ -2274,9 +2274,9 @@ Cuando el tribunal que conozca de la impugnación revoque o anule la resolución
 
 La autoridad judicial que conozca de la impugnación recibirá el escrito de agravios de la parte recurrente y en su caso ordenará, conforme a su prudente arbitrio, las diligencias para mejor proveer.
 
-*REFORMADO PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 314.
+
+*REFORMADO PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
 
 El juzgador estará obligado a resolver los agravios hechos valer por el recurrente. Cuando se trate del inculpado, o su defensor, el juzgador suplirá la deficiencia, incluida su omisión. La misma disposición es aplicable al ofendido, a la víctima o a su representante legal con relación a los recursos de inconformidad o de queja. Cuando el recurrente sea el Ministerio Público, no habrá suplencia y el tribunal se ajustará a los agravios que éste formule.
 
@@ -2308,9 +2308,9 @@ El recurso de apelación tiene por objeto examinar si en la resolución recurrid
 
 La segunda instancia se abrirá a petición de parte legítima para resolver sobre los agravios que el apelante estime que le causa la resolución recurrida, sin perjuicio de que el tribunal de apelación supla la deficiencia de los agravios cuando el recurrente sea el acusado o siéndolo su defensor se advierta que no los hizo valer debidamente, en cuyo caso, el tribunal de alzada lo comunicará al Procurador General de Justicia del Estado para los efectos de su representación.
 
-*REFORMADO PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 320.
+
+*REFORMADO PRIMER PARRAFO, G.O. 3 DE AGOSTO DE 2004*
 
 Tienen derecho a apelar el Ministerio Público, el inculpado o su defensor y sólo para efectos de la reparación del daño el ofendido, la víctima o su legítimo representante, en los términos establecidos por el artículo 20 constitucional.
 
@@ -2372,9 +2372,9 @@ Para formar el testimonio de apelación pueden emplearse máquinas fotocopiadora
 
 Recibido el proceso o el testimonio en el tribunal de apelación, éste dentro del término de tres días declarará si el recurso ha sido bien o mal admitido. En el último caso, se devolverán los autos al juzgado de su origen.
 
-*REFORMADO, G.O. 19 DE JULIO DE 2007*
-
 ###### Artículo 324.
+
+*REFORMADO, G.O. 19 DE JULIO DE 2007*
 
 Si el recurso fuere admitido en efecto devolutivo, el tribunal pondrá los autos a vista del apelante, para que en el término de nueve días exprese agravios. Tratándose de sentencia absolutoria el Ministerio Público podrá ofrecer pruebas y formular agravios en el término señalado.
 
@@ -2388,9 +2388,9 @@ Recibidas las pruebas, contará el apelante con el término de diez días para f
 
 Si el tribunal de apelación, después de la citación para sentencia estima necesaria la práctica de alguna diligencia, la decretará para mejor proveer, desahogándola dentro del término de diez días.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 326.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Si se tratare de auto de formal prisión o de sujeción a proceso, podrá variarse la clasificación del delito y dictarse por el que aparezca probado.
 
@@ -2400,9 +2400,9 @@ Si solamente hubieren apelado el sentenciado o su defensor, no se podrá aumenta
 
 Cuando el acusado o su defensor no expresen agravios dentro del término legal, el tribunal de apelación tendrá por manifestada su inconformidad con la resolución recurrida en cuanto perjudique al acusado y continuará la tramitación del recurso.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 328.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Cuando el tribunal de apelación note que el defensor faltó a sus deberes por no haber interpuesto los recursos que procedían; por haber abandonado los interpuestos cuando de las constancias de autos aparezca que debían prosperar; por no haber alegado circunstancias probadas en el proceso y que habrían favorecido notablemente al inculpado; por haber alegado hechos no probados en autos o por no expresar agravios oportunamente, podrá imponerle una corrección disciplinaria o darle vista al Ministerio Público, si procede. Si el defensor es el de oficio, dará cuenta al órgano competente.
 
@@ -2450,9 +2450,9 @@ El juez que reciba el recurso, sin dilación alguna y bajo su estricta responsab
 
 La persona ofendida por un delito o quien presente la denuncia o la querella, podrán impugnar las resoluciones del Ministerio Público sobre la reserva de la investigación ministerial y el no ejercicio de la acción penal, mediante el recurso de queja que, por escrito y con expresión de agravios, deberán interponer ante el autor de aquéllas dentro del término de diez días, contado a partir de aquel en que surta sus efectos legales la notificación personal de la determinación impugnada.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 338.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 El servidor público del Ministerio Público que reciba el recurso, junto con una copia autorizada del expediente relativo, previa audiencia del indiciado, lo remitirá dentro del término de cinco días hábiles a la Sala Constitucional del Tribunal Superior de Justicia del Estado, para lo previsto en la fracción II del artículo 64 de la Constitución Política del Estado.
 
@@ -2470,15 +2470,15 @@ La dilación en la remisión de las actuaciones o el cumplimiento de la resoluci
 
 #### CAPÍTULO VII · RECLAMACIÓN
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 342.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 El recurso de reclamación procede cuando los jueces no emitan sus resoluciones o no señalen la práctica de diligencias dentro de los términos y las formalidades que para ello señala este Código. Se interpondrá por escrito en cualquier momento del proceso.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 343.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 El tribunal admitirá el recurso dentro de las cuarenta y ocho horas siguientes a partir de que lo recibió, lo remitirá al superior jerárquico con un informe sobre la materia de la reclamación; de no hacerlo así se presumirá cierta la omisión atribuida y se sancionará con multa hasta de cien veces el salario.
 
@@ -2508,9 +2508,9 @@ Durante su investigación, el Ministerio Público fijará la caución conforme a
 
 Cuando se trate de personas que por el delito grave cometido no tengan derecho a la libertad provisional bajo caución y mediante sentencia que no haya causado estado se les imponga sanción privativa de la libertad que no exceda de cinco años, tendrán derecho a que se les otorgue este beneficio por el tribunal de alzada.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 345.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Cuando proceda la libertad caucional, se decretará inmediatamente que sea solicitada.
 
@@ -2536,9 +2536,9 @@ V. La naturaleza de la garantía que se ofrezca.
 
 Si el inculpado, su representante o su defensor no manifiestan expresamente la naturaleza de la caución que ofrecen, el tribunal, de conformidad con el artículo que antecede, fijará las cantidades que correspondan a cada una de las formas de la caución.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 349.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 La caución consistente en depósito en efectivo se otorgarà por el inculpado o terceras personas ante las oficinas autorizadas del lugar en que tenga jurisdicción el servidor público que la hubiere acordado, de conformidad con las disposiciones legales aplicables. El certificado de depósito correspondiente se guardará en la caja de valores de la autoridad investigadora, del juzgado o tribunal, asentándose constancia de ello en autos. Cuando por razón de la hora o por ser día inhábil no pueda constituirse el depósito en las oficinas autorizadas, el juez o tribunal podrá recibir la cantidad en efectivo y la mandará depositar en aquéllas a primera hora del siguiente día hábil.
 
@@ -2592,9 +2592,9 @@ II. Si el tercero pide que se le releve de la obligación y presenta al inculpad
 
 Si el tercero no pudiera presentarlo desde luego, el tribunal podrá otorgarle un término hasta de treinta días para que lo haga, sin perjuicio de librar la orden de aprehensión si lo estima oportuno. Si concluido el término concedido no se obtiene la comparecencia del inculpado, se ordenará su reaprehensión y se hará efectiva la garantía.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 356.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Cuando proceda la revocación de la libertad caucional, se mandará reaprehender al inculpado y la caución se hará efectiva, a cuyo efecto el tribunal enviará el certificado de depósito o el testimonio de la hipoteca al Consejo de la Judicatura para su cobro.
 
@@ -2680,9 +2680,9 @@ II. Sin haber aparecido datos posteriores de responsabilidad, se desvanezcan por
 
 Para resolver el incidente de referencia, hecha la petición por el interesado el tribunal citará a una audiencia dentro del término de cinco días, en la que oirá a las partes y sin más trámite dictará la resolución que proceda dentro de setenta y dos horas.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 367.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 La conformidad del Ministerio Público no implica el desistimiento de la acción penal. En consecuencia, el tribunal puede negar la libertad a pesar de la petición favorable de aquél.
 
@@ -2704,15 +2704,15 @@ III. Se haya condenado al inculpado por homicidio y se presente la supuesta víc
 
 IV. El reo fue condenado por los mismos hechos en dos juicios diversos.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 370.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 El sentenciado que se considere con derecho al reconocimiento de su inocencia acudirá por escrito ante el tribunal de alzada, acompañando las pruebas de su pretensión u ofreciendo hacerlo en la audiencia. El sentenciado designará a su defensor en este procedimiento; si no lo hiciere, el tribunal le nombrará un defensor de oficio.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 371.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Dentro de los cinco días siguientes a la presentación de la solicitud, el tribunal de alzada pedirá el expediente del proceso, citará al Ministerio Público, al solicitante y a su defensor, así como al ofendido o a su representante legal a una audiencia que se llevará a cabo dentro de los cinco días siguientes al recibo del expediente. En ella se desahogarán las pruebas ofrecidas por el promovente y se escuchará a éste, al ofendido y al Ministerio Público.
 
@@ -2794,9 +2794,9 @@ Los magistrados y jueces deben excusarse en los asuntos en que intervengan, por 
 
 Las causas de impedimento no se pueden dispensar por voluntad de las partes.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 389.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 El impedimento de un juez lo calificará su superior jerárquico; el de un magistrado, la sala de su adscripción. La resolución que se emita se hará en vista al conforme que dentro de tres días rinda el juez o magistrado. Contra la resolución que se dicte no cabe recurso alguno.
 
@@ -2846,9 +2846,9 @@ Si la resolución fuere afirmativa y la causa se hubiere fundado en hechos que n
 
 Concluido el término probatorio, dentro de las cuarenta y ocho horas siguientes se pronunciará la resolución contra la que no procederá recurso alguno.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 400.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Cuando se deseche la recusación se impondrá al promovente una multa de hasta de cien días de salario.
 
@@ -3056,9 +3056,9 @@ II. Si el tribunal lo creyere necesario o alguna de las partes lo pidiere, se ab
 
 Concurran o no las partes, el tribunal dictará la resolución del incidente como corresponda en derecho.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 433.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 También se tramitará como incidente no especificado la solicitud de los sentenciados para que se les aplique ley posterior favorable, en los casos de modificación de la naturaleza, duración, cuantía o modalidad de la sanción impuesta. Si el sentenciado la promueve ante la autoridad ejecutora, ésta de inmediato la comunicará al juez para que se abra de oficio el incidente.
 
@@ -3126,15 +3126,15 @@ El Ministerio Público actuará como lo previene el artículo anterior siempre q
 
 Pronunciada una sentencia condenatoria irrevocable, el tribunal que la dicte remitirá, dentro de tres días, dos testimonios de ella a la Procuraduría General de Justicia, la que enviará al órgano autorizado por el Ejecutivo uno de los testimonios.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 444.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 El Ministerio Público solicitará de los tribunales que se envíe al Consejo de la Judicatura copia autorizada de la sentencia en que se impuso la sanción pecuniaria para que la haga efectiva. El legitimado para recibir el importe de la reparación del daño tiene derecho de pedir al tribunal que cumpla esta prevención, así como que promueva ante la autoridad fiscal respectiva todo lo necesario para el fin indicado.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
-
 ###### Artículo 445.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 Efectuado el pago de la sanción pecuniaria, en todo o en parte, El Consejo de la Judicatura, dentro del improrrogable término de tres días, pondrá la cantidad correspondiente a la reparación del daño a disposición del tribunal, el que hará comparecer a quien tenga derecho a ella para hacerle entrega inmediata de su importe. El pago de la reparación del daño será preferente a cualquier otra sanción pecuniaria.
 

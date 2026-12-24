@@ -19,21 +19,21 @@ congress_last_reform: '2026-04-20'
 
 #### CAPITULO UNICO · De las Disposiciones Generales
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2026*
-
 ###### Artículo 1°.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2026*
 
 La presente Ley es de orden público e interés social y tiene por objeto, crear la Procuraduría Estatal de Protección Ambiental y Animal, la cual cuenta con personalidad jurídica, patrimonio propio, autonomía de gestión e independencia en sus decisiones.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2026*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2026*
 
 La Procuraduría Estatal de Protección Ambiental y Animal tendrá su domicilio legal en la Ciudad de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
 
 Para los efectos de esta ley, además de las definiciones que se contienen en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Protección Ambiental para el Estado de Aguascalientes, la Ley de Protección a los Animales para el Estado de Aguascalientes y el Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda para el Estado de Aguascalientes, se entenderá por:
 
@@ -65,9 +65,9 @@ VII. Junta de Gobierno: Junta de Gobierno de la Procuraduría Estatal de Protecc
 
 VIII. Legislación Ambiental: Todas las leyes, reglamentos, decretos, acuerdos, resoluciones, normas técnicas y demás disposiciones vigentes de carácter general que conforman la normatividad ambiental del Estado de Aguascalientes, así como la normatividad ambiental federal aplicable dentro del territorio estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2026*
-
 ###### Artículo 4°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2026*
 
 El patrimonio de la Procuraduría Estatal de Protección Ambiental y Animal, se integra con los bienes muebles e inmuebles que se destinen al cumplimiento de su objeto, por las partidas que se prevean en el presupuesto de egresos del Gobierno del Estado de Aguascalientes, y los bienes y recursos numerarios que por cualquier título adquiera.
 
@@ -77,9 +77,9 @@ La Procuraduría administrará su patrimonio conforme a las disposiciones legale
 
 #### CAPITULO I · De las Atribuciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
-
 ###### Artículo 5°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
 
 Corresponde a la Procuraduría el ejercicio de las atribuciones previstas en la Ley de Protección Ambiental para el Estado de Aguascalientes, y la Ley de Protección a los Animales para el Estado de Aguascalientes, así como las siguientes:
 
@@ -369,11 +369,11 @@ VIII. Las demás atribuciones que establezca el Reglamento Interior.
 
 La Junta de Gobierno se reunirá en sesiones ordinarias una vez cada tres meses, y extraordinarias, cuantas veces sea necesario en los términos que establezca el Reglamento Interior y tomará sus decisiones por mayoría de votos de los integrantes presentes.
 
+###### Artículo 16.
+
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO, P.O. 22 DE AGOSTO DE 2016*
-
-###### Artículo 16.
 
 Durante el desempeño de su cargo, el Procurador, el Subprocurador y demás titulares de las unidades administrativas de la Procuraduría, estarán impedidos para desempeñar cualquier otro puesto público o privado, salvo los de carácter docente, honorífico y los de causa propia, que no interfiera con el desarrollo de sus funciones.
 
@@ -387,9 +387,9 @@ La Procuraduría deberá promover la más amplia difusión de sus funciones y se
 
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
-*REFORMADO, P.O. 22 DE AGOSTO DE 2016*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 22 DE AGOSTO DE 2016*
 
 La Procuraduría, dentro del ámbito de su competencia, iniciará sus actuaciones a instancia de la parte interesada; o de oficio en aquellos casos en que el Procurador así lo determine, e instruir a las áreas correspondientes de conformidad con la legislación aplicable.
 
@@ -397,11 +397,11 @@ La Procuraduría, dentro del ámbito de su competencia, iniciará sus actuacione
 
 Los procedimientos de la Procuraduría se regirán por los principios de simplificación, agilidad, economía, información, precisión, legalidad, transparencia e imparcialidad, salvaguardando el legítimo interés de toda persona para solicitar la defensa y protección de su derecho a gozar de un ambiente adecuado para su desarrollo, salud y bienestar.
 
+###### Artículo 20.
+
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
-
-###### Artículo 20.
 
 Los servidores públicos de las dependencias de la Administración Pública Estatal y Municipal, están obligados a rendir informes que les requiera la Procuraduría y la Subprocuraduría en un término de diez días hábiles contados a partir de la recepción de la solicitud; así como expedirle sin costo alguno, las copias certificadas o simples que soporten sus informes, o que la Procuraduría les requiera para la atención de asuntos que esté tramitando.
 
@@ -417,9 +417,9 @@ Cuando no sea posible proporcionar los informes o copias certificadas solicitada
 
 Los servidores públicos que incumplan con lo previsto en el presente Artículo, incurrirán en responsabilidad administrativa y se harán acreedores a las sanciones previstas en la Ley General de Responsabilidades Administrativas y en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 18 DE AGOSTO DE 2008*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 18 DE AGOSTO DE 2008*
 
 La presentación de las denuncias se regirá bajo el procedimiento que establece el Título Séptimo, Capítulo IV de la Ley de Protección Ambiental para el Estado de Aguascalientes.
 
@@ -431,11 +431,11 @@ Las denuncias que se tengan por no presentadas, así como los reportes de los me
 
 Las agrupaciones u organizaciones de particulares podrán presentar denuncias en los términos de esta Ley, designando un representante.
 
+###### Artículo 23.
+
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
-
-###### Artículo 23.
 
 La Procuraduría podrá iniciar investigaciones de oficio relacionadas con cualquier hecho, acto u omisión que produzca o pueda producir desequilibrio ecológico o daños al ambiente o a los recursos naturales o constituya o pueda constituir una contravención o falta de aplicación de las normas en materia ambiental o de bienestar y protección animal, de preferencia en los siguientes casos:
 
@@ -517,9 +517,9 @@ En el supuesto de que no se logre la conciliación, la Procuraduría continuará
 
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
-*REFORMADO, P.O. 22 DE AGOSTO DE 2016*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 22 DE AGOSTO DE 2016*
 
 La recomendación o sugerencia procede cuando por la comisión u omisión de la autoridad se ponga en peligro la salvaguarda del legítimo interés del derecho a gozar de un ambiente adecuado para el desarrollo, salud y bienestar de toda persona, en términos del Título Primero, Capítulo I de la Ley de Protección Ambiental para el Estado de Aguascalientes, o bien, se violenten los principios establecidos en la Ley de Protección a los Animales para el Estado de Aguascalientes.
 
@@ -557,15 +557,15 @@ La autoridad o servidor público que haya aceptado la recomendación o sugerenci
 
 En contra de las resoluciones dictadas por la Procuraduría en la aplicación de la presente Ley, procede el recurso de revisión de conformidad con lo previsto en la Ley del Procedimiento Administrativo del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 Es optativo para el particular agotar el recurso de revisión o promover el juicio respectivo ante la Sala Administrativa, de conformidad con lo que establece la Ley del Procedimiento Contencioso Administrativo del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2022*
 
 En contra de la resolución que resuelva el recurso de revisión interpuesto, procede el juicio ante la Sala Administrativa.
 

@@ -19,9 +19,9 @@ congress_last_reform: '2020-09-10'
 
 #### Capitulo Único
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 La presente Ley es de orden público, interés social y observancia general en el Estado de Veracruz de Ignacio de la Llave. Tiene por objeto establecer los derechos de la juventud veracruzana, vigilar y hacer obedecer su debido cumplimiento por parte de las autoridades estatales y municipales, los principios rectores de las políticas públicas que contribuyan a su desarrollo integral, así como regular la creación y funcionamiento del Parlamento de la Juventud Veracruzana.
 
@@ -103,9 +103,9 @@ VI. La participación libre y democrática en los procesos de toma de decisiones
 
 Son derechos de la juventud, los conferidos por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, los demás ordenamientos nacionales o internacionales aplicables y los que expresamente señala esta Ley.
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 5.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 El Gobierno del Estado deberá promover y apoyar, por todos los medios a su alcance, el cumplimiento y protección de los derechos de los jóvenes, a través del órgano administrativo responsable que establezca el Reglamento Interior de la Secretaría de Gobierno.
 
@@ -113,9 +113,9 @@ El Gobierno del Estado deberá promover y apoyar, por todos los medios a su alca
 
 La juventud tiene derecho a vivir esta etapa de su vida con calidad, creatividad, vitalidad e impregnada de valores que contribuyan su pleno desarrollo y expresión de su potencialidad y capacidad humana.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 Por ningún motivo las personas jóvenes con discapacidad serán objeto de discriminación. Además de los derechos que esta y otras leyes les reconozcan, tienen derecho a desarrollar plenamente sus aptitudes y a gozar de una vida digna que les permita integrarse plenamente a la sociedad.
 
@@ -347,9 +347,9 @@ La juventud tendrá derecho a un trabajo digno, socialmente útil y bien remuner
 
 Los gobiernos estatal y municipal promoverán por todos los medios a su alcance, el empleo y la capacitación laboral de la juventud del Estado realizando convenios con empresas públicas y privadas que garanticen este derecho.
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 30.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 El Programa, dentro de sus lineamientos base, preverá un sistema de empleo, bolsa de trabajo, capacitación laboral, recursos económicos para proyectos productivos, convenios y estímulos fiscales con las empresas del sector público y privado, con el objeto de favorecer laboralmente a la juventud y garantizar con esto su derecho al trabajo.
 
@@ -357,15 +357,15 @@ El Programa, dentro de sus lineamientos base, preverá un sistema de empleo, bol
 
 El respecto del derecho al trabajo de la juventud, será motivo de normas de protección al empleo y de una supervisión exhaustiva por parte de las autoridades laborales correspondientes.
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 El órgano administrativo responsable deberá establecer lineamientos que incentiven la creación, promoción y protección del empleo de la juventud por parte del Estado, en la modalidad de primera experiencia laboral.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 33.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE OCTUBRE DE 2011*
 
 El Programa deberá promover y proteger el desarrollo de la primera experiencia laboral de la juventud del Estado, por medio del cumplimiento de los siguientes objetivos:
 
@@ -381,9 +381,9 @@ La primera experiencia laboral se entenderá como el proceso de integración de 
 
 Las funciones a desempeñar como primera experiencia laboral deberán ser adecuadas al nivel de formación y preparación académica de cada joven. Bajo ninguna circunstancia las actividades irán en detrimento de su formación académica, técnica o profesional. Con particular observación en los casos de la juventud señalados en las situaciones especiales que precisa el artículo 17 de esta Ley.
 
-*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 35.
+
+*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
 Se deroga.
 
@@ -483,21 +483,21 @@ Del Órgano Administrativo responsable
 
 Del Objeto y Atribuciones
 
-*DEROGADO; G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 43.
+
+*DEROGADO; G.O. 6 DE OCTUBRE DE 2011*
 
 Se deroga.
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 Es obligación de Poder Ejecutivo planear, promocionar y aplicar las actividades de atención y asistencia que coadyuven al desarrollo integral de la juventud.
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 45.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 El Poder Ejecutivo, por conducto del órgano administrativo responsable que establezca el Reglamento Interior de la Secretaría de Gobierno, tendrá las siguientes atribuciones:
 
@@ -561,73 +561,73 @@ XXV. Las demás que le atribuyan las leyes y reglamentos, o que le confiera el T
 
 Del Patrimonio Se deroga
 
-*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 46.
+
+*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
 Se deroga
 
 #### CAPÍTULO TERCERO · De la Organización
 
-*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 47.
 
-Se deroga
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+
+Se deroga
 
 ###### Artículo 48.
 
-Se deroga
+*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
-*DEROGADA, G.O. 6 DE OCTUBRE DE 2011*
+Se deroga
 
 ##### SECCIÓN PRIMERA · De la Junta de Gobierno Se deroga
 
-*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+*DEROGADA, G.O. 6 DE OCTUBRE DE 2011*
 
 ###### Artículo 49.
 
-Se deroga.
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+
+Se deroga.
 
 ###### Artículo 50.
 
-Se deroga.
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+
+Se deroga.
 
 ###### Artículo 51.
 
-Se deroga.
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+
+Se deroga.
 
 ###### Artículo 52.
 
-Se deroga.
+*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
-*DEROGADA, G.O. 6 DE OCTUBRE DE 2011*
+Se deroga.
 
 ##### SECCIÓN SEGUNDA · De la Dirección General Se deroga
 
-*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+*DEROGADA, G.O. 6 DE OCTUBRE DE 2011*
 
 ###### Artículo 53.
 
-Se deroga.
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+
+Se deroga.
 
 ###### Artículo 54.
 
-Se deroga.
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
+Se deroga.
+
 ###### Artículo 55.
+
+*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
 Se deroga.
 
@@ -637,23 +637,23 @@ Se deroga.
 
 Del Programa Estratégico para el Desarrollo Integral de la Juventud Veracruzana
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 56.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 El Programa tendrá una duración de seis años y no podrá contravenir al Plan Veracruzano de Desarrollo. Deberá prever todas las acciones, programas y estrategias tendientes a la protección de los derechos de la juventud veracruzana, así como también crear los canales necesarios para mejorar sus condiciones en todos los ámbitos posibles, encaminados a su desarrollo integral.
 
 ##### SECCIÓN CUARTA · Del Consejo de Jóvenes
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 57.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 La Secretaría de Gobierno contará, para los efectos de la presente Ley, con un órgano de consulta denominado Consejo de Jóvenes, que tendrá como fin asesorar, proponer, opinar y apoyar programas y proyectos que se impulsen, así como también colaborar en la elaboración del Programa. Todos los cargos en el Consejo serán de carácter honorífico, por lo que sus integrantes no tendrán retribución económica alguna.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 58.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE OCTUBRE DE 2011*
 
 El Consejo estará integrado de la siguiente forma:
 
@@ -669,9 +669,9 @@ IV. Por un representante del Poder Legislativo que de acuerdo a los fines de la 
 
 V. Por cuatro Directores Municipales,
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 59.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 Para la elección de los integrantes a que hace referencia la fracción III del artículo 58, se emitirá una convocatoria estatal para la presentación de proyectos relacionados con la juventud. Los creadores de los diez mejores proyectos, a juicio de la Secretaría de Gobierno, serán los que formarán parte del Consejo.
 
@@ -699,17 +699,17 @@ VI. Las demás que le otorguen otras disposiciones legales.
 
 ##### SECCIÓN QUINTA · De las Direcciones Municipales
 
-*REFORMADO, G.O. 26 DE FEBRERO DE 2015*
-
 ###### Artículo 61.
+
+*REFORMADO, G.O. 26 DE FEBRERO DE 2015*
 
 Los Ayuntamientos, de acuerdo a sus posibilidades presupuestales, podrán crear las Direcciones Municipales, las que operarán en el ámbito de su competencia y jurisdicción de manera similar al Órgano Administrativo responsable. Para que una Dirección Municipal promueva o impulse los proyectos definidos en el Programa deberá suscribir Convenio correspondiente con la Secretaría de Gobierno.
 
 Las Direcciones Municipales podrán obtener, mediante convenios con organismos públicos o privados, la inclusión a programas académicos, políticos, económicos, sociales o de cualquier naturaleza que beneficien a la juventud, mediante la determinación del Cabildo y la autorización del Congreso del Estado.
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 62.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 El titular del órgano administrativo responsable, de acuerdo con la distribución del territorio veracruzano, elegirá como miembros del Consejo a cuatro Directores Municipales.
 
@@ -719,19 +719,19 @@ El titular del órgano administrativo responsable, de acuerdo con la distribuci�
 
 Los comités municipales se integrarán por jóvenes, organizaciones juveniles y cualquier organización o asociación cuya temática esté vinculada con la juventud. Estos grupos deberán registrarse ante las Direcciones Municipales a fin de elaborar un padrón que permita crear la Red Juvenil, misma que deberá contener a los funcionarios públicos jóvenes.
 
-*DEROGADA, G.O. 6 DE OCTUBRE DE 2011*
-
 ##### SECCIÓN SÉPTIMA · De la Contraloría Interna Se deroga.
 
-*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
+*DEROGADA, G.O. 6 DE OCTUBRE DE 2011*
 
 ###### Artículo 64.
 
-Se deroga
-
 *DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
+Se deroga
+
 ###### Artículo 65.
+
+*DEROGADO, G.O. 6 DE OCTUBRE DE 2011*
 
 Se deroga
 
@@ -745,9 +745,9 @@ Las autoridades y servidores públicos considerados en la presente Ley que incum
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 67.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 La Secretaría de Gobierno promoverá ante el Congreso del Estado, a través de los integrantes de la Comisión Permanente de Juventud y Deporte del Poder Legislativo del Estado, la instalación anual del Parlamento, mismo que se realizará durante la primera semana del mes de agosto.
 
@@ -765,9 +765,9 @@ II. El Secretario de Gobierno, por conducto del titular del órgano administrati
 
 III. Un representante de la Secretaría de Educación.
 
-*REFORMADO, G.O. 22 DE DICIEMBRE DE 2006*
-
 ###### Artículo 69.
+
+*REFORMADO, G.O. 22 DE DICIEMBRE DE 2006*
 
 El Comité Organizador se encargarà de establecer las bases y lineamientos de la convocatoria, selección de aspirantes, logística y desarrollo del Parlamento de la Juventud, procurando en todo momento que los temas de la convocatoria sean de actualidad y tengan impacto directo en la juventud veracruzana.
 

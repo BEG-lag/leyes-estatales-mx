@@ -27,9 +27,9 @@ La presente Ley es de orden público y tiene por objeto determinar la organizaci
 
 El organismo a que se refiere el artículo anterior se denominará Procuraduría de los Derechos Humanos del Estado de Guanajuato y estará dotado de plena autonomía, personalidad jurídica y patrimonio propios.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 3o.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 Para los efectos de esta Ley se consideran Derechos Humanos, los reconocidos en la Constitución Política de los Estados Unidos Mexicanos, en la Declaración Universal de Derechos Humanos, los proclamados por la Asamblea General de las Naciones Unidas y los contenidos en Tratados, Convenciones y Acuerdos Internacionales de los que el Estado Mexicano sea parte.
 
@@ -37,9 +37,9 @@ Para los efectos de esta Ley se consideran Derechos Humanos, los reconocidos en 
 
 En la aplicación de las disposiciones de esta Ley, será obligación de toda persona, coadyuvar para el debido cumplimiento de la misma.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -157,9 +157,9 @@ La Procuraduría deberá coordinarse con la Comisión Nacional de Derechos Human
 
 #### Capítulo Segundo · De la Integración de la Procuraduría
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 La Procuraduría se integrará por un Procurador, Consejo, Subprocuradurías, Secretaría General, Órgano Interno de Control, Coordinadores de Educación y de Promoción de los Derechos Humanos, así como por Agentes Investigadores y personal profesional, administrativo y técnico necesario para el desarrollo de sus actividades.
 
@@ -189,9 +189,9 @@ VII. No desempeñar cargo o empleo público al momento de asumir el cargo; ni ac
 
 VIII. DEROGADA, P.O. 24 DE OCTUBRE DE 2023.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 El Procurador será designado por el Congreso del Estado, con el voto de las dos terceras partes de sus integrantes presentes.
 
@@ -199,17 +199,17 @@ Para tales efectos, el Congreso del Estado, previa convocatoria pública y a tra
 
 La comisión legislativa que determine la Ley Orgánica del Poder Legislativo, presentará al Pleno del Congreso el dictamen que contendrá hasta tres propuestas para elegir al Procurador.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 Quien sea designado como Procurador rendirá la protesta de Ley al cargo ante el Congreso del Estado.
 
 El nombramiento deberá ser publicado en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 El Procurador durará en sus funciones cuatro años, y podrá ser ratificado por el Congreso del Estado exclusivamente para un segundo periodo, previa solicitud de su órgano de gobierno y dictamen de la comisión legislativa que determine la Ley Orgánica del Poder Legislativo.
 
@@ -219,17 +219,17 @@ El acuerdo del Congreso del Estado por el que se ratifique en su caso al Procura
 
 En el supuesto de que no se ratifique para un segundo periodo al Procurador, se aplicarán las reglas contempladas en esta ley para la designación de un nuevo titular. Mientras tanto, en lo que se desarrolla el mecanismo para la designación, el Secretario General ejercerá las funciones que le corresponden al Procurador.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 En el supuesto de la falta absoluta del Procurador, asumirá el cargo como encargado del organismo, la persona que ocupe el cargo de Secretario General, en tanto el Congreso del Estado designa al nuevo titular que concluirá el periodo.
 
 Los funcionarios de la Procuraduría serán suplidos con quien posea el mejor perfil profesional, designados por el Procurador, excepción hecha de quienes integren el Consejo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE JULIO DE 2018*
-
 #### Capítulo Tercero · De las Facultades y Obligaciones del Procurador
+
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE JULIO DE 2018*
 
 ###### Artículo 16.
 
@@ -277,13 +277,13 @@ XV. Presentar al Congreso para su aprobación, la propuesta de remoción del tit
 
 XVI. Las demás que le señalen la presente Ley, el reglamento interno u otras disposiciones jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE JULIO DE 2018*
-
 #### Capítulo Cuarto · Del Consejo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE JULIO DE 2018*
 
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2018*
 
 La Procuraduría para el mejor desempeño de sus funciones, contará con un Consejo, que fungirá como órgano de consulta y auxiliar en sus atribuciones. El Consejo estará integrado por un mínimo de siete personas con ciudadanía mexicana, de preferencia guanajuatenses, en pleno ejercicio de sus derechos, que gocen de reconocido prestigio social y que se hayan distinguido por su interés en la defensa y difusión de los derechos humanos. El Consejo será presidido por el Procurador.
 
@@ -297,9 +297,9 @@ Por lo menos cuatro integrantes del Consejo, no deberán ocupar ningún cargo o 
 
 El cargo de quienes integren el Consejo será de carácter honorario, durarán en sus funciones tres años, y podrán ser ratificados para un segundo periodo; la sustitución se hará de manera escalonada sustituyendo al miembro de mayor antigüedad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2018*
 
 Quienes integren el Consejo serán propuestos por el Congreso del Estado. El órgano de gobierno del Congreso del Estado emitirá una convocatoria pública, y la comisión legislativa que determine la Ley Orgánica del Poder Legislativo, presentará al Pleno del Congreso el dictamen que contendrá hasta tres propuestas para cada puesto del Consejo. El Pleno del Congreso del Estado o la Diputación Permanente durante los periodos de receso, designará a quien ocupe el cargo.
 
@@ -339,9 +339,9 @@ X. Asesorar en la elaboración del plan anual de trabajo de la Procuraduría; y
 
 XI. Las demás que le señale esta Ley y su reglamento interno.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 El Consejo se reunirá en sesiones ordinarias con la periodicidad que el reglamento interno fije y, en reuniones extraordinarias con el acuerdo de cuando menos tres de sus integrantes. Las resoluciones se tomarán por mayoría de votos de los miembros presentes, teniendo el Procurador voto dirimente para el caso de empate.
 
@@ -413,9 +413,9 @@ V. DEROGADA, P.O. 24 DE OCTUBRE DE 2023.
 
 #### Capítulo Sexto · De la Secretaría General
 
-*REFORMADO, P.O. 20 DE JULIO DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2018*
 
 El Secretario General será nombrado por el Procurador y deberá reunir los mismos requisitos que para ser Subprocurador.
 
@@ -447,15 +447,15 @@ X. Dar seguimiento a las resoluciones de recomendaciones emitidas; y
 
 XI. Las demás que le sean conferidas en otras disposiciones legales, reglamentarias y las que le delegue el Procurador.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 25 bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 La Procuraduría, contará con un Órgano Interno de Control, con autonomía técnica y de gestión que tendrá a su cargo, la fiscalización de todos los ingresos y egresos de la misma.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 25 ter.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 El titular del Órgano Interno de Control, será designado por el voto de las dos terceras partes de la totalidad de quienes integren el Congreso del Estado y durará en su cargo un periodo de cinco años, sin posibilidad de reelección. Para ocupar el cargo de contralor se requiere:
 
@@ -477,9 +477,9 @@ En el supuesto de que la terna no fuese aprobada, se regresará al titular de la
 
 Dicha consulta deberá ser emitida con sesenta días hábiles de anticipación al vencimiento del periodo en el cual se desempeñe el titular del órgano de control, siendo que la terna deberá ser remitida treinta días hábiles previos a su vencimiento.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 25 quáter.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 El Órgano Interno de Control tendrá las siguientes atribuciones:
 
@@ -509,9 +509,9 @@ XI. Ejercer las facultades que la Constitución le otorga a los órganos interno
 
 XII. Conocer e investigar las conductas de los servidores públicos de la Procuraduría que puedan constituir responsabilidades administrativas, así como substanciar los procedimientos correspondientes conforme a lo establecido en la Ley de Responsabilidades aplicable, así como realizar la defensa jurídica de sus resoluciones; para lo cual podrán aplicar las sanciones que correspondan en los casos que no sean de la competencia del Tribunal Estatal de Justicia Administrativa y cuando se trate de faltas administrativas graves, ejercer la acción de responsabilidad ante ese Tribunal; así como presentar las denuncias correspondientes ante la Fiscalía Especializada en Combate a la Corrupción y ante otras autoridades competentes, en términos de las disposiciones aplicables.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 25 quinquies.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 El Titular del Órgano Interno de Control, durante el ejercicio de su cargo, no podrá:
 
@@ -521,9 +521,9 @@ I. Desempeñar otro empleo, cargo o comisión, excepto las actividades docentes;
 
 II. Hacer del conocimiento de terceros o difundir de cualquier forma, la información confidencial o reservada que tenga bajo su custodia, la que sólo deberá utilizarse para los fines de control interno.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 25 sexies.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 Son causas graves de remoción del Titular del Órgano de Control Interno:
 
@@ -539,9 +539,9 @@ V. Incumplir de manera reiterada con sus funciones y atribuciones; e
 
 VI. Incurrir en abandono del cargo por un periodo de 5 días.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 26 Septies.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 En caso de falta absoluta, renuncia o remoción del titular del Órgano Interno de Control, se procederá de conformidad con el artículo 25 ter de esta ley.
 
@@ -613,9 +613,9 @@ Se regirán por los principios de inmediatez, concentración y celeridad y se pr
 
 Las investigaciones que realice la Procuraduría sobre presuntas violaciones a derechos humanos deberán manejarse con sigilo y discreción.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Toda persona, por sí o mediante representante legal, podrá presentar quejas o denuncias por presuntas violaciones a los derechos humanos ante la Procuraduría.
 
@@ -643,9 +643,9 @@ Las quejas o denuncias se presentarán oralmente, por escrito, o por cualquier o
 
 Cuando las personas quejosas o denunciantes se encuentren privadas de su libertad, quienes sean encargados de los centros de detención, internamiento o de readaptación social o la autoridad o servidor público de mayor jerarquía del lugar donde se encuentren las personas quejosas o denunciantes; deberán remitir a la Procuraduría las quejas o denuncias presentadas ante ellos.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 La formulación de quejas o denuncias, así como los acuerdos y resoluciones de recomendaciones que emita la Procuraduría no afectarán el ejercicio de otros derechos y medios de impugnación o de defensa que puedan corresponder conforme a los ordenamientos aplicables; no suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad. Esta circunstancia se informará a las personas interesadas, en el acuerdo de admisión de la instancia.
 
@@ -701,9 +701,9 @@ V. Informar a las personas quejosas o agraviadas, de la situación que guarda la
 
 VI. Efectuar todas las demás acciones que conforme a derecho juzguen convenientes, para el mejor conocimiento del asunto.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 El Procurador o los Subprocuradores podrán solicitar a las autoridades competentes, que se tomen todas las medidas cautelares o providencias precautorias que estimen necesarias para evitar la consumación irreparable de las presuntas violaciones de derechos humanos denunciadas, reclamadas, iniciadas oficiosamente o la producción de daños de difícil reparación de las personas afectadas, así como solicitar su modificación cuando cambien las situaciones que las justificaron.
 
@@ -713,9 +713,9 @@ La autoridad a quien se solicitó la medida deberá informar de su aceptación o
 
 #### Capítulo Segundo · De las Notificaciones
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 La Procuraduría notificará oportuna y fehacientemente a las personas quejosas o agraviadas, sobre los resultados de la investigación, las resoluciones de archivo, de no recomendación, las resoluciones de recomendaciones que haya emitido y sobre la aceptación y cumplimiento de las mismas. Asimismo, deberá notificar a las autoridades responsables, los acuerdos y resoluciones que emita.
 
@@ -743,9 +743,9 @@ La Procuraduría podrá recabar de oficio todas aquellas pruebas que se estimen 
 
 De conformidad con lo establecido en la presente Ley, las autoridades o servidores públicos de carácter estatal o municipal, involucrados en asuntos de la competencia de la Procuraduría o que por razón de sus funciones o actividades puedan proporcionar información pertinente, deberán cumplir en sus términos con las peticiones o requerimientos de ésta.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 La Procuraduría tendrá acceso a la información reservada o confidencial en los supuestos de violaciones graves a derechos humanos o delitos de lesa humanidad cuando resulte indispensable para la investigación. El acceso se dará de conformidad a lo establecido en las leyes de la materia y con las prevenciones que para su protección las mismas establecen. Dicha información deberá ser mantenida con ese carácter y no estará disponible en el expediente, salvo en los casos que sobreviniera la desclasificación de dicha información por el sujeto obligado.
 
@@ -763,9 +763,9 @@ Las declaraciones o hechos a que se refiere el párrafo anterior, se harán cons
 
 #### Capítulo Cuarto · De los Acuerdos y Resoluciones
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Con motivo de las investigaciones que se realicen y en la verificación del cumplimiento de las resoluciones de recomendaciones, se podrán dictar acuerdos de trámite a efecto de hacer comparecer a los servidores públicos, exceptuándose a los señalados en el artículo 127 de la Constitución Política para el Estado, así como para recabar información o documentación o practicar diligencias.
 
@@ -781,37 +781,37 @@ En la resolución de recomendación se señalarán las medidas que procedan para
 
 Cuando no se compruebe que las autoridades o servidores públicos cometieron las violaciones de derechos humanos que se les imputen, se dictará acuerdo de no recomendación, mismo que se notificará a las partes.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 La Procuraduría se dirigirá y notificará al superior inmediato o jerárquico del servidor público responsable, con el fin de darle a conocer la resolución de recomendación que haya adoptado, en la cual podrá proponer cambios en los procedimientos administrativos que contribuyan a evitar en lo sucesivo actos como los reclamados en la queja o denuncia y en todo caso solicitar la aplicación de alguna de las medidas disciplinarias que conforme a las leyes de la materia correspondan.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 La resolución de recomendación será pública y no tendrá carácter vinculatorio para la autoridad o servidor público a los cuales se dirija; asimismo, no podrá anular por sí misma, modificar o dejar sin efecto las resoluciones o actos contra los cuales se haya presentado la queja o denuncia.
 
 Todo servidor público está obligado a dar contestación, por escrito, a las resoluciones de recomendación que le formule la Procuraduría.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Una vez recibida la resolución de recomendación, la autoridad o servidor público de que se trate, deberá informar dentro de los cinco días hábiles siguientes a su notificación, si acepta dicha resolución de recomendación.
 
 En caso de aceptar la resolución de recomendación, la autoridad o servidor público contará con un plazo de quince días naturales, para entregar las pruebas del debido y total cumplimiento de la resolución de recomendación. Dicho plazo podrá ser ampliado cuando la naturaleza de la resolución de recomendación así lo requiera o cuando fuere motivadamente solicitado.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 La autoridad o servidor público que haya aceptado la resolución de recomendación emitida, por ese solo hecho y como consecuencia legal, tendrá la responsabilidad de su total cumplimiento.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Cuando de las resoluciones de recomendaciones emitidas, resulte evidente la frecuencia de ciertas violaciones de derechos humanos, la Procuraduría estará facultada para investigar de oficio el área de actuación con que se relacionen dichas resoluciones de recomendaciones, con objeto de formular pronunciamientos generales a efecto de que se instrumenten las medidas idóneas para prevenir su recurrencia.
 
@@ -819,9 +819,9 @@ Cuando de las resoluciones de recomendaciones emitidas, resulte evidente la frec
 
 Las personas quejosas o agraviadas podrán solicitar la revisión del acuerdo de no admisión o de sobreseimiento, según corresponda, que emitan los Subprocuradores, en un término no mayor de cinco días hábiles contados a partir de que surta efectos la notificación, para que el Procurador emita en un término similar, la resolución correspondiente en la cual se confirme, revoque o modifique el acuerdo impugnado.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Para el caso de que la autoridad a la que se notificó la resolución de recomendación, en términos de lo señalado en el artículo 57 de esta Ley, al dar su contestación por escrito en el plazo que esta Ley concede para tal efecto, no acepte o no cumpla con la resolución de recomendación, dentro de los plazos otorgados, esta deberá fundar, motivar y hacer pública su negativa.
 
@@ -837,9 +837,9 @@ A la solicitud se deberá adjuntar la resolución de recomendación, las constan
 
 El Congreso del Estado podrá solicitar a la Procuraduría la información adicional que considere necesaria.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 63-A.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Notificada la resolución de recomendación en términos del artículo 57 de esta Ley, y en caso de que se actualice lo previsto en las fracciones I y II del artículo 63 del presente ordenamiento, la Procuraduría emitirá acuerdo de no aceptación o de no cumplimiento, del que se correrá traslado a la autoridad a quien se dirigió la resolución de recomendación y se le adjuntará copia íntegra del expediente del que emanó la resolución.
 
@@ -847,9 +847,9 @@ En el acuerdo de no aceptación o de no cumplimiento de la recomendación, la Pr
 
 #### Capítulo Quinto · Del Recurso
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Las personas quejosas o agraviadas podrán acudir ante la Comisión Nacional de Derechos Humanos, para inconformarse en relación con las resoluciones de recomendaciones, acuerdos u omisiones de la Procuraduría, en los términos de la Ley de la Comisión Nacional de Derechos Humanos.
 
@@ -865,9 +865,9 @@ P.O. 11 DE MAYO DE 2010)
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
-*ADICIONADO, P.O. 11 DE MAYO DE 2010*
-
 ###### Artículo 64-A.
+
+*ADICIONADO, P.O. 11 DE MAYO DE 2010*
 
 El informe anual sobre las actividades de la Procuraduría que envíe el Procurador al Congreso del Estado, deberá contener:
 
@@ -893,25 +893,25 @@ VII. La participación ciudadana; y
 
 VIII. Las demás acciones relacionadas con las atribuciones de la Procuraduría.
 
+###### Artículo 64-B.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *ADICIONADO, P.O. 11 DE MAYO DE 2010*
-
-###### Artículo 64-B.
 
 El informe que el Procurador envíe al Congreso del Estado, se hará de conocimiento del Gobernador del Estado, así como del Supremo Tribunal de Justicia del Estado, de los ayuntamientos y de los organismos autónomos.
 
+###### Artículo 64-C.
+
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *ADICIONADO, P.O. 11 DE MAYO DE 2010*
 
-###### Artículo 64-C.
-
 El informe una vez que se haya entregado al Congreso del Estado será público, y será difundido para conocimiento de la sociedad, conforme a las disposiciones constitucionales y legales aplicables. La difusión estará a cargo de la propia Procuraduría.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 64-D.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 El Procurador comparecerá ante el Congreso del Estado, cuando así se le requiera, a efecto de ampliar la información contenida en el informe o bien, para dar cuenta sobre el estado de cumplimiento de las resoluciones de recomendaciones y de las demás acciones que realice la Procuraduría.
 

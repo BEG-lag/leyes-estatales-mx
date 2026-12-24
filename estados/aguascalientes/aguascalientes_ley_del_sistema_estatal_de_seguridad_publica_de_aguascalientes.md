@@ -23,9 +23,9 @@ audit_note: 'El congreso aprobó el 10-12-2026 el decreto 731, que la reforma. N
 
 #### CAPÍTULO ÚNICO · Del Objeto de la Ley
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
-
 ###### Artículo 1º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
 
 La presente Ley es de orden público, interés social y de observancia general. Tiene por objeto establecer las bases, mecanismos e instrumentos para garantizar la paz y la seguridad ciudadana de las personas que habitan y transitan en el Estado de Aguascalientes, con pleno respeto a los derechos humanos, a través del establecimiento de los siguientes elementos:
 
@@ -49,9 +49,9 @@ IV.- Regular la prestación de servicios de seguridad privada dentro del Estado.
 
 Lo anterior de conformidad con lo dispuesto en el Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, y en la Ley General del Sistema Nacional de Seguridad Pública.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La seguridad pública es una función a cargo del Estado y sus municipios, orientada a la consecución de los siguientes fines:
 
@@ -81,9 +81,9 @@ VII.- Fomentar la participación social activa en materia de seguridad pública.
 
 El Estado y los municipios en coordinación con la Federación, desarrollarán políticas de prevención social de las violencias y del delito con carácter integral, sobre las causas estructurales que generan la comisión de delitos y conductas antisociales, así como programas y acciones para fomentar en la sociedad valores culturales y cívicos, que induzcan el respeto a la legalidad y a la protección de las víctimas de la violencia y el delito. El desarrollo de dichas políticas debe incluir la participación de sus habitantes, promoviendo en el ámbito de su competencia, acciones de coordinación con los sectores público, social y privado.
 
-*REFORMADO, P.O. 21 DE JULIO DE 2025*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2025*
 
 La función de Seguridad Pública se realizará en los diversos ámbitos de competencia por conducto de las Instituciones Policiales, de Procuración de Justicia, de las instancias encargadas de aplicar las infracciones administrativas, de la supervisión de medidas u órdenes de protección para mujeres, adolescentes, niñas y niños y de medidas cautelares, de suspensión condicional del procedimiento de los responsables de la prisión preventiva y ejecución de penas, así como por las demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al objeto de esta Ley.
 
@@ -99,9 +99,9 @@ La coordinación se llevará a cabo en un marco de respeto a las atribuciones en
 
 Las políticas y programas se efectuarán con base en las leyes y reglamentos aplicables, los acuerdos y resoluciones del Consejo, así como de los convenios que se celebren con arreglo a la legislación aplicable. Los acuerdos y los convenios que éstas celebren tendrán carácter obligatorio para todas las instancias involucradas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 5º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para efectos de esta ley, se entenderá por:
 
@@ -207,9 +207,9 @@ XXV. Red Estatal: A la Red Estatal de Radiocomunicaciones; y
 
 XXVI. Red Nacional: A la Red Integrada Nacional de Radiocomunicación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Las Instituciones de Seguridad Pública serán de carácter civil, disciplinado y profesional. Su actuación se regirá además, por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez, y respeto a los derechos humanos previstos en la Constitución Federal y en los instrumentos internacionales aplicables en la materia. Deberán fomentar la participación ciudadana y la rendición de cuentas en términos de Ley.
 
@@ -307,15 +307,15 @@ Tratándose de los datos relacionados con el otorgamiento, ejecución, implement
 
 XXIII. Las demás atribuciones específicas que se establezcan en esta Ley.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2022*
-
 ###### Artículo 8º.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2022*
 
 La coordinación, evaluación y seguimiento de lo dispuesto en esta Ley, se hará con respeto a las atribuciones que cada una de las instituciones y autoridades que integran el Sistema, les confiera la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales de los que el Estado Mexicano es parte, la jurisprudencia, la Constitución del Estado y las leyes de la materia.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 8° A.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando existan materias y acciones que incidan en diversos ámbitos de competencia del Estado y los municipios, se aplicará lo que prevea al respecto la Ley General del Sistema Nacional de Seguridad Pública y la presente Ley; en su defecto, se atenderá a los lineamientos generales y específicos dictados por el Consejo Nacional y el Consejo. Sólo en caso de no encontrarse regulada la materia o acción en la ley, acuerdos o lineamientos generales de dichos consejos, las resoluciones o los acuerdos de que se trate se ejecutarán mediante convenios generales y específicos entre las partes integrantes del Sistema, siempre que no se opongan a los fines de éste.
 
@@ -353,9 +353,9 @@ V. El Secretariado Ejecutivo.
 
 Las Instituciones que integran el Sistema realizarán las funciones de prevención de conductas ilícitas y persecución de delitos, conforme a la legislación vigente, así como los organismos y servicios auxiliares de aquéllos, existentes o que en lo sucesivo se creen independientemente de la denominación o adscripción administrativa que ostenten.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 11 A.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Para el adecuado funcionamiento del Sistema, el Poder Ejecutivo del Estado destinará recursos para el fortalecimiento de las acciones de seguridad pública de la Entidad y los municipios, conforme a la disponibilidad presupuestal, mediante la celebración de convenios en los que se establecerá el monto y destino de los mismos, así como la periodicidad con que se ministrarán. El ejercicio, control, vigilancia, así como la información, evaluación y fiscalización de dichos recursos quedarán a cargo de las instancias competentes, de conformidad con la legislación local.
 
@@ -367,15 +367,15 @@ Las Instituciones de Seguridad Pública deberán proporcionar al Secretariado Ej
 
 #### CAPÍTULO II · Consejo Estatal de Seguridad Pública
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El Consejo Estatal es la instancia superior en el Estado encargada de planear, coordinar, y supervisar el Sistema, así como la coordinación, planeación y definición de políticas públicas en seguridad pública. Asimismo, será el responsable de dar seguimiento y cumplimiento a los acuerdos, lineamientos y políticas emitidos por el Consejo Nacional de Seguridad Pública y las Conferencias Nacionales del Sistema Nacional de Seguridad Pública en su ámbito de competencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2016*
 
 El Consejo estará integrado por:
 
@@ -531,13 +531,13 @@ Cuando para la aprobación y ejecución de las resoluciones o acuerdos se compre
 
 La participación en el Sistema y en el Consejo, en ningún caso, implica la transferencia de atribuciones o facultades legales, sino la coordinación en el ejercicio de aquellas que establece el Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos con el propósito de obtener con mayor eficacia el mejoramiento de las condiciones de Seguridad Pública en la Entidad. Por lo tanto, las Autoridades que integran el Sistema y participan en el Consejo conservan íntegramente las facultades y responsabilidades que legalmente les corresponden.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE MAYO DE 2024*
-
 #### CAPÍTULO IV · Programas de Seguridad Pública y para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana
 
-*REFORMADO, P.O. 20 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE MAYO DE 2024*
 
 ###### Artículo 19.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2024*
 
 La persona titular del Poder Ejecutivo propondrá al Consejo para su aprobación y expedición, de conformidad con el Plan Estatal de Desarrollo. el Programa Estatal de Seguridad Pública y el Programa Estatal para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana, los cuales deberán vincularse con el Programa Nacional de Seguridad Pública y contener las medidas, objetivos y metas para el mantenimiento del orden, la paz pública, la prevención del delito, y en general, la salvaguarda de la integridad física y de los bienes y derechos de las personas en el Estado y el auxilio a la población en caso de siniestro y desastre en coordinación con las autoridades de protección civil.
 
@@ -545,9 +545,9 @@ Dichos programas deberán revisarse anualmente, conforme a los objetivos y metas
 
 La persona titular del Poder Ejecutivo incluirá en su informe anual al Congreso del Estado. los avances y los resultados de la implementación y ejecución del Programa Estatal de Seguridad Pública y el Programa Estatal para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana, en términos del artículo 46 fracción IV de la Constitución Política del Estado de Aguascalientes y del artículo 48 de la Ley de Planeación para el Desarrollo del Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2024*
 
 El Programa Estatal de Seguridad Pública y el Programa Estatal para la Prevención Social de la Violencia y Delincuencia con Participación Ciudadana y de los municipios, deberán contener. entre otros, los siguientes aspectos:
 
@@ -661,9 +661,9 @@ XXIII. Implementar sistemas de vigilancia vecinal o de proximidad; y
 
 XXIV. Las demás atribuciones específicas que se establezcan en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 21DE OCTUBRE DE 2026*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 21DE OCTUBRE DE 2026*
 
 El Sistema podrá celebrar convenios de colaboración con la Federación, las entidades federativas y sus Municipios, la Ciudad de México para coadyuvar en el fortalecimiento de la prestación de la función de seguridad pública en la entidad en observancia a las leyes aplicables al respecto.
 
@@ -671,9 +671,9 @@ El Sistema podrá celebrar convenios de colaboración con la Federación, las en
 
 La coordinación de las Instituciones Policiales del Estado y de los municipios en los casos de siniestros y accidentes, se sujetará a lo dispuesto en la Ley y en los programas de protección civil.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2014*
 
 Son autoridades en materia de Seguridad Pública en el ámbito Estatal las siguientes:
 
@@ -717,9 +717,9 @@ IV. El personal operativo de los Centros de Reinserción Social en el Estado y d
 
 V. Las demás que se constituyan con apego a la Ley.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 26 A.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 Son atribuciones de los Ayuntamientos:
 
@@ -833,9 +833,9 @@ El Mando Coordinado que ejerza la Secretaría se entenderá única y exclusivame
 
 El Mando Coordinado no aplicará respecto a la Dirección de Tránsito Municipal y la Jefatura Operativa de Policía Auxiliar y Comercial, así como tampoco en faltas de policía contenidas en los ordenamientos municipales correspondientes.
 
-*ADICIONADO, P.O. 11 DE MAYO DE 2026*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADO, P.O. 11 DE MAYO DE 2026*
 
 Las autoridades estatales y municipales podrán solicitar y coordinar el acompañamiento de las autoridades federales, incluida la Secretaría de la Defensa Nacional, conforme a la Constitución Política de los Estados Unidos Mexicanos y la legislación aplicable.
 
@@ -849,21 +849,21 @@ La Secretaría, a través de la instancia que determine, será la titular de la 
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Consejo tendrá un Secretario Ejecutivo, quien será el Titular del Secretariado Ejecutivo, adscrito a la Secretaría General de Gobierno.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2014*
 
 El Secretario Ejecutivo, para el cumplimiento de sus funciones, contará con instancias relativas a la prevención del delito y participación ciudadana, el Sistema Estatal de Estadística Criminológica y coadyuvará en acatamiento a los lineamientos e instrucciones giradas por el Secretario de Gobierno, en las actividades del Centro de Evaluación y Control de Confianza del Estado.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2019*
 
 El Secretariado Ejecutivo, contará con el personal administrativo necesario para el cumplimiento de sus funciones, en los términos del presupuesto aprobado.
 
@@ -935,17 +935,17 @@ XXVI. Celebrar aquellos actos jurídicos necesarios para la coordinación, colab
 
 XXVII. Las demás que le otorga esta Ley y demás disposiciones jurídicas aplicables, así como las que le encomiende el Consejo o su Presidente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MAYO DE 2016*
-
 ### TÍTULO CUARTO · DISPOSICIONES COMUNES A LOS INTEGRANTES DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA, DE LA FUNCIÓN POLICIAL Y SUS ATRIBUCIONES
 
 *REFORMADA SU DENOMINACIÓN, P.O. 23 DE MAYO DE 2016*
 
 #### CAPÍTULO I · Derechos, Obligaciones y Atribuciones de los Integrantes de las Instituciones de Seguridad Pública
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MAYO DE 2016*
 
 ###### Artículo 39 A.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La función básica de las Instituciones Policiales es prevenir el delito, así como preservar la paz y el orden públicos, para lo cual tendrán las siguientes atribuciones:
 
@@ -997,9 +997,9 @@ XI. Proximidad, prevención de las violencias y del delito, vialidad y atención
 
 XII. Las establecidas en el Código Nacional de Procedimientos Penales y demás normatividad aplicable.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 39 B.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Las Instituciones Policiales podrán contar con las siguientes unidades administrativas, cuyas actividades específicas se regularán en el Reglamento:
 
@@ -1261,9 +1261,9 @@ El documento de identificación de los integrantes de las instituciones de Segur
 
 Todo servidor público tiene la obligación de identificarse salvo los casos previstos en la ley, a fin de que el ciudadano se cerciore de que cuenta con el registro correspondiente.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2016*
 
 El Informe Policial Homologado es el documento en el cual los integrantes de las Instituciones Policiales realizarán el levantamiento, revisión y envío de información sobre hechos presumiblemente constitutivos de delito o de faltas administrativas.
 
@@ -1353,9 +1353,9 @@ Al describir los hechos deberá observarse un estricto orden cronológico, resal
 
 Cuando elementos de diversas Instituciones Policiales conozcan de un mismo hecho, cada uno deberá elaborar un Informe Policial Homologado.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 44 A.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Los integrantes operativos de seguridad, custodia y traslado de los Centros de Reinserción Social en el Estado, del Centro del Desarrollo para el Adolescente, Servicios Post Penales, Unidades Estatales de Medidas Cautelares y Salidas Alternas, Unidad Estatal de Medidas Cautelares y Salidas Alternas para Adolescentes, de internamiento y de vigilancia de audiencias judiciales, además de las obligaciones establecidas en la presente Ley, tendrán las obligaciones y deberes siguientes:
 
@@ -1399,9 +1399,9 @@ Para determinar la sanción correspondiente al monto de los salarios caídos, en
 
 La separación del cargo será registrada de manera inmediata en el Sistema Nacional de Información de Seguridad Pública, así como en los registros estatales correspondientes.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Las controversias que se suscitaren con motivo de las relaciones y condiciones entre el Estado o los Municipios y sus elementos, serán resueltas por EL Consejo de Honor y Justicia de acuerdo a las disposiciones de esta Ley, de la reglamentaria del Artículo 21 Constitucional y las leyes y reglamentos vigentes y aplicables.
 
@@ -1425,9 +1425,9 @@ Los Servicios de Atención a la Ciudadanía, será la instancia para la atenció
 
 La finalidad de los Servicios de Atención a la Ciudadanía, es coadyuvar en la coordinación de las instancias competentes en la toma de decisiones y en la respuesta oportuna y eficiente a la ciudadanía a partir de información confiable que permita optimizar los recursos disponibles en el Estado, así como la coordinación con el resto de las entidades federativas en la prevención y persecución de los delitos, en los acontecimientos de protección civil y en la atención de emergencias.
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO IV · Centros de Telecomunicaciones C-4
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 52.
 
@@ -1447,9 +1447,9 @@ La finalidad de los Servicios de Atención a la Ciudadanía, es coadyuvar en la 
 
 #### CAPÍTULO V · Centro de Evaluación y Control de Confianza del Estado
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2014*
 
 El Centro de Evaluación y Control de Confianza del Estado de Aguascalientes es el Organismo Desconcentrado de la Secretaría de Gobierno que se constituye como la unidad rectora en la materia y establece los mecanismos y modelos de actuación que corresponda, en apego a la normativa aplicable, para coordinar, asesorar, apoyar o colaborar en la práctica de evaluaciones a los integrantes y aspirantes de las Instituciones de Seguridad Pública y de Procuración de Justicia.
 
@@ -1465,13 +1465,13 @@ El control de confianza es el proceso que tiene por objeto evaluar la condición
 
 Las cuestiones relativas a la evaluación y control de confianza expuestas en esta ley se detallarán en la reglamentación que al efecto se expida.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2016*
-
 #### CAPÍTULO VI · De la Unidad Estatal de Medidas Cautelares y Salidas Alternas
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2016*
 
 ###### Artículo 58 A.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas estará integrada por las áreas necesarias para su adecuado funcionamiento, dependerá de la Secretaría y su finalidad será:
 
@@ -1479,9 +1479,9 @@ I. La administración, ejecución y vigilancia de las medidas cautelares; y
 
 II. El cumplimiento de las condiciones impuestas con motivo de la suspensión condicional del proceso.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Articulo 58 B.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas, en materia de la aplicación y supervisión de las medidas cautelares y providencias precautorias ordenadas por la autoridad jurisdiccional, tendrá las siguientes facultades:
 
@@ -1493,25 +1493,25 @@ III. Emitir reporte de cumplimiento o incumplimiento a las partes para informar 
 
 IV. Vigilar y coordinar la ejecución de las medidas cautelares reales y personales excepto la de prisión preventiva, así como el cumplimiento de las condiciones impuestas durante la suspensión condicional del proceso a prueba.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 C.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas informará al Ministerio Público sobre la ejecución de la medida cautelar impuesta o de las condiciones a cumplir durante la suspensión del proceso condicional a prueba, y solicitará la intervención de la policía para el cumplimiento de la medida cuando el Juez ordene la intervención de cuerpos policiales para la supervisión.
 
 La información al respecto deberá incluirse a la carpeta de investigación para conocimiento de la defensa.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 D.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La evaluación de riesgos es el análisis de las circunstancias personales, socioeconómicas y las demás que la ley determine, a petición de las partes a efecto de imponer la medida cautelar idónea al imputado.
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas, a través del área de evaluación, realizará la evaluación de riesgos procesales conforme al Reglamento de esta Ley.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 E.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en la presentación periódica ante el Juez o ante autoridad distinta que aquél designe, el Juez de Control dará aviso inmediato a la Unidad Estatal de Medidas Cautelares y Salidas Alternas, a efecto de estar en posibilidades de ejecutarla.
 
@@ -1523,83 +1523,83 @@ En caso de incumplimiento a esta imposición, la Unidad Estatal de Medidas Caute
 
 La presentación a que se refiere este Artículo se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 F.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en prohibición de salir del País, se dará aviso al Instituto Nacional de Migración y se le proporcionará todos los documentos y requisitos necesarios para que se pueda dar cumplimiento a la medida.
 
 El aviso a la autoridad señalada también se realizará en caso de sustitución, modificación o cancelación de la medida.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 G.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en prohibición de salir de la localidad o del ámbito territorial, se comunicará el proveído a Secretaría y a las dependencias análogas a ésta de los municipios, y se prevendrá al imputado para que se presente ante la autoridad municipal de la localidad que determine el propio Juez de Control y con la periodicidad que señale éste último al fijar la medida. Durante la ejecución de esta medida, el imputado deberá comunicar a la Unidad Estatal de Medidas Cautelares y Salidas Alternas su cambio de domicilio y cualquier otra circunstancia que permita su localización. En caso de incumplimiento, la Unidad Estatal de Medidas Cautelares y Salidas Alternas dará aviso oportuno a la autoridad jurisdiccional para los efectos procesales a que haya lugar.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 H.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en el sometimiento al cuidado o vigilancia de una persona o institución determinada o internamiento en institución determinada, la persona o institución que se queda al cuidado del imputado, será responsable de emitir informe periódico a la Unidad Estatal de Medidas Cautelares y Salidas Alternas.
 
 En caso de ser una institución la que se queda al cuidado del imputado, la Unidad Estatal de Medidas Cautelares y Salidas Alternas, solicitará informe periódico mediante oficio o, en su caso, personal de dicha unidad se constituirá en la institución que lo tenga a su cargo a fin de verificar los avances.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 I.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en la prohibición de concurrir a determinadas reuniones o acercarse a ciertos lugares, la Unidad Estatal de Medidas Cautelares y Salidas Alternas remitirá oficio al titular de la Secretaría o a la autoridad municipal que a su criterio sea necesario, a efecto de informar sobre esta medida, para que en caso de tener algún reporte sobre la violación a la restricción impuesta, informe inmediatamente a la Unidad Estatal de Medidas Cautelares y Salidas Alternas, para que ésta a su vez realice el reporte correspondiente.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 J.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando se determine por la autoridad jurisdiccional la medida cautelar consistente en la prohibición de convivir, acercarse o comunicarse con determinadas persona (sic), con las víctimas, ofendidos o testigos, la Unidad Estatal de Medidas Cautelares y Salidas Alternas, proporcionará los datos telefónicos de contacto de dicha Unidad a las personas, víctimas, ofendidos o testigos, con los que tenga relación la imposición de la medida, para que en caso de darse un incumplimiento por parte del imputado informe de inmediato a la Unidad para realizar el reporte de incumplimiento correspondiente.
 
 Se girará oficio a la Secretaría y a las dependencias análogas a ésta de los municipios, a efecto de que tengan conocimiento de tal restricción para que, en caso de que les sea reportado un incidente al respecto, se preste el auxilio debido y se realice el reporte respectivo a la Unidad Estatal de Medidas Cautelares y Salidas Alternas.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 K.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en la separación inmediata del domicilio, la Unidad Estatal de Medidas Cautelares y Salidas Alternas, a través de los medios idóneos, corroborará el cumplimiento del imputado a tal imposición y durante su vigencia verificará su cumplimiento.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 L.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en la suspensión temporal en el ejercicio del cargo cuando se atribuye la comisión de un delito a servidores públicos, la Unidad Estatal de Medidas Cautelares y Salidas Alternas girará oficio a la institución a la que se encuentre adscrito el imputado, para que sea suspendido del cargo de manera inmediata y, una vez hecho esto, remita a la citada unidad la documentación necesaria para acreditar el cumplimiento de la medida impuesta.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 M.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando la autoridad jurisdiccional imponga la medida cautelar consistente en la suspensión temporal en el ejercicio de una determinada actividad profesional o laboral, la Unidad Estatal de Medidas Cautelares y Salidas Alternas se encargará de girar oficio a la autoridad que faculte al imputado a ejercer la actividad profesional o laboral de que se trate, a efecto de que suspendan los efectos de la documentación que lo acredite, mientras dure la imposición de la medida cautelar.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 N.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Al dictarse por la autoridad jurisdiccional la medida cautelar de colocación de localizadores electrónicos, la resolución del Juez de Control se comunicará directamente a la Unidad Estatal de Medidas Cautelares y Salidas Alternas, para que con auxilio de las autoridades de Seguridad Pública necesarias a su criterio, realice el monitoreo.
 
 La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre el Programa de Monitoreo Electrónico a Distancia, que al efecto emita el Poder Ejecutivo del Estado.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 Ñ.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 Cuando el juzgador decrete la medida cautelar de resguardo en el propio domicilio del imputado, establecerá el lugar, tiempo y las condiciones particulares bajo las cuales deberá de cumplirse, por lo que la Unidad Estatal de Medidas Cautelares y Salidas Alternas, realizará la supervisión de acuerdo a lo ordenado por la autoridad judicial.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 O.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 En los casos de las medidas cautelares consistentes en la exhibición de garantía económica, embargo de bienes y la inmovilización de cuentas y demás valores que se encuentren dentro del sistema financiero, la Unidad Estatal de Medidas Cautelares y Salidas Alternas tendrá la participación que señale la autoridad jurisdiccional en la medida específica que se dicte, en atención a la naturaleza de la misma.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 P.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas, previo mandato judicial, será la encargada de supervisar, coordinar y vigilar el cumplimiento de las obligaciones impuestas en la suspensión condicional del proceso.
 
@@ -1635,9 +1635,9 @@ XIII. Cumplir con los deberes de deudor alimentario: En su cumplimiento, quedar�
 
 La supervisión, coordinación y vigilancia de cualquier otra condición impuesta por el Juez de Control y que sea distinta a las referidas en el párrafo anterior, se realizará en términos de lo dispuesto por el Código, esta Ley y lo que determine el propio Juez de Control.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 Q.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas será la encargada de supervisar el cumplimiento de las medidas cautelares en libertad y las condiciones en la suspensión condicional del proceso a prueba impuestas por el Juez, en la resolución emitida, bajo los lineamientos que establezca para ello y estrictamente durante el tiempo de su vigencia.
 
@@ -1645,15 +1645,15 @@ La Unidad Estatal de Medidas Cautelares y Salidas Alternas, en caso de incumplim
 
 También a petición de parte emitirá reportes a las partes respecto del seguimiento realizado por la referida unidad.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 58 R.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas suspenderá la supervisión de las medidas cautelares o la suspensión condicional del proceso, cuando la autoridad judicial así lo haya determinado.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 58 S.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2026*
 
 La Unidad Estatal de Medidas Cautelares y Salidas Alternas para Adolescentes estará integrada por las áreas necesarias para su adecuado funcionamiento, dependerá de la Secretaría, de conformidad a lo establecido en la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, la Ley del Sistema de Justicia para Adolescentes del Estado de Aguascalientes y demás disposiciones aplicables en la materia.
 
@@ -1671,9 +1671,9 @@ El desarrollo policial es un conjunto integral de procesos y normas debidamente 
 
 Las relaciones jurídicas entre las Instituciones Policiales y sus integrantes se rigen por la fracción XIII, apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, la presente Ley, la Ley reglamentaria del Artículo 21 Constitucional y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 Las Instituciones Policiales en el Estado, para el mejor cumplimiento de sus objetivos, desarrollarán, cuando menos, las siguientes funciones:
 
@@ -1695,9 +1695,9 @@ III. Proximidad social, como una actividad auxiliar a las funciones de prevenci�
 
 IV. Reacción, que será la encargada de garantizar, mantener y restablecer el orden y la paz públicos.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 61 A.
+
+*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 Adicional a lo previsto en el artículo que antecede, las Instituciones Policiales tanto del Estado como de los Municipios, en el ámbito de sus competencias deberán:
 
@@ -1705,9 +1705,9 @@ I. Actuar en colaboración con las autoridades que conforman el Sistema Local de
 
 II. Realizar las acciones necesarias para el cumplimiento de las disposiciones de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 27 DE JULIO DE 2015*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 27 DE JULIO DE 2015*
 
 Las unidades de policía encargadas de la investigación científica de los delitos se ubicarán en la estructura orgánica de la Fiscalía General del Estado.
 
@@ -1765,17 +1765,17 @@ XIV. Las demás que por ministerio de Ley le sean conferidas.
 
 Servicio Profesional de Carrera
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 64.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El Servicio Profesional de Carrera de las Instituciones de Seguridad Pública es el sistema integral de carácter obligatorio y permanente, conforme al que se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, registro, profesionalización, certificación individual, permanencia, promoción, reconocimiento, reingreso y terminación del servicio de las personas integrantes de las Instituciones de Seguridad Pública.
 
 Se basará en el respeto irrestricto de la dignidad de las personas, con un enfoque de derechos humanos y de igualdad sustantiva. Tenderá a desarrollar armónicamente todas las facultades del ser humano y fomentará en él, a la vez, el amor a la Patria, el respeto a todos los derechos, las libertades, la cultura de paz y la conciencia de la solidaridad internacional, en la independencia y en la justicia; promoverá la honestidad, los valores y la mejora continua del proceso de enseñanza aprendizaje.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 65.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Los fines del servicio profesional de carrera son:
 
@@ -1797,9 +1797,9 @@ IV. Garantizar la capacitación continua, actualización, profesionalización y 
 
 V. Los demás que establezcan las disposiciones que deriven de esta ley.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 65 Bis.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La capacitación continua y permanente constituye un componente obligatorio de la carrera policial y tendrá por objeto fortalecer las capacidades institucionales, operativas, preventivas y de proximidad social de las y los integrantes de las Instituciones Policiales.
 
@@ -1843,9 +1843,9 @@ La acreditación de los programas de capacitación y actualización será consid
 
 El Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública, en conjunto con la Universidad de la Policía Ciencias de la Seguridad del Estado de Aguascalientes, emitirá los lineamientos generales para la homologación de contenidos, estándares mínimos de capacitación e indicadores de evaluación en el Estado.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 66.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El Estado y los Municipios establecerán la organización jerárquica de las Instituciones Policiales, considerando al menos las categorías siguientes:
 
@@ -1873,9 +1873,9 @@ V. Escala Básica.
 
 En las policías de investigación adscritas a las Instituciones de Procuración de Justicia se establecerán al menos niveles jerárquicos equivalentes a las primeras tres fracciones del presente artículo, con las respectivas categorías, conforme al modelo policial previsto en esta Ley.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 67.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Las categorías previstas en el artículo anterior considerarán, al menos, las siguientes jerarquías:
 
@@ -1925,9 +1925,9 @@ c) Policía tercera o tercero.
 
 d) Policía.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 68.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Las Instituciones Policiales se organizarán bajo un esquema de jerarquía terciaria, cuya célula básica se compondrá invariablemente por tres integrantes operativos.
 
@@ -1937,9 +1937,9 @@ Las instituciones estatales y los Municipios, deberán satisfacer, como mínimo,
 
 Los integrantes operativos titulares de las categorías jerárquicas estarán facultados para ejercer la autoridad y mando policial en los diversos cargos o comisiones.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La persona titular de la Secretaría ocupará el nivel de mando más alto de las Instituciones Policiales y contará con la denominación de Comisionado o Comisionada.
 
@@ -1961,9 +1961,9 @@ De igual forma, se establecerán sistemas de seguros para los familiares de los 
 
 Para tales efectos, el Estado y los municipios deberán promover en el ámbito de sus competencias respectivas, las adecuaciones legales y presupuestarias respectivas.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 71.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El servicio profesional de carrera comprende el grado policial, la antigüedad, las insignias, condecoraciones, estímulos y reconocimientos obtenidos, el resultado de los procesos de promoción, así como el registro de las correcciones disciplinarias y sanciones que, en su caso, haya acumulado la persona integrante.
 
@@ -2017,15 +2017,15 @@ El servicio profesional de carrera de las Instituciones Policiales es independie
 
 En términos de las disposiciones aplicables, las personas titulares de las Instituciones Policiales podrán designar a las personas integrantes en cargos administrativos o de dirección de la estructura orgánica de las instituciones a su cargo; asimismo, podrán relevarlas libremente, respetando su grado policial y derechos inherentes al servicio profesional de carrera de las Instituciones Policiales.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 72.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La selección es el proceso que consiste en elegir, de entre las personas aspirantes que hayan aprobado el reclutamiento, a quienes cubran el perfil y la formación requeridos para ingresar a las Instituciones de Seguridad Pública. Dicho proceso comprende el periodo de los cursos de formación o capacitación y concluye con la resolución de las instancias previstas en la Ley sobre las personas aspirantes aceptadas, las que, durante el proceso y hasta en tanto no sean admitidas, no tendrán ningún tipo de vínculo jurídico o administrativo con la institución respectiva.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El ingreso es el procedimiento de integración de las personas candidatas a la estructura institucional y tendrá verificativo al terminar la etapa de formación inicial o capacitación en las Academias o instituciones de formación policial acreditadas, entre ellas la Universidad de la Policía y Ciencias de la Seguridad de Aguascalientes, el periodo de prácticas correspondiente y el cumplimiento de los requisitos previstos en la presente Ley y demás disposiciones aplicables.
 
@@ -2041,9 +2041,9 @@ Posterior al nombramiento se realizará la protesta correspondiente, razón por 
 
 En caso de renuncia al servicio antes del término de un año, el integrante deberá restituir a las arcas de la autoridad competente en el ejercicio de los recursos, el monto económico invertido para la formación inicial, así como el monto de la beca que le hubiera sido otorgado durante el periodo de dicha formación.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 74.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La permanencia es el resultado del cumplimiento constante de los requisitos establecidos en la presente Ley para continuar en el servicio activo de las Instituciones Policiales. Las personas aspirantes o integrantes de las Instituciones Policiales deberán cumplir con los siguientes requisitos de ingreso y permanencia:
 
@@ -2167,9 +2167,9 @@ XIII. No estar declarada persona deudora alimentaria morosa, y
 
 XIV. Las demás que establezcan las disposiciones legales aplicables.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 75.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Las instancias responsables del Servicio Profesional de Carrera de las Instituciones Policiales fomentarán la vocación de servicio mediante la promoción y reconocimiento para satisfacer las expectativas de desarrollo profesional de sus integrantes.
 
@@ -2223,9 +2223,9 @@ II. Antigüedad en el grado, a partir de la fecha señalada en la constancia o p
 
 La antigüedad contará hasta el momento en que esta calidad deba determinarse para los efectos de la carrera policial.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 80.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La terminación del servicio profesional de carrera de una persona integrante de las Instituciones Policiales será por las siguientes causas:
 
@@ -2257,9 +2257,9 @@ Al concluir el servicio la persona integrante deberá entregar a la persona serv
 
 Los integrantes de las Instituciones Policiales que hayan alcanzado las edades límite para la permanencia, previstas en las disposiciones que los rijan, podrán ser reubicados, a consideración de las instancias competentes, en otras áreas de los servicios de las propias instituciones.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 82.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El certificado individual de las personas integrantes de las Instituciones de Seguridad Pública será indispensable para los procesos de permanencia, desarrollo, promoción, profesionalización y especialización de sus integrantes.
 
@@ -2267,9 +2267,9 @@ El Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública será respo
 
 Las Instituciones de Seguridad Pública reconocerán la vigencia y validez de los certificados debidamente expedidos y registrados, conforme a las disposiciones de esta Ley y demás aplicables. En todos los casos, se deberán realizar las inscripciones en el registro nacional correspondiente.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 83.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El certificado individual tiene por objeto:
 
@@ -2321,9 +2321,9 @@ La disciplina demanda respeto y consideración mutua entre quien ostente un mand
 
 Las Instituciones Policiales exigirán de sus integrantes el más estricto cumplimiento del deber, a efecto de salvaguardar la integridad y los derechos de las personas, prevenir la comisión de delitos, y preservar las libertades, el orden y la paz públicos.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 87.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El régimen disciplinario es el conjunto de normas, principios y procedimientos que regulan la conducta del personal de las Instituciones de Seguridad Pública, con el propósito de garantizar el cumplimiento de sus obligaciones, la observancia de valores éticos y el respeto a los derechos humanos. Dentro del mismo se establecen las faltas disciplinarias, las sanciones, los correctivos y los mecanismos para su aplicación, asegurando el debido proceso y promoviendo la integridad, la transparencia y la confianza ciudadana en dichas instituciones.
 
@@ -2335,9 +2335,9 @@ Este régimen disciplinario es aplicable al personal de las Instituciones de Seg
 
 Los integrantes de las Instituciones Policiales, observarán las obligaciones previstas en el Artículo 40 de esta Ley, con independencia de las que deriven de su adscripción orgánica.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 89.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La aplicación de los correctivos y sanciones disciplinarias deberá registrarse de manera oportuna y sistemática en el expediente personal de las personas servidoras públicas integrantes de las Instituciones de Seguridad Pública.
 
@@ -2351,9 +2351,9 @@ II. Siete años, tratándose de conductas clasificadas como graves.
 
 La prescripción se interrumpirá por cualquier actuación de la autoridad encaminada a investigar, sustanciar o resolver el procedimiento disciplinario, siempre que dicha actuación sea formalmente notificada a la persona sujeta al procedimiento.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 90.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El procedimiento sancionador deberá constar de las siguientes etapas:
 
@@ -2433,9 +2433,9 @@ VIII. Crear las comisiones, comités y grupos de trabajo que resulten necesarios
 
 IX. Las demás que le asigne esta Ley.
 
-*DEROGADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 95.
+
+*DEROGADO, P.O. 21 DE OCTUBRE DE 2026*
 
 SE DEROGA.
 
@@ -2463,9 +2463,9 @@ Por cada uno de estos cargos se nombrará un suplente, a excepción del Secretar
 
 Comisión del Servicio Profesional de Carrera
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 97.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La Comisión del Servicio Profesional de Carrera de la Secretaría es el órgano colegiado encargado de conocer, deliberar y resolver, en el ámbito de su competencia, los asuntos relacionados con el desarrollo y servicio profesional de carrera de las personas integrantes de las Instituciones Policiales adscritas a la Secretaría, así como de administrar, diseñar, implementar y supervisar los procedimientos y procesos correspondientes.
 
@@ -2475,15 +2475,15 @@ Asimismo, corresponderá a la Comisión conocer y resolver, dentro del ámbito d
 
 La Comisión procurará el cumplimiento de los fines del servicio profesional de carrera y deberá garantizar que sus decisiones se adopten con apego a los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez, imparcialidad, igualdad de oportunidades, mérito y respeto a los derechos humanos.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 98.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La organización, funcionamiento, atribuciones específicas y procedimientos de la Comisión del Servicio Profesional de Carrera de la Secretaría, se establecerán en esta Ley y en las disposiciones reglamentarias correspondientes.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 99.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 La Comisión del Servicio Profesional de Carrera de la Secretaría se integrará de la siguiente manera:
 
@@ -2515,19 +2515,19 @@ VI. La persona titular de la Secretaría Técnica del Consejo de Honor y Justici
 
 VII. La persona titular de la Dirección General de Administración de la Secretaría, quien fungirá como secretaria o secretario técnico.
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
-
 #### CAPÍTULO XIII · Servicio Profesional de Carrera y Desarrollo Policial en la Institución de Procuración de Justicia
 
 *REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 ###### Artículo 100.
 
-El servicio profesional de carrera del personal ministerial y pericial así como el Desarrollo Policial en la institución de Procuración de Justicia se sujetará a lo previsto en la Ley Orgánica de la Fiscalía General del Estado, su reglamento interior y demás ordenamientos aplicables.
-
 *REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
+El servicio profesional de carrera del personal ministerial y pericial así como el Desarrollo Policial en la institución de Procuración de Justicia se sujetará a lo previsto en la Ley Orgánica de la Fiscalía General del Estado, su reglamento interior y demás ordenamientos aplicables.
+
 ###### Artículo 101.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 Las reglas y procesos en materia de Servicio Profesional de Carrera y Desarrollo Policial a que se refiere el Artículo anterior, serán aplicados, operados y supervisados por la Fiscalía, siempre y cuando no contravengan lo dispuesto en su Ley Orgánica.
 
@@ -2591,21 +2591,21 @@ Los titulares de las dependencias, entidades y de las Instituciones Policiales q
 
 El acceso a los registros y a la información generada por el Sistema Estatal de Estadística Criminológica se hará bajo los más estrictos principios de confidencialidad y reserva en términos de la Ley General del Sistema Nacional de Seguridad Pública y este ordenamiento.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO III · Centro de Comando, Control, Comunicación, Cómputo y Coordinación, e Inteligencia
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 110 A.
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2026*
 
 El C5i es una unidad administrativa adscrita a la Secretaría, que funge como elemento operativo y que tiene por objeto el comando y control estatal de seguridad pública y atención de emergencias que integra tecnologías de videovigilancia, identificación vehicular, análisis de datos y coordinación operativa, destinadas a la supervisión en tiempo real de las actividades de prevención, vigilancia y atención de emergencias.
 
 Su función principal es centralizar el monitoreo de cámaras de videovigilancia, sistemas de comunicación y alertas ciudadanas, entre otras, permitiendo la toma de decisiones inmediata para responder a situaciones de riesgo o incidencia delictiva, así como mejorar la capacidad de reacción ante emergencias y apoyar la investigación criminal, a través de la centralización de información y la colaboración interinstitucional entre Instituciones de Seguridad Pública, de protección civil, servicios médicos y dependencias de los tres órdenes de gobierno.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 110 B.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Son funciones del C5i:
 
@@ -2649,13 +2649,13 @@ XVII. Las demás previstas en la normatividad aplicable, las que le ordenen sus 
 
 Estas funciones bajo ninguna circunstancia suplen ni limitan las atribuciones de las distintas instituciones de Seguridad Pública, así como las corporaciones de bomberos, servicios médicos de emergencia, protección civil y cualquier otra instancia de atención a emergencias, quienes deberán garantizar en todo momento el respeto a los derechos humanos y la observancia a lo establecido en el artículo 110 de la Ley General.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO IV · Centros de Telecomunicación Municipales
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 110 C.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los Centros de Telecomunicación Municipales son las unidades administrativas orgánicamente adscritas a las Instituciones de Seguridad Pública de su jurisdicción, con funciones de centro de coordinación y apoyo de información y de servicios telefónicos de emergencia.
 
@@ -2671,19 +2671,19 @@ III. C4: Centro de Comando, Control, Comunicación y Cómputo.
 
 La regulación de los Centros de Telecomunicación Municipales se especificará en su normatividad respectiva, criterios y disposiciones en materia de coordinación de la seguridad pública, y en el ámbito de su competencia.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO V · Video Vigilancia
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 110 D.
 
-Se entenderá por video vigilancia la captación de imágenes con o sin sonido en lugares públicos o privados con acceso al público, para la investigación de delitos y la documentación de faltas administrativas relacionadas con la seguridad pública en el Estado y en términos de la Ley de Video Vigilancia del Estado de Aguascalientes y demás disposiciones aplicables.
-
 *ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
+Se entenderá por video vigilancia la captación de imágenes con o sin sonido en lugares públicos o privados con acceso al público, para la investigación de delitos y la documentación de faltas administrativas relacionadas con la seguridad pública en el Estado y en términos de la Ley de Video Vigilancia del Estado de Aguascalientes y demás disposiciones aplicables.
+
 ###### Artículo 110 E.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La captación o grabación de imágenes con o sin sonido en términos de esta Ley, se regirá por los siguientes principios:
 
@@ -2697,35 +2697,35 @@ IV. Legalidad: Consistente en que todas (sic) acciones, procedimientos y mecanis
 
 Se deberá privilegiar el uso de la videograbación cuando no exista un método de seguridad y vigilancia de menos intrusión.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 110 F.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La utilización de videocámaras para grabar y/o captar imágenes con o sin sonidos en lugares públicos o privados con acceso al público, así como su posterior tratamiento; por los cuerpos de seguridad pública estatal y municipales, por prestadores de servicio de seguridad privada, o bien por otras autoridades en los inmuebles que estén a su disposición, con la finalidad de contar con herramientas útiles y eficaces para la investigación de delitos y la documentación de faltas administrativas relacionadas con la seguridad pública, de conformidad con la ley en la materia.
 
 También serán sujetos de esta regulación los particulares que dispongan de sistemas de equipos y sistemas tecnológicos destinados para la seguridad en los espacios privados y con uso público, de conformidad con la normatividad e instrumentos jurídicos aplicables a la materia.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 110 G.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Todos los equipos tecnológicos de grabación de imágenes fijas o móviles con o sin sonido podrán ser interconectados, previo convenio, al C5i.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 110 H.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Estado garantizará el respeto de los derechos humanos y garantías individuales de los ciudadanos video grabados. Las imágenes que hagan reconocibles o identifiquen a los ciudadanos se constituyen en un dato personal que se encuentra regulado, se exige que su tratamiento sea de uso reservado, en referencia a su almacenamiento, uso, obtención, manejo, acceso, aprovechamiento, publicidad y transmisión, en términos de la normatividad aplicable en la materia.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
-
 ###### Artículo 110 I.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 Se crea el Sistema Estatal de Difusión de Alertas Móviles con el objetivo de emitir mensajes masivos de alerta en tiempo real a través de redes móviles, mediante el uso de tecnología de difusión celular. El Sistema estará vinculado al C5i quien estará a cargo de la operación de este.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
-
 ###### Artículo 110 J.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 Las alertas podrán emitirse ante:
 
@@ -2735,9 +2735,9 @@ II. Amenazas a la seguridad pública que justifiquen informar a la población de
 
 III. Reportes de personas desaparecidas, en los términos y supuestos que determine la autoridad competente.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
-
 ###### Artículo 110 K.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 Las autoridades facultadas para emitir alertas serán:
 
@@ -2749,9 +2749,9 @@ III. La Coordinación Estatal de Protección Civil.
 
 IV. Los Municipios.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
-
 ###### Artículo 110 L.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 La Secretaría a través de C5i será la instancia encargada de coordinar, implementar y operar el sistema, para ello deberá:
 
@@ -2955,9 +2955,9 @@ El Consejo Estatal de Consulta y Participación Ciudadana difundirá a través d
 
 Correctivos Disciplinarios y Sanciones
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
 
 El incumplimiento de las obligaciones de las personas integrantes de las Instituciones de Seguridad Pública, señaladas en el presente título dará lugar a la imposición de:
 
@@ -2973,15 +2973,15 @@ II. Sanciones.
 
 El personal ministerial, pericial y de la policía ministerial se sujetará a lo dispuesto en la Ley Orgánica de la Fiscalía General del Estado de Aguascalientes, su reglamento interior y demás disposiciones jurídicas aplicables, quedando a cargo de la Fiscalía la aplicación de las normas, supervisión y operación de los procedimientos respectivos.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
 
 Los correctivos disciplinarios son medidas impuestas de manera fundada y motivada por la persona superior jerárquica que ejerza el mando directo sobre personal que cometa faltas que, por su naturaleza, no ameriten sanción disciplinaria. Su finalidad es preservar la disciplina, el respeto, el orden y la adecuada prestación del servicio, asegurando el cumplimiento de los deberes y obligaciones concernientes a este personal. Su aplicación debe ser legal, proporcional y necesaria, dejando registro documental del mismo.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 131.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
 
 En atención a la gravedad de la falta, se aplicarán los siguientes correctivos disciplinarios:
 
@@ -3013,9 +3013,9 @@ Atendiendo a la gravedad de la falta, la persona infractora podrá optar por que
 
 De igual forma y con independencia del correctivo disciplinario al que haya sido acreedor, el personal con correctivo disciplinario deberá acudir y participar en cursos, pláticas o programas de capacitación y profesionalización que se estimen relacionados con la naturaleza de la falta cometida.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 131 A.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2026*
 
 Las sanciones disciplinarias son medidas previstas en la Ley, para el personal integrante de las Instituciones de Seguridad Pública que incurra en las conductas sancionadas por el régimen disciplinario o en el incumplimiento de sus obligaciones. Las sanciones aplicables serán proporcionales a la gravedad de la falta y consistirán en:
 
@@ -3027,9 +3027,9 @@ III. Remoción, para las faltas graves que impliquen una afectación sustancial 
 
 Las faltas deberán clasificarse en graves y no graves, conforme a los criterios establecidos por la normativa interna de cada Institución de Seguridad Pública, la que deberá establecer de manera expresa y específica esta clasificación y las sanciones aplicables a cada falta, en estricto apego a los principios de legalidad y proporcionalidad. Con independencia de la clasificación que se haga en la normativa aplicable, constituyen faltas graves las conductas que la Ley General califique como tales, las cuales deberán identificarse de manera expresa en el catálogo de faltas de cada Institución de Seguridad Pública.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 131 B.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2026*
 
 Las conductas vinculadas a la violencia de género, el acoso y el hostigamiento sexual, en cualquiera de sus modalidades, deberán ser investigadas y sancionadas con perspectiva de género, garantizando el principio de debida diligencia, confidencialidad, no revictimización y el derecho de las víctimas a una reparación adecuada, con independencia de la responsabilidad administrativa o penal que se configure.
 
@@ -3037,9 +3037,9 @@ Las Instituciones deberán contar con lineamientos, procedimientos y protocolos 
 
 Con independencia de la investigación o procedimiento administrativo, cuando las conductas constituyan la probable comisión de un delito, las autoridades que investiguen o substancien el procedimiento darán vista al Ministerio Público sin dilación y aplicando en todo momento la perspectiva de género.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2026*
 
 El procedimiento para la imposición de sanciones que serán competencia del Consejo de Honor y Justicia, se regulará en su reglamento respectivo.
 
@@ -3049,15 +3049,15 @@ Contra las resoluciones que emitan los Consejos de Honor y Justicia, procederá 
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El incumplimiento de lo dispuesto por esta Ley a cargo de los servidores públicos, será sancionado conforme a lo dispuesto por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y demás disposiciones aplicables en la materia, sin perjuicio de la responsabilidad civil o penal en que puedan incurrir.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2016*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2016*
 
 Las responsabilidades administrativas, civiles y penales en que incurran los servidores públicos estatales y municipales por el manejo o aplicación indebidos de los recursos previstos en los fondos a que se refiere el Artículo 142 de la Ley General del Sistema Nacional de Seguridad Pública, serán determinadas y sancionadas conforme a las disposiciones legales aplicables y por las autoridades competentes.
 
@@ -3085,15 +3085,15 @@ El resguardo de las instalaciones estratégicas queda a cargo de la Federación,
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los particulares que busquen prestar servicios de seguridad privada, en términos del Artículo 4° de la Ley de Seguridad Privada del Estado de Aguascalientes, deberán obtener autorización previa de la Secretaría, quien llevará a cabo la supervisión y vigilancia de la prestación de dichos servicios.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los servicios de seguridad privada son auxiliares a la función de seguridad pública. Sus integrantes coadyuvarán con las autoridades y las Instituciones de Seguridad Pública en situaciones de urgencia, desastre o cuando así lo solicite la autoridad competente del Estado, o los Municipios, de acuerdo con los requisitos y condiciones que establezca la autorización respectiva.
 

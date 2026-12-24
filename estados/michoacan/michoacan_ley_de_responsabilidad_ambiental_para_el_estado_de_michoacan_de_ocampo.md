@@ -28,9 +28,9 @@ Los procesos jurisdiccionales previstos en el presente Capítulo se dirigirán a
 
 *[N. DE E. AL PRESENTE PÁRRAFO SE LE INCORPORA EL ANTERIOR PÁRRAFO SEGUNDO.]*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE DICIEMBRE DE 2016*
 
 Para los efectos de esta Ley se estará a las siguientes definiciones, así como aquellas previstas en la Ley Ambiental para el Desarrollo Sustentable del Estado de Michoacán de Ocampo, las leyes ambientales y los tratados internacionales de los que México sea parte. Se entiende por:
 

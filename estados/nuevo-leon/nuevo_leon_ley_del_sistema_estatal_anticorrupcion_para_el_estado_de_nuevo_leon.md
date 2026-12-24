@@ -266,9 +266,9 @@ La insaculación a que se refiere este artículo se realizará conforme al proce
 
 En la integración final de los nueve miembros del Comité de Selección, se garantizará la paridad de género en los términos de las fracciones I y II del presente artículo.
 
-*ADICIONADO, P.O. 19 DE FEBRERO DE 2021*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 19 DE FEBRERO DE 2021*
 
 En caso de que se generen vacantes en el Comité de Selección, se efectuará el proceso de selección de los nuevos integrantes quienes ocuparán el cargo por el tiempo restante de la vacante a ocupar. La convocatoria deberá de efectuarse en un plazo que no podrá exceder de treinta días naturales si el Congreso se encuentra en Período de Sesiones o en un Periodo Extraordinario o dentro de los primeros quince días del siguiente Período Ordinario, si se encontrare en Receso, lo anterior de conformidad con el procedimiento señalado en el artículo 16 de la presente Ley.
 
@@ -280,9 +280,9 @@ I. Elaborar una convocatoria, con el objeto de realizar una amplia consulta púb
 
 II. Enviar al Congreso del Estado la lista de candidatos que cumplan con los requisitos constitucionales y legales para elegir a quienes ocuparán los cargos de Auditor General del Estado, Fiscal General de Justicia del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales y Magistrado de la Sala Especializada en Materia de Responsabilidad Administrativa, quienes serán nombrados en los términos que establece la Constitución del Estado, esta Ley y las que resulten aplicables.
 
-*REFORMADO, P.O. 06 SEPTIEMBRE DE 2022*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 06 SEPTIEMBRE DE 2022*
 
 Una vez conformado el Comité de Selección este se reunirá en Pleno y elegirá por mayoría simple a su Presidente y Secretario. Al realizar cambios en la Presidencia del Comité de Selección, se garantizará la alternancia de género. El Comité de Selección sesionará al menos cada seis meses, teniendo la oportunidad de convocar de manera extraordinaria las veces que sea necesario, siempre y cuando así lo requiera y apruebe la mayoría de sus integrantes.
 
@@ -388,9 +388,9 @@ La votación del integrante o integrantes propuestos en el dictamen se llevará 
 
 Lo anterior quedará plasmado en un acta que contendrá además la propuesta de sustitución tomando en consideración a los candidatos no elegidos y a quienes se encuentren dentro de los mejores diez evaluados, y se pasarán a votación, en caso de no obtener el voto de la mayoría, se efectuará mediante insaculación la elección de el o los integrantes que faltaren para conformar el Comité de Participación Ciudadana. La insaculación será conformada por los participantes que hayan reunido los requisitos para ser candidatos.
 
-*REFORMADO, P.O. 19 DE FEBRERO DE 2021*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 19 DE FEBRERO DE 2021*
 
 Los integrantes del Comité de Participación Ciudadana que conforman el Comité Coordinador, se rotarán anualmente la presidencia atendiendo lo señalado en el artículo 11 de esta Ley y la antigüedad que tengan en el Comité de Participación Ciudadana. En la rotación de la presidencia se garantizará la alternancia de género.
 
